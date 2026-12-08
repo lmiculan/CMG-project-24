@@ -38,6 +38,7 @@ conda deactivate
 bash scripts/prokka_dirrun.sh
 
 # 5. Roary pan-genome analysis
+conda activate roary
 roary -e \
  -n \
  -v \
@@ -55,3 +56,4 @@ FastTreeMP -pseudo \
     -gtr \
     -nt \
     -out roary_out_w_aln/core_gene_phylogeny.nwk roary_out_w_aln/core_gene_alignment.aln
+conda deactivate
