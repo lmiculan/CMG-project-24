@@ -1,0 +1,2889 @@
+locus_tag	ftype	gene	EC_number	product
+DIIEKDNO_00001	CDS	cobD_1	4.1.1.81	Threonine-phosphate decarboxylase
+DIIEKDNO_00001	gene	cobD_1
+DIIEKDNO_00002	CDS	pduX	2.7.1.177	L-threonine kinase
+DIIEKDNO_00002	gene	pduX
+DIIEKDNO_00003	CDS	cobS	2.7.8.26	Adenosylcobinamide-GDP ribazoletransferase
+DIIEKDNO_00003	gene	cobS
+DIIEKDNO_00004	CDS	cobD_2	Cobalamin biosynthesis protein CobD
+DIIEKDNO_00004	gene	cobD_2
+DIIEKDNO_00005	CDS	cobQ	Cobyric acid synthase
+DIIEKDNO_00005	gene	cobQ
+DIIEKDNO_00006	CDS	cobU	2.7.1.156	Bifunctional adenosylcobalamin biosynthesis protein CobU
+DIIEKDNO_00006	gene	cobU
+DIIEKDNO_00007	CDS	hypothetical protein
+DIIEKDNO_00007	gene
+DIIEKDNO_00008	CDS	hypothetical protein
+DIIEKDNO_00008	gene
+DIIEKDNO_00009	CDS	DegV domain-containing protein
+DIIEKDNO_00009	gene
+DIIEKDNO_00010	CDS	hypothetical protein
+DIIEKDNO_00010	gene
+DIIEKDNO_00011	CDS	mutS2	3.1.-.-	Endonuclease MutS2
+DIIEKDNO_00011	gene	mutS2
+DIIEKDNO_00012	CDS	yvqK	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+DIIEKDNO_00012	gene	yvqK
+DIIEKDNO_00013	CDS	ndkA	2.7.4.6	Nucleoside diphosphate kinase
+DIIEKDNO_00013	gene	ndkA
+DIIEKDNO_00014	CDS	htpX	3.4.24.-	Protease HtpX 
+DIIEKDNO_00014	gene	htpX
+DIIEKDNO_00015	tRNA	tRNA-Pro(ggg)
+DIIEKDNO_00015	gene
+DIIEKDNO_00016	CDS	thrB	2.7.1.39	Homoserine kinase
+DIIEKDNO_00016	gene	thrB
+DIIEKDNO_00017	CDS	hom	1.1.1.3	Homoserine dehydrogenase
+DIIEKDNO_00017	gene	hom
+DIIEKDNO_00018	CDS	hypothetical protein
+DIIEKDNO_00018	gene
+DIIEKDNO_00019	CDS	3.5.1.-	Carbohydrate deacetylase
+DIIEKDNO_00019	gene
+DIIEKDNO_00020	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+DIIEKDNO_00020	gene
+DIIEKDNO_00021	CDS	rfaC	2.-.-.-	Lipopolysaccharide heptosyltransferase 1
+DIIEKDNO_00021	gene	rfaC
+DIIEKDNO_00022	CDS	gmhB	3.1.3.82	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+DIIEKDNO_00022	gene	gmhB
+DIIEKDNO_00023	CDS	gmhA	5.3.1.28	Phosphoheptose isomerase
+DIIEKDNO_00023	gene	gmhA
+DIIEKDNO_00024	CDS	nrdR	Transcriptional repressor NrdR
+DIIEKDNO_00024	gene	nrdR
+DIIEKDNO_00025	CDS	ftsZ	Cell division protein FtsZ
+DIIEKDNO_00025	gene	ftsZ
+DIIEKDNO_00026	CDS	divIB	Cell division protein DivIB
+DIIEKDNO_00026	gene	divIB
+DIIEKDNO_00027	CDS	ddlB	6.3.2.4	D-alanine--D-alanine ligase B
+DIIEKDNO_00027	gene	ddlB
+DIIEKDNO_00028	CDS	murC	6.3.2.8	UDP-N-acetylmuramate--L-alanine ligase
+DIIEKDNO_00028	gene	murC
+DIIEKDNO_00029	CDS	murG	2.4.1.227	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+DIIEKDNO_00029	gene	murG
+DIIEKDNO_00030	CDS	murD	6.3.2.9	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+DIIEKDNO_00030	gene	murD
+DIIEKDNO_00031	CDS	mraY	2.7.8.13	Phospho-N-acetylmuramoyl-pentapeptide-transferase
+DIIEKDNO_00031	gene	mraY
+DIIEKDNO_00032	CDS	murF	6.3.2.10	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+DIIEKDNO_00032	gene	murF
+DIIEKDNO_00033	CDS	murE	6.3.2.13	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase
+DIIEKDNO_00033	gene	murE
+DIIEKDNO_00034	CDS	ftsL_1	Cell division protein FtsL
+DIIEKDNO_00034	gene	ftsL_1
+DIIEKDNO_00035	CDS	rsmH	2.1.1.199	Ribosomal RNA small subunit methyltransferase H
+DIIEKDNO_00035	gene	rsmH
+DIIEKDNO_00036	CDS	mraZ	Transcriptional regulator MraZ
+DIIEKDNO_00036	gene	mraZ
+DIIEKDNO_00037	CDS	gltX_1	6.1.1.17	Glutamate--tRNA ligase
+DIIEKDNO_00037	gene	gltX_1
+DIIEKDNO_00038	CDS	hypothetical protein
+DIIEKDNO_00038	gene
+DIIEKDNO_00039	CDS	lysC	2.7.2.4	Aspartokinase
+DIIEKDNO_00039	gene	lysC
+DIIEKDNO_00040	CDS	cobO_1	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+DIIEKDNO_00040	gene	cobO_1
+DIIEKDNO_00041	CDS	cbiA	6.3.5.11	Cobyrinate a,c-diamide synthase
+DIIEKDNO_00041	gene	cbiA
+DIIEKDNO_00042	CDS	cbiL	2.1.1.151	Cobalt-precorrin-2 C(20)-methyltransferase
+DIIEKDNO_00042	gene	cbiL
+DIIEKDNO_00043	CDS	hypothetical protein
+DIIEKDNO_00043	gene
+DIIEKDNO_00044	CDS	exbD_1	Biopolymer transport protein ExbD
+DIIEKDNO_00044	gene	exbD_1
+DIIEKDNO_00045	CDS	exbB_1	Biopolymer transport protein ExbB
+DIIEKDNO_00045	gene	exbB_1
+DIIEKDNO_00046	CDS	hypothetical protein
+DIIEKDNO_00046	gene
+DIIEKDNO_00047	CDS	hypothetical protein
+DIIEKDNO_00047	gene
+DIIEKDNO_00048	CDS	hypothetical protein
+DIIEKDNO_00048	gene
+DIIEKDNO_00049	CDS	hypothetical protein
+DIIEKDNO_00049	gene
+DIIEKDNO_00050	CDS	hypothetical protein
+DIIEKDNO_00050	gene
+DIIEKDNO_00051	CDS	putP	Sodium/proline symporter
+DIIEKDNO_00051	gene	putP
+DIIEKDNO_00052	CDS	GTP cyclohydrolase 1 type 2 
+DIIEKDNO_00052	gene
+DIIEKDNO_00053	CDS	trmK	2.1.1.217	tRNA (adenine(22)-N(1))-methyltransferase
+DIIEKDNO_00053	gene	trmK
+DIIEKDNO_00054	tRNA	tRNA-Met(cat)
+DIIEKDNO_00054	gene
+DIIEKDNO_00055	CDS	sigA_1	RNA polymerase sigma factor SigA
+DIIEKDNO_00055	gene	sigA_1
+DIIEKDNO_00056	CDS	dnaG	2.7.7.-	DNA primase
+DIIEKDNO_00056	gene	dnaG
+DIIEKDNO_00057	CDS	hypothetical protein
+DIIEKDNO_00057	gene
+DIIEKDNO_00058	CDS	uppP	3.6.1.27	Undecaprenyl-diphosphatase
+DIIEKDNO_00058	gene	uppP
+DIIEKDNO_00059	CDS	hypothetical protein
+DIIEKDNO_00059	gene
+DIIEKDNO_00060	CDS	patA_1	2.6.1.-	Putative N-acetyl-LL-diaminopimelate aminotransferase
+DIIEKDNO_00060	gene	patA_1
+DIIEKDNO_00061	CDS	Flavodoxin
+DIIEKDNO_00061	gene
+DIIEKDNO_00062	CDS	Flavodoxin
+DIIEKDNO_00062	gene
+DIIEKDNO_00063	CDS	hypothetical protein
+DIIEKDNO_00063	gene
+DIIEKDNO_00064	CDS	glnS	6.1.1.18	Glutamine--tRNA ligase
+DIIEKDNO_00064	gene	glnS
+DIIEKDNO_00065	CDS	4.3.2.3	Ureidoglycolate lyase
+DIIEKDNO_00065	gene
+DIIEKDNO_00066	CDS	leuS	6.1.1.4	Leucine--tRNA ligase
+DIIEKDNO_00066	gene	leuS
+DIIEKDNO_00067	CDS	ydhD	3.2.-.-	Putative sporulation-specific glycosylase YdhD
+DIIEKDNO_00067	gene	ydhD
+DIIEKDNO_00068	CDS	lgt	2.4.99.-	Prolipoprotein diacylglyceryl transferase
+DIIEKDNO_00068	gene	lgt
+DIIEKDNO_00069	CDS	sfsA	Sugar fermentation stimulation protein A
+DIIEKDNO_00069	gene	sfsA
+DIIEKDNO_00070	CDS	ychF	Ribosome-binding ATPase YchF
+DIIEKDNO_00070	gene	ychF
+DIIEKDNO_00071	CDS	dapL	2.6.1.83	LL-diaminopimelate aminotransferase
+DIIEKDNO_00071	gene	dapL
+DIIEKDNO_00072	CDS	sipT	3.4.21.89	Signal peptidase I T
+DIIEKDNO_00072	gene	sipT
+DIIEKDNO_00073	CDS	glpX	3.1.3.11	Fructose-1,6-bisphosphatase class 2
+DIIEKDNO_00073	gene	glpX
+DIIEKDNO_00074	CDS	hypothetical protein
+DIIEKDNO_00074	gene
+DIIEKDNO_00075	CDS	dtd3	3.1.1.96	D-aminoacyl-tRNA deacylase
+DIIEKDNO_00075	gene	dtd3
+DIIEKDNO_00076	CDS	metG	6.1.1.10	Methionine--tRNA ligase
+DIIEKDNO_00076	gene	metG
+DIIEKDNO_00077	CDS	rsmI	2.1.1.198	Ribosomal RNA small subunit methyltransferase I
+DIIEKDNO_00077	gene	rsmI
+DIIEKDNO_00078	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+DIIEKDNO_00078	gene	yfiC
+DIIEKDNO_00079	CDS	hypothetical protein
+DIIEKDNO_00079	gene
+DIIEKDNO_00080	CDS	dnaX_1	2.7.7.7	DNA polymerase III subunit gamma/tau
+DIIEKDNO_00080	gene	dnaX_1
+DIIEKDNO_00081	CDS	pyrD	1.3.1.14	Dihydroorotate dehydrogenase B (NAD(+)), catalytic subunit
+DIIEKDNO_00081	gene	pyrD
+DIIEKDNO_00082	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+DIIEKDNO_00082	gene	pyrK
+DIIEKDNO_00083	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+DIIEKDNO_00083	gene	carB
+DIIEKDNO_00084	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+DIIEKDNO_00084	gene	carA
+DIIEKDNO_00085	CDS	pyrC	3.5.2.3	Dihydroorotase
+DIIEKDNO_00085	gene	pyrC
+DIIEKDNO_00086	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+DIIEKDNO_00086	gene	pyrB
+DIIEKDNO_00087	CDS	recF_1	DNA replication and repair protein RecF
+DIIEKDNO_00087	gene	recF_1
+DIIEKDNO_00088	CDS	ybaK	4.2.-.-	Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+DIIEKDNO_00088	gene	ybaK
+DIIEKDNO_00089	tRNA	tRNA-Leu(taa)
+DIIEKDNO_00089	gene
+DIIEKDNO_00090	tRNA	tRNA-Cys(gca)
+DIIEKDNO_00090	gene
+DIIEKDNO_00091	tRNA	tRNA-Gly(gcc)
+DIIEKDNO_00091	gene
+DIIEKDNO_00092	tRNA	tRNA-Asp(gtc)
+DIIEKDNO_00092	gene
+DIIEKDNO_00093	tRNA	tRNA-Val(gac)
+DIIEKDNO_00093	gene
+DIIEKDNO_00094	CDS	hypothetical protein
+DIIEKDNO_00094	gene
+DIIEKDNO_00095	CDS	hfq	RNA-binding protein Hfq
+DIIEKDNO_00095	gene	hfq
+DIIEKDNO_00096	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+DIIEKDNO_00096	gene	miaA
+DIIEKDNO_00097	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+DIIEKDNO_00097	gene	rsmJ
+DIIEKDNO_00098	CDS	mutL	DNA mismatch repair protein MutL
+DIIEKDNO_00098	gene	mutL
+DIIEKDNO_00099	CDS	mutS	DNA mismatch repair protein MutS
+DIIEKDNO_00099	gene	mutS
+DIIEKDNO_00100	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+DIIEKDNO_00100	gene	miaB
+DIIEKDNO_00101	CDS	hypothetical protein
+DIIEKDNO_00101	gene
+DIIEKDNO_00102	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+DIIEKDNO_00102	gene	murB_1
+DIIEKDNO_00103	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+DIIEKDNO_00103	gene	fumC
+DIIEKDNO_00104	CDS	dnaX_2	2.7.7.7	DNA polymerase III subunit tau
+DIIEKDNO_00104	gene	dnaX_2
+DIIEKDNO_00105	CDS	Nucleoid-associated protein
+DIIEKDNO_00105	gene
+DIIEKDNO_00106	CDS	recR	Recombination protein RecR
+DIIEKDNO_00106	gene	recR
+DIIEKDNO_00107	CDS	hypothetical protein
+DIIEKDNO_00107	gene
+DIIEKDNO_00108	CDS	dnaJ_1	Chaperone protein DnaJ
+DIIEKDNO_00108	gene	dnaJ_1
+DIIEKDNO_00109	CDS	dnaK	Chaperone protein DnaK
+DIIEKDNO_00109	gene	dnaK
+DIIEKDNO_00110	CDS	grpE	Protein GrpE
+DIIEKDNO_00110	gene	grpE
+DIIEKDNO_00111	CDS	hrcA	Heat-inducible transcription repressor HrcA
+DIIEKDNO_00111	gene	hrcA
+DIIEKDNO_00112	CDS	hypothetical protein
+DIIEKDNO_00112	gene
+DIIEKDNO_00113	CDS	hypothetical protein
+DIIEKDNO_00113	gene
+DIIEKDNO_00114	CDS	1.1.1.38	NAD-dependent malic enzyme
+DIIEKDNO_00114	gene
+DIIEKDNO_00115	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+DIIEKDNO_00115	gene
+DIIEKDNO_00116	CDS	hypothetical protein
+DIIEKDNO_00116	gene
+DIIEKDNO_00117	CDS	rpsI	30S ribosomal protein S9
+DIIEKDNO_00117	gene	rpsI
+DIIEKDNO_00118	CDS	rplM	50S ribosomal protein L13
+DIIEKDNO_00118	gene	rplM
+DIIEKDNO_00119	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+DIIEKDNO_00119	gene	ftsH
+DIIEKDNO_00120	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+DIIEKDNO_00120	gene	hpt
+DIIEKDNO_00121	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+DIIEKDNO_00121	gene	tilS
+DIIEKDNO_00122	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+DIIEKDNO_00122	gene	ppx_1
+DIIEKDNO_00123	CDS	yugI	General stress protein 13
+DIIEKDNO_00123	gene	yugI
+DIIEKDNO_00124	CDS	ftsL_2	Cell division protein FtsL
+DIIEKDNO_00124	gene	ftsL_2
+DIIEKDNO_00125	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+DIIEKDNO_00125	gene	dacB
+DIIEKDNO_00126	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+DIIEKDNO_00126	gene	bepA
+DIIEKDNO_00127	CDS	hypothetical protein
+DIIEKDNO_00127	gene
+DIIEKDNO_00128	CDS	panT	Pantothenic acid transporter PanT
+DIIEKDNO_00128	gene	panT
+DIIEKDNO_00129	CDS	hypothetical protein
+DIIEKDNO_00129	gene
+DIIEKDNO_00130	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+DIIEKDNO_00130	gene	cshE
+DIIEKDNO_00131	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+DIIEKDNO_00131	gene	amaA
+DIIEKDNO_00132	tRNA	tRNA-Leu(caa)
+DIIEKDNO_00132	gene
+DIIEKDNO_00133	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+DIIEKDNO_00133	gene	surE
+DIIEKDNO_00134	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+DIIEKDNO_00134	gene
+DIIEKDNO_00135	CDS	hypothetical protein
+DIIEKDNO_00135	gene
+DIIEKDNO_00136	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+DIIEKDNO_00136	gene	psd
+DIIEKDNO_00137	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+DIIEKDNO_00137	gene	tagA
+DIIEKDNO_00138	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+DIIEKDNO_00138	gene	guaB_1
+DIIEKDNO_00139	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+DIIEKDNO_00139	gene	recG
+DIIEKDNO_00140	CDS	rpmB	50S ribosomal protein L28
+DIIEKDNO_00140	gene	rpmB
+DIIEKDNO_00141	CDS	hypothetical protein
+DIIEKDNO_00141	gene
+DIIEKDNO_00142	CDS	hypothetical protein
+DIIEKDNO_00142	gene
+DIIEKDNO_00143	CDS	murI	5.1.1.3	Glutamate racemase
+DIIEKDNO_00143	gene	murI
+DIIEKDNO_00144	CDS	3.1.-.-	Putative esterase
+DIIEKDNO_00144	gene
+DIIEKDNO_00145	CDS	ktrA	Ktr system potassium uptake protein A
+DIIEKDNO_00145	gene	ktrA
+DIIEKDNO_00146	CDS	ktrB	Ktr system potassium uptake protein B
+DIIEKDNO_00146	gene	ktrB
+DIIEKDNO_00147	tRNA	tRNA-Leu(cag)
+DIIEKDNO_00147	gene
+DIIEKDNO_00148	tRNA	tRNA-Leu(gag)
+DIIEKDNO_00148	gene
+DIIEKDNO_00149	tRNA	tRNA-Phe(gaa)
+DIIEKDNO_00149	gene
+DIIEKDNO_00150	tRNA	tRNA-Asp(gtc)
+DIIEKDNO_00150	gene
+DIIEKDNO_00151	tRNA	tRNA-Val(tac)
+DIIEKDNO_00151	gene
+DIIEKDNO_00152	tRNA	tRNA-Glu(ttc)
+DIIEKDNO_00152	gene
+DIIEKDNO_00153	tRNA	tRNA-Lys(ttt)
+DIIEKDNO_00153	gene
+DIIEKDNO_00154	tRNA	tRNA-Gln(ctg)
+DIIEKDNO_00154	gene
+DIIEKDNO_00155	tRNA	tRNA-Asn(gtt)
+DIIEKDNO_00155	gene
+DIIEKDNO_00156	tRNA	tRNA-Gly(gcc)
+DIIEKDNO_00156	gene
+DIIEKDNO_00157	CDS	hypothetical protein
+DIIEKDNO_00157	gene
+DIIEKDNO_00158	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+DIIEKDNO_00158	gene	cobT_1
+DIIEKDNO_00159	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+DIIEKDNO_00159	gene	cobT_2
+DIIEKDNO_00160	CDS	hypothetical protein
+DIIEKDNO_00160	gene
+DIIEKDNO_00161	CDS	hypothetical protein
+DIIEKDNO_00161	gene
+DIIEKDNO_00162	CDS	hypothetical protein
+DIIEKDNO_00162	gene
+DIIEKDNO_00163	CDS	groL	60 kDa chaperonin
+DIIEKDNO_00163	gene	groL
+DIIEKDNO_00164	CDS	groS	10 kDa chaperonin
+DIIEKDNO_00164	gene	groS
+DIIEKDNO_00165	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+DIIEKDNO_00165	gene	murB_2
+DIIEKDNO_00166	CDS	hypothetical protein
+DIIEKDNO_00166	gene
+DIIEKDNO_00167	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+DIIEKDNO_00167	gene	trmL
+DIIEKDNO_00168	CDS	hypothetical protein
+DIIEKDNO_00168	gene
+DIIEKDNO_00169	CDS	rplS	50S ribosomal protein L19
+DIIEKDNO_00169	gene	rplS
+DIIEKDNO_00170	CDS	sigA_2	RNA polymerase sigma factor SigA
+DIIEKDNO_00170	gene	sigA_2
+DIIEKDNO_00171	tRNA	tRNA-Arg(tct)
+DIIEKDNO_00171	gene
+DIIEKDNO_00172	tRNA	tRNA-Pro(tgg)
+DIIEKDNO_00172	gene
+DIIEKDNO_00173	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+DIIEKDNO_00173	gene	yqgF
+DIIEKDNO_00174	CDS	smc_1	Chromosome partition protein Smc
+DIIEKDNO_00174	gene	smc_1
+DIIEKDNO_00175	CDS	hypothetical protein
+DIIEKDNO_00175	gene
+DIIEKDNO_00176	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+DIIEKDNO_00176	gene	lptB
+DIIEKDNO_00177	CDS	lptD	LPS-assembly protein LptD
+DIIEKDNO_00177	gene	lptD
+DIIEKDNO_00178	CDS	hypothetical protein
+DIIEKDNO_00178	gene
+DIIEKDNO_00179	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+DIIEKDNO_00179	gene
+DIIEKDNO_00180	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+DIIEKDNO_00180	gene	kdsC
+DIIEKDNO_00181	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+DIIEKDNO_00181	gene	kdsD
+DIIEKDNO_00182	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+DIIEKDNO_00182	gene	kdsA
+DIIEKDNO_00183	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+DIIEKDNO_00183	gene	kdsB
+DIIEKDNO_00184	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+DIIEKDNO_00184	gene	lpxK
+DIIEKDNO_00185	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+DIIEKDNO_00185	gene	waaA
+DIIEKDNO_00186	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+DIIEKDNO_00186	gene
+DIIEKDNO_00187	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+DIIEKDNO_00187	gene	lpxB
+DIIEKDNO_00188	CDS	hypothetical protein
+DIIEKDNO_00188	gene
+DIIEKDNO_00189	CDS	sstT	Serine/threonine transporter SstT
+DIIEKDNO_00189	gene	sstT
+DIIEKDNO_00190	CDS	recO	DNA repair protein RecO
+DIIEKDNO_00190	gene	recO
+DIIEKDNO_00191	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+DIIEKDNO_00191	gene	corC_1
+DIIEKDNO_00192	CDS	era	GTPase Era
+DIIEKDNO_00192	gene	era
+DIIEKDNO_00193	CDS	cdd	3.5.4.5	Cytidine deaminase
+DIIEKDNO_00193	gene	cdd
+DIIEKDNO_00194	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+DIIEKDNO_00194	gene	ybeY
+DIIEKDNO_00195	CDS	PhoH-like protein
+DIIEKDNO_00195	gene
+DIIEKDNO_00196	CDS	hypothetical protein
+DIIEKDNO_00196	gene
+DIIEKDNO_00197	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+DIIEKDNO_00197	gene	nadE
+DIIEKDNO_00198	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+DIIEKDNO_00198	gene	cshA
+DIIEKDNO_00199	tRNA	tRNA-Val(tac)
+DIIEKDNO_00199	gene
+DIIEKDNO_00200	tRNA	tRNA-Glu(ttc)
+DIIEKDNO_00200	gene
+DIIEKDNO_00201	tRNA	tRNA-Asn(gtt)
+DIIEKDNO_00201	gene
+DIIEKDNO_00202	CDS	hypothetical protein
+DIIEKDNO_00202	gene
+DIIEKDNO_00203	CDS	hypothetical protein
+DIIEKDNO_00203	gene
+DIIEKDNO_00204	tRNA	tRNA-Val(tac)
+DIIEKDNO_00204	gene
+DIIEKDNO_00205	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+DIIEKDNO_00205	gene	serC
+DIIEKDNO_00206	CDS	envC	Murein hydrolase activator EnvC
+DIIEKDNO_00206	gene	envC
+DIIEKDNO_00207	CDS	ftsX	Cell division protein FtsX
+DIIEKDNO_00207	gene	ftsX
+DIIEKDNO_00208	CDS	ftsE	Cell division ATP-binding protein FtsE
+DIIEKDNO_00208	gene	ftsE
+DIIEKDNO_00209	CDS	dxs	2.2.1.7	1-deoxy-D-xylulose-5-phosphate synthase
+DIIEKDNO_00209	gene	dxs
+DIIEKDNO_00210	CDS	tktA	2.2.1.1	Transketolase 1
+DIIEKDNO_00210	gene	tktA
+DIIEKDNO_00211	CDS	hypothetical protein
+DIIEKDNO_00211	gene
+DIIEKDNO_00212	CDS	hypothetical protein
+DIIEKDNO_00212	gene
+DIIEKDNO_00213	CDS	prfB	Peptide chain release factor 2
+DIIEKDNO_00213	gene	prfB
+DIIEKDNO_00214	CDS	secA	Protein translocase subunit SecA
+DIIEKDNO_00214	gene	secA
+DIIEKDNO_00215	CDS	yvyD	Ribosome hibernation promotion factor
+DIIEKDNO_00215	gene	yvyD
+DIIEKDNO_00216	CDS	cspC	Cold shock protein CspC
+DIIEKDNO_00216	gene	cspC
+DIIEKDNO_00217	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+DIIEKDNO_00217	gene	glnQ_1
+DIIEKDNO_00218	CDS	glnP_1	Glutamine transport system permease protein GlnP
+DIIEKDNO_00218	gene	glnP_1
+DIIEKDNO_00219	CDS	gltX_2	6.1.1.17	Glutamate--tRNA ligase
+DIIEKDNO_00219	gene	gltX_2
+DIIEKDNO_00220	CDS	ispDF	Bifunctional enzyme IspD/IspF
+DIIEKDNO_00220	gene	ispDF
+DIIEKDNO_00221	CDS	yacL	3.1.-.-	putative PIN and TRAM-domain containing protein YacL
+DIIEKDNO_00221	gene	yacL
+DIIEKDNO_00222	CDS	radA	3.6.4.-	DNA repair protein RadA
+DIIEKDNO_00222	gene	radA
+DIIEKDNO_00223	CDS	clpC	ATP-dependent Clp protease ATP-binding subunit ClpC
+DIIEKDNO_00223	gene	clpC
+DIIEKDNO_00224	CDS	mcsA	Protein-arginine kinase activator protein
+DIIEKDNO_00224	gene	mcsA
+DIIEKDNO_00225	CDS	ctsR	Transcriptional regulator CtsR
+DIIEKDNO_00225	gene	ctsR
+DIIEKDNO_00226	CDS	recX	Regulatory protein RecX
+DIIEKDNO_00226	gene	recX
+DIIEKDNO_00227	CDS	recA	Protein RecA
+DIIEKDNO_00227	gene	recA
+DIIEKDNO_00228	CDS	cinA	Putative competence-damage inducible protein
+DIIEKDNO_00228	gene	cinA
+DIIEKDNO_00229	CDS	rimO	2.8.4.4	Ribosomal protein S12 methylthiotransferase RimO
+DIIEKDNO_00229	gene	rimO
+DIIEKDNO_00230	CDS	hypothetical protein
+DIIEKDNO_00230	gene
+DIIEKDNO_00231	CDS	spoIIIE	DNA translocase SpoIIIE
+DIIEKDNO_00231	gene	spoIIIE
+DIIEKDNO_00232	CDS	putative AAA domain-containing protein
+DIIEKDNO_00232	gene
+DIIEKDNO_00233	CDS	aspS	6.1.1.12	Aspartate--tRNA ligase
+DIIEKDNO_00233	gene	aspS
+DIIEKDNO_00234	CDS	hisS	6.1.1.21	Histidine--tRNA ligase
+DIIEKDNO_00234	gene	hisS
+DIIEKDNO_00235	CDS	fur	Ferric uptake regulation protein
+DIIEKDNO_00235	gene	fur
+DIIEKDNO_00236	CDS	hypothetical protein
+DIIEKDNO_00236	gene
+DIIEKDNO_00237	CDS	3.-.-.-	putative metallo-hydrolase
+DIIEKDNO_00237	gene
+DIIEKDNO_00238	CDS	dtd	3.1.1.96	D-aminoacyl-tRNA deacylase
+DIIEKDNO_00238	gene	dtd
+DIIEKDNO_00239	CDS	relA	2.7.6.5	GTP pyrophosphokinase
+DIIEKDNO_00239	gene	relA
+DIIEKDNO_00240	CDS	recJ	3.1.-.-	Single-stranded-DNA-specific exonuclease RecJ
+DIIEKDNO_00240	gene	recJ
+DIIEKDNO_00241	CDS	hypothetical protein
+DIIEKDNO_00241	gene
+DIIEKDNO_00242	CDS	tadA	3.5.4.33	tRNA-specific adenosine deaminase
+DIIEKDNO_00242	gene	tadA
+DIIEKDNO_00243	tRNA	tRNA-Ser(cga)
+DIIEKDNO_00243	gene
+DIIEKDNO_00244	CDS	hypothetical protein
+DIIEKDNO_00244	gene
+DIIEKDNO_00245	CDS	rpmA	50S ribosomal protein L27
+DIIEKDNO_00245	gene	rpmA
+DIIEKDNO_00246	CDS	hypothetical protein
+DIIEKDNO_00246	gene
+DIIEKDNO_00247	CDS	rplU	50S ribosomal protein L21
+DIIEKDNO_00247	gene	rplU
+DIIEKDNO_00248	CDS	speH	4.1.1.50	S-adenosylmethionine decarboxylase proenzyme
+DIIEKDNO_00248	gene	speH
+DIIEKDNO_00249	CDS	pheT	6.1.1.20	Phenylalanine--tRNA ligase beta subunit
+DIIEKDNO_00249	gene	pheT
+DIIEKDNO_00250	CDS	pheS	6.1.1.20	Phenylalanine--tRNA ligase alpha subunit
+DIIEKDNO_00250	gene	pheS
+DIIEKDNO_00251	CDS	acdA	1.3.99.-	Acyl-CoA dehydrogenase
+DIIEKDNO_00251	gene	acdA
+DIIEKDNO_00252	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+DIIEKDNO_00252	gene	macB_1
+DIIEKDNO_00253	CDS	yknY_1	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+DIIEKDNO_00253	gene	yknY_1
+DIIEKDNO_00254	CDS	macA	Macrolide export protein MacA
+DIIEKDNO_00254	gene	macA
+DIIEKDNO_00255	CDS	glyA	2.1.2.1	Serine hydroxymethyltransferase
+DIIEKDNO_00255	gene	glyA
+DIIEKDNO_00256	CDS	hypothetical protein
+DIIEKDNO_00256	gene
+DIIEKDNO_00257	CDS	ywlF	5.3.1.-	Putative sugar phosphate isomerase YwlF
+DIIEKDNO_00257	gene	ywlF
+DIIEKDNO_00258	CDS	ywlC	2.7.7.87	Threonylcarbamoyl-AMP synthase
+DIIEKDNO_00258	gene	ywlC
+DIIEKDNO_00259	CDS	prmC	2.1.1.297	Release factor glutamine methyltransferase
+DIIEKDNO_00259	gene	prmC
+DIIEKDNO_00260	CDS	prfA	Peptide chain release factor 1
+DIIEKDNO_00260	gene	prfA
+DIIEKDNO_00261	CDS	rpmE2	50S ribosomal protein L31 type B
+DIIEKDNO_00261	gene	rpmE2
+DIIEKDNO_00262	CDS	trxA_1	Thioredoxin
+DIIEKDNO_00262	gene	trxA_1
+DIIEKDNO_00263	CDS	rng	3.1.26.-	Ribonuclease G
+DIIEKDNO_00263	gene	rng
+DIIEKDNO_00264	CDS	hypothetical protein
+DIIEKDNO_00264	gene
+DIIEKDNO_00265	CDS	hypothetical protein
+DIIEKDNO_00265	gene
+DIIEKDNO_00266	CDS	mrdB	2.4.1.129	Peptidoglycan glycosyltransferase MrdB
+DIIEKDNO_00266	gene	mrdB
+DIIEKDNO_00267	CDS	minD	Septum site-determining protein MinD
+DIIEKDNO_00267	gene	minD
+DIIEKDNO_00268	CDS	mrdA	3.4.16.4	Peptidoglycan D,D-transpeptidase MrdA
+DIIEKDNO_00268	gene	mrdA
+DIIEKDNO_00269	CDS	hypothetical protein
+DIIEKDNO_00269	gene
+DIIEKDNO_00270	CDS	mreC	Cell shape-determining protein MreC
+DIIEKDNO_00270	gene	mreC
+DIIEKDNO_00271	CDS	mreB_1	Rod shape-determining protein MreB
+DIIEKDNO_00271	gene	mreB_1
+DIIEKDNO_00272	CDS	hypothetical protein
+DIIEKDNO_00272	gene
+DIIEKDNO_00273	rRNA	23S ribosomal RNA (partial)
+DIIEKDNO_00273	gene
+DIIEKDNO_00274	rRNA	5S ribosomal RNA
+DIIEKDNO_00274	gene
+DIIEKDNO_00275	CDS	yicL	putative inner membrane transporter YicL
+DIIEKDNO_00275	gene	yicL
+DIIEKDNO_00276	CDS	lepA	3.6.5.-	Elongation factor 4
+DIIEKDNO_00276	gene	lepA
+DIIEKDNO_00277	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+DIIEKDNO_00277	gene	hemN
+DIIEKDNO_00278	CDS	alr	5.1.1.1	Alanine racemase
+DIIEKDNO_00278	gene	alr
+DIIEKDNO_00279	CDS	Putative prophage phiRv2 integrase
+DIIEKDNO_00279	gene
+DIIEKDNO_00280	CDS	hypothetical protein
+DIIEKDNO_00280	gene
+DIIEKDNO_00281	CDS	immA	3.4.-.-	Metallopeptidase ImmA
+DIIEKDNO_00281	gene	immA
+DIIEKDNO_00282	CDS	hypothetical protein
+DIIEKDNO_00282	gene
+DIIEKDNO_00283	CDS	hypothetical protein
+DIIEKDNO_00283	gene
+DIIEKDNO_00284	CDS	hypothetical protein
+DIIEKDNO_00284	gene
+DIIEKDNO_00285	CDS	hypothetical protein
+DIIEKDNO_00285	gene
+DIIEKDNO_00286	CDS	hypothetical protein
+DIIEKDNO_00286	gene
+DIIEKDNO_00287	CDS	hypothetical protein
+DIIEKDNO_00287	gene
+DIIEKDNO_00288	CDS	yneA_1	Cell division suppressor protein YneA
+DIIEKDNO_00288	gene	yneA_1
+DIIEKDNO_00289	CDS	hypothetical protein
+DIIEKDNO_00289	gene
+DIIEKDNO_00290	CDS	hypothetical protein
+DIIEKDNO_00290	gene
+DIIEKDNO_00291	CDS	hypothetical protein
+DIIEKDNO_00291	gene
+DIIEKDNO_00292	CDS	hypothetical protein
+DIIEKDNO_00292	gene
+DIIEKDNO_00293	CDS	hypothetical protein
+DIIEKDNO_00293	gene
+DIIEKDNO_00294	CDS	hypothetical protein
+DIIEKDNO_00294	gene
+DIIEKDNO_00295	CDS	hypothetical protein
+DIIEKDNO_00295	gene
+DIIEKDNO_00296	CDS	hypothetical protein
+DIIEKDNO_00296	gene
+DIIEKDNO_00297	CDS	hypothetical protein
+DIIEKDNO_00297	gene
+DIIEKDNO_00298	CDS	hypothetical protein
+DIIEKDNO_00298	gene
+DIIEKDNO_00299	CDS	ssb_1	Single-stranded DNA-binding protein
+DIIEKDNO_00299	gene	ssb_1
+DIIEKDNO_00300	CDS	hypothetical protein
+DIIEKDNO_00300	gene
+DIIEKDNO_00301	CDS	dut_1	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+DIIEKDNO_00301	gene	dut_1
+DIIEKDNO_00302	CDS	hhaIM	2.1.1.37	Modification methylase HhaI
+DIIEKDNO_00302	gene	hhaIM
+DIIEKDNO_00303	CDS	hypothetical protein
+DIIEKDNO_00303	gene
+DIIEKDNO_00304	CDS	hypothetical protein
+DIIEKDNO_00304	gene
+DIIEKDNO_00305	CDS	hypothetical protein
+DIIEKDNO_00305	gene
+DIIEKDNO_00306	CDS	hypothetical protein
+DIIEKDNO_00306	gene
+DIIEKDNO_00307	CDS	hypothetical protein
+DIIEKDNO_00307	gene
+DIIEKDNO_00308	CDS	hypothetical protein
+DIIEKDNO_00308	gene
+DIIEKDNO_00309	CDS	hypothetical protein
+DIIEKDNO_00309	gene
+DIIEKDNO_00310	CDS	hypothetical protein
+DIIEKDNO_00310	gene
+DIIEKDNO_00311	CDS	hypothetical protein
+DIIEKDNO_00311	gene
+DIIEKDNO_00312	CDS	hypothetical protein
+DIIEKDNO_00312	gene
+DIIEKDNO_00313	CDS	hypothetical protein
+DIIEKDNO_00313	gene
+DIIEKDNO_00314	CDS	hypothetical protein
+DIIEKDNO_00314	gene
+DIIEKDNO_00315	CDS	hypothetical protein
+DIIEKDNO_00315	gene
+DIIEKDNO_00316	CDS	hypothetical protein
+DIIEKDNO_00316	gene
+DIIEKDNO_00317	CDS	hypothetical protein
+DIIEKDNO_00317	gene
+DIIEKDNO_00318	CDS	hypothetical protein
+DIIEKDNO_00318	gene
+DIIEKDNO_00319	CDS	hypothetical protein
+DIIEKDNO_00319	gene
+DIIEKDNO_00320	CDS	hypothetical protein
+DIIEKDNO_00320	gene
+DIIEKDNO_00321	CDS	hypothetical protein
+DIIEKDNO_00321	gene
+DIIEKDNO_00322	CDS	hypothetical protein
+DIIEKDNO_00322	gene
+DIIEKDNO_00323	CDS	hypothetical protein
+DIIEKDNO_00323	gene
+DIIEKDNO_00324	CDS	hypothetical protein
+DIIEKDNO_00324	gene
+DIIEKDNO_00325	CDS	hypothetical protein
+DIIEKDNO_00325	gene
+DIIEKDNO_00326	CDS	hypothetical protein
+DIIEKDNO_00326	gene
+DIIEKDNO_00327	CDS	hypothetical protein
+DIIEKDNO_00327	gene
+DIIEKDNO_00328	CDS	hypothetical protein
+DIIEKDNO_00328	gene
+DIIEKDNO_00329	CDS	hypothetical protein
+DIIEKDNO_00329	gene
+DIIEKDNO_00330	CDS	hypothetical protein
+DIIEKDNO_00330	gene
+DIIEKDNO_00331	CDS	hypothetical protein
+DIIEKDNO_00331	gene
+DIIEKDNO_00332	CDS	hypothetical protein
+DIIEKDNO_00332	gene
+DIIEKDNO_00333	CDS	hypothetical protein
+DIIEKDNO_00333	gene
+DIIEKDNO_00334	CDS	hypothetical protein
+DIIEKDNO_00334	gene
+DIIEKDNO_00335	CDS	hypothetical protein
+DIIEKDNO_00335	gene
+DIIEKDNO_00336	CDS	hypothetical protein
+DIIEKDNO_00336	gene
+DIIEKDNO_00337	CDS	smc_2	Chromosome partition protein Smc
+DIIEKDNO_00337	gene	smc_2
+DIIEKDNO_00338	CDS	hypothetical protein
+DIIEKDNO_00338	gene
+DIIEKDNO_00339	CDS	hypothetical protein
+DIIEKDNO_00339	gene
+DIIEKDNO_00340	CDS	hypothetical protein
+DIIEKDNO_00340	gene
+DIIEKDNO_00341	CDS	hypothetical protein
+DIIEKDNO_00341	gene
+DIIEKDNO_00342	CDS	hypothetical protein
+DIIEKDNO_00342	gene
+DIIEKDNO_00343	CDS	hypothetical protein
+DIIEKDNO_00343	gene
+DIIEKDNO_00344	tRNA	tRNA-Arg(ccg)
+DIIEKDNO_00344	gene
+DIIEKDNO_00345	tRNA	tRNA-Lys(ctt)
+DIIEKDNO_00345	gene
+DIIEKDNO_00346	CDS	thrC	4.2.3.1	Threonine synthase
+DIIEKDNO_00346	gene	thrC
+DIIEKDNO_00347	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+DIIEKDNO_00347	gene	ydjZ_1
+DIIEKDNO_00348	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+DIIEKDNO_00348	gene	tabA
+DIIEKDNO_00349	CDS	bepF	Efflux pump periplasmic linker BepF
+DIIEKDNO_00349	gene	bepF
+DIIEKDNO_00350	CDS	bepE	Efflux pump membrane transporter BepE
+DIIEKDNO_00350	gene	bepE
+DIIEKDNO_00351	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+DIIEKDNO_00351	gene	ppaC
+DIIEKDNO_00352	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+DIIEKDNO_00352	gene	pcrA
+DIIEKDNO_00353	CDS	ligA	6.5.1.2	DNA ligase
+DIIEKDNO_00353	gene	ligA
+DIIEKDNO_00354	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+DIIEKDNO_00354	gene	gatC
+DIIEKDNO_00355	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+DIIEKDNO_00355	gene	gatA
+DIIEKDNO_00356	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+DIIEKDNO_00356	gene	gatB
+DIIEKDNO_00357	CDS	hypothetical protein
+DIIEKDNO_00357	gene
+DIIEKDNO_00358	CDS	chrA1	Chromate transport protein
+DIIEKDNO_00358	gene	chrA1
+DIIEKDNO_00359	CDS	srpC	putative chromate transport protein
+DIIEKDNO_00359	gene	srpC
+DIIEKDNO_00360	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+DIIEKDNO_00360	gene	citC
+DIIEKDNO_00361	CDS	rpsF	30S ribosomal protein S6
+DIIEKDNO_00361	gene	rpsF
+DIIEKDNO_00362	CDS	ssb_2	Single-stranded DNA-binding protein
+DIIEKDNO_00362	gene	ssb_2
+DIIEKDNO_00363	CDS	rpsR	30S ribosomal protein S18
+DIIEKDNO_00363	gene	rpsR
+DIIEKDNO_00364	CDS	hypothetical protein
+DIIEKDNO_00364	gene
+DIIEKDNO_00365	CDS	hypothetical protein
+DIIEKDNO_00365	gene
+DIIEKDNO_00366	CDS	hypothetical protein
+DIIEKDNO_00366	gene
+DIIEKDNO_00367	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+DIIEKDNO_00367	gene	arnT_1
+DIIEKDNO_00368	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+DIIEKDNO_00368	gene	arnT_2
+DIIEKDNO_00369	CDS	putative membrane protein
+DIIEKDNO_00369	gene
+DIIEKDNO_00370	CDS	glnH_1	Glutamine-binding periplasmic protein
+DIIEKDNO_00370	gene	glnH_1
+DIIEKDNO_00371	CDS	hypothetical protein
+DIIEKDNO_00371	gene
+DIIEKDNO_00372	CDS	ywnA	Putative HTH-type transcriptional regulator YwnA
+DIIEKDNO_00372	gene	ywnA
+DIIEKDNO_00373	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+DIIEKDNO_00373	gene	lysA
+DIIEKDNO_00374	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+DIIEKDNO_00374	gene	dapH
+DIIEKDNO_00375	CDS	1.13.12.16	Nitronate monooxygenase
+DIIEKDNO_00375	gene
+DIIEKDNO_00376	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+DIIEKDNO_00376	gene	gap1
+DIIEKDNO_00377	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+DIIEKDNO_00377	gene	pgk
+DIIEKDNO_00378	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+DIIEKDNO_00378	gene	tpiA
+DIIEKDNO_00379	CDS	eno	4.2.1.11	Enolase
+DIIEKDNO_00379	gene	eno
+DIIEKDNO_00380	CDS	arlR	Response regulator ArlR
+DIIEKDNO_00380	gene	arlR
+DIIEKDNO_00381	CDS	rnmV	3.1.26.8	Ribonuclease M5
+DIIEKDNO_00381	gene	rnmV
+DIIEKDNO_00382	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+DIIEKDNO_00382	gene	rsmA
+DIIEKDNO_00383	CDS	serS	6.1.1.11	Serine--tRNA ligase
+DIIEKDNO_00383	gene	serS
+DIIEKDNO_00384	CDS	hypothetical protein
+DIIEKDNO_00384	gene
+DIIEKDNO_00385	CDS	hypothetical protein
+DIIEKDNO_00385	gene
+DIIEKDNO_00386	CDS	hypothetical protein
+DIIEKDNO_00386	gene
+DIIEKDNO_00387	CDS	hypothetical protein
+DIIEKDNO_00387	gene
+DIIEKDNO_00388	CDS	hypothetical protein
+DIIEKDNO_00388	gene
+DIIEKDNO_00389	CDS	fieF	Ferrous-iron efflux pump FieF
+DIIEKDNO_00389	gene	fieF
+DIIEKDNO_00390	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+DIIEKDNO_00390	gene	pgdS
+DIIEKDNO_00391	CDS	3.5.1.111	2-oxoglutaramate amidase
+DIIEKDNO_00391	gene
+DIIEKDNO_00392	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+DIIEKDNO_00392	gene	alaS
+DIIEKDNO_00393	CDS	hypothetical protein
+DIIEKDNO_00393	gene
+DIIEKDNO_00394	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+DIIEKDNO_00394	gene	yrrK
+DIIEKDNO_00395	CDS	hypothetical protein
+DIIEKDNO_00395	gene
+DIIEKDNO_00396	CDS	yhaO	putative metallophosphoesterase YhaO
+DIIEKDNO_00396	gene	yhaO
+DIIEKDNO_00397	CDS	recF_2	DNA replication and repair protein RecF
+DIIEKDNO_00397	gene	recF_2
+DIIEKDNO_00398	CDS	hypothetical protein
+DIIEKDNO_00398	gene
+DIIEKDNO_00399	CDS	rpsB	30S ribosomal protein S2
+DIIEKDNO_00399	gene	rpsB
+DIIEKDNO_00400	CDS	tsf	Elongation factor Ts
+DIIEKDNO_00400	gene	tsf
+DIIEKDNO_00401	CDS	pyrH	2.7.4.22	Uridylate kinase
+DIIEKDNO_00401	gene	pyrH
+DIIEKDNO_00402	CDS	frr	Ribosome-recycling factor
+DIIEKDNO_00402	gene	frr
+DIIEKDNO_00403	CDS	hypothetical protein
+DIIEKDNO_00403	gene
+DIIEKDNO_00404	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+DIIEKDNO_00404	gene	uppS
+DIIEKDNO_00405	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+DIIEKDNO_00405	gene	cdsA
+DIIEKDNO_00406	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+DIIEKDNO_00406	gene	dxr
+DIIEKDNO_00407	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+DIIEKDNO_00407	gene	rasP
+DIIEKDNO_00408	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+DIIEKDNO_00408	gene	ispG
+DIIEKDNO_00409	CDS	proS	6.1.1.15	Proline--tRNA ligase
+DIIEKDNO_00409	gene	proS
+DIIEKDNO_00410	CDS	hypothetical protein
+DIIEKDNO_00410	gene
+DIIEKDNO_00411	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+DIIEKDNO_00411	gene	recD2
+DIIEKDNO_00412	CDS	hypothetical protein
+DIIEKDNO_00412	gene
+DIIEKDNO_00413	CDS	hypothetical protein
+DIIEKDNO_00413	gene
+DIIEKDNO_00414	CDS	ypdF	3.4.11.-	Aminopeptidase YpdF
+DIIEKDNO_00414	gene	ypdF
+DIIEKDNO_00415	CDS	efp	Elongation factor P
+DIIEKDNO_00415	gene	efp
+DIIEKDNO_00416	CDS	Alkaline shock protein 23
+DIIEKDNO_00416	gene
+DIIEKDNO_00417	CDS	hypothetical protein
+DIIEKDNO_00417	gene
+DIIEKDNO_00418	CDS	nusB	N utilization substance protein B 
+DIIEKDNO_00418	gene	nusB
+DIIEKDNO_00419	CDS	tsaD_1	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+DIIEKDNO_00419	gene	tsaD_1
+DIIEKDNO_00420	CDS	xseA	3.1.11.6	Exodeoxyribonuclease 7 large subunit
+DIIEKDNO_00420	gene	xseA
+DIIEKDNO_00421	CDS	xseB	3.1.11.6	Exodeoxyribonuclease 7 small subunit
+DIIEKDNO_00421	gene	xseB
+DIIEKDNO_00422	CDS	2.5.1.10	Farnesyl diphosphate synthase
+DIIEKDNO_00422	gene
+DIIEKDNO_00423	CDS	tlyA	Hemolysin A
+DIIEKDNO_00423	gene	tlyA
+DIIEKDNO_00424	CDS	nadK	2.7.1.23	NAD kinase
+DIIEKDNO_00424	gene	nadK
+DIIEKDNO_00425	CDS	argR	Arginine repressor
+DIIEKDNO_00425	gene	argR
+DIIEKDNO_00426	CDS	recN	DNA repair protein RecN
+DIIEKDNO_00426	gene	recN
+DIIEKDNO_00427	CDS	dapB	1.17.1.8	4-hydroxy-tetrahydrodipicolinate reductase
+DIIEKDNO_00427	gene	dapB
+DIIEKDNO_00428	CDS	asd	1.2.1.11	Aspartate-semialdehyde dehydrogenase
+DIIEKDNO_00428	gene	asd
+DIIEKDNO_00429	CDS	dapA	4.3.3.7	4-hydroxy-tetrahydrodipicolinate synthase
+DIIEKDNO_00429	gene	dapA
+DIIEKDNO_00430	CDS	hypothetical protein
+DIIEKDNO_00430	gene
+DIIEKDNO_00431	CDS	dapF	5.1.1.7	Diaminopimelate epimerase
+DIIEKDNO_00431	gene	dapF
+DIIEKDNO_00432	CDS	hypothetical protein
+DIIEKDNO_00432	gene
+DIIEKDNO_00433	CDS	hypothetical protein
+DIIEKDNO_00433	gene
+DIIEKDNO_00434	CDS	gmk	2.7.4.8	Guanylate kinase
+DIIEKDNO_00434	gene	gmk
+DIIEKDNO_00435	CDS	rpoZ	2.7.7.6	DNA-directed RNA polymerase subunit omega
+DIIEKDNO_00435	gene	rpoZ
+DIIEKDNO_00436	CDS	coaBC	Coenzyme A biosynthesis bifunctional protein CoaBC
+DIIEKDNO_00436	gene	coaBC
+DIIEKDNO_00437	CDS	metK	2.5.1.6	S-adenosylmethionine synthase
+DIIEKDNO_00437	gene	metK
+DIIEKDNO_00438	CDS	priA	3.6.4.-	Primosomal protein N'
+DIIEKDNO_00438	gene	priA
+DIIEKDNO_00439	CDS	def	3.5.1.88	Peptide deformylase
+DIIEKDNO_00439	gene	def
+DIIEKDNO_00440	CDS	fmt	2.1.2.9	Methionyl-tRNA formyltransferase
+DIIEKDNO_00440	gene	fmt
+DIIEKDNO_00441	CDS	rsmB	2.1.1.176	Ribosomal RNA small subunit methyltransferase B
+DIIEKDNO_00441	gene	rsmB
+DIIEKDNO_00442	CDS	rlmN	2.1.1.192	putative dual-specificity RNA methyltransferase RlmN
+DIIEKDNO_00442	gene	rlmN
+DIIEKDNO_00443	CDS	stp	3.1.3.16	Serine/threonine phosphatase stp
+DIIEKDNO_00443	gene	stp
+DIIEKDNO_00444	CDS	prkC	2.7.11.1	Serine/threonine-protein kinase PrkC
+DIIEKDNO_00444	gene	prkC
+DIIEKDNO_00445	CDS	rsgA	3.6.1.-	Small ribosomal subunit biogenesis GTPase RsgA
+DIIEKDNO_00445	gene	rsgA
+DIIEKDNO_00446	CDS	rpe	5.1.3.1	Ribulose-phosphate 3-epimerase
+DIIEKDNO_00446	gene	rpe
+DIIEKDNO_00447	CDS	hslO	33 kDa chaperonin
+DIIEKDNO_00447	gene	hslO
+DIIEKDNO_00448	CDS	2.4.2.44	S-methyl-5'-thioinosine phosphorylase
+DIIEKDNO_00448	gene
+DIIEKDNO_00449	CDS	mtnA	5.3.1.23	Methylthioribose-1-phosphate isomerase
+DIIEKDNO_00449	gene	mtnA
+DIIEKDNO_00450	CDS	ahcY	3.3.1.1	Adenosylhomocysteinase
+DIIEKDNO_00450	gene	ahcY
+DIIEKDNO_00451	CDS	mtaD	3.5.4.28	5-methylthioadenosine/S-adenosylhomocysteine deaminase
+DIIEKDNO_00451	gene	mtaD
+DIIEKDNO_00452	CDS	xerD	Tyrosine recombinase XerD
+DIIEKDNO_00452	gene	xerD
+DIIEKDNO_00453	CDS	yneA_2	Cell division suppressor protein YneA
+DIIEKDNO_00453	gene	yneA_2
+DIIEKDNO_00454	CDS	lexA	3.4.21.88	LexA repressor
+DIIEKDNO_00454	gene	lexA
+DIIEKDNO_00455	CDS	cvfB	Conserved virulence factor B
+DIIEKDNO_00455	gene	cvfB
+DIIEKDNO_00456	CDS	rsfS	Ribosomal silencing factor RsfS
+DIIEKDNO_00456	gene	rsfS
+DIIEKDNO_00457	CDS	yvhJ	Putative transcriptional regulator YvhJ
+DIIEKDNO_00457	gene	yvhJ
+DIIEKDNO_00458	CDS	hypothetical protein
+DIIEKDNO_00458	gene
+DIIEKDNO_00459	CDS	nadD	2.7.7.18	putative nicotinate-nucleotide adenylyltransferase
+DIIEKDNO_00459	gene	nadD
+DIIEKDNO_00460	CDS	proB	2.7.2.11	Glutamate 5-kinase
+DIIEKDNO_00460	gene	proB
+DIIEKDNO_00461	CDS	yhbY	RNA-binding protein YhbY
+DIIEKDNO_00461	gene	yhbY
+DIIEKDNO_00462	CDS	obg	3.6.5.-	GTPase Obg
+DIIEKDNO_00462	gene	obg
+DIIEKDNO_00463	CDS	ctpB	3.4.21.102	Carboxy-terminal processing protease CtpB
+DIIEKDNO_00463	gene	ctpB
+DIIEKDNO_00464	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+DIIEKDNO_00464	gene	pspE
+DIIEKDNO_00465	CDS	hypothetical protein
+DIIEKDNO_00465	gene
+DIIEKDNO_00466	CDS	3.1.3.5	5'-nucleotidase
+DIIEKDNO_00466	gene
+DIIEKDNO_00467	CDS	norM	Multidrug resistance protein NorM
+DIIEKDNO_00467	gene	norM
+DIIEKDNO_00468	CDS	hypothetical protein
+DIIEKDNO_00468	gene
+DIIEKDNO_00469	CDS	gltC_1	HTH-type transcriptional regulator GltC
+DIIEKDNO_00469	gene	gltC_1
+DIIEKDNO_00470	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+DIIEKDNO_00470	gene	speF_1
+DIIEKDNO_00471	CDS	potE_1	Putrescine transporter PotE
+DIIEKDNO_00471	gene	potE_1
+DIIEKDNO_00472	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+DIIEKDNO_00472	gene	speF_2
+DIIEKDNO_00473	CDS	hup	DNA-binding protein HU
+DIIEKDNO_00473	gene	hup
+DIIEKDNO_00474	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+DIIEKDNO_00474	gene	mazG
+DIIEKDNO_00475	CDS	spoVB	Stage V sporulation protein B
+DIIEKDNO_00475	gene	spoVB
+DIIEKDNO_00476	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+DIIEKDNO_00476	gene	mfd
+DIIEKDNO_00477	CDS	sulD	Bifunctional folate synthesis protein
+DIIEKDNO_00477	gene	sulD
+DIIEKDNO_00478	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+DIIEKDNO_00478	gene	folB
+DIIEKDNO_00479	CDS	folP	2.5.1.15	Dihydropteroate synthase
+DIIEKDNO_00479	gene	folP
+DIIEKDNO_00480	CDS	hypothetical protein
+DIIEKDNO_00480	gene
+DIIEKDNO_00481	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+DIIEKDNO_00481	gene	ribH
+DIIEKDNO_00482	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+DIIEKDNO_00482	gene	ribBA
+DIIEKDNO_00483	CDS	ribE	2.5.1.9	Riboflavin synthase
+DIIEKDNO_00483	gene	ribE
+DIIEKDNO_00484	CDS	ribD	Riboflavin biosynthesis protein RibD
+DIIEKDNO_00484	gene	ribD
+DIIEKDNO_00485	CDS	tmk	2.7.4.9	Thymidylate kinase
+DIIEKDNO_00485	gene	tmk
+DIIEKDNO_00486	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+DIIEKDNO_00486	gene	pth
+DIIEKDNO_00487	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+DIIEKDNO_00487	gene	prs
+DIIEKDNO_00488	CDS	glmU	Bifunctional protein GlmU
+DIIEKDNO_00488	gene	glmU
+DIIEKDNO_00489	CDS	yocH_1	Cell wall-binding protein YocH
+DIIEKDNO_00489	gene	yocH_1
+DIIEKDNO_00490	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+DIIEKDNO_00490	gene	trpS
+DIIEKDNO_00491	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+DIIEKDNO_00491	gene	glmS
+DIIEKDNO_00492	CDS	hypothetical protein
+DIIEKDNO_00492	gene
+DIIEKDNO_00493	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+DIIEKDNO_00493	gene	sppA
+DIIEKDNO_00494	tRNA	tRNA-Glu(ctc)
+DIIEKDNO_00494	gene
+DIIEKDNO_00495	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+DIIEKDNO_00495	gene	coaX
+DIIEKDNO_00496	CDS	bioY_1	Biotin transporter BioY
+DIIEKDNO_00496	gene	bioY_1
+DIIEKDNO_00497	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+DIIEKDNO_00497	gene	birA
+DIIEKDNO_00498	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+DIIEKDNO_00498	gene	clpY
+DIIEKDNO_00499	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+DIIEKDNO_00499	gene	hslV
+DIIEKDNO_00500	CDS	cobO_2	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+DIIEKDNO_00500	gene	cobO_2
+DIIEKDNO_00501	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+DIIEKDNO_00501	gene	menI
+DIIEKDNO_00502	CDS	rnc	3.1.26.3	Ribonuclease 3
+DIIEKDNO_00502	gene	rnc
+DIIEKDNO_00503	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+DIIEKDNO_00503	gene	fabF
+DIIEKDNO_00504	CDS	acpP	Acyl carrier protein
+DIIEKDNO_00504	gene	acpP
+DIIEKDNO_00505	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+DIIEKDNO_00505	gene	fabG
+DIIEKDNO_00506	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+DIIEKDNO_00506	gene	fabD
+DIIEKDNO_00507	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+DIIEKDNO_00507	gene	fabH
+DIIEKDNO_00508	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+DIIEKDNO_00508	gene	plsX
+DIIEKDNO_00509	CDS	fapR	Transcription factor FapR
+DIIEKDNO_00509	gene	fapR
+DIIEKDNO_00510	CDS	hypothetical protein
+DIIEKDNO_00510	gene
+DIIEKDNO_00511	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+DIIEKDNO_00511	gene	pyrE_1
+DIIEKDNO_00512	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+DIIEKDNO_00512	gene	pyrF
+DIIEKDNO_00513	CDS	hypothetical protein
+DIIEKDNO_00513	gene
+DIIEKDNO_00514	CDS	hypothetical protein
+DIIEKDNO_00514	gene
+DIIEKDNO_00515	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+DIIEKDNO_00515	gene	pgaB
+DIIEKDNO_00516	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+DIIEKDNO_00516	gene	cwlC
+DIIEKDNO_00517	CDS	hypothetical protein
+DIIEKDNO_00517	gene
+DIIEKDNO_00518	CDS	smpB	SsrA-binding protein
+DIIEKDNO_00518	gene	smpB
+DIIEKDNO_00519	CDS	rnr	3.1.13.1	Ribonuclease R
+DIIEKDNO_00519	gene	rnr
+DIIEKDNO_00520	CDS	secG	putative protein-export membrane protein SecG
+DIIEKDNO_00520	gene	secG
+DIIEKDNO_00521	CDS	hypothetical protein
+DIIEKDNO_00521	gene
+DIIEKDNO_00522	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+DIIEKDNO_00522	gene
+DIIEKDNO_00523	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+DIIEKDNO_00523	gene	mrnC
+DIIEKDNO_00524	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+DIIEKDNO_00524	gene	cysS
+DIIEKDNO_00525	CDS	hypothetical protein
+DIIEKDNO_00525	gene
+DIIEKDNO_00526	CDS	hypothetical protein
+DIIEKDNO_00526	gene
+DIIEKDNO_00527	CDS	sspA	3.4.21.19	Glutamyl endopeptidase
+DIIEKDNO_00527	gene	sspA
+DIIEKDNO_00528	CDS	fepC_1	Ferric enterobactin transport ATP-binding protein FepC
+DIIEKDNO_00528	gene	fepC_1
+DIIEKDNO_00529	CDS	hmuU_1	Hemin transport system permease protein HmuU
+DIIEKDNO_00529	gene	hmuU_1
+DIIEKDNO_00530	CDS	isdE_1	High-affinity heme uptake system protein IsdE
+DIIEKDNO_00530	gene	isdE_1
+DIIEKDNO_00531	CDS	hypothetical protein
+DIIEKDNO_00531	gene
+DIIEKDNO_00532	CDS	hypothetical protein
+DIIEKDNO_00532	gene
+DIIEKDNO_00533	CDS	hypothetical protein
+DIIEKDNO_00533	gene
+DIIEKDNO_00534	CDS	hypothetical protein
+DIIEKDNO_00534	gene
+DIIEKDNO_00535	CDS	hypothetical protein
+DIIEKDNO_00535	gene
+DIIEKDNO_00536	tRNA	tRNA-Cys(gca)
+DIIEKDNO_00536	gene
+DIIEKDNO_00537	CDS	ansB_1	3.5.1.1	L-asparaginase
+DIIEKDNO_00537	gene	ansB_1
+DIIEKDNO_00538	CDS	ansB_2	3.5.1.1	L-asparaginase 2
+DIIEKDNO_00538	gene	ansB_2
+DIIEKDNO_00539	CDS	Leu/Ile/Val-binding protein 
+DIIEKDNO_00539	gene
+DIIEKDNO_00540	CDS	hypothetical protein
+DIIEKDNO_00540	gene
+DIIEKDNO_00541	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+DIIEKDNO_00541	gene	tag
+DIIEKDNO_00542	CDS	hypothetical protein
+DIIEKDNO_00542	gene
+DIIEKDNO_00543	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+DIIEKDNO_00543	gene	mnmA
+DIIEKDNO_00544	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+DIIEKDNO_00544	gene	fabM
+DIIEKDNO_00545	CDS	hypothetical protein
+DIIEKDNO_00545	gene
+DIIEKDNO_00546	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+DIIEKDNO_00546	gene	dcuB
+DIIEKDNO_00547	CDS	pbpF_1	Penicillin-binding protein 1F
+DIIEKDNO_00547	gene	pbpF_1
+DIIEKDNO_00548	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+DIIEKDNO_00548	gene	gyrB
+DIIEKDNO_00549	CDS	rpsJ	30S ribosomal protein S10
+DIIEKDNO_00549	gene	rpsJ
+DIIEKDNO_00550	CDS	rplC	50S ribosomal protein L3
+DIIEKDNO_00550	gene	rplC
+DIIEKDNO_00551	CDS	rplD	50S ribosomal protein L4
+DIIEKDNO_00551	gene	rplD
+DIIEKDNO_00552	CDS	rplW	50S ribosomal protein L23
+DIIEKDNO_00552	gene	rplW
+DIIEKDNO_00553	CDS	rplB	50S ribosomal protein L2
+DIIEKDNO_00553	gene	rplB
+DIIEKDNO_00554	CDS	rpsS	30S ribosomal protein S19
+DIIEKDNO_00554	gene	rpsS
+DIIEKDNO_00555	CDS	rplV	50S ribosomal protein L22
+DIIEKDNO_00555	gene	rplV
+DIIEKDNO_00556	CDS	rpsC	30S ribosomal protein S3
+DIIEKDNO_00556	gene	rpsC
+DIIEKDNO_00557	CDS	rplP	50S ribosomal protein L16
+DIIEKDNO_00557	gene	rplP
+DIIEKDNO_00558	CDS	rpmC	50S ribosomal protein L29
+DIIEKDNO_00558	gene	rpmC
+DIIEKDNO_00559	CDS	rpsQ	30S ribosomal protein S17
+DIIEKDNO_00559	gene	rpsQ
+DIIEKDNO_00560	CDS	rplN	50S ribosomal protein L14
+DIIEKDNO_00560	gene	rplN
+DIIEKDNO_00561	CDS	rplX	50S ribosomal protein L24
+DIIEKDNO_00561	gene	rplX
+DIIEKDNO_00562	CDS	rplE	50S ribosomal protein L5
+DIIEKDNO_00562	gene	rplE
+DIIEKDNO_00563	CDS	rpsN2	Alternate 30S ribosomal protein S14
+DIIEKDNO_00563	gene	rpsN2
+DIIEKDNO_00564	CDS	rpsH	30S ribosomal protein S8
+DIIEKDNO_00564	gene	rpsH
+DIIEKDNO_00565	CDS	rplF	50S ribosomal protein L6
+DIIEKDNO_00565	gene	rplF
+DIIEKDNO_00566	CDS	rplR	50S ribosomal protein L18
+DIIEKDNO_00566	gene	rplR
+DIIEKDNO_00567	CDS	rpsE	30S ribosomal protein S5
+DIIEKDNO_00567	gene	rpsE
+DIIEKDNO_00568	CDS	rpmD	50S ribosomal protein L30
+DIIEKDNO_00568	gene	rpmD
+DIIEKDNO_00569	CDS	rplO	50S ribosomal protein L15
+DIIEKDNO_00569	gene	rplO
+DIIEKDNO_00570	CDS	secY	Protein translocase subunit SecY
+DIIEKDNO_00570	gene	secY
+DIIEKDNO_00571	CDS	adk	2.7.4.3	Adenylate kinase
+DIIEKDNO_00571	gene	adk
+DIIEKDNO_00572	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+DIIEKDNO_00572	gene	map
+DIIEKDNO_00573	CDS	infA	Translation initiation factor IF-1
+DIIEKDNO_00573	gene	infA
+DIIEKDNO_00574	CDS	rpsM	30S ribosomal protein S13
+DIIEKDNO_00574	gene	rpsM
+DIIEKDNO_00575	CDS	rpsK	30S ribosomal protein S11
+DIIEKDNO_00575	gene	rpsK
+DIIEKDNO_00576	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+DIIEKDNO_00576	gene	rpoA
+DIIEKDNO_00577	CDS	rplQ	50S ribosomal protein L17
+DIIEKDNO_00577	gene	rplQ
+DIIEKDNO_00578	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+DIIEKDNO_00578	gene	polC_1
+DIIEKDNO_00579	CDS	ribN	Riboflavin transporter
+DIIEKDNO_00579	gene	ribN
+DIIEKDNO_00580	CDS	hypothetical protein
+DIIEKDNO_00580	gene
+DIIEKDNO_00581	CDS	hypothetical protein
+DIIEKDNO_00581	gene
+DIIEKDNO_00582	tRNA	tRNA-Ser(tga)
+DIIEKDNO_00582	gene
+DIIEKDNO_00583	tRNA	tRNA-Ser(gga)
+DIIEKDNO_00583	gene
+DIIEKDNO_00584	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+DIIEKDNO_00584	gene	yidA_1
+DIIEKDNO_00585	CDS	5.1.3.2	UDP-glucose 4-epimerase
+DIIEKDNO_00585	gene
+DIIEKDNO_00586	CDS	srrA	Transcriptional regulatory protein SrrA
+DIIEKDNO_00586	gene	srrA
+DIIEKDNO_00587	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+DIIEKDNO_00587	gene	exoA
+DIIEKDNO_00588	CDS	hypothetical protein
+DIIEKDNO_00588	gene
+DIIEKDNO_00589	CDS	hypothetical protein
+DIIEKDNO_00589	gene
+DIIEKDNO_00590	CDS	cptA	2.7.-.-	Phosphoethanolamine transferase CptA
+DIIEKDNO_00590	gene	cptA
+DIIEKDNO_00591	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+DIIEKDNO_00591	gene	trmB
+DIIEKDNO_00592	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+DIIEKDNO_00592	gene	ftsW
+DIIEKDNO_00593	CDS	hypothetical protein
+DIIEKDNO_00593	gene
+DIIEKDNO_00594	CDS	hypothetical protein
+DIIEKDNO_00594	gene
+DIIEKDNO_00595	CDS	hypothetical protein
+DIIEKDNO_00595	gene
+DIIEKDNO_00596	CDS	hypothetical protein
+DIIEKDNO_00596	gene
+DIIEKDNO_00597	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+DIIEKDNO_00597	gene	dnaE
+DIIEKDNO_00598	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+DIIEKDNO_00598	gene	carD
+DIIEKDNO_00599	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+DIIEKDNO_00599	gene	carE
+DIIEKDNO_00600	CDS	dat	2.6.1.21	D-alanine aminotransferase
+DIIEKDNO_00600	gene	dat
+DIIEKDNO_00601	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+DIIEKDNO_00601	gene	ruvC
+DIIEKDNO_00602	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+DIIEKDNO_00602	gene	ruvA
+DIIEKDNO_00603	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+DIIEKDNO_00603	gene	ruvB
+DIIEKDNO_00604	CDS	hypothetical protein
+DIIEKDNO_00604	gene
+DIIEKDNO_00605	CDS	lytB	Amidase enhancer
+DIIEKDNO_00605	gene	lytB
+DIIEKDNO_00606	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+DIIEKDNO_00606	gene	queA
+DIIEKDNO_00607	CDS	cbiG	3.7.1.12	Cobalt-precorrin-5A hydrolase
+DIIEKDNO_00607	gene	cbiG
+DIIEKDNO_00608	CDS	cbiF	2.1.1.271	Cobalt-precorrin-4 C(11)-methyltransferase
+DIIEKDNO_00608	gene	cbiF
+DIIEKDNO_00609	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+DIIEKDNO_00609	gene	cbiT
+DIIEKDNO_00610	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+DIIEKDNO_00610	gene	cbiE
+DIIEKDNO_00611	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+DIIEKDNO_00611	gene	cbiD
+DIIEKDNO_00612	CDS	hypothetical protein
+DIIEKDNO_00612	gene
+DIIEKDNO_00613	CDS	fba	4.1.2.13	Fructose-bisphosphate aldolase
+DIIEKDNO_00613	gene	fba
+DIIEKDNO_00614	CDS	rplT	50S ribosomal protein L20
+DIIEKDNO_00614	gene	rplT
+DIIEKDNO_00615	CDS	rpmI	50S ribosomal protein L35
+DIIEKDNO_00615	gene	rpmI
+DIIEKDNO_00616	CDS	infC	Translation initiation factor IF-3
+DIIEKDNO_00616	gene	infC
+DIIEKDNO_00617	CDS	hypothetical protein
+DIIEKDNO_00617	gene
+DIIEKDNO_00618	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+DIIEKDNO_00618	gene	thrZ
+DIIEKDNO_00619	CDS	hypothetical protein
+DIIEKDNO_00619	gene
+DIIEKDNO_00620	CDS	algC	5.4.2.2	Phosphomannomutase/phosphoglucomutase
+DIIEKDNO_00620	gene	algC
+DIIEKDNO_00621	CDS	hypothetical protein
+DIIEKDNO_00621	gene
+DIIEKDNO_00622	CDS	metN	3.6.3.-	Methionine import ATP-binding protein MetN
+DIIEKDNO_00622	gene	metN
+DIIEKDNO_00623	CDS	metI	D-methionine transport system permease protein MetI
+DIIEKDNO_00623	gene	metI
+DIIEKDNO_00624	CDS	rnhA	3.1.26.4	Ribonuclease H
+DIIEKDNO_00624	gene	rnhA
+DIIEKDNO_00625	CDS	hypothetical protein
+DIIEKDNO_00625	gene
+DIIEKDNO_00626	CDS	hldE	Bifunctional protein HldE
+DIIEKDNO_00626	gene	hldE
+DIIEKDNO_00627	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+DIIEKDNO_00627	gene
+DIIEKDNO_00628	CDS	hypothetical protein
+DIIEKDNO_00628	gene
+DIIEKDNO_00629	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+DIIEKDNO_00629	gene	ykoC
+DIIEKDNO_00630	CDS	ykoD	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+DIIEKDNO_00630	gene	ykoD
+DIIEKDNO_00631	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+DIIEKDNO_00631	gene	thiE
+DIIEKDNO_00632	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+DIIEKDNO_00632	gene	thiM
+DIIEKDNO_00633	CDS	trxA_2	Thioredoxin
+DIIEKDNO_00633	gene	trxA_2
+DIIEKDNO_00634	tmRNA	ssrA	transfer-messenger RNA, SsrA
+DIIEKDNO_00634	gene	ssrA
+DIIEKDNO_00635	CDS	3.4.11.-	putative aminopeptidase
+DIIEKDNO_00635	gene
+DIIEKDNO_00636	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+DIIEKDNO_00636	gene	rluD_1
+DIIEKDNO_00637	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+DIIEKDNO_00637	gene	lspA
+DIIEKDNO_00638	CDS	yocH_2	Cell wall-binding protein YocH
+DIIEKDNO_00638	gene	yocH_2
+DIIEKDNO_00639	CDS	ppk	2.7.4.1	Polyphosphate kinase
+DIIEKDNO_00639	gene	ppk
+DIIEKDNO_00640	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+DIIEKDNO_00640	gene	gppA
+DIIEKDNO_00641	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+DIIEKDNO_00641	gene	ppx_2
+DIIEKDNO_00642	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+DIIEKDNO_00642	gene	queF
+DIIEKDNO_00643	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+DIIEKDNO_00643	gene	ecfT_1
+DIIEKDNO_00644	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+DIIEKDNO_00644	gene	ecfA2_1
+DIIEKDNO_00645	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+DIIEKDNO_00645	gene	ecfA1_1
+DIIEKDNO_00646	CDS	mscS	Small-conductance mechanosensitive channel
+DIIEKDNO_00646	gene	mscS
+DIIEKDNO_00647	CDS	folD	Bifunctional protein FolD protein
+DIIEKDNO_00647	gene	folD
+DIIEKDNO_00648	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+DIIEKDNO_00648	gene	fhs
+DIIEKDNO_00649	CDS	spoVD	Stage V sporulation protein D
+DIIEKDNO_00649	gene	spoVD
+DIIEKDNO_00650	CDS	cca	3.1.3.-	Multifunctional CCA protein
+DIIEKDNO_00650	gene	cca
+DIIEKDNO_00651	CDS	hypothetical protein
+DIIEKDNO_00651	gene
+DIIEKDNO_00652	CDS	hypothetical protein
+DIIEKDNO_00652	gene
+DIIEKDNO_00653	CDS	rny	3.1.-.-	Ribonuclease Y
+DIIEKDNO_00653	gene	rny
+DIIEKDNO_00654	CDS	htrA	Putative serine protease HtrA
+DIIEKDNO_00654	gene	htrA
+DIIEKDNO_00655	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+DIIEKDNO_00655	gene	rlmH
+DIIEKDNO_00656	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+DIIEKDNO_00656	gene	guaB_2
+DIIEKDNO_00657	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+DIIEKDNO_00657	gene	murAA
+DIIEKDNO_00658	CDS	mreB_2	Rod shape-determining protein MreB
+DIIEKDNO_00658	gene	mreB_2
+DIIEKDNO_00659	CDS	hypothetical protein
+DIIEKDNO_00659	gene
+DIIEKDNO_00660	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+DIIEKDNO_00660	gene	spoIVB
+DIIEKDNO_00661	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+DIIEKDNO_00661	gene	mlaE
+DIIEKDNO_00662	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+DIIEKDNO_00662	gene	mkl
+DIIEKDNO_00663	CDS	hypothetical protein
+DIIEKDNO_00663	gene
+DIIEKDNO_00664	CDS	tolC	Outer membrane protein TolC
+DIIEKDNO_00664	gene	tolC
+DIIEKDNO_00665	CDS	hypothetical protein
+DIIEKDNO_00665	gene
+DIIEKDNO_00666	CDS	fliA	RNA polymerase sigma factor FliA
+DIIEKDNO_00666	gene	fliA
+DIIEKDNO_00667	CDS	hypothetical protein
+DIIEKDNO_00667	gene
+DIIEKDNO_00668	CDS	hypothetical protein
+DIIEKDNO_00668	gene
+DIIEKDNO_00669	CDS	rbgA	Ribosome biogenesis GTPase A
+DIIEKDNO_00669	gene	rbgA
+DIIEKDNO_00670	CDS	rnhB	3.1.26.4	Ribonuclease HII
+DIIEKDNO_00670	gene	rnhB
+DIIEKDNO_00671	CDS	csoR	Copper-sensing transcriptional repressor CsoR
+DIIEKDNO_00671	gene	csoR
+DIIEKDNO_00672	CDS	cysG	Siroheme synthase
+DIIEKDNO_00672	gene	cysG
+DIIEKDNO_00673	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+DIIEKDNO_00673	gene	hemA
+DIIEKDNO_00674	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+DIIEKDNO_00674	gene	hemC
+DIIEKDNO_00675	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+DIIEKDNO_00675	gene	nasF
+DIIEKDNO_00676	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+DIIEKDNO_00676	gene	hemB
+DIIEKDNO_00677	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+DIIEKDNO_00677	gene	hemL
+DIIEKDNO_00678	CDS	hypothetical protein
+DIIEKDNO_00678	gene
+DIIEKDNO_00679	CDS	hypothetical protein
+DIIEKDNO_00679	gene
+DIIEKDNO_00680	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+DIIEKDNO_00680	gene	purF_1
+DIIEKDNO_00681	CDS	hypothetical protein
+DIIEKDNO_00681	gene
+DIIEKDNO_00682	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+DIIEKDNO_00682	gene	ugtP
+DIIEKDNO_00683	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+DIIEKDNO_00683	gene	gtaB
+DIIEKDNO_00684	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+DIIEKDNO_00684	gene	galE
+DIIEKDNO_00685	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+DIIEKDNO_00685	gene	pgcA
+DIIEKDNO_00686	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+DIIEKDNO_00686	gene	glnQ_2
+DIIEKDNO_00687	CDS	glnP_2	Glutamine transport system permease protein GlnP
+DIIEKDNO_00687	gene	glnP_2
+DIIEKDNO_00688	CDS	fliY	L-cystine-binding protein FliY
+DIIEKDNO_00688	gene	fliY
+DIIEKDNO_00689	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+DIIEKDNO_00689	gene	rsuA
+DIIEKDNO_00690	CDS	regX3	Sensory transduction protein regX3
+DIIEKDNO_00690	gene	regX3
+DIIEKDNO_00691	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+DIIEKDNO_00691	gene	nikE
+DIIEKDNO_00692	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+DIIEKDNO_00692	gene	oppD_1
+DIIEKDNO_00693	CDS	oppC	Oligopeptide transport system permease protein OppC
+DIIEKDNO_00693	gene	oppC
+DIIEKDNO_00694	CDS	dppB	Dipeptide transport system permease protein DppB
+DIIEKDNO_00694	gene	dppB
+DIIEKDNO_00695	CDS	appA	Oligopeptide-binding protein AppA
+DIIEKDNO_00695	gene	appA
+DIIEKDNO_00696	CDS	hypothetical protein
+DIIEKDNO_00696	gene
+DIIEKDNO_00697	CDS	hypothetical protein
+DIIEKDNO_00697	gene
+DIIEKDNO_00698	CDS	hypothetical protein
+DIIEKDNO_00698	gene
+DIIEKDNO_00699	CDS	hypothetical protein
+DIIEKDNO_00699	gene
+DIIEKDNO_00700	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DIIEKDNO_00700	gene	cpdA_1
+DIIEKDNO_00701	CDS	mleN	Malate-2H(+)/Na(+)-lactate antiporter
+DIIEKDNO_00701	gene	mleN
+DIIEKDNO_00702	CDS	hypothetical protein
+DIIEKDNO_00702	gene
+DIIEKDNO_00703	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+DIIEKDNO_00703	gene	fprA1
+DIIEKDNO_00704	CDS	mexA	Multidrug resistance protein MexA
+DIIEKDNO_00704	gene	mexA
+DIIEKDNO_00705	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+DIIEKDNO_00705	gene
+DIIEKDNO_00706	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+DIIEKDNO_00706	gene	ogt
+DIIEKDNO_00707	CDS	smc_3	Chromosome partition protein Smc
+DIIEKDNO_00707	gene	smc_3
+DIIEKDNO_00708	CDS	hypothetical protein
+DIIEKDNO_00708	gene
+DIIEKDNO_00709	CDS	dcd	3.5.4.13	dCTP deaminase
+DIIEKDNO_00709	gene	dcd
+DIIEKDNO_00710	CDS	hypothetical protein
+DIIEKDNO_00710	gene
+DIIEKDNO_00711	CDS	hypothetical protein
+DIIEKDNO_00711	gene
+DIIEKDNO_00712	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+DIIEKDNO_00712	gene	dctM
+DIIEKDNO_00713	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+DIIEKDNO_00713	gene	dagK
+DIIEKDNO_00714	CDS	tig	5.2.1.8	Trigger factor
+DIIEKDNO_00714	gene	tig
+DIIEKDNO_00715	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+DIIEKDNO_00715	gene	clpP
+DIIEKDNO_00716	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+DIIEKDNO_00716	gene	clpX
+DIIEKDNO_00717	CDS	lon1	3.4.21.53	Lon protease 1
+DIIEKDNO_00717	gene	lon1
+DIIEKDNO_00718	CDS	engB	putative GTP-binding protein EngB
+DIIEKDNO_00718	gene	engB
+DIIEKDNO_00719	CDS	hypothetical protein
+DIIEKDNO_00719	gene
+DIIEKDNO_00720	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+DIIEKDNO_00720	gene	mtnW
+DIIEKDNO_00721	CDS	2.4.-.-	putative glycosyltransferase
+DIIEKDNO_00721	gene
+DIIEKDNO_00722	CDS	hypothetical protein
+DIIEKDNO_00722	gene
+DIIEKDNO_00723	CDS	hypothetical protein
+DIIEKDNO_00723	gene
+DIIEKDNO_00724	CDS	hypothetical protein
+DIIEKDNO_00724	gene
+DIIEKDNO_00725	CDS	hypothetical protein
+DIIEKDNO_00725	gene
+DIIEKDNO_00726	CDS	hypothetical protein
+DIIEKDNO_00726	gene
+DIIEKDNO_00727	CDS	hypothetical protein
+DIIEKDNO_00727	gene
+DIIEKDNO_00728	tRNA	tRNA-Gly(tcc)
+DIIEKDNO_00728	gene
+DIIEKDNO_00729	tRNA	tRNA-Pro(cgg)
+DIIEKDNO_00729	gene
+DIIEKDNO_00730	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+DIIEKDNO_00730	gene	sdhA
+DIIEKDNO_00731	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+DIIEKDNO_00731	gene	sdhB
+DIIEKDNO_00732	CDS	hypothetical protein
+DIIEKDNO_00732	gene
+DIIEKDNO_00733	CDS	hypothetical protein
+DIIEKDNO_00733	gene
+DIIEKDNO_00734	CDS	2.7.1.176	Toxin zeta
+DIIEKDNO_00734	gene
+DIIEKDNO_00735	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+DIIEKDNO_00735	gene	queG
+DIIEKDNO_00736	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+DIIEKDNO_00736	gene	polC_2
+DIIEKDNO_00737	CDS	vanW	Vancomycin B-type resistance protein VanW
+DIIEKDNO_00737	gene	vanW
+DIIEKDNO_00738	CDS	hypothetical protein
+DIIEKDNO_00738	gene
+DIIEKDNO_00739	CDS	comEC_1	ComE operon protein 3
+DIIEKDNO_00739	gene	comEC_1
+DIIEKDNO_00740	CDS	comEA	ComE operon protein 1
+DIIEKDNO_00740	gene	comEA
+DIIEKDNO_00741	CDS	hypothetical protein
+DIIEKDNO_00741	gene
+DIIEKDNO_00742	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+DIIEKDNO_00742	gene	coaD
+DIIEKDNO_00743	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+DIIEKDNO_00743	gene	rsmD
+DIIEKDNO_00744	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+DIIEKDNO_00744	gene	gpsA
+DIIEKDNO_00745	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+DIIEKDNO_00745	gene	plsY
+DIIEKDNO_00746	CDS	der	GTPase Der
+DIIEKDNO_00746	gene	der
+DIIEKDNO_00747	CDS	polA	2.7.7.7	DNA polymerase I
+DIIEKDNO_00747	gene	polA
+DIIEKDNO_00748	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+DIIEKDNO_00748	gene	coaE_1
+DIIEKDNO_00749	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+DIIEKDNO_00749	gene	slt
+DIIEKDNO_00750	CDS	hypothetical protein
+DIIEKDNO_00750	gene
+DIIEKDNO_00751	CDS	rimP	Ribosome maturation factor RimP
+DIIEKDNO_00751	gene	rimP
+DIIEKDNO_00752	CDS	nusA	Transcription termination/antitermination protein NusA
+DIIEKDNO_00752	gene	nusA
+DIIEKDNO_00753	CDS	hypothetical protein
+DIIEKDNO_00753	gene
+DIIEKDNO_00754	CDS	rplGA	putative ribosomal protein YlxQ
+DIIEKDNO_00754	gene	rplGA
+DIIEKDNO_00755	CDS	infB	Translation initiation factor IF-2
+DIIEKDNO_00755	gene	infB
+DIIEKDNO_00756	CDS	rbfA	Ribosome-binding factor A
+DIIEKDNO_00756	gene	rbfA
+DIIEKDNO_00757	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+DIIEKDNO_00757	gene	nrnA
+DIIEKDNO_00758	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+DIIEKDNO_00758	gene	truB
+DIIEKDNO_00759	CDS	ribF	Riboflavin biosynthesis protein RibF
+DIIEKDNO_00759	gene	ribF
+DIIEKDNO_00760	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+DIIEKDNO_00760	gene	lysN
+DIIEKDNO_00761	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+DIIEKDNO_00761	gene	ghrB
+DIIEKDNO_00762	CDS	hypothetical protein
+DIIEKDNO_00762	gene
+DIIEKDNO_00763	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+DIIEKDNO_00763	gene	bacC
+DIIEKDNO_00764	CDS	hypothetical protein
+DIIEKDNO_00764	gene
+DIIEKDNO_00765	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+DIIEKDNO_00765	gene	rpfG
+DIIEKDNO_00766	CDS	hypothetical protein
+DIIEKDNO_00766	gene
+DIIEKDNO_00767	CDS	hypothetical protein
+DIIEKDNO_00767	gene
+DIIEKDNO_00768	CDS	rpmH	50S ribosomal protein L34
+DIIEKDNO_00768	gene	rpmH
+DIIEKDNO_00769	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+DIIEKDNO_00769	gene	rnpA
+DIIEKDNO_00770	CDS	yidD	Putative membrane protein insertion efficiency factor
+DIIEKDNO_00770	gene	yidD
+DIIEKDNO_00771	CDS	yidC	Membrane protein insertase YidC
+DIIEKDNO_00771	gene	yidC
+DIIEKDNO_00772	CDS	hypothetical protein
+DIIEKDNO_00772	gene
+DIIEKDNO_00773	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+DIIEKDNO_00773	gene	tagO
+DIIEKDNO_00774	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+DIIEKDNO_00774	gene	mnaA
+DIIEKDNO_00775	CDS	hypothetical protein
+DIIEKDNO_00775	gene
+DIIEKDNO_00776	CDS	hypothetical protein
+DIIEKDNO_00776	gene
+DIIEKDNO_00777	CDS	atpB	ATP synthase subunit a
+DIIEKDNO_00777	gene	atpB
+DIIEKDNO_00778	CDS	atpE	ATP synthase subunit c
+DIIEKDNO_00778	gene	atpE
+DIIEKDNO_00779	CDS	atpF	ATP synthase subunit b
+DIIEKDNO_00779	gene	atpF
+DIIEKDNO_00780	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+DIIEKDNO_00780	gene	atpH
+DIIEKDNO_00781	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+DIIEKDNO_00781	gene	atpA
+DIIEKDNO_00782	CDS	atpG	ATP synthase gamma chain
+DIIEKDNO_00782	gene	atpG
+DIIEKDNO_00783	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+DIIEKDNO_00783	gene	atpD
+DIIEKDNO_00784	CDS	atpC	ATP synthase epsilon chain
+DIIEKDNO_00784	gene	atpC
+DIIEKDNO_00785	CDS	hypothetical protein
+DIIEKDNO_00785	gene
+DIIEKDNO_00786	CDS	hypothetical protein
+DIIEKDNO_00786	gene
+DIIEKDNO_00787	CDS	hypothetical protein
+DIIEKDNO_00787	gene
+DIIEKDNO_00788	CDS	hypothetical protein
+DIIEKDNO_00788	gene
+DIIEKDNO_00789	CDS	yknY_2	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+DIIEKDNO_00789	gene	yknY_2
+DIIEKDNO_00790	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+DIIEKDNO_00790	gene	macB_2
+DIIEKDNO_00791	CDS	macB_3	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+DIIEKDNO_00791	gene	macB_3
+DIIEKDNO_00792	CDS	hypothetical protein
+DIIEKDNO_00792	gene
+DIIEKDNO_00793	CDS	tpd	34 kDa membrane antigen
+DIIEKDNO_00793	gene	tpd
+DIIEKDNO_00794	CDS	efeU	Ferrous iron permease EfeU
+DIIEKDNO_00794	gene	efeU
+DIIEKDNO_00795	CDS	hypothetical protein
+DIIEKDNO_00795	gene
+DIIEKDNO_00796	CDS	exbD_2	Biopolymer transport protein ExbD
+DIIEKDNO_00796	gene	exbD_2
+DIIEKDNO_00797	CDS	exbB_2	Biopolymer transport protein ExbB
+DIIEKDNO_00797	gene	exbB_2
+DIIEKDNO_00798	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+DIIEKDNO_00798	gene	apbE_1
+DIIEKDNO_00799	CDS	hypothetical protein
+DIIEKDNO_00799	gene
+DIIEKDNO_00800	CDS	hypothetical protein
+DIIEKDNO_00800	gene
+DIIEKDNO_00801	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+DIIEKDNO_00801	gene	frdA
+DIIEKDNO_00802	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+DIIEKDNO_00802	gene	frdB
+DIIEKDNO_00803	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+DIIEKDNO_00803	gene	apbE_2
+DIIEKDNO_00804	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+DIIEKDNO_00804	gene	glnM
+DIIEKDNO_00805	CDS	glnP_3	Glutamine transport system permease protein GlnP
+DIIEKDNO_00805	gene	glnP_3
+DIIEKDNO_00806	CDS	glnQ_3	Glutamine transport ATP-binding protein GlnQ
+DIIEKDNO_00806	gene	glnQ_3
+DIIEKDNO_00807	CDS	glnH_2	ABC transporter glutamine-binding protein GlnH
+DIIEKDNO_00807	gene	glnH_2
+DIIEKDNO_00808	CDS	hypothetical protein
+DIIEKDNO_00808	gene
+DIIEKDNO_00809	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+DIIEKDNO_00809	gene	patB
+DIIEKDNO_00810	CDS	hypothetical protein
+DIIEKDNO_00810	gene
+DIIEKDNO_00811	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+DIIEKDNO_00811	gene	ydfG
+DIIEKDNO_00812	tRNA	tRNA-Thr(cgt)
+DIIEKDNO_00812	gene
+DIIEKDNO_00813	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+DIIEKDNO_00813	gene	sodA
+DIIEKDNO_00814	CDS	bioY_2	Biotin transporter BioY
+DIIEKDNO_00814	gene	bioY_2
+DIIEKDNO_00815	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+DIIEKDNO_00815	gene	ispH
+DIIEKDNO_00816	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+DIIEKDNO_00816	gene	plsC
+DIIEKDNO_00817	CDS	cmk_1	2.7.4.25	Cytidylate kinase
+DIIEKDNO_00817	gene	cmk_1
+DIIEKDNO_00818	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+DIIEKDNO_00818	gene	mnmC
+DIIEKDNO_00819	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+DIIEKDNO_00819	gene	rluB
+DIIEKDNO_00820	CDS	scpB	Segregation and condensation protein B
+DIIEKDNO_00820	gene	scpB
+DIIEKDNO_00821	CDS	scpA	Segregation and condensation protein A
+DIIEKDNO_00821	gene	scpA
+DIIEKDNO_00822	CDS	hypothetical protein
+DIIEKDNO_00822	gene
+DIIEKDNO_00823	CDS	hypothetical protein
+DIIEKDNO_00823	gene
+DIIEKDNO_00824	CDS	hypothetical protein
+DIIEKDNO_00824	gene
+DIIEKDNO_00825	CDS	hypothetical protein
+DIIEKDNO_00825	gene
+DIIEKDNO_00826	CDS	hypothetical protein
+DIIEKDNO_00826	gene
+DIIEKDNO_00827	CDS	hypothetical protein
+DIIEKDNO_00827	gene
+DIIEKDNO_00828	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+DIIEKDNO_00828	gene	clcA
+DIIEKDNO_00829	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+DIIEKDNO_00829	gene	fchA
+DIIEKDNO_00830	tRNA	tRNA-His(gtg)
+DIIEKDNO_00830	gene
+DIIEKDNO_00831	tRNA	tRNA-Gln(ttg)
+DIIEKDNO_00831	gene
+DIIEKDNO_00832	CDS	putative transporter
+DIIEKDNO_00832	gene
+DIIEKDNO_00833	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+DIIEKDNO_00833	gene	ppsA
+DIIEKDNO_00834	CDS	ccpN	Transcriptional repressor CcpN
+DIIEKDNO_00834	gene	ccpN
+DIIEKDNO_00835	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+DIIEKDNO_00835	gene	yqfL
+DIIEKDNO_00836	CDS	hypothetical protein
+DIIEKDNO_00836	gene
+DIIEKDNO_00837	CDS	hypothetical protein
+DIIEKDNO_00837	gene
+DIIEKDNO_00838	CDS	hypothetical protein
+DIIEKDNO_00838	gene
+DIIEKDNO_00839	CDS	hypothetical protein
+DIIEKDNO_00839	gene
+DIIEKDNO_00840	CDS	hypothetical protein
+DIIEKDNO_00840	gene
+DIIEKDNO_00841	CDS	hypothetical protein
+DIIEKDNO_00841	gene
+DIIEKDNO_00842	CDS	hypothetical protein
+DIIEKDNO_00842	gene
+DIIEKDNO_00843	CDS	hypothetical protein
+DIIEKDNO_00843	gene
+DIIEKDNO_00844	CDS	hypothetical protein
+DIIEKDNO_00844	gene
+DIIEKDNO_00845	CDS	hypothetical protein
+DIIEKDNO_00845	gene
+DIIEKDNO_00846	CDS	hypothetical protein
+DIIEKDNO_00846	gene
+DIIEKDNO_00847	CDS	hypothetical protein
+DIIEKDNO_00847	gene
+DIIEKDNO_00848	CDS	hypothetical protein
+DIIEKDNO_00848	gene
+DIIEKDNO_00849	CDS	hypothetical protein
+DIIEKDNO_00849	gene
+DIIEKDNO_00850	CDS	pepT	3.4.11.4	Peptidase T
+DIIEKDNO_00850	gene	pepT
+DIIEKDNO_00851	CDS	dinB	2.7.7.7	DNA polymerase IV
+DIIEKDNO_00851	gene	dinB
+DIIEKDNO_00852	CDS	hypothetical protein
+DIIEKDNO_00852	gene
+DIIEKDNO_00853	CDS	sdpR	Transcriptional repressor SdpR
+DIIEKDNO_00853	gene	sdpR
+DIIEKDNO_00854	CDS	hypothetical protein
+DIIEKDNO_00854	gene
+DIIEKDNO_00855	CDS	hypothetical protein
+DIIEKDNO_00855	gene
+DIIEKDNO_00856	CDS	hypothetical protein
+DIIEKDNO_00856	gene
+DIIEKDNO_00857	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+DIIEKDNO_00857	gene	ldhB_1
+DIIEKDNO_00858	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+DIIEKDNO_00858	gene	cfiB
+DIIEKDNO_00859	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+DIIEKDNO_00859	gene	dfx
+DIIEKDNO_00860	CDS	rd	1.-.-.-	Rubredoxin
+DIIEKDNO_00860	gene	rd
+DIIEKDNO_00861	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+DIIEKDNO_00861	gene	rpoB
+DIIEKDNO_00862	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+DIIEKDNO_00862	gene	rpoC
+DIIEKDNO_00863	CDS	hypothetical protein
+DIIEKDNO_00863	gene
+DIIEKDNO_00864	CDS	hypothetical protein
+DIIEKDNO_00864	gene
+DIIEKDNO_00865	CDS	hypothetical protein
+DIIEKDNO_00865	gene
+DIIEKDNO_00866	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+DIIEKDNO_00866	gene	yfkO
+DIIEKDNO_00867	CDS	czcD	Cadmium, cobalt and zinc/H(+)-K(+) antiporter
+DIIEKDNO_00867	gene	czcD
+DIIEKDNO_00868	CDS	hypothetical protein
+DIIEKDNO_00868	gene
+DIIEKDNO_00869	CDS	ywqN	1.-.-.-	Putative NAD(P)H-dependent FMN-containing oxidoreductase YwqN
+DIIEKDNO_00869	gene	ywqN
+DIIEKDNO_00870	CDS	pnbA	3.1.1.-	Para-nitrobenzyl esterase
+DIIEKDNO_00870	gene	pnbA
+DIIEKDNO_00871	CDS	hypothetical protein
+DIIEKDNO_00871	gene
+DIIEKDNO_00872	CDS	cynR_1	HTH-type transcriptional regulator CynR
+DIIEKDNO_00872	gene	cynR_1
+DIIEKDNO_00873	CDS	yvgN_1	1.1.1.-	Glyoxal reductase
+DIIEKDNO_00873	gene	yvgN_1
+DIIEKDNO_00874	CDS	hypothetical protein
+DIIEKDNO_00874	gene
+DIIEKDNO_00875	CDS	Oxalate-binding protein
+DIIEKDNO_00875	gene
+DIIEKDNO_00876	CDS	fbiB	6.3.2.31	Coenzyme F420:L-glutamate ligase
+DIIEKDNO_00876	gene	fbiB
+DIIEKDNO_00877	CDS	2.3.1.-	Acetyltransferase
+DIIEKDNO_00877	gene
+DIIEKDNO_00878	CDS	hypothetical protein
+DIIEKDNO_00878	gene
+DIIEKDNO_00879	CDS	hypothetical protein
+DIIEKDNO_00879	gene
+DIIEKDNO_00880	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+DIIEKDNO_00880	gene	polC_3
+DIIEKDNO_00881	CDS	hypothetical protein
+DIIEKDNO_00881	gene
+DIIEKDNO_00882	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+DIIEKDNO_00882	gene	ybiH
+DIIEKDNO_00883	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+DIIEKDNO_00883	gene	hadI
+DIIEKDNO_00884	CDS	hypothetical protein
+DIIEKDNO_00884	gene
+DIIEKDNO_00885	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+DIIEKDNO_00885	gene	fas6
+DIIEKDNO_00886	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+DIIEKDNO_00886	gene	rplGB
+DIIEKDNO_00887	CDS	rpsL	30S ribosomal protein S12
+DIIEKDNO_00887	gene	rpsL
+DIIEKDNO_00888	CDS	rpsG	30S ribosomal protein S7
+DIIEKDNO_00888	gene	rpsG
+DIIEKDNO_00889	CDS	fusA	Elongation factor G
+DIIEKDNO_00889	gene	fusA
+DIIEKDNO_00890	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+DIIEKDNO_00890	gene	ecfA2_2
+DIIEKDNO_00891	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+DIIEKDNO_00891	gene	ecfT_2
+DIIEKDNO_00892	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+DIIEKDNO_00892	gene	truA_1
+DIIEKDNO_00893	CDS	hypothetical protein
+DIIEKDNO_00893	gene
+DIIEKDNO_00894	CDS	mdtE	Multidrug resistance protein MdtE
+DIIEKDNO_00894	gene	mdtE
+DIIEKDNO_00895	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+DIIEKDNO_00895	gene	cnrA
+DIIEKDNO_00896	CDS	Putative universal stress protein
+DIIEKDNO_00896	gene
+DIIEKDNO_00897	CDS	Putative universal stress protein
+DIIEKDNO_00897	gene
+DIIEKDNO_00898	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+DIIEKDNO_00898	gene	teaD
+DIIEKDNO_00899	CDS	typA	GTP-binding protein TypA/BipA
+DIIEKDNO_00899	gene	typA
+DIIEKDNO_00900	CDS	hypothetical protein
+DIIEKDNO_00900	gene
+DIIEKDNO_00901	CDS	hypothetical protein
+DIIEKDNO_00901	gene
+DIIEKDNO_00902	CDS	hypothetical protein
+DIIEKDNO_00902	gene
+DIIEKDNO_00903	CDS	hypothetical protein
+DIIEKDNO_00903	gene
+DIIEKDNO_00904	CDS	epsJ_1	2.4.-.-	putative glycosyltransferase EpsJ
+DIIEKDNO_00904	gene	epsJ_1
+DIIEKDNO_00905	CDS	hypothetical protein
+DIIEKDNO_00905	gene
+DIIEKDNO_00906	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+DIIEKDNO_00906	gene	eptC_1
+DIIEKDNO_00907	CDS	hypothetical protein
+DIIEKDNO_00907	gene
+DIIEKDNO_00908	CDS	pdaA	3.5.1.-	Peptidoglycan-N-acetylmuramic acid deacetylase PdaA
+DIIEKDNO_00908	gene	pdaA
+DIIEKDNO_00909	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+DIIEKDNO_00909	gene	bshA
+DIIEKDNO_00910	CDS	hypothetical protein
+DIIEKDNO_00910	gene
+DIIEKDNO_00911	CDS	yvgN_2	1.1.1.-	Glyoxal reductase
+DIIEKDNO_00911	gene	yvgN_2
+DIIEKDNO_00912	CDS	mutB	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+DIIEKDNO_00912	gene	mutB
+DIIEKDNO_00913	CDS	argK	3.6.5.-	GTPase ArgK
+DIIEKDNO_00913	gene	argK
+DIIEKDNO_00914	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+DIIEKDNO_00914	gene	msrA
+DIIEKDNO_00915	CDS	hypothetical protein
+DIIEKDNO_00915	gene
+DIIEKDNO_00916	CDS	hypothetical protein
+DIIEKDNO_00916	gene
+DIIEKDNO_00917	CDS	tfdR	HTH-type transcriptional regulator TdfR
+DIIEKDNO_00917	gene	tfdR
+DIIEKDNO_00918	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+DIIEKDNO_00918	gene	eptC_2
+DIIEKDNO_00919	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+DIIEKDNO_00919	gene
+DIIEKDNO_00920	CDS	hypothetical protein
+DIIEKDNO_00920	gene
+DIIEKDNO_00921	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+DIIEKDNO_00921	gene	ecfA1_2
+DIIEKDNO_00922	CDS	hypothetical protein
+DIIEKDNO_00922	gene
+DIIEKDNO_00923	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+DIIEKDNO_00923	gene	nrdZ
+DIIEKDNO_00924	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+DIIEKDNO_00924	gene	ldhB_2
+DIIEKDNO_00925	CDS	hypothetical protein
+DIIEKDNO_00925	gene
+DIIEKDNO_00926	CDS	putative transcriptional regulatory protein/MSMEI_2866
+DIIEKDNO_00926	gene
+DIIEKDNO_00927	CDS	hypothetical protein
+DIIEKDNO_00927	gene
+DIIEKDNO_00928	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+DIIEKDNO_00928	gene	trmD
+DIIEKDNO_00929	CDS	rimM	Ribosome maturation factor RimM
+DIIEKDNO_00929	gene	rimM
+DIIEKDNO_00930	CDS	hypothetical protein
+DIIEKDNO_00930	gene
+DIIEKDNO_00931	CDS	hypothetical protein
+DIIEKDNO_00931	gene
+DIIEKDNO_00932	CDS	rpsP	30S ribosomal protein S16
+DIIEKDNO_00932	gene	rpsP
+DIIEKDNO_00933	CDS	ffh	Signal recognition particle protein
+DIIEKDNO_00933	gene	ffh
+DIIEKDNO_00934	CDS	hypothetical protein
+DIIEKDNO_00934	gene
+DIIEKDNO_00935	CDS	cysW	Sulfate transport system permease protein CysW
+DIIEKDNO_00935	gene	cysW
+DIIEKDNO_00936	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+DIIEKDNO_00936	gene	ugpC
+DIIEKDNO_00937	CDS	futA1_1	Iron uptake protein A1
+DIIEKDNO_00937	gene	futA1_1
+DIIEKDNO_00938	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+DIIEKDNO_00938	gene	gndA
+DIIEKDNO_00939	CDS	hypothetical protein
+DIIEKDNO_00939	gene
+DIIEKDNO_00940	CDS	yjmD	1.-.-.-	putative zinc-type alcohol dehydrogenase-like protein YjmD
+DIIEKDNO_00940	gene	yjmD
+DIIEKDNO_00941	CDS	opuCB	Carnitine transport permease protein OpuCB
+DIIEKDNO_00941	gene	opuCB
+DIIEKDNO_00942	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+DIIEKDNO_00942	gene	opuBA_1
+DIIEKDNO_00943	CDS	hypothetical protein
+DIIEKDNO_00943	gene
+DIIEKDNO_00944	CDS	hypothetical protein
+DIIEKDNO_00944	gene
+DIIEKDNO_00945	CDS	prfC	Peptide chain release factor 3
+DIIEKDNO_00945	gene	prfC
+DIIEKDNO_00946	CDS	hypothetical protein
+DIIEKDNO_00946	gene
+DIIEKDNO_00947	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+DIIEKDNO_00947	gene	apeB
+DIIEKDNO_00948	CDS	S-adenosyl-L-methionine-binding protein
+DIIEKDNO_00948	gene
+DIIEKDNO_00949	CDS	hypothetical protein
+DIIEKDNO_00949	gene
+DIIEKDNO_00950	CDS	hypothetical protein
+DIIEKDNO_00950	gene
+DIIEKDNO_00951	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+DIIEKDNO_00951	gene	lysS
+DIIEKDNO_00952	CDS	greA	Transcription elongation factor GreA
+DIIEKDNO_00952	gene	greA
+DIIEKDNO_00953	CDS	hypothetical protein
+DIIEKDNO_00953	gene
+DIIEKDNO_00954	CDS	potE_2	Putrescine transporter PotE
+DIIEKDNO_00954	gene	potE_2
+DIIEKDNO_00955	CDS	hypothetical protein
+DIIEKDNO_00955	gene
+DIIEKDNO_00956	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+DIIEKDNO_00956	gene	tcdA
+DIIEKDNO_00957	CDS	hypothetical protein
+DIIEKDNO_00957	gene
+DIIEKDNO_00958	CDS	hypothetical protein
+DIIEKDNO_00958	gene
+DIIEKDNO_00959	CDS	hypothetical protein
+DIIEKDNO_00959	gene
+DIIEKDNO_00960	CDS	hypothetical protein
+DIIEKDNO_00960	gene
+DIIEKDNO_00961	CDS	hypothetical protein
+DIIEKDNO_00961	gene
+DIIEKDNO_00962	CDS	hypothetical protein
+DIIEKDNO_00962	gene
+DIIEKDNO_00963	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+DIIEKDNO_00963	gene	rluC
+DIIEKDNO_00964	CDS	hypothetical protein
+DIIEKDNO_00964	gene
+DIIEKDNO_00965	CDS	hypothetical protein
+DIIEKDNO_00965	gene
+DIIEKDNO_00966	CDS	hypothetical protein
+DIIEKDNO_00966	gene
+DIIEKDNO_00967	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+DIIEKDNO_00967	gene	pncA
+DIIEKDNO_00968	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+DIIEKDNO_00968	gene	thiL
+DIIEKDNO_00969	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+DIIEKDNO_00969	gene	gpmA
+DIIEKDNO_00970	CDS	hypothetical protein
+DIIEKDNO_00970	gene
+DIIEKDNO_00971	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+DIIEKDNO_00971	gene	tsaE
+DIIEKDNO_00972	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+DIIEKDNO_00972	gene	tsaB
+DIIEKDNO_00973	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+DIIEKDNO_00973	gene	rimI
+DIIEKDNO_00974	CDS	tsaD_2	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+DIIEKDNO_00974	gene	tsaD_2
+DIIEKDNO_00975	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+DIIEKDNO_00975	gene	pdtaS
+DIIEKDNO_00976	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+DIIEKDNO_00976	gene	pdtaR
+DIIEKDNO_00977	CDS	hypothetical protein
+DIIEKDNO_00977	gene
+DIIEKDNO_00978	CDS	csy3	CRISPR-associated protein Csy3
+DIIEKDNO_00978	gene	csy3
+DIIEKDNO_00979	CDS	cas6f	3.1.-.-	CRISPR-associated endonuclease Cas6/Csy4
+DIIEKDNO_00979	gene	cas6f
+DIIEKDNO_00980	CDS	hypothetical protein
+DIIEKDNO_00980	gene
+DIIEKDNO_00981	CDS	hypothetical protein
+DIIEKDNO_00981	gene
+DIIEKDNO_00982	CDS	comM	Competence protein ComM
+DIIEKDNO_00982	gene	comM
+DIIEKDNO_00983	CDS	dprA	DNA processing protein DprA
+DIIEKDNO_00983	gene	dprA
+DIIEKDNO_00984	CDS	topA	5.99.1.2	DNA topoisomerase 1
+DIIEKDNO_00984	gene	topA
+DIIEKDNO_00985	CDS	hypothetical protein
+DIIEKDNO_00985	gene
+DIIEKDNO_00986	CDS	phoR	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+DIIEKDNO_00986	gene	phoR
+DIIEKDNO_00987	CDS	hypothetical protein
+DIIEKDNO_00987	gene
+DIIEKDNO_00988	CDS	hypothetical protein
+DIIEKDNO_00988	gene
+DIIEKDNO_00989	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+DIIEKDNO_00989	gene	yheS
+DIIEKDNO_00990	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+DIIEKDNO_00990	gene	pilQ
+DIIEKDNO_00991	CDS	hypothetical protein
+DIIEKDNO_00991	gene
+DIIEKDNO_00992	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+DIIEKDNO_00992	gene	pgi
+DIIEKDNO_00993	CDS	fliU	Flagellar biosynthetic protein FliU
+DIIEKDNO_00993	gene	fliU
+DIIEKDNO_00994	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+DIIEKDNO_00994	gene	yfkJ
+DIIEKDNO_00995	CDS	gspE	Putative type II secretion system protein E
+DIIEKDNO_00995	gene	gspE
+DIIEKDNO_00996	CDS	pilT	Twitching mobility protein
+DIIEKDNO_00996	gene	pilT
+DIIEKDNO_00997	CDS	gspF	Putative type II secretion system protein F
+DIIEKDNO_00997	gene	gspF
+DIIEKDNO_00998	CDS	hypothetical protein
+DIIEKDNO_00998	gene
+DIIEKDNO_00999	CDS	pheA	P-protein
+DIIEKDNO_00999	gene	pheA
+DIIEKDNO_01000	CDS	metQ	D-methionine-binding lipoprotein MetQ
+DIIEKDNO_01000	gene	metQ
+DIIEKDNO_01001	tRNA	tRNA-Ala(cgc)
+DIIEKDNO_01001	gene
+DIIEKDNO_01002	CDS	hypothetical protein
+DIIEKDNO_01002	gene
+DIIEKDNO_01003	CDS	hypothetical protein
+DIIEKDNO_01003	gene
+DIIEKDNO_01004	CDS	exbB_3	Biopolymer transport protein ExbB
+DIIEKDNO_01004	gene	exbB_3
+DIIEKDNO_01005	CDS	hypothetical protein
+DIIEKDNO_01005	gene
+DIIEKDNO_01006	CDS	hypothetical protein
+DIIEKDNO_01006	gene
+DIIEKDNO_01007	CDS	btuB_1	Vitamin B12 transporter BtuB
+DIIEKDNO_01007	gene	btuB_1
+DIIEKDNO_01008	CDS	hypothetical protein
+DIIEKDNO_01008	gene
+DIIEKDNO_01009	CDS	hypothetical protein
+DIIEKDNO_01009	gene
+DIIEKDNO_01010	CDS	hypothetical protein
+DIIEKDNO_01010	gene
+DIIEKDNO_01011	CDS	putative transporter
+DIIEKDNO_01011	gene
+DIIEKDNO_01012	CDS	hypothetical protein
+DIIEKDNO_01012	gene
+DIIEKDNO_01013	CDS	hypothetical protein
+DIIEKDNO_01013	gene
+DIIEKDNO_01014	CDS	Virulence protein
+DIIEKDNO_01014	gene
+DIIEKDNO_01015	CDS	hypothetical protein
+DIIEKDNO_01015	gene
+DIIEKDNO_01016	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+DIIEKDNO_01016	gene	dnaC
+DIIEKDNO_01017	CDS	lon2	3.4.21.53	Lon protease 2
+DIIEKDNO_01017	gene	lon2
+DIIEKDNO_01018	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+DIIEKDNO_01018	gene	ulaF
+DIIEKDNO_01019	CDS	hypothetical protein
+DIIEKDNO_01019	gene
+DIIEKDNO_01020	CDS	hypothetical protein
+DIIEKDNO_01020	gene
+DIIEKDNO_01021	CDS	mscL	Large-conductance mechanosensitive channel
+DIIEKDNO_01021	gene	mscL
+DIIEKDNO_01022	tRNA	tRNA-Leu(tag)
+DIIEKDNO_01022	gene
+DIIEKDNO_01023	CDS	hypothetical protein
+DIIEKDNO_01023	gene
+DIIEKDNO_01024	CDS	hypothetical protein
+DIIEKDNO_01024	gene
+DIIEKDNO_01025	CDS	hypothetical protein
+DIIEKDNO_01025	gene
+DIIEKDNO_01026	CDS	slpA	S-layer protein SlpA
+DIIEKDNO_01026	gene	slpA
+DIIEKDNO_01027	CDS	hypothetical protein
+DIIEKDNO_01027	gene
+DIIEKDNO_01028	CDS	hmuU_2	Hemin transport system permease protein HmuU
+DIIEKDNO_01028	gene	hmuU_2
+DIIEKDNO_01029	CDS	fecE	Fe(3+) dicitrate transport ATP-binding protein FecE
+DIIEKDNO_01029	gene	fecE
+DIIEKDNO_01030	CDS	hmuU_3	Hemin transport system permease protein HmuU
+DIIEKDNO_01030	gene	hmuU_3
+DIIEKDNO_01031	CDS	fcuA_1	Ferrichrome receptor FcuA
+DIIEKDNO_01031	gene	fcuA_1
+DIIEKDNO_01032	CDS	fcuA_2	Ferrichrome receptor FcuA
+DIIEKDNO_01032	gene	fcuA_2
+DIIEKDNO_01033	CDS	Leu/Ile/Val-binding protein 
+DIIEKDNO_01033	gene
+DIIEKDNO_01034	CDS	hypothetical protein
+DIIEKDNO_01034	gene
+DIIEKDNO_01035	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+DIIEKDNO_01035	gene	braC
+DIIEKDNO_01036	CDS	hypothetical protein
+DIIEKDNO_01036	gene
+DIIEKDNO_01037	CDS	26 kDa periplasmic immunogenic protein
+DIIEKDNO_01037	gene
+DIIEKDNO_01038	CDS	rpmG2	50S ribosomal protein L33 2
+DIIEKDNO_01038	gene	rpmG2
+DIIEKDNO_01039	CDS	secE	Protein translocase subunit SecE
+DIIEKDNO_01039	gene	secE
+DIIEKDNO_01040	CDS	nusG	Transcription termination/antitermination protein NusG
+DIIEKDNO_01040	gene	nusG
+DIIEKDNO_01041	CDS	rplK	50S ribosomal protein L11
+DIIEKDNO_01041	gene	rplK
+DIIEKDNO_01042	CDS	rplA	50S ribosomal protein L1
+DIIEKDNO_01042	gene	rplA
+DIIEKDNO_01043	CDS	rplJ	50S ribosomal protein L10
+DIIEKDNO_01043	gene	rplJ
+DIIEKDNO_01044	CDS	rplL	50S ribosomal protein L7/L12
+DIIEKDNO_01044	gene	rplL
+DIIEKDNO_01045	CDS	cirA_1	Colicin I receptor
+DIIEKDNO_01045	gene	cirA_1
+DIIEKDNO_01046	CDS	isdE_2	High-affinity heme uptake system protein IsdE
+DIIEKDNO_01046	gene	isdE_2
+DIIEKDNO_01047	CDS	cirA_2	Colicin I receptor
+DIIEKDNO_01047	gene	cirA_2
+DIIEKDNO_01048	CDS	hypothetical protein
+DIIEKDNO_01048	gene
+DIIEKDNO_01049	CDS	hypothetical protein
+DIIEKDNO_01049	gene
+DIIEKDNO_01050	CDS	hypothetical protein
+DIIEKDNO_01050	gene
+DIIEKDNO_01051	tRNA	tRNA-Arg(cct)
+DIIEKDNO_01051	gene
+DIIEKDNO_01052	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+DIIEKDNO_01052	gene	aroB
+DIIEKDNO_01053	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+DIIEKDNO_01053	gene	tyrA
+DIIEKDNO_01054	CDS	hypothetical protein
+DIIEKDNO_01054	gene
+DIIEKDNO_01055	CDS	hypothetical protein
+DIIEKDNO_01055	gene
+DIIEKDNO_01056	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+DIIEKDNO_01056	gene	mnmG
+DIIEKDNO_01057	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+DIIEKDNO_01057	gene	purL
+DIIEKDNO_01058	CDS	hypothetical protein
+DIIEKDNO_01058	gene
+DIIEKDNO_01059	CDS	hypothetical protein
+DIIEKDNO_01059	gene
+DIIEKDNO_01060	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+DIIEKDNO_01060	gene	gluD
+DIIEKDNO_01061	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+DIIEKDNO_01061	gene	ydjZ_2
+DIIEKDNO_01062	CDS	valS	6.1.1.9	Valine--tRNA ligase
+DIIEKDNO_01062	gene	valS
+DIIEKDNO_01063	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+DIIEKDNO_01063	gene	fpgS
+DIIEKDNO_01064	CDS	rbr	Rubrerythrin
+DIIEKDNO_01064	gene	rbr
+DIIEKDNO_01065	CDS	hypothetical protein
+DIIEKDNO_01065	gene
+DIIEKDNO_01066	CDS	hypothetical protein
+DIIEKDNO_01066	gene
+DIIEKDNO_01067	CDS	hypothetical protein
+DIIEKDNO_01067	gene
+DIIEKDNO_01068	CDS	hypothetical protein
+DIIEKDNO_01068	gene
+DIIEKDNO_01069	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+DIIEKDNO_01069	gene	tatD
+DIIEKDNO_01070	CDS	hypothetical protein
+DIIEKDNO_01070	gene
+DIIEKDNO_01071	CDS	3.4.21.-	putative peptidase
+DIIEKDNO_01071	gene
+DIIEKDNO_01072	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+DIIEKDNO_01072	gene	aldA
+DIIEKDNO_01073	CDS	hypothetical protein
+DIIEKDNO_01073	gene
+DIIEKDNO_01074	CDS	tetA	Tetracycline resistance protein, class B
+DIIEKDNO_01074	gene	tetA
+DIIEKDNO_01075	CDS	hypothetical protein
+DIIEKDNO_01075	gene
+DIIEKDNO_01076	CDS	rpsU	30S ribosomal protein S21
+DIIEKDNO_01076	gene	rpsU
+DIIEKDNO_01077	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+DIIEKDNO_01077	gene
+DIIEKDNO_01078	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+DIIEKDNO_01078	gene	mtaB
+DIIEKDNO_01079	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+DIIEKDNO_01079	gene	act
+DIIEKDNO_01080	CDS	dut_2	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+DIIEKDNO_01080	gene	dut_2
+DIIEKDNO_01081	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+DIIEKDNO_01081	gene	pnp
+DIIEKDNO_01082	CDS	rpsO	30S ribosomal protein S15
+DIIEKDNO_01082	gene	rpsO
+DIIEKDNO_01083	CDS	futA1_2	Iron uptake protein A1
+DIIEKDNO_01083	gene	futA1_2
+DIIEKDNO_01084	CDS	pbpF_2	Penicillin-binding protein 1F
+DIIEKDNO_01084	gene	pbpF_2
+DIIEKDNO_01085	CDS	hypothetical protein
+DIIEKDNO_01085	gene
+DIIEKDNO_01086	CDS	csy2	CRISPR-associated protein Csy2
+DIIEKDNO_01086	gene	csy2
+DIIEKDNO_01087	CDS	csy1	CRISPR-associated protein Csy1
+DIIEKDNO_01087	gene	csy1
+DIIEKDNO_01088	CDS	cas3	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+DIIEKDNO_01088	gene	cas3
+DIIEKDNO_01089	CDS	cas1	3.1.-.-	CRISPR-associated endonuclease Cas1
+DIIEKDNO_01089	gene	cas1
+DIIEKDNO_01090	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+DIIEKDNO_01090	gene	abgB
+DIIEKDNO_01091	CDS	hypothetical protein
+DIIEKDNO_01091	gene
+DIIEKDNO_01092	CDS	hypothetical protein
+DIIEKDNO_01092	gene
+DIIEKDNO_01093	CDS	cirA_3	Colicin I receptor
+DIIEKDNO_01093	gene	cirA_3
+DIIEKDNO_01094	CDS	hypothetical protein
+DIIEKDNO_01094	gene
+DIIEKDNO_01095	CDS	hypothetical protein
+DIIEKDNO_01095	gene
+DIIEKDNO_01096	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+DIIEKDNO_01096	gene	addB
+DIIEKDNO_01097	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+DIIEKDNO_01097	gene	addA
+DIIEKDNO_01098	CDS	hypothetical protein
+DIIEKDNO_01098	gene
+DIIEKDNO_01099	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase 1
+DIIEKDNO_01099	gene	pfkA
+DIIEKDNO_01100	CDS	glfT2	2.4.1.288	Galactofuranosyltransferase GlfT2
+DIIEKDNO_01100	gene	glfT2
+DIIEKDNO_01101	CDS	kpsM	Polysialic acid transport protein KpsM
+DIIEKDNO_01101	gene	kpsM
+DIIEKDNO_01102	CDS	tagH	3.6.3.40	Teichoic acids export ATP-binding protein TagH
+DIIEKDNO_01102	gene	tagH
+DIIEKDNO_01103	CDS	epsJ_2	2.4.-.-	putative glycosyltransferase EpsJ
+DIIEKDNO_01103	gene	epsJ_2
+DIIEKDNO_01104	CDS	epsJ_3	2.4.-.-	putative glycosyltransferase EpsJ
+DIIEKDNO_01104	gene	epsJ_3
+DIIEKDNO_01105	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+DIIEKDNO_01105	gene	bioA
+DIIEKDNO_01106	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+DIIEKDNO_01106	gene	madA
+DIIEKDNO_01107	CDS	hypothetical protein
+DIIEKDNO_01107	gene
+DIIEKDNO_01108	CDS	yfmC	Fe(3+)-citrate-binding protein YfmC
+DIIEKDNO_01108	gene	yfmC
+DIIEKDNO_01109	CDS	fepC_2	Ferric enterobactin transport ATP-binding protein FepC
+DIIEKDNO_01109	gene	fepC_2
+DIIEKDNO_01110	CDS	hmuU_4	Hemin transport system permease protein HmuU
+DIIEKDNO_01110	gene	hmuU_4
+DIIEKDNO_01111	CDS	Barstar
+DIIEKDNO_01111	gene
+DIIEKDNO_01112	CDS	hypothetical protein
+DIIEKDNO_01112	gene
+DIIEKDNO_01113	CDS	hypothetical protein
+DIIEKDNO_01113	gene
+DIIEKDNO_01114	CDS	hypothetical protein
+DIIEKDNO_01114	gene
+DIIEKDNO_01115	CDS	hmuV	3.6.3.-	Hemin import ATP-binding protein HmuV
+DIIEKDNO_01115	gene	hmuV
+DIIEKDNO_01116	CDS	patA_2	2.3.1.-	Peptidoglycan O-acetyltransferase
+DIIEKDNO_01116	gene	patA_2
+DIIEKDNO_01117	CDS	hypothetical protein
+DIIEKDNO_01117	gene
+DIIEKDNO_01118	CDS	hypothetical protein
+DIIEKDNO_01118	gene
+DIIEKDNO_01119	CDS	tamA	Translocation and assembly module TamA
+DIIEKDNO_01119	gene	tamA
+DIIEKDNO_01120	CDS	hypothetical protein
+DIIEKDNO_01120	gene
+DIIEKDNO_01121	CDS	hypothetical protein
+DIIEKDNO_01121	gene
+DIIEKDNO_01122	CDS	hypothetical protein
+DIIEKDNO_01122	gene
+DIIEKDNO_01123	CDS	hypothetical protein
+DIIEKDNO_01123	gene
+DIIEKDNO_01124	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+DIIEKDNO_01124	gene	lpxD
+DIIEKDNO_01125	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+DIIEKDNO_01125	gene
+DIIEKDNO_01126	CDS	hypothetical protein
+DIIEKDNO_01126	gene
+DIIEKDNO_01127	CDS	hypothetical protein
+DIIEKDNO_01127	gene
+DIIEKDNO_01128	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+DIIEKDNO_01128	gene	yddA
+DIIEKDNO_01129	CDS	trxA_3	Thioredoxin
+DIIEKDNO_01129	gene	trxA_3
+DIIEKDNO_01130	CDS	hypothetical protein
+DIIEKDNO_01130	gene
+DIIEKDNO_01131	CDS	hypothetical protein
+DIIEKDNO_01131	gene
+DIIEKDNO_01132	CDS	hypothetical protein
+DIIEKDNO_01132	gene
+DIIEKDNO_01133	CDS	hypothetical protein
+DIIEKDNO_01133	gene
+DIIEKDNO_01134	CDS	orr	5.1.1.12	Ornithine racemase
+DIIEKDNO_01134	gene	orr
+DIIEKDNO_01135	CDS	alsT_1	Amino-acid carrier protein AlsT
+DIIEKDNO_01135	gene	alsT_1
+DIIEKDNO_01136	CDS	yigZ	IMPACT family member YigZ
+DIIEKDNO_01136	gene	yigZ
+DIIEKDNO_01137	CDS	esiB	Secretory immunoglobulin A-binding protein EsiB
+DIIEKDNO_01137	gene	esiB
+DIIEKDNO_01138	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+DIIEKDNO_01138	gene	korB
+DIIEKDNO_01139	CDS	hypothetical protein
+DIIEKDNO_01139	gene
+DIIEKDNO_01140	CDS	hypothetical protein
+DIIEKDNO_01140	gene
+DIIEKDNO_01141	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+DIIEKDNO_01141	gene	mutX
+DIIEKDNO_01142	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+DIIEKDNO_01142	gene	mutY
+DIIEKDNO_01143	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DIIEKDNO_01143	gene	cpdA_2
+DIIEKDNO_01144	CDS	hypothetical protein
+DIIEKDNO_01144	gene
+DIIEKDNO_01145	CDS	hypothetical protein
+DIIEKDNO_01145	gene
+DIIEKDNO_01146	CDS	hypothetical protein
+DIIEKDNO_01146	gene
+DIIEKDNO_01147	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+DIIEKDNO_01147	gene	proA
+DIIEKDNO_01148	CDS	hypothetical protein
+DIIEKDNO_01148	gene
+DIIEKDNO_01149	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+DIIEKDNO_01149	gene	rsmG
+DIIEKDNO_01150	CDS	hypothetical protein
+DIIEKDNO_01150	gene
+DIIEKDNO_01151	CDS	hypothetical protein
+DIIEKDNO_01151	gene
+DIIEKDNO_01152	CDS	hypothetical protein
+DIIEKDNO_01152	gene
+DIIEKDNO_01153	CDS	hypothetical protein
+DIIEKDNO_01153	gene
+DIIEKDNO_01154	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+DIIEKDNO_01154	gene	cobN
+DIIEKDNO_01155	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+DIIEKDNO_01155	gene	mftC
+DIIEKDNO_01156	CDS	bchI	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+DIIEKDNO_01156	gene	bchI
+DIIEKDNO_01157	CDS	hypothetical protein
+DIIEKDNO_01157	gene
+DIIEKDNO_01158	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+DIIEKDNO_01158	gene	tcyC
+DIIEKDNO_01159	CDS	hypothetical protein
+DIIEKDNO_01159	gene
+DIIEKDNO_01160	CDS	tcyL	L-cystine transport system permease protein TcyL
+DIIEKDNO_01160	gene	tcyL
+DIIEKDNO_01161	CDS	dnaJ_2	Chaperone protein DnaJ
+DIIEKDNO_01161	gene	dnaJ_2
+DIIEKDNO_01162	CDS	yhaI	Inner membrane protein YhaI
+DIIEKDNO_01162	gene	yhaI
+DIIEKDNO_01163	CDS	sufD	FeS cluster assembly protein SufD
+DIIEKDNO_01163	gene	sufD
+DIIEKDNO_01164	CDS	sufB	FeS cluster assembly protein SufB
+DIIEKDNO_01164	gene	sufB
+DIIEKDNO_01165	CDS	sufC	Vegetative protein 296
+DIIEKDNO_01165	gene	sufC
+DIIEKDNO_01166	CDS	artP	Arginine-binding extracellular protein ArtP
+DIIEKDNO_01166	gene	artP
+DIIEKDNO_01167	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+DIIEKDNO_01167	gene	hypE
+DIIEKDNO_01168	CDS	sglT	Sodium/glucose cotransporter
+DIIEKDNO_01168	gene	sglT
+DIIEKDNO_01169	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+DIIEKDNO_01169	gene	soj
+DIIEKDNO_01170	CDS	parB	putative chromosome-partitioning protein ParB
+DIIEKDNO_01170	gene	parB
+DIIEKDNO_01171	CDS	hypothetical protein
+DIIEKDNO_01171	gene
+DIIEKDNO_01172	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+DIIEKDNO_01172	gene	mepM
+DIIEKDNO_01173	CDS	hypothetical protein
+DIIEKDNO_01173	gene
+DIIEKDNO_01174	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+DIIEKDNO_01174	gene	purM
+DIIEKDNO_01175	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+DIIEKDNO_01175	gene	purF_2
+DIIEKDNO_01176	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+DIIEKDNO_01176	gene	purC
+DIIEKDNO_01177	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+DIIEKDNO_01177	gene	purE_1
+DIIEKDNO_01178	CDS	hypothetical protein
+DIIEKDNO_01178	gene
+DIIEKDNO_01179	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+DIIEKDNO_01179	gene	dus
+DIIEKDNO_01180	CDS	nucS	3.1.-.-	Endonuclease NucS
+DIIEKDNO_01180	gene	nucS
+DIIEKDNO_01181	CDS	hypothetical protein
+DIIEKDNO_01181	gene
+DIIEKDNO_01182	CDS	hypothetical protein
+DIIEKDNO_01182	gene
+DIIEKDNO_01183	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+DIIEKDNO_01183	gene	sufU
+DIIEKDNO_01184	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+DIIEKDNO_01184	gene	sufS
+DIIEKDNO_01185	CDS	hypothetical protein
+DIIEKDNO_01185	gene
+DIIEKDNO_01186	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DIIEKDNO_01186	gene	cpdA_3
+DIIEKDNO_01187	CDS	hypothetical protein
+DIIEKDNO_01187	gene
+DIIEKDNO_01188	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+DIIEKDNO_01188	gene	rluD_2
+DIIEKDNO_01189	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+DIIEKDNO_01189	gene	cobB
+DIIEKDNO_01190	CDS	hypothetical protein
+DIIEKDNO_01190	gene
+DIIEKDNO_01191	CDS	hypothetical protein
+DIIEKDNO_01191	gene
+DIIEKDNO_01192	CDS	yiaV	Inner membrane protein YiaV
+DIIEKDNO_01192	gene	yiaV
+DIIEKDNO_01193	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+DIIEKDNO_01193	gene	ybhF
+DIIEKDNO_01194	CDS	ybhS	Inner membrane transport permease YbhS
+DIIEKDNO_01194	gene	ybhS
+DIIEKDNO_01195	CDS	ybhR	Inner membrane transport permease YbhR
+DIIEKDNO_01195	gene	ybhR
+DIIEKDNO_01196	CDS	yttP	putative HTH-type transcriptional regulator YttP
+DIIEKDNO_01196	gene	yttP
+DIIEKDNO_01197	CDS	hypothetical protein
+DIIEKDNO_01197	gene
+DIIEKDNO_01198	CDS	rnj	3.1.-.-	Ribonuclease J
+DIIEKDNO_01198	gene	rnj
+DIIEKDNO_01199	CDS	hypothetical protein
+DIIEKDNO_01199	gene
+DIIEKDNO_01200	CDS	hypothetical protein
+DIIEKDNO_01200	gene
+DIIEKDNO_01201	CDS	hypothetical protein
+DIIEKDNO_01201	gene
+DIIEKDNO_01202	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+DIIEKDNO_01202	gene	folE
+DIIEKDNO_01203	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+DIIEKDNO_01203	gene	queE
+DIIEKDNO_01204	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+DIIEKDNO_01204	gene	queD
+DIIEKDNO_01205	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+DIIEKDNO_01205	gene	queC
+DIIEKDNO_01206	CDS	hypothetical protein
+DIIEKDNO_01206	gene
+DIIEKDNO_01207	CDS	acrR	HTH-type transcriptional regulator AcrR
+DIIEKDNO_01207	gene	acrR
+DIIEKDNO_01208	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+DIIEKDNO_01208	gene	corC_2
+DIIEKDNO_01209	CDS	hypothetical protein
+DIIEKDNO_01209	gene
+DIIEKDNO_01210	CDS	yfiY_1	putative siderophore-binding lipoprotein YfiY
+DIIEKDNO_01210	gene	yfiY_1
+DIIEKDNO_01211	CDS	hypothetical protein
+DIIEKDNO_01211	gene
+DIIEKDNO_01212	CDS	hypothetical protein
+DIIEKDNO_01212	gene
+DIIEKDNO_01213	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+DIIEKDNO_01213	gene	thiD
+DIIEKDNO_01214	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+DIIEKDNO_01214	gene	yfbR
+DIIEKDNO_01215	CDS	hypothetical protein
+DIIEKDNO_01215	gene
+DIIEKDNO_01216	CDS	mta	HTH-type transcriptional activator mta
+DIIEKDNO_01216	gene	mta
+DIIEKDNO_01217	CDS	hypothetical protein
+DIIEKDNO_01217	gene
+DIIEKDNO_01218	CDS	hypothetical protein
+DIIEKDNO_01218	gene
+DIIEKDNO_01219	CDS	hypothetical protein
+DIIEKDNO_01219	gene
+DIIEKDNO_01220	CDS	gltC_2	HTH-type transcriptional regulator GltC
+DIIEKDNO_01220	gene	gltC_2
+DIIEKDNO_01221	CDS	hypothetical protein
+DIIEKDNO_01221	gene
+DIIEKDNO_01222	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+DIIEKDNO_01222	gene	cdaA
+DIIEKDNO_01223	CDS	cdaR	CdaA regulatory protein CdaR
+DIIEKDNO_01223	gene	cdaR
+DIIEKDNO_01224	CDS	hypothetical protein
+DIIEKDNO_01224	gene
+DIIEKDNO_01225	CDS	18 kDa heat shock protein
+DIIEKDNO_01225	gene
+DIIEKDNO_01226	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+DIIEKDNO_01226	gene	coaE_2
+DIIEKDNO_01227	CDS	bioB	2.8.1.6	Biotin synthase
+DIIEKDNO_01227	gene	bioB
+DIIEKDNO_01228	CDS	hypothetical protein
+DIIEKDNO_01228	gene
+DIIEKDNO_01229	CDS	gcdB	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+DIIEKDNO_01229	gene	gcdB
+DIIEKDNO_01230	CDS	hypothetical protein
+DIIEKDNO_01230	gene
+DIIEKDNO_01231	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+DIIEKDNO_01231	gene	msrAB_1
+DIIEKDNO_01232	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+DIIEKDNO_01232	gene	msrAB_2
+DIIEKDNO_01233	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+DIIEKDNO_01233	gene	dsbD
+DIIEKDNO_01234	CDS	Nucleotide-binding protein
+DIIEKDNO_01234	gene
+DIIEKDNO_01235	CDS	Gluconeogenesis factor
+DIIEKDNO_01235	gene
+DIIEKDNO_01236	CDS	whiA	Putative sporulation transcription regulator WhiA
+DIIEKDNO_01236	gene	whiA
+DIIEKDNO_01237	CDS	hypothetical protein
+DIIEKDNO_01237	gene
+DIIEKDNO_01238	CDS	hypothetical protein
+DIIEKDNO_01238	gene
+DIIEKDNO_01239	tRNA	tRNA-Thr(tgt)
+DIIEKDNO_01239	gene
+DIIEKDNO_01240	tRNA	tRNA-Tyr(gta)
+DIIEKDNO_01240	gene
+DIIEKDNO_01241	tRNA	tRNA-Met(cat)
+DIIEKDNO_01241	gene
+DIIEKDNO_01242	tRNA	tRNA-Thr(ggt)
+DIIEKDNO_01242	gene
+DIIEKDNO_01243	tRNA	tRNA-Met(cat)
+DIIEKDNO_01243	gene
+DIIEKDNO_01244	CDS	hypothetical protein
+DIIEKDNO_01244	gene
+DIIEKDNO_01245	CDS	mntB	Manganese transport system membrane protein MntB
+DIIEKDNO_01245	gene	mntB
+DIIEKDNO_01246	CDS	znuC	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+DIIEKDNO_01246	gene	znuC
+DIIEKDNO_01247	CDS	troA	Periplasmic zinc-binding protein TroA
+DIIEKDNO_01247	gene	troA
+DIIEKDNO_01248	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+DIIEKDNO_01248	gene	lcfB
+DIIEKDNO_01249	CDS	hypothetical protein
+DIIEKDNO_01249	gene
+DIIEKDNO_01250	CDS	hypothetical protein
+DIIEKDNO_01250	gene
+DIIEKDNO_01251	CDS	hypothetical protein
+DIIEKDNO_01251	gene
+DIIEKDNO_01252	CDS	hypothetical protein
+DIIEKDNO_01252	gene
+DIIEKDNO_01253	CDS	hypothetical protein
+DIIEKDNO_01253	gene
+DIIEKDNO_01254	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+DIIEKDNO_01254	gene	bcrC
+DIIEKDNO_01255	CDS	hypothetical protein
+DIIEKDNO_01255	gene
+DIIEKDNO_01256	CDS	hypothetical protein
+DIIEKDNO_01256	gene
+DIIEKDNO_01257	CDS	hypothetical protein
+DIIEKDNO_01257	gene
+DIIEKDNO_01258	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+DIIEKDNO_01258	gene	livF
+DIIEKDNO_01259	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+DIIEKDNO_01259	gene	opuBA_2
+DIIEKDNO_01260	CDS	hypothetical protein
+DIIEKDNO_01260	gene
+DIIEKDNO_01261	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+DIIEKDNO_01261	gene	livH
+DIIEKDNO_01262	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+DIIEKDNO_01262	gene	ileS
+DIIEKDNO_01263	CDS	hypothetical protein
+DIIEKDNO_01263	gene
+DIIEKDNO_01264	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+DIIEKDNO_01264	gene	deoD
+DIIEKDNO_01265	CDS	hypothetical protein
+DIIEKDNO_01265	gene
+DIIEKDNO_01266	CDS	hypothetical protein
+DIIEKDNO_01266	gene
+DIIEKDNO_01267	CDS	hypothetical protein
+DIIEKDNO_01267	gene
+DIIEKDNO_01268	CDS	hypothetical protein
+DIIEKDNO_01268	gene
+DIIEKDNO_01269	CDS	hypothetical protein
+DIIEKDNO_01269	gene
+DIIEKDNO_01270	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+DIIEKDNO_01270	gene	ispE
+DIIEKDNO_01271	CDS	hypothetical protein
+DIIEKDNO_01271	gene
+DIIEKDNO_01272	CDS	hypothetical protein
+DIIEKDNO_01272	gene
+DIIEKDNO_01273	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+DIIEKDNO_01273	gene	mnhA1
+DIIEKDNO_01274	CDS	hycD	Formate hydrogenlyase subunit 4
+DIIEKDNO_01274	gene	hycD
+DIIEKDNO_01275	CDS	hycG	Formate hydrogenlyase subunit 7
+DIIEKDNO_01275	gene	hycG
+DIIEKDNO_01276	CDS	hypothetical protein
+DIIEKDNO_01276	gene
+DIIEKDNO_01277	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+DIIEKDNO_01277	gene	rebM
+DIIEKDNO_01278	CDS	divIVA	Septum site-determining protein DivIVA
+DIIEKDNO_01278	gene	divIVA
+DIIEKDNO_01279	CDS	hypothetical protein
+DIIEKDNO_01279	gene
+DIIEKDNO_01280	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+DIIEKDNO_01280	gene	proC
+DIIEKDNO_01281	CDS	sepF_1	Cell division protein SepF
+DIIEKDNO_01281	gene	sepF_1
+DIIEKDNO_01282	CDS	sepF_2	Cell division protein SepF
+DIIEKDNO_01282	gene	sepF_2
+DIIEKDNO_01283	CDS	hypothetical protein
+DIIEKDNO_01283	gene
+DIIEKDNO_01284	CDS	ziaR	Transcriptional repressor SmtB 
+DIIEKDNO_01284	gene	ziaR
+DIIEKDNO_01285	CDS	hypothetical protein
+DIIEKDNO_01285	gene
+DIIEKDNO_01286	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+DIIEKDNO_01286	gene	cadA
+DIIEKDNO_01287	CDS	hypothetical protein
+DIIEKDNO_01287	gene
+DIIEKDNO_01288	CDS	hypothetical protein
+DIIEKDNO_01288	gene
+DIIEKDNO_01289	CDS	yfiY_2	putative siderophore-binding lipoprotein YfiY
+DIIEKDNO_01289	gene	yfiY_2
+DIIEKDNO_01290	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+DIIEKDNO_01290	gene	nifD_1
+DIIEKDNO_01291	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+DIIEKDNO_01291	gene	nifD_2
+DIIEKDNO_01292	CDS	slmA	Nucleoid occlusion factor SlmA
+DIIEKDNO_01292	gene	slmA
+DIIEKDNO_01293	CDS	ddpA	putative D,D-dipeptide-binding periplasmic protein DdpA
+DIIEKDNO_01293	gene	ddpA
+DIIEKDNO_01294	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+DIIEKDNO_01294	gene	tyrS
+DIIEKDNO_01295	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+DIIEKDNO_01295	gene	gloA
+DIIEKDNO_01296	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+DIIEKDNO_01296	gene	pyrE_2
+DIIEKDNO_01297	CDS	hypothetical protein
+DIIEKDNO_01297	gene
+DIIEKDNO_01298	CDS	hypothetical protein
+DIIEKDNO_01298	gene
+DIIEKDNO_01299	CDS	hypothetical protein
+DIIEKDNO_01299	gene
+DIIEKDNO_01300	CDS	rpsD	30S ribosomal protein S4
+DIIEKDNO_01300	gene	rpsD
+DIIEKDNO_01301	CDS	hypothetical protein
+DIIEKDNO_01301	gene
+DIIEKDNO_01302	CDS	alsT_2	Amino-acid carrier protein AlsT
+DIIEKDNO_01302	gene	alsT_2
+DIIEKDNO_01303	CDS	tyrB	2.6.1.57	Aromatic-amino-acid aminotransferase
+DIIEKDNO_01303	gene	tyrB
+DIIEKDNO_01304	CDS	hypothetical protein
+DIIEKDNO_01304	gene
+DIIEKDNO_01305	CDS	hypothetical protein
+DIIEKDNO_01305	gene
+DIIEKDNO_01306	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+DIIEKDNO_01306	gene
+DIIEKDNO_01307	CDS	rnjA	3.1.-.-	Ribonuclease J1
+DIIEKDNO_01307	gene	rnjA
+DIIEKDNO_01308	CDS	hypothetical protein
+DIIEKDNO_01308	gene
+DIIEKDNO_01309	CDS	hypothetical protein
+DIIEKDNO_01309	gene
+DIIEKDNO_01310	CDS	putative ABC transporter ATP-binding protein
+DIIEKDNO_01310	gene
+DIIEKDNO_01311	CDS	hypothetical protein
+DIIEKDNO_01311	gene
+DIIEKDNO_01312	CDS	trxB	1.8.1.9	Thioredoxin reductase
+DIIEKDNO_01312	gene	trxB
+DIIEKDNO_01313	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+DIIEKDNO_01313	gene	ahpC
+DIIEKDNO_01314	CDS	3.5.1.111	2-oxoglutaramate amidase
+DIIEKDNO_01314	gene
+DIIEKDNO_01315	CDS	cirA_4	Colicin I receptor
+DIIEKDNO_01315	gene	cirA_4
+DIIEKDNO_01316	CDS	hypothetical protein
+DIIEKDNO_01316	gene
+DIIEKDNO_01317	CDS	3.5.1.111	2-oxoglutaramate amidase
+DIIEKDNO_01317	gene
+DIIEKDNO_01318	CDS	hypothetical protein
+DIIEKDNO_01318	gene
+DIIEKDNO_01319	CDS	hypothetical protein
+DIIEKDNO_01319	gene
+DIIEKDNO_01320	CDS	hypothetical protein
+DIIEKDNO_01320	gene
+DIIEKDNO_01321	CDS	arfA_1	Peptidoglycan-binding protein ArfA
+DIIEKDNO_01321	gene	arfA_1
+DIIEKDNO_01322	CDS	inhA	4.2.1.103	Isonitrile hydratase
+DIIEKDNO_01322	gene	inhA
+DIIEKDNO_01323	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+DIIEKDNO_01323	gene	potD
+DIIEKDNO_01324	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+DIIEKDNO_01324	gene	recQ
+DIIEKDNO_01325	CDS	gltP	Proton/glutamate-aspartate symporter
+DIIEKDNO_01325	gene	gltP
+DIIEKDNO_01326	CDS	melR	Melibiose operon regulatory protein
+DIIEKDNO_01326	gene	melR
+DIIEKDNO_01327	CDS	mrgA	Metalloregulation DNA-binding stress protein
+DIIEKDNO_01327	gene	mrgA
+DIIEKDNO_01328	CDS	hypothetical protein
+DIIEKDNO_01328	gene
+DIIEKDNO_01329	CDS	hypothetical protein
+DIIEKDNO_01329	gene
+DIIEKDNO_01330	CDS	hypothetical protein
+DIIEKDNO_01330	gene
+DIIEKDNO_01331	CDS	alsT_3	Amino-acid carrier protein AlsT
+DIIEKDNO_01331	gene	alsT_3
+DIIEKDNO_01332	CDS	acp	Sodium/proton-dependent alanine carrier protein
+DIIEKDNO_01332	gene	acp
+DIIEKDNO_01333	CDS	hypothetical protein
+DIIEKDNO_01333	gene
+DIIEKDNO_01334	CDS	hypothetical protein
+DIIEKDNO_01334	gene
+DIIEKDNO_01335	CDS	hypothetical protein
+DIIEKDNO_01335	gene
+DIIEKDNO_01336	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+DIIEKDNO_01336	gene	nnr
+DIIEKDNO_01337	CDS	comEC_2	ComE operon protein 3
+DIIEKDNO_01337	gene	comEC_2
+DIIEKDNO_01338	CDS	hypothetical protein
+DIIEKDNO_01338	gene
+DIIEKDNO_01339	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+DIIEKDNO_01339	gene	ddh
+DIIEKDNO_01340	tRNA	tRNA-Ser(gct)
+DIIEKDNO_01340	gene
+DIIEKDNO_01341	CDS	artQ	Arginine transport system permease protein ArtQ
+DIIEKDNO_01341	gene	artQ
+DIIEKDNO_01342	CDS	occP	Octopine permease ATP-binding protein P
+DIIEKDNO_01342	gene	occP
+DIIEKDNO_01343	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+DIIEKDNO_01343	gene	loiP
+DIIEKDNO_01344	CDS	hypothetical protein
+DIIEKDNO_01344	gene
+DIIEKDNO_01345	CDS	hypothetical protein
+DIIEKDNO_01345	gene
+DIIEKDNO_01346	CDS	hypothetical protein
+DIIEKDNO_01346	gene
+DIIEKDNO_01347	CDS	hypothetical protein
+DIIEKDNO_01347	gene
+DIIEKDNO_01348	CDS	trkH	Trk system potassium uptake protein TrkH
+DIIEKDNO_01348	gene	trkH
+DIIEKDNO_01349	CDS	trkA	Trk system potassium uptake protein TrkA
+DIIEKDNO_01349	gene	trkA
+DIIEKDNO_01350	CDS	hypothetical protein
+DIIEKDNO_01350	gene
+DIIEKDNO_01351	CDS	mntP	putative manganese efflux pump MntP
+DIIEKDNO_01351	gene	mntP
+DIIEKDNO_01352	CDS	hypothetical protein
+DIIEKDNO_01352	gene
+DIIEKDNO_01353	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+DIIEKDNO_01353	gene
+DIIEKDNO_01354	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+DIIEKDNO_01354	gene	mggB
+DIIEKDNO_01355	CDS	hypothetical protein
+DIIEKDNO_01355	gene
+DIIEKDNO_01356	CDS	hypothetical protein
+DIIEKDNO_01356	gene
+DIIEKDNO_01357	CDS	yfdC	Inner membrane protein YfdC
+DIIEKDNO_01357	gene	yfdC
+DIIEKDNO_01358	CDS	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+DIIEKDNO_01358	gene
+DIIEKDNO_01359	CDS	cynR_2	HTH-type transcriptional regulator CynR
+DIIEKDNO_01359	gene	cynR_2
+DIIEKDNO_01360	CDS	hypothetical protein
+DIIEKDNO_01360	gene
+DIIEKDNO_01361	tRNA	tRNA-Gly(ccc)
+DIIEKDNO_01361	gene
+DIIEKDNO_01362	CDS	hypothetical protein
+DIIEKDNO_01362	gene
+DIIEKDNO_01363	CDS	yjiG	Inner membrane protein YjiG
+DIIEKDNO_01363	gene	yjiG
+DIIEKDNO_01364	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+DIIEKDNO_01364	gene	yxeP
+DIIEKDNO_01365	CDS	tal	2.2.1.2	Transaldolase
+DIIEKDNO_01365	gene	tal
+DIIEKDNO_01366	CDS	gltC_3	HTH-type transcriptional regulator GltC
+DIIEKDNO_01366	gene	gltC_3
+DIIEKDNO_01367	CDS	3.1.27.-	Ribonuclease
+DIIEKDNO_01367	gene
+DIIEKDNO_01368	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+DIIEKDNO_01368	gene	oppF_1
+DIIEKDNO_01369	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+DIIEKDNO_01369	gene	oppD_2
+DIIEKDNO_01370	CDS	nikA	Nickel-binding periplasmic protein
+DIIEKDNO_01370	gene	nikA
+DIIEKDNO_01371	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+DIIEKDNO_01371	gene	hypF
+DIIEKDNO_01372	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+DIIEKDNO_01372	gene	hypC
+DIIEKDNO_01373	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+DIIEKDNO_01373	gene	hypD
+DIIEKDNO_01374	CDS	hypothetical protein
+DIIEKDNO_01374	gene
+DIIEKDNO_01375	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+DIIEKDNO_01375	gene	oppF_2
+DIIEKDNO_01376	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+DIIEKDNO_01376	gene	oppD_3
+DIIEKDNO_01377	CDS	hypothetical protein
+DIIEKDNO_01377	gene
+DIIEKDNO_01378	CDS	hypothetical protein
+DIIEKDNO_01378	gene
+DIIEKDNO_01379	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+DIIEKDNO_01379	gene	mnmE
+DIIEKDNO_01380	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+DIIEKDNO_01380	gene	lpxA
+DIIEKDNO_01381	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+DIIEKDNO_01381	gene	gabR
+DIIEKDNO_01382	CDS	hypothetical protein
+DIIEKDNO_01382	gene
+DIIEKDNO_01383	CDS	ideR	Iron-dependent repressor IdeR
+DIIEKDNO_01383	gene	ideR
+DIIEKDNO_01384	CDS	argG	6.3.4.5	Argininosuccinate synthase
+DIIEKDNO_01384	gene	argG
+DIIEKDNO_01385	CDS	argH	4.3.2.1	Argininosuccinate lyase
+DIIEKDNO_01385	gene	argH
+DIIEKDNO_01386	CDS	hypothetical protein
+DIIEKDNO_01386	gene
+DIIEKDNO_01387	CDS	btuB_2	Vitamin B12 transporter BtuB
+DIIEKDNO_01387	gene	btuB_2
+DIIEKDNO_01388	CDS	cmk_2	2.7.4.25	Cytidylate kinase
+DIIEKDNO_01388	gene	cmk_2
+DIIEKDNO_01389	CDS	lrgA	Antiholin-like protein LrgA
+DIIEKDNO_01389	gene	lrgA
+DIIEKDNO_01390	CDS	bioY_3	Biotin transporter BioY
+DIIEKDNO_01390	gene	bioY_3
+DIIEKDNO_01391	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+DIIEKDNO_01391	gene	bioD1
+DIIEKDNO_01392	CDS	hypothetical protein
+DIIEKDNO_01392	gene
+DIIEKDNO_01393	CDS	bchD	6.6.1.1	Magnesium-chelatase 60 kDa subunit
+DIIEKDNO_01393	gene	bchD
+DIIEKDNO_01394	CDS	cirA_5	Colicin I receptor
+DIIEKDNO_01394	gene	cirA_5
+DIIEKDNO_01395	CDS	hypothetical protein
+DIIEKDNO_01395	gene
+DIIEKDNO_01396	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+DIIEKDNO_01396	gene	nrdG
+DIIEKDNO_01397	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+DIIEKDNO_01397	gene	nrdD
+DIIEKDNO_01398	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+DIIEKDNO_01398	gene	yidA_2
+DIIEKDNO_01399	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+DIIEKDNO_01399	gene	truA_2
+DIIEKDNO_01400	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+DIIEKDNO_01400	gene	purE_2
+DIIEKDNO_01401	CDS	hypothetical protein
+DIIEKDNO_01401	gene
+DIIEKDNO_01402	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+DIIEKDNO_01402	gene	brnQ
+DIIEKDNO_01403	CDS	corA	Cobalt/magnesium transport protein CorA
+DIIEKDNO_01403	gene	corA
+DIIEKDNO_01404	CDS	uvrA	UvrABC system protein A
+DIIEKDNO_01404	gene	uvrA
+DIIEKDNO_01405	CDS	hypothetical protein
+DIIEKDNO_01405	gene
+DIIEKDNO_01406	CDS	hypothetical protein
+DIIEKDNO_01406	gene
+DIIEKDNO_01407	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+DIIEKDNO_01407	gene	glyQ
+DIIEKDNO_01408	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+DIIEKDNO_01408	gene	fic
+DIIEKDNO_01409	CDS	hypothetical protein
+DIIEKDNO_01409	gene
+DIIEKDNO_01410	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+DIIEKDNO_01410	gene	lpxC
+DIIEKDNO_01411	CDS	hypothetical protein
+DIIEKDNO_01411	gene
+DIIEKDNO_01412	CDS	arfA_2	Peptidoglycan-binding protein ArfA
+DIIEKDNO_01412	gene	arfA_2
+DIIEKDNO_01413	CDS	GTP cyclohydrolase 1 type 2 
+DIIEKDNO_01413	gene
+DIIEKDNO_01414	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+DIIEKDNO_01414	gene	gph
+DIIEKDNO_01415	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+DIIEKDNO_01415	gene	gyrA
+DIIEKDNO_01416	CDS	hypothetical protein
+DIIEKDNO_01416	gene
+DIIEKDNO_01417	CDS	hypothetical protein
+DIIEKDNO_01417	gene
+DIIEKDNO_01418	CDS	hypothetical protein
+DIIEKDNO_01418	gene
+DIIEKDNO_01419	CDS	xcpT	Type II secretion system protein G
+DIIEKDNO_01419	gene	xcpT
+DIIEKDNO_01420	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+DIIEKDNO_01420	gene	bcp
+DIIEKDNO_01421	CDS	potA	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+DIIEKDNO_01421	gene	potA
+DIIEKDNO_01422	CDS	hypothetical protein
+DIIEKDNO_01422	gene
+DIIEKDNO_01423	CDS	hypothetical protein
+DIIEKDNO_01423	gene
+DIIEKDNO_01424	CDS	yofA	HTH-type transcriptional regulator YofA
+DIIEKDNO_01424	gene	yofA
+DIIEKDNO_01425	CDS	yhjX	putative MFS-type transporter YhjX
+DIIEKDNO_01425	gene	yhjX
+DIIEKDNO_01426	CDS	hypothetical protein
+DIIEKDNO_01426	gene
+DIIEKDNO_01427	CDS	hypothetical protein
+DIIEKDNO_01427	gene
+DIIEKDNO_01428	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+DIIEKDNO_01428	gene	serA
+DIIEKDNO_01429	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+DIIEKDNO_01429	gene	pspA
+DIIEKDNO_01430	CDS	hypothetical protein
+DIIEKDNO_01430	gene
+DIIEKDNO_01431	CDS	hypothetical protein
+DIIEKDNO_01431	gene
+DIIEKDNO_01432	CDS	hypothetical protein
+DIIEKDNO_01432	gene
+DIIEKDNO_01433	CDS	hypothetical protein
+DIIEKDNO_01433	gene
+DIIEKDNO_01434	CDS	hypothetical protein
+DIIEKDNO_01434	gene
+DIIEKDNO_01435	CDS	hypothetical protein
+DIIEKDNO_01435	gene
+DIIEKDNO_01436	CDS	sdcS	Sodium-dependent dicarboxylate transporter SdcS
+DIIEKDNO_01436	gene	sdcS
+DIIEKDNO_01437	CDS	hypothetical protein
+DIIEKDNO_01437	gene
+DIIEKDNO_01438	CDS	hypothetical protein
+DIIEKDNO_01438	gene
+DIIEKDNO_01439	CDS	5.3.2.-	putative tautomerase
+DIIEKDNO_01439	gene
+DIIEKDNO_01440	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+DIIEKDNO_01440	gene	rclA
+DIIEKDNO_01441	CDS	hypothetical protein
+DIIEKDNO_01441	gene
+DIIEKDNO_01442	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+DIIEKDNO_01442	gene	argS
+DIIEKDNO_01443	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+DIIEKDNO_01443	gene	oppF_3
+DIIEKDNO_01444	CDS	oppD_4	Oligopeptide transport ATP-binding protein OppD
+DIIEKDNO_01444	gene	oppD_4

@@ -1,0 +1,3145 @@
+locus_tag	ftype	gene	EC_number	product
+DFHAFNCP_00001	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+DFHAFNCP_00001	gene	yidA_1
+DFHAFNCP_00002	CDS	5.1.3.2	UDP-glucose 4-epimerase
+DFHAFNCP_00002	gene
+DFHAFNCP_00003	CDS	srrA	Transcriptional regulatory protein SrrA
+DFHAFNCP_00003	gene	srrA
+DFHAFNCP_00004	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+DFHAFNCP_00004	gene	exoA
+DFHAFNCP_00005	CDS	hypothetical protein
+DFHAFNCP_00005	gene
+DFHAFNCP_00006	CDS	hypothetical protein
+DFHAFNCP_00006	gene
+DFHAFNCP_00007	CDS	cptA	2.7.-.-	Phosphoethanolamine transferase CptA
+DFHAFNCP_00007	gene	cptA
+DFHAFNCP_00008	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+DFHAFNCP_00008	gene	trmB
+DFHAFNCP_00009	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+DFHAFNCP_00009	gene	ftsW
+DFHAFNCP_00010	CDS	hypothetical protein
+DFHAFNCP_00010	gene
+DFHAFNCP_00011	CDS	hypothetical protein
+DFHAFNCP_00011	gene
+DFHAFNCP_00012	CDS	hypothetical protein
+DFHAFNCP_00012	gene
+DFHAFNCP_00013	CDS	hypothetical protein
+DFHAFNCP_00013	gene
+DFHAFNCP_00014	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+DFHAFNCP_00014	gene	dnaE
+DFHAFNCP_00015	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+DFHAFNCP_00015	gene	carD
+DFHAFNCP_00016	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+DFHAFNCP_00016	gene	carE
+DFHAFNCP_00017	CDS	dat	2.6.1.21	D-alanine aminotransferase
+DFHAFNCP_00017	gene	dat
+DFHAFNCP_00018	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+DFHAFNCP_00018	gene	ruvC
+DFHAFNCP_00019	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+DFHAFNCP_00019	gene	ruvA
+DFHAFNCP_00020	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+DFHAFNCP_00020	gene	ruvB
+DFHAFNCP_00021	CDS	hypothetical protein
+DFHAFNCP_00021	gene
+DFHAFNCP_00022	CDS	lytB	Amidase enhancer
+DFHAFNCP_00022	gene	lytB
+DFHAFNCP_00023	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+DFHAFNCP_00023	gene	queA
+DFHAFNCP_00024	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+DFHAFNCP_00024	gene	tgt
+DFHAFNCP_00025	CDS	hypothetical protein
+DFHAFNCP_00025	gene
+DFHAFNCP_00026	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+DFHAFNCP_00026	gene	ygfA
+DFHAFNCP_00027	CDS	hypothetical protein
+DFHAFNCP_00027	gene
+DFHAFNCP_00028	CDS	hypothetical protein
+DFHAFNCP_00028	gene
+DFHAFNCP_00029	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+DFHAFNCP_00029	gene	nifH1
+DFHAFNCP_00030	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+DFHAFNCP_00030	gene	nifD_1
+DFHAFNCP_00031	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+DFHAFNCP_00031	gene	nifD_2
+DFHAFNCP_00032	CDS	yfiY	putative siderophore-binding lipoprotein YfiY
+DFHAFNCP_00032	gene	yfiY
+DFHAFNCP_00033	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+DFHAFNCP_00033	gene	cobN
+DFHAFNCP_00034	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+DFHAFNCP_00034	gene	mftC
+DFHAFNCP_00035	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+DFHAFNCP_00035	gene	bchI_1
+DFHAFNCP_00036	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+DFHAFNCP_00036	gene	bchI_2
+DFHAFNCP_00037	CDS	hypothetical protein
+DFHAFNCP_00037	gene
+DFHAFNCP_00038	CDS	ykoD	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+DFHAFNCP_00038	gene	ykoD
+DFHAFNCP_00039	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+DFHAFNCP_00039	gene	ykoC
+DFHAFNCP_00040	CDS	hypothetical protein
+DFHAFNCP_00040	gene
+DFHAFNCP_00041	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+DFHAFNCP_00041	gene
+DFHAFNCP_00042	CDS	hldE	Bifunctional protein HldE
+DFHAFNCP_00042	gene	hldE
+DFHAFNCP_00043	CDS	hypothetical protein
+DFHAFNCP_00043	gene
+DFHAFNCP_00044	CDS	rnhA	3.1.26.4	Ribonuclease H
+DFHAFNCP_00044	gene	rnhA
+DFHAFNCP_00045	CDS	metI	D-methionine transport system permease protein MetI
+DFHAFNCP_00045	gene	metI
+DFHAFNCP_00046	CDS	metN	3.6.3.-	Methionine import ATP-binding protein MetN
+DFHAFNCP_00046	gene	metN
+DFHAFNCP_00047	CDS	hypothetical protein
+DFHAFNCP_00047	gene
+DFHAFNCP_00048	CDS	algC	5.4.2.2	Phosphomannomutase/phosphoglucomutase
+DFHAFNCP_00048	gene	algC
+DFHAFNCP_00049	CDS	hypothetical protein
+DFHAFNCP_00049	gene
+DFHAFNCP_00050	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+DFHAFNCP_00050	gene	thrZ
+DFHAFNCP_00051	CDS	hypothetical protein
+DFHAFNCP_00051	gene
+DFHAFNCP_00052	CDS	infC	Translation initiation factor IF-3
+DFHAFNCP_00052	gene	infC
+DFHAFNCP_00053	CDS	rpmI	50S ribosomal protein L35
+DFHAFNCP_00053	gene	rpmI
+DFHAFNCP_00054	CDS	rplT	50S ribosomal protein L20
+DFHAFNCP_00054	gene	rplT
+DFHAFNCP_00055	CDS	fba	4.1.2.13	Fructose-bisphosphate aldolase
+DFHAFNCP_00055	gene	fba
+DFHAFNCP_00056	CDS	hypothetical protein
+DFHAFNCP_00056	gene
+DFHAFNCP_00057	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+DFHAFNCP_00057	gene	cbiD
+DFHAFNCP_00058	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+DFHAFNCP_00058	gene	cbiE
+DFHAFNCP_00059	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+DFHAFNCP_00059	gene	cbiT
+DFHAFNCP_00060	CDS	cbiF	2.1.1.271	Cobalt-precorrin-4 C(11)-methyltransferase
+DFHAFNCP_00060	gene	cbiF
+DFHAFNCP_00061	CDS	cbiG	3.7.1.12	Cobalt-precorrin-5A hydrolase
+DFHAFNCP_00061	gene	cbiG
+DFHAFNCP_00062	CDS	cbiH	2.1.1.-	putative cobalt-factor III C(17)-methyltransferase
+DFHAFNCP_00062	gene	cbiH
+DFHAFNCP_00063	CDS	cbiJ	1.3.1.106	Cobalt-precorrin-6A reductase
+DFHAFNCP_00063	gene	cbiJ
+DFHAFNCP_00064	CDS	cbiC	5.4.99.60	Cobalt-precorrin-8 methylmutase
+DFHAFNCP_00064	gene	cbiC
+DFHAFNCP_00065	CDS	hmuU_1	Hemin transport system permease protein HmuU
+DFHAFNCP_00065	gene	hmuU_1
+DFHAFNCP_00066	CDS	yusV	putative siderophore transport system ATP-binding protein YusV
+DFHAFNCP_00066	gene	yusV
+DFHAFNCP_00067	CDS	isdE	High-affinity heme uptake system protein IsdE
+DFHAFNCP_00067	gene	isdE
+DFHAFNCP_00068	CDS	cbiK	4.99.1.3	Sirohydrochlorin cobaltochelatase
+DFHAFNCP_00068	gene	cbiK
+DFHAFNCP_00069	CDS	mreB_1	Rod shape-determining protein MreB
+DFHAFNCP_00069	gene	mreB_1
+DFHAFNCP_00070	CDS	mreC	Cell shape-determining protein MreC
+DFHAFNCP_00070	gene	mreC
+DFHAFNCP_00071	CDS	hypothetical protein
+DFHAFNCP_00071	gene
+DFHAFNCP_00072	CDS	mrdA	3.4.16.4	Peptidoglycan D,D-transpeptidase MrdA
+DFHAFNCP_00072	gene	mrdA
+DFHAFNCP_00073	CDS	minD	Septum site-determining protein MinD
+DFHAFNCP_00073	gene	minD
+DFHAFNCP_00074	CDS	mrdB	2.4.1.129	Peptidoglycan glycosyltransferase MrdB
+DFHAFNCP_00074	gene	mrdB
+DFHAFNCP_00075	CDS	hypothetical protein
+DFHAFNCP_00075	gene
+DFHAFNCP_00076	CDS	hypothetical protein
+DFHAFNCP_00076	gene
+DFHAFNCP_00077	CDS	rng	3.1.26.-	Ribonuclease G
+DFHAFNCP_00077	gene	rng
+DFHAFNCP_00078	CDS	trxA_1	Thioredoxin
+DFHAFNCP_00078	gene	trxA_1
+DFHAFNCP_00079	CDS	rpmE2	50S ribosomal protein L31 type B
+DFHAFNCP_00079	gene	rpmE2
+DFHAFNCP_00080	CDS	prfA	Peptide chain release factor 1
+DFHAFNCP_00080	gene	prfA
+DFHAFNCP_00081	CDS	prmC	2.1.1.297	Release factor glutamine methyltransferase
+DFHAFNCP_00081	gene	prmC
+DFHAFNCP_00082	CDS	ywlC	2.7.7.87	Threonylcarbamoyl-AMP synthase
+DFHAFNCP_00082	gene	ywlC
+DFHAFNCP_00083	CDS	ywlF	5.3.1.-	Putative sugar phosphate isomerase YwlF
+DFHAFNCP_00083	gene	ywlF
+DFHAFNCP_00084	CDS	hypothetical protein
+DFHAFNCP_00084	gene
+DFHAFNCP_00085	CDS	glyA	2.1.2.1	Serine hydroxymethyltransferase
+DFHAFNCP_00085	gene	glyA
+DFHAFNCP_00086	CDS	macA	Macrolide export protein MacA
+DFHAFNCP_00086	gene	macA
+DFHAFNCP_00087	CDS	yknY_1	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+DFHAFNCP_00087	gene	yknY_1
+DFHAFNCP_00088	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+DFHAFNCP_00088	gene	macB_1
+DFHAFNCP_00089	CDS	acdA	1.3.99.-	Acyl-CoA dehydrogenase
+DFHAFNCP_00089	gene	acdA
+DFHAFNCP_00090	CDS	pheS	6.1.1.20	Phenylalanine--tRNA ligase alpha subunit
+DFHAFNCP_00090	gene	pheS
+DFHAFNCP_00091	CDS	pheT	6.1.1.20	Phenylalanine--tRNA ligase beta subunit
+DFHAFNCP_00091	gene	pheT
+DFHAFNCP_00092	CDS	speH	4.1.1.50	S-adenosylmethionine decarboxylase proenzyme
+DFHAFNCP_00092	gene	speH
+DFHAFNCP_00093	CDS	rplU	50S ribosomal protein L21
+DFHAFNCP_00093	gene	rplU
+DFHAFNCP_00094	CDS	hypothetical protein
+DFHAFNCP_00094	gene
+DFHAFNCP_00095	CDS	rpmA	50S ribosomal protein L27
+DFHAFNCP_00095	gene	rpmA
+DFHAFNCP_00096	CDS	hypothetical protein
+DFHAFNCP_00096	gene
+DFHAFNCP_00097	tRNA	tRNA-Ser(cga)
+DFHAFNCP_00097	gene
+DFHAFNCP_00098	CDS	tadA	3.5.4.33	tRNA-specific adenosine deaminase
+DFHAFNCP_00098	gene	tadA
+DFHAFNCP_00099	CDS	hypothetical protein
+DFHAFNCP_00099	gene
+DFHAFNCP_00100	CDS	recJ	3.1.-.-	Single-stranded-DNA-specific exonuclease RecJ
+DFHAFNCP_00100	gene	recJ
+DFHAFNCP_00101	CDS	relA	2.7.6.5	GTP pyrophosphokinase
+DFHAFNCP_00101	gene	relA
+DFHAFNCP_00102	CDS	dtd	3.1.1.96	D-aminoacyl-tRNA deacylase
+DFHAFNCP_00102	gene	dtd
+DFHAFNCP_00103	CDS	3.-.-.-	putative metallo-hydrolase
+DFHAFNCP_00103	gene
+DFHAFNCP_00104	CDS	hypothetical protein
+DFHAFNCP_00104	gene
+DFHAFNCP_00105	CDS	fur	Ferric uptake regulation protein
+DFHAFNCP_00105	gene	fur
+DFHAFNCP_00106	CDS	hisS	6.1.1.21	Histidine--tRNA ligase
+DFHAFNCP_00106	gene	hisS
+DFHAFNCP_00107	CDS	aspS	6.1.1.12	Aspartate--tRNA ligase
+DFHAFNCP_00107	gene	aspS
+DFHAFNCP_00108	CDS	putative AAA domain-containing protein
+DFHAFNCP_00108	gene
+DFHAFNCP_00109	CDS	spoIIIE	DNA translocase SpoIIIE
+DFHAFNCP_00109	gene	spoIIIE
+DFHAFNCP_00110	CDS	hypothetical protein
+DFHAFNCP_00110	gene
+DFHAFNCP_00111	CDS	rimO	2.8.4.4	Ribosomal protein S12 methylthiotransferase RimO
+DFHAFNCP_00111	gene	rimO
+DFHAFNCP_00112	CDS	cinA	Putative competence-damage inducible protein
+DFHAFNCP_00112	gene	cinA
+DFHAFNCP_00113	CDS	recA	Protein RecA
+DFHAFNCP_00113	gene	recA
+DFHAFNCP_00114	CDS	recX	Regulatory protein RecX
+DFHAFNCP_00114	gene	recX
+DFHAFNCP_00115	CDS	ctsR	Transcriptional regulator CtsR
+DFHAFNCP_00115	gene	ctsR
+DFHAFNCP_00116	CDS	mcsA	Protein-arginine kinase activator protein
+DFHAFNCP_00116	gene	mcsA
+DFHAFNCP_00117	CDS	clpC	ATP-dependent Clp protease ATP-binding subunit ClpC
+DFHAFNCP_00117	gene	clpC
+DFHAFNCP_00118	CDS	radA	3.6.4.-	DNA repair protein RadA
+DFHAFNCP_00118	gene	radA
+DFHAFNCP_00119	CDS	yacL	3.1.-.-	putative PIN and TRAM-domain containing protein YacL
+DFHAFNCP_00119	gene	yacL
+DFHAFNCP_00120	CDS	ispDF	Bifunctional enzyme IspD/IspF
+DFHAFNCP_00120	gene	ispDF
+DFHAFNCP_00121	CDS	gltX_1	6.1.1.17	Glutamate--tRNA ligase
+DFHAFNCP_00121	gene	gltX_1
+DFHAFNCP_00122	CDS	glnP_1	Glutamine transport system permease protein GlnP
+DFHAFNCP_00122	gene	glnP_1
+DFHAFNCP_00123	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+DFHAFNCP_00123	gene	glnQ_1
+DFHAFNCP_00124	CDS	cspC	Cold shock protein CspC
+DFHAFNCP_00124	gene	cspC
+DFHAFNCP_00125	CDS	yvyD	Ribosome hibernation promotion factor
+DFHAFNCP_00125	gene	yvyD
+DFHAFNCP_00126	CDS	secA	Protein translocase subunit SecA
+DFHAFNCP_00126	gene	secA
+DFHAFNCP_00127	CDS	prfB	Peptide chain release factor 2
+DFHAFNCP_00127	gene	prfB
+DFHAFNCP_00128	CDS	hypothetical protein
+DFHAFNCP_00128	gene
+DFHAFNCP_00129	CDS	hypothetical protein
+DFHAFNCP_00129	gene
+DFHAFNCP_00130	CDS	tktA	2.2.1.1	Transketolase 1
+DFHAFNCP_00130	gene	tktA
+DFHAFNCP_00131	CDS	dxs	2.2.1.7	1-deoxy-D-xylulose-5-phosphate synthase
+DFHAFNCP_00131	gene	dxs
+DFHAFNCP_00132	CDS	ftsE	Cell division ATP-binding protein FtsE
+DFHAFNCP_00132	gene	ftsE
+DFHAFNCP_00133	CDS	ftsX	Cell division protein FtsX
+DFHAFNCP_00133	gene	ftsX
+DFHAFNCP_00134	CDS	envC	Murein hydrolase activator EnvC
+DFHAFNCP_00134	gene	envC
+DFHAFNCP_00135	CDS	ctpB	3.4.21.102	Carboxy-terminal processing protease CtpB
+DFHAFNCP_00135	gene	ctpB
+DFHAFNCP_00136	CDS	obg	3.6.5.-	GTPase Obg
+DFHAFNCP_00136	gene	obg
+DFHAFNCP_00137	CDS	yhbY	RNA-binding protein YhbY
+DFHAFNCP_00137	gene	yhbY
+DFHAFNCP_00138	CDS	proB	2.7.2.11	Glutamate 5-kinase
+DFHAFNCP_00138	gene	proB
+DFHAFNCP_00139	CDS	nadD	2.7.7.18	putative nicotinate-nucleotide adenylyltransferase
+DFHAFNCP_00139	gene	nadD
+DFHAFNCP_00140	CDS	hypothetical protein
+DFHAFNCP_00140	gene
+DFHAFNCP_00141	CDS	yvhJ	Putative transcriptional regulator YvhJ
+DFHAFNCP_00141	gene	yvhJ
+DFHAFNCP_00142	CDS	rsfS	Ribosomal silencing factor RsfS
+DFHAFNCP_00142	gene	rsfS
+DFHAFNCP_00143	CDS	cvfB	Conserved virulence factor B
+DFHAFNCP_00143	gene	cvfB
+DFHAFNCP_00144	CDS	lexA_1	3.4.21.88	LexA repressor
+DFHAFNCP_00144	gene	lexA_1
+DFHAFNCP_00145	CDS	yneA_1	Cell division suppressor protein YneA
+DFHAFNCP_00145	gene	yneA_1
+DFHAFNCP_00146	CDS	xerD_1	Tyrosine recombinase XerD
+DFHAFNCP_00146	gene	xerD_1
+DFHAFNCP_00147	CDS	hypothetical protein
+DFHAFNCP_00147	gene
+DFHAFNCP_00148	CDS	hypothetical protein
+DFHAFNCP_00148	gene
+DFHAFNCP_00149	CDS	hypothetical protein
+DFHAFNCP_00149	gene
+DFHAFNCP_00150	CDS	hypothetical protein
+DFHAFNCP_00150	gene
+DFHAFNCP_00151	CDS	hypothetical protein
+DFHAFNCP_00151	gene
+DFHAFNCP_00152	CDS	hypothetical protein
+DFHAFNCP_00152	gene
+DFHAFNCP_00153	CDS	hypothetical protein
+DFHAFNCP_00153	gene
+DFHAFNCP_00154	CDS	hypothetical protein
+DFHAFNCP_00154	gene
+DFHAFNCP_00155	CDS	hypothetical protein
+DFHAFNCP_00155	gene
+DFHAFNCP_00156	CDS	hypothetical protein
+DFHAFNCP_00156	gene
+DFHAFNCP_00157	CDS	hypothetical protein
+DFHAFNCP_00157	gene
+DFHAFNCP_00158	CDS	hypothetical protein
+DFHAFNCP_00158	gene
+DFHAFNCP_00159	CDS	hypothetical protein
+DFHAFNCP_00159	gene
+DFHAFNCP_00160	CDS	hypothetical protein
+DFHAFNCP_00160	gene
+DFHAFNCP_00161	CDS	hypothetical protein
+DFHAFNCP_00161	gene
+DFHAFNCP_00162	CDS	hypothetical protein
+DFHAFNCP_00162	gene
+DFHAFNCP_00163	CDS	hypothetical protein
+DFHAFNCP_00163	gene
+DFHAFNCP_00164	CDS	hypothetical protein
+DFHAFNCP_00164	gene
+DFHAFNCP_00165	CDS	hypothetical protein
+DFHAFNCP_00165	gene
+DFHAFNCP_00166	CDS	hypothetical protein
+DFHAFNCP_00166	gene
+DFHAFNCP_00167	CDS	hypothetical protein
+DFHAFNCP_00167	gene
+DFHAFNCP_00168	CDS	hypothetical protein
+DFHAFNCP_00168	gene
+DFHAFNCP_00169	CDS	hypothetical protein
+DFHAFNCP_00169	gene
+DFHAFNCP_00170	CDS	hypothetical protein
+DFHAFNCP_00170	gene
+DFHAFNCP_00171	CDS	hypothetical protein
+DFHAFNCP_00171	gene
+DFHAFNCP_00172	CDS	hypothetical protein
+DFHAFNCP_00172	gene
+DFHAFNCP_00173	CDS	hypothetical protein
+DFHAFNCP_00173	gene
+DFHAFNCP_00174	CDS	hypothetical protein
+DFHAFNCP_00174	gene
+DFHAFNCP_00175	CDS	hypothetical protein
+DFHAFNCP_00175	gene
+DFHAFNCP_00176	CDS	hypothetical protein
+DFHAFNCP_00176	gene
+DFHAFNCP_00177	CDS	hypothetical protein
+DFHAFNCP_00177	gene
+DFHAFNCP_00178	CDS	hypothetical protein
+DFHAFNCP_00178	gene
+DFHAFNCP_00179	CDS	hypothetical protein
+DFHAFNCP_00179	gene
+DFHAFNCP_00180	CDS	ssb	Plasmid-derived single-stranded DNA-binding protein
+DFHAFNCP_00180	gene	ssb
+DFHAFNCP_00181	CDS	hypothetical protein
+DFHAFNCP_00181	gene
+DFHAFNCP_00182	CDS	hypothetical protein
+DFHAFNCP_00182	gene
+DFHAFNCP_00183	CDS	hypothetical protein
+DFHAFNCP_00183	gene
+DFHAFNCP_00184	CDS	hypothetical protein
+DFHAFNCP_00184	gene
+DFHAFNCP_00185	CDS	hypothetical protein
+DFHAFNCP_00185	gene
+DFHAFNCP_00186	CDS	hypothetical protein
+DFHAFNCP_00186	gene
+DFHAFNCP_00187	CDS	hypothetical protein
+DFHAFNCP_00187	gene
+DFHAFNCP_00188	CDS	dut_1	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+DFHAFNCP_00188	gene	dut_1
+DFHAFNCP_00189	CDS	hypothetical protein
+DFHAFNCP_00189	gene
+DFHAFNCP_00190	CDS	hypothetical protein
+DFHAFNCP_00190	gene
+DFHAFNCP_00191	CDS	hypothetical protein
+DFHAFNCP_00191	gene
+DFHAFNCP_00192	CDS	yneA_2	Cell division suppressor protein YneA
+DFHAFNCP_00192	gene	yneA_2
+DFHAFNCP_00193	CDS	hypothetical protein
+DFHAFNCP_00193	gene
+DFHAFNCP_00194	CDS	hypothetical protein
+DFHAFNCP_00194	gene
+DFHAFNCP_00195	CDS	hypothetical protein
+DFHAFNCP_00195	gene
+DFHAFNCP_00196	CDS	hypothetical protein
+DFHAFNCP_00196	gene
+DFHAFNCP_00197	CDS	hypothetical protein
+DFHAFNCP_00197	gene
+DFHAFNCP_00198	CDS	hypothetical protein
+DFHAFNCP_00198	gene
+DFHAFNCP_00199	CDS	hypothetical protein
+DFHAFNCP_00199	gene
+DFHAFNCP_00200	CDS	hypothetical protein
+DFHAFNCP_00200	gene
+DFHAFNCP_00201	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+DFHAFNCP_00201	gene	polC_1
+DFHAFNCP_00202	CDS	hypothetical protein
+DFHAFNCP_00202	gene
+DFHAFNCP_00203	CDS	hypothetical protein
+DFHAFNCP_00203	gene
+DFHAFNCP_00204	CDS	xerD_2	Tyrosine recombinase XerD
+DFHAFNCP_00204	gene	xerD_2
+DFHAFNCP_00205	CDS	mtaD	3.5.4.28	5-methylthioadenosine/S-adenosylhomocysteine deaminase
+DFHAFNCP_00205	gene	mtaD
+DFHAFNCP_00206	CDS	ahcY	3.3.1.1	Adenosylhomocysteinase
+DFHAFNCP_00206	gene	ahcY
+DFHAFNCP_00207	CDS	mtnA	5.3.1.23	Methylthioribose-1-phosphate isomerase
+DFHAFNCP_00207	gene	mtnA
+DFHAFNCP_00208	CDS	2.4.2.44	S-methyl-5'-thioinosine phosphorylase
+DFHAFNCP_00208	gene
+DFHAFNCP_00209	CDS	hslO	33 kDa chaperonin
+DFHAFNCP_00209	gene	hslO
+DFHAFNCP_00210	CDS	rpe	5.1.3.1	Ribulose-phosphate 3-epimerase
+DFHAFNCP_00210	gene	rpe
+DFHAFNCP_00211	CDS	rsgA	3.6.1.-	Small ribosomal subunit biogenesis GTPase RsgA
+DFHAFNCP_00211	gene	rsgA
+DFHAFNCP_00212	CDS	prkC	2.7.11.1	Serine/threonine-protein kinase PrkC
+DFHAFNCP_00212	gene	prkC
+DFHAFNCP_00213	CDS	stp	3.1.3.16	Serine/threonine phosphatase stp
+DFHAFNCP_00213	gene	stp
+DFHAFNCP_00214	CDS	rlmN	2.1.1.192	putative dual-specificity RNA methyltransferase RlmN
+DFHAFNCP_00214	gene	rlmN
+DFHAFNCP_00215	CDS	rsmB	2.1.1.176	Ribosomal RNA small subunit methyltransferase B
+DFHAFNCP_00215	gene	rsmB
+DFHAFNCP_00216	CDS	fmt	2.1.2.9	Methionyl-tRNA formyltransferase
+DFHAFNCP_00216	gene	fmt
+DFHAFNCP_00217	CDS	def	3.5.1.88	Peptide deformylase
+DFHAFNCP_00217	gene	def
+DFHAFNCP_00218	CDS	priA	3.6.4.-	Primosomal protein N'
+DFHAFNCP_00218	gene	priA
+DFHAFNCP_00219	CDS	metK	2.5.1.6	S-adenosylmethionine synthase
+DFHAFNCP_00219	gene	metK
+DFHAFNCP_00220	CDS	coaBC	Coenzyme A biosynthesis bifunctional protein CoaBC
+DFHAFNCP_00220	gene	coaBC
+DFHAFNCP_00221	CDS	rpoZ	2.7.7.6	DNA-directed RNA polymerase subunit omega
+DFHAFNCP_00221	gene	rpoZ
+DFHAFNCP_00222	CDS	gmk	2.7.4.8	Guanylate kinase
+DFHAFNCP_00222	gene	gmk
+DFHAFNCP_00223	CDS	hypothetical protein
+DFHAFNCP_00223	gene
+DFHAFNCP_00224	CDS	hypothetical protein
+DFHAFNCP_00224	gene
+DFHAFNCP_00225	CDS	dapF	5.1.1.7	Diaminopimelate epimerase
+DFHAFNCP_00225	gene	dapF
+DFHAFNCP_00226	CDS	hypothetical protein
+DFHAFNCP_00226	gene
+DFHAFNCP_00227	CDS	dapA	4.3.3.7	4-hydroxy-tetrahydrodipicolinate synthase
+DFHAFNCP_00227	gene	dapA
+DFHAFNCP_00228	CDS	asd	1.2.1.11	Aspartate-semialdehyde dehydrogenase
+DFHAFNCP_00228	gene	asd
+DFHAFNCP_00229	CDS	dapB	1.17.1.8	4-hydroxy-tetrahydrodipicolinate reductase
+DFHAFNCP_00229	gene	dapB
+DFHAFNCP_00230	CDS	recN	DNA repair protein RecN
+DFHAFNCP_00230	gene	recN
+DFHAFNCP_00231	CDS	argR	Arginine repressor
+DFHAFNCP_00231	gene	argR
+DFHAFNCP_00232	CDS	nadK	2.7.1.23	NAD kinase
+DFHAFNCP_00232	gene	nadK
+DFHAFNCP_00233	CDS	tlyA	Hemolysin A
+DFHAFNCP_00233	gene	tlyA
+DFHAFNCP_00234	CDS	2.5.1.10	Farnesyl diphosphate synthase
+DFHAFNCP_00234	gene
+DFHAFNCP_00235	CDS	xseB	3.1.11.6	Exodeoxyribonuclease 7 small subunit
+DFHAFNCP_00235	gene	xseB
+DFHAFNCP_00236	CDS	xseA	3.1.11.6	Exodeoxyribonuclease 7 large subunit
+DFHAFNCP_00236	gene	xseA
+DFHAFNCP_00237	CDS	tsaD_1	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+DFHAFNCP_00237	gene	tsaD_1
+DFHAFNCP_00238	CDS	nusB	N utilization substance protein B 
+DFHAFNCP_00238	gene	nusB
+DFHAFNCP_00239	CDS	hypothetical protein
+DFHAFNCP_00239	gene
+DFHAFNCP_00240	CDS	Alkaline shock protein 23
+DFHAFNCP_00240	gene
+DFHAFNCP_00241	CDS	efp	Elongation factor P
+DFHAFNCP_00241	gene	efp
+DFHAFNCP_00242	CDS	ypdF	3.4.11.-	Aminopeptidase YpdF
+DFHAFNCP_00242	gene	ypdF
+DFHAFNCP_00243	CDS	pspA_1	3.1.3.3	Phosphoserine phosphatase 1
+DFHAFNCP_00243	gene	pspA_1
+DFHAFNCP_00244	CDS	cobD_1	4.1.1.81	Threonine-phosphate decarboxylase
+DFHAFNCP_00244	gene	cobD_1
+DFHAFNCP_00245	CDS	pduX	2.7.1.177	L-threonine kinase
+DFHAFNCP_00245	gene	pduX
+DFHAFNCP_00246	CDS	cobS	2.7.8.26	Adenosylcobinamide-GDP ribazoletransferase
+DFHAFNCP_00246	gene	cobS
+DFHAFNCP_00247	CDS	cobD_2	Cobalamin biosynthesis protein CobD
+DFHAFNCP_00247	gene	cobD_2
+DFHAFNCP_00248	CDS	cobQ	Cobyric acid synthase
+DFHAFNCP_00248	gene	cobQ
+DFHAFNCP_00249	CDS	cobU	2.7.1.156	Bifunctional adenosylcobalamin biosynthesis protein CobU
+DFHAFNCP_00249	gene	cobU
+DFHAFNCP_00250	CDS	hypothetical protein
+DFHAFNCP_00250	gene
+DFHAFNCP_00251	CDS	hypothetical protein
+DFHAFNCP_00251	gene
+DFHAFNCP_00252	CDS	DegV domain-containing protein
+DFHAFNCP_00252	gene
+DFHAFNCP_00253	CDS	hypothetical protein
+DFHAFNCP_00253	gene
+DFHAFNCP_00254	CDS	mutS2	3.1.-.-	Endonuclease MutS2
+DFHAFNCP_00254	gene	mutS2
+DFHAFNCP_00255	CDS	yvqK	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+DFHAFNCP_00255	gene	yvqK
+DFHAFNCP_00256	CDS	ndkA	2.7.4.6	Nucleoside diphosphate kinase
+DFHAFNCP_00256	gene	ndkA
+DFHAFNCP_00257	CDS	htpX_1	3.4.24.-	Protease HtpX 
+DFHAFNCP_00257	gene	htpX_1
+DFHAFNCP_00258	tRNA	tRNA-Pro(ggg)
+DFHAFNCP_00258	gene
+DFHAFNCP_00259	CDS	thrB	2.7.1.39	Homoserine kinase
+DFHAFNCP_00259	gene	thrB
+DFHAFNCP_00260	CDS	hom	1.1.1.3	Homoserine dehydrogenase
+DFHAFNCP_00260	gene	hom
+DFHAFNCP_00261	CDS	hypothetical protein
+DFHAFNCP_00261	gene
+DFHAFNCP_00262	CDS	3.5.1.-	Carbohydrate deacetylase
+DFHAFNCP_00262	gene
+DFHAFNCP_00263	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+DFHAFNCP_00263	gene
+DFHAFNCP_00264	CDS	rfaC	2.-.-.-	Lipopolysaccharide heptosyltransferase 1
+DFHAFNCP_00264	gene	rfaC
+DFHAFNCP_00265	CDS	gmhB	3.1.3.82	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+DFHAFNCP_00265	gene	gmhB
+DFHAFNCP_00266	CDS	gmhA	5.3.1.28	Phosphoheptose isomerase
+DFHAFNCP_00266	gene	gmhA
+DFHAFNCP_00267	CDS	nrdR	Transcriptional repressor NrdR
+DFHAFNCP_00267	gene	nrdR
+DFHAFNCP_00268	CDS	ftsZ	Cell division protein FtsZ
+DFHAFNCP_00268	gene	ftsZ
+DFHAFNCP_00269	CDS	divIB	Cell division protein DivIB
+DFHAFNCP_00269	gene	divIB
+DFHAFNCP_00270	CDS	ddlB	6.3.2.4	D-alanine--D-alanine ligase B
+DFHAFNCP_00270	gene	ddlB
+DFHAFNCP_00271	CDS	murC	6.3.2.8	UDP-N-acetylmuramate--L-alanine ligase
+DFHAFNCP_00271	gene	murC
+DFHAFNCP_00272	CDS	murG	2.4.1.227	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+DFHAFNCP_00272	gene	murG
+DFHAFNCP_00273	CDS	murD	6.3.2.9	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+DFHAFNCP_00273	gene	murD
+DFHAFNCP_00274	CDS	mraY	2.7.8.13	Phospho-N-acetylmuramoyl-pentapeptide-transferase
+DFHAFNCP_00274	gene	mraY
+DFHAFNCP_00275	CDS	murF	6.3.2.10	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+DFHAFNCP_00275	gene	murF
+DFHAFNCP_00276	CDS	murE	6.3.2.13	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase
+DFHAFNCP_00276	gene	murE
+DFHAFNCP_00277	CDS	ftsL_1	Cell division protein FtsL
+DFHAFNCP_00277	gene	ftsL_1
+DFHAFNCP_00278	CDS	rsmH	2.1.1.199	Ribosomal RNA small subunit methyltransferase H
+DFHAFNCP_00278	gene	rsmH
+DFHAFNCP_00279	CDS	mraZ	Transcriptional regulator MraZ
+DFHAFNCP_00279	gene	mraZ
+DFHAFNCP_00280	CDS	gltX_2	6.1.1.17	Glutamate--tRNA ligase
+DFHAFNCP_00280	gene	gltX_2
+DFHAFNCP_00281	CDS	hypothetical protein
+DFHAFNCP_00281	gene
+DFHAFNCP_00282	CDS	lysC	2.7.2.4	Aspartokinase
+DFHAFNCP_00282	gene	lysC
+DFHAFNCP_00283	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+DFHAFNCP_00283	gene	cobO
+DFHAFNCP_00284	CDS	cbiA	6.3.5.11	Cobyrinate a,c-diamide synthase
+DFHAFNCP_00284	gene	cbiA
+DFHAFNCP_00285	CDS	cbiL	2.1.1.151	Cobalt-precorrin-2 C(20)-methyltransferase
+DFHAFNCP_00285	gene	cbiL
+DFHAFNCP_00286	CDS	hypothetical protein
+DFHAFNCP_00286	gene
+DFHAFNCP_00287	CDS	exbD	Biopolymer transport protein ExbD
+DFHAFNCP_00287	gene	exbD
+DFHAFNCP_00288	CDS	exbB_1	Biopolymer transport protein ExbB
+DFHAFNCP_00288	gene	exbB_1
+DFHAFNCP_00289	CDS	hypothetical protein
+DFHAFNCP_00289	gene
+DFHAFNCP_00290	CDS	hypothetical protein
+DFHAFNCP_00290	gene
+DFHAFNCP_00291	CDS	hypothetical protein
+DFHAFNCP_00291	gene
+DFHAFNCP_00292	CDS	hypothetical protein
+DFHAFNCP_00292	gene
+DFHAFNCP_00293	CDS	hypothetical protein
+DFHAFNCP_00293	gene
+DFHAFNCP_00294	CDS	putP	Sodium/proline symporter
+DFHAFNCP_00294	gene	putP
+DFHAFNCP_00295	CDS	GTP cyclohydrolase 1 type 2 
+DFHAFNCP_00295	gene
+DFHAFNCP_00296	CDS	trmK	2.1.1.217	tRNA (adenine(22)-N(1))-methyltransferase
+DFHAFNCP_00296	gene	trmK
+DFHAFNCP_00297	tRNA	tRNA-Met(cat)
+DFHAFNCP_00297	gene
+DFHAFNCP_00298	CDS	sigA_1	RNA polymerase sigma factor SigA
+DFHAFNCP_00298	gene	sigA_1
+DFHAFNCP_00299	CDS	dnaG	2.7.7.-	DNA primase
+DFHAFNCP_00299	gene	dnaG
+DFHAFNCP_00300	CDS	hypothetical protein
+DFHAFNCP_00300	gene
+DFHAFNCP_00301	CDS	uppP	3.6.1.27	Undecaprenyl-diphosphatase
+DFHAFNCP_00301	gene	uppP
+DFHAFNCP_00302	CDS	hypothetical protein
+DFHAFNCP_00302	gene
+DFHAFNCP_00303	CDS	patA	2.6.1.-	Putative N-acetyl-LL-diaminopimelate aminotransferase
+DFHAFNCP_00303	gene	patA
+DFHAFNCP_00304	CDS	Flavodoxin
+DFHAFNCP_00304	gene
+DFHAFNCP_00305	CDS	Flavodoxin
+DFHAFNCP_00305	gene
+DFHAFNCP_00306	CDS	hypothetical protein
+DFHAFNCP_00306	gene
+DFHAFNCP_00307	CDS	glnS	6.1.1.18	Glutamine--tRNA ligase
+DFHAFNCP_00307	gene	glnS
+DFHAFNCP_00308	CDS	4.3.2.3	Ureidoglycolate lyase
+DFHAFNCP_00308	gene
+DFHAFNCP_00309	CDS	leuS	6.1.1.4	Leucine--tRNA ligase
+DFHAFNCP_00309	gene	leuS
+DFHAFNCP_00310	CDS	ydhD	3.2.-.-	Putative sporulation-specific glycosylase YdhD
+DFHAFNCP_00310	gene	ydhD
+DFHAFNCP_00311	CDS	lgt	2.4.99.-	Prolipoprotein diacylglyceryl transferase
+DFHAFNCP_00311	gene	lgt
+DFHAFNCP_00312	CDS	sfsA	Sugar fermentation stimulation protein A
+DFHAFNCP_00312	gene	sfsA
+DFHAFNCP_00313	CDS	ychF	Ribosome-binding ATPase YchF
+DFHAFNCP_00313	gene	ychF
+DFHAFNCP_00314	CDS	dapL	2.6.1.83	LL-diaminopimelate aminotransferase
+DFHAFNCP_00314	gene	dapL
+DFHAFNCP_00315	CDS	sipT	3.4.21.89	Signal peptidase I T
+DFHAFNCP_00315	gene	sipT
+DFHAFNCP_00316	CDS	glpX	3.1.3.11	Fructose-1,6-bisphosphatase class 2
+DFHAFNCP_00316	gene	glpX
+DFHAFNCP_00317	CDS	hypothetical protein
+DFHAFNCP_00317	gene
+DFHAFNCP_00318	CDS	dtd3	3.1.1.96	D-aminoacyl-tRNA deacylase
+DFHAFNCP_00318	gene	dtd3
+DFHAFNCP_00319	CDS	metG	6.1.1.10	Methionine--tRNA ligase
+DFHAFNCP_00319	gene	metG
+DFHAFNCP_00320	CDS	rsmI	2.1.1.198	Ribosomal RNA small subunit methyltransferase I
+DFHAFNCP_00320	gene	rsmI
+DFHAFNCP_00321	CDS	yfiC_1	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+DFHAFNCP_00321	gene	yfiC_1
+DFHAFNCP_00322	CDS	hypothetical protein
+DFHAFNCP_00322	gene
+DFHAFNCP_00323	CDS	dnaX_1	2.7.7.7	DNA polymerase III subunit gamma/tau
+DFHAFNCP_00323	gene	dnaX_1
+DFHAFNCP_00324	CDS	hypothetical protein
+DFHAFNCP_00324	gene
+DFHAFNCP_00325	CDS	pyrDB	1.3.1.14	Dihydroorotate dehydrogenase B (NAD(+)), catalytic subunit
+DFHAFNCP_00325	gene	pyrDB
+DFHAFNCP_00326	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+DFHAFNCP_00326	gene	pyrK
+DFHAFNCP_00327	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+DFHAFNCP_00327	gene	carB
+DFHAFNCP_00328	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+DFHAFNCP_00328	gene	carA
+DFHAFNCP_00329	CDS	pyrC	3.5.2.3	Dihydroorotase
+DFHAFNCP_00329	gene	pyrC
+DFHAFNCP_00330	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+DFHAFNCP_00330	gene	pyrB
+DFHAFNCP_00331	CDS	hypothetical protein
+DFHAFNCP_00331	gene
+DFHAFNCP_00332	CDS	hypothetical protein
+DFHAFNCP_00332	gene
+DFHAFNCP_00333	CDS	hypothetical protein
+DFHAFNCP_00333	gene
+DFHAFNCP_00334	CDS	1.6.5.2	NAD(P)H dehydrogenase (quinone)
+DFHAFNCP_00334	gene
+DFHAFNCP_00335	CDS	hypothetical protein
+DFHAFNCP_00335	gene
+DFHAFNCP_00336	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DFHAFNCP_00336	gene	cpdA_1
+DFHAFNCP_00337	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+DFHAFNCP_00337	gene	mleN_1
+DFHAFNCP_00338	CDS	hypothetical protein
+DFHAFNCP_00338	gene
+DFHAFNCP_00339	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+DFHAFNCP_00339	gene	fprA1
+DFHAFNCP_00340	CDS	mexA	Multidrug resistance protein MexA
+DFHAFNCP_00340	gene	mexA
+DFHAFNCP_00341	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+DFHAFNCP_00341	gene
+DFHAFNCP_00342	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+DFHAFNCP_00342	gene	ogt
+DFHAFNCP_00343	CDS	smc_1	Chromosome partition protein Smc
+DFHAFNCP_00343	gene	smc_1
+DFHAFNCP_00344	CDS	ftsY	Signal recognition particle receptor FtsY
+DFHAFNCP_00344	gene	ftsY
+DFHAFNCP_00345	CDS	hypothetical protein
+DFHAFNCP_00345	gene
+DFHAFNCP_00346	CDS	hypothetical protein
+DFHAFNCP_00346	gene
+DFHAFNCP_00347	CDS	yofA	HTH-type transcriptional regulator YofA
+DFHAFNCP_00347	gene	yofA
+DFHAFNCP_00348	CDS	hypothetical protein
+DFHAFNCP_00348	gene
+DFHAFNCP_00349	CDS	pspA_2	3.1.3.3	Phosphoserine phosphatase 1
+DFHAFNCP_00349	gene	pspA_2
+DFHAFNCP_00350	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+DFHAFNCP_00350	gene	serA
+DFHAFNCP_00351	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+DFHAFNCP_00351	gene	serC
+DFHAFNCP_00352	tRNA	tRNA-Val(tac)
+DFHAFNCP_00352	gene
+DFHAFNCP_00353	CDS	hypothetical protein
+DFHAFNCP_00353	gene
+DFHAFNCP_00354	CDS	hypothetical protein
+DFHAFNCP_00354	gene
+DFHAFNCP_00355	tRNA	tRNA-Asn(gtt)
+DFHAFNCP_00355	gene
+DFHAFNCP_00356	tRNA	tRNA-Glu(ttc)
+DFHAFNCP_00356	gene
+DFHAFNCP_00357	tRNA	tRNA-Val(tac)
+DFHAFNCP_00357	gene
+DFHAFNCP_00358	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+DFHAFNCP_00358	gene	cshA
+DFHAFNCP_00359	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+DFHAFNCP_00359	gene	nadE
+DFHAFNCP_00360	CDS	hypothetical protein
+DFHAFNCP_00360	gene
+DFHAFNCP_00361	CDS	PhoH-like protein
+DFHAFNCP_00361	gene
+DFHAFNCP_00362	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+DFHAFNCP_00362	gene	ybeY
+DFHAFNCP_00363	CDS	cdd	3.5.4.5	Cytidine deaminase
+DFHAFNCP_00363	gene	cdd
+DFHAFNCP_00364	CDS	era	GTPase Era
+DFHAFNCP_00364	gene	era
+DFHAFNCP_00365	CDS	corC	Magnesium and cobalt efflux protein CorC
+DFHAFNCP_00365	gene	corC
+DFHAFNCP_00366	CDS	recO	DNA repair protein RecO
+DFHAFNCP_00366	gene	recO
+DFHAFNCP_00367	CDS	sstT	Serine/threonine transporter SstT
+DFHAFNCP_00367	gene	sstT
+DFHAFNCP_00368	CDS	hypothetical protein
+DFHAFNCP_00368	gene
+DFHAFNCP_00369	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+DFHAFNCP_00369	gene	lpxB
+DFHAFNCP_00370	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+DFHAFNCP_00370	gene
+DFHAFNCP_00371	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+DFHAFNCP_00371	gene	waaA
+DFHAFNCP_00372	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+DFHAFNCP_00372	gene	lpxK
+DFHAFNCP_00373	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+DFHAFNCP_00373	gene	kdsB
+DFHAFNCP_00374	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+DFHAFNCP_00374	gene	kdsA
+DFHAFNCP_00375	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+DFHAFNCP_00375	gene	kdsD
+DFHAFNCP_00376	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+DFHAFNCP_00376	gene	kdsC
+DFHAFNCP_00377	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+DFHAFNCP_00377	gene
+DFHAFNCP_00378	CDS	hypothetical protein
+DFHAFNCP_00378	gene
+DFHAFNCP_00379	CDS	lptD_1	LPS-assembly protein LptD
+DFHAFNCP_00379	gene	lptD_1
+DFHAFNCP_00380	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+DFHAFNCP_00380	gene	lptB
+DFHAFNCP_00381	CDS	hypothetical protein
+DFHAFNCP_00381	gene
+DFHAFNCP_00382	CDS	smc_2	Chromosome partition protein Smc
+DFHAFNCP_00382	gene	smc_2
+DFHAFNCP_00383	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+DFHAFNCP_00383	gene	yqgF
+DFHAFNCP_00384	tRNA	tRNA-Pro(tgg)
+DFHAFNCP_00384	gene
+DFHAFNCP_00385	tRNA	tRNA-Arg(tct)
+DFHAFNCP_00385	gene
+DFHAFNCP_00386	CDS	sigA_2	RNA polymerase sigma factor SigA
+DFHAFNCP_00386	gene	sigA_2
+DFHAFNCP_00387	CDS	rplS	50S ribosomal protein L19
+DFHAFNCP_00387	gene	rplS
+DFHAFNCP_00388	CDS	hypothetical protein
+DFHAFNCP_00388	gene
+DFHAFNCP_00389	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+DFHAFNCP_00389	gene	trmL
+DFHAFNCP_00390	CDS	hypothetical protein
+DFHAFNCP_00390	gene
+DFHAFNCP_00391	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+DFHAFNCP_00391	gene	murB_1
+DFHAFNCP_00392	CDS	groS	10 kDa chaperonin
+DFHAFNCP_00392	gene	groS
+DFHAFNCP_00393	CDS	groL	60 kDa chaperonin
+DFHAFNCP_00393	gene	groL
+DFHAFNCP_00394	CDS	hypothetical protein
+DFHAFNCP_00394	gene
+DFHAFNCP_00395	CDS	hypothetical protein
+DFHAFNCP_00395	gene
+DFHAFNCP_00396	CDS	hypothetical protein
+DFHAFNCP_00396	gene
+DFHAFNCP_00397	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+DFHAFNCP_00397	gene	cobT_1
+DFHAFNCP_00398	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+DFHAFNCP_00398	gene	cobT_2
+DFHAFNCP_00399	CDS	hypothetical protein
+DFHAFNCP_00399	gene
+DFHAFNCP_00400	tRNA	tRNA-Gly(gcc)
+DFHAFNCP_00400	gene
+DFHAFNCP_00401	tRNA	tRNA-Asn(gtt)
+DFHAFNCP_00401	gene
+DFHAFNCP_00402	tRNA	tRNA-Gln(ctg)
+DFHAFNCP_00402	gene
+DFHAFNCP_00403	tRNA	tRNA-Lys(ttt)
+DFHAFNCP_00403	gene
+DFHAFNCP_00404	tRNA	tRNA-Glu(ttc)
+DFHAFNCP_00404	gene
+DFHAFNCP_00405	tRNA	tRNA-Val(tac)
+DFHAFNCP_00405	gene
+DFHAFNCP_00406	tRNA	tRNA-Asp(gtc)
+DFHAFNCP_00406	gene
+DFHAFNCP_00407	tRNA	tRNA-Phe(gaa)
+DFHAFNCP_00407	gene
+DFHAFNCP_00408	tRNA	tRNA-Leu(gag)
+DFHAFNCP_00408	gene
+DFHAFNCP_00409	tRNA	tRNA-Leu(cag)
+DFHAFNCP_00409	gene
+DFHAFNCP_00410	CDS	ktrB	Ktr system potassium uptake protein B
+DFHAFNCP_00410	gene	ktrB
+DFHAFNCP_00411	CDS	ktrA	Ktr system potassium uptake protein A
+DFHAFNCP_00411	gene	ktrA
+DFHAFNCP_00412	CDS	3.1.-.-	Putative esterase
+DFHAFNCP_00412	gene
+DFHAFNCP_00413	CDS	murI	5.1.1.3	Glutamate racemase
+DFHAFNCP_00413	gene	murI
+DFHAFNCP_00414	CDS	hypothetical protein
+DFHAFNCP_00414	gene
+DFHAFNCP_00415	CDS	hypothetical protein
+DFHAFNCP_00415	gene
+DFHAFNCP_00416	CDS	rpmB	50S ribosomal protein L28
+DFHAFNCP_00416	gene	rpmB
+DFHAFNCP_00417	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+DFHAFNCP_00417	gene	recG
+DFHAFNCP_00418	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+DFHAFNCP_00418	gene	guaB_1
+DFHAFNCP_00419	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+DFHAFNCP_00419	gene	tagA
+DFHAFNCP_00420	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+DFHAFNCP_00420	gene	psd
+DFHAFNCP_00421	CDS	hypothetical protein
+DFHAFNCP_00421	gene
+DFHAFNCP_00422	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+DFHAFNCP_00422	gene
+DFHAFNCP_00423	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+DFHAFNCP_00423	gene	surE
+DFHAFNCP_00424	tRNA	tRNA-Leu(caa)
+DFHAFNCP_00424	gene
+DFHAFNCP_00425	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+DFHAFNCP_00425	gene	amaA
+DFHAFNCP_00426	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+DFHAFNCP_00426	gene	cshE
+DFHAFNCP_00427	CDS	hypothetical protein
+DFHAFNCP_00427	gene
+DFHAFNCP_00428	CDS	panT	Pantothenic acid transporter PanT
+DFHAFNCP_00428	gene	panT
+DFHAFNCP_00429	CDS	hypothetical protein
+DFHAFNCP_00429	gene
+DFHAFNCP_00430	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+DFHAFNCP_00430	gene	bepA
+DFHAFNCP_00431	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+DFHAFNCP_00431	gene	dacB
+DFHAFNCP_00432	CDS	ftsL_2	Cell division protein FtsL
+DFHAFNCP_00432	gene	ftsL_2
+DFHAFNCP_00433	CDS	yugI	General stress protein 13
+DFHAFNCP_00433	gene	yugI
+DFHAFNCP_00434	CDS	ppx	3.6.1.11	Exopolyphosphatase
+DFHAFNCP_00434	gene	ppx
+DFHAFNCP_00435	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+DFHAFNCP_00435	gene	tilS
+DFHAFNCP_00436	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+DFHAFNCP_00436	gene	hpt
+DFHAFNCP_00437	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+DFHAFNCP_00437	gene	ftsH
+DFHAFNCP_00438	CDS	rplM	50S ribosomal protein L13
+DFHAFNCP_00438	gene	rplM
+DFHAFNCP_00439	CDS	rpsI	30S ribosomal protein S9
+DFHAFNCP_00439	gene	rpsI
+DFHAFNCP_00440	CDS	hypothetical protein
+DFHAFNCP_00440	gene
+DFHAFNCP_00441	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+DFHAFNCP_00441	gene
+DFHAFNCP_00442	CDS	1.1.1.38	NAD-dependent malic enzyme
+DFHAFNCP_00442	gene
+DFHAFNCP_00443	CDS	cca	2.7.7.72	CCA-adding enzyme
+DFHAFNCP_00443	gene	cca
+DFHAFNCP_00444	CDS	spoVD	Stage V sporulation protein D
+DFHAFNCP_00444	gene	spoVD
+DFHAFNCP_00445	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+DFHAFNCP_00445	gene	fhs
+DFHAFNCP_00446	CDS	folD	Bifunctional protein FolD protein
+DFHAFNCP_00446	gene	folD
+DFHAFNCP_00447	CDS	mscS	Small-conductance mechanosensitive channel
+DFHAFNCP_00447	gene	mscS
+DFHAFNCP_00448	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+DFHAFNCP_00448	gene	ecfA1_1
+DFHAFNCP_00449	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+DFHAFNCP_00449	gene	ecfA2_1
+DFHAFNCP_00450	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+DFHAFNCP_00450	gene	ecfT_1
+DFHAFNCP_00451	CDS	srpC	putative chromate transport protein
+DFHAFNCP_00451	gene	srpC
+DFHAFNCP_00452	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+DFHAFNCP_00452	gene	citC
+DFHAFNCP_00453	CDS	rpsF	30S ribosomal protein S6
+DFHAFNCP_00453	gene	rpsF
+DFHAFNCP_00454	CDS	ssbA	Single-stranded DNA-binding protein A
+DFHAFNCP_00454	gene	ssbA
+DFHAFNCP_00455	CDS	rpsR	30S ribosomal protein S18
+DFHAFNCP_00455	gene	rpsR
+DFHAFNCP_00456	CDS	hypothetical protein
+DFHAFNCP_00456	gene
+DFHAFNCP_00457	CDS	hypothetical protein
+DFHAFNCP_00457	gene
+DFHAFNCP_00458	CDS	hypothetical protein
+DFHAFNCP_00458	gene
+DFHAFNCP_00459	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+DFHAFNCP_00459	gene	arnT_1
+DFHAFNCP_00460	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+DFHAFNCP_00460	gene	arnT_2
+DFHAFNCP_00461	CDS	putative membrane protein
+DFHAFNCP_00461	gene
+DFHAFNCP_00462	CDS	glnH_1	Glutamine-binding periplasmic protein
+DFHAFNCP_00462	gene	glnH_1
+DFHAFNCP_00463	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+DFHAFNCP_00463	gene	lysA
+DFHAFNCP_00464	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+DFHAFNCP_00464	gene	dapH
+DFHAFNCP_00465	CDS	1.13.12.16	Nitronate monooxygenase
+DFHAFNCP_00465	gene
+DFHAFNCP_00466	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+DFHAFNCP_00466	gene	gap1
+DFHAFNCP_00467	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+DFHAFNCP_00467	gene	pgk
+DFHAFNCP_00468	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+DFHAFNCP_00468	gene	tpiA
+DFHAFNCP_00469	CDS	eno	4.2.1.11	Enolase
+DFHAFNCP_00469	gene	eno
+DFHAFNCP_00470	CDS	arlR	Response regulator ArlR
+DFHAFNCP_00470	gene	arlR
+DFHAFNCP_00471	CDS	rnmV	3.1.26.8	Ribonuclease M5
+DFHAFNCP_00471	gene	rnmV
+DFHAFNCP_00472	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+DFHAFNCP_00472	gene	rsmA
+DFHAFNCP_00473	CDS	serS	6.1.1.11	Serine--tRNA ligase
+DFHAFNCP_00473	gene	serS
+DFHAFNCP_00474	CDS	hypothetical protein
+DFHAFNCP_00474	gene
+DFHAFNCP_00475	CDS	hypothetical protein
+DFHAFNCP_00475	gene
+DFHAFNCP_00476	CDS	hypothetical protein
+DFHAFNCP_00476	gene
+DFHAFNCP_00477	CDS	hypothetical protein
+DFHAFNCP_00477	gene
+DFHAFNCP_00478	CDS	hypothetical protein
+DFHAFNCP_00478	gene
+DFHAFNCP_00479	CDS	fieF	Ferrous-iron efflux pump FieF
+DFHAFNCP_00479	gene	fieF
+DFHAFNCP_00480	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+DFHAFNCP_00480	gene	pgdS
+DFHAFNCP_00481	CDS	3.5.1.111	2-oxoglutaramate amidase
+DFHAFNCP_00481	gene
+DFHAFNCP_00482	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+DFHAFNCP_00482	gene	alaS
+DFHAFNCP_00483	CDS	hypothetical protein
+DFHAFNCP_00483	gene
+DFHAFNCP_00484	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+DFHAFNCP_00484	gene	yrrK
+DFHAFNCP_00485	CDS	hypothetical protein
+DFHAFNCP_00485	gene
+DFHAFNCP_00486	CDS	yhaO	putative metallophosphoesterase YhaO
+DFHAFNCP_00486	gene	yhaO
+DFHAFNCP_00487	CDS	recF_1	DNA replication and repair protein RecF
+DFHAFNCP_00487	gene	recF_1
+DFHAFNCP_00488	CDS	hypothetical protein
+DFHAFNCP_00488	gene
+DFHAFNCP_00489	CDS	rpsB	30S ribosomal protein S2
+DFHAFNCP_00489	gene	rpsB
+DFHAFNCP_00490	CDS	tsf	Elongation factor Ts
+DFHAFNCP_00490	gene	tsf
+DFHAFNCP_00491	CDS	pyrH	2.7.4.22	Uridylate kinase
+DFHAFNCP_00491	gene	pyrH
+DFHAFNCP_00492	CDS	frr	Ribosome-recycling factor
+DFHAFNCP_00492	gene	frr
+DFHAFNCP_00493	CDS	hypothetical protein
+DFHAFNCP_00493	gene
+DFHAFNCP_00494	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+DFHAFNCP_00494	gene	uppS
+DFHAFNCP_00495	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+DFHAFNCP_00495	gene	cdsA
+DFHAFNCP_00496	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+DFHAFNCP_00496	gene	dxr
+DFHAFNCP_00497	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+DFHAFNCP_00497	gene	rasP
+DFHAFNCP_00498	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+DFHAFNCP_00498	gene	ispG
+DFHAFNCP_00499	CDS	proS	6.1.1.15	Proline--tRNA ligase
+DFHAFNCP_00499	gene	proS
+DFHAFNCP_00500	CDS	hypothetical protein
+DFHAFNCP_00500	gene
+DFHAFNCP_00501	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+DFHAFNCP_00501	gene
+DFHAFNCP_00502	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+DFHAFNCP_00502	gene	lpxD
+DFHAFNCP_00503	CDS	hypothetical protein
+DFHAFNCP_00503	gene
+DFHAFNCP_00504	CDS	hypothetical protein
+DFHAFNCP_00504	gene
+DFHAFNCP_00505	CDS	hypothetical protein
+DFHAFNCP_00505	gene
+DFHAFNCP_00506	CDS	hypothetical protein
+DFHAFNCP_00506	gene
+DFHAFNCP_00507	CDS	bamA	Outer membrane protein assembly factor BamA
+DFHAFNCP_00507	gene	bamA
+DFHAFNCP_00508	CDS	hypothetical protein
+DFHAFNCP_00508	gene
+DFHAFNCP_00509	CDS	fliA	RNA polymerase sigma factor FliA
+DFHAFNCP_00509	gene	fliA
+DFHAFNCP_00510	CDS	hypothetical protein
+DFHAFNCP_00510	gene
+DFHAFNCP_00511	CDS	tolC	Outer membrane protein TolC
+DFHAFNCP_00511	gene	tolC
+DFHAFNCP_00512	CDS	hypothetical protein
+DFHAFNCP_00512	gene
+DFHAFNCP_00513	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+DFHAFNCP_00513	gene	mkl
+DFHAFNCP_00514	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+DFHAFNCP_00514	gene	mlaE
+DFHAFNCP_00515	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+DFHAFNCP_00515	gene	spoIVB
+DFHAFNCP_00516	CDS	hypothetical protein
+DFHAFNCP_00516	gene
+DFHAFNCP_00517	CDS	mreB_2	Rod shape-determining protein MreB
+DFHAFNCP_00517	gene	mreB_2
+DFHAFNCP_00518	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+DFHAFNCP_00518	gene	murAA
+DFHAFNCP_00519	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+DFHAFNCP_00519	gene	guaB_2
+DFHAFNCP_00520	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+DFHAFNCP_00520	gene	rlmH
+DFHAFNCP_00521	CDS	htrA	Putative serine protease HtrA
+DFHAFNCP_00521	gene	htrA
+DFHAFNCP_00522	CDS	rny	3.1.-.-	Ribonuclease Y
+DFHAFNCP_00522	gene	rny
+DFHAFNCP_00523	CDS	hypothetical protein
+DFHAFNCP_00523	gene
+DFHAFNCP_00524	CDS	hypothetical protein
+DFHAFNCP_00524	gene
+DFHAFNCP_00525	CDS	hypothetical protein
+DFHAFNCP_00525	gene
+DFHAFNCP_00526	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+DFHAFNCP_00526	gene	rpfG
+DFHAFNCP_00527	CDS	hypothetical protein
+DFHAFNCP_00527	gene
+DFHAFNCP_00528	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+DFHAFNCP_00528	gene	bacC
+DFHAFNCP_00529	CDS	hypothetical protein
+DFHAFNCP_00529	gene
+DFHAFNCP_00530	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+DFHAFNCP_00530	gene	ghrB
+DFHAFNCP_00531	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+DFHAFNCP_00531	gene	lysN
+DFHAFNCP_00532	CDS	ribF	Riboflavin biosynthesis protein RibF
+DFHAFNCP_00532	gene	ribF
+DFHAFNCP_00533	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+DFHAFNCP_00533	gene	truB
+DFHAFNCP_00534	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+DFHAFNCP_00534	gene	nrnA
+DFHAFNCP_00535	CDS	rbfA	Ribosome-binding factor A
+DFHAFNCP_00535	gene	rbfA
+DFHAFNCP_00536	CDS	infB	Translation initiation factor IF-2
+DFHAFNCP_00536	gene	infB
+DFHAFNCP_00537	CDS	rplGA	putative ribosomal protein YlxQ
+DFHAFNCP_00537	gene	rplGA
+DFHAFNCP_00538	CDS	hypothetical protein
+DFHAFNCP_00538	gene
+DFHAFNCP_00539	CDS	nusA	Transcription termination/antitermination protein NusA
+DFHAFNCP_00539	gene	nusA
+DFHAFNCP_00540	CDS	rimP	Ribosome maturation factor RimP
+DFHAFNCP_00540	gene	rimP
+DFHAFNCP_00541	CDS	hypothetical protein
+DFHAFNCP_00541	gene
+DFHAFNCP_00542	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+DFHAFNCP_00542	gene	slt
+DFHAFNCP_00543	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+DFHAFNCP_00543	gene	coaE_1
+DFHAFNCP_00544	CDS	polA	2.7.7.7	DNA polymerase I
+DFHAFNCP_00544	gene	polA
+DFHAFNCP_00545	CDS	hypothetical protein
+DFHAFNCP_00545	gene
+DFHAFNCP_00546	CDS	hypothetical protein
+DFHAFNCP_00546	gene
+DFHAFNCP_00547	CDS	xcpT	Type II secretion system protein G
+DFHAFNCP_00547	gene	xcpT
+DFHAFNCP_00548	CDS	hypothetical protein
+DFHAFNCP_00548	gene
+DFHAFNCP_00549	CDS	glnA	6.3.1.2	Glutamine synthetase
+DFHAFNCP_00549	gene	glnA
+DFHAFNCP_00550	CDS	hypothetical protein
+DFHAFNCP_00550	gene
+DFHAFNCP_00551	CDS	rpsU	30S ribosomal protein S21
+DFHAFNCP_00551	gene	rpsU
+DFHAFNCP_00552	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+DFHAFNCP_00552	gene
+DFHAFNCP_00553	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+DFHAFNCP_00553	gene	mtaB
+DFHAFNCP_00554	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+DFHAFNCP_00554	gene	act
+DFHAFNCP_00555	CDS	dut_2	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+DFHAFNCP_00555	gene	dut_2
+DFHAFNCP_00556	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+DFHAFNCP_00556	gene	pnp
+DFHAFNCP_00557	CDS	rpsO	30S ribosomal protein S15
+DFHAFNCP_00557	gene	rpsO
+DFHAFNCP_00558	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+DFHAFNCP_00558	gene	yxdL
+DFHAFNCP_00559	CDS	hypothetical protein
+DFHAFNCP_00559	gene
+DFHAFNCP_00560	CDS	hypothetical protein
+DFHAFNCP_00560	gene
+DFHAFNCP_00561	CDS	hypothetical protein
+DFHAFNCP_00561	gene
+DFHAFNCP_00562	CDS	rpmF	50S ribosomal protein L32
+DFHAFNCP_00562	gene	rpmF
+DFHAFNCP_00563	CDS	uvrC	UvrABC system protein C
+DFHAFNCP_00563	gene	uvrC
+DFHAFNCP_00564	CDS	uvrA	UvrABC system protein A
+DFHAFNCP_00564	gene	uvrA
+DFHAFNCP_00565	CDS	uvrB	UvrABC system protein B
+DFHAFNCP_00565	gene	uvrB
+DFHAFNCP_00566	CDS	hypothetical protein
+DFHAFNCP_00566	gene
+DFHAFNCP_00567	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+DFHAFNCP_00567	gene	gatB
+DFHAFNCP_00568	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+DFHAFNCP_00568	gene	gatA
+DFHAFNCP_00569	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+DFHAFNCP_00569	gene	gatC
+DFHAFNCP_00570	CDS	ligA	6.5.1.2	DNA ligase
+DFHAFNCP_00570	gene	ligA
+DFHAFNCP_00571	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+DFHAFNCP_00571	gene	pcrA
+DFHAFNCP_00572	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+DFHAFNCP_00572	gene	ppaC
+DFHAFNCP_00573	CDS	bepE	Efflux pump membrane transporter BepE
+DFHAFNCP_00573	gene	bepE
+DFHAFNCP_00574	CDS	bepF	Efflux pump periplasmic linker BepF
+DFHAFNCP_00574	gene	bepF
+DFHAFNCP_00575	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+DFHAFNCP_00575	gene	tabA
+DFHAFNCP_00576	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+DFHAFNCP_00576	gene	ydjZ_1
+DFHAFNCP_00577	CDS	thrC	4.2.3.1	Threonine synthase
+DFHAFNCP_00577	gene	thrC
+DFHAFNCP_00578	tRNA	tRNA-Lys(ctt)
+DFHAFNCP_00578	gene
+DFHAFNCP_00579	tRNA	tRNA-Arg(ccg)
+DFHAFNCP_00579	gene
+DFHAFNCP_00580	CDS	alr	5.1.1.1	Alanine racemase
+DFHAFNCP_00580	gene	alr
+DFHAFNCP_00581	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+DFHAFNCP_00581	gene	hemN
+DFHAFNCP_00582	CDS	lepA	3.6.5.-	Elongation factor 4
+DFHAFNCP_00582	gene	lepA
+DFHAFNCP_00583	CDS	yicL	putative inner membrane transporter YicL
+DFHAFNCP_00583	gene	yicL
+DFHAFNCP_00584	CDS	hypothetical protein
+DFHAFNCP_00584	gene
+DFHAFNCP_00585	CDS	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+DFHAFNCP_00585	gene
+DFHAFNCP_00586	CDS	fecB	Fe(3+) dicitrate-binding periplasmic protein
+DFHAFNCP_00586	gene	fecB
+DFHAFNCP_00587	CDS	cirA_1	Colicin I receptor
+DFHAFNCP_00587	gene	cirA_1
+DFHAFNCP_00588	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+DFHAFNCP_00588	gene	pspE
+DFHAFNCP_00589	CDS	hypothetical protein
+DFHAFNCP_00589	gene
+DFHAFNCP_00590	CDS	3.1.3.5	5'-nucleotidase
+DFHAFNCP_00590	gene
+DFHAFNCP_00591	CDS	norM	Multidrug resistance protein NorM
+DFHAFNCP_00591	gene	norM
+DFHAFNCP_00592	CDS	hypothetical protein
+DFHAFNCP_00592	gene
+DFHAFNCP_00593	CDS	gltC_1	HTH-type transcriptional regulator GltC
+DFHAFNCP_00593	gene	gltC_1
+DFHAFNCP_00594	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+DFHAFNCP_00594	gene	speF_1
+DFHAFNCP_00595	CDS	potE_1	Putrescine transporter PotE
+DFHAFNCP_00595	gene	potE_1
+DFHAFNCP_00596	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+DFHAFNCP_00596	gene	speF_2
+DFHAFNCP_00597	CDS	hup	DNA-binding protein HU
+DFHAFNCP_00597	gene	hup
+DFHAFNCP_00598	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+DFHAFNCP_00598	gene	mazG
+DFHAFNCP_00599	CDS	spoVB	Stage V sporulation protein B
+DFHAFNCP_00599	gene	spoVB
+DFHAFNCP_00600	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+DFHAFNCP_00600	gene	mfd
+DFHAFNCP_00601	CDS	sulD	Bifunctional folate synthesis protein
+DFHAFNCP_00601	gene	sulD
+DFHAFNCP_00602	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+DFHAFNCP_00602	gene	folB
+DFHAFNCP_00603	CDS	folP	2.5.1.15	Dihydropteroate synthase
+DFHAFNCP_00603	gene	folP
+DFHAFNCP_00604	CDS	hypothetical protein
+DFHAFNCP_00604	gene
+DFHAFNCP_00605	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+DFHAFNCP_00605	gene	ribH
+DFHAFNCP_00606	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+DFHAFNCP_00606	gene	ribBA
+DFHAFNCP_00607	CDS	ribE	2.5.1.9	Riboflavin synthase
+DFHAFNCP_00607	gene	ribE
+DFHAFNCP_00608	CDS	ribD	Riboflavin biosynthesis protein RibD
+DFHAFNCP_00608	gene	ribD
+DFHAFNCP_00609	CDS	tmk	2.7.4.9	Thymidylate kinase
+DFHAFNCP_00609	gene	tmk
+DFHAFNCP_00610	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+DFHAFNCP_00610	gene	pth
+DFHAFNCP_00611	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+DFHAFNCP_00611	gene	prs
+DFHAFNCP_00612	CDS	glmU	Bifunctional protein GlmU
+DFHAFNCP_00612	gene	glmU
+DFHAFNCP_00613	CDS	yocH_1	Cell wall-binding protein YocH
+DFHAFNCP_00613	gene	yocH_1
+DFHAFNCP_00614	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+DFHAFNCP_00614	gene	trpS
+DFHAFNCP_00615	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+DFHAFNCP_00615	gene	glmS
+DFHAFNCP_00616	CDS	hypothetical protein
+DFHAFNCP_00616	gene
+DFHAFNCP_00617	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+DFHAFNCP_00617	gene	sppA
+DFHAFNCP_00618	tRNA	tRNA-Glu(ctc)
+DFHAFNCP_00618	gene
+DFHAFNCP_00619	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+DFHAFNCP_00619	gene	coaX
+DFHAFNCP_00620	CDS	bioY_1	Biotin transporter BioY
+DFHAFNCP_00620	gene	bioY_1
+DFHAFNCP_00621	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+DFHAFNCP_00621	gene	birA
+DFHAFNCP_00622	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+DFHAFNCP_00622	gene	clpY
+DFHAFNCP_00623	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+DFHAFNCP_00623	gene	hslV
+DFHAFNCP_00624	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+DFHAFNCP_00624	gene	trmFO
+DFHAFNCP_00625	CDS	topA	5.99.1.2	DNA topoisomerase 1
+DFHAFNCP_00625	gene	topA
+DFHAFNCP_00626	CDS	dprA	DNA processing protein DprA
+DFHAFNCP_00626	gene	dprA
+DFHAFNCP_00627	CDS	hypothetical protein
+DFHAFNCP_00627	gene
+DFHAFNCP_00628	CDS	hypothetical protein
+DFHAFNCP_00628	gene
+DFHAFNCP_00629	CDS	sepF_1	Cell division protein SepF
+DFHAFNCP_00629	gene	sepF_1
+DFHAFNCP_00630	CDS	sepF_2	Cell division protein SepF
+DFHAFNCP_00630	gene	sepF_2
+DFHAFNCP_00631	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+DFHAFNCP_00631	gene	proC
+DFHAFNCP_00632	CDS	hypothetical protein
+DFHAFNCP_00632	gene
+DFHAFNCP_00633	CDS	divIVA	Septum site-determining protein DivIVA
+DFHAFNCP_00633	gene	divIVA
+DFHAFNCP_00634	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+DFHAFNCP_00634	gene	rebM
+DFHAFNCP_00635	CDS	argG	6.3.4.5	Argininosuccinate synthase
+DFHAFNCP_00635	gene	argG
+DFHAFNCP_00636	CDS	argH	4.3.2.1	Argininosuccinate lyase
+DFHAFNCP_00636	gene	argH
+DFHAFNCP_00637	CDS	3.5.1.111	2-oxoglutaramate amidase
+DFHAFNCP_00637	gene
+DFHAFNCP_00638	CDS	hypothetical protein
+DFHAFNCP_00638	gene
+DFHAFNCP_00639	CDS	hypothetical protein
+DFHAFNCP_00639	gene
+DFHAFNCP_00640	CDS	ffh	Signal recognition particle protein
+DFHAFNCP_00640	gene	ffh
+DFHAFNCP_00641	CDS	rpsP	30S ribosomal protein S16
+DFHAFNCP_00641	gene	rpsP
+DFHAFNCP_00642	CDS	hypothetical protein
+DFHAFNCP_00642	gene
+DFHAFNCP_00643	CDS	hypothetical protein
+DFHAFNCP_00643	gene
+DFHAFNCP_00644	CDS	rimM	Ribosome maturation factor RimM
+DFHAFNCP_00644	gene	rimM
+DFHAFNCP_00645	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+DFHAFNCP_00645	gene	trmD
+DFHAFNCP_00646	CDS	hypothetical protein
+DFHAFNCP_00646	gene
+DFHAFNCP_00647	CDS	putative transcriptional regulatory protein/MSMEI_2866
+DFHAFNCP_00647	gene
+DFHAFNCP_00648	CDS	hypothetical protein
+DFHAFNCP_00648	gene
+DFHAFNCP_00649	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+DFHAFNCP_00649	gene	ldhB_1
+DFHAFNCP_00650	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+DFHAFNCP_00650	gene	nrdZ
+DFHAFNCP_00651	CDS	adh_1	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+DFHAFNCP_00651	gene	adh_1
+DFHAFNCP_00652	CDS	modB_1	Molybdenum transport system permease protein ModB
+DFHAFNCP_00652	gene	modB_1
+DFHAFNCP_00653	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+DFHAFNCP_00653	gene	ugpC
+DFHAFNCP_00654	CDS	futA1_1	Iron uptake protein A1
+DFHAFNCP_00654	gene	futA1_1
+DFHAFNCP_00655	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+DFHAFNCP_00655	gene	gndA
+DFHAFNCP_00656	CDS	hypothetical protein
+DFHAFNCP_00656	gene
+DFHAFNCP_00657	CDS	adh_2	1.1.1.1	Alcohol dehydrogenase
+DFHAFNCP_00657	gene	adh_2
+DFHAFNCP_00658	CDS	opuCB	Carnitine transport permease protein OpuCB
+DFHAFNCP_00658	gene	opuCB
+DFHAFNCP_00659	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+DFHAFNCP_00659	gene	opuBA_1
+DFHAFNCP_00660	CDS	hypothetical protein
+DFHAFNCP_00660	gene
+DFHAFNCP_00661	CDS	prfC	Peptide chain release factor 3
+DFHAFNCP_00661	gene	prfC
+DFHAFNCP_00662	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+DFHAFNCP_00662	gene	speE
+DFHAFNCP_00663	CDS	hypothetical protein
+DFHAFNCP_00663	gene
+DFHAFNCP_00664	CDS	dcd	3.5.4.13	dCTP deaminase
+DFHAFNCP_00664	gene	dcd
+DFHAFNCP_00665	CDS	hypothetical protein
+DFHAFNCP_00665	gene
+DFHAFNCP_00666	CDS	hypothetical protein
+DFHAFNCP_00666	gene
+DFHAFNCP_00667	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+DFHAFNCP_00667	gene	dctM
+DFHAFNCP_00668	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+DFHAFNCP_00668	gene	dagK
+DFHAFNCP_00669	CDS	hypothetical protein
+DFHAFNCP_00669	gene
+DFHAFNCP_00670	CDS	phoR	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+DFHAFNCP_00670	gene	phoR
+DFHAFNCP_00671	CDS	hypothetical protein
+DFHAFNCP_00671	gene
+DFHAFNCP_00672	CDS	hypothetical protein
+DFHAFNCP_00672	gene
+DFHAFNCP_00673	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+DFHAFNCP_00673	gene	yheS
+DFHAFNCP_00674	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+DFHAFNCP_00674	gene	pilQ
+DFHAFNCP_00675	CDS	hypothetical protein
+DFHAFNCP_00675	gene
+DFHAFNCP_00676	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+DFHAFNCP_00676	gene	pgi
+DFHAFNCP_00677	CDS	lptD_2	LPS-assembly protein LptD
+DFHAFNCP_00677	gene	lptD_2
+DFHAFNCP_00678	CDS	hypothetical protein
+DFHAFNCP_00678	gene
+DFHAFNCP_00679	CDS	hypothetical protein
+DFHAFNCP_00679	gene
+DFHAFNCP_00680	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+DFHAFNCP_00680	gene
+DFHAFNCP_00681	CDS	hypothetical protein
+DFHAFNCP_00681	gene
+DFHAFNCP_00682	CDS	hypothetical protein
+DFHAFNCP_00682	gene
+DFHAFNCP_00683	tRNA	tRNA-Gly(tcc)
+DFHAFNCP_00683	gene
+DFHAFNCP_00684	tRNA	tRNA-Pro(cgg)
+DFHAFNCP_00684	gene
+DFHAFNCP_00685	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+DFHAFNCP_00685	gene	sdhA
+DFHAFNCP_00686	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+DFHAFNCP_00686	gene	sdhB
+DFHAFNCP_00687	CDS	hypothetical protein
+DFHAFNCP_00687	gene
+DFHAFNCP_00688	CDS	hypothetical protein
+DFHAFNCP_00688	gene
+DFHAFNCP_00689	CDS	2.7.1.176	Toxin zeta
+DFHAFNCP_00689	gene
+DFHAFNCP_00690	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+DFHAFNCP_00690	gene	queG
+DFHAFNCP_00691	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+DFHAFNCP_00691	gene	polC_2
+DFHAFNCP_00692	CDS	vanW	Vancomycin B-type resistance protein VanW
+DFHAFNCP_00692	gene	vanW
+DFHAFNCP_00693	CDS	hypothetical protein
+DFHAFNCP_00693	gene
+DFHAFNCP_00694	CDS	comEC_1	ComE operon protein 3
+DFHAFNCP_00694	gene	comEC_1
+DFHAFNCP_00695	CDS	comEA	ComE operon protein 1
+DFHAFNCP_00695	gene	comEA
+DFHAFNCP_00696	CDS	hypothetical protein
+DFHAFNCP_00696	gene
+DFHAFNCP_00697	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+DFHAFNCP_00697	gene	coaD
+DFHAFNCP_00698	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+DFHAFNCP_00698	gene	rsmD
+DFHAFNCP_00699	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+DFHAFNCP_00699	gene	gpsA
+DFHAFNCP_00700	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+DFHAFNCP_00700	gene	plsY
+DFHAFNCP_00701	CDS	der	GTPase Der
+DFHAFNCP_00701	gene	der
+DFHAFNCP_00702	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+DFHAFNCP_00702	gene	ftnA
+DFHAFNCP_00703	CDS	hypothetical protein
+DFHAFNCP_00703	gene
+DFHAFNCP_00704	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+DFHAFNCP_00704	gene	mnmA
+DFHAFNCP_00705	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+DFHAFNCP_00705	gene	fabM
+DFHAFNCP_00706	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+DFHAFNCP_00706	gene	dcuB
+DFHAFNCP_00707	CDS	pbpF_1	Penicillin-binding protein 1F
+DFHAFNCP_00707	gene	pbpF_1
+DFHAFNCP_00708	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+DFHAFNCP_00708	gene	gyrB
+DFHAFNCP_00709	CDS	rpsJ	30S ribosomal protein S10
+DFHAFNCP_00709	gene	rpsJ
+DFHAFNCP_00710	CDS	rplC	50S ribosomal protein L3
+DFHAFNCP_00710	gene	rplC
+DFHAFNCP_00711	CDS	rplD	50S ribosomal protein L4
+DFHAFNCP_00711	gene	rplD
+DFHAFNCP_00712	CDS	rplW	50S ribosomal protein L23
+DFHAFNCP_00712	gene	rplW
+DFHAFNCP_00713	CDS	rplB	50S ribosomal protein L2
+DFHAFNCP_00713	gene	rplB
+DFHAFNCP_00714	CDS	rpsS	30S ribosomal protein S19
+DFHAFNCP_00714	gene	rpsS
+DFHAFNCP_00715	CDS	rplV	50S ribosomal protein L22
+DFHAFNCP_00715	gene	rplV
+DFHAFNCP_00716	CDS	rpsC	30S ribosomal protein S3
+DFHAFNCP_00716	gene	rpsC
+DFHAFNCP_00717	CDS	rplP	50S ribosomal protein L16
+DFHAFNCP_00717	gene	rplP
+DFHAFNCP_00718	CDS	rpmC	50S ribosomal protein L29
+DFHAFNCP_00718	gene	rpmC
+DFHAFNCP_00719	CDS	rpsQ	30S ribosomal protein S17
+DFHAFNCP_00719	gene	rpsQ
+DFHAFNCP_00720	CDS	rplN	50S ribosomal protein L14
+DFHAFNCP_00720	gene	rplN
+DFHAFNCP_00721	CDS	rplX	50S ribosomal protein L24
+DFHAFNCP_00721	gene	rplX
+DFHAFNCP_00722	CDS	rplE	50S ribosomal protein L5
+DFHAFNCP_00722	gene	rplE
+DFHAFNCP_00723	CDS	rpsN2	Alternate 30S ribosomal protein S14
+DFHAFNCP_00723	gene	rpsN2
+DFHAFNCP_00724	CDS	rpsH	30S ribosomal protein S8
+DFHAFNCP_00724	gene	rpsH
+DFHAFNCP_00725	CDS	rplF	50S ribosomal protein L6
+DFHAFNCP_00725	gene	rplF
+DFHAFNCP_00726	CDS	rplR	50S ribosomal protein L18
+DFHAFNCP_00726	gene	rplR
+DFHAFNCP_00727	CDS	rpsE	30S ribosomal protein S5
+DFHAFNCP_00727	gene	rpsE
+DFHAFNCP_00728	CDS	rpmD	50S ribosomal protein L30
+DFHAFNCP_00728	gene	rpmD
+DFHAFNCP_00729	CDS	rplO	50S ribosomal protein L15
+DFHAFNCP_00729	gene	rplO
+DFHAFNCP_00730	CDS	secY	Protein translocase subunit SecY
+DFHAFNCP_00730	gene	secY
+DFHAFNCP_00731	CDS	adk	2.7.4.3	Adenylate kinase
+DFHAFNCP_00731	gene	adk
+DFHAFNCP_00732	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+DFHAFNCP_00732	gene	map
+DFHAFNCP_00733	CDS	infA	Translation initiation factor IF-1
+DFHAFNCP_00733	gene	infA
+DFHAFNCP_00734	CDS	rpsM	30S ribosomal protein S13
+DFHAFNCP_00734	gene	rpsM
+DFHAFNCP_00735	CDS	rpsK	30S ribosomal protein S11
+DFHAFNCP_00735	gene	rpsK
+DFHAFNCP_00736	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+DFHAFNCP_00736	gene	rpoA
+DFHAFNCP_00737	CDS	rplQ	50S ribosomal protein L17
+DFHAFNCP_00737	gene	rplQ
+DFHAFNCP_00738	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+DFHAFNCP_00738	gene	polC_3
+DFHAFNCP_00739	CDS	ribN	Riboflavin transporter
+DFHAFNCP_00739	gene	ribN
+DFHAFNCP_00740	CDS	hypothetical protein
+DFHAFNCP_00740	gene
+DFHAFNCP_00741	CDS	hypothetical protein
+DFHAFNCP_00741	gene
+DFHAFNCP_00742	tRNA	tRNA-Ser(tga)
+DFHAFNCP_00742	gene
+DFHAFNCP_00743	tRNA	tRNA-Ser(gga)
+DFHAFNCP_00743	gene
+DFHAFNCP_00744	CDS	intQ	Putative defective protein IntQ
+DFHAFNCP_00744	gene	intQ
+DFHAFNCP_00745	CDS	hypothetical protein
+DFHAFNCP_00745	gene
+DFHAFNCP_00746	CDS	hypothetical protein
+DFHAFNCP_00746	gene
+DFHAFNCP_00747	CDS	hypothetical protein
+DFHAFNCP_00747	gene
+DFHAFNCP_00748	CDS	lexA_2	3.4.21.88	LexA repressor
+DFHAFNCP_00748	gene	lexA_2
+DFHAFNCP_00749	CDS	sutR	HTH-type transcriptional regulator SutR
+DFHAFNCP_00749	gene	sutR
+DFHAFNCP_00750	CDS	hypothetical protein
+DFHAFNCP_00750	gene
+DFHAFNCP_00751	CDS	hypothetical protein
+DFHAFNCP_00751	gene
+DFHAFNCP_00752	CDS	hypothetical protein
+DFHAFNCP_00752	gene
+DFHAFNCP_00753	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+DFHAFNCP_00753	gene	csoR_1
+DFHAFNCP_00754	CDS	rnhB	3.1.26.4	Ribonuclease HII
+DFHAFNCP_00754	gene	rnhB
+DFHAFNCP_00755	CDS	rbgA	Ribosome biogenesis GTPase A
+DFHAFNCP_00755	gene	rbgA
+DFHAFNCP_00756	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+DFHAFNCP_00756	gene	pitA
+DFHAFNCP_00757	CDS	hypothetical protein
+DFHAFNCP_00757	gene
+DFHAFNCP_00758	CDS	rbr	Rubrerythrin
+DFHAFNCP_00758	gene	rbr
+DFHAFNCP_00759	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+DFHAFNCP_00759	gene	fpgS
+DFHAFNCP_00760	CDS	valS	6.1.1.9	Valine--tRNA ligase
+DFHAFNCP_00760	gene	valS
+DFHAFNCP_00761	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+DFHAFNCP_00761	gene	ydjZ_2
+DFHAFNCP_00762	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+DFHAFNCP_00762	gene	btuR
+DFHAFNCP_00763	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+DFHAFNCP_00763	gene	menI
+DFHAFNCP_00764	CDS	rnc	3.1.26.3	Ribonuclease 3
+DFHAFNCP_00764	gene	rnc
+DFHAFNCP_00765	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+DFHAFNCP_00765	gene	fabF
+DFHAFNCP_00766	CDS	acpP	Acyl carrier protein
+DFHAFNCP_00766	gene	acpP
+DFHAFNCP_00767	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+DFHAFNCP_00767	gene	fabG
+DFHAFNCP_00768	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+DFHAFNCP_00768	gene	fabD
+DFHAFNCP_00769	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+DFHAFNCP_00769	gene	fabH
+DFHAFNCP_00770	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+DFHAFNCP_00770	gene	plsX
+DFHAFNCP_00771	CDS	fapR	Transcription factor FapR
+DFHAFNCP_00771	gene	fapR
+DFHAFNCP_00772	CDS	hypothetical protein
+DFHAFNCP_00772	gene
+DFHAFNCP_00773	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+DFHAFNCP_00773	gene	pyrE_1
+DFHAFNCP_00774	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+DFHAFNCP_00774	gene	pyrF
+DFHAFNCP_00775	CDS	hypothetical protein
+DFHAFNCP_00775	gene
+DFHAFNCP_00776	CDS	hypothetical protein
+DFHAFNCP_00776	gene
+DFHAFNCP_00777	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+DFHAFNCP_00777	gene	pgaB
+DFHAFNCP_00778	CDS	lytC	3.5.1.28	N-acetylmuramoyl-L-alanine amidase LytC
+DFHAFNCP_00778	gene	lytC
+DFHAFNCP_00779	CDS	hypothetical protein
+DFHAFNCP_00779	gene
+DFHAFNCP_00780	CDS	smpB	SsrA-binding protein
+DFHAFNCP_00780	gene	smpB
+DFHAFNCP_00781	CDS	rnr	3.1.13.1	Ribonuclease R
+DFHAFNCP_00781	gene	rnr
+DFHAFNCP_00782	CDS	secG	putative protein-export membrane protein SecG
+DFHAFNCP_00782	gene	secG
+DFHAFNCP_00783	CDS	hypothetical protein
+DFHAFNCP_00783	gene
+DFHAFNCP_00784	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+DFHAFNCP_00784	gene
+DFHAFNCP_00785	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+DFHAFNCP_00785	gene	mrnC
+DFHAFNCP_00786	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+DFHAFNCP_00786	gene	cysS
+DFHAFNCP_00787	tRNA	tRNA-Ser(gct)
+DFHAFNCP_00787	gene
+DFHAFNCP_00788	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+DFHAFNCP_00788	gene	ddh
+DFHAFNCP_00789	CDS	hypothetical protein
+DFHAFNCP_00789	gene
+DFHAFNCP_00790	CDS	comEC_2	ComE operon protein 3
+DFHAFNCP_00790	gene	comEC_2
+DFHAFNCP_00791	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+DFHAFNCP_00791	gene	nnr
+DFHAFNCP_00792	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+DFHAFNCP_00792	gene	acpS
+DFHAFNCP_00793	CDS	rpsT	30S ribosomal protein S20
+DFHAFNCP_00793	gene	rpsT
+DFHAFNCP_00794	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+DFHAFNCP_00794	gene	purD
+DFHAFNCP_00795	CDS	purH	Bifunctional purine biosynthesis protein PurH
+DFHAFNCP_00795	gene	purH
+DFHAFNCP_00796	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+DFHAFNCP_00796	gene	purN
+DFHAFNCP_00797	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+DFHAFNCP_00797	gene	purM
+DFHAFNCP_00798	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+DFHAFNCP_00798	gene	purF_1
+DFHAFNCP_00799	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+DFHAFNCP_00799	gene	purC
+DFHAFNCP_00800	CDS	purE	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+DFHAFNCP_00800	gene	purE
+DFHAFNCP_00801	CDS	hypothetical protein
+DFHAFNCP_00801	gene
+DFHAFNCP_00802	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+DFHAFNCP_00802	gene	dus
+DFHAFNCP_00803	CDS	tcyJ	L-cystine-binding protein TcyJ
+DFHAFNCP_00803	gene	tcyJ
+DFHAFNCP_00804	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+DFHAFNCP_00804	gene	nfrA2
+DFHAFNCP_00805	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+DFHAFNCP_00805	gene	glnM
+DFHAFNCP_00806	CDS	glnP_2	Glutamine transport system permease protein GlnP
+DFHAFNCP_00806	gene	glnP_2
+DFHAFNCP_00807	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+DFHAFNCP_00807	gene	glnQ_2
+DFHAFNCP_00808	CDS	glnH_2	ABC transporter glutamine-binding protein GlnH
+DFHAFNCP_00808	gene	glnH_2
+DFHAFNCP_00809	CDS	hypothetical protein
+DFHAFNCP_00809	gene
+DFHAFNCP_00810	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+DFHAFNCP_00810	gene	patB
+DFHAFNCP_00811	CDS	yrrB	TPR repeat-containing protein YrrB
+DFHAFNCP_00811	gene	yrrB
+DFHAFNCP_00812	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+DFHAFNCP_00812	gene	ydfG
+DFHAFNCP_00813	tRNA	tRNA-Thr(cgt)
+DFHAFNCP_00813	gene
+DFHAFNCP_00814	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+DFHAFNCP_00814	gene	sodA
+DFHAFNCP_00815	CDS	bioY_2	Biotin transporter BioY
+DFHAFNCP_00815	gene	bioY_2
+DFHAFNCP_00816	CDS	rpsA	30S ribosomal protein S1
+DFHAFNCP_00816	gene	rpsA
+DFHAFNCP_00817	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+DFHAFNCP_00817	gene	addB
+DFHAFNCP_00818	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+DFHAFNCP_00818	gene	addA
+DFHAFNCP_00819	CDS	hypothetical protein
+DFHAFNCP_00819	gene
+DFHAFNCP_00820	CDS	3.5.1.111	2-oxoglutaramate amidase
+DFHAFNCP_00820	gene
+DFHAFNCP_00821	CDS	cirA_2	Colicin I receptor
+DFHAFNCP_00821	gene	cirA_2
+DFHAFNCP_00822	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+DFHAFNCP_00822	gene	mleN_2
+DFHAFNCP_00823	CDS	mntP	putative manganese efflux pump MntP
+DFHAFNCP_00823	gene	mntP
+DFHAFNCP_00824	CDS	hypothetical protein
+DFHAFNCP_00824	gene
+DFHAFNCP_00825	CDS	hypothetical protein
+DFHAFNCP_00825	gene
+DFHAFNCP_00826	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+DFHAFNCP_00826	gene	purL
+DFHAFNCP_00827	CDS	hypothetical protein
+DFHAFNCP_00827	gene
+DFHAFNCP_00828	CDS	hypothetical protein
+DFHAFNCP_00828	gene
+DFHAFNCP_00829	CDS	hypothetical protein
+DFHAFNCP_00829	gene
+DFHAFNCP_00830	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+DFHAFNCP_00830	gene	gluD
+DFHAFNCP_00831	CDS	hypothetical protein
+DFHAFNCP_00831	gene
+DFHAFNCP_00832	CDS	hypothetical protein
+DFHAFNCP_00832	gene
+DFHAFNCP_00833	CDS	dppB	Dipeptide transport system permease protein DppB
+DFHAFNCP_00833	gene	dppB
+DFHAFNCP_00834	CDS	oppC	Oligopeptide transport system permease protein OppC
+DFHAFNCP_00834	gene	oppC
+DFHAFNCP_00835	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+DFHAFNCP_00835	gene	oppD_1
+DFHAFNCP_00836	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+DFHAFNCP_00836	gene	nikE
+DFHAFNCP_00837	CDS	regX3	Sensory transduction protein regX3
+DFHAFNCP_00837	gene	regX3
+DFHAFNCP_00838	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+DFHAFNCP_00838	gene	rsuA
+DFHAFNCP_00839	CDS	artP	Arginine-binding extracellular protein ArtP
+DFHAFNCP_00839	gene	artP
+DFHAFNCP_00840	CDS	fliY_1	L-cystine-binding protein FliY
+DFHAFNCP_00840	gene	fliY_1
+DFHAFNCP_00841	CDS	glnP_3	Glutamine transport system permease protein GlnP
+DFHAFNCP_00841	gene	glnP_3
+DFHAFNCP_00842	CDS	glnQ_3	Glutamine transport ATP-binding protein GlnQ
+DFHAFNCP_00842	gene	glnQ_3
+DFHAFNCP_00843	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+DFHAFNCP_00843	gene	pgcA
+DFHAFNCP_00844	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+DFHAFNCP_00844	gene	galE
+DFHAFNCP_00845	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+DFHAFNCP_00845	gene	gtaB
+DFHAFNCP_00846	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+DFHAFNCP_00846	gene	ugtP
+DFHAFNCP_00847	CDS	hypothetical protein
+DFHAFNCP_00847	gene
+DFHAFNCP_00848	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+DFHAFNCP_00848	gene	purF_2
+DFHAFNCP_00849	CDS	hypothetical protein
+DFHAFNCP_00849	gene
+DFHAFNCP_00850	CDS	hypothetical protein
+DFHAFNCP_00850	gene
+DFHAFNCP_00851	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+DFHAFNCP_00851	gene	hemL
+DFHAFNCP_00852	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+DFHAFNCP_00852	gene	hemB
+DFHAFNCP_00853	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+DFHAFNCP_00853	gene	nasF
+DFHAFNCP_00854	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+DFHAFNCP_00854	gene	hemC
+DFHAFNCP_00855	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+DFHAFNCP_00855	gene	hemA
+DFHAFNCP_00856	CDS	hypothetical protein
+DFHAFNCP_00856	gene
+DFHAFNCP_00857	CDS	hypothetical protein
+DFHAFNCP_00857	gene
+DFHAFNCP_00858	CDS	hypothetical protein
+DFHAFNCP_00858	gene
+DFHAFNCP_00859	CDS	hypothetical protein
+DFHAFNCP_00859	gene
+DFHAFNCP_00860	CDS	hypothetical protein
+DFHAFNCP_00860	gene
+DFHAFNCP_00861	CDS	hypothetical protein
+DFHAFNCP_00861	gene
+DFHAFNCP_00862	CDS	hypothetical protein
+DFHAFNCP_00862	gene
+DFHAFNCP_00863	CDS	hypothetical protein
+DFHAFNCP_00863	gene
+DFHAFNCP_00864	CDS	hypothetical protein
+DFHAFNCP_00864	gene
+DFHAFNCP_00865	CDS	hypothetical protein
+DFHAFNCP_00865	gene
+DFHAFNCP_00866	CDS	hypothetical protein
+DFHAFNCP_00866	gene
+DFHAFNCP_00867	CDS	hypothetical protein
+DFHAFNCP_00867	gene
+DFHAFNCP_00868	CDS	hypothetical protein
+DFHAFNCP_00868	gene
+DFHAFNCP_00869	CDS	hypothetical protein
+DFHAFNCP_00869	gene
+DFHAFNCP_00870	CDS	hypothetical protein
+DFHAFNCP_00870	gene
+DFHAFNCP_00871	CDS	hypothetical protein
+DFHAFNCP_00871	gene
+DFHAFNCP_00872	CDS	xkdM	Phage-like element PBSX protein XkdM
+DFHAFNCP_00872	gene	xkdM
+DFHAFNCP_00873	CDS	hypothetical protein
+DFHAFNCP_00873	gene
+DFHAFNCP_00874	CDS	hypothetical protein
+DFHAFNCP_00874	gene
+DFHAFNCP_00875	CDS	hypothetical protein
+DFHAFNCP_00875	gene
+DFHAFNCP_00876	CDS	hypothetical protein
+DFHAFNCP_00876	gene
+DFHAFNCP_00877	CDS	hypothetical protein
+DFHAFNCP_00877	gene
+DFHAFNCP_00878	CDS	hypothetical protein
+DFHAFNCP_00878	gene
+DFHAFNCP_00879	CDS	hypothetical protein
+DFHAFNCP_00879	gene
+DFHAFNCP_00880	CDS	hypothetical protein
+DFHAFNCP_00880	gene
+DFHAFNCP_00881	CDS	hypothetical protein
+DFHAFNCP_00881	gene
+DFHAFNCP_00882	CDS	hypothetical protein
+DFHAFNCP_00882	gene
+DFHAFNCP_00883	CDS	hypothetical protein
+DFHAFNCP_00883	gene
+DFHAFNCP_00884	CDS	hypothetical protein
+DFHAFNCP_00884	gene
+DFHAFNCP_00885	CDS	hypothetical protein
+DFHAFNCP_00885	gene
+DFHAFNCP_00886	CDS	hypothetical protein
+DFHAFNCP_00886	gene
+DFHAFNCP_00887	CDS	hypothetical protein
+DFHAFNCP_00887	gene
+DFHAFNCP_00888	CDS	fhaC	Filamentous hemagglutinin transporter protein FhaC
+DFHAFNCP_00888	gene	fhaC
+DFHAFNCP_00889	CDS	dnaJ	Chaperone protein DnaJ
+DFHAFNCP_00889	gene	dnaJ
+DFHAFNCP_00890	CDS	dnaK	Chaperone protein DnaK
+DFHAFNCP_00890	gene	dnaK
+DFHAFNCP_00891	CDS	grpE	Protein GrpE
+DFHAFNCP_00891	gene	grpE
+DFHAFNCP_00892	CDS	hrcA	Heat-inducible transcription repressor HrcA
+DFHAFNCP_00892	gene	hrcA
+DFHAFNCP_00893	CDS	hypothetical protein
+DFHAFNCP_00893	gene
+DFHAFNCP_00894	CDS	hypothetical protein
+DFHAFNCP_00894	gene
+DFHAFNCP_00895	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+DFHAFNCP_00895	gene	pdtaR
+DFHAFNCP_00896	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+DFHAFNCP_00896	gene	pdtaS
+DFHAFNCP_00897	CDS	tsaD_2	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+DFHAFNCP_00897	gene	tsaD_2
+DFHAFNCP_00898	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+DFHAFNCP_00898	gene	rimI
+DFHAFNCP_00899	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+DFHAFNCP_00899	gene	tsaB
+DFHAFNCP_00900	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+DFHAFNCP_00900	gene	tsaE
+DFHAFNCP_00901	CDS	hypothetical protein
+DFHAFNCP_00901	gene
+DFHAFNCP_00902	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+DFHAFNCP_00902	gene	gpmA
+DFHAFNCP_00903	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+DFHAFNCP_00903	gene	thiL
+DFHAFNCP_00904	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+DFHAFNCP_00904	gene	pncA
+DFHAFNCP_00905	CDS	hypothetical protein
+DFHAFNCP_00905	gene
+DFHAFNCP_00906	CDS	nth	4.2.99.18	Endonuclease III
+DFHAFNCP_00906	gene	nth
+DFHAFNCP_00907	CDS	ahpF	1.6.99.3	NADH dehydrogenase
+DFHAFNCP_00907	gene	ahpF
+DFHAFNCP_00908	CDS	udk	2.7.1.48	Uridine kinase
+DFHAFNCP_00908	gene	udk
+DFHAFNCP_00909	CDS	hypothetical protein
+DFHAFNCP_00909	gene
+DFHAFNCP_00910	CDS	hypothetical protein
+DFHAFNCP_00910	gene
+DFHAFNCP_00911	CDS	ybaK	4.2.-.-	Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+DFHAFNCP_00911	gene	ybaK
+DFHAFNCP_00912	tRNA	tRNA-Leu(taa)
+DFHAFNCP_00912	gene
+DFHAFNCP_00913	tRNA	tRNA-Cys(gca)
+DFHAFNCP_00913	gene
+DFHAFNCP_00914	tRNA	tRNA-Gly(gcc)
+DFHAFNCP_00914	gene
+DFHAFNCP_00915	tRNA	tRNA-Asp(gtc)
+DFHAFNCP_00915	gene
+DFHAFNCP_00916	tRNA	tRNA-Val(gac)
+DFHAFNCP_00916	gene
+DFHAFNCP_00917	CDS	hypothetical protein
+DFHAFNCP_00917	gene
+DFHAFNCP_00918	CDS	hfq	RNA-binding protein Hfq
+DFHAFNCP_00918	gene	hfq
+DFHAFNCP_00919	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+DFHAFNCP_00919	gene	miaA
+DFHAFNCP_00920	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+DFHAFNCP_00920	gene	rsmJ
+DFHAFNCP_00921	CDS	mutL	DNA mismatch repair protein MutL
+DFHAFNCP_00921	gene	mutL
+DFHAFNCP_00922	CDS	mutS	DNA mismatch repair protein MutS
+DFHAFNCP_00922	gene	mutS
+DFHAFNCP_00923	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+DFHAFNCP_00923	gene	miaB
+DFHAFNCP_00924	CDS	hypothetical protein
+DFHAFNCP_00924	gene
+DFHAFNCP_00925	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+DFHAFNCP_00925	gene	murB_2
+DFHAFNCP_00926	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+DFHAFNCP_00926	gene	fumC
+DFHAFNCP_00927	CDS	dnaX_2	2.7.7.7	DNA polymerase III subunit tau
+DFHAFNCP_00927	gene	dnaX_2
+DFHAFNCP_00928	CDS	Nucleoid-associated protein
+DFHAFNCP_00928	gene
+DFHAFNCP_00929	CDS	recR	Recombination protein RecR
+DFHAFNCP_00929	gene	recR
+DFHAFNCP_00930	CDS	hypothetical protein
+DFHAFNCP_00930	gene
+DFHAFNCP_00931	CDS	hypothetical protein
+DFHAFNCP_00931	gene
+DFHAFNCP_00932	CDS	hypothetical protein
+DFHAFNCP_00932	gene
+DFHAFNCP_00933	CDS	corA	Cobalt/magnesium transport protein CorA
+DFHAFNCP_00933	gene	corA
+DFHAFNCP_00934	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+DFHAFNCP_00934	gene	brnQ
+DFHAFNCP_00935	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+DFHAFNCP_00935	gene	proA
+DFHAFNCP_00936	CDS	hypothetical protein
+DFHAFNCP_00936	gene
+DFHAFNCP_00937	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+DFHAFNCP_00937	gene	rsmG
+DFHAFNCP_00938	CDS	hypothetical protein
+DFHAFNCP_00938	gene
+DFHAFNCP_00939	CDS	hypothetical protein
+DFHAFNCP_00939	gene
+DFHAFNCP_00940	CDS	hypothetical protein
+DFHAFNCP_00940	gene
+DFHAFNCP_00941	CDS	hypothetical protein
+DFHAFNCP_00941	gene
+DFHAFNCP_00942	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+DFHAFNCP_00942	gene
+DFHAFNCP_00943	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+DFHAFNCP_00943	gene	mggB
+DFHAFNCP_00944	CDS	hypothetical protein
+DFHAFNCP_00944	gene
+DFHAFNCP_00945	CDS	hypothetical protein
+DFHAFNCP_00945	gene
+DFHAFNCP_00946	CDS	hypothetical protein
+DFHAFNCP_00946	gene
+DFHAFNCP_00947	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+DFHAFNCP_00947	gene	mnmG
+DFHAFNCP_00948	CDS	hypothetical protein
+DFHAFNCP_00948	gene
+DFHAFNCP_00949	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+DFHAFNCP_00949	gene	bshA
+DFHAFNCP_00950	CDS	icaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+DFHAFNCP_00950	gene	icaB
+DFHAFNCP_00951	CDS	hypothetical protein
+DFHAFNCP_00951	gene
+DFHAFNCP_00952	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+DFHAFNCP_00952	gene	eptC_1
+DFHAFNCP_00953	CDS	hypothetical protein
+DFHAFNCP_00953	gene
+DFHAFNCP_00954	CDS	epsJ	2.4.-.-	putative glycosyltransferase EpsJ
+DFHAFNCP_00954	gene	epsJ
+DFHAFNCP_00955	CDS	hypothetical protein
+DFHAFNCP_00955	gene
+DFHAFNCP_00956	CDS	hypothetical protein
+DFHAFNCP_00956	gene
+DFHAFNCP_00957	CDS	hypothetical protein
+DFHAFNCP_00957	gene
+DFHAFNCP_00958	CDS	hypothetical protein
+DFHAFNCP_00958	gene
+DFHAFNCP_00959	CDS	hypothetical protein
+DFHAFNCP_00959	gene
+DFHAFNCP_00960	CDS	hypothetical protein
+DFHAFNCP_00960	gene
+DFHAFNCP_00961	tRNA	tRNA-Arg(cct)
+DFHAFNCP_00961	gene
+DFHAFNCP_00962	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+DFHAFNCP_00962	gene	aroB
+DFHAFNCP_00963	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+DFHAFNCP_00963	gene	tyrA
+DFHAFNCP_00964	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+DFHAFNCP_00964	gene	ecfA1_2
+DFHAFNCP_00965	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+DFHAFNCP_00965	gene	ecfA2_2
+DFHAFNCP_00966	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+DFHAFNCP_00966	gene	ecfT_2
+DFHAFNCP_00967	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+DFHAFNCP_00967	gene	truA_1
+DFHAFNCP_00968	CDS	hypothetical protein
+DFHAFNCP_00968	gene
+DFHAFNCP_00969	CDS	mdtE	Multidrug resistance protein MdtE
+DFHAFNCP_00969	gene	mdtE
+DFHAFNCP_00970	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+DFHAFNCP_00970	gene	cnrA
+DFHAFNCP_00971	CDS	Putative universal stress protein
+DFHAFNCP_00971	gene
+DFHAFNCP_00972	CDS	Putative universal stress protein
+DFHAFNCP_00972	gene
+DFHAFNCP_00973	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+DFHAFNCP_00973	gene	teaD
+DFHAFNCP_00974	CDS	typA	GTP-binding protein TypA/BipA
+DFHAFNCP_00974	gene	typA
+DFHAFNCP_00975	CDS	hypothetical protein
+DFHAFNCP_00975	gene
+DFHAFNCP_00976	CDS	hypothetical protein
+DFHAFNCP_00976	gene
+DFHAFNCP_00977	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+DFHAFNCP_00977	gene	upp
+DFHAFNCP_00978	CDS	hypothetical protein
+DFHAFNCP_00978	gene
+DFHAFNCP_00979	CDS	potE_2	Putrescine transporter PotE
+DFHAFNCP_00979	gene	potE_2
+DFHAFNCP_00980	CDS	hypothetical protein
+DFHAFNCP_00980	gene
+DFHAFNCP_00981	CDS	greA	Transcription elongation factor GreA
+DFHAFNCP_00981	gene	greA
+DFHAFNCP_00982	CDS	hypothetical protein
+DFHAFNCP_00982	gene
+DFHAFNCP_00983	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+DFHAFNCP_00983	gene	rlmCD
+DFHAFNCP_00984	CDS	hypothetical protein
+DFHAFNCP_00984	gene
+DFHAFNCP_00985	CDS	hypothetical protein
+DFHAFNCP_00985	gene
+DFHAFNCP_00986	CDS	3.6.5.5	Bacterial dynamin-like protein
+DFHAFNCP_00986	gene
+DFHAFNCP_00987	CDS	hypothetical protein
+DFHAFNCP_00987	gene
+DFHAFNCP_00988	CDS	hypothetical protein
+DFHAFNCP_00988	gene
+DFHAFNCP_00989	CDS	yobL	3.1.-.-	Ribonuclease YobL
+DFHAFNCP_00989	gene	yobL
+DFHAFNCP_00990	CDS	hypothetical protein
+DFHAFNCP_00990	gene
+DFHAFNCP_00991	CDS	hypothetical protein
+DFHAFNCP_00991	gene
+DFHAFNCP_00992	CDS	hypothetical protein
+DFHAFNCP_00992	gene
+DFHAFNCP_00993	CDS	hypothetical protein
+DFHAFNCP_00993	gene
+DFHAFNCP_00994	CDS	hypothetical protein
+DFHAFNCP_00994	gene
+DFHAFNCP_00995	CDS	hypothetical protein
+DFHAFNCP_00995	gene
+DFHAFNCP_00996	CDS	hypothetical protein
+DFHAFNCP_00996	gene
+DFHAFNCP_00997	CDS	hypothetical protein
+DFHAFNCP_00997	gene
+DFHAFNCP_00998	CDS	hypothetical protein
+DFHAFNCP_00998	gene
+DFHAFNCP_00999	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+DFHAFNCP_00999	gene	ldhB_2
+DFHAFNCP_01000	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+DFHAFNCP_01000	gene	cfiB
+DFHAFNCP_01001	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+DFHAFNCP_01001	gene	dfx
+DFHAFNCP_01002	CDS	rd	1.-.-.-	Rubredoxin
+DFHAFNCP_01002	gene	rd
+DFHAFNCP_01003	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+DFHAFNCP_01003	gene	rpoB
+DFHAFNCP_01004	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+DFHAFNCP_01004	gene	rpoC
+DFHAFNCP_01005	CDS	hypothetical protein
+DFHAFNCP_01005	gene
+DFHAFNCP_01006	CDS	sufD	FeS cluster assembly protein SufD
+DFHAFNCP_01006	gene	sufD
+DFHAFNCP_01007	CDS	sufB	FeS cluster assembly protein SufB
+DFHAFNCP_01007	gene	sufB
+DFHAFNCP_01008	CDS	sufC	Vegetative protein 296
+DFHAFNCP_01008	gene	sufC
+DFHAFNCP_01009	CDS	glnH_3	Glutamine-binding periplasmic protein
+DFHAFNCP_01009	gene	glnH_3
+DFHAFNCP_01010	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+DFHAFNCP_01010	gene	hypE
+DFHAFNCP_01011	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+DFHAFNCP_01011	gene	hypD
+DFHAFNCP_01012	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+DFHAFNCP_01012	gene	hypC
+DFHAFNCP_01013	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+DFHAFNCP_01013	gene	hypF
+DFHAFNCP_01014	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+DFHAFNCP_01014	gene	hypB
+DFHAFNCP_01015	CDS	hypA	hydrogenase nickel incorporation protein HypA
+DFHAFNCP_01015	gene	hypA
+DFHAFNCP_01016	CDS	ndhI	1.6.5.-	NAD(P)H-quinone oxidoreductase subunit I
+DFHAFNCP_01016	gene	ndhI
+DFHAFNCP_01017	CDS	hycE	Formate hydrogenlyase subunit 5
+DFHAFNCP_01017	gene	hycE
+DFHAFNCP_01018	CDS	hypothetical protein
+DFHAFNCP_01018	gene
+DFHAFNCP_01019	CDS	hycG	Formate hydrogenlyase subunit 7
+DFHAFNCP_01019	gene	hycG
+DFHAFNCP_01020	CDS	hycD	Formate hydrogenlyase subunit 4
+DFHAFNCP_01020	gene	hycD
+DFHAFNCP_01021	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+DFHAFNCP_01021	gene	mnhA1
+DFHAFNCP_01022	CDS	nikB	Nickel transport system permease protein NikB
+DFHAFNCP_01022	gene	nikB
+DFHAFNCP_01023	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+DFHAFNCP_01023	gene	ddpC
+DFHAFNCP_01024	CDS	nikA	Nickel-binding periplasmic protein
+DFHAFNCP_01024	gene	nikA
+DFHAFNCP_01025	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+DFHAFNCP_01025	gene	oppD_2
+DFHAFNCP_01026	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+DFHAFNCP_01026	gene	oppF_1
+DFHAFNCP_01027	CDS	hypothetical protein
+DFHAFNCP_01027	gene
+DFHAFNCP_01028	CDS	hypothetical protein
+DFHAFNCP_01028	gene
+DFHAFNCP_01029	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+DFHAFNCP_01029	gene	bcrC
+DFHAFNCP_01030	CDS	hypothetical protein
+DFHAFNCP_01030	gene
+DFHAFNCP_01031	CDS	hypothetical protein
+DFHAFNCP_01031	gene
+DFHAFNCP_01032	CDS	hypothetical protein
+DFHAFNCP_01032	gene
+DFHAFNCP_01033	CDS	hypothetical protein
+DFHAFNCP_01033	gene
+DFHAFNCP_01034	CDS	hypothetical protein
+DFHAFNCP_01034	gene
+DFHAFNCP_01035	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+DFHAFNCP_01035	gene	mutX
+DFHAFNCP_01036	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+DFHAFNCP_01036	gene	mutY
+DFHAFNCP_01037	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DFHAFNCP_01037	gene	cpdA_2
+DFHAFNCP_01038	CDS	hypothetical protein
+DFHAFNCP_01038	gene
+DFHAFNCP_01039	CDS	hypothetical protein
+DFHAFNCP_01039	gene
+DFHAFNCP_01040	CDS	hypothetical protein
+DFHAFNCP_01040	gene
+DFHAFNCP_01041	CDS	hypothetical protein
+DFHAFNCP_01041	gene
+DFHAFNCP_01042	CDS	hypothetical protein
+DFHAFNCP_01042	gene
+DFHAFNCP_01043	CDS	hypothetical protein
+DFHAFNCP_01043	gene
+DFHAFNCP_01044	CDS	hypothetical protein
+DFHAFNCP_01044	gene
+DFHAFNCP_01045	CDS	hypothetical protein
+DFHAFNCP_01045	gene
+DFHAFNCP_01046	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+DFHAFNCP_01046	gene	polC_4
+DFHAFNCP_01047	CDS	hypothetical protein
+DFHAFNCP_01047	gene
+DFHAFNCP_01048	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+DFHAFNCP_01048	gene	ybiH
+DFHAFNCP_01049	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+DFHAFNCP_01049	gene	hadI
+DFHAFNCP_01050	CDS	hypothetical protein
+DFHAFNCP_01050	gene
+DFHAFNCP_01051	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+DFHAFNCP_01051	gene	fas6
+DFHAFNCP_01052	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+DFHAFNCP_01052	gene	rplGB
+DFHAFNCP_01053	CDS	rpsL	30S ribosomal protein S12
+DFHAFNCP_01053	gene	rpsL
+DFHAFNCP_01054	CDS	rpsG	30S ribosomal protein S7
+DFHAFNCP_01054	gene	rpsG
+DFHAFNCP_01055	CDS	fusA	Elongation factor G
+DFHAFNCP_01055	gene	fusA
+DFHAFNCP_01056	CDS	hypothetical protein
+DFHAFNCP_01056	gene
+DFHAFNCP_01057	CDS	yknY_2	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+DFHAFNCP_01057	gene	yknY_2
+DFHAFNCP_01058	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+DFHAFNCP_01058	gene	macB_2
+DFHAFNCP_01059	CDS	macB_3	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+DFHAFNCP_01059	gene	macB_3
+DFHAFNCP_01060	CDS	hypothetical protein
+DFHAFNCP_01060	gene
+DFHAFNCP_01061	CDS	tpd	34 kDa membrane antigen
+DFHAFNCP_01061	gene	tpd
+DFHAFNCP_01062	CDS	efeU	Ferrous iron permease EfeU
+DFHAFNCP_01062	gene	efeU
+DFHAFNCP_01063	CDS	hypothetical protein
+DFHAFNCP_01063	gene
+DFHAFNCP_01064	CDS	hypothetical protein
+DFHAFNCP_01064	gene
+DFHAFNCP_01065	CDS	exbB_2	Biopolymer transport protein ExbB
+DFHAFNCP_01065	gene	exbB_2
+DFHAFNCP_01066	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+DFHAFNCP_01066	gene	apbE_1
+DFHAFNCP_01067	CDS	hypothetical protein
+DFHAFNCP_01067	gene
+DFHAFNCP_01068	CDS	hypothetical protein
+DFHAFNCP_01068	gene
+DFHAFNCP_01069	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+DFHAFNCP_01069	gene	frdA
+DFHAFNCP_01070	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+DFHAFNCP_01070	gene	frdB
+DFHAFNCP_01071	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+DFHAFNCP_01071	gene	apbE_2
+DFHAFNCP_01072	tRNA	tRNA-Gln(ttg)
+DFHAFNCP_01072	gene
+DFHAFNCP_01073	tRNA	tRNA-His(gtg)
+DFHAFNCP_01073	gene
+DFHAFNCP_01074	CDS	hypothetical protein
+DFHAFNCP_01074	gene
+DFHAFNCP_01075	CDS	cas2_1	3.1.-.-	CRISPR-associated endoribonuclease Cas2
+DFHAFNCP_01075	gene	cas2_1
+DFHAFNCP_01076	CDS	cas1_1	3.1.-.-	CRISPR-associated endonuclease Cas1
+DFHAFNCP_01076	gene	cas1_1
+DFHAFNCP_01077	CDS	cas9	3.1.-.-	CRISPR-associated endonuclease Cas9
+DFHAFNCP_01077	gene	cas9
+DFHAFNCP_01078	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+DFHAFNCP_01078	gene	fchA
+DFHAFNCP_01079	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+DFHAFNCP_01079	gene	clcA
+DFHAFNCP_01080	CDS	hypothetical protein
+DFHAFNCP_01080	gene
+DFHAFNCP_01081	CDS	hypothetical protein
+DFHAFNCP_01081	gene
+DFHAFNCP_01082	CDS	hypothetical protein
+DFHAFNCP_01082	gene
+DFHAFNCP_01083	CDS	hypothetical protein
+DFHAFNCP_01083	gene
+DFHAFNCP_01084	CDS	hypothetical protein
+DFHAFNCP_01084	gene
+DFHAFNCP_01085	CDS	hypothetical protein
+DFHAFNCP_01085	gene
+DFHAFNCP_01086	CDS	hypothetical protein
+DFHAFNCP_01086	gene
+DFHAFNCP_01087	CDS	hypothetical protein
+DFHAFNCP_01087	gene
+DFHAFNCP_01088	CDS	hypothetical protein
+DFHAFNCP_01088	gene
+DFHAFNCP_01089	CDS	hypothetical protein
+DFHAFNCP_01089	gene
+DFHAFNCP_01090	CDS	hypothetical protein
+DFHAFNCP_01090	gene
+DFHAFNCP_01091	CDS	hypothetical protein
+DFHAFNCP_01091	gene
+DFHAFNCP_01092	CDS	hypothetical protein
+DFHAFNCP_01092	gene
+DFHAFNCP_01093	CDS	mdtN	Multidrug resistance protein MdtN
+DFHAFNCP_01093	gene	mdtN
+DFHAFNCP_01094	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+DFHAFNCP_01094	gene	ybhF
+DFHAFNCP_01095	CDS	ybhS	Inner membrane transport permease YbhS
+DFHAFNCP_01095	gene	ybhS
+DFHAFNCP_01096	CDS	ybhR	Inner membrane transport permease YbhR
+DFHAFNCP_01096	gene	ybhR
+DFHAFNCP_01097	CDS	yttP	putative HTH-type transcriptional regulator YttP
+DFHAFNCP_01097	gene	yttP
+DFHAFNCP_01098	CDS	atpC	ATP synthase epsilon chain
+DFHAFNCP_01098	gene	atpC
+DFHAFNCP_01099	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+DFHAFNCP_01099	gene	atpD
+DFHAFNCP_01100	CDS	atpG	ATP synthase gamma chain
+DFHAFNCP_01100	gene	atpG
+DFHAFNCP_01101	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+DFHAFNCP_01101	gene	atpA
+DFHAFNCP_01102	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+DFHAFNCP_01102	gene	atpH
+DFHAFNCP_01103	CDS	atpF	ATP synthase subunit b
+DFHAFNCP_01103	gene	atpF
+DFHAFNCP_01104	CDS	atpE	ATP synthase subunit c
+DFHAFNCP_01104	gene	atpE
+DFHAFNCP_01105	CDS	atpB	ATP synthase subunit a
+DFHAFNCP_01105	gene	atpB
+DFHAFNCP_01106	CDS	hypothetical protein
+DFHAFNCP_01106	gene
+DFHAFNCP_01107	CDS	hypothetical protein
+DFHAFNCP_01107	gene
+DFHAFNCP_01108	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+DFHAFNCP_01108	gene	mnaA
+DFHAFNCP_01109	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+DFHAFNCP_01109	gene	tagO
+DFHAFNCP_01110	CDS	hypothetical protein
+DFHAFNCP_01110	gene
+DFHAFNCP_01111	CDS	yidC	Membrane protein insertase YidC
+DFHAFNCP_01111	gene	yidC
+DFHAFNCP_01112	CDS	yidD	Putative membrane protein insertion efficiency factor
+DFHAFNCP_01112	gene	yidD
+DFHAFNCP_01113	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+DFHAFNCP_01113	gene	rnpA
+DFHAFNCP_01114	CDS	rpmH	50S ribosomal protein L34
+DFHAFNCP_01114	gene	rpmH
+DFHAFNCP_01115	CDS	hypothetical protein
+DFHAFNCP_01115	gene
+DFHAFNCP_01116	CDS	hypothetical protein
+DFHAFNCP_01116	gene
+DFHAFNCP_01117	CDS	hypothetical protein
+DFHAFNCP_01117	gene
+DFHAFNCP_01118	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+DFHAFNCP_01118	gene	gppA
+DFHAFNCP_01119	CDS	ppk	2.7.4.1	Polyphosphate kinase
+DFHAFNCP_01119	gene	ppk
+DFHAFNCP_01120	CDS	yocH_2	Cell wall-binding protein YocH
+DFHAFNCP_01120	gene	yocH_2
+DFHAFNCP_01121	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+DFHAFNCP_01121	gene	lspA
+DFHAFNCP_01122	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+DFHAFNCP_01122	gene	rluD_1
+DFHAFNCP_01123	CDS	3.4.11.-	putative aminopeptidase
+DFHAFNCP_01123	gene
+DFHAFNCP_01124	tmRNA	ssrA	transfer-messenger RNA, SsrA
+DFHAFNCP_01124	gene	ssrA
+DFHAFNCP_01125	CDS	trxA_2	Thioredoxin
+DFHAFNCP_01125	gene	trxA_2
+DFHAFNCP_01126	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+DFHAFNCP_01126	gene	thiM
+DFHAFNCP_01127	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+DFHAFNCP_01127	gene	thiE
+DFHAFNCP_01128	CDS	cirA_3	Colicin I receptor
+DFHAFNCP_01128	gene	cirA_3
+DFHAFNCP_01129	CDS	hypothetical protein
+DFHAFNCP_01129	gene
+DFHAFNCP_01130	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+DFHAFNCP_01130	gene	nrdG
+DFHAFNCP_01131	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+DFHAFNCP_01131	gene	nrdD
+DFHAFNCP_01132	CDS	pbpF_2	Penicillin-binding protein 1F
+DFHAFNCP_01132	gene	pbpF_2
+DFHAFNCP_01133	CDS	futA1_2	Iron uptake protein A1
+DFHAFNCP_01133	gene	futA1_2
+DFHAFNCP_01134	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+DFHAFNCP_01134	gene	ydcU
+DFHAFNCP_01135	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+DFHAFNCP_01135	gene	potA_1
+DFHAFNCP_01136	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+DFHAFNCP_01136	gene	bcp
+DFHAFNCP_01137	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+DFHAFNCP_01137	gene	braC
+DFHAFNCP_01138	CDS	hypothetical protein
+DFHAFNCP_01138	gene
+DFHAFNCP_01139	CDS	26 kDa periplasmic immunogenic protein
+DFHAFNCP_01139	gene
+DFHAFNCP_01140	CDS	rpmG2	50S ribosomal protein L33 2
+DFHAFNCP_01140	gene	rpmG2
+DFHAFNCP_01141	CDS	secE	Protein translocase subunit SecE
+DFHAFNCP_01141	gene	secE
+DFHAFNCP_01142	CDS	nusG	Transcription termination/antitermination protein NusG
+DFHAFNCP_01142	gene	nusG
+DFHAFNCP_01143	CDS	rplK	50S ribosomal protein L11
+DFHAFNCP_01143	gene	rplK
+DFHAFNCP_01144	CDS	rplA	50S ribosomal protein L1
+DFHAFNCP_01144	gene	rplA
+DFHAFNCP_01145	CDS	rplJ	50S ribosomal protein L10
+DFHAFNCP_01145	gene	rplJ
+DFHAFNCP_01146	CDS	rplL	50S ribosomal protein L7/L12
+DFHAFNCP_01146	gene	rplL
+DFHAFNCP_01147	CDS	btuB	Vitamin B12 transporter BtuB
+DFHAFNCP_01147	gene	btuB
+DFHAFNCP_01148	CDS	hypothetical protein
+DFHAFNCP_01148	gene
+DFHAFNCP_01149	CDS	hypothetical protein
+DFHAFNCP_01149	gene
+DFHAFNCP_01150	CDS	hypothetical protein
+DFHAFNCP_01150	gene
+DFHAFNCP_01151	CDS	por	1.2.7.1	Pyruvate synthase
+DFHAFNCP_01151	gene	por
+DFHAFNCP_01152	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+DFHAFNCP_01152	gene	gyrA
+DFHAFNCP_01153	CDS	hypothetical protein
+DFHAFNCP_01153	gene
+DFHAFNCP_01154	CDS	hypothetical protein
+DFHAFNCP_01154	gene
+DFHAFNCP_01155	CDS	recF_2	DNA replication and repair protein RecF
+DFHAFNCP_01155	gene	recF_2
+DFHAFNCP_01156	CDS	hypothetical protein
+DFHAFNCP_01156	gene
+DFHAFNCP_01157	CDS	hypothetical protein
+DFHAFNCP_01157	gene
+DFHAFNCP_01158	CDS	hypothetical protein
+DFHAFNCP_01158	gene
+DFHAFNCP_01159	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+DFHAFNCP_01159	gene	draG
+DFHAFNCP_01160	CDS	hypothetical protein
+DFHAFNCP_01160	gene
+DFHAFNCP_01161	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+DFHAFNCP_01161	gene	gabR
+DFHAFNCP_01162	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+DFHAFNCP_01162	gene	lpxA
+DFHAFNCP_01163	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+DFHAFNCP_01163	gene	fabZ
+DFHAFNCP_01164	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+DFHAFNCP_01164	gene	lpxC
+DFHAFNCP_01165	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+DFHAFNCP_01165	gene	madA
+DFHAFNCP_01166	CDS	hypothetical protein
+DFHAFNCP_01166	gene
+DFHAFNCP_01167	CDS	Barstar
+DFHAFNCP_01167	gene
+DFHAFNCP_01168	CDS	3.1.27.-	Ribonuclease
+DFHAFNCP_01168	gene
+DFHAFNCP_01169	CDS	gltC_2	HTH-type transcriptional regulator GltC
+DFHAFNCP_01169	gene	gltC_2
+DFHAFNCP_01170	CDS	tal	2.2.1.2	Transaldolase
+DFHAFNCP_01170	gene	tal
+DFHAFNCP_01171	CDS	hypothetical protein
+DFHAFNCP_01171	gene
+DFHAFNCP_01172	CDS	hypothetical protein
+DFHAFNCP_01172	gene
+DFHAFNCP_01173	CDS	nfo	3.1.21.2	putative endonuclease 4
+DFHAFNCP_01173	gene	nfo
+DFHAFNCP_01174	CDS	hypothetical protein
+DFHAFNCP_01174	gene
+DFHAFNCP_01175	CDS	5.1.3.2	UDP-glucose 4-epimerase
+DFHAFNCP_01175	gene
+DFHAFNCP_01176	CDS	arnT_3	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+DFHAFNCP_01176	gene	arnT_3
+DFHAFNCP_01177	CDS	hypothetical protein
+DFHAFNCP_01177	gene
+DFHAFNCP_01178	CDS	hypothetical protein
+DFHAFNCP_01178	gene
+DFHAFNCP_01179	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+DFHAFNCP_01179	gene	dgt
+DFHAFNCP_01180	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+DFHAFNCP_01180	gene	menH
+DFHAFNCP_01181	CDS	tetA	Tetracycline resistance protein, class B
+DFHAFNCP_01181	gene	tetA
+DFHAFNCP_01182	CDS	hypothetical protein
+DFHAFNCP_01182	gene
+DFHAFNCP_01183	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+DFHAFNCP_01183	gene	aldA
+DFHAFNCP_01184	CDS	3.4.21.-	putative peptidase
+DFHAFNCP_01184	gene
+DFHAFNCP_01185	CDS	hypothetical protein
+DFHAFNCP_01185	gene
+DFHAFNCP_01186	CDS	hypothetical protein
+DFHAFNCP_01186	gene
+DFHAFNCP_01187	CDS	perR_1	Peroxide operon regulator
+DFHAFNCP_01187	gene	perR_1
+DFHAFNCP_01188	CDS	hypothetical protein
+DFHAFNCP_01188	gene
+DFHAFNCP_01189	CDS	hypothetical protein
+DFHAFNCP_01189	gene
+DFHAFNCP_01190	CDS	hypothetical protein
+DFHAFNCP_01190	gene
+DFHAFNCP_01191	CDS	htpX_2	3.4.24.-	Protease HtpX
+DFHAFNCP_01191	gene	htpX_2
+DFHAFNCP_01192	CDS	trkH	Trk system potassium uptake protein TrkH
+DFHAFNCP_01192	gene	trkH
+DFHAFNCP_01193	CDS	trkA	Trk system potassium uptake protein TrkA
+DFHAFNCP_01193	gene	trkA
+DFHAFNCP_01194	CDS	hypothetical protein
+DFHAFNCP_01194	gene
+DFHAFNCP_01195	CDS	hypothetical protein
+DFHAFNCP_01195	gene
+DFHAFNCP_01196	CDS	hypothetical protein
+DFHAFNCP_01196	gene
+DFHAFNCP_01197	CDS	hypothetical protein
+DFHAFNCP_01197	gene
+DFHAFNCP_01198	CDS	hypothetical protein
+DFHAFNCP_01198	gene
+DFHAFNCP_01199	CDS	hypothetical protein
+DFHAFNCP_01199	gene
+DFHAFNCP_01200	CDS	2.4.-.-	putative glycosyltransferase
+DFHAFNCP_01200	gene
+DFHAFNCP_01201	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+DFHAFNCP_01201	gene	mtnW
+DFHAFNCP_01202	CDS	hypothetical protein
+DFHAFNCP_01202	gene
+DFHAFNCP_01203	CDS	engB	putative GTP-binding protein EngB
+DFHAFNCP_01203	gene	engB
+DFHAFNCP_01204	CDS	lon1	3.4.21.53	Lon protease 1
+DFHAFNCP_01204	gene	lon1
+DFHAFNCP_01205	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+DFHAFNCP_01205	gene	clpX
+DFHAFNCP_01206	CDS	hypothetical protein
+DFHAFNCP_01206	gene
+DFHAFNCP_01207	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+DFHAFNCP_01207	gene
+DFHAFNCP_01208	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+DFHAFNCP_01208	gene	eptC_2
+DFHAFNCP_01209	CDS	tfdR	HTH-type transcriptional regulator TdfR
+DFHAFNCP_01209	gene	tfdR
+DFHAFNCP_01210	CDS	hypothetical protein
+DFHAFNCP_01210	gene
+DFHAFNCP_01211	CDS	hypothetical protein
+DFHAFNCP_01211	gene
+DFHAFNCP_01212	CDS	hypothetical protein
+DFHAFNCP_01212	gene
+DFHAFNCP_01213	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+DFHAFNCP_01213	gene	msrA
+DFHAFNCP_01214	CDS	argK	3.6.5.-	GTPase ArgK
+DFHAFNCP_01214	gene	argK
+DFHAFNCP_01215	CDS	mutB	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+DFHAFNCP_01215	gene	mutB
+DFHAFNCP_01216	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+DFHAFNCP_01216	gene	dsbD
+DFHAFNCP_01217	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+DFHAFNCP_01217	gene	msrAB_1
+DFHAFNCP_01218	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+DFHAFNCP_01218	gene	msrAB_2
+DFHAFNCP_01219	CDS	hypothetical protein
+DFHAFNCP_01219	gene
+DFHAFNCP_01220	CDS	gcdB	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+DFHAFNCP_01220	gene	gcdB
+DFHAFNCP_01221	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+DFHAFNCP_01221	gene	apeA
+DFHAFNCP_01222	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+DFHAFNCP_01222	gene	siaM
+DFHAFNCP_01223	CDS	hypothetical protein
+DFHAFNCP_01223	gene
+DFHAFNCP_01224	CDS	hypothetical protein
+DFHAFNCP_01224	gene
+DFHAFNCP_01225	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+DFHAFNCP_01225	gene	frp
+DFHAFNCP_01226	CDS	orr	5.1.1.12	Ornithine racemase
+DFHAFNCP_01226	gene	orr
+DFHAFNCP_01227	CDS	alsT_1	Amino-acid carrier protein AlsT
+DFHAFNCP_01227	gene	alsT_1
+DFHAFNCP_01228	CDS	yigZ	IMPACT family member YigZ
+DFHAFNCP_01228	gene	yigZ
+DFHAFNCP_01229	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+DFHAFNCP_01229	gene	esiB_1
+DFHAFNCP_01230	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+DFHAFNCP_01230	gene	korB
+DFHAFNCP_01231	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+DFHAFNCP_01231	gene	korA
+DFHAFNCP_01232	CDS	hypothetical protein
+DFHAFNCP_01232	gene
+DFHAFNCP_01233	CDS	gspF	Putative type II secretion system protein F
+DFHAFNCP_01233	gene	gspF
+DFHAFNCP_01234	CDS	pilT	Twitching mobility protein
+DFHAFNCP_01234	gene	pilT
+DFHAFNCP_01235	CDS	gspE	Putative type II secretion system protein E
+DFHAFNCP_01235	gene	gspE
+DFHAFNCP_01236	CDS	hypothetical protein
+DFHAFNCP_01236	gene
+DFHAFNCP_01237	CDS	hypothetical protein
+DFHAFNCP_01237	gene
+DFHAFNCP_01238	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+DFHAFNCP_01238	gene	yfkJ
+DFHAFNCP_01239	CDS	fliU	Flagellar biosynthetic protein FliU
+DFHAFNCP_01239	gene	fliU
+DFHAFNCP_01240	CDS	hypothetical protein
+DFHAFNCP_01240	gene
+DFHAFNCP_01241	CDS	hypothetical protein
+DFHAFNCP_01241	gene
+DFHAFNCP_01242	CDS	hypothetical protein
+DFHAFNCP_01242	gene
+DFHAFNCP_01243	CDS	gsiC	Glutathione transport system permease protein GsiC
+DFHAFNCP_01243	gene	gsiC
+DFHAFNCP_01244	CDS	gsiD	Glutathione transport system permease protein GsiD
+DFHAFNCP_01244	gene	gsiD
+DFHAFNCP_01245	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+DFHAFNCP_01245	gene	ddpA_1
+DFHAFNCP_01246	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+DFHAFNCP_01246	gene	oppD_3
+DFHAFNCP_01247	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+DFHAFNCP_01247	gene	oppF_2
+DFHAFNCP_01248	CDS	hypothetical protein
+DFHAFNCP_01248	gene
+DFHAFNCP_01249	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+DFHAFNCP_01249	gene	bioF
+DFHAFNCP_01250	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+DFHAFNCP_01250	gene	bioW
+DFHAFNCP_01251	CDS	rplI	50S ribosomal protein L9
+DFHAFNCP_01251	gene	rplI
+DFHAFNCP_01252	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+DFHAFNCP_01252	gene	gdpP
+DFHAFNCP_01253	CDS	hypothetical protein
+DFHAFNCP_01253	gene
+DFHAFNCP_01254	CDS	rnjA	3.1.-.-	Ribonuclease J1
+DFHAFNCP_01254	gene	rnjA
+DFHAFNCP_01255	CDS	hypothetical protein
+DFHAFNCP_01255	gene
+DFHAFNCP_01256	CDS	hypothetical protein
+DFHAFNCP_01256	gene
+DFHAFNCP_01257	CDS	hypothetical protein
+DFHAFNCP_01257	gene
+DFHAFNCP_01258	CDS	hypothetical protein
+DFHAFNCP_01258	gene
+DFHAFNCP_01259	CDS	hypothetical protein
+DFHAFNCP_01259	gene
+DFHAFNCP_01260	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+DFHAFNCP_01260	gene	folE
+DFHAFNCP_01261	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+DFHAFNCP_01261	gene	queE
+DFHAFNCP_01262	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+DFHAFNCP_01262	gene	queD
+DFHAFNCP_01263	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+DFHAFNCP_01263	gene	queC
+DFHAFNCP_01264	CDS	hypothetical protein
+DFHAFNCP_01264	gene
+DFHAFNCP_01265	tRNA	tRNA-Ala(cgc)
+DFHAFNCP_01265	gene
+DFHAFNCP_01266	CDS	metQ	D-methionine-binding lipoprotein MetQ
+DFHAFNCP_01266	gene	metQ
+DFHAFNCP_01267	CDS	pheA	P-protein
+DFHAFNCP_01267	gene	pheA
+DFHAFNCP_01268	CDS	hypothetical protein
+DFHAFNCP_01268	gene
+DFHAFNCP_01269	CDS	hypothetical protein
+DFHAFNCP_01269	gene
+DFHAFNCP_01270	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+DFHAFNCP_01270	gene	truA_2
+DFHAFNCP_01271	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+DFHAFNCP_01271	gene	yidA_2
+DFHAFNCP_01272	CDS	yvcJ	Nucleotide-binding protein YvcJ
+DFHAFNCP_01272	gene	yvcJ
+DFHAFNCP_01273	CDS	Gluconeogenesis factor
+DFHAFNCP_01273	gene
+DFHAFNCP_01274	CDS	whiA	Putative sporulation transcription regulator WhiA
+DFHAFNCP_01274	gene	whiA
+DFHAFNCP_01275	CDS	hypothetical protein
+DFHAFNCP_01275	gene
+DFHAFNCP_01276	CDS	hypothetical protein
+DFHAFNCP_01276	gene
+DFHAFNCP_01277	tRNA	tRNA-Thr(tgt)
+DFHAFNCP_01277	gene
+DFHAFNCP_01278	tRNA	tRNA-Tyr(gta)
+DFHAFNCP_01278	gene
+DFHAFNCP_01279	tRNA	tRNA-Met(cat)
+DFHAFNCP_01279	gene
+DFHAFNCP_01280	tRNA	tRNA-Thr(ggt)
+DFHAFNCP_01280	gene
+DFHAFNCP_01281	tRNA	tRNA-Met(cat)
+DFHAFNCP_01281	gene
+DFHAFNCP_01282	CDS	hypothetical protein
+DFHAFNCP_01282	gene
+DFHAFNCP_01283	CDS	mntB	Manganese transport system membrane protein MntB
+DFHAFNCP_01283	gene	mntB
+DFHAFNCP_01284	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+DFHAFNCP_01284	gene	znuC_1
+DFHAFNCP_01285	CDS	troA	Periplasmic zinc-binding protein TroA
+DFHAFNCP_01285	gene	troA
+DFHAFNCP_01286	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+DFHAFNCP_01286	gene	lcfB
+DFHAFNCP_01287	CDS	hypothetical protein
+DFHAFNCP_01287	gene
+DFHAFNCP_01288	CDS	hypothetical protein
+DFHAFNCP_01288	gene
+DFHAFNCP_01289	CDS	hypothetical protein
+DFHAFNCP_01289	gene
+DFHAFNCP_01290	CDS	hypothetical protein
+DFHAFNCP_01290	gene
+DFHAFNCP_01291	CDS	hypothetical protein
+DFHAFNCP_01291	gene
+DFHAFNCP_01292	CDS	hypothetical protein
+DFHAFNCP_01292	gene
+DFHAFNCP_01293	CDS	alsT_2	Amino-acid carrier protein AlsT
+DFHAFNCP_01293	gene	alsT_2
+DFHAFNCP_01294	CDS	alsT_3	Amino-acid carrier protein AlsT
+DFHAFNCP_01294	gene	alsT_3
+DFHAFNCP_01295	CDS	hypothetical protein
+DFHAFNCP_01295	gene
+DFHAFNCP_01296	CDS	gltP	Proton/glutamate-aspartate symporter
+DFHAFNCP_01296	gene	gltP
+DFHAFNCP_01297	CDS	rhaS	HTH-type transcriptional activator RhaS
+DFHAFNCP_01297	gene	rhaS
+DFHAFNCP_01298	CDS	mrgA	Metalloregulation DNA-binding stress protein
+DFHAFNCP_01298	gene	mrgA
+DFHAFNCP_01299	CDS	hypothetical protein
+DFHAFNCP_01299	gene
+DFHAFNCP_01300	CDS	hypothetical protein
+DFHAFNCP_01300	gene
+DFHAFNCP_01301	CDS	hypothetical protein
+DFHAFNCP_01301	gene
+DFHAFNCP_01302	CDS	hypothetical protein
+DFHAFNCP_01302	gene
+DFHAFNCP_01303	CDS	hypothetical protein
+DFHAFNCP_01303	gene
+DFHAFNCP_01304	CDS	hypothetical protein
+DFHAFNCP_01304	gene
+DFHAFNCP_01305	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+DFHAFNCP_01305	gene	yddA
+DFHAFNCP_01306	CDS	trxA_3	Thioredoxin
+DFHAFNCP_01306	gene	trxA_3
+DFHAFNCP_01307	CDS	hypothetical protein
+DFHAFNCP_01307	gene
+DFHAFNCP_01308	CDS	hypothetical protein
+DFHAFNCP_01308	gene
+DFHAFNCP_01309	CDS	cas2_2	3.1.-.-	CRISPR-associated endonuclease Cas2
+DFHAFNCP_01309	gene	cas2_2
+DFHAFNCP_01310	CDS	cas1_2	3.1.-.-	CRISPR-associated endonuclease Cas1
+DFHAFNCP_01310	gene	cas1_2
+DFHAFNCP_01311	CDS	hypothetical protein
+DFHAFNCP_01311	gene
+DFHAFNCP_01312	CDS	hypothetical protein
+DFHAFNCP_01312	gene
+DFHAFNCP_01313	CDS	hypothetical protein
+DFHAFNCP_01313	gene
+DFHAFNCP_01314	CDS	cas5d	3.1.-.-	CRISPR pre-crRNA endoribonuclease Cas5d
+DFHAFNCP_01314	gene	cas5d
+DFHAFNCP_01315	CDS	rgy	5.99.1.3	Reverse gyrase
+DFHAFNCP_01315	gene	rgy
+DFHAFNCP_01316	CDS	hypothetical protein
+DFHAFNCP_01316	gene
+DFHAFNCP_01317	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+DFHAFNCP_01317	gene	znuB
+DFHAFNCP_01318	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+DFHAFNCP_01318	gene	znuC_2
+DFHAFNCP_01319	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+DFHAFNCP_01319	gene	znuA
+DFHAFNCP_01320	CDS	hypothetical protein
+DFHAFNCP_01320	gene
+DFHAFNCP_01321	CDS	perR_2	Transcriptional regulator PerR
+DFHAFNCP_01321	gene	perR_2
+DFHAFNCP_01322	CDS	udp	2.4.2.3	Uridine phosphorylase
+DFHAFNCP_01322	gene	udp
+DFHAFNCP_01323	CDS	hypothetical protein
+DFHAFNCP_01323	gene
+DFHAFNCP_01324	CDS	hypothetical protein
+DFHAFNCP_01324	gene
+DFHAFNCP_01325	CDS	hypothetical protein
+DFHAFNCP_01325	gene
+DFHAFNCP_01326	CDS	hypothetical protein
+DFHAFNCP_01326	gene
+DFHAFNCP_01327	CDS	hypothetical protein
+DFHAFNCP_01327	gene
+DFHAFNCP_01328	CDS	hypothetical protein
+DFHAFNCP_01328	gene
+DFHAFNCP_01329	CDS	hypothetical protein
+DFHAFNCP_01329	gene
+DFHAFNCP_01330	CDS	hypothetical protein
+DFHAFNCP_01330	gene
+DFHAFNCP_01331	CDS	hypothetical protein
+DFHAFNCP_01331	gene
+DFHAFNCP_01332	CDS	hypothetical protein
+DFHAFNCP_01332	gene
+DFHAFNCP_01333	CDS	hypothetical protein
+DFHAFNCP_01333	gene
+DFHAFNCP_01334	CDS	hypothetical protein
+DFHAFNCP_01334	gene
+DFHAFNCP_01335	CDS	hypothetical protein
+DFHAFNCP_01335	gene
+DFHAFNCP_01336	CDS	tuf_1	Elongation factor Tu
+DFHAFNCP_01336	gene	tuf_1
+DFHAFNCP_01337	CDS	hypothetical protein
+DFHAFNCP_01337	gene
+DFHAFNCP_01338	tRNA	tRNA-Cys(gca)
+DFHAFNCP_01338	gene
+DFHAFNCP_01339	CDS	ansA	3.5.1.1	putative L-asparaginase
+DFHAFNCP_01339	gene	ansA
+DFHAFNCP_01340	CDS	Leu/Ile/Val-binding protein 
+DFHAFNCP_01340	gene
+DFHAFNCP_01341	CDS	hypothetical protein
+DFHAFNCP_01341	gene
+DFHAFNCP_01342	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+DFHAFNCP_01342	gene	tag
+DFHAFNCP_01343	CDS	putative transporter
+DFHAFNCP_01343	gene
+DFHAFNCP_01344	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+DFHAFNCP_01344	gene	ppsA
+DFHAFNCP_01345	CDS	ccpN	Transcriptional repressor CcpN
+DFHAFNCP_01345	gene	ccpN
+DFHAFNCP_01346	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+DFHAFNCP_01346	gene	yqfL
+DFHAFNCP_01347	CDS	hypothetical protein
+DFHAFNCP_01347	gene
+DFHAFNCP_01348	CDS	cirA_4	Colicin I receptor
+DFHAFNCP_01348	gene	cirA_4
+DFHAFNCP_01349	CDS	hbp	3.4.21.-	Hemoglobin-binding protease hbp autotransporter
+DFHAFNCP_01349	gene	hbp
+DFHAFNCP_01350	CDS	hypothetical protein
+DFHAFNCP_01350	gene
+DFHAFNCP_01351	CDS	sglT	Sodium/glucose cotransporter
+DFHAFNCP_01351	gene	sglT
+DFHAFNCP_01352	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+DFHAFNCP_01352	gene	soj
+DFHAFNCP_01353	CDS	parB	putative chromosome-partitioning protein ParB
+DFHAFNCP_01353	gene	parB
+DFHAFNCP_01354	CDS	hypothetical protein
+DFHAFNCP_01354	gene
+DFHAFNCP_01355	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+DFHAFNCP_01355	gene	mepM
+DFHAFNCP_01356	CDS	hypothetical protein
+DFHAFNCP_01356	gene
+DFHAFNCP_01357	CDS	hypothetical protein
+DFHAFNCP_01357	gene
+DFHAFNCP_01358	CDS	hypothetical protein
+DFHAFNCP_01358	gene
+DFHAFNCP_01359	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+DFHAFNCP_01359	gene	deoD
+DFHAFNCP_01360	CDS	hypothetical protein
+DFHAFNCP_01360	gene
+DFHAFNCP_01361	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+DFHAFNCP_01361	gene	ileS
+DFHAFNCP_01362	CDS	hypothetical protein
+DFHAFNCP_01362	gene
+DFHAFNCP_01363	CDS	odh	1.5.1.28	Opine dehydrogenase
+DFHAFNCP_01363	gene	odh
+DFHAFNCP_01364	CDS	hypothetical protein
+DFHAFNCP_01364	gene
+DFHAFNCP_01365	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+DFHAFNCP_01365	gene	tcyC
+DFHAFNCP_01366	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+DFHAFNCP_01366	gene	tcyL_1
+DFHAFNCP_01367	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+DFHAFNCP_01367	gene	tcyL_2
+DFHAFNCP_01368	CDS	hypothetical protein
+DFHAFNCP_01368	gene
+DFHAFNCP_01369	CDS	uraA	Uracil permease
+DFHAFNCP_01369	gene	uraA
+DFHAFNCP_01370	CDS	hypothetical protein
+DFHAFNCP_01370	gene
+DFHAFNCP_01371	CDS	hypothetical protein
+DFHAFNCP_01371	gene
+DFHAFNCP_01372	CDS	hypothetical protein
+DFHAFNCP_01372	gene
+DFHAFNCP_01373	CDS	hypothetical protein
+DFHAFNCP_01373	gene
+DFHAFNCP_01374	CDS	hypothetical protein
+DFHAFNCP_01374	gene
+DFHAFNCP_01375	CDS	hypothetical protein
+DFHAFNCP_01375	gene
+DFHAFNCP_01376	CDS	hypothetical protein
+DFHAFNCP_01376	gene
+DFHAFNCP_01377	CDS	hypothetical protein
+DFHAFNCP_01377	gene
+DFHAFNCP_01378	CDS	bioY_3	Biotin transporter BioY
+DFHAFNCP_01378	gene	bioY_3
+DFHAFNCP_01379	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+DFHAFNCP_01379	gene	bioD1
+DFHAFNCP_01380	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+DFHAFNCP_01380	gene	bioA
+DFHAFNCP_01381	CDS	radD	3.6.4.12	Putative DNA repair helicase RadD
+DFHAFNCP_01381	gene	radD
+DFHAFNCP_01382	CDS	modB_2	Molybdenum transport system permease protein ModB
+DFHAFNCP_01382	gene	modB_2
+DFHAFNCP_01383	CDS	hypothetical protein
+DFHAFNCP_01383	gene
+DFHAFNCP_01384	CDS	hypothetical protein
+DFHAFNCP_01384	gene
+DFHAFNCP_01385	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+DFHAFNCP_01385	gene	pbuO
+DFHAFNCP_01386	CDS	hypothetical protein
+DFHAFNCP_01386	gene
+DFHAFNCP_01387	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+DFHAFNCP_01387	gene	flK
+DFHAFNCP_01388	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+DFHAFNCP_01388	gene	mltG
+DFHAFNCP_01389	CDS	yfiC_2	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+DFHAFNCP_01389	gene	yfiC_2
+DFHAFNCP_01390	CDS	lon2	3.4.21.53	Lon protease 2
+DFHAFNCP_01390	gene	lon2
+DFHAFNCP_01391	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+DFHAFNCP_01391	gene	dnaC
+DFHAFNCP_01392	CDS	hypothetical protein
+DFHAFNCP_01392	gene
+DFHAFNCP_01393	CDS	Virulence protein
+DFHAFNCP_01393	gene
+DFHAFNCP_01394	CDS	hypothetical protein
+DFHAFNCP_01394	gene
+DFHAFNCP_01395	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+DFHAFNCP_01395	gene	esiB_2
+DFHAFNCP_01396	CDS	zupT	Zinc transporter ZupT
+DFHAFNCP_01396	gene	zupT
+DFHAFNCP_01397	CDS	hypothetical protein
+DFHAFNCP_01397	gene
+DFHAFNCP_01398	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+DFHAFNCP_01398	gene	argS
+DFHAFNCP_01399	CDS	hypothetical protein
+DFHAFNCP_01399	gene
+DFHAFNCP_01400	CDS	putative transporter
+DFHAFNCP_01400	gene
+DFHAFNCP_01401	CDS	hypothetical protein
+DFHAFNCP_01401	gene
+DFHAFNCP_01402	CDS	hypothetical protein
+DFHAFNCP_01402	gene
+DFHAFNCP_01403	CDS	hypothetical protein
+DFHAFNCP_01403	gene
+DFHAFNCP_01404	CDS	hypothetical protein
+DFHAFNCP_01404	gene
+DFHAFNCP_01405	CDS	hypothetical protein
+DFHAFNCP_01405	gene
+DFHAFNCP_01406	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+DFHAFNCP_01406	gene	guaB_3
+DFHAFNCP_01407	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+DFHAFNCP_01407	gene	livH
+DFHAFNCP_01408	CDS	hypothetical protein
+DFHAFNCP_01408	gene
+DFHAFNCP_01409	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+DFHAFNCP_01409	gene	opuBA_2
+DFHAFNCP_01410	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+DFHAFNCP_01410	gene	ddpA_2
+DFHAFNCP_01411	CDS	slmA	Nucleoid occlusion factor SlmA
+DFHAFNCP_01411	gene	slmA
+DFHAFNCP_01412	CDS	sbcC	Nuclease SbcCD subunit C
+DFHAFNCP_01412	gene	sbcC
+DFHAFNCP_01413	CDS	mscL	Large-conductance mechanosensitive channel
+DFHAFNCP_01413	gene	mscL
+DFHAFNCP_01414	tRNA	tRNA-Leu(tag)
+DFHAFNCP_01414	gene
+DFHAFNCP_01415	CDS	hypothetical protein
+DFHAFNCP_01415	gene
+DFHAFNCP_01416	CDS	hypothetical protein
+DFHAFNCP_01416	gene
+DFHAFNCP_01417	CDS	hypothetical protein
+DFHAFNCP_01417	gene
+DFHAFNCP_01418	CDS	hypothetical protein
+DFHAFNCP_01418	gene
+DFHAFNCP_01419	CDS	hypothetical protein
+DFHAFNCP_01419	gene
+DFHAFNCP_01420	CDS	hypothetical protein
+DFHAFNCP_01420	gene
+DFHAFNCP_01421	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+DFHAFNCP_01421	gene	pyrE_2
+DFHAFNCP_01422	CDS	hypothetical protein
+DFHAFNCP_01422	gene
+DFHAFNCP_01423	CDS	hypothetical protein
+DFHAFNCP_01423	gene
+DFHAFNCP_01424	tRNA	tRNA-Ala(ggc)
+DFHAFNCP_01424	gene
+DFHAFNCP_01425	CDS	hypothetical protein
+DFHAFNCP_01425	gene
+DFHAFNCP_01426	CDS	hypothetical protein
+DFHAFNCP_01426	gene
+DFHAFNCP_01427	CDS	cirA_5	Colicin I receptor
+DFHAFNCP_01427	gene	cirA_5
+DFHAFNCP_01428	CDS	hypothetical protein
+DFHAFNCP_01428	gene
+DFHAFNCP_01429	CDS	hypothetical protein
+DFHAFNCP_01429	gene
+DFHAFNCP_01430	CDS	hypothetical protein
+DFHAFNCP_01430	gene
+DFHAFNCP_01431	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DFHAFNCP_01431	gene	cpdA_3
+DFHAFNCP_01432	CDS	hypothetical protein
+DFHAFNCP_01432	gene
+DFHAFNCP_01433	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+DFHAFNCP_01433	gene	rluD_2
+DFHAFNCP_01434	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+DFHAFNCP_01434	gene	cobB
+DFHAFNCP_01435	CDS	hypothetical protein
+DFHAFNCP_01435	gene
+DFHAFNCP_01436	CDS	hypothetical protein
+DFHAFNCP_01436	gene
+DFHAFNCP_01437	CDS	hypothetical protein
+DFHAFNCP_01437	gene
+DFHAFNCP_01438	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+DFHAFNCP_01438	gene	ispE
+DFHAFNCP_01439	CDS	slpA	S-layer protein SlpA
+DFHAFNCP_01439	gene	slpA
+DFHAFNCP_01440	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+DFHAFNCP_01440	gene	thyA1
+DFHAFNCP_01441	CDS	folA	1.5.1.3	Dihydrofolate reductase
+DFHAFNCP_01441	gene	folA
+DFHAFNCP_01442	CDS	hypothetical protein
+DFHAFNCP_01442	gene
+DFHAFNCP_01443	CDS	hypothetical protein
+DFHAFNCP_01443	gene
+DFHAFNCP_01444	CDS	hypothetical protein
+DFHAFNCP_01444	gene
+DFHAFNCP_01445	CDS	hypothetical protein
+DFHAFNCP_01445	gene
+DFHAFNCP_01446	CDS	hypothetical protein
+DFHAFNCP_01446	gene
+DFHAFNCP_01447	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+DFHAFNCP_01447	gene	potA_2
+DFHAFNCP_01448	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+DFHAFNCP_01448	gene	potB
+DFHAFNCP_01449	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+DFHAFNCP_01449	gene	ydcV
+DFHAFNCP_01450	CDS	inhA	4.2.1.103	Isonitrile hydratase
+DFHAFNCP_01450	gene	inhA
+DFHAFNCP_01451	CDS	hypothetical protein
+DFHAFNCP_01451	gene
+DFHAFNCP_01452	CDS	gltC_3	HTH-type transcriptional regulator GltC
+DFHAFNCP_01452	gene	gltC_3
+DFHAFNCP_01453	CDS	hypothetical protein
+DFHAFNCP_01453	gene
+DFHAFNCP_01454	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+DFHAFNCP_01454	gene	cdaA
+DFHAFNCP_01455	CDS	cdaR	CdaA regulatory protein CdaR
+DFHAFNCP_01455	gene	cdaR
+DFHAFNCP_01456	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+DFHAFNCP_01456	gene	thiD
+DFHAFNCP_01457	CDS	hypothetical protein
+DFHAFNCP_01457	gene
+DFHAFNCP_01458	CDS	hypothetical protein
+DFHAFNCP_01458	gene
+DFHAFNCP_01459	CDS	hypothetical protein
+DFHAFNCP_01459	gene
+DFHAFNCP_01460	CDS	Putative universal stress protein
+DFHAFNCP_01460	gene
+DFHAFNCP_01461	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+DFHAFNCP_01461	gene	ynhG
+DFHAFNCP_01462	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+DFHAFNCP_01462	gene	glyS
+DFHAFNCP_01463	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+DFHAFNCP_01463	gene	glyQ
+DFHAFNCP_01464	CDS	1.18.1.2	Ferredoxin--NADP reductase
+DFHAFNCP_01464	gene
+DFHAFNCP_01465	CDS	5.3.2.-	putative tautomerase
+DFHAFNCP_01465	gene
+DFHAFNCP_01466	CDS	hypothetical protein
+DFHAFNCP_01466	gene
+DFHAFNCP_01467	CDS	hypothetical protein
+DFHAFNCP_01467	gene
+DFHAFNCP_01468	CDS	aspC	2.6.1.1	Aspartate aminotransferase
+DFHAFNCP_01468	gene	aspC
+DFHAFNCP_01469	CDS	yhjX	putative MFS-type transporter YhjX
+DFHAFNCP_01469	gene	yhjX
+DFHAFNCP_01470	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+DFHAFNCP_01470	gene	purA
+DFHAFNCP_01471	tRNA	tRNA-Gly(ccc)
+DFHAFNCP_01471	gene
+DFHAFNCP_01472	CDS	hypothetical protein
+DFHAFNCP_01472	gene
+DFHAFNCP_01473	CDS	yjiG	Inner membrane protein YjiG
+DFHAFNCP_01473	gene	yjiG
+DFHAFNCP_01474	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+DFHAFNCP_01474	gene	yxeP
+DFHAFNCP_01475	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+DFHAFNCP_01475	gene	speF_3
+DFHAFNCP_01476	CDS	rpsD	30S ribosomal protein S4
+DFHAFNCP_01476	gene	rpsD
+DFHAFNCP_01477	CDS	hypothetical protein
+DFHAFNCP_01477	gene
+DFHAFNCP_01478	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+DFHAFNCP_01478	gene	xpt
+DFHAFNCP_01479	CDS	xanQ	Xanthine permease XanQ
+DFHAFNCP_01479	gene	xanQ
+DFHAFNCP_01480	CDS	futA1_3	Iron uptake protein A1
+DFHAFNCP_01480	gene	futA1_3
+DFHAFNCP_01481	CDS	hypothetical protein
+DFHAFNCP_01481	gene
+DFHAFNCP_01482	CDS	hypothetical protein
+DFHAFNCP_01482	gene
+DFHAFNCP_01483	CDS	hypothetical protein
+DFHAFNCP_01483	gene
+DFHAFNCP_01484	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+DFHAFNCP_01484	gene	yfkO
+DFHAFNCP_01485	CDS	hypothetical protein
+DFHAFNCP_01485	gene
+DFHAFNCP_01486	CDS	Oxalate-binding protein
+DFHAFNCP_01486	gene
+DFHAFNCP_01487	CDS	hypothetical protein
+DFHAFNCP_01487	gene
+DFHAFNCP_01488	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+DFHAFNCP_01488	gene	tcdA
+DFHAFNCP_01489	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+DFHAFNCP_01489	gene	gloA
+DFHAFNCP_01490	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+DFHAFNCP_01490	gene	tyrS
+DFHAFNCP_01491	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+DFHAFNCP_01491	gene	fic
+DFHAFNCP_01492	CDS	copA	3.6.3.54	Copper-exporting P-type ATPase A
+DFHAFNCP_01492	gene	copA
+DFHAFNCP_01493	CDS	ideR	Iron-dependent repressor IdeR
+DFHAFNCP_01493	gene	ideR
+DFHAFNCP_01494	CDS	alsT_4	Amino-acid carrier protein AlsT
+DFHAFNCP_01494	gene	alsT_4
+DFHAFNCP_01495	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+DFHAFNCP_01495	gene	rluB
+DFHAFNCP_01496	CDS	dadA	1.4.99.-	D-amino acid dehydrogenase
+DFHAFNCP_01496	gene	dadA
+DFHAFNCP_01497	CDS	cmk	2.7.4.25	Cytidylate kinase
+DFHAFNCP_01497	gene	cmk
+DFHAFNCP_01498	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+DFHAFNCP_01498	gene	plsC
+DFHAFNCP_01499	CDS	hypothetical protein
+DFHAFNCP_01499	gene
+DFHAFNCP_01500	CDS	sdpR	Transcriptional repressor SdpR
+DFHAFNCP_01500	gene	sdpR
+DFHAFNCP_01501	CDS	hypothetical protein
+DFHAFNCP_01501	gene
+DFHAFNCP_01502	CDS	hypothetical protein
+DFHAFNCP_01502	gene
+DFHAFNCP_01503	CDS	hypothetical protein
+DFHAFNCP_01503	gene
+DFHAFNCP_01504	CDS	hmuU_2	Hemin transport system permease protein HmuU
+DFHAFNCP_01504	gene	hmuU_2
+DFHAFNCP_01505	CDS	hypothetical protein
+DFHAFNCP_01505	gene
+DFHAFNCP_01506	CDS	tuf_2	Elongation factor Tu
+DFHAFNCP_01506	gene	tuf_2
+DFHAFNCP_01507	CDS	tig	5.2.1.8	Trigger factor
+DFHAFNCP_01507	gene	tig
+DFHAFNCP_01508	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+DFHAFNCP_01508	gene	clpP
+DFHAFNCP_01509	CDS	hypothetical protein
+DFHAFNCP_01509	gene
+DFHAFNCP_01510	CDS	sdcS	Sodium-dependent dicarboxylate transporter SdcS
+DFHAFNCP_01510	gene	sdcS
+DFHAFNCP_01511	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+DFHAFNCP_01511	gene	sufS
+DFHAFNCP_01512	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+DFHAFNCP_01512	gene	sufU
+DFHAFNCP_01513	CDS	hypothetical protein
+DFHAFNCP_01513	gene
+DFHAFNCP_01514	CDS	lolD	3.6.3.-	Lipoprotein-releasing system ATP-binding protein LolD
+DFHAFNCP_01514	gene	lolD
+DFHAFNCP_01515	CDS	hypothetical protein
+DFHAFNCP_01515	gene
+DFHAFNCP_01516	CDS	18 kDa heat shock protein
+DFHAFNCP_01516	gene
+DFHAFNCP_01517	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+DFHAFNCP_01517	gene	coaE_2
+DFHAFNCP_01518	CDS	hypothetical protein
+DFHAFNCP_01518	gene
+DFHAFNCP_01519	CDS	hypothetical protein
+DFHAFNCP_01519	gene
+DFHAFNCP_01520	CDS	hypothetical protein
+DFHAFNCP_01520	gene
+DFHAFNCP_01521	CDS	hypothetical protein
+DFHAFNCP_01521	gene
+DFHAFNCP_01522	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+DFHAFNCP_01522	gene	lysS
+DFHAFNCP_01523	CDS	hypothetical protein
+DFHAFNCP_01523	gene
+DFHAFNCP_01524	CDS	dinB	2.7.7.7	DNA polymerase IV
+DFHAFNCP_01524	gene	dinB
+DFHAFNCP_01525	CDS	pepT	3.4.11.4	Peptidase T
+DFHAFNCP_01525	gene	pepT
+DFHAFNCP_01526	CDS	yhbU	3.4.-.-	putative protease YhbU
+DFHAFNCP_01526	gene	yhbU
+DFHAFNCP_01527	CDS	hypothetical protein
+DFHAFNCP_01527	gene
+DFHAFNCP_01528	CDS	hypothetical protein
+DFHAFNCP_01528	gene
+DFHAFNCP_01529	CDS	hypothetical protein
+DFHAFNCP_01529	gene
+DFHAFNCP_01530	CDS	hypothetical protein
+DFHAFNCP_01530	gene
+DFHAFNCP_01531	CDS	fliY_2	L-cystine-binding protein FliY
+DFHAFNCP_01531	gene	fliY_2
+DFHAFNCP_01532	CDS	artQ	Arginine transport system permease protein ArtQ
+DFHAFNCP_01532	gene	artQ
+DFHAFNCP_01533	CDS	hypothetical protein
+DFHAFNCP_01533	gene
+DFHAFNCP_01534	CDS	hypothetical protein
+DFHAFNCP_01534	gene
+DFHAFNCP_01535	CDS	hypothetical protein
+DFHAFNCP_01535	gene
+DFHAFNCP_01536	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+DFHAFNCP_01536	gene	gph
+DFHAFNCP_01537	CDS	rarA	Replication-associated recombination protein A
+DFHAFNCP_01537	gene	rarA
+DFHAFNCP_01538	CDS	hypothetical protein
+DFHAFNCP_01538	gene
+DFHAFNCP_01539	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+DFHAFNCP_01539	gene	mnmE
+DFHAFNCP_01540	CDS	hypothetical protein
+DFHAFNCP_01540	gene
+DFHAFNCP_01541	CDS	hypothetical protein
+DFHAFNCP_01541	gene
+DFHAFNCP_01542	CDS	ziaR	Transcriptional repressor SmtB 
+DFHAFNCP_01542	gene	ziaR
+DFHAFNCP_01543	CDS	hypothetical protein
+DFHAFNCP_01543	gene
+DFHAFNCP_01544	CDS	hypothetical protein
+DFHAFNCP_01544	gene
+DFHAFNCP_01545	CDS	hypothetical protein
+DFHAFNCP_01545	gene
+DFHAFNCP_01546	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+DFHAFNCP_01546	gene	csoR_2
+DFHAFNCP_01547	CDS	hypothetical protein
+DFHAFNCP_01547	gene
+DFHAFNCP_01548	CDS	hypothetical protein
+DFHAFNCP_01548	gene
+DFHAFNCP_01549	CDS	hypothetical protein
+DFHAFNCP_01549	gene
+DFHAFNCP_01550	CDS	hypothetical protein
+DFHAFNCP_01550	gene
+DFHAFNCP_01551	CDS	hypothetical protein
+DFHAFNCP_01551	gene
+DFHAFNCP_01552	tRNA	tRNA-Arg(acg)
+DFHAFNCP_01552	gene
+DFHAFNCP_01553	tRNA	tRNA-Trp(cca)
+DFHAFNCP_01553	gene
+DFHAFNCP_01554	CDS	recF_3	DNA replication and repair protein RecF
+DFHAFNCP_01554	gene	recF_3
+DFHAFNCP_01555	CDS	hypothetical protein
+DFHAFNCP_01555	gene
+DFHAFNCP_01556	CDS	dnaN	2.7.7.7	DNA polymerase III subunit beta
+DFHAFNCP_01556	gene	dnaN
+DFHAFNCP_01557	CDS	hypothetical protein
+DFHAFNCP_01557	gene
+DFHAFNCP_01558	CDS	hypothetical protein
+DFHAFNCP_01558	gene
+DFHAFNCP_01559	CDS	ygaZ	Inner membrane protein YgaZ
+DFHAFNCP_01559	gene	ygaZ
+DFHAFNCP_01560	CDS	hypothetical protein
+DFHAFNCP_01560	gene
+DFHAFNCP_01561	CDS	hypothetical protein
+DFHAFNCP_01561	gene
+DFHAFNCP_01562	CDS	hypothetical protein
+DFHAFNCP_01562	gene
+DFHAFNCP_01563	CDS	hypothetical protein
+DFHAFNCP_01563	gene
+DFHAFNCP_01564	CDS	hypothetical protein
+DFHAFNCP_01564	gene
+DFHAFNCP_01565	CDS	hypothetical protein
+DFHAFNCP_01565	gene
+DFHAFNCP_01566	CDS	hypothetical protein
+DFHAFNCP_01566	gene
+DFHAFNCP_01567	CDS	hypothetical protein
+DFHAFNCP_01567	gene
+DFHAFNCP_01568	CDS	hypothetical protein
+DFHAFNCP_01568	gene
+DFHAFNCP_01569	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+DFHAFNCP_01569	gene	potD
+DFHAFNCP_01570	CDS	hypothetical protein
+DFHAFNCP_01570	gene
+DFHAFNCP_01571	CDS	hypothetical protein
+DFHAFNCP_01571	gene
+DFHAFNCP_01572	CDS	hypothetical protein
+DFHAFNCP_01572	gene

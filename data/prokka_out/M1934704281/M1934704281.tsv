@@ -1,0 +1,2763 @@
+locus_tag	ftype	gene	EC_number	product
+IAIENCGD_00001	CDS	rpsI	30S ribosomal protein S9
+IAIENCGD_00001	gene	rpsI
+IAIENCGD_00002	CDS	rplM	50S ribosomal protein L13
+IAIENCGD_00002	gene	rplM
+IAIENCGD_00003	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+IAIENCGD_00003	gene	ftsH
+IAIENCGD_00004	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+IAIENCGD_00004	gene	hpt
+IAIENCGD_00005	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+IAIENCGD_00005	gene	tilS
+IAIENCGD_00006	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+IAIENCGD_00006	gene	ppx_1
+IAIENCGD_00007	CDS	yugI	General stress protein 13
+IAIENCGD_00007	gene	yugI
+IAIENCGD_00008	CDS	ftsL	Cell division protein FtsL
+IAIENCGD_00008	gene	ftsL
+IAIENCGD_00009	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+IAIENCGD_00009	gene	dacB
+IAIENCGD_00010	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+IAIENCGD_00010	gene	bepA
+IAIENCGD_00011	CDS	hypothetical protein
+IAIENCGD_00011	gene
+IAIENCGD_00012	CDS	panT	Pantothenic acid transporter PanT
+IAIENCGD_00012	gene	panT
+IAIENCGD_00013	CDS	hypothetical protein
+IAIENCGD_00013	gene
+IAIENCGD_00014	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+IAIENCGD_00014	gene	cshE
+IAIENCGD_00015	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+IAIENCGD_00015	gene	amaA
+IAIENCGD_00016	tRNA	tRNA-Leu(caa)
+IAIENCGD_00016	gene
+IAIENCGD_00017	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+IAIENCGD_00017	gene	surE
+IAIENCGD_00018	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+IAIENCGD_00018	gene
+IAIENCGD_00019	CDS	hypothetical protein
+IAIENCGD_00019	gene
+IAIENCGD_00020	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+IAIENCGD_00020	gene	psd
+IAIENCGD_00021	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+IAIENCGD_00021	gene	tagA
+IAIENCGD_00022	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+IAIENCGD_00022	gene	guaB_1
+IAIENCGD_00023	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+IAIENCGD_00023	gene	recG
+IAIENCGD_00024	CDS	rpmB	50S ribosomal protein L28
+IAIENCGD_00024	gene	rpmB
+IAIENCGD_00025	CDS	hypothetical protein
+IAIENCGD_00025	gene
+IAIENCGD_00026	CDS	hypothetical protein
+IAIENCGD_00026	gene
+IAIENCGD_00027	CDS	murI	5.1.1.3	Glutamate racemase
+IAIENCGD_00027	gene	murI
+IAIENCGD_00028	CDS	3.1.-.-	Putative esterase
+IAIENCGD_00028	gene
+IAIENCGD_00029	CDS	ktrA	Ktr system potassium uptake protein A
+IAIENCGD_00029	gene	ktrA
+IAIENCGD_00030	CDS	ktrB	Ktr system potassium uptake protein B
+IAIENCGD_00030	gene	ktrB
+IAIENCGD_00031	tRNA	tRNA-Leu(cag)
+IAIENCGD_00031	gene
+IAIENCGD_00032	tRNA	tRNA-Leu(gag)
+IAIENCGD_00032	gene
+IAIENCGD_00033	tRNA	tRNA-Phe(gaa)
+IAIENCGD_00033	gene
+IAIENCGD_00034	tRNA	tRNA-Asp(gtc)
+IAIENCGD_00034	gene
+IAIENCGD_00035	tRNA	tRNA-Val(tac)
+IAIENCGD_00035	gene
+IAIENCGD_00036	tRNA	tRNA-Glu(ttc)
+IAIENCGD_00036	gene
+IAIENCGD_00037	tRNA	tRNA-Lys(ttt)
+IAIENCGD_00037	gene
+IAIENCGD_00038	tRNA	tRNA-Gln(ctg)
+IAIENCGD_00038	gene
+IAIENCGD_00039	tRNA	tRNA-Asn(gtt)
+IAIENCGD_00039	gene
+IAIENCGD_00040	tRNA	tRNA-Gly(gcc)
+IAIENCGD_00040	gene
+IAIENCGD_00041	CDS	hypothetical protein
+IAIENCGD_00041	gene
+IAIENCGD_00042	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+IAIENCGD_00042	gene	cobT_1
+IAIENCGD_00043	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+IAIENCGD_00043	gene	cobT_2
+IAIENCGD_00044	CDS	hypothetical protein
+IAIENCGD_00044	gene
+IAIENCGD_00045	CDS	hypothetical protein
+IAIENCGD_00045	gene
+IAIENCGD_00046	CDS	hypothetical protein
+IAIENCGD_00046	gene
+IAIENCGD_00047	CDS	groL	60 kDa chaperonin
+IAIENCGD_00047	gene	groL
+IAIENCGD_00048	CDS	groS	10 kDa chaperonin
+IAIENCGD_00048	gene	groS
+IAIENCGD_00049	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+IAIENCGD_00049	gene	murB_1
+IAIENCGD_00050	CDS	hypothetical protein
+IAIENCGD_00050	gene
+IAIENCGD_00051	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+IAIENCGD_00051	gene	trmL
+IAIENCGD_00052	CDS	hypothetical protein
+IAIENCGD_00052	gene
+IAIENCGD_00053	CDS	rplS	50S ribosomal protein L19
+IAIENCGD_00053	gene	rplS
+IAIENCGD_00054	CDS	sigA	RNA polymerase sigma factor SigA
+IAIENCGD_00054	gene	sigA
+IAIENCGD_00055	tRNA	tRNA-Arg(tct)
+IAIENCGD_00055	gene
+IAIENCGD_00056	tRNA	tRNA-Pro(tgg)
+IAIENCGD_00056	gene
+IAIENCGD_00057	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+IAIENCGD_00057	gene	yqgF
+IAIENCGD_00058	CDS	smc_1	Chromosome partition protein Smc
+IAIENCGD_00058	gene	smc_1
+IAIENCGD_00059	CDS	hypothetical protein
+IAIENCGD_00059	gene
+IAIENCGD_00060	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+IAIENCGD_00060	gene	lptB
+IAIENCGD_00061	CDS	lptD_1	LPS-assembly protein LptD
+IAIENCGD_00061	gene	lptD_1
+IAIENCGD_00062	CDS	hypothetical protein
+IAIENCGD_00062	gene
+IAIENCGD_00063	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+IAIENCGD_00063	gene
+IAIENCGD_00064	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+IAIENCGD_00064	gene	kdsC
+IAIENCGD_00065	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+IAIENCGD_00065	gene	kdsD
+IAIENCGD_00066	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+IAIENCGD_00066	gene	kdsA
+IAIENCGD_00067	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+IAIENCGD_00067	gene	kdsB
+IAIENCGD_00068	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+IAIENCGD_00068	gene	lpxK
+IAIENCGD_00069	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+IAIENCGD_00069	gene	waaA
+IAIENCGD_00070	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+IAIENCGD_00070	gene
+IAIENCGD_00071	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+IAIENCGD_00071	gene	lpxB
+IAIENCGD_00072	CDS	hypothetical protein
+IAIENCGD_00072	gene
+IAIENCGD_00073	CDS	sstT	Serine/threonine transporter SstT
+IAIENCGD_00073	gene	sstT
+IAIENCGD_00074	CDS	recO	DNA repair protein RecO
+IAIENCGD_00074	gene	recO
+IAIENCGD_00075	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+IAIENCGD_00075	gene	corC_1
+IAIENCGD_00076	CDS	era	GTPase Era
+IAIENCGD_00076	gene	era
+IAIENCGD_00077	CDS	cdd	3.5.4.5	Cytidine deaminase
+IAIENCGD_00077	gene	cdd
+IAIENCGD_00078	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+IAIENCGD_00078	gene	ybeY
+IAIENCGD_00079	CDS	PhoH-like protein
+IAIENCGD_00079	gene
+IAIENCGD_00080	CDS	hypothetical protein
+IAIENCGD_00080	gene
+IAIENCGD_00081	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+IAIENCGD_00081	gene	nadE
+IAIENCGD_00082	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+IAIENCGD_00082	gene	cshA
+IAIENCGD_00083	tRNA	tRNA-Val(tac)
+IAIENCGD_00083	gene
+IAIENCGD_00084	tRNA	tRNA-Glu(ttc)
+IAIENCGD_00084	gene
+IAIENCGD_00085	tRNA	tRNA-Asn(gtt)
+IAIENCGD_00085	gene
+IAIENCGD_00086	CDS	hypothetical protein
+IAIENCGD_00086	gene
+IAIENCGD_00087	CDS	hypothetical protein
+IAIENCGD_00087	gene
+IAIENCGD_00088	tRNA	tRNA-Val(tac)
+IAIENCGD_00088	gene
+IAIENCGD_00089	CDS	hypothetical protein
+IAIENCGD_00089	gene
+IAIENCGD_00090	CDS	proS	6.1.1.15	Proline--tRNA ligase
+IAIENCGD_00090	gene	proS
+IAIENCGD_00091	CDS	hypothetical protein
+IAIENCGD_00091	gene
+IAIENCGD_00092	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+IAIENCGD_00092	gene	recD2
+IAIENCGD_00093	CDS	hypothetical protein
+IAIENCGD_00093	gene
+IAIENCGD_00094	CDS	hypothetical protein
+IAIENCGD_00094	gene
+IAIENCGD_00095	CDS	polA	2.7.7.7	DNA polymerase I
+IAIENCGD_00095	gene	polA
+IAIENCGD_00096	CDS	coaE	2.7.1.24	Dephospho-CoA kinase
+IAIENCGD_00096	gene	coaE
+IAIENCGD_00097	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+IAIENCGD_00097	gene	slt
+IAIENCGD_00098	CDS	hypothetical protein
+IAIENCGD_00098	gene
+IAIENCGD_00099	CDS	rimP	Ribosome maturation factor RimP
+IAIENCGD_00099	gene	rimP
+IAIENCGD_00100	CDS	nusA	Transcription termination/antitermination protein NusA
+IAIENCGD_00100	gene	nusA
+IAIENCGD_00101	CDS	hypothetical protein
+IAIENCGD_00101	gene
+IAIENCGD_00102	CDS	rplGA	putative ribosomal protein YlxQ
+IAIENCGD_00102	gene	rplGA
+IAIENCGD_00103	CDS	infB	Translation initiation factor IF-2
+IAIENCGD_00103	gene	infB
+IAIENCGD_00104	CDS	rbfA	Ribosome-binding factor A
+IAIENCGD_00104	gene	rbfA
+IAIENCGD_00105	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+IAIENCGD_00105	gene	nrnA
+IAIENCGD_00106	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+IAIENCGD_00106	gene	truB
+IAIENCGD_00107	CDS	ribF	Riboflavin biosynthesis protein RibF
+IAIENCGD_00107	gene	ribF
+IAIENCGD_00108	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+IAIENCGD_00108	gene	lysN
+IAIENCGD_00109	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+IAIENCGD_00109	gene	ghrB
+IAIENCGD_00110	CDS	hypothetical protein
+IAIENCGD_00110	gene
+IAIENCGD_00111	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+IAIENCGD_00111	gene	bacC
+IAIENCGD_00112	CDS	hypothetical protein
+IAIENCGD_00112	gene
+IAIENCGD_00113	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+IAIENCGD_00113	gene	rpfG
+IAIENCGD_00114	CDS	hypothetical protein
+IAIENCGD_00114	gene
+IAIENCGD_00115	CDS	hypothetical protein
+IAIENCGD_00115	gene
+IAIENCGD_00116	CDS	hypothetical protein
+IAIENCGD_00116	gene
+IAIENCGD_00117	CDS	rny	3.1.-.-	Ribonuclease Y
+IAIENCGD_00117	gene	rny
+IAIENCGD_00118	CDS	htrA	Putative serine protease HtrA
+IAIENCGD_00118	gene	htrA
+IAIENCGD_00119	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+IAIENCGD_00119	gene	rlmH
+IAIENCGD_00120	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+IAIENCGD_00120	gene	guaB_2
+IAIENCGD_00121	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+IAIENCGD_00121	gene	murAA
+IAIENCGD_00122	CDS	mreB	Rod shape-determining protein MreB
+IAIENCGD_00122	gene	mreB
+IAIENCGD_00123	CDS	hypothetical protein
+IAIENCGD_00123	gene
+IAIENCGD_00124	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+IAIENCGD_00124	gene	spoIVB
+IAIENCGD_00125	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+IAIENCGD_00125	gene	mlaE
+IAIENCGD_00126	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+IAIENCGD_00126	gene	mkl
+IAIENCGD_00127	CDS	hypothetical protein
+IAIENCGD_00127	gene
+IAIENCGD_00128	CDS	tolC	Outer membrane protein TolC
+IAIENCGD_00128	gene	tolC
+IAIENCGD_00129	CDS	hypothetical protein
+IAIENCGD_00129	gene
+IAIENCGD_00130	CDS	fliA	RNA polymerase sigma factor FliA
+IAIENCGD_00130	gene	fliA
+IAIENCGD_00131	CDS	hypothetical protein
+IAIENCGD_00131	gene
+IAIENCGD_00132	CDS	bamA	Outer membrane protein assembly factor BamA
+IAIENCGD_00132	gene	bamA
+IAIENCGD_00133	CDS	hypothetical protein
+IAIENCGD_00133	gene
+IAIENCGD_00134	CDS	hypothetical protein
+IAIENCGD_00134	gene
+IAIENCGD_00135	CDS	hypothetical protein
+IAIENCGD_00135	gene
+IAIENCGD_00136	CDS	hypothetical protein
+IAIENCGD_00136	gene
+IAIENCGD_00137	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+IAIENCGD_00137	gene	lpxD
+IAIENCGD_00138	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+IAIENCGD_00138	gene
+IAIENCGD_00139	CDS	hypothetical protein
+IAIENCGD_00139	gene
+IAIENCGD_00140	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+IAIENCGD_00140	gene	thrZ
+IAIENCGD_00141	CDS	ahpF	1.8.1.-	Alkyl hydroperoxide reductase subunit F
+IAIENCGD_00141	gene	ahpF
+IAIENCGD_00142	CDS	nth	4.2.99.18	Endonuclease III
+IAIENCGD_00142	gene	nth
+IAIENCGD_00143	CDS	hypothetical protein
+IAIENCGD_00143	gene
+IAIENCGD_00144	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+IAIENCGD_00144	gene	pncA
+IAIENCGD_00145	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+IAIENCGD_00145	gene	thiL
+IAIENCGD_00146	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+IAIENCGD_00146	gene	gpmA
+IAIENCGD_00147	CDS	hypothetical protein
+IAIENCGD_00147	gene
+IAIENCGD_00148	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+IAIENCGD_00148	gene	tsaE
+IAIENCGD_00149	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+IAIENCGD_00149	gene	tsaB
+IAIENCGD_00150	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+IAIENCGD_00150	gene	rimI
+IAIENCGD_00151	CDS	tsaD	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+IAIENCGD_00151	gene	tsaD
+IAIENCGD_00152	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+IAIENCGD_00152	gene	pdtaS
+IAIENCGD_00153	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+IAIENCGD_00153	gene	pdtaR
+IAIENCGD_00154	CDS	hypothetical protein
+IAIENCGD_00154	gene
+IAIENCGD_00155	CDS	hrcA	Heat-inducible transcription repressor HrcA
+IAIENCGD_00155	gene	hrcA
+IAIENCGD_00156	CDS	yfiY_1	putative siderophore-binding lipoprotein YfiY
+IAIENCGD_00156	gene	yfiY_1
+IAIENCGD_00157	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+IAIENCGD_00157	gene	nifD_1
+IAIENCGD_00158	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+IAIENCGD_00158	gene	nifD_2
+IAIENCGD_00159	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+IAIENCGD_00159	gene	nifH1
+IAIENCGD_00160	CDS	hypothetical protein
+IAIENCGD_00160	gene
+IAIENCGD_00161	CDS	hypothetical protein
+IAIENCGD_00161	gene
+IAIENCGD_00162	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+IAIENCGD_00162	gene	ygfA
+IAIENCGD_00163	CDS	hypothetical protein
+IAIENCGD_00163	gene
+IAIENCGD_00164	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+IAIENCGD_00164	gene	tgt
+IAIENCGD_00165	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+IAIENCGD_00165	gene	queA
+IAIENCGD_00166	CDS	lytB	Amidase enhancer
+IAIENCGD_00166	gene	lytB
+IAIENCGD_00167	CDS	hypothetical protein
+IAIENCGD_00167	gene
+IAIENCGD_00168	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+IAIENCGD_00168	gene	ruvB
+IAIENCGD_00169	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+IAIENCGD_00169	gene	ruvA
+IAIENCGD_00170	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+IAIENCGD_00170	gene	ruvC
+IAIENCGD_00171	CDS	dat	2.6.1.21	D-alanine aminotransferase
+IAIENCGD_00171	gene	dat
+IAIENCGD_00172	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+IAIENCGD_00172	gene	carE
+IAIENCGD_00173	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+IAIENCGD_00173	gene	carD
+IAIENCGD_00174	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+IAIENCGD_00174	gene	dnaE
+IAIENCGD_00175	CDS	hypothetical protein
+IAIENCGD_00175	gene
+IAIENCGD_00176	CDS	hypothetical protein
+IAIENCGD_00176	gene
+IAIENCGD_00177	CDS	hypothetical protein
+IAIENCGD_00177	gene
+IAIENCGD_00178	CDS	hypothetical protein
+IAIENCGD_00178	gene
+IAIENCGD_00179	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+IAIENCGD_00179	gene	ftsW
+IAIENCGD_00180	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+IAIENCGD_00180	gene	trmB
+IAIENCGD_00181	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+IAIENCGD_00181	gene	eptC_1
+IAIENCGD_00182	CDS	hypothetical protein
+IAIENCGD_00182	gene
+IAIENCGD_00183	CDS	hypothetical protein
+IAIENCGD_00183	gene
+IAIENCGD_00184	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+IAIENCGD_00184	gene	exoA
+IAIENCGD_00185	CDS	srrA	Transcriptional regulatory protein SrrA
+IAIENCGD_00185	gene	srrA
+IAIENCGD_00186	CDS	5.1.3.2	UDP-glucose 4-epimerase
+IAIENCGD_00186	gene
+IAIENCGD_00187	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+IAIENCGD_00187	gene	yidA_1
+IAIENCGD_00188	CDS	yijE	putative cystine transporter YijE
+IAIENCGD_00188	gene	yijE
+IAIENCGD_00189	CDS	rluC_1	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+IAIENCGD_00189	gene	rluC_1
+IAIENCGD_00190	CDS	trpA	4.2.1.20	Tryptophan synthase alpha chain
+IAIENCGD_00190	gene	trpA
+IAIENCGD_00191	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+IAIENCGD_00191	gene	trpB
+IAIENCGD_00192	CDS	xcpT	Type II secretion system protein G
+IAIENCGD_00192	gene	xcpT
+IAIENCGD_00193	CDS	hypothetical protein
+IAIENCGD_00193	gene
+IAIENCGD_00194	CDS	hypothetical protein
+IAIENCGD_00194	gene
+IAIENCGD_00195	CDS	glnA	6.3.1.2	Glutamine synthetase
+IAIENCGD_00195	gene	glnA
+IAIENCGD_00196	CDS	hypothetical protein
+IAIENCGD_00196	gene
+IAIENCGD_00197	CDS	rpsU	30S ribosomal protein S21
+IAIENCGD_00197	gene	rpsU
+IAIENCGD_00198	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+IAIENCGD_00198	gene
+IAIENCGD_00199	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+IAIENCGD_00199	gene	mtaB
+IAIENCGD_00200	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+IAIENCGD_00200	gene	act
+IAIENCGD_00201	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+IAIENCGD_00201	gene	dut
+IAIENCGD_00202	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+IAIENCGD_00202	gene	pnp
+IAIENCGD_00203	CDS	rpsO	30S ribosomal protein S15
+IAIENCGD_00203	gene	rpsO
+IAIENCGD_00204	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+IAIENCGD_00204	gene	yxdL
+IAIENCGD_00205	CDS	hypothetical protein
+IAIENCGD_00205	gene
+IAIENCGD_00206	CDS	hypothetical protein
+IAIENCGD_00206	gene
+IAIENCGD_00207	CDS	hypothetical protein
+IAIENCGD_00207	gene
+IAIENCGD_00208	CDS	uvrC	UvrABC system protein C
+IAIENCGD_00208	gene	uvrC
+IAIENCGD_00209	CDS	uvrA	UvrABC system protein A
+IAIENCGD_00209	gene	uvrA
+IAIENCGD_00210	CDS	uvrB	UvrABC system protein B
+IAIENCGD_00210	gene	uvrB
+IAIENCGD_00211	CDS	hypothetical protein
+IAIENCGD_00211	gene
+IAIENCGD_00212	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+IAIENCGD_00212	gene	gatB
+IAIENCGD_00213	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+IAIENCGD_00213	gene	gatA
+IAIENCGD_00214	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+IAIENCGD_00214	gene	gatC
+IAIENCGD_00215	CDS	ligA	6.5.1.2	DNA ligase
+IAIENCGD_00215	gene	ligA
+IAIENCGD_00216	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+IAIENCGD_00216	gene	pcrA
+IAIENCGD_00217	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+IAIENCGD_00217	gene	ppaC
+IAIENCGD_00218	CDS	hypothetical protein
+IAIENCGD_00218	gene
+IAIENCGD_00219	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+IAIENCGD_00219	gene	ftnA
+IAIENCGD_00220	CDS	der	GTPase Der
+IAIENCGD_00220	gene	der
+IAIENCGD_00221	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+IAIENCGD_00221	gene	plsY
+IAIENCGD_00222	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+IAIENCGD_00222	gene	gpsA
+IAIENCGD_00223	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+IAIENCGD_00223	gene	rsmD
+IAIENCGD_00224	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+IAIENCGD_00224	gene	coaD
+IAIENCGD_00225	CDS	hypothetical protein
+IAIENCGD_00225	gene
+IAIENCGD_00226	CDS	comEA	ComE operon protein 1
+IAIENCGD_00226	gene	comEA
+IAIENCGD_00227	CDS	comEC_1	ComE operon protein 3
+IAIENCGD_00227	gene	comEC_1
+IAIENCGD_00228	CDS	hypothetical protein
+IAIENCGD_00228	gene
+IAIENCGD_00229	CDS	vanW	Vancomycin B-type resistance protein VanW
+IAIENCGD_00229	gene	vanW
+IAIENCGD_00230	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+IAIENCGD_00230	gene	polC_1
+IAIENCGD_00231	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+IAIENCGD_00231	gene	queG
+IAIENCGD_00232	CDS	2.7.1.176	Toxin zeta
+IAIENCGD_00232	gene
+IAIENCGD_00233	CDS	hypothetical protein
+IAIENCGD_00233	gene
+IAIENCGD_00234	CDS	hypothetical protein
+IAIENCGD_00234	gene
+IAIENCGD_00235	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+IAIENCGD_00235	gene	sdhB
+IAIENCGD_00236	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+IAIENCGD_00236	gene	sdhA
+IAIENCGD_00237	tRNA	tRNA-Pro(cgg)
+IAIENCGD_00237	gene
+IAIENCGD_00238	tRNA	tRNA-Gly(tcc)
+IAIENCGD_00238	gene
+IAIENCGD_00239	CDS	hypothetical protein
+IAIENCGD_00239	gene
+IAIENCGD_00240	CDS	hypothetical protein
+IAIENCGD_00240	gene
+IAIENCGD_00241	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+IAIENCGD_00241	gene
+IAIENCGD_00242	CDS	hypothetical protein
+IAIENCGD_00242	gene
+IAIENCGD_00243	CDS	hypothetical protein
+IAIENCGD_00243	gene
+IAIENCGD_00244	CDS	lptD_2	LPS-assembly protein LptD
+IAIENCGD_00244	gene	lptD_2
+IAIENCGD_00245	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+IAIENCGD_00245	gene	pgi
+IAIENCGD_00246	CDS	hypothetical protein
+IAIENCGD_00246	gene
+IAIENCGD_00247	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+IAIENCGD_00247	gene	pilQ
+IAIENCGD_00248	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+IAIENCGD_00248	gene	yheS
+IAIENCGD_00249	CDS	hypothetical protein
+IAIENCGD_00249	gene
+IAIENCGD_00250	CDS	hypothetical protein
+IAIENCGD_00250	gene
+IAIENCGD_00251	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+IAIENCGD_00251	gene	phoR_1
+IAIENCGD_00252	CDS	hypothetical protein
+IAIENCGD_00252	gene
+IAIENCGD_00253	CDS	argG	6.3.4.5	Argininosuccinate synthase
+IAIENCGD_00253	gene	argG
+IAIENCGD_00254	CDS	argH	4.3.2.1	Argininosuccinate lyase
+IAIENCGD_00254	gene	argH
+IAIENCGD_00255	CDS	hypothetical protein
+IAIENCGD_00255	gene
+IAIENCGD_00256	CDS	hypothetical protein
+IAIENCGD_00256	gene
+IAIENCGD_00257	CDS	hypothetical protein
+IAIENCGD_00257	gene
+IAIENCGD_00258	CDS	ffh	Signal recognition particle protein
+IAIENCGD_00258	gene	ffh
+IAIENCGD_00259	CDS	rpsP	30S ribosomal protein S16
+IAIENCGD_00259	gene	rpsP
+IAIENCGD_00260	CDS	hypothetical protein
+IAIENCGD_00260	gene
+IAIENCGD_00261	CDS	hypothetical protein
+IAIENCGD_00261	gene
+IAIENCGD_00262	CDS	rimM	Ribosome maturation factor RimM
+IAIENCGD_00262	gene	rimM
+IAIENCGD_00263	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+IAIENCGD_00263	gene	trmD
+IAIENCGD_00264	CDS	hypothetical protein
+IAIENCGD_00264	gene
+IAIENCGD_00265	CDS	putative transcriptional regulatory protein
+IAIENCGD_00265	gene
+IAIENCGD_00266	CDS	hypothetical protein
+IAIENCGD_00266	gene
+IAIENCGD_00267	CDS	ldhB	1.1.1.27	L-lactate dehydrogenase 2
+IAIENCGD_00267	gene	ldhB
+IAIENCGD_00268	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+IAIENCGD_00268	gene	nrdZ
+IAIENCGD_00269	CDS	adh_1	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+IAIENCGD_00269	gene	adh_1
+IAIENCGD_00270	CDS	modB_1	Molybdenum transport system permease protein ModB
+IAIENCGD_00270	gene	modB_1
+IAIENCGD_00271	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+IAIENCGD_00271	gene	ugpC
+IAIENCGD_00272	CDS	futA1_1	Iron uptake protein A1
+IAIENCGD_00272	gene	futA1_1
+IAIENCGD_00273	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+IAIENCGD_00273	gene	gndA
+IAIENCGD_00274	CDS	hypothetical protein
+IAIENCGD_00274	gene
+IAIENCGD_00275	CDS	adh_2	1.1.1.1	Alcohol dehydrogenase
+IAIENCGD_00275	gene	adh_2
+IAIENCGD_00276	CDS	opuCB	Carnitine transport permease protein OpuCB
+IAIENCGD_00276	gene	opuCB
+IAIENCGD_00277	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+IAIENCGD_00277	gene	opuBA_1
+IAIENCGD_00278	CDS	hypothetical protein
+IAIENCGD_00278	gene
+IAIENCGD_00279	CDS	prfC	Peptide chain release factor 3
+IAIENCGD_00279	gene	prfC
+IAIENCGD_00280	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+IAIENCGD_00280	gene	speE
+IAIENCGD_00281	CDS	hypothetical protein
+IAIENCGD_00281	gene
+IAIENCGD_00282	CDS	dcd	3.5.4.13	dCTP deaminase
+IAIENCGD_00282	gene	dcd
+IAIENCGD_00283	CDS	hypothetical protein
+IAIENCGD_00283	gene
+IAIENCGD_00284	CDS	hypothetical protein
+IAIENCGD_00284	gene
+IAIENCGD_00285	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+IAIENCGD_00285	gene	dctM
+IAIENCGD_00286	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+IAIENCGD_00286	gene	dagK
+IAIENCGD_00287	CDS	hypothetical protein
+IAIENCGD_00287	gene
+IAIENCGD_00288	CDS	comM	Competence protein ComM
+IAIENCGD_00288	gene	comM
+IAIENCGD_00289	CDS	dprA	DNA processing protein DprA
+IAIENCGD_00289	gene	dprA
+IAIENCGD_00290	CDS	topA	5.99.1.2	DNA topoisomerase 1
+IAIENCGD_00290	gene	topA
+IAIENCGD_00291	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+IAIENCGD_00291	gene	trmFO
+IAIENCGD_00292	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+IAIENCGD_00292	gene	hslV
+IAIENCGD_00293	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+IAIENCGD_00293	gene	clpY
+IAIENCGD_00294	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+IAIENCGD_00294	gene	birA
+IAIENCGD_00295	CDS	bioY_1	Biotin transporter BioY
+IAIENCGD_00295	gene	bioY_1
+IAIENCGD_00296	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+IAIENCGD_00296	gene	coaX
+IAIENCGD_00297	tRNA	tRNA-Glu(ctc)
+IAIENCGD_00297	gene
+IAIENCGD_00298	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+IAIENCGD_00298	gene	sppA
+IAIENCGD_00299	CDS	hypothetical protein
+IAIENCGD_00299	gene
+IAIENCGD_00300	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+IAIENCGD_00300	gene	glmS
+IAIENCGD_00301	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+IAIENCGD_00301	gene	trpS
+IAIENCGD_00302	CDS	yocH_1	Cell wall-binding protein YocH
+IAIENCGD_00302	gene	yocH_1
+IAIENCGD_00303	CDS	glmU	Bifunctional protein GlmU
+IAIENCGD_00303	gene	glmU
+IAIENCGD_00304	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+IAIENCGD_00304	gene	prs
+IAIENCGD_00305	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+IAIENCGD_00305	gene	pth
+IAIENCGD_00306	CDS	tmk	2.7.4.9	Thymidylate kinase
+IAIENCGD_00306	gene	tmk
+IAIENCGD_00307	CDS	ribD	Riboflavin biosynthesis protein RibD
+IAIENCGD_00307	gene	ribD
+IAIENCGD_00308	CDS	ribE	2.5.1.9	Riboflavin synthase
+IAIENCGD_00308	gene	ribE
+IAIENCGD_00309	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+IAIENCGD_00309	gene	ribBA
+IAIENCGD_00310	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+IAIENCGD_00310	gene	ribH
+IAIENCGD_00311	CDS	hypothetical protein
+IAIENCGD_00311	gene
+IAIENCGD_00312	CDS	folP	2.5.1.15	Dihydropteroate synthase
+IAIENCGD_00312	gene	folP
+IAIENCGD_00313	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+IAIENCGD_00313	gene	folB
+IAIENCGD_00314	CDS	sulD	Bifunctional folate synthesis protein
+IAIENCGD_00314	gene	sulD
+IAIENCGD_00315	CDS	yhaO	putative metallophosphoesterase YhaO
+IAIENCGD_00315	gene	yhaO
+IAIENCGD_00316	CDS	hypothetical protein
+IAIENCGD_00316	gene
+IAIENCGD_00317	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+IAIENCGD_00317	gene	yrrK
+IAIENCGD_00318	CDS	hypothetical protein
+IAIENCGD_00318	gene
+IAIENCGD_00319	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+IAIENCGD_00319	gene	alaS
+IAIENCGD_00320	CDS	3.5.1.111	2-oxoglutaramate amidase
+IAIENCGD_00320	gene
+IAIENCGD_00321	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+IAIENCGD_00321	gene	pgdS
+IAIENCGD_00322	CDS	fieF	Ferrous-iron efflux pump FieF
+IAIENCGD_00322	gene	fieF
+IAIENCGD_00323	CDS	hypothetical protein
+IAIENCGD_00323	gene
+IAIENCGD_00324	CDS	hypothetical protein
+IAIENCGD_00324	gene
+IAIENCGD_00325	CDS	hypothetical protein
+IAIENCGD_00325	gene
+IAIENCGD_00326	CDS	hypothetical protein
+IAIENCGD_00326	gene
+IAIENCGD_00327	CDS	hypothetical protein
+IAIENCGD_00327	gene
+IAIENCGD_00328	CDS	serS	6.1.1.11	Serine--tRNA ligase
+IAIENCGD_00328	gene	serS
+IAIENCGD_00329	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+IAIENCGD_00329	gene	rsmA
+IAIENCGD_00330	CDS	rnmV	3.1.26.8	Ribonuclease M5
+IAIENCGD_00330	gene	rnmV
+IAIENCGD_00331	CDS	arlR	Response regulator ArlR
+IAIENCGD_00331	gene	arlR
+IAIENCGD_00332	CDS	eno	4.2.1.11	Enolase
+IAIENCGD_00332	gene	eno
+IAIENCGD_00333	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+IAIENCGD_00333	gene	tpiA
+IAIENCGD_00334	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+IAIENCGD_00334	gene	pgk
+IAIENCGD_00335	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+IAIENCGD_00335	gene	gap1
+IAIENCGD_00336	CDS	1.13.12.16	Nitronate monooxygenase
+IAIENCGD_00336	gene
+IAIENCGD_00337	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+IAIENCGD_00337	gene	dapH
+IAIENCGD_00338	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+IAIENCGD_00338	gene	lysA
+IAIENCGD_00339	CDS	hypothetical protein
+IAIENCGD_00339	gene
+IAIENCGD_00340	CDS	hypothetical protein
+IAIENCGD_00340	gene
+IAIENCGD_00341	CDS	hypothetical protein
+IAIENCGD_00341	gene
+IAIENCGD_00342	CDS	hypothetical protein
+IAIENCGD_00342	gene
+IAIENCGD_00343	CDS	hypothetical protein
+IAIENCGD_00343	gene
+IAIENCGD_00344	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+IAIENCGD_00344	gene	cysS
+IAIENCGD_00345	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+IAIENCGD_00345	gene	mrnC
+IAIENCGD_00346	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+IAIENCGD_00346	gene
+IAIENCGD_00347	CDS	hypothetical protein
+IAIENCGD_00347	gene
+IAIENCGD_00348	CDS	secG	putative protein-export membrane protein SecG
+IAIENCGD_00348	gene	secG
+IAIENCGD_00349	CDS	rnr	3.1.13.1	Ribonuclease R
+IAIENCGD_00349	gene	rnr
+IAIENCGD_00350	CDS	smpB	SsrA-binding protein
+IAIENCGD_00350	gene	smpB
+IAIENCGD_00351	CDS	hypothetical protein
+IAIENCGD_00351	gene
+IAIENCGD_00352	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+IAIENCGD_00352	gene	cwlC
+IAIENCGD_00353	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+IAIENCGD_00353	gene	pgaB
+IAIENCGD_00354	CDS	hypothetical protein
+IAIENCGD_00354	gene
+IAIENCGD_00355	CDS	hypothetical protein
+IAIENCGD_00355	gene
+IAIENCGD_00356	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+IAIENCGD_00356	gene	pyrF
+IAIENCGD_00357	CDS	pyrE	2.4.2.10	Orotate phosphoribosyltransferase
+IAIENCGD_00357	gene	pyrE
+IAIENCGD_00358	CDS	hypothetical protein
+IAIENCGD_00358	gene
+IAIENCGD_00359	CDS	fapR	Transcription factor FapR
+IAIENCGD_00359	gene	fapR
+IAIENCGD_00360	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+IAIENCGD_00360	gene	plsX
+IAIENCGD_00361	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+IAIENCGD_00361	gene	fabH
+IAIENCGD_00362	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+IAIENCGD_00362	gene	fabD
+IAIENCGD_00363	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+IAIENCGD_00363	gene	fabG
+IAIENCGD_00364	CDS	acpP	Acyl carrier protein
+IAIENCGD_00364	gene	acpP
+IAIENCGD_00365	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+IAIENCGD_00365	gene	fabF
+IAIENCGD_00366	CDS	rnc	3.1.26.3	Ribonuclease 3
+IAIENCGD_00366	gene	rnc
+IAIENCGD_00367	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+IAIENCGD_00367	gene	menI
+IAIENCGD_00368	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+IAIENCGD_00368	gene	cobO
+IAIENCGD_00369	CDS	hypothetical protein
+IAIENCGD_00369	gene
+IAIENCGD_00370	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+IAIENCGD_00370	gene	livF
+IAIENCGD_00371	CDS	hypothetical protein
+IAIENCGD_00371	gene
+IAIENCGD_00372	CDS	gsiC	Glutathione transport system permease protein GsiC
+IAIENCGD_00372	gene	gsiC
+IAIENCGD_00373	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+IAIENCGD_00373	gene	gsiD_1
+IAIENCGD_00374	CDS	ddpA	putative D,D-dipeptide-binding periplasmic protein DdpA
+IAIENCGD_00374	gene	ddpA
+IAIENCGD_00375	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+IAIENCGD_00375	gene	oppD_1
+IAIENCGD_00376	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+IAIENCGD_00376	gene	oppF_1
+IAIENCGD_00377	CDS	btuB_1	Vitamin B12 transporter BtuB
+IAIENCGD_00377	gene	btuB_1
+IAIENCGD_00378	CDS	cirA_1	Colicin I receptor
+IAIENCGD_00378	gene	cirA_1
+IAIENCGD_00379	CDS	yhjX	putative MFS-type transporter YhjX
+IAIENCGD_00379	gene	yhjX
+IAIENCGD_00380	CDS	tyrB	2.6.1.57	Aromatic-amino-acid aminotransferase
+IAIENCGD_00380	gene	tyrB
+IAIENCGD_00381	CDS	alsT_1	Amino-acid carrier protein AlsT
+IAIENCGD_00381	gene	alsT_1
+IAIENCGD_00382	CDS	hypothetical protein
+IAIENCGD_00382	gene
+IAIENCGD_00383	CDS	rpsD	30S ribosomal protein S4
+IAIENCGD_00383	gene	rpsD
+IAIENCGD_00384	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+IAIENCGD_00384	gene	speF_1
+IAIENCGD_00385	CDS	scpA_1	Segregation and condensation protein A
+IAIENCGD_00385	gene	scpA_1
+IAIENCGD_00386	CDS	scpB	Segregation and condensation protein B
+IAIENCGD_00386	gene	scpB
+IAIENCGD_00387	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+IAIENCGD_00387	gene	rluB
+IAIENCGD_00388	CDS	hypothetical protein
+IAIENCGD_00388	gene
+IAIENCGD_00389	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+IAIENCGD_00389	gene	fhs
+IAIENCGD_00390	CDS	folD	Bifunctional protein FolD protein
+IAIENCGD_00390	gene	folD
+IAIENCGD_00391	CDS	mscS	Small-conductance mechanosensitive channel
+IAIENCGD_00391	gene	mscS
+IAIENCGD_00392	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+IAIENCGD_00392	gene	ecfA1_1
+IAIENCGD_00393	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+IAIENCGD_00393	gene	ecfA2_1
+IAIENCGD_00394	CDS	ecfT	Energy-coupling factor transporter transmembrane protein EcfT
+IAIENCGD_00394	gene	ecfT
+IAIENCGD_00395	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+IAIENCGD_00395	gene	queF
+IAIENCGD_00396	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+IAIENCGD_00396	gene	ppx_2
+IAIENCGD_00397	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+IAIENCGD_00397	gene	gppA
+IAIENCGD_00398	CDS	ppk	2.7.4.1	Polyphosphate kinase
+IAIENCGD_00398	gene	ppk
+IAIENCGD_00399	CDS	yocH_2	Cell wall-binding protein YocH
+IAIENCGD_00399	gene	yocH_2
+IAIENCGD_00400	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+IAIENCGD_00400	gene	lspA
+IAIENCGD_00401	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+IAIENCGD_00401	gene	rluD_1
+IAIENCGD_00402	CDS	3.4.11.-	putative aminopeptidase
+IAIENCGD_00402	gene
+IAIENCGD_00403	tmRNA	ssrA	transfer-messenger RNA, SsrA
+IAIENCGD_00403	gene	ssrA
+IAIENCGD_00404	CDS	trxA	Thioredoxin
+IAIENCGD_00404	gene	trxA
+IAIENCGD_00405	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+IAIENCGD_00405	gene	thiM
+IAIENCGD_00406	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+IAIENCGD_00406	gene	thiE
+IAIENCGD_00407	CDS	cirA_2	Colicin I receptor
+IAIENCGD_00407	gene	cirA_2
+IAIENCGD_00408	CDS	hypothetical protein
+IAIENCGD_00408	gene
+IAIENCGD_00409	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+IAIENCGD_00409	gene	nrdG
+IAIENCGD_00410	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+IAIENCGD_00410	gene	nrdD
+IAIENCGD_00411	CDS	pbpF_1	Penicillin-binding protein 1F
+IAIENCGD_00411	gene	pbpF_1
+IAIENCGD_00412	CDS	futA1_2	Iron uptake protein A1
+IAIENCGD_00412	gene	futA1_2
+IAIENCGD_00413	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+IAIENCGD_00413	gene	ydcU
+IAIENCGD_00414	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+IAIENCGD_00414	gene	potA_1
+IAIENCGD_00415	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+IAIENCGD_00415	gene	bcp
+IAIENCGD_00416	CDS	hypothetical protein
+IAIENCGD_00416	gene
+IAIENCGD_00417	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+IAIENCGD_00417	gene	csoR_1
+IAIENCGD_00418	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+IAIENCGD_00418	gene	copA
+IAIENCGD_00419	CDS	mdtN	Multidrug resistance protein MdtN
+IAIENCGD_00419	gene	mdtN
+IAIENCGD_00420	CDS	hypothetical protein
+IAIENCGD_00420	gene
+IAIENCGD_00421	CDS	hypothetical protein
+IAIENCGD_00421	gene
+IAIENCGD_00422	CDS	hypothetical protein
+IAIENCGD_00422	gene
+IAIENCGD_00423	CDS	rfaF	2.-.-.-	ADP-heptose--LPS heptosyltransferase 2
+IAIENCGD_00423	gene	rfaF
+IAIENCGD_00424	CDS	hldE	Bifunctional protein HldE
+IAIENCGD_00424	gene	hldE
+IAIENCGD_00425	CDS	hldD	5.1.3.20	ADP-L-glycero-D-manno-heptose-6-epimerase
+IAIENCGD_00425	gene	hldD
+IAIENCGD_00426	CDS	hypothetical protein
+IAIENCGD_00426	gene
+IAIENCGD_00427	CDS	hypothetical protein
+IAIENCGD_00427	gene
+IAIENCGD_00428	CDS	hypothetical protein
+IAIENCGD_00428	gene
+IAIENCGD_00429	CDS	hypothetical protein
+IAIENCGD_00429	gene
+IAIENCGD_00430	CDS	hypothetical protein
+IAIENCGD_00430	gene
+IAIENCGD_00431	CDS	pglA	2.4.1.290	N,N'-diacetylbacillosaminyl-diphospho-undecaprenol alpha-1,3-N-acetylgalactosaminyltransferase
+IAIENCGD_00431	gene	pglA
+IAIENCGD_00432	CDS	hypothetical protein
+IAIENCGD_00432	gene
+IAIENCGD_00433	CDS	hypothetical protein
+IAIENCGD_00433	gene
+IAIENCGD_00434	CDS	yvgN	1.1.1.-	Glyoxal reductase
+IAIENCGD_00434	gene	yvgN
+IAIENCGD_00435	CDS	hypothetical protein
+IAIENCGD_00435	gene
+IAIENCGD_00436	CDS	hypothetical protein
+IAIENCGD_00436	gene
+IAIENCGD_00437	CDS	hypothetical protein
+IAIENCGD_00437	gene
+IAIENCGD_00438	CDS	hypothetical protein
+IAIENCGD_00438	gene
+IAIENCGD_00439	CDS	hypothetical protein
+IAIENCGD_00439	gene
+IAIENCGD_00440	CDS	cat1	2.8.3.-	Succinyl-CoA:coenzyme A transferase
+IAIENCGD_00440	gene	cat1
+IAIENCGD_00441	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+IAIENCGD_00441	gene	mutB_1
+IAIENCGD_00442	CDS	scpA_2	5.4.99.2	Methylmalonyl-CoA mutase
+IAIENCGD_00442	gene	scpA_2
+IAIENCGD_00443	CDS	3.6.-.-	putative GTPase
+IAIENCGD_00443	gene
+IAIENCGD_00444	CDS	hypothetical protein
+IAIENCGD_00444	gene
+IAIENCGD_00445	CDS	pccB	6.4.1.3	Propionyl-CoA carboxylase beta chain
+IAIENCGD_00445	gene	pccB
+IAIENCGD_00446	CDS	hypothetical protein
+IAIENCGD_00446	gene
+IAIENCGD_00447	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+IAIENCGD_00447	gene	gcdC
+IAIENCGD_00448	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+IAIENCGD_00448	gene	mutB_2
+IAIENCGD_00449	CDS	scpA_3	5.4.99.2	Methylmalonyl-CoA mutase
+IAIENCGD_00449	gene	scpA_3
+IAIENCGD_00450	CDS	hypothetical protein
+IAIENCGD_00450	gene
+IAIENCGD_00451	CDS	rfbX	Putative O-antigen transporter
+IAIENCGD_00451	gene	rfbX
+IAIENCGD_00452	CDS	hypothetical protein
+IAIENCGD_00452	gene
+IAIENCGD_00453	CDS	hypothetical protein
+IAIENCGD_00453	gene
+IAIENCGD_00454	CDS	hypothetical protein
+IAIENCGD_00454	gene
+IAIENCGD_00455	CDS	hypothetical protein
+IAIENCGD_00455	gene
+IAIENCGD_00456	CDS	hypothetical protein
+IAIENCGD_00456	gene
+IAIENCGD_00457	CDS	hypothetical protein
+IAIENCGD_00457	gene
+IAIENCGD_00458	CDS	hypothetical protein
+IAIENCGD_00458	gene
+IAIENCGD_00459	CDS	hypothetical protein
+IAIENCGD_00459	gene
+IAIENCGD_00460	CDS	flr	Flavoredoxin
+IAIENCGD_00460	gene	flr
+IAIENCGD_00461	CDS	hypothetical protein
+IAIENCGD_00461	gene
+IAIENCGD_00462	CDS	hypothetical protein
+IAIENCGD_00462	gene
+IAIENCGD_00463	CDS	perR_1	Peroxide operon regulator
+IAIENCGD_00463	gene	perR_1
+IAIENCGD_00464	CDS	hypothetical protein
+IAIENCGD_00464	gene
+IAIENCGD_00465	CDS	hypothetical protein
+IAIENCGD_00465	gene
+IAIENCGD_00466	CDS	hypothetical protein
+IAIENCGD_00466	gene
+IAIENCGD_00467	CDS	htpX	3.4.24.-	Protease HtpX
+IAIENCGD_00467	gene	htpX
+IAIENCGD_00468	CDS	trkH	Trk system potassium uptake protein TrkH
+IAIENCGD_00468	gene	trkH
+IAIENCGD_00469	CDS	hypothetical protein
+IAIENCGD_00469	gene
+IAIENCGD_00470	CDS	hypothetical protein
+IAIENCGD_00470	gene
+IAIENCGD_00471	CDS	hypothetical protein
+IAIENCGD_00471	gene
+IAIENCGD_00472	CDS	yusV	putative siderophore transport system ATP-binding protein YusV
+IAIENCGD_00472	gene	yusV
+IAIENCGD_00473	CDS	hmuU_1	Hemin transport system permease protein HmuU
+IAIENCGD_00473	gene	hmuU_1
+IAIENCGD_00474	CDS	hypothetical protein
+IAIENCGD_00474	gene
+IAIENCGD_00475	CDS	hxuC	Heme/hemopexin utilization protein C
+IAIENCGD_00475	gene	hxuC
+IAIENCGD_00476	CDS	S-adenosyl-L-methionine-binding protein
+IAIENCGD_00476	gene
+IAIENCGD_00477	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+IAIENCGD_00477	gene	apeB
+IAIENCGD_00478	CDS	hypothetical protein
+IAIENCGD_00478	gene
+IAIENCGD_00479	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+IAIENCGD_00479	gene	truA_1
+IAIENCGD_00480	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+IAIENCGD_00480	gene	yidA_2
+IAIENCGD_00481	CDS	yvcJ	Nucleotide-binding protein YvcJ
+IAIENCGD_00481	gene	yvcJ
+IAIENCGD_00482	CDS	Gluconeogenesis factor
+IAIENCGD_00482	gene
+IAIENCGD_00483	CDS	whiA	Putative sporulation transcription regulator WhiA
+IAIENCGD_00483	gene	whiA
+IAIENCGD_00484	CDS	hypothetical protein
+IAIENCGD_00484	gene
+IAIENCGD_00485	CDS	hypothetical protein
+IAIENCGD_00485	gene
+IAIENCGD_00486	tRNA	tRNA-Thr(tgt)
+IAIENCGD_00486	gene
+IAIENCGD_00487	tRNA	tRNA-Tyr(gta)
+IAIENCGD_00487	gene
+IAIENCGD_00488	tRNA	tRNA-Met(cat)
+IAIENCGD_00488	gene
+IAIENCGD_00489	tRNA	tRNA-Thr(ggt)
+IAIENCGD_00489	gene
+IAIENCGD_00490	tRNA	tRNA-Met(cat)
+IAIENCGD_00490	gene
+IAIENCGD_00491	CDS	rplO	50S ribosomal protein L15
+IAIENCGD_00491	gene	rplO
+IAIENCGD_00492	CDS	rpmD	50S ribosomal protein L30
+IAIENCGD_00492	gene	rpmD
+IAIENCGD_00493	CDS	rpsE	30S ribosomal protein S5
+IAIENCGD_00493	gene	rpsE
+IAIENCGD_00494	CDS	rplR	50S ribosomal protein L18
+IAIENCGD_00494	gene	rplR
+IAIENCGD_00495	CDS	rplF	50S ribosomal protein L6
+IAIENCGD_00495	gene	rplF
+IAIENCGD_00496	CDS	rpsH	30S ribosomal protein S8
+IAIENCGD_00496	gene	rpsH
+IAIENCGD_00497	CDS	rpsN2	Alternate 30S ribosomal protein S14
+IAIENCGD_00497	gene	rpsN2
+IAIENCGD_00498	CDS	rplE	50S ribosomal protein L5
+IAIENCGD_00498	gene	rplE
+IAIENCGD_00499	CDS	rplX	50S ribosomal protein L24
+IAIENCGD_00499	gene	rplX
+IAIENCGD_00500	CDS	rplN	50S ribosomal protein L14
+IAIENCGD_00500	gene	rplN
+IAIENCGD_00501	CDS	rpsQ	30S ribosomal protein S17
+IAIENCGD_00501	gene	rpsQ
+IAIENCGD_00502	CDS	rpmC	50S ribosomal protein L29
+IAIENCGD_00502	gene	rpmC
+IAIENCGD_00503	CDS	rplP	50S ribosomal protein L16
+IAIENCGD_00503	gene	rplP
+IAIENCGD_00504	CDS	rpsC	30S ribosomal protein S3
+IAIENCGD_00504	gene	rpsC
+IAIENCGD_00505	CDS	rplV	50S ribosomal protein L22
+IAIENCGD_00505	gene	rplV
+IAIENCGD_00506	CDS	rpsS	30S ribosomal protein S19
+IAIENCGD_00506	gene	rpsS
+IAIENCGD_00507	CDS	rplB	50S ribosomal protein L2
+IAIENCGD_00507	gene	rplB
+IAIENCGD_00508	CDS	rplW	50S ribosomal protein L23
+IAIENCGD_00508	gene	rplW
+IAIENCGD_00509	CDS	rplD	50S ribosomal protein L4
+IAIENCGD_00509	gene	rplD
+IAIENCGD_00510	CDS	rplC	50S ribosomal protein L3
+IAIENCGD_00510	gene	rplC
+IAIENCGD_00511	CDS	rpsJ	30S ribosomal protein S10
+IAIENCGD_00511	gene	rpsJ
+IAIENCGD_00512	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+IAIENCGD_00512	gene	gyrB
+IAIENCGD_00513	CDS	pbpF_2	Penicillin-binding protein 1F
+IAIENCGD_00513	gene	pbpF_2
+IAIENCGD_00514	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+IAIENCGD_00514	gene	dcuB
+IAIENCGD_00515	CDS	hypothetical protein
+IAIENCGD_00515	gene
+IAIENCGD_00516	CDS	hypothetical protein
+IAIENCGD_00516	gene
+IAIENCGD_00517	CDS	hypothetical protein
+IAIENCGD_00517	gene
+IAIENCGD_00518	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+IAIENCGD_00518	gene	folE
+IAIENCGD_00519	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+IAIENCGD_00519	gene	queE
+IAIENCGD_00520	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+IAIENCGD_00520	gene	queD
+IAIENCGD_00521	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+IAIENCGD_00521	gene	queC
+IAIENCGD_00522	CDS	hypothetical protein
+IAIENCGD_00522	gene
+IAIENCGD_00523	tRNA	tRNA-Ala(cgc)
+IAIENCGD_00523	gene
+IAIENCGD_00524	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+IAIENCGD_00524	gene	metQ_1
+IAIENCGD_00525	CDS	pheA	P-protein
+IAIENCGD_00525	gene	pheA
+IAIENCGD_00526	CDS	hypothetical protein
+IAIENCGD_00526	gene
+IAIENCGD_00527	CDS	gspF	Putative type II secretion system protein F
+IAIENCGD_00527	gene	gspF
+IAIENCGD_00528	CDS	pilT	Twitching mobility protein
+IAIENCGD_00528	gene	pilT
+IAIENCGD_00529	CDS	gspE	Putative type II secretion system protein E
+IAIENCGD_00529	gene	gspE
+IAIENCGD_00530	CDS	hypothetical protein
+IAIENCGD_00530	gene
+IAIENCGD_00531	CDS	hypothetical protein
+IAIENCGD_00531	gene
+IAIENCGD_00532	CDS	hypothetical protein
+IAIENCGD_00532	gene
+IAIENCGD_00533	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+IAIENCGD_00533	gene	patB
+IAIENCGD_00534	CDS	hypothetical protein
+IAIENCGD_00534	gene
+IAIENCGD_00535	CDS	glnH_1	ABC transporter glutamine-binding protein GlnH
+IAIENCGD_00535	gene	glnH_1
+IAIENCGD_00536	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+IAIENCGD_00536	gene	glnQ_1
+IAIENCGD_00537	CDS	glnP_1	Glutamine transport system permease protein GlnP
+IAIENCGD_00537	gene	glnP_1
+IAIENCGD_00538	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+IAIENCGD_00538	gene	glnM
+IAIENCGD_00539	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+IAIENCGD_00539	gene	nfrA2
+IAIENCGD_00540	CDS	tcyK	L-cystine-binding protein TcyK
+IAIENCGD_00540	gene	tcyK
+IAIENCGD_00541	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+IAIENCGD_00541	gene	dus
+IAIENCGD_00542	CDS	hypothetical protein
+IAIENCGD_00542	gene
+IAIENCGD_00543	CDS	purE	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+IAIENCGD_00543	gene	purE
+IAIENCGD_00544	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+IAIENCGD_00544	gene	purC
+IAIENCGD_00545	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+IAIENCGD_00545	gene	purF_1
+IAIENCGD_00546	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+IAIENCGD_00546	gene	purM
+IAIENCGD_00547	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+IAIENCGD_00547	gene	purN
+IAIENCGD_00548	CDS	hypothetical protein
+IAIENCGD_00548	gene
+IAIENCGD_00549	CDS	nikB_1	Nickel transport system permease protein NikB
+IAIENCGD_00549	gene	nikB_1
+IAIENCGD_00550	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+IAIENCGD_00550	gene	gsiD_2
+IAIENCGD_00551	CDS	ddpD	putative D,D-dipeptide transport ATP-binding protein DdpD
+IAIENCGD_00551	gene	ddpD
+IAIENCGD_00552	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+IAIENCGD_00552	gene	oppF_2
+IAIENCGD_00553	CDS	fcuA_1	Ferrichrome receptor FcuA
+IAIENCGD_00553	gene	fcuA_1
+IAIENCGD_00554	CDS	fcuA_2	Ferrichrome receptor FcuA
+IAIENCGD_00554	gene	fcuA_2
+IAIENCGD_00555	CDS	hmuU_2	Hemin transport system permease protein HmuU
+IAIENCGD_00555	gene	hmuU_2
+IAIENCGD_00556	CDS	fecE	Fe(3+) dicitrate transport ATP-binding protein FecE
+IAIENCGD_00556	gene	fecE
+IAIENCGD_00557	CDS	hmuU_3	Hemin transport system permease protein HmuU
+IAIENCGD_00557	gene	hmuU_3
+IAIENCGD_00558	CDS	btuF	Vitamin B12-binding protein
+IAIENCGD_00558	gene	btuF
+IAIENCGD_00559	CDS	fcuA_3	Ferrichrome receptor FcuA
+IAIENCGD_00559	gene	fcuA_3
+IAIENCGD_00560	CDS	mleN	Malate-2H(+)/Na(+)-lactate antiporter
+IAIENCGD_00560	gene	mleN
+IAIENCGD_00561	CDS	hypothetical protein
+IAIENCGD_00561	gene
+IAIENCGD_00562	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+IAIENCGD_00562	gene	fprA1
+IAIENCGD_00563	CDS	mexA	Multidrug resistance protein MexA
+IAIENCGD_00563	gene	mexA
+IAIENCGD_00564	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+IAIENCGD_00564	gene
+IAIENCGD_00565	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+IAIENCGD_00565	gene	ogt
+IAIENCGD_00566	CDS	smc_2	Chromosome partition protein Smc
+IAIENCGD_00566	gene	smc_2
+IAIENCGD_00567	CDS	ftsY	Signal recognition particle receptor FtsY
+IAIENCGD_00567	gene	ftsY
+IAIENCGD_00568	CDS	hypothetical protein
+IAIENCGD_00568	gene
+IAIENCGD_00569	CDS	hypothetical protein
+IAIENCGD_00569	gene
+IAIENCGD_00570	CDS	yofA	HTH-type transcriptional regulator YofA
+IAIENCGD_00570	gene	yofA
+IAIENCGD_00571	CDS	hypothetical protein
+IAIENCGD_00571	gene
+IAIENCGD_00572	CDS	hypothetical protein
+IAIENCGD_00572	gene
+IAIENCGD_00573	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+IAIENCGD_00573	gene	serA
+IAIENCGD_00574	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+IAIENCGD_00574	gene	mfd
+IAIENCGD_00575	CDS	spoVB	Stage V sporulation protein B
+IAIENCGD_00575	gene	spoVB
+IAIENCGD_00576	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+IAIENCGD_00576	gene	mazG
+IAIENCGD_00577	CDS	hup	DNA-binding protein HU
+IAIENCGD_00577	gene	hup
+IAIENCGD_00578	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+IAIENCGD_00578	gene	speF_2
+IAIENCGD_00579	CDS	potE_1	Putrescine transporter PotE
+IAIENCGD_00579	gene	potE_1
+IAIENCGD_00580	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+IAIENCGD_00580	gene	speF_3
+IAIENCGD_00581	CDS	gltC_1	HTH-type transcriptional regulator GltC
+IAIENCGD_00581	gene	gltC_1
+IAIENCGD_00582	CDS	hypothetical protein
+IAIENCGD_00582	gene
+IAIENCGD_00583	CDS	ybaK	4.2.-.-	Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+IAIENCGD_00583	gene	ybaK
+IAIENCGD_00584	tRNA	tRNA-Leu(taa)
+IAIENCGD_00584	gene
+IAIENCGD_00585	tRNA	tRNA-Cys(gca)
+IAIENCGD_00585	gene
+IAIENCGD_00586	tRNA	tRNA-Gly(gcc)
+IAIENCGD_00586	gene
+IAIENCGD_00587	tRNA	tRNA-Asp(gtc)
+IAIENCGD_00587	gene
+IAIENCGD_00588	tRNA	tRNA-Val(gac)
+IAIENCGD_00588	gene
+IAIENCGD_00589	CDS	hypothetical protein
+IAIENCGD_00589	gene
+IAIENCGD_00590	CDS	hfq	RNA-binding protein Hfq
+IAIENCGD_00590	gene	hfq
+IAIENCGD_00591	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+IAIENCGD_00591	gene	miaA
+IAIENCGD_00592	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+IAIENCGD_00592	gene	rsmJ
+IAIENCGD_00593	CDS	mutL	DNA mismatch repair protein MutL
+IAIENCGD_00593	gene	mutL
+IAIENCGD_00594	CDS	mutS	DNA mismatch repair protein MutS
+IAIENCGD_00594	gene	mutS
+IAIENCGD_00595	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+IAIENCGD_00595	gene	miaB
+IAIENCGD_00596	CDS	hypothetical protein
+IAIENCGD_00596	gene
+IAIENCGD_00597	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+IAIENCGD_00597	gene	murB_2
+IAIENCGD_00598	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+IAIENCGD_00598	gene	fumC
+IAIENCGD_00599	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+IAIENCGD_00599	gene	carA
+IAIENCGD_00600	CDS	pyrC	3.5.2.3	Dihydroorotase
+IAIENCGD_00600	gene	pyrC
+IAIENCGD_00601	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+IAIENCGD_00601	gene	pyrB
+IAIENCGD_00602	CDS	recF	DNA replication and repair protein RecF
+IAIENCGD_00602	gene	recF
+IAIENCGD_00603	CDS	hypothetical protein
+IAIENCGD_00603	gene
+IAIENCGD_00604	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+IAIENCGD_00604	gene	ydjZ_1
+IAIENCGD_00605	CDS	thrC	4.2.3.1	Threonine synthase
+IAIENCGD_00605	gene	thrC
+IAIENCGD_00606	tRNA	tRNA-Lys(ctt)
+IAIENCGD_00606	gene
+IAIENCGD_00607	tRNA	tRNA-Arg(ccg)
+IAIENCGD_00607	gene
+IAIENCGD_00608	CDS	alr	5.1.1.1	Alanine racemase
+IAIENCGD_00608	gene	alr
+IAIENCGD_00609	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+IAIENCGD_00609	gene	hemN
+IAIENCGD_00610	CDS	lepA	3.6.5.-	Elongation factor 4
+IAIENCGD_00610	gene	lepA
+IAIENCGD_00611	CDS	hypothetical protein
+IAIENCGD_00611	gene
+IAIENCGD_00612	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+IAIENCGD_00612	gene	bcrC
+IAIENCGD_00613	CDS	hypothetical protein
+IAIENCGD_00613	gene
+IAIENCGD_00614	CDS	hypothetical protein
+IAIENCGD_00614	gene
+IAIENCGD_00615	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+IAIENCGD_00615	gene	oppF_3
+IAIENCGD_00616	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+IAIENCGD_00616	gene	oppD_2
+IAIENCGD_00617	CDS	nikA	Nickel-binding periplasmic protein
+IAIENCGD_00617	gene	nikA
+IAIENCGD_00618	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+IAIENCGD_00618	gene	ddpC
+IAIENCGD_00619	CDS	nikB_2	Nickel transport system permease protein NikB
+IAIENCGD_00619	gene	nikB_2
+IAIENCGD_00620	CDS	hypothetical protein
+IAIENCGD_00620	gene
+IAIENCGD_00621	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+IAIENCGD_00621	gene	yqfL
+IAIENCGD_00622	CDS	ccpN	Transcriptional repressor CcpN
+IAIENCGD_00622	gene	ccpN
+IAIENCGD_00623	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+IAIENCGD_00623	gene	ppsA
+IAIENCGD_00624	CDS	putative transporter
+IAIENCGD_00624	gene
+IAIENCGD_00625	tRNA	tRNA-Gln(ttg)
+IAIENCGD_00625	gene
+IAIENCGD_00626	CDS	hypothetical protein
+IAIENCGD_00626	gene
+IAIENCGD_00627	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+IAIENCGD_00627	gene	sdcS_1
+IAIENCGD_00628	CDS	hypothetical protein
+IAIENCGD_00628	gene
+IAIENCGD_00629	CDS	hypothetical protein
+IAIENCGD_00629	gene
+IAIENCGD_00630	CDS	hypothetical protein
+IAIENCGD_00630	gene
+IAIENCGD_00631	CDS	hypothetical protein
+IAIENCGD_00631	gene
+IAIENCGD_00632	CDS	putative transporter
+IAIENCGD_00632	gene
+IAIENCGD_00633	CDS	hypothetical protein
+IAIENCGD_00633	gene
+IAIENCGD_00634	CDS	hypothetical protein
+IAIENCGD_00634	gene
+IAIENCGD_00635	CDS	Virulence protein
+IAIENCGD_00635	gene
+IAIENCGD_00636	CDS	hypothetical protein
+IAIENCGD_00636	gene
+IAIENCGD_00637	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+IAIENCGD_00637	gene	dnaC
+IAIENCGD_00638	CDS	lon2	3.4.21.53	Lon protease 2
+IAIENCGD_00638	gene	lon2
+IAIENCGD_00639	CDS	hypothetical protein
+IAIENCGD_00639	gene
+IAIENCGD_00640	CDS	hypothetical protein
+IAIENCGD_00640	gene
+IAIENCGD_00641	CDS	fhaC	Filamentous hemagglutinin transporter protein FhaC
+IAIENCGD_00641	gene	fhaC
+IAIENCGD_00642	CDS	hypothetical protein
+IAIENCGD_00642	gene
+IAIENCGD_00643	CDS	hypothetical protein
+IAIENCGD_00643	gene
+IAIENCGD_00644	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+IAIENCGD_00644	gene	rpoC
+IAIENCGD_00645	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+IAIENCGD_00645	gene	rpoB
+IAIENCGD_00646	CDS	rd	1.-.-.-	Rubredoxin
+IAIENCGD_00646	gene	rd
+IAIENCGD_00647	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+IAIENCGD_00647	gene	dfx
+IAIENCGD_00648	CDS	fusA	Elongation factor G
+IAIENCGD_00648	gene	fusA
+IAIENCGD_00649	CDS	rpsG	30S ribosomal protein S7
+IAIENCGD_00649	gene	rpsG
+IAIENCGD_00650	CDS	rpsL	30S ribosomal protein S12
+IAIENCGD_00650	gene	rpsL
+IAIENCGD_00651	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+IAIENCGD_00651	gene	rplGB
+IAIENCGD_00652	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+IAIENCGD_00652	gene	fas6
+IAIENCGD_00653	CDS	hypothetical protein
+IAIENCGD_00653	gene
+IAIENCGD_00654	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+IAIENCGD_00654	gene	hadI
+IAIENCGD_00655	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+IAIENCGD_00655	gene	ybiH
+IAIENCGD_00656	CDS	hypothetical protein
+IAIENCGD_00656	gene
+IAIENCGD_00657	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+IAIENCGD_00657	gene	polC_2
+IAIENCGD_00658	CDS	hypothetical protein
+IAIENCGD_00658	gene
+IAIENCGD_00659	CDS	bcr	Bicyclomycin resistance protein
+IAIENCGD_00659	gene	bcr
+IAIENCGD_00660	CDS	norM	Multidrug resistance protein NorM
+IAIENCGD_00660	gene	norM
+IAIENCGD_00661	CDS	3.1.3.5	5'-nucleotidase
+IAIENCGD_00661	gene
+IAIENCGD_00662	CDS	hypothetical protein
+IAIENCGD_00662	gene
+IAIENCGD_00663	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+IAIENCGD_00663	gene	pspE
+IAIENCGD_00664	CDS	hypothetical protein
+IAIENCGD_00664	gene
+IAIENCGD_00665	CDS	chrA1	Chromate transport protein
+IAIENCGD_00665	gene	chrA1
+IAIENCGD_00666	CDS	srpC	putative chromate transport protein
+IAIENCGD_00666	gene	srpC
+IAIENCGD_00667	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+IAIENCGD_00667	gene	citC
+IAIENCGD_00668	CDS	rpsF	30S ribosomal protein S6
+IAIENCGD_00668	gene	rpsF
+IAIENCGD_00669	CDS	ssb	Single-stranded DNA-binding protein
+IAIENCGD_00669	gene	ssb
+IAIENCGD_00670	CDS	rpsR	30S ribosomal protein S18
+IAIENCGD_00670	gene	rpsR
+IAIENCGD_00671	CDS	hypothetical protein
+IAIENCGD_00671	gene
+IAIENCGD_00672	CDS	hypothetical protein
+IAIENCGD_00672	gene
+IAIENCGD_00673	CDS	hypothetical protein
+IAIENCGD_00673	gene
+IAIENCGD_00674	CDS	hypothetical protein
+IAIENCGD_00674	gene
+IAIENCGD_00675	CDS	hypothetical protein
+IAIENCGD_00675	gene
+IAIENCGD_00676	CDS	tsh	3.4.21.-	Temperature-sensitive hemagglutinin tsh autotransporter
+IAIENCGD_00676	gene	tsh
+IAIENCGD_00677	CDS	hypothetical protein
+IAIENCGD_00677	gene
+IAIENCGD_00678	CDS	hypothetical protein
+IAIENCGD_00678	gene
+IAIENCGD_00679	CDS	hypothetical protein
+IAIENCGD_00679	gene
+IAIENCGD_00680	CDS	hypothetical protein
+IAIENCGD_00680	gene
+IAIENCGD_00681	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+IAIENCGD_00681	gene	addB
+IAIENCGD_00682	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+IAIENCGD_00682	gene	addA
+IAIENCGD_00683	CDS	hypothetical protein
+IAIENCGD_00683	gene
+IAIENCGD_00684	CDS	3.5.1.111	2-oxoglutaramate amidase
+IAIENCGD_00684	gene
+IAIENCGD_00685	CDS	cirA_3	Colicin I receptor
+IAIENCGD_00685	gene	cirA_3
+IAIENCGD_00686	CDS	hypothetical protein
+IAIENCGD_00686	gene
+IAIENCGD_00687	CDS	yadA	Adhesin YadA
+IAIENCGD_00687	gene	yadA
+IAIENCGD_00688	CDS	slpA	S-layer protein SlpA
+IAIENCGD_00688	gene	slpA
+IAIENCGD_00689	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+IAIENCGD_00689	gene	esiB_1
+IAIENCGD_00690	CDS	zupT	Zinc transporter ZupT
+IAIENCGD_00690	gene	zupT
+IAIENCGD_00691	CDS	hypothetical protein
+IAIENCGD_00691	gene
+IAIENCGD_00692	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+IAIENCGD_00692	gene	argS
+IAIENCGD_00693	CDS	hypothetical protein
+IAIENCGD_00693	gene
+IAIENCGD_00694	CDS	potE_2	Putrescine transporter PotE
+IAIENCGD_00694	gene	potE_2
+IAIENCGD_00695	CDS	hypothetical protein
+IAIENCGD_00695	gene
+IAIENCGD_00696	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+IAIENCGD_00696	gene	upp
+IAIENCGD_00697	CDS	hypothetical protein
+IAIENCGD_00697	gene
+IAIENCGD_00698	CDS	typA	GTP-binding protein TypA/BipA
+IAIENCGD_00698	gene	typA
+IAIENCGD_00699	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+IAIENCGD_00699	gene	teaD
+IAIENCGD_00700	CDS	Putative universal stress protein
+IAIENCGD_00700	gene
+IAIENCGD_00701	CDS	Putative universal stress protein
+IAIENCGD_00701	gene
+IAIENCGD_00702	CDS	swrC	Swarming motility protein SwrC
+IAIENCGD_00702	gene	swrC
+IAIENCGD_00703	CDS	mdtE	Multidrug resistance protein MdtE
+IAIENCGD_00703	gene	mdtE
+IAIENCGD_00704	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+IAIENCGD_00704	gene	carB
+IAIENCGD_00705	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+IAIENCGD_00705	gene	pyrK
+IAIENCGD_00706	CDS	pyrDB	1.3.1.14	Dihydroorotate dehydrogenase B (NAD(+)), catalytic subunit
+IAIENCGD_00706	gene	pyrDB
+IAIENCGD_00707	CDS	dnaX_1	2.7.7.7	DNA polymerase III subunit gamma/tau
+IAIENCGD_00707	gene	dnaX_1
+IAIENCGD_00708	CDS	hypothetical protein
+IAIENCGD_00708	gene
+IAIENCGD_00709	CDS	yfiC_1	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+IAIENCGD_00709	gene	yfiC_1
+IAIENCGD_00710	CDS	rsmI	2.1.1.198	Ribosomal RNA small subunit methyltransferase I
+IAIENCGD_00710	gene	rsmI
+IAIENCGD_00711	CDS	metG	6.1.1.10	Methionine--tRNA ligase
+IAIENCGD_00711	gene	metG
+IAIENCGD_00712	CDS	hypothetical protein
+IAIENCGD_00712	gene
+IAIENCGD_00713	CDS	hypothetical protein
+IAIENCGD_00713	gene
+IAIENCGD_00714	CDS	rpsB	30S ribosomal protein S2
+IAIENCGD_00714	gene	rpsB
+IAIENCGD_00715	CDS	tsf	Elongation factor Ts
+IAIENCGD_00715	gene	tsf
+IAIENCGD_00716	CDS	pyrH	2.7.4.22	Uridylate kinase
+IAIENCGD_00716	gene	pyrH
+IAIENCGD_00717	CDS	frr	Ribosome-recycling factor
+IAIENCGD_00717	gene	frr
+IAIENCGD_00718	CDS	hypothetical protein
+IAIENCGD_00718	gene
+IAIENCGD_00719	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+IAIENCGD_00719	gene	uppS
+IAIENCGD_00720	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+IAIENCGD_00720	gene	cdsA
+IAIENCGD_00721	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+IAIENCGD_00721	gene	dxr
+IAIENCGD_00722	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+IAIENCGD_00722	gene	rasP
+IAIENCGD_00723	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+IAIENCGD_00723	gene	ispG
+IAIENCGD_00724	CDS	hmuU_4	Hemin transport system permease protein HmuU
+IAIENCGD_00724	gene	hmuU_4
+IAIENCGD_00725	CDS	fhuC	3.6.3.34	Iron(3+)-hydroxamate import ATP-binding protein FhuC
+IAIENCGD_00725	gene	fhuC
+IAIENCGD_00726	CDS	hypothetical protein
+IAIENCGD_00726	gene
+IAIENCGD_00727	CDS	rnjA	3.1.-.-	Ribonuclease J1
+IAIENCGD_00727	gene	rnjA
+IAIENCGD_00728	CDS	hypothetical protein
+IAIENCGD_00728	gene
+IAIENCGD_00729	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+IAIENCGD_00729	gene	gdpP
+IAIENCGD_00730	CDS	rplI	50S ribosomal protein L9
+IAIENCGD_00730	gene	rplI
+IAIENCGD_00731	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+IAIENCGD_00731	gene	bioW
+IAIENCGD_00732	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+IAIENCGD_00732	gene	bioF
+IAIENCGD_00733	CDS	hypothetical protein
+IAIENCGD_00733	gene
+IAIENCGD_00734	CDS	hypothetical protein
+IAIENCGD_00734	gene
+IAIENCGD_00735	CDS	futA1_3	Iron uptake protein A1
+IAIENCGD_00735	gene	futA1_3
+IAIENCGD_00736	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+IAIENCGD_00736	gene	potA_2
+IAIENCGD_00737	CDS	modB_2	Molybdenum transport system permease protein ModB
+IAIENCGD_00737	gene	modB_2
+IAIENCGD_00738	CDS	hypothetical protein
+IAIENCGD_00738	gene
+IAIENCGD_00739	CDS	rpmH	50S ribosomal protein L34
+IAIENCGD_00739	gene	rpmH
+IAIENCGD_00740	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+IAIENCGD_00740	gene	rnpA
+IAIENCGD_00741	CDS	yidD	Putative membrane protein insertion efficiency factor
+IAIENCGD_00741	gene	yidD
+IAIENCGD_00742	CDS	yidC	Membrane protein insertase YidC
+IAIENCGD_00742	gene	yidC
+IAIENCGD_00743	CDS	hypothetical protein
+IAIENCGD_00743	gene
+IAIENCGD_00744	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+IAIENCGD_00744	gene	tagO
+IAIENCGD_00745	CDS	hypothetical protein
+IAIENCGD_00745	gene
+IAIENCGD_00746	CDS	hypothetical protein
+IAIENCGD_00746	gene
+IAIENCGD_00747	CDS	hypothetical protein
+IAIENCGD_00747	gene
+IAIENCGD_00748	CDS	hypothetical protein
+IAIENCGD_00748	gene
+IAIENCGD_00749	CDS	hypothetical protein
+IAIENCGD_00749	gene
+IAIENCGD_00750	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+IAIENCGD_00750	gene	yknY
+IAIENCGD_00751	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+IAIENCGD_00751	gene	macB_1
+IAIENCGD_00752	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+IAIENCGD_00752	gene	macB_2
+IAIENCGD_00753	CDS	hypothetical protein
+IAIENCGD_00753	gene
+IAIENCGD_00754	CDS	tpd	34 kDa membrane antigen
+IAIENCGD_00754	gene	tpd
+IAIENCGD_00755	CDS	efeU	Ferrous iron permease EfeU
+IAIENCGD_00755	gene	efeU
+IAIENCGD_00756	CDS	hypothetical protein
+IAIENCGD_00756	gene
+IAIENCGD_00757	CDS	yabJ_1	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+IAIENCGD_00757	gene	yabJ_1
+IAIENCGD_00758	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+IAIENCGD_00758	gene	nfrA1
+IAIENCGD_00759	CDS	hypothetical protein
+IAIENCGD_00759	gene
+IAIENCGD_00760	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+IAIENCGD_00760	gene	glmM
+IAIENCGD_00761	CDS	cdaR	CdaA regulatory protein CdaR
+IAIENCGD_00761	gene	cdaR
+IAIENCGD_00762	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+IAIENCGD_00762	gene	cdaA
+IAIENCGD_00763	CDS	hypothetical protein
+IAIENCGD_00763	gene
+IAIENCGD_00764	CDS	gltC_2	HTH-type transcriptional regulator GltC
+IAIENCGD_00764	gene	gltC_2
+IAIENCGD_00765	CDS	hypothetical protein
+IAIENCGD_00765	gene
+IAIENCGD_00766	CDS	hypothetical protein
+IAIENCGD_00766	gene
+IAIENCGD_00767	CDS	hypothetical protein
+IAIENCGD_00767	gene
+IAIENCGD_00768	CDS	hypothetical protein
+IAIENCGD_00768	gene
+IAIENCGD_00769	CDS	hypothetical protein
+IAIENCGD_00769	gene
+IAIENCGD_00770	CDS	hypothetical protein
+IAIENCGD_00770	gene
+IAIENCGD_00771	CDS	hypothetical protein
+IAIENCGD_00771	gene
+IAIENCGD_00772	CDS	hopD2	3.1.3.48	Effector protein hopD2
+IAIENCGD_00772	gene	hopD2
+IAIENCGD_00773	CDS	mepA	Multidrug export protein MepA
+IAIENCGD_00773	gene	mepA
+IAIENCGD_00774	CDS	5.3.2.-	putative tautomerase
+IAIENCGD_00774	gene
+IAIENCGD_00775	CDS	1.18.1.2	Ferredoxin--NADP reductase
+IAIENCGD_00775	gene
+IAIENCGD_00776	CDS	secY	Protein translocase subunit SecY
+IAIENCGD_00776	gene	secY
+IAIENCGD_00777	CDS	adk	2.7.4.3	Adenylate kinase
+IAIENCGD_00777	gene	adk
+IAIENCGD_00778	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+IAIENCGD_00778	gene	map
+IAIENCGD_00779	CDS	infA	Translation initiation factor IF-1
+IAIENCGD_00779	gene	infA
+IAIENCGD_00780	CDS	rpsM	30S ribosomal protein S13
+IAIENCGD_00780	gene	rpsM
+IAIENCGD_00781	CDS	rpsK	30S ribosomal protein S11
+IAIENCGD_00781	gene	rpsK
+IAIENCGD_00782	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+IAIENCGD_00782	gene	rpoA
+IAIENCGD_00783	CDS	rplQ	50S ribosomal protein L17
+IAIENCGD_00783	gene	rplQ
+IAIENCGD_00784	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+IAIENCGD_00784	gene	polC_3
+IAIENCGD_00785	CDS	ribN	Riboflavin transporter
+IAIENCGD_00785	gene	ribN
+IAIENCGD_00786	CDS	hypothetical protein
+IAIENCGD_00786	gene
+IAIENCGD_00787	CDS	hypothetical protein
+IAIENCGD_00787	gene
+IAIENCGD_00788	tRNA	tRNA-Ser(tga)
+IAIENCGD_00788	gene
+IAIENCGD_00789	tRNA	tRNA-Ser(gga)
+IAIENCGD_00789	gene
+IAIENCGD_00790	CDS	fba	4.1.2.13	Fructose-bisphosphate aldolase
+IAIENCGD_00790	gene	fba
+IAIENCGD_00791	CDS	hypothetical protein
+IAIENCGD_00791	gene
+IAIENCGD_00792	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+IAIENCGD_00792	gene	cbiD
+IAIENCGD_00793	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+IAIENCGD_00793	gene	cbiE
+IAIENCGD_00794	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+IAIENCGD_00794	gene	cbiT
+IAIENCGD_00795	CDS	cbiF	2.1.1.271	Cobalt-precorrin-4 C(11)-methyltransferase
+IAIENCGD_00795	gene	cbiF
+IAIENCGD_00796	CDS	cbiG	3.7.1.12	Cobalt-precorrin-5A hydrolase
+IAIENCGD_00796	gene	cbiG
+IAIENCGD_00797	CDS	cbiH	2.1.1.-	putative cobalt-factor III C(17)-methyltransferase
+IAIENCGD_00797	gene	cbiH
+IAIENCGD_00798	CDS	cbiJ	1.3.1.106	Cobalt-precorrin-6A reductase
+IAIENCGD_00798	gene	cbiJ
+IAIENCGD_00799	CDS	cbiC	5.4.99.60	Cobalt-precorrin-8 methylmutase
+IAIENCGD_00799	gene	cbiC
+IAIENCGD_00800	CDS	hmuU_5	Hemin transport system permease protein HmuU
+IAIENCGD_00800	gene	hmuU_5
+IAIENCGD_00801	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+IAIENCGD_00801	gene	csoR_2
+IAIENCGD_00802	CDS	rnhB	3.1.26.4	Ribonuclease HII
+IAIENCGD_00802	gene	rnhB
+IAIENCGD_00803	CDS	rbgA	Ribosome biogenesis GTPase A
+IAIENCGD_00803	gene	rbgA
+IAIENCGD_00804	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+IAIENCGD_00804	gene	pitA
+IAIENCGD_00805	CDS	hypothetical protein
+IAIENCGD_00805	gene
+IAIENCGD_00806	CDS	rbr	Rubrerythrin
+IAIENCGD_00806	gene	rbr
+IAIENCGD_00807	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+IAIENCGD_00807	gene	fpgS
+IAIENCGD_00808	CDS	valS	6.1.1.9	Valine--tRNA ligase
+IAIENCGD_00808	gene	valS
+IAIENCGD_00809	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+IAIENCGD_00809	gene	ydjZ_2
+IAIENCGD_00810	CDS	hypothetical protein
+IAIENCGD_00810	gene
+IAIENCGD_00811	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+IAIENCGD_00811	gene	znuB
+IAIENCGD_00812	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+IAIENCGD_00812	gene	znuC_1
+IAIENCGD_00813	CDS	psaA	Manganese ABC transporter substrate-binding lipoprotein
+IAIENCGD_00813	gene	psaA
+IAIENCGD_00814	CDS	hypothetical protein
+IAIENCGD_00814	gene
+IAIENCGD_00815	CDS	perR_2	Transcriptional regulator PerR
+IAIENCGD_00815	gene	perR_2
+IAIENCGD_00816	CDS	udp	2.4.2.3	Uridine phosphorylase
+IAIENCGD_00816	gene	udp
+IAIENCGD_00817	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+IAIENCGD_00817	gene	mnmE
+IAIENCGD_00818	CDS	hypothetical protein
+IAIENCGD_00818	gene
+IAIENCGD_00819	CDS	hypothetical protein
+IAIENCGD_00819	gene
+IAIENCGD_00820	CDS	prn_1	Pertactin autotransporter
+IAIENCGD_00820	gene	prn_1
+IAIENCGD_00821	CDS	btuB_2	Vitamin B12 transporter BtuB
+IAIENCGD_00821	gene	btuB_2
+IAIENCGD_00822	CDS	hypothetical protein
+IAIENCGD_00822	gene
+IAIENCGD_00823	CDS	hypothetical protein
+IAIENCGD_00823	gene
+IAIENCGD_00824	CDS	atpF	ATP synthase subunit b
+IAIENCGD_00824	gene	atpF
+IAIENCGD_00825	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+IAIENCGD_00825	gene	atpH
+IAIENCGD_00826	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+IAIENCGD_00826	gene	atpA
+IAIENCGD_00827	CDS	atpG	ATP synthase gamma chain
+IAIENCGD_00827	gene	atpG
+IAIENCGD_00828	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+IAIENCGD_00828	gene	atpD
+IAIENCGD_00829	CDS	atpC	ATP synthase epsilon chain
+IAIENCGD_00829	gene	atpC
+IAIENCGD_00830	CDS	hypothetical protein
+IAIENCGD_00830	gene
+IAIENCGD_00831	CDS	hypothetical protein
+IAIENCGD_00831	gene
+IAIENCGD_00832	CDS	hypothetical protein
+IAIENCGD_00832	gene
+IAIENCGD_00833	CDS	rluC_2	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+IAIENCGD_00833	gene	rluC_2
+IAIENCGD_00834	CDS	hypothetical protein
+IAIENCGD_00834	gene
+IAIENCGD_00835	CDS	hypothetical protein
+IAIENCGD_00835	gene
+IAIENCGD_00836	CDS	hypothetical protein
+IAIENCGD_00836	gene
+IAIENCGD_00837	CDS	hypothetical protein
+IAIENCGD_00837	gene
+IAIENCGD_00838	CDS	hypothetical protein
+IAIENCGD_00838	gene
+IAIENCGD_00839	CDS	hypothetical protein
+IAIENCGD_00839	gene
+IAIENCGD_00840	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+IAIENCGD_00840	gene	ynhG
+IAIENCGD_00841	CDS	hypothetical protein
+IAIENCGD_00841	gene
+IAIENCGD_00842	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+IAIENCGD_00842	gene	cobB
+IAIENCGD_00843	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+IAIENCGD_00843	gene	rluD_2
+IAIENCGD_00844	CDS	hypothetical protein
+IAIENCGD_00844	gene
+IAIENCGD_00845	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+IAIENCGD_00845	gene	cpdA_1
+IAIENCGD_00846	CDS	hypothetical protein
+IAIENCGD_00846	gene
+IAIENCGD_00847	CDS	fliY_1	L-cystine-binding protein FliY
+IAIENCGD_00847	gene	fliY_1
+IAIENCGD_00848	CDS	artQ	Arginine transport system permease protein ArtQ
+IAIENCGD_00848	gene	artQ
+IAIENCGD_00849	CDS	occP	Octopine permease ATP-binding protein P
+IAIENCGD_00849	gene	occP
+IAIENCGD_00850	CDS	lysS_1	6.1.1.6	Lysine--tRNA ligase
+IAIENCGD_00850	gene	lysS_1
+IAIENCGD_00851	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+IAIENCGD_00851	gene	apeA
+IAIENCGD_00852	CDS	hypothetical protein
+IAIENCGD_00852	gene
+IAIENCGD_00853	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+IAIENCGD_00853	gene	gcdB_1
+IAIENCGD_00854	CDS	hypothetical protein
+IAIENCGD_00854	gene
+IAIENCGD_00855	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+IAIENCGD_00855	gene	msrAB_1
+IAIENCGD_00856	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+IAIENCGD_00856	gene	msrAB_2
+IAIENCGD_00857	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+IAIENCGD_00857	gene	dsbD
+IAIENCGD_00858	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+IAIENCGD_00858	gene	gcdB_2
+IAIENCGD_00859	CDS	hypothetical protein
+IAIENCGD_00859	gene
+IAIENCGD_00860	CDS	hypothetical protein
+IAIENCGD_00860	gene
+IAIENCGD_00861	CDS	hypothetical protein
+IAIENCGD_00861	gene
+IAIENCGD_00862	CDS	hypothetical protein
+IAIENCGD_00862	gene
+IAIENCGD_00863	CDS	hypothetical protein
+IAIENCGD_00863	gene
+IAIENCGD_00864	CDS	hypothetical protein
+IAIENCGD_00864	gene
+IAIENCGD_00865	CDS	hypothetical protein
+IAIENCGD_00865	gene
+IAIENCGD_00866	CDS	hypothetical protein
+IAIENCGD_00866	gene
+IAIENCGD_00867	CDS	hypothetical protein
+IAIENCGD_00867	gene
+IAIENCGD_00868	CDS	hypothetical protein
+IAIENCGD_00868	gene
+IAIENCGD_00869	CDS	hypothetical protein
+IAIENCGD_00869	gene
+IAIENCGD_00870	CDS	hypothetical protein
+IAIENCGD_00870	gene
+IAIENCGD_00871	CDS	hypothetical protein
+IAIENCGD_00871	gene
+IAIENCGD_00872	CDS	hypothetical protein
+IAIENCGD_00872	gene
+IAIENCGD_00873	CDS	hypothetical protein
+IAIENCGD_00873	gene
+IAIENCGD_00874	CDS	hypothetical protein
+IAIENCGD_00874	gene
+IAIENCGD_00875	CDS	hypothetical protein
+IAIENCGD_00875	gene
+IAIENCGD_00876	CDS	hypothetical protein
+IAIENCGD_00876	gene
+IAIENCGD_00877	CDS	hypothetical protein
+IAIENCGD_00877	gene
+IAIENCGD_00878	CDS	hypothetical protein
+IAIENCGD_00878	gene
+IAIENCGD_00879	CDS	hypothetical protein
+IAIENCGD_00879	gene
+IAIENCGD_00880	CDS	yxeP_1	3.-.-.-	putative hydrolase YxeP
+IAIENCGD_00880	gene	yxeP_1
+IAIENCGD_00881	CDS	yjiG	Inner membrane protein YjiG
+IAIENCGD_00881	gene	yjiG
+IAIENCGD_00882	CDS	hypothetical protein
+IAIENCGD_00882	gene
+IAIENCGD_00883	tRNA	tRNA-Gly(ccc)
+IAIENCGD_00883	gene
+IAIENCGD_00884	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+IAIENCGD_00884	gene	purA
+IAIENCGD_00885	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+IAIENCGD_00885	gene	purB
+IAIENCGD_00886	CDS	hypothetical protein
+IAIENCGD_00886	gene
+IAIENCGD_00887	CDS	hypothetical protein
+IAIENCGD_00887	gene
+IAIENCGD_00888	CDS	hypothetical protein
+IAIENCGD_00888	gene
+IAIENCGD_00889	tRNA	tRNA-Leu(tag)
+IAIENCGD_00889	gene
+IAIENCGD_00890	CDS	mscL	Large-conductance mechanosensitive channel
+IAIENCGD_00890	gene	mscL
+IAIENCGD_00891	CDS	hypothetical protein
+IAIENCGD_00891	gene
+IAIENCGD_00892	CDS	hypothetical protein
+IAIENCGD_00892	gene
+IAIENCGD_00893	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+IAIENCGD_00893	gene	ulaF
+IAIENCGD_00894	CDS	hypothetical protein
+IAIENCGD_00894	gene
+IAIENCGD_00895	CDS	hypothetical protein
+IAIENCGD_00895	gene
+IAIENCGD_00896	CDS	hypothetical protein
+IAIENCGD_00896	gene
+IAIENCGD_00897	CDS	hypothetical protein
+IAIENCGD_00897	gene
+IAIENCGD_00898	tRNA	tRNA-Ser(gct)
+IAIENCGD_00898	gene
+IAIENCGD_00899	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+IAIENCGD_00899	gene	ddh
+IAIENCGD_00900	CDS	hypothetical protein
+IAIENCGD_00900	gene
+IAIENCGD_00901	CDS	comEC_2	ComE operon protein 3
+IAIENCGD_00901	gene	comEC_2
+IAIENCGD_00902	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+IAIENCGD_00902	gene	nnr
+IAIENCGD_00903	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+IAIENCGD_00903	gene	acpS
+IAIENCGD_00904	CDS	hypothetical protein
+IAIENCGD_00904	gene
+IAIENCGD_00905	CDS	hypothetical protein
+IAIENCGD_00905	gene
+IAIENCGD_00906	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+IAIENCGD_00906	gene	ispE
+IAIENCGD_00907	CDS	hypothetical protein
+IAIENCGD_00907	gene
+IAIENCGD_00908	CDS	hypothetical protein
+IAIENCGD_00908	gene
+IAIENCGD_00909	CDS	hypothetical protein
+IAIENCGD_00909	gene
+IAIENCGD_00910	CDS	hypothetical protein
+IAIENCGD_00910	gene
+IAIENCGD_00911	CDS	hypothetical protein
+IAIENCGD_00911	gene
+IAIENCGD_00912	CDS	hypothetical protein
+IAIENCGD_00912	gene
+IAIENCGD_00913	CDS	hypothetical protein
+IAIENCGD_00913	gene
+IAIENCGD_00914	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+IAIENCGD_00914	gene	aldA
+IAIENCGD_00915	CDS	hypothetical protein
+IAIENCGD_00915	gene
+IAIENCGD_00916	CDS	tetA	Tetracycline resistance protein, class B
+IAIENCGD_00916	gene	tetA
+IAIENCGD_00917	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+IAIENCGD_00917	gene	menH
+IAIENCGD_00918	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+IAIENCGD_00918	gene	dgt
+IAIENCGD_00919	CDS	hypothetical protein
+IAIENCGD_00919	gene
+IAIENCGD_00920	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+IAIENCGD_00920	gene	braC
+IAIENCGD_00921	CDS	hypothetical protein
+IAIENCGD_00921	gene
+IAIENCGD_00922	CDS	26 kDa periplasmic immunogenic protein
+IAIENCGD_00922	gene
+IAIENCGD_00923	CDS	rpmG2	50S ribosomal protein L33 2
+IAIENCGD_00923	gene	rpmG2
+IAIENCGD_00924	CDS	secE	Protein translocase subunit SecE
+IAIENCGD_00924	gene	secE
+IAIENCGD_00925	CDS	nusG	Transcription termination/antitermination protein NusG
+IAIENCGD_00925	gene	nusG
+IAIENCGD_00926	CDS	rplK	50S ribosomal protein L11
+IAIENCGD_00926	gene	rplK
+IAIENCGD_00927	CDS	rplA	50S ribosomal protein L1
+IAIENCGD_00927	gene	rplA
+IAIENCGD_00928	CDS	rplJ	50S ribosomal protein L10
+IAIENCGD_00928	gene	rplJ
+IAIENCGD_00929	CDS	rplL	50S ribosomal protein L7/L12
+IAIENCGD_00929	gene	rplL
+IAIENCGD_00930	CDS	hypothetical protein
+IAIENCGD_00930	gene
+IAIENCGD_00931	CDS	cstA	Carbon starvation protein A
+IAIENCGD_00931	gene	cstA
+IAIENCGD_00932	CDS	hypothetical protein
+IAIENCGD_00932	gene
+IAIENCGD_00933	CDS	hypothetical protein
+IAIENCGD_00933	gene
+IAIENCGD_00934	CDS	mrgA	Metalloregulation DNA-binding stress protein
+IAIENCGD_00934	gene	mrgA
+IAIENCGD_00935	CDS	rhaS	HTH-type transcriptional activator RhaS
+IAIENCGD_00935	gene	rhaS
+IAIENCGD_00936	CDS	gltP	Proton/glutamate-aspartate symporter
+IAIENCGD_00936	gene	gltP
+IAIENCGD_00937	CDS	cas6	3.1.-.-	CRISPR-associated endoribonuclease Cas6
+IAIENCGD_00937	gene	cas6
+IAIENCGD_00938	CDS	hypothetical protein
+IAIENCGD_00938	gene
+IAIENCGD_00939	CDS	csm4	CRISPR type III-associated RAMP protein Csm4
+IAIENCGD_00939	gene	csm4
+IAIENCGD_00940	CDS	csm3	CRISPR type III-associated RAMP protein Csm3
+IAIENCGD_00940	gene	csm3
+IAIENCGD_00941	CDS	csm2	CRISPR type III-associated protein Csm2
+IAIENCGD_00941	gene	csm2
+IAIENCGD_00942	CDS	CRISPR-associated protein Cas10/Csm1
+IAIENCGD_00942	gene
+IAIENCGD_00943	CDS	CRISPR-associated protein Cas10/Csm1
+IAIENCGD_00943	gene
+IAIENCGD_00944	CDS	hypothetical protein
+IAIENCGD_00944	gene
+IAIENCGD_00945	CDS	engB	putative GTP-binding protein EngB
+IAIENCGD_00945	gene	engB
+IAIENCGD_00946	CDS	lon1	3.4.21.53	Lon protease 1
+IAIENCGD_00946	gene	lon1
+IAIENCGD_00947	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+IAIENCGD_00947	gene	clpX
+IAIENCGD_00948	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+IAIENCGD_00948	gene	clpP
+IAIENCGD_00949	CDS	tig	5.2.1.8	Trigger factor
+IAIENCGD_00949	gene	tig
+IAIENCGD_00950	CDS	omp-alpha_1	Outer membrane protein alpha
+IAIENCGD_00950	gene	omp-alpha_1
+IAIENCGD_00951	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+IAIENCGD_00951	gene	korA
+IAIENCGD_00952	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+IAIENCGD_00952	gene	korB
+IAIENCGD_00953	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+IAIENCGD_00953	gene	esiB_2
+IAIENCGD_00954	CDS	yigZ	IMPACT family member YigZ
+IAIENCGD_00954	gene	yigZ
+IAIENCGD_00955	CDS	hypothetical protein
+IAIENCGD_00955	gene
+IAIENCGD_00956	CDS	hypothetical protein
+IAIENCGD_00956	gene
+IAIENCGD_00957	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+IAIENCGD_00957	gene	deoD
+IAIENCGD_00958	CDS	hypothetical protein
+IAIENCGD_00958	gene
+IAIENCGD_00959	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+IAIENCGD_00959	gene	ileS
+IAIENCGD_00960	CDS	hypothetical protein
+IAIENCGD_00960	gene
+IAIENCGD_00961	CDS	18 kDa heat shock protein
+IAIENCGD_00961	gene
+IAIENCGD_00962	CDS	hypothetical protein
+IAIENCGD_00962	gene
+IAIENCGD_00963	CDS	dnaX_2	2.7.7.7	DNA polymerase III subunit tau
+IAIENCGD_00963	gene	dnaX_2
+IAIENCGD_00964	CDS	Nucleoid-associated protein
+IAIENCGD_00964	gene
+IAIENCGD_00965	CDS	recR	Recombination protein RecR
+IAIENCGD_00965	gene	recR
+IAIENCGD_00966	CDS	hypothetical protein
+IAIENCGD_00966	gene
+IAIENCGD_00967	CDS	dnaJ	Chaperone protein DnaJ
+IAIENCGD_00967	gene	dnaJ
+IAIENCGD_00968	CDS	dnaK	Chaperone protein DnaK
+IAIENCGD_00968	gene	dnaK
+IAIENCGD_00969	CDS	grpE	Protein GrpE
+IAIENCGD_00969	gene	grpE
+IAIENCGD_00970	CDS	hypothetical protein
+IAIENCGD_00970	gene
+IAIENCGD_00971	CDS	hypothetical protein
+IAIENCGD_00971	gene
+IAIENCGD_00972	tRNA	tRNA-Arg(cct)
+IAIENCGD_00972	gene
+IAIENCGD_00973	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+IAIENCGD_00973	gene	aroB
+IAIENCGD_00974	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+IAIENCGD_00974	gene	tyrA
+IAIENCGD_00975	CDS	hypothetical protein
+IAIENCGD_00975	gene
+IAIENCGD_00976	CDS	hypothetical protein
+IAIENCGD_00976	gene
+IAIENCGD_00977	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+IAIENCGD_00977	gene	bioD1
+IAIENCGD_00978	CDS	bioY_2	Biotin transporter BioY
+IAIENCGD_00978	gene	bioY_2
+IAIENCGD_00979	CDS	hypothetical protein
+IAIENCGD_00979	gene
+IAIENCGD_00980	CDS	hypothetical protein
+IAIENCGD_00980	gene
+IAIENCGD_00981	CDS	hypothetical protein
+IAIENCGD_00981	gene
+IAIENCGD_00982	CDS	hypothetical protein
+IAIENCGD_00982	gene
+IAIENCGD_00983	CDS	yabJ_2	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+IAIENCGD_00983	gene	yabJ_2
+IAIENCGD_00984	CDS	hypothetical protein
+IAIENCGD_00984	gene
+IAIENCGD_00985	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+IAIENCGD_00985	gene
+IAIENCGD_00986	CDS	1.1.1.38	NAD-dependent malic enzyme
+IAIENCGD_00986	gene
+IAIENCGD_00987	CDS	cca	2.7.7.72	CCA-adding enzyme
+IAIENCGD_00987	gene	cca
+IAIENCGD_00988	CDS	spoVD	Stage V sporulation protein D
+IAIENCGD_00988	gene	spoVD
+IAIENCGD_00989	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+IAIENCGD_00989	gene	lcfB
+IAIENCGD_00990	CDS	troA	Periplasmic zinc-binding protein TroA
+IAIENCGD_00990	gene	troA
+IAIENCGD_00991	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+IAIENCGD_00991	gene	znuC_2
+IAIENCGD_00992	CDS	mntB_1	Manganese transport system membrane protein MntB
+IAIENCGD_00992	gene	mntB_1
+IAIENCGD_00993	CDS	mntB_2	Manganese transport system membrane protein MntB
+IAIENCGD_00993	gene	mntB_2
+IAIENCGD_00994	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+IAIENCGD_00994	gene	deoC
+IAIENCGD_00995	CDS	hypothetical protein
+IAIENCGD_00995	gene
+IAIENCGD_00996	CDS	nfo	3.1.21.2	putative endonuclease 4
+IAIENCGD_00996	gene	nfo
+IAIENCGD_00997	CDS	hypothetical protein
+IAIENCGD_00997	gene
+IAIENCGD_00998	CDS	hypothetical protein
+IAIENCGD_00998	gene
+IAIENCGD_00999	CDS	tal	2.2.1.2	Transaldolase
+IAIENCGD_00999	gene	tal
+IAIENCGD_01000	CDS	gltC_3	HTH-type transcriptional regulator GltC
+IAIENCGD_01000	gene	gltC_3
+IAIENCGD_01001	CDS	3.1.27.-	Ribonuclease
+IAIENCGD_01001	gene
+IAIENCGD_01002	CDS	prn_2	Pertactin autotransporter
+IAIENCGD_01002	gene	prn_2
+IAIENCGD_01003	CDS	hypothetical protein
+IAIENCGD_01003	gene
+IAIENCGD_01004	CDS	hypothetical protein
+IAIENCGD_01004	gene
+IAIENCGD_01005	CDS	exbB_1	Biopolymer transport protein ExbB
+IAIENCGD_01005	gene	exbB_1
+IAIENCGD_01006	CDS	apbE	2.7.1.180	FAD:protein FMN transferase
+IAIENCGD_01006	gene	apbE
+IAIENCGD_01007	CDS	hypothetical protein
+IAIENCGD_01007	gene
+IAIENCGD_01008	CDS	hypothetical protein
+IAIENCGD_01008	gene
+IAIENCGD_01009	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+IAIENCGD_01009	gene	frdA
+IAIENCGD_01010	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+IAIENCGD_01010	gene	frdB
+IAIENCGD_01011	CDS	hypothetical protein
+IAIENCGD_01011	gene
+IAIENCGD_01012	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+IAIENCGD_01012	gene	ydfG
+IAIENCGD_01013	tRNA	tRNA-Thr(cgt)
+IAIENCGD_01013	gene
+IAIENCGD_01014	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+IAIENCGD_01014	gene	sodA
+IAIENCGD_01015	CDS	bioY_3	Biotin transporter BioY
+IAIENCGD_01015	gene	bioY_3
+IAIENCGD_01016	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+IAIENCGD_01016	gene	ispH
+IAIENCGD_01017	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+IAIENCGD_01017	gene	plsC
+IAIENCGD_01018	CDS	cmk	2.7.4.25	Cytidylate kinase
+IAIENCGD_01018	gene	cmk
+IAIENCGD_01019	CDS	hypothetical protein
+IAIENCGD_01019	gene
+IAIENCGD_01020	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+IAIENCGD_01020	gene	recQ
+IAIENCGD_01021	CDS	corA	Cobalt/magnesium transport protein CorA
+IAIENCGD_01021	gene	corA
+IAIENCGD_01022	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+IAIENCGD_01022	gene	brnQ
+IAIENCGD_01023	CDS	hypothetical protein
+IAIENCGD_01023	gene
+IAIENCGD_01024	CDS	hypothetical protein
+IAIENCGD_01024	gene
+IAIENCGD_01025	CDS	hypothetical protein
+IAIENCGD_01025	gene
+IAIENCGD_01026	CDS	hypothetical protein
+IAIENCGD_01026	gene
+IAIENCGD_01027	CDS	hypothetical protein
+IAIENCGD_01027	gene
+IAIENCGD_01028	CDS	hypothetical protein
+IAIENCGD_01028	gene
+IAIENCGD_01029	CDS	hypothetical protein
+IAIENCGD_01029	gene
+IAIENCGD_01030	CDS	2.4.-.-	putative glycosyltransferase
+IAIENCGD_01030	gene
+IAIENCGD_01031	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+IAIENCGD_01031	gene	mtnW
+IAIENCGD_01032	CDS	hypothetical protein
+IAIENCGD_01032	gene
+IAIENCGD_01033	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+IAIENCGD_01033	gene	tag
+IAIENCGD_01034	CDS	hypothetical protein
+IAIENCGD_01034	gene
+IAIENCGD_01035	CDS	Leu/Ile/Val-binding protein 
+IAIENCGD_01035	gene
+IAIENCGD_01036	CDS	ansB	3.5.1.1	L-asparaginase 2
+IAIENCGD_01036	gene	ansB
+IAIENCGD_01037	tRNA	tRNA-Cys(gca)
+IAIENCGD_01037	gene
+IAIENCGD_01038	CDS	hypothetical protein
+IAIENCGD_01038	gene
+IAIENCGD_01039	CDS	tuf	Elongation factor Tu
+IAIENCGD_01039	gene	tuf
+IAIENCGD_01040	CDS	3.4.21.-	putative peptidase
+IAIENCGD_01040	gene
+IAIENCGD_01041	CDS	hypothetical protein
+IAIENCGD_01041	gene
+IAIENCGD_01042	CDS	hypothetical protein
+IAIENCGD_01042	gene
+IAIENCGD_01043	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+IAIENCGD_01043	gene	tatD
+IAIENCGD_01044	CDS	hypothetical protein
+IAIENCGD_01044	gene
+IAIENCGD_01045	CDS	hypothetical protein
+IAIENCGD_01045	gene
+IAIENCGD_01046	CDS	yttP	putative HTH-type transcriptional regulator YttP
+IAIENCGD_01046	gene	yttP
+IAIENCGD_01047	CDS	ybhR	Inner membrane transport permease YbhR
+IAIENCGD_01047	gene	ybhR
+IAIENCGD_01048	CDS	ybhS	Inner membrane transport permease YbhS
+IAIENCGD_01048	gene	ybhS
+IAIENCGD_01049	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+IAIENCGD_01049	gene	ugtP
+IAIENCGD_01050	CDS	hypothetical protein
+IAIENCGD_01050	gene
+IAIENCGD_01051	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+IAIENCGD_01051	gene	purF_2
+IAIENCGD_01052	CDS	hypothetical protein
+IAIENCGD_01052	gene
+IAIENCGD_01053	CDS	hypothetical protein
+IAIENCGD_01053	gene
+IAIENCGD_01054	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+IAIENCGD_01054	gene	lpxC
+IAIENCGD_01055	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+IAIENCGD_01055	gene	fabZ
+IAIENCGD_01056	CDS	hypothetical protein
+IAIENCGD_01056	gene
+IAIENCGD_01057	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+IAIENCGD_01057	gene	lpxA
+IAIENCGD_01058	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+IAIENCGD_01058	gene	gabR
+IAIENCGD_01059	CDS	hypothetical protein
+IAIENCGD_01059	gene
+IAIENCGD_01060	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+IAIENCGD_01060	gene	draG
+IAIENCGD_01061	CDS	hypothetical protein
+IAIENCGD_01061	gene
+IAIENCGD_01062	CDS	hypothetical protein
+IAIENCGD_01062	gene
+IAIENCGD_01063	CDS	hypothetical protein
+IAIENCGD_01063	gene
+IAIENCGD_01064	CDS	hypothetical protein
+IAIENCGD_01064	gene
+IAIENCGD_01065	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+IAIENCGD_01065	gene
+IAIENCGD_01066	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+IAIENCGD_01066	gene	mggB
+IAIENCGD_01067	CDS	hypothetical protein
+IAIENCGD_01067	gene
+IAIENCGD_01068	rRNA	5S ribosomal RNA
+IAIENCGD_01068	gene
+IAIENCGD_01069	CDS	hypothetical protein
+IAIENCGD_01069	gene
+IAIENCGD_01070	CDS	acrR	HTH-type transcriptional regulator AcrR
+IAIENCGD_01070	gene	acrR
+IAIENCGD_01071	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+IAIENCGD_01071	gene	corC_2
+IAIENCGD_01072	CDS	hypothetical protein
+IAIENCGD_01072	gene
+IAIENCGD_01073	CDS	yfiY_2	putative siderophore-binding lipoprotein YfiY
+IAIENCGD_01073	gene	yfiY_2
+IAIENCGD_01074	CDS	hypothetical protein
+IAIENCGD_01074	gene
+IAIENCGD_01075	CDS	hypothetical protein
+IAIENCGD_01075	gene
+IAIENCGD_01076	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+IAIENCGD_01076	gene	gtaB
+IAIENCGD_01077	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+IAIENCGD_01077	gene	galE
+IAIENCGD_01078	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+IAIENCGD_01078	gene	pgcA
+IAIENCGD_01079	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+IAIENCGD_01079	gene	glnQ_2
+IAIENCGD_01080	CDS	glnP_2	Glutamine transport system permease protein GlnP
+IAIENCGD_01080	gene	glnP_2
+IAIENCGD_01081	CDS	fliY_2	L-cystine-binding protein FliY
+IAIENCGD_01081	gene	fliY_2
+IAIENCGD_01082	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+IAIENCGD_01082	gene	hemL
+IAIENCGD_01083	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+IAIENCGD_01083	gene	hemB
+IAIENCGD_01084	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+IAIENCGD_01084	gene	nasF
+IAIENCGD_01085	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+IAIENCGD_01085	gene	hemC
+IAIENCGD_01086	CDS	hypothetical protein
+IAIENCGD_01086	gene
+IAIENCGD_01087	rRNA	5S ribosomal RNA
+IAIENCGD_01087	gene
+IAIENCGD_01088	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+IAIENCGD_01088	gene	ywaC
+IAIENCGD_01089	CDS	tcrA	Transcriptional regulatory protein TcrA
+IAIENCGD_01089	gene	tcrA
+IAIENCGD_01090	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+IAIENCGD_01090	gene	phoR_2
+IAIENCGD_01091	CDS	parB	putative chromosome-partitioning protein ParB
+IAIENCGD_01091	gene	parB
+IAIENCGD_01092	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+IAIENCGD_01092	gene	soj
+IAIENCGD_01093	CDS	sglT	Sodium/glucose cotransporter
+IAIENCGD_01093	gene	sglT
+IAIENCGD_01094	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+IAIENCGD_01094	gene	gph
+IAIENCGD_01095	CDS	GTP cyclohydrolase 1 type 2 
+IAIENCGD_01095	gene
+IAIENCGD_01096	CDS	arfA	Peptidoglycan-binding protein ArfA
+IAIENCGD_01096	gene	arfA
+IAIENCGD_01097	CDS	hypothetical protein
+IAIENCGD_01097	gene
+IAIENCGD_01098	CDS	hypothetical protein
+IAIENCGD_01098	gene
+IAIENCGD_01099	CDS	hypothetical protein
+IAIENCGD_01099	gene
+IAIENCGD_01100	CDS	hypothetical protein
+IAIENCGD_01100	gene
+IAIENCGD_01101	CDS	hypothetical protein
+IAIENCGD_01101	gene
+IAIENCGD_01102	CDS	hypothetical protein
+IAIENCGD_01102	gene
+IAIENCGD_01103	CDS	hypothetical protein
+IAIENCGD_01103	gene
+IAIENCGD_01104	CDS	hypothetical protein
+IAIENCGD_01104	gene
+IAIENCGD_01105	CDS	hypothetical protein
+IAIENCGD_01105	gene
+IAIENCGD_01106	CDS	alsT_2	Amino-acid carrier protein AlsT
+IAIENCGD_01106	gene	alsT_2
+IAIENCGD_01107	CDS	alsT_3	Amino-acid carrier protein AlsT
+IAIENCGD_01107	gene	alsT_3
+IAIENCGD_01108	CDS	hypothetical protein
+IAIENCGD_01108	gene
+IAIENCGD_01109	CDS	hypothetical protein
+IAIENCGD_01109	gene
+IAIENCGD_01110	CDS	hypothetical protein
+IAIENCGD_01110	gene
+IAIENCGD_01111	CDS	mntP	putative manganese efflux pump MntP
+IAIENCGD_01111	gene	mntP
+IAIENCGD_01112	CDS	hypothetical protein
+IAIENCGD_01112	gene
+IAIENCGD_01113	CDS	hypothetical protein
+IAIENCGD_01113	gene
+IAIENCGD_01114	CDS	purQ	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurQ
+IAIENCGD_01114	gene	purQ
+IAIENCGD_01115	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+IAIENCGD_01115	gene	mutY
+IAIENCGD_01116	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+IAIENCGD_01116	gene	mutX
+IAIENCGD_01117	CDS	hypothetical protein
+IAIENCGD_01117	gene
+IAIENCGD_01118	CDS	hypothetical protein
+IAIENCGD_01118	gene
+IAIENCGD_01119	CDS	hypothetical protein
+IAIENCGD_01119	gene
+IAIENCGD_01120	CDS	hypothetical protein
+IAIENCGD_01120	gene
+IAIENCGD_01121	CDS	hypothetical protein
+IAIENCGD_01121	gene
+IAIENCGD_01122	CDS	hypothetical protein
+IAIENCGD_01122	gene
+IAIENCGD_01123	CDS	hypothetical protein
+IAIENCGD_01123	gene
+IAIENCGD_01124	CDS	hypothetical protein
+IAIENCGD_01124	gene
+IAIENCGD_01125	CDS	hypothetical protein
+IAIENCGD_01125	gene
+IAIENCGD_01126	CDS	hypothetical protein
+IAIENCGD_01126	gene
+IAIENCGD_01127	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+IAIENCGD_01127	gene	glyS
+IAIENCGD_01128	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+IAIENCGD_01128	gene	glyQ
+IAIENCGD_01129	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+IAIENCGD_01129	gene	polC_4
+IAIENCGD_01130	CDS	polC_5	2.7.7.7	DNA polymerase III PolC-type
+IAIENCGD_01130	gene	polC_5
+IAIENCGD_01131	CDS	hypothetical protein
+IAIENCGD_01131	gene
+IAIENCGD_01132	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+IAIENCGD_01132	gene	flK
+IAIENCGD_01133	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+IAIENCGD_01133	gene	mltG
+IAIENCGD_01134	CDS	yfiC_2	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+IAIENCGD_01134	gene	yfiC_2
+IAIENCGD_01135	CDS	ydcP	3.4.-.-	putative protease YdcP
+IAIENCGD_01135	gene	ydcP
+IAIENCGD_01136	CDS	hypothetical protein
+IAIENCGD_01136	gene
+IAIENCGD_01137	CDS	hypothetical protein
+IAIENCGD_01137	gene
+IAIENCGD_01138	CDS	cynR	HTH-type transcriptional regulator CynR
+IAIENCGD_01138	gene	cynR
+IAIENCGD_01139	CDS	hypothetical protein
+IAIENCGD_01139	gene
+IAIENCGD_01140	CDS	hypothetical protein
+IAIENCGD_01140	gene
+IAIENCGD_01141	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+IAIENCGD_01141	gene	sdcS_2
+IAIENCGD_01142	CDS	hypothetical protein
+IAIENCGD_01142	gene
+IAIENCGD_01143	CDS	hypothetical protein
+IAIENCGD_01143	gene
+IAIENCGD_01144	CDS	hypothetical protein
+IAIENCGD_01144	gene
+IAIENCGD_01145	CDS	hypothetical protein
+IAIENCGD_01145	gene
+IAIENCGD_01146	CDS	hypothetical protein
+IAIENCGD_01146	gene
+IAIENCGD_01147	CDS	hypothetical protein
+IAIENCGD_01147	gene
+IAIENCGD_01148	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+IAIENCGD_01148	gene	arnT_1
+IAIENCGD_01149	CDS	putative membrane protein
+IAIENCGD_01149	gene
+IAIENCGD_01150	CDS	glnH_2	Glutamine-binding periplasmic protein
+IAIENCGD_01150	gene	glnH_2
+IAIENCGD_01151	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+IAIENCGD_01151	gene	yddA
+IAIENCGD_01152	CDS	bacA	Vitamin B12 transport ATP-binding protein BacA
+IAIENCGD_01152	gene	bacA
+IAIENCGD_01153	CDS	hypothetical protein
+IAIENCGD_01153	gene
+IAIENCGD_01154	CDS	hypothetical protein
+IAIENCGD_01154	gene
+IAIENCGD_01155	CDS	hypothetical protein
+IAIENCGD_01155	gene
+IAIENCGD_01156	CDS	hypothetical protein
+IAIENCGD_01156	gene
+IAIENCGD_01157	CDS	hypothetical protein
+IAIENCGD_01157	gene
+IAIENCGD_01158	CDS	hypothetical protein
+IAIENCGD_01158	gene
+IAIENCGD_01159	CDS	sbcD	Nuclease SbcCD subunit D
+IAIENCGD_01159	gene	sbcD
+IAIENCGD_01160	CDS	hypothetical protein
+IAIENCGD_01160	gene
+IAIENCGD_01161	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+IAIENCGD_01161	gene	hypB
+IAIENCGD_01162	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+IAIENCGD_01162	gene	hypF
+IAIENCGD_01163	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+IAIENCGD_01163	gene	hypC
+IAIENCGD_01164	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+IAIENCGD_01164	gene	hypD
+IAIENCGD_01165	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+IAIENCGD_01165	gene	potA_3
+IAIENCGD_01166	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+IAIENCGD_01166	gene	potB
+IAIENCGD_01167	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+IAIENCGD_01167	gene	ydcV
+IAIENCGD_01168	CDS	inhA	4.2.1.103	Isonitrile hydratase
+IAIENCGD_01168	gene	inhA
+IAIENCGD_01169	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+IAIENCGD_01169	gene	potD
+IAIENCGD_01170	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+IAIENCGD_01170	gene	cpdA_2
+IAIENCGD_01171	CDS	hypothetical protein
+IAIENCGD_01171	gene
+IAIENCGD_01172	CDS	hypothetical protein
+IAIENCGD_01172	gene
+IAIENCGD_01173	CDS	hypothetical protein
+IAIENCGD_01173	gene
+IAIENCGD_01174	CDS	hypothetical protein
+IAIENCGD_01174	gene
+IAIENCGD_01175	CDS	cas3_1	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+IAIENCGD_01175	gene	cas3_1
+IAIENCGD_01176	CDS	cas3_2	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+IAIENCGD_01176	gene	cas3_2
+IAIENCGD_01177	CDS	cas1_1	3.1.-.-	CRISPR-associated endonuclease Cas1
+IAIENCGD_01177	gene	cas1_1
+IAIENCGD_01178	CDS	xanQ	Xanthine permease XanQ
+IAIENCGD_01178	gene	xanQ
+IAIENCGD_01179	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+IAIENCGD_01179	gene	xpt
+IAIENCGD_01180	CDS	ata	Adhesin Ata autotransporter
+IAIENCGD_01180	gene	ata
+IAIENCGD_01181	CDS	hypothetical protein
+IAIENCGD_01181	gene
+IAIENCGD_01182	CDS	hypothetical protein
+IAIENCGD_01182	gene
+IAIENCGD_01183	CDS	hypothetical protein
+IAIENCGD_01183	gene
+IAIENCGD_01184	CDS	hypothetical protein
+IAIENCGD_01184	gene
+IAIENCGD_01185	CDS	hypothetical protein
+IAIENCGD_01185	gene
+IAIENCGD_01186	CDS	hypothetical protein
+IAIENCGD_01186	gene
+IAIENCGD_01187	CDS	hypothetical protein
+IAIENCGD_01187	gene
+IAIENCGD_01188	CDS	hypothetical protein
+IAIENCGD_01188	gene
+IAIENCGD_01189	CDS	hypothetical protein
+IAIENCGD_01189	gene
+IAIENCGD_01190	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+IAIENCGD_01190	gene	pbuO
+IAIENCGD_01191	CDS	hypothetical protein
+IAIENCGD_01191	gene
+IAIENCGD_01192	CDS	hypothetical protein
+IAIENCGD_01192	gene
+IAIENCGD_01193	CDS	hypothetical protein
+IAIENCGD_01193	gene
+IAIENCGD_01194	CDS	hypothetical protein
+IAIENCGD_01194	gene
+IAIENCGD_01195	CDS	hypothetical protein
+IAIENCGD_01195	gene
+IAIENCGD_01196	CDS	hypothetical protein
+IAIENCGD_01196	gene
+IAIENCGD_01197	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+IAIENCGD_01197	gene	pfkA
+IAIENCGD_01198	CDS	hypothetical protein
+IAIENCGD_01198	gene
+IAIENCGD_01199	CDS	aroL	2.7.1.71	Shikimate kinase 2
+IAIENCGD_01199	gene	aroL
+IAIENCGD_01200	CDS	hypothetical protein
+IAIENCGD_01200	gene
+IAIENCGD_01201	CDS	hypothetical protein
+IAIENCGD_01201	gene
+IAIENCGD_01202	CDS	ideR	Iron-dependent repressor IdeR
+IAIENCGD_01202	gene	ideR
+IAIENCGD_01203	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+IAIENCGD_01203	gene	metQ_2
+IAIENCGD_01204	CDS	hypothetical protein
+IAIENCGD_01204	gene
+IAIENCGD_01205	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+IAIENCGD_01205	gene	yfkO
+IAIENCGD_01206	CDS	yeeO	putative FMN/FAD exporter YeeO
+IAIENCGD_01206	gene	yeeO
+IAIENCGD_01207	CDS	hypothetical protein
+IAIENCGD_01207	gene
+IAIENCGD_01208	tRNA	tRNA-Arg(acg)
+IAIENCGD_01208	gene
+IAIENCGD_01209	tRNA	tRNA-Trp(cca)
+IAIENCGD_01209	gene
+IAIENCGD_01210	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+IAIENCGD_01210	gene	proA
+IAIENCGD_01211	CDS	hypothetical protein
+IAIENCGD_01211	gene
+IAIENCGD_01212	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+IAIENCGD_01212	gene	rsmG
+IAIENCGD_01213	CDS	hypothetical protein
+IAIENCGD_01213	gene
+IAIENCGD_01214	CDS	bepF	Efflux pump periplasmic linker BepF
+IAIENCGD_01214	gene	bepF
+IAIENCGD_01215	CDS	bepE	Efflux pump membrane transporter BepE
+IAIENCGD_01215	gene	bepE
+IAIENCGD_01216	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+IAIENCGD_01216	gene	mftC
+IAIENCGD_01217	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+IAIENCGD_01217	gene	cobN
+IAIENCGD_01218	CDS	regX3	Sensory transduction protein regX3
+IAIENCGD_01218	gene	regX3
+IAIENCGD_01219	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+IAIENCGD_01219	gene	rsuA
+IAIENCGD_01220	CDS	artP	Arginine-binding extracellular protein ArtP
+IAIENCGD_01220	gene	artP
+IAIENCGD_01221	CDS	ndhI	1.6.5.-	NAD(P)H-quinone oxidoreductase subunit I
+IAIENCGD_01221	gene	ndhI
+IAIENCGD_01222	CDS	hycE	Formate hydrogenlyase subunit 5
+IAIENCGD_01222	gene	hycE
+IAIENCGD_01223	CDS	hypothetical protein
+IAIENCGD_01223	gene
+IAIENCGD_01224	CDS	hycG	Formate hydrogenlyase subunit 7
+IAIENCGD_01224	gene	hycG
+IAIENCGD_01225	CDS	hycD	Formate hydrogenlyase subunit 4
+IAIENCGD_01225	gene	hycD
+IAIENCGD_01226	CDS	dinB	2.7.7.7	DNA polymerase IV
+IAIENCGD_01226	gene	dinB
+IAIENCGD_01227	CDS	pepT	3.4.11.4	Peptidase T
+IAIENCGD_01227	gene	pepT
+IAIENCGD_01228	CDS	hypothetical protein
+IAIENCGD_01228	gene
+IAIENCGD_01229	CDS	hypothetical protein
+IAIENCGD_01229	gene
+IAIENCGD_01230	CDS	hypothetical protein
+IAIENCGD_01230	gene
+IAIENCGD_01231	CDS	exbB_2	Biopolymer transport protein ExbB
+IAIENCGD_01231	gene	exbB_2
+IAIENCGD_01232	CDS	hypothetical protein
+IAIENCGD_01232	gene
+IAIENCGD_01233	CDS	hypothetical protein
+IAIENCGD_01233	gene
+IAIENCGD_01234	CDS	hypothetical protein
+IAIENCGD_01234	gene
+IAIENCGD_01235	CDS	sepF	Cell division protein SepF
+IAIENCGD_01235	gene	sepF
+IAIENCGD_01236	CDS	hypothetical protein
+IAIENCGD_01236	gene
+IAIENCGD_01237	CDS	hypothetical protein
+IAIENCGD_01237	gene
+IAIENCGD_01238	CDS	bioB	2.8.1.6	Biotin synthase
+IAIENCGD_01238	gene	bioB
+IAIENCGD_01239	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+IAIENCGD_01239	gene	ahpC
+IAIENCGD_01240	CDS	trxB	1.8.1.9	Thioredoxin reductase
+IAIENCGD_01240	gene	trxB
+IAIENCGD_01241	CDS	hypothetical protein
+IAIENCGD_01241	gene
+IAIENCGD_01242	CDS	hypothetical protein
+IAIENCGD_01242	gene
+IAIENCGD_01243	CDS	hypothetical protein
+IAIENCGD_01243	gene
+IAIENCGD_01244	CDS	ygaZ	Inner membrane protein YgaZ
+IAIENCGD_01244	gene	ygaZ
+IAIENCGD_01245	CDS	hypothetical protein
+IAIENCGD_01245	gene
+IAIENCGD_01246	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+IAIENCGD_01246	gene	guaB_3
+IAIENCGD_01247	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+IAIENCGD_01247	gene	livH
+IAIENCGD_01248	CDS	hypothetical protein
+IAIENCGD_01248	gene
+IAIENCGD_01249	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+IAIENCGD_01249	gene	opuBA_2
+IAIENCGD_01250	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+IAIENCGD_01250	gene	msrA
+IAIENCGD_01251	CDS	argK	3.6.5.-	GTPase ArgK
+IAIENCGD_01251	gene	argK
+IAIENCGD_01252	CDS	mutB_3	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+IAIENCGD_01252	gene	mutB_3
+IAIENCGD_01253	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+IAIENCGD_01253	gene	tyrS
+IAIENCGD_01254	CDS	hypothetical protein
+IAIENCGD_01254	gene
+IAIENCGD_01255	CDS	sbcC	Nuclease SbcCD subunit C
+IAIENCGD_01255	gene	sbcC
+IAIENCGD_01256	CDS	yxeP_2	3.-.-.-	putative hydrolase YxeP
+IAIENCGD_01256	gene	yxeP_2
+IAIENCGD_01257	CDS	yxeP_3	3.-.-.-	putative hydrolase YxeP
+IAIENCGD_01257	gene	yxeP_3
+IAIENCGD_01258	CDS	hypothetical protein
+IAIENCGD_01258	gene
+IAIENCGD_01259	CDS	tfdR	HTH-type transcriptional regulator TdfR
+IAIENCGD_01259	gene	tfdR
+IAIENCGD_01260	CDS	sufC	Vegetative protein 296
+IAIENCGD_01260	gene	sufC
+IAIENCGD_01261	CDS	sufB	FeS cluster assembly protein SufB
+IAIENCGD_01261	gene	sufB
+IAIENCGD_01262	CDS	sufD	FeS cluster assembly protein SufD
+IAIENCGD_01262	gene	sufD
+IAIENCGD_01263	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+IAIENCGD_01263	gene	yfkJ
+IAIENCGD_01264	CDS	fliU	Flagellar biosynthetic protein FliU
+IAIENCGD_01264	gene	fliU
+IAIENCGD_01265	CDS	hypothetical protein
+IAIENCGD_01265	gene
+IAIENCGD_01266	CDS	hypothetical protein
+IAIENCGD_01266	gene
+IAIENCGD_01267	CDS	hypothetical protein
+IAIENCGD_01267	gene
+IAIENCGD_01268	CDS	hypothetical protein
+IAIENCGD_01268	gene
+IAIENCGD_01269	CDS	hypothetical protein
+IAIENCGD_01269	gene
+IAIENCGD_01270	CDS	hypothetical protein
+IAIENCGD_01270	gene
+IAIENCGD_01271	CDS	hypothetical protein
+IAIENCGD_01271	gene
+IAIENCGD_01272	CDS	hypothetical protein
+IAIENCGD_01272	gene
+IAIENCGD_01273	CDS	omp-alpha_2	Outer membrane protein alpha
+IAIENCGD_01273	gene	omp-alpha_2
+IAIENCGD_01274	CDS	uraA	Uracil permease
+IAIENCGD_01274	gene	uraA
+IAIENCGD_01275	CDS	hypothetical protein
+IAIENCGD_01275	gene
+IAIENCGD_01276	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+IAIENCGD_01276	gene	sufS
+IAIENCGD_01277	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+IAIENCGD_01277	gene	sufU
+IAIENCGD_01278	CDS	hypothetical protein
+IAIENCGD_01278	gene
+IAIENCGD_01279	CDS	hypothetical protein
+IAIENCGD_01279	gene
+IAIENCGD_01280	CDS	hypothetical protein
+IAIENCGD_01280	gene
+IAIENCGD_01281	CDS	hypothetical protein
+IAIENCGD_01281	gene
+IAIENCGD_01282	CDS	hypothetical protein
+IAIENCGD_01282	gene
+IAIENCGD_01283	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+IAIENCGD_01283	gene	eptC_2
+IAIENCGD_01284	CDS	csm6_1	CRISPR-associated protein Csm6
+IAIENCGD_01284	gene	csm6_1
+IAIENCGD_01285	CDS	csm6_2	CRISPR-associated protein Csm6
+IAIENCGD_01285	gene	csm6_2
+IAIENCGD_01286	CDS	cas1_2	3.1.-.-	CRISPR-associated endonuclease Cas1
+IAIENCGD_01286	gene	cas1_2
+IAIENCGD_01287	CDS	cas2	3.1.-.-	CRISPR-associated endoribonuclease Cas2
+IAIENCGD_01287	gene	cas2
+IAIENCGD_01288	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+IAIENCGD_01288	gene	cadA
+IAIENCGD_01289	CDS	hypothetical protein
+IAIENCGD_01289	gene
+IAIENCGD_01290	CDS	cadC	Cadmium resistance transcriptional regulatory protein CadC
+IAIENCGD_01290	gene	cadC
+IAIENCGD_01291	CDS	hypothetical protein
+IAIENCGD_01291	gene
+IAIENCGD_01292	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+IAIENCGD_01292	gene	frp
+IAIENCGD_01293	CDS	orr	5.1.1.12	Ornithine racemase
+IAIENCGD_01293	gene	orr
+IAIENCGD_01294	CDS	alsT_4	Amino-acid carrier protein AlsT
+IAIENCGD_01294	gene	alsT_4
+IAIENCGD_01295	CDS	hypothetical protein
+IAIENCGD_01295	gene
+IAIENCGD_01296	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+IAIENCGD_01296	gene	arnT_2
+IAIENCGD_01297	CDS	galE1	5.1.3.2	UDP-glucose 4-epimerase
+IAIENCGD_01297	gene	galE1
+IAIENCGD_01298	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+IAIENCGD_01298	gene	bchI_1
+IAIENCGD_01299	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+IAIENCGD_01299	gene	bchI_2
+IAIENCGD_01300	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+IAIENCGD_01300	gene	proC
+IAIENCGD_01301	CDS	hypothetical protein
+IAIENCGD_01301	gene
+IAIENCGD_01302	CDS	divIVA	Septum site-determining protein DivIVA
+IAIENCGD_01302	gene	divIVA
+IAIENCGD_01303	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+IAIENCGD_01303	gene	rebM
+IAIENCGD_01304	CDS	hypothetical protein
+IAIENCGD_01304	gene
+IAIENCGD_01305	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+IAIENCGD_01305	gene	gluD
+IAIENCGD_01306	CDS	hypothetical protein
+IAIENCGD_01306	gene
+IAIENCGD_01307	CDS	hypothetical protein
+IAIENCGD_01307	gene
+IAIENCGD_01308	CDS	hypothetical protein
+IAIENCGD_01308	gene
+IAIENCGD_01309	CDS	hypothetical protein
+IAIENCGD_01309	gene
+IAIENCGD_01310	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+IAIENCGD_01310	gene
+IAIENCGD_01311	CDS	hypothetical protein
+IAIENCGD_01311	gene
+IAIENCGD_01312	CDS	hypothetical protein
+IAIENCGD_01312	gene
+IAIENCGD_01313	CDS	hypothetical protein
+IAIENCGD_01313	gene
+IAIENCGD_01314	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+IAIENCGD_01314	gene	tcyC
+IAIENCGD_01315	CDS	hypothetical protein
+IAIENCGD_01315	gene
+IAIENCGD_01316	CDS	odh	1.5.1.28	Opine dehydrogenase
+IAIENCGD_01316	gene	odh
+IAIENCGD_01317	CDS	hypothetical protein
+IAIENCGD_01317	gene
+IAIENCGD_01318	CDS	hypothetical protein
+IAIENCGD_01318	gene
+IAIENCGD_01319	CDS	hypothetical protein
+IAIENCGD_01319	gene
+IAIENCGD_01320	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+IAIENCGD_01320	gene	thyA1
+IAIENCGD_01321	CDS	folA	1.5.1.3	Dihydrofolate reductase
+IAIENCGD_01321	gene	folA
+IAIENCGD_01322	CDS	hypothetical protein
+IAIENCGD_01322	gene
+IAIENCGD_01323	CDS	hypothetical protein
+IAIENCGD_01323	gene
+IAIENCGD_01324	CDS	hypothetical protein
+IAIENCGD_01324	gene
+IAIENCGD_01325	CDS	hypothetical protein
+IAIENCGD_01325	gene
+IAIENCGD_01326	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+IAIENCGD_01326	gene	mnmG
+IAIENCGD_01327	CDS	atpE	ATP synthase subunit c
+IAIENCGD_01327	gene	atpE
+IAIENCGD_01328	CDS	atpB	ATP synthase subunit a
+IAIENCGD_01328	gene	atpB
+IAIENCGD_01329	CDS	hypothetical protein
+IAIENCGD_01329	gene
+IAIENCGD_01330	CDS	hypothetical protein
+IAIENCGD_01330	gene
+IAIENCGD_01331	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+IAIENCGD_01331	gene	mnaA
+IAIENCGD_01332	CDS	hypothetical protein
+IAIENCGD_01332	gene
+IAIENCGD_01333	CDS	hypothetical protein
+IAIENCGD_01333	gene
+IAIENCGD_01334	CDS	btuB_3	Vitamin B12 transporter BtuB
+IAIENCGD_01334	gene	btuB_3
+IAIENCGD_01335	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+IAIENCGD_01335	gene	ybhF
+IAIENCGD_01336	CDS	hypothetical protein
+IAIENCGD_01336	gene
+IAIENCGD_01337	CDS	fcuA_4	Ferrichrome receptor FcuA
+IAIENCGD_01337	gene	fcuA_4
+IAIENCGD_01338	CDS	hypothetical protein
+IAIENCGD_01338	gene
+IAIENCGD_01339	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+IAIENCGD_01339	gene	mnmA
+IAIENCGD_01340	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+IAIENCGD_01340	gene	fchA
+IAIENCGD_01341	CDS	hypothetical protein
+IAIENCGD_01341	gene
+IAIENCGD_01342	CDS	gcdB_3	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+IAIENCGD_01342	gene	gcdB_3
+IAIENCGD_01343	CDS	purH	Bifunctional purine biosynthesis protein PurH
+IAIENCGD_01343	gene	purH
+IAIENCGD_01344	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+IAIENCGD_01344	gene	purD
+IAIENCGD_01345	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+IAIENCGD_01345	gene	ecfA2_2
+IAIENCGD_01346	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+IAIENCGD_01346	gene	ecfA1_2
+IAIENCGD_01347	CDS	hypothetical protein
+IAIENCGD_01347	gene
+IAIENCGD_01348	CDS	hypothetical protein
+IAIENCGD_01348	gene
+IAIENCGD_01349	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+IAIENCGD_01349	gene	gyrA
+IAIENCGD_01350	CDS	hypothetical protein
+IAIENCGD_01350	gene
+IAIENCGD_01351	CDS	hypothetical protein
+IAIENCGD_01351	gene
+IAIENCGD_01352	CDS	hypothetical protein
+IAIENCGD_01352	gene
+IAIENCGD_01353	CDS	hypothetical protein
+IAIENCGD_01353	gene
+IAIENCGD_01354	CDS	hypothetical protein
+IAIENCGD_01354	gene
+IAIENCGD_01355	CDS	lysS_2	6.1.1.6	Lysine--tRNA ligase
+IAIENCGD_01355	gene	lysS_2
+IAIENCGD_01356	CDS	pyrG	6.3.4.2	CTP synthase
+IAIENCGD_01356	gene	pyrG
+IAIENCGD_01357	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+IAIENCGD_01357	gene	thiD
+IAIENCGD_01358	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+IAIENCGD_01358	gene	yfbR
+IAIENCGD_01359	CDS	hypothetical protein
+IAIENCGD_01359	gene
+IAIENCGD_01360	CDS	hypothetical protein
+IAIENCGD_01360	gene
+IAIENCGD_01361	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+IAIENCGD_01361	gene	gloA
+IAIENCGD_01362	CDS	hypothetical protein
+IAIENCGD_01362	gene
+IAIENCGD_01363	CDS	Oxalate-binding protein
+IAIENCGD_01363	gene
+IAIENCGD_01364	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+IAIENCGD_01364	gene	abgB
+IAIENCGD_01365	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+IAIENCGD_01365	gene	bioA
+IAIENCGD_01366	CDS	hypothetical protein
+IAIENCGD_01366	gene
+IAIENCGD_01367	CDS	hypothetical protein
+IAIENCGD_01367	gene
+IAIENCGD_01368	CDS	Putative universal stress protein
+IAIENCGD_01368	gene
+IAIENCGD_01369	CDS	hypothetical protein
+IAIENCGD_01369	gene
+IAIENCGD_01370	CDS	hypothetical protein
+IAIENCGD_01370	gene
+IAIENCGD_01371	CDS	hypothetical protein
+IAIENCGD_01371	gene
+IAIENCGD_01372	CDS	hypothetical protein
+IAIENCGD_01372	gene
+IAIENCGD_01373	CDS	hypothetical protein
+IAIENCGD_01373	gene
+IAIENCGD_01374	CDS	omp-alpha_3	Outer membrane protein alpha
+IAIENCGD_01374	gene	omp-alpha_3
+IAIENCGD_01375	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+IAIENCGD_01375	gene	truA_2
+IAIENCGD_01376	CDS	hypothetical protein
+IAIENCGD_01376	gene
+IAIENCGD_01377	CDS	csy1	CRISPR-associated protein Csy1
+IAIENCGD_01377	gene	csy1
+IAIENCGD_01378	CDS	csy2	CRISPR-associated protein Csy2
+IAIENCGD_01378	gene	csy2
+IAIENCGD_01379	CDS	hypothetical protein
+IAIENCGD_01379	gene
+IAIENCGD_01380	CDS	hypothetical protein
+IAIENCGD_01380	gene
+IAIENCGD_01381	CDS	cfiA	6.4.1.7	2-oxoglutarate carboxylase large subunit
+IAIENCGD_01381	gene	cfiA

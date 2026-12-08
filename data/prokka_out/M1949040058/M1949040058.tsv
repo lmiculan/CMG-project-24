@@ -1,0 +1,2113 @@
+locus_tag	ftype	gene	EC_number	product
+DICBALLC_00001	CDS	yhaO	putative metallophosphoesterase YhaO
+DICBALLC_00001	gene	yhaO
+DICBALLC_00002	CDS	hypothetical protein
+DICBALLC_00002	gene
+DICBALLC_00003	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+DICBALLC_00003	gene	yrrK
+DICBALLC_00004	CDS	hypothetical protein
+DICBALLC_00004	gene
+DICBALLC_00005	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+DICBALLC_00005	gene	alaS
+DICBALLC_00006	CDS	3.5.1.111	2-oxoglutaramate amidase
+DICBALLC_00006	gene
+DICBALLC_00007	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+DICBALLC_00007	gene	pgdS
+DICBALLC_00008	CDS	fieF	Ferrous-iron efflux pump FieF
+DICBALLC_00008	gene	fieF
+DICBALLC_00009	CDS	hypothetical protein
+DICBALLC_00009	gene
+DICBALLC_00010	CDS	hypothetical protein
+DICBALLC_00010	gene
+DICBALLC_00011	CDS	hypothetical protein
+DICBALLC_00011	gene
+DICBALLC_00012	CDS	hypothetical protein
+DICBALLC_00012	gene
+DICBALLC_00013	CDS	hypothetical protein
+DICBALLC_00013	gene
+DICBALLC_00014	CDS	serS	6.1.1.11	Serine--tRNA ligase
+DICBALLC_00014	gene	serS
+DICBALLC_00015	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+DICBALLC_00015	gene	rsmA
+DICBALLC_00016	CDS	rnmV	3.1.26.8	Ribonuclease M5
+DICBALLC_00016	gene	rnmV
+DICBALLC_00017	CDS	arlR	Response regulator ArlR
+DICBALLC_00017	gene	arlR
+DICBALLC_00018	CDS	eno	4.2.1.11	Enolase
+DICBALLC_00018	gene	eno
+DICBALLC_00019	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+DICBALLC_00019	gene	tpiA
+DICBALLC_00020	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+DICBALLC_00020	gene	pgk
+DICBALLC_00021	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+DICBALLC_00021	gene	gap1
+DICBALLC_00022	CDS	1.13.12.16	Nitronate monooxygenase
+DICBALLC_00022	gene
+DICBALLC_00023	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+DICBALLC_00023	gene	dapH
+DICBALLC_00024	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+DICBALLC_00024	gene	lysA
+DICBALLC_00025	CDS	glnH_1	Glutamine-binding periplasmic protein
+DICBALLC_00025	gene	glnH_1
+DICBALLC_00026	CDS	putative membrane protein
+DICBALLC_00026	gene
+DICBALLC_00027	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+DICBALLC_00027	gene	arnT_1
+DICBALLC_00028	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+DICBALLC_00028	gene	arnT_2
+DICBALLC_00029	CDS	hypothetical protein
+DICBALLC_00029	gene
+DICBALLC_00030	CDS	hypothetical protein
+DICBALLC_00030	gene
+DICBALLC_00031	CDS	hypothetical protein
+DICBALLC_00031	gene
+DICBALLC_00032	CDS	rpsR	30S ribosomal protein S18
+DICBALLC_00032	gene	rpsR
+DICBALLC_00033	CDS	ssb	Single-stranded DNA-binding protein
+DICBALLC_00033	gene	ssb
+DICBALLC_00034	CDS	rpsF	30S ribosomal protein S6
+DICBALLC_00034	gene	rpsF
+DICBALLC_00035	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+DICBALLC_00035	gene	citC
+DICBALLC_00036	CDS	srpC	putative chromate transport protein
+DICBALLC_00036	gene	srpC
+DICBALLC_00037	CDS	chrA1	Chromate transport protein
+DICBALLC_00037	gene	chrA1
+DICBALLC_00038	CDS	hypothetical protein
+DICBALLC_00038	gene
+DICBALLC_00039	CDS	exbB_1	Biopolymer transport protein ExbB
+DICBALLC_00039	gene	exbB_1
+DICBALLC_00040	CDS	exbD	Biopolymer transport protein ExbD
+DICBALLC_00040	gene	exbD
+DICBALLC_00041	CDS	hypothetical protein
+DICBALLC_00041	gene
+DICBALLC_00042	CDS	efeU	Ferrous iron permease EfeU
+DICBALLC_00042	gene	efeU
+DICBALLC_00043	CDS	tpd	34 kDa membrane antigen
+DICBALLC_00043	gene	tpd
+DICBALLC_00044	CDS	hypothetical protein
+DICBALLC_00044	gene
+DICBALLC_00045	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+DICBALLC_00045	gene	macB_1
+DICBALLC_00046	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+DICBALLC_00046	gene	macB_2
+DICBALLC_00047	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+DICBALLC_00047	gene	yknY
+DICBALLC_00048	CDS	hypothetical protein
+DICBALLC_00048	gene
+DICBALLC_00049	CDS	hypothetical protein
+DICBALLC_00049	gene
+DICBALLC_00050	CDS	hypothetical protein
+DICBALLC_00050	gene
+DICBALLC_00051	CDS	hypothetical protein
+DICBALLC_00051	gene
+DICBALLC_00052	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+DICBALLC_00052	gene	ftnA
+DICBALLC_00053	CDS	der	GTPase Der
+DICBALLC_00053	gene	der
+DICBALLC_00054	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+DICBALLC_00054	gene	plsY
+DICBALLC_00055	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+DICBALLC_00055	gene	gpsA
+DICBALLC_00056	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+DICBALLC_00056	gene	rsmD
+DICBALLC_00057	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+DICBALLC_00057	gene	coaD
+DICBALLC_00058	CDS	hypothetical protein
+DICBALLC_00058	gene
+DICBALLC_00059	CDS	comEA	ComE operon protein 1
+DICBALLC_00059	gene	comEA
+DICBALLC_00060	CDS	comEC_1	ComE operon protein 3
+DICBALLC_00060	gene	comEC_1
+DICBALLC_00061	CDS	hypothetical protein
+DICBALLC_00061	gene
+DICBALLC_00062	CDS	vanW	Vancomycin B-type resistance protein VanW
+DICBALLC_00062	gene	vanW
+DICBALLC_00063	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+DICBALLC_00063	gene	polC_1
+DICBALLC_00064	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+DICBALLC_00064	gene	mrnC
+DICBALLC_00065	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+DICBALLC_00065	gene
+DICBALLC_00066	CDS	hypothetical protein
+DICBALLC_00066	gene
+DICBALLC_00067	CDS	secG	putative protein-export membrane protein SecG
+DICBALLC_00067	gene	secG
+DICBALLC_00068	CDS	rnr	3.1.13.1	Ribonuclease R
+DICBALLC_00068	gene	rnr
+DICBALLC_00069	CDS	smpB	SsrA-binding protein
+DICBALLC_00069	gene	smpB
+DICBALLC_00070	CDS	hypothetical protein
+DICBALLC_00070	gene
+DICBALLC_00071	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+DICBALLC_00071	gene	cwlC
+DICBALLC_00072	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+DICBALLC_00072	gene	pgaB
+DICBALLC_00073	CDS	hypothetical protein
+DICBALLC_00073	gene
+DICBALLC_00074	CDS	hypothetical protein
+DICBALLC_00074	gene
+DICBALLC_00075	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+DICBALLC_00075	gene	pyrF
+DICBALLC_00076	CDS	pyrE	2.4.2.10	Orotate phosphoribosyltransferase
+DICBALLC_00076	gene	pyrE
+DICBALLC_00077	CDS	hypothetical protein
+DICBALLC_00077	gene
+DICBALLC_00078	CDS	fapR	Transcription factor FapR
+DICBALLC_00078	gene	fapR
+DICBALLC_00079	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+DICBALLC_00079	gene	plsX
+DICBALLC_00080	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+DICBALLC_00080	gene	fabH
+DICBALLC_00081	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+DICBALLC_00081	gene	fabD
+DICBALLC_00082	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+DICBALLC_00082	gene	fabG
+DICBALLC_00083	CDS	acpP	Acyl carrier protein
+DICBALLC_00083	gene	acpP
+DICBALLC_00084	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+DICBALLC_00084	gene	fabF
+DICBALLC_00085	CDS	rnc	3.1.26.3	Ribonuclease 3
+DICBALLC_00085	gene	rnc
+DICBALLC_00086	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+DICBALLC_00086	gene	menI
+DICBALLC_00087	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+DICBALLC_00087	gene	btuR
+DICBALLC_00088	CDS	ydjZ	TVP38/TMEM64 family inner membrane protein YdjZ
+DICBALLC_00088	gene	ydjZ
+DICBALLC_00089	CDS	hypothetical protein
+DICBALLC_00089	gene
+DICBALLC_00090	CDS	infB	Translation initiation factor IF-2
+DICBALLC_00090	gene	infB
+DICBALLC_00091	CDS	rbfA	Ribosome-binding factor A
+DICBALLC_00091	gene	rbfA
+DICBALLC_00092	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+DICBALLC_00092	gene	nrnA
+DICBALLC_00093	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+DICBALLC_00093	gene	truB
+DICBALLC_00094	CDS	ribF	Riboflavin biosynthesis protein RibF
+DICBALLC_00094	gene	ribF
+DICBALLC_00095	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+DICBALLC_00095	gene	lysN
+DICBALLC_00096	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+DICBALLC_00096	gene	ghrB
+DICBALLC_00097	CDS	hypothetical protein
+DICBALLC_00097	gene
+DICBALLC_00098	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+DICBALLC_00098	gene	bacC
+DICBALLC_00099	CDS	hypothetical protein
+DICBALLC_00099	gene
+DICBALLC_00100	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+DICBALLC_00100	gene	rpfG
+DICBALLC_00101	CDS	hypothetical protein
+DICBALLC_00101	gene
+DICBALLC_00102	CDS	hypothetical protein
+DICBALLC_00102	gene
+DICBALLC_00103	CDS	hypothetical protein
+DICBALLC_00103	gene
+DICBALLC_00104	CDS	hypothetical protein
+DICBALLC_00104	gene
+DICBALLC_00105	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+DICBALLC_00105	gene	pspE
+DICBALLC_00106	CDS	hypothetical protein
+DICBALLC_00106	gene
+DICBALLC_00107	CDS	3.1.3.5	5'-nucleotidase
+DICBALLC_00107	gene
+DICBALLC_00108	CDS	norM	Multidrug resistance protein NorM
+DICBALLC_00108	gene	norM
+DICBALLC_00109	CDS	hypothetical protein
+DICBALLC_00109	gene
+DICBALLC_00110	CDS	gltC_1	HTH-type transcriptional regulator GltC
+DICBALLC_00110	gene	gltC_1
+DICBALLC_00111	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+DICBALLC_00111	gene	speF_1
+DICBALLC_00112	CDS	potE_1	Putrescine transporter PotE
+DICBALLC_00112	gene	potE_1
+DICBALLC_00113	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+DICBALLC_00113	gene	speF_2
+DICBALLC_00114	CDS	hup	DNA-binding protein HU
+DICBALLC_00114	gene	hup
+DICBALLC_00115	CDS	hypothetical protein
+DICBALLC_00115	gene
+DICBALLC_00116	CDS	mazG	3.6.1.1	Nucleoside triphosphate pyrophosphohydrolase/pyrophosphatase MazG
+DICBALLC_00116	gene	mazG
+DICBALLC_00117	CDS	rpsI	30S ribosomal protein S9
+DICBALLC_00117	gene	rpsI
+DICBALLC_00118	CDS	rplM	50S ribosomal protein L13
+DICBALLC_00118	gene	rplM
+DICBALLC_00119	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+DICBALLC_00119	gene	ftsH
+DICBALLC_00120	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+DICBALLC_00120	gene	hpt
+DICBALLC_00121	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+DICBALLC_00121	gene	tilS
+DICBALLC_00122	CDS	ppx	3.6.1.11	Exopolyphosphatase
+DICBALLC_00122	gene	ppx
+DICBALLC_00123	CDS	yugI	General stress protein 13
+DICBALLC_00123	gene	yugI
+DICBALLC_00124	CDS	ftsL	Cell division protein FtsL
+DICBALLC_00124	gene	ftsL
+DICBALLC_00125	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+DICBALLC_00125	gene	dacB
+DICBALLC_00126	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+DICBALLC_00126	gene	bepA
+DICBALLC_00127	CDS	hypothetical protein
+DICBALLC_00127	gene
+DICBALLC_00128	CDS	panT	Pantothenic acid transporter PanT
+DICBALLC_00128	gene	panT
+DICBALLC_00129	CDS	hypothetical protein
+DICBALLC_00129	gene
+DICBALLC_00130	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+DICBALLC_00130	gene	cshE
+DICBALLC_00131	CDS	hypothetical protein
+DICBALLC_00131	gene
+DICBALLC_00132	CDS	smc	Chromosome partition protein Smc
+DICBALLC_00132	gene	smc
+DICBALLC_00133	CDS	ftsY	Signal recognition particle receptor FtsY
+DICBALLC_00133	gene	ftsY
+DICBALLC_00134	CDS	hypothetical protein
+DICBALLC_00134	gene
+DICBALLC_00135	CDS	hypothetical protein
+DICBALLC_00135	gene
+DICBALLC_00136	CDS	yofA	HTH-type transcriptional regulator YofA
+DICBALLC_00136	gene	yofA
+DICBALLC_00137	CDS	hypothetical protein
+DICBALLC_00137	gene
+DICBALLC_00138	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+DICBALLC_00138	gene	pspA
+DICBALLC_00139	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+DICBALLC_00139	gene	serA
+DICBALLC_00140	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+DICBALLC_00140	gene	serC
+DICBALLC_00141	tRNA	tRNA-Val(tac)
+DICBALLC_00141	gene
+DICBALLC_00142	CDS	hypothetical protein
+DICBALLC_00142	gene
+DICBALLC_00143	CDS	hypothetical protein
+DICBALLC_00143	gene
+DICBALLC_00144	tRNA	tRNA-Asn(gtt)
+DICBALLC_00144	gene
+DICBALLC_00145	tRNA	tRNA-Glu(ttc)
+DICBALLC_00145	gene
+DICBALLC_00146	tRNA	tRNA-Val(tac)
+DICBALLC_00146	gene
+DICBALLC_00147	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+DICBALLC_00147	gene	cshA
+DICBALLC_00148	CDS	hypothetical protein
+DICBALLC_00148	gene
+DICBALLC_00149	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+DICBALLC_00149	gene	hemB
+DICBALLC_00150	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+DICBALLC_00150	gene	nasF
+DICBALLC_00151	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+DICBALLC_00151	gene	hemC
+DICBALLC_00152	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+DICBALLC_00152	gene	hemA
+DICBALLC_00153	CDS	cysG	Siroheme synthase
+DICBALLC_00153	gene	cysG
+DICBALLC_00154	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+DICBALLC_00154	gene	csoR_1
+DICBALLC_00155	CDS	rnhB	3.1.26.4	Ribonuclease HII
+DICBALLC_00155	gene	rnhB
+DICBALLC_00156	CDS	rbgA	Ribosome biogenesis GTPase A
+DICBALLC_00156	gene	rbgA
+DICBALLC_00157	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+DICBALLC_00157	gene	pitA
+DICBALLC_00158	CDS	hypothetical protein
+DICBALLC_00158	gene
+DICBALLC_00159	CDS	rbr	Rubrerythrin
+DICBALLC_00159	gene	rbr
+DICBALLC_00160	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+DICBALLC_00160	gene	fpgS
+DICBALLC_00161	CDS	valS	6.1.1.9	Valine--tRNA ligase
+DICBALLC_00161	gene	valS
+DICBALLC_00162	CDS	hypothetical protein
+DICBALLC_00162	gene
+DICBALLC_00163	CDS	hypothetical protein
+DICBALLC_00163	gene
+DICBALLC_00164	CDS	hypothetical protein
+DICBALLC_00164	gene
+DICBALLC_00165	CDS	hypothetical protein
+DICBALLC_00165	gene
+DICBALLC_00166	CDS	hypothetical protein
+DICBALLC_00166	gene
+DICBALLC_00167	CDS	hypothetical protein
+DICBALLC_00167	gene
+DICBALLC_00168	CDS	2.4.-.-	putative glycosyltransferase
+DICBALLC_00168	gene
+DICBALLC_00169	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+DICBALLC_00169	gene	mtnW
+DICBALLC_00170	CDS	hypothetical protein
+DICBALLC_00170	gene
+DICBALLC_00171	CDS	engB	putative GTP-binding protein EngB
+DICBALLC_00171	gene	engB
+DICBALLC_00172	CDS	lon1	3.4.21.53	Lon protease 1
+DICBALLC_00172	gene	lon1
+DICBALLC_00173	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+DICBALLC_00173	gene	clpX
+DICBALLC_00174	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+DICBALLC_00174	gene	clpP
+DICBALLC_00175	CDS	tig	5.2.1.8	Trigger factor
+DICBALLC_00175	gene	tig
+DICBALLC_00176	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+DICBALLC_00176	gene	ppsA
+DICBALLC_00177	CDS	putative transporter
+DICBALLC_00177	gene
+DICBALLC_00178	tRNA	tRNA-Gln(ttg)
+DICBALLC_00178	gene
+DICBALLC_00179	tRNA	tRNA-His(gtg)
+DICBALLC_00179	gene
+DICBALLC_00180	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+DICBALLC_00180	gene	fchA
+DICBALLC_00181	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+DICBALLC_00181	gene	clcA
+DICBALLC_00182	CDS	hypothetical protein
+DICBALLC_00182	gene
+DICBALLC_00183	CDS	hypothetical protein
+DICBALLC_00183	gene
+DICBALLC_00184	CDS	hypothetical protein
+DICBALLC_00184	gene
+DICBALLC_00185	CDS	hypothetical protein
+DICBALLC_00185	gene
+DICBALLC_00186	CDS	hypothetical protein
+DICBALLC_00186	gene
+DICBALLC_00187	CDS	hypothetical protein
+DICBALLC_00187	gene
+DICBALLC_00188	CDS	pccB	6.4.1.3	Propionyl-CoA carboxylase beta chain
+DICBALLC_00188	gene	pccB
+DICBALLC_00189	CDS	hypothetical protein
+DICBALLC_00189	gene
+DICBALLC_00190	CDS	3.6.-.-	putative GTPase
+DICBALLC_00190	gene
+DICBALLC_00191	CDS	scpA_1	5.4.99.2	Methylmalonyl-CoA mutase
+DICBALLC_00191	gene	scpA_1
+DICBALLC_00192	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+DICBALLC_00192	gene	mutB_1
+DICBALLC_00193	CDS	cat1	2.8.3.-	Succinyl-CoA:coenzyme A transferase
+DICBALLC_00193	gene	cat1
+DICBALLC_00194	CDS	hypothetical protein
+DICBALLC_00194	gene
+DICBALLC_00195	CDS	hypothetical protein
+DICBALLC_00195	gene
+DICBALLC_00196	CDS	hypothetical protein
+DICBALLC_00196	gene
+DICBALLC_00197	CDS	hypothetical protein
+DICBALLC_00197	gene
+DICBALLC_00198	CDS	hypothetical protein
+DICBALLC_00198	gene
+DICBALLC_00199	CDS	rplV	50S ribosomal protein L22
+DICBALLC_00199	gene	rplV
+DICBALLC_00200	CDS	rpsS	30S ribosomal protein S19
+DICBALLC_00200	gene	rpsS
+DICBALLC_00201	CDS	rplB	50S ribosomal protein L2
+DICBALLC_00201	gene	rplB
+DICBALLC_00202	CDS	rplW	50S ribosomal protein L23
+DICBALLC_00202	gene	rplW
+DICBALLC_00203	CDS	rplD	50S ribosomal protein L4
+DICBALLC_00203	gene	rplD
+DICBALLC_00204	CDS	rplC	50S ribosomal protein L3
+DICBALLC_00204	gene	rplC
+DICBALLC_00205	CDS	rpsJ	30S ribosomal protein S10
+DICBALLC_00205	gene	rpsJ
+DICBALLC_00206	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+DICBALLC_00206	gene	gyrB
+DICBALLC_00207	CDS	pbpF_1	Penicillin-binding protein 1F
+DICBALLC_00207	gene	pbpF_1
+DICBALLC_00208	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+DICBALLC_00208	gene	dcuB
+DICBALLC_00209	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+DICBALLC_00209	gene	fabM
+DICBALLC_00210	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+DICBALLC_00210	gene	mnmA
+DICBALLC_00211	CDS	hypothetical protein
+DICBALLC_00211	gene
+DICBALLC_00212	CDS	ecfA2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+DICBALLC_00212	gene	ecfA2
+DICBALLC_00213	CDS	ecfA1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+DICBALLC_00213	gene	ecfA1
+DICBALLC_00214	CDS	mscS	Small-conductance mechanosensitive channel
+DICBALLC_00214	gene	mscS
+DICBALLC_00215	CDS	folD	Bifunctional protein FolD protein
+DICBALLC_00215	gene	folD
+DICBALLC_00216	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+DICBALLC_00216	gene	fhs
+DICBALLC_00217	CDS	spoVD	Stage V sporulation protein D
+DICBALLC_00217	gene	spoVD
+DICBALLC_00218	CDS	cca	2.7.7.72	CCA-adding enzyme
+DICBALLC_00218	gene	cca
+DICBALLC_00219	CDS	1.1.1.38	NAD-dependent malic enzyme
+DICBALLC_00219	gene
+DICBALLC_00220	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+DICBALLC_00220	gene
+DICBALLC_00221	CDS	hypothetical protein
+DICBALLC_00221	gene
+DICBALLC_00222	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+DICBALLC_00222	gene	trmFO
+DICBALLC_00223	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+DICBALLC_00223	gene	hslV
+DICBALLC_00224	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+DICBALLC_00224	gene	clpY
+DICBALLC_00225	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+DICBALLC_00225	gene	birA
+DICBALLC_00226	CDS	bioY_1	Biotin transporter BioY
+DICBALLC_00226	gene	bioY_1
+DICBALLC_00227	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+DICBALLC_00227	gene	coaX
+DICBALLC_00228	tRNA	tRNA-Glu(ctc)
+DICBALLC_00228	gene
+DICBALLC_00229	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+DICBALLC_00229	gene	sppA
+DICBALLC_00230	CDS	hypothetical protein
+DICBALLC_00230	gene
+DICBALLC_00231	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+DICBALLC_00231	gene	glmS
+DICBALLC_00232	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+DICBALLC_00232	gene	trpS
+DICBALLC_00233	CDS	yocH	Cell wall-binding protein YocH
+DICBALLC_00233	gene	yocH
+DICBALLC_00234	CDS	hypothetical protein
+DICBALLC_00234	gene
+DICBALLC_00235	CDS	hypothetical protein
+DICBALLC_00235	gene
+DICBALLC_00236	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+DICBALLC_00236	gene
+DICBALLC_00237	CDS	hypothetical protein
+DICBALLC_00237	gene
+DICBALLC_00238	CDS	hypothetical protein
+DICBALLC_00238	gene
+DICBALLC_00239	tRNA	tRNA-Gly(tcc)
+DICBALLC_00239	gene
+DICBALLC_00240	tRNA	tRNA-Pro(cgg)
+DICBALLC_00240	gene
+DICBALLC_00241	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+DICBALLC_00241	gene	sdhA
+DICBALLC_00242	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+DICBALLC_00242	gene	sdhB
+DICBALLC_00243	CDS	hypothetical protein
+DICBALLC_00243	gene
+DICBALLC_00244	CDS	hypothetical protein
+DICBALLC_00244	gene
+DICBALLC_00245	CDS	2.7.1.176	Toxin zeta
+DICBALLC_00245	gene
+DICBALLC_00246	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+DICBALLC_00246	gene	queG
+DICBALLC_00247	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+DICBALLC_00247	gene	polC_2
+DICBALLC_00248	CDS	glnH_2	Glutamine-binding periplasmic protein
+DICBALLC_00248	gene	glnH_2
+DICBALLC_00249	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+DICBALLC_00249	gene	hypE
+DICBALLC_00250	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+DICBALLC_00250	gene	hypD
+DICBALLC_00251	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+DICBALLC_00251	gene	hypC
+DICBALLC_00252	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+DICBALLC_00252	gene	hypF
+DICBALLC_00253	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+DICBALLC_00253	gene	hypB
+DICBALLC_00254	CDS	hypA	hydrogenase nickel incorporation protein HypA
+DICBALLC_00254	gene	hypA
+DICBALLC_00255	CDS	ndhI	1.6.5.-	NAD(P)H-quinone oxidoreductase subunit I
+DICBALLC_00255	gene	ndhI
+DICBALLC_00256	CDS	hycE	Formate hydrogenlyase subunit 5
+DICBALLC_00256	gene	hycE
+DICBALLC_00257	CDS	hypothetical protein
+DICBALLC_00257	gene
+DICBALLC_00258	CDS	hycG	Formate hydrogenlyase subunit 7
+DICBALLC_00258	gene	hycG
+DICBALLC_00259	CDS	hycD	Formate hydrogenlyase subunit 4
+DICBALLC_00259	gene	hycD
+DICBALLC_00260	CDS	hypothetical protein
+DICBALLC_00260	gene
+DICBALLC_00261	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+DICBALLC_00261	gene	purE_1
+DICBALLC_00262	CDS	hypothetical protein
+DICBALLC_00262	gene
+DICBALLC_00263	CDS	hypothetical protein
+DICBALLC_00263	gene
+DICBALLC_00264	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+DICBALLC_00264	gene	deoD
+DICBALLC_00265	CDS	hypothetical protein
+DICBALLC_00265	gene
+DICBALLC_00266	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+DICBALLC_00266	gene	ileS
+DICBALLC_00267	CDS	hypothetical protein
+DICBALLC_00267	gene
+DICBALLC_00268	CDS	18 kDa heat shock protein
+DICBALLC_00268	gene
+DICBALLC_00269	CDS	coaE	2.7.1.24	Dephospho-CoA kinase
+DICBALLC_00269	gene	coaE
+DICBALLC_00270	CDS	bioB	2.8.1.6	Biotin synthase
+DICBALLC_00270	gene	bioB
+DICBALLC_00271	CDS	hypothetical protein
+DICBALLC_00271	gene
+DICBALLC_00272	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+DICBALLC_00272	gene	gluD
+DICBALLC_00273	CDS	hypothetical protein
+DICBALLC_00273	gene
+DICBALLC_00274	CDS	hypothetical protein
+DICBALLC_00274	gene
+DICBALLC_00275	CDS	hypothetical protein
+DICBALLC_00275	gene
+DICBALLC_00276	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+DICBALLC_00276	gene	rluC
+DICBALLC_00277	CDS	hypothetical protein
+DICBALLC_00277	gene
+DICBALLC_00278	CDS	hypothetical protein
+DICBALLC_00278	gene
+DICBALLC_00279	CDS	hypothetical protein
+DICBALLC_00279	gene
+DICBALLC_00280	CDS	hypothetical protein
+DICBALLC_00280	gene
+DICBALLC_00281	CDS	hypothetical protein
+DICBALLC_00281	gene
+DICBALLC_00282	CDS	hypothetical protein
+DICBALLC_00282	gene
+DICBALLC_00283	CDS	hypothetical protein
+DICBALLC_00283	gene
+DICBALLC_00284	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+DICBALLC_00284	gene	mutX
+DICBALLC_00285	CDS	hypothetical protein
+DICBALLC_00285	gene
+DICBALLC_00286	CDS	hypothetical protein
+DICBALLC_00286	gene
+DICBALLC_00287	CDS	hypothetical protein
+DICBALLC_00287	gene
+DICBALLC_00288	CDS	hypothetical protein
+DICBALLC_00288	gene
+DICBALLC_00289	CDS	hypothetical protein
+DICBALLC_00289	gene
+DICBALLC_00290	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+DICBALLC_00290	gene	bcrC
+DICBALLC_00291	CDS	hypothetical protein
+DICBALLC_00291	gene
+DICBALLC_00292	CDS	hypothetical protein
+DICBALLC_00292	gene
+DICBALLC_00293	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+DICBALLC_00293	gene	oppF_1
+DICBALLC_00294	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+DICBALLC_00294	gene	oppD_1
+DICBALLC_00295	CDS	nikA	Nickel-binding periplasmic protein
+DICBALLC_00295	gene	nikA
+DICBALLC_00296	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+DICBALLC_00296	gene	ddpC
+DICBALLC_00297	CDS	nikB_1	Nickel transport system permease protein NikB
+DICBALLC_00297	gene	nikB_1
+DICBALLC_00298	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+DICBALLC_00298	gene	braC
+DICBALLC_00299	CDS	hypothetical protein
+DICBALLC_00299	gene
+DICBALLC_00300	CDS	26 kDa periplasmic immunogenic protein
+DICBALLC_00300	gene
+DICBALLC_00301	CDS	rpmG2	50S ribosomal protein L33 2
+DICBALLC_00301	gene	rpmG2
+DICBALLC_00302	CDS	secE	Protein translocase subunit SecE
+DICBALLC_00302	gene	secE
+DICBALLC_00303	CDS	nusG	Transcription termination/antitermination protein NusG
+DICBALLC_00303	gene	nusG
+DICBALLC_00304	CDS	rplK	50S ribosomal protein L11
+DICBALLC_00304	gene	rplK
+DICBALLC_00305	CDS	rplA	50S ribosomal protein L1
+DICBALLC_00305	gene	rplA
+DICBALLC_00306	CDS	rplJ	50S ribosomal protein L10
+DICBALLC_00306	gene	rplJ
+DICBALLC_00307	CDS	rplL	50S ribosomal protein L7/L12
+DICBALLC_00307	gene	rplL
+DICBALLC_00308	CDS	cirA_1	Colicin I receptor
+DICBALLC_00308	gene	cirA_1
+DICBALLC_00309	CDS	hypothetical protein
+DICBALLC_00309	gene
+DICBALLC_00310	CDS	por	1.2.7.1	Pyruvate synthase
+DICBALLC_00310	gene	por
+DICBALLC_00311	CDS	hypothetical protein
+DICBALLC_00311	gene
+DICBALLC_00312	CDS	hypothetical protein
+DICBALLC_00312	gene
+DICBALLC_00313	CDS	acnR	HTH-type transcriptional repressor AcnR
+DICBALLC_00313	gene	acnR
+DICBALLC_00314	CDS	hypothetical protein
+DICBALLC_00314	gene
+DICBALLC_00315	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+DICBALLC_00315	gene	ecfT_1
+DICBALLC_00316	CDS	ykoD_1	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+DICBALLC_00316	gene	ykoD_1
+DICBALLC_00317	CDS	irtA_1	3.6.3.-	Iron import ATP-binding/permease protein IrtA
+DICBALLC_00317	gene	irtA_1
+DICBALLC_00318	CDS	msbA	3.6.3.-	Lipid A export ATP-binding/permease protein MsbA
+DICBALLC_00318	gene	msbA
+DICBALLC_00319	CDS	hypothetical protein
+DICBALLC_00319	gene
+DICBALLC_00320	CDS	hypothetical protein
+DICBALLC_00320	gene
+DICBALLC_00321	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+DICBALLC_00321	gene	gcdC
+DICBALLC_00322	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+DICBALLC_00322	gene	mutB_2
+DICBALLC_00323	CDS	scpA_2	5.4.99.2	Methylmalonyl-CoA mutase
+DICBALLC_00323	gene	scpA_2
+DICBALLC_00324	CDS	mutB_3	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+DICBALLC_00324	gene	mutB_3
+DICBALLC_00325	CDS	argK	3.6.5.-	GTPase ArgK
+DICBALLC_00325	gene	argK
+DICBALLC_00326	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+DICBALLC_00326	gene	msrA
+DICBALLC_00327	CDS	hypothetical protein
+DICBALLC_00327	gene
+DICBALLC_00328	CDS	hypothetical protein
+DICBALLC_00328	gene
+DICBALLC_00329	CDS	hypothetical protein
+DICBALLC_00329	gene
+DICBALLC_00330	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+DICBALLC_00330	gene	ydcU
+DICBALLC_00331	CDS	futA1_1	Iron uptake protein A1
+DICBALLC_00331	gene	futA1_1
+DICBALLC_00332	CDS	pbpF_2	Penicillin-binding protein 1F
+DICBALLC_00332	gene	pbpF_2
+DICBALLC_00333	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+DICBALLC_00333	gene	nrdD
+DICBALLC_00334	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+DICBALLC_00334	gene	nrdG
+DICBALLC_00335	CDS	greA	Transcription elongation factor GreA
+DICBALLC_00335	gene	greA
+DICBALLC_00336	CDS	potE_2	Putrescine transporter PotE
+DICBALLC_00336	gene	potE_2
+DICBALLC_00337	CDS	hypothetical protein
+DICBALLC_00337	gene
+DICBALLC_00338	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+DICBALLC_00338	gene	upp
+DICBALLC_00339	CDS	hypothetical protein
+DICBALLC_00339	gene
+DICBALLC_00340	CDS	typA	GTP-binding protein TypA/BipA
+DICBALLC_00340	gene	typA
+DICBALLC_00341	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+DICBALLC_00341	gene	teaD
+DICBALLC_00342	CDS	Putative universal stress protein
+DICBALLC_00342	gene
+DICBALLC_00343	CDS	Putative universal stress protein
+DICBALLC_00343	gene
+DICBALLC_00344	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+DICBALLC_00344	gene	cnrA
+DICBALLC_00345	CDS	hypothetical protein
+DICBALLC_00345	gene
+DICBALLC_00346	CDS	exbB_2	Biopolymer transport protein ExbB
+DICBALLC_00346	gene	exbB_2
+DICBALLC_00347	CDS	hypothetical protein
+DICBALLC_00347	gene
+DICBALLC_00348	CDS	hypothetical protein
+DICBALLC_00348	gene
+DICBALLC_00349	CDS	hypothetical protein
+DICBALLC_00349	gene
+DICBALLC_00350	CDS	sepF_1	Cell division protein SepF
+DICBALLC_00350	gene	sepF_1
+DICBALLC_00351	CDS	sepF_2	Cell division protein SepF
+DICBALLC_00351	gene	sepF_2
+DICBALLC_00352	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+DICBALLC_00352	gene	proC
+DICBALLC_00353	CDS	hypothetical protein
+DICBALLC_00353	gene
+DICBALLC_00354	CDS	divIVA	Septum site-determining protein DivIVA
+DICBALLC_00354	gene	divIVA
+DICBALLC_00355	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+DICBALLC_00355	gene	rebM
+DICBALLC_00356	CDS	argG	6.3.4.5	Argininosuccinate synthase
+DICBALLC_00356	gene	argG
+DICBALLC_00357	CDS	cas3	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+DICBALLC_00357	gene	cas3
+DICBALLC_00358	CDS	cas1	3.1.-.-	CRISPR-associated endonuclease Cas1
+DICBALLC_00358	gene	cas1
+DICBALLC_00359	CDS	hypothetical protein
+DICBALLC_00359	gene
+DICBALLC_00360	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+DICBALLC_00360	gene	phoR_1
+DICBALLC_00361	CDS	tcrA	Transcriptional regulatory protein TcrA
+DICBALLC_00361	gene	tcrA
+DICBALLC_00362	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+DICBALLC_00362	gene	ywaC
+DICBALLC_00363	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+DICBALLC_00363	gene	purF_1
+DICBALLC_00364	CDS	hypothetical protein
+DICBALLC_00364	gene
+DICBALLC_00365	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+DICBALLC_00365	gene	ugtP
+DICBALLC_00366	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+DICBALLC_00366	gene	gtaB
+DICBALLC_00367	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+DICBALLC_00367	gene	galE
+DICBALLC_00368	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+DICBALLC_00368	gene	pgcA
+DICBALLC_00369	CDS	glnQ	Glutamine transport ATP-binding protein GlnQ
+DICBALLC_00369	gene	glnQ
+DICBALLC_00370	CDS	glnP_1	Glutamine transport system permease protein GlnP
+DICBALLC_00370	gene	glnP_1
+DICBALLC_00371	CDS	fliY_1	L-cystine-binding protein FliY
+DICBALLC_00371	gene	fliY_1
+DICBALLC_00372	CDS	hadI_1	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+DICBALLC_00372	gene	hadI_1
+DICBALLC_00373	CDS	hypothetical protein
+DICBALLC_00373	gene
+DICBALLC_00374	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+DICBALLC_00374	gene	fas6
+DICBALLC_00375	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+DICBALLC_00375	gene	rplGB
+DICBALLC_00376	CDS	rpsL	30S ribosomal protein S12
+DICBALLC_00376	gene	rpsL
+DICBALLC_00377	CDS	rpsG	30S ribosomal protein S7
+DICBALLC_00377	gene	rpsG
+DICBALLC_00378	CDS	fusA	Elongation factor G
+DICBALLC_00378	gene	fusA
+DICBALLC_00379	CDS	hypothetical protein
+DICBALLC_00379	gene
+DICBALLC_00380	CDS	whiA	Putative sporulation transcription regulator WhiA
+DICBALLC_00380	gene	whiA
+DICBALLC_00381	CDS	Gluconeogenesis factor
+DICBALLC_00381	gene
+DICBALLC_00382	CDS	yvcJ	Nucleotide-binding protein YvcJ
+DICBALLC_00382	gene	yvcJ
+DICBALLC_00383	CDS	yidA	3.1.3.23	Sugar phosphatase YidA
+DICBALLC_00383	gene	yidA
+DICBALLC_00384	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+DICBALLC_00384	gene	truA_1
+DICBALLC_00385	CDS	hypothetical protein
+DICBALLC_00385	gene
+DICBALLC_00386	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+DICBALLC_00386	gene	apeB
+DICBALLC_00387	CDS	hypothetical protein
+DICBALLC_00387	gene
+DICBALLC_00388	CDS	hypothetical protein
+DICBALLC_00388	gene
+DICBALLC_00389	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+DICBALLC_00389	gene	bioF
+DICBALLC_00390	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+DICBALLC_00390	gene	bioW
+DICBALLC_00391	CDS	rplI_1	50S ribosomal protein L9
+DICBALLC_00391	gene	rplI_1
+DICBALLC_00392	CDS	gdpP_1	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+DICBALLC_00392	gene	gdpP_1
+DICBALLC_00393	CDS	hypothetical protein
+DICBALLC_00393	gene
+DICBALLC_00394	CDS	rnjA	3.1.-.-	Ribonuclease J1
+DICBALLC_00394	gene	rnjA
+DICBALLC_00395	CDS	hypothetical protein
+DICBALLC_00395	gene
+DICBALLC_00396	CDS	hypothetical protein
+DICBALLC_00396	gene
+DICBALLC_00397	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+DICBALLC_00397	gene	queC
+DICBALLC_00398	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+DICBALLC_00398	gene	queD
+DICBALLC_00399	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+DICBALLC_00399	gene	queE
+DICBALLC_00400	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+DICBALLC_00400	gene	folE
+DICBALLC_00401	CDS	hypothetical protein
+DICBALLC_00401	gene
+DICBALLC_00402	CDS	hypothetical protein
+DICBALLC_00402	gene
+DICBALLC_00403	CDS	hypothetical protein
+DICBALLC_00403	gene
+DICBALLC_00404	CDS	rnj	3.1.-.-	Ribonuclease J
+DICBALLC_00404	gene	rnj
+DICBALLC_00405	CDS	Putative universal stress protein
+DICBALLC_00405	gene
+DICBALLC_00406	CDS	hypothetical protein
+DICBALLC_00406	gene
+DICBALLC_00407	CDS	appA_1	Oligopeptide-binding protein AppA
+DICBALLC_00407	gene	appA_1
+DICBALLC_00408	CDS	dppB	Dipeptide transport system permease protein DppB
+DICBALLC_00408	gene	dppB
+DICBALLC_00409	CDS	oppC	Oligopeptide transport system permease protein OppC
+DICBALLC_00409	gene	oppC
+DICBALLC_00410	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+DICBALLC_00410	gene	oppD_2
+DICBALLC_00411	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+DICBALLC_00411	gene	nikE
+DICBALLC_00412	CDS	regX3	Sensory transduction protein regX3
+DICBALLC_00412	gene	regX3
+DICBALLC_00413	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+DICBALLC_00413	gene	rsuA
+DICBALLC_00414	CDS	artP	Arginine-binding extracellular protein ArtP
+DICBALLC_00414	gene	artP
+DICBALLC_00415	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+DICBALLC_00415	gene	eptC_1
+DICBALLC_00416	CDS	adh_1	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+DICBALLC_00416	gene	adh_1
+DICBALLC_00417	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+DICBALLC_00417	gene	nrdZ
+DICBALLC_00418	CDS	ldhB	1.1.1.27	L-lactate dehydrogenase 2
+DICBALLC_00418	gene	ldhB
+DICBALLC_00419	CDS	cirA_2	Colicin I receptor
+DICBALLC_00419	gene	cirA_2
+DICBALLC_00420	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+DICBALLC_00420	gene	mleN_1
+DICBALLC_00421	CDS	mntP	manganese efflux pump MntP
+DICBALLC_00421	gene	mntP
+DICBALLC_00422	CDS	hypothetical protein
+DICBALLC_00422	gene
+DICBALLC_00423	CDS	hypothetical protein
+DICBALLC_00423	gene
+DICBALLC_00424	CDS	hypothetical protein
+DICBALLC_00424	gene
+DICBALLC_00425	CDS	hypothetical protein
+DICBALLC_00425	gene
+DICBALLC_00426	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+DICBALLC_00426	gene	recD2
+DICBALLC_00427	CDS	hypothetical protein
+DICBALLC_00427	gene
+DICBALLC_00428	CDS	proS	6.1.1.15	Proline--tRNA ligase
+DICBALLC_00428	gene	proS
+DICBALLC_00429	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+DICBALLC_00429	gene	ispG
+DICBALLC_00430	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+DICBALLC_00430	gene	rasP
+DICBALLC_00431	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+DICBALLC_00431	gene	apbE_1
+DICBALLC_00432	CDS	hypothetical protein
+DICBALLC_00432	gene
+DICBALLC_00433	CDS	hypothetical protein
+DICBALLC_00433	gene
+DICBALLC_00434	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+DICBALLC_00434	gene	frdA
+DICBALLC_00435	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+DICBALLC_00435	gene	frdB
+DICBALLC_00436	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+DICBALLC_00436	gene	apbE_2
+DICBALLC_00437	CDS	hypothetical protein
+DICBALLC_00437	gene
+DICBALLC_00438	CDS	hypothetical protein
+DICBALLC_00438	gene
+DICBALLC_00439	CDS	hypothetical protein
+DICBALLC_00439	gene
+DICBALLC_00440	CDS	hypothetical protein
+DICBALLC_00440	gene
+DICBALLC_00441	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+DICBALLC_00441	gene	gph
+DICBALLC_00442	CDS	rarA	Replication-associated recombination protein A
+DICBALLC_00442	gene	rarA
+DICBALLC_00443	CDS	GTP cyclohydrolase 1 type 2 
+DICBALLC_00443	gene
+DICBALLC_00444	CDS	arfA	Peptidoglycan-binding protein ArfA
+DICBALLC_00444	gene	arfA
+DICBALLC_00445	CDS	hypothetical protein
+DICBALLC_00445	gene
+DICBALLC_00446	CDS	hypothetical protein
+DICBALLC_00446	gene
+DICBALLC_00447	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+DICBALLC_00447	gene	znuC_1
+DICBALLC_00448	CDS	mntB_1	Manganese transport system membrane protein MntB
+DICBALLC_00448	gene	mntB_1
+DICBALLC_00449	CDS	mntB_2	Manganese transport system membrane protein MntB
+DICBALLC_00449	gene	mntB_2
+DICBALLC_00450	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+DICBALLC_00450	gene	deoC
+DICBALLC_00451	CDS	yfdC	Inner membrane protein YfdC
+DICBALLC_00451	gene	yfdC
+DICBALLC_00452	CDS	hypothetical protein
+DICBALLC_00452	gene
+DICBALLC_00453	CDS	odh	1.5.1.28	Opine dehydrogenase
+DICBALLC_00453	gene	odh
+DICBALLC_00454	CDS	hypothetical protein
+DICBALLC_00454	gene
+DICBALLC_00455	CDS	hypothetical protein
+DICBALLC_00455	gene
+DICBALLC_00456	CDS	Leu/Ile/Val-binding protein 
+DICBALLC_00456	gene
+DICBALLC_00457	CDS	ansA	3.5.1.1	putative L-asparaginase
+DICBALLC_00457	gene	ansA
+DICBALLC_00458	tRNA	tRNA-Cys(gca)
+DICBALLC_00458	gene
+DICBALLC_00459	CDS	hypothetical protein
+DICBALLC_00459	gene
+DICBALLC_00460	CDS	tufA	Elongation factor Tu-A
+DICBALLC_00460	gene	tufA
+DICBALLC_00461	tRNA	tRNA-Met(cat)
+DICBALLC_00461	gene
+DICBALLC_00462	tRNA	tRNA-Thr(ggt)
+DICBALLC_00462	gene
+DICBALLC_00463	tRNA	tRNA-Met(cat)
+DICBALLC_00463	gene
+DICBALLC_00464	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+DICBALLC_00464	gene	rpoC
+DICBALLC_00465	CDS	hypothetical protein
+DICBALLC_00465	gene
+DICBALLC_00466	CDS	hypothetical protein
+DICBALLC_00466	gene
+DICBALLC_00467	CDS	hypothetical protein
+DICBALLC_00467	gene
+DICBALLC_00468	CDS	omp-alpha	Outer membrane protein alpha
+DICBALLC_00468	gene	omp-alpha
+DICBALLC_00469	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+DICBALLC_00469	gene	korA
+DICBALLC_00470	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+DICBALLC_00470	gene	korB
+DICBALLC_00471	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+DICBALLC_00471	gene	esiB_1
+DICBALLC_00472	CDS	yigZ	IMPACT family member YigZ
+DICBALLC_00472	gene	yigZ
+DICBALLC_00473	CDS	hypothetical protein
+DICBALLC_00473	gene
+DICBALLC_00474	CDS	dinB	2.7.7.7	DNA polymerase IV
+DICBALLC_00474	gene	dinB
+DICBALLC_00475	CDS	hypothetical protein
+DICBALLC_00475	gene
+DICBALLC_00476	CDS	sdpR	Transcriptional repressor SdpR
+DICBALLC_00476	gene	sdpR
+DICBALLC_00477	CDS	hypothetical protein
+DICBALLC_00477	gene
+DICBALLC_00478	CDS	hypothetical protein
+DICBALLC_00478	gene
+DICBALLC_00479	CDS	hypothetical protein
+DICBALLC_00479	gene
+DICBALLC_00480	CDS	hypothetical protein
+DICBALLC_00480	gene
+DICBALLC_00481	CDS	hypothetical protein
+DICBALLC_00481	gene
+DICBALLC_00482	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+DICBALLC_00482	gene
+DICBALLC_00483	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+DICBALLC_00483	gene	lpxB
+DICBALLC_00484	CDS	hypothetical protein
+DICBALLC_00484	gene
+DICBALLC_00485	CDS	sstT	Serine/threonine transporter SstT
+DICBALLC_00485	gene	sstT
+DICBALLC_00486	CDS	hypothetical protein
+DICBALLC_00486	gene
+DICBALLC_00487	CDS	hypothetical protein
+DICBALLC_00487	gene
+DICBALLC_00488	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+DICBALLC_00488	gene	purN
+DICBALLC_00489	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+DICBALLC_00489	gene	purM
+DICBALLC_00490	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+DICBALLC_00490	gene	purF_2
+DICBALLC_00491	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+DICBALLC_00491	gene	purC
+DICBALLC_00492	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+DICBALLC_00492	gene	purE_2
+DICBALLC_00493	CDS	hypothetical protein
+DICBALLC_00493	gene
+DICBALLC_00494	CDS	atpC	ATP synthase epsilon chain
+DICBALLC_00494	gene	atpC
+DICBALLC_00495	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+DICBALLC_00495	gene	atpD
+DICBALLC_00496	CDS	atpG	ATP synthase gamma chain
+DICBALLC_00496	gene	atpG
+DICBALLC_00497	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+DICBALLC_00497	gene	atpA
+DICBALLC_00498	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+DICBALLC_00498	gene	atpH
+DICBALLC_00499	CDS	atpF	ATP synthase subunit b
+DICBALLC_00499	gene	atpF
+DICBALLC_00500	CDS	atpE_1	ATP synthase subunit c
+DICBALLC_00500	gene	atpE_1
+DICBALLC_00501	CDS	atpB_1	ATP synthase subunit a
+DICBALLC_00501	gene	atpB_1
+DICBALLC_00502	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+DICBALLC_00502	gene	glyS
+DICBALLC_00503	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+DICBALLC_00503	gene	ynhG
+DICBALLC_00504	CDS	hypothetical protein
+DICBALLC_00504	gene
+DICBALLC_00505	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+DICBALLC_00505	gene	cobB
+DICBALLC_00506	CDS	rluD	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+DICBALLC_00506	gene	rluD
+DICBALLC_00507	CDS	hypothetical protein
+DICBALLC_00507	gene
+DICBALLC_00508	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DICBALLC_00508	gene	cpdA_1
+DICBALLC_00509	CDS	hypothetical protein
+DICBALLC_00509	gene
+DICBALLC_00510	CDS	hypothetical protein
+DICBALLC_00510	gene
+DICBALLC_00511	CDS	aspC	2.6.1.1	Aspartate aminotransferase
+DICBALLC_00511	gene	aspC
+DICBALLC_00512	CDS	alsT_1	Amino-acid carrier protein AlsT
+DICBALLC_00512	gene	alsT_1
+DICBALLC_00513	CDS	hypothetical protein
+DICBALLC_00513	gene
+DICBALLC_00514	CDS	rpsD	30S ribosomal protein S4
+DICBALLC_00514	gene	rpsD
+DICBALLC_00515	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+DICBALLC_00515	gene	speF_3
+DICBALLC_00516	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+DICBALLC_00516	gene	patB
+DICBALLC_00517	CDS	yrrB	TPR repeat-containing protein YrrB
+DICBALLC_00517	gene	yrrB
+DICBALLC_00518	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+DICBALLC_00518	gene	ydfG
+DICBALLC_00519	tRNA	tRNA-Thr(cgt)
+DICBALLC_00519	gene
+DICBALLC_00520	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+DICBALLC_00520	gene	sodA
+DICBALLC_00521	CDS	bioY_2	Biotin transporter BioY
+DICBALLC_00521	gene	bioY_2
+DICBALLC_00522	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+DICBALLC_00522	gene	ispH
+DICBALLC_00523	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+DICBALLC_00523	gene	plsC
+DICBALLC_00524	CDS	cmk_1	2.7.4.25	Cytidylate kinase
+DICBALLC_00524	gene	cmk_1
+DICBALLC_00525	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+DICBALLC_00525	gene	glmM
+DICBALLC_00526	CDS	cdaR	CdaA regulatory protein CdaR
+DICBALLC_00526	gene	cdaR
+DICBALLC_00527	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+DICBALLC_00527	gene	cdaA
+DICBALLC_00528	CDS	hypothetical protein
+DICBALLC_00528	gene
+DICBALLC_00529	CDS	gltC_2	HTH-type transcriptional regulator GltC
+DICBALLC_00529	gene	gltC_2
+DICBALLC_00530	CDS	hypothetical protein
+DICBALLC_00530	gene
+DICBALLC_00531	CDS	hypothetical protein
+DICBALLC_00531	gene
+DICBALLC_00532	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+DICBALLC_00532	gene	nnr
+DICBALLC_00533	CDS	comEC_2	ComE operon protein 3
+DICBALLC_00533	gene	comEC_2
+DICBALLC_00534	CDS	hypothetical protein
+DICBALLC_00534	gene
+DICBALLC_00535	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+DICBALLC_00535	gene	ddh
+DICBALLC_00536	tRNA	tRNA-Ser(gct)
+DICBALLC_00536	gene
+DICBALLC_00537	CDS	hypothetical protein
+DICBALLC_00537	gene
+DICBALLC_00538	CDS	hypothetical protein
+DICBALLC_00538	gene
+DICBALLC_00539	CDS	cysW	Sulfate transport system permease protein CysW
+DICBALLC_00539	gene	cysW
+DICBALLC_00540	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+DICBALLC_00540	gene	ugpC
+DICBALLC_00541	CDS	futA1_2	Iron uptake protein A1
+DICBALLC_00541	gene	futA1_2
+DICBALLC_00542	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+DICBALLC_00542	gene	gndA
+DICBALLC_00543	CDS	hypothetical protein
+DICBALLC_00543	gene
+DICBALLC_00544	CDS	adh_2	1.1.1.1	Alcohol dehydrogenase
+DICBALLC_00544	gene	adh_2
+DICBALLC_00545	CDS	osmX	Osmoprotectant-binding protein OsmX
+DICBALLC_00545	gene	osmX
+DICBALLC_00546	CDS	hypothetical protein
+DICBALLC_00546	gene
+DICBALLC_00547	CDS	mleA	4.1.1.101	Malolactic enzyme
+DICBALLC_00547	gene	mleA
+DICBALLC_00548	CDS	hypothetical protein
+DICBALLC_00548	gene
+DICBALLC_00549	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+DICBALLC_00549	gene	znuB
+DICBALLC_00550	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+DICBALLC_00550	gene	znuC_2
+DICBALLC_00551	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+DICBALLC_00551	gene	znuA
+DICBALLC_00552	CDS	hypothetical protein
+DICBALLC_00552	gene
+DICBALLC_00553	CDS	btuB_1	Vitamin B12 transporter BtuB
+DICBALLC_00553	gene	btuB_1
+DICBALLC_00554	CDS	hypothetical protein
+DICBALLC_00554	gene
+DICBALLC_00555	CDS	uraA	Uracil permease
+DICBALLC_00555	gene	uraA
+DICBALLC_00556	CDS	hypothetical protein
+DICBALLC_00556	gene
+DICBALLC_00557	CDS	hypothetical protein
+DICBALLC_00557	gene
+DICBALLC_00558	CDS	fcuA_1	Ferrichrome receptor FcuA
+DICBALLC_00558	gene	fcuA_1
+DICBALLC_00559	CDS	hadI_2	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+DICBALLC_00559	gene	hadI_2
+DICBALLC_00560	CDS	rplO	50S ribosomal protein L15
+DICBALLC_00560	gene	rplO
+DICBALLC_00561	CDS	secY	Protein translocase subunit SecY
+DICBALLC_00561	gene	secY
+DICBALLC_00562	CDS	adk	2.7.4.3	Adenylate kinase
+DICBALLC_00562	gene	adk
+DICBALLC_00563	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+DICBALLC_00563	gene	map
+DICBALLC_00564	CDS	infA	Translation initiation factor IF-1
+DICBALLC_00564	gene	infA
+DICBALLC_00565	CDS	rpsM	30S ribosomal protein S13
+DICBALLC_00565	gene	rpsM
+DICBALLC_00566	CDS	rpsK	30S ribosomal protein S11
+DICBALLC_00566	gene	rpsK
+DICBALLC_00567	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+DICBALLC_00567	gene	rpoA
+DICBALLC_00568	CDS	rplQ	50S ribosomal protein L17
+DICBALLC_00568	gene	rplQ
+DICBALLC_00569	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+DICBALLC_00569	gene	bioA
+DICBALLC_00570	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+DICBALLC_00570	gene	bioD1
+DICBALLC_00571	CDS	bioY_3	Biotin transporter BioY
+DICBALLC_00571	gene	bioY_3
+DICBALLC_00572	CDS	hypothetical protein
+DICBALLC_00572	gene
+DICBALLC_00573	CDS	hypothetical protein
+DICBALLC_00573	gene
+DICBALLC_00574	CDS	hypothetical protein
+DICBALLC_00574	gene
+DICBALLC_00575	CDS	hypothetical protein
+DICBALLC_00575	gene
+DICBALLC_00576	CDS	hypothetical protein
+DICBALLC_00576	gene
+DICBALLC_00577	CDS	yfiY	putative siderophore-binding lipoprotein YfiY
+DICBALLC_00577	gene	yfiY
+DICBALLC_00578	CDS	hypothetical protein
+DICBALLC_00578	gene
+DICBALLC_00579	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+DICBALLC_00579	gene	corC_1
+DICBALLC_00580	CDS	hypothetical protein
+DICBALLC_00580	gene
+DICBALLC_00581	CDS	hypothetical protein
+DICBALLC_00581	gene
+DICBALLC_00582	CDS	slpA	S-layer protein SlpA
+DICBALLC_00582	gene	slpA
+DICBALLC_00583	CDS	hypothetical protein
+DICBALLC_00583	gene
+DICBALLC_00584	CDS	hypothetical protein
+DICBALLC_00584	gene
+DICBALLC_00585	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+DICBALLC_00585	gene	pbuO
+DICBALLC_00586	tRNA	tRNA-Leu(caa)
+DICBALLC_00586	gene
+DICBALLC_00587	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+DICBALLC_00587	gene	surE
+DICBALLC_00588	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+DICBALLC_00588	gene
+DICBALLC_00589	CDS	hypothetical protein
+DICBALLC_00589	gene
+DICBALLC_00590	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+DICBALLC_00590	gene	psd
+DICBALLC_00591	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+DICBALLC_00591	gene	tagA
+DICBALLC_00592	CDS	guaB	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+DICBALLC_00592	gene	guaB
+DICBALLC_00593	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+DICBALLC_00593	gene	mftC
+DICBALLC_00594	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+DICBALLC_00594	gene	cobN
+DICBALLC_00595	CDS	hypothetical protein
+DICBALLC_00595	gene
+DICBALLC_00596	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+DICBALLC_00596	gene	mepM
+DICBALLC_00597	CDS	hypothetical protein
+DICBALLC_00597	gene
+DICBALLC_00598	CDS	parB	putative chromosome-partitioning protein ParB
+DICBALLC_00598	gene	parB
+DICBALLC_00599	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+DICBALLC_00599	gene	soj
+DICBALLC_00600	CDS	hypothetical protein
+DICBALLC_00600	gene
+DICBALLC_00601	CDS	hypothetical protein
+DICBALLC_00601	gene
+DICBALLC_00602	CDS	perR_1	Peroxide operon regulator
+DICBALLC_00602	gene	perR_1
+DICBALLC_00603	CDS	hypothetical protein
+DICBALLC_00603	gene
+DICBALLC_00604	CDS	hypothetical protein
+DICBALLC_00604	gene
+DICBALLC_00605	CDS	hypothetical protein
+DICBALLC_00605	gene
+DICBALLC_00606	CDS	btuB_2	Vitamin B12 transporter BtuB
+DICBALLC_00606	gene	btuB_2
+DICBALLC_00607	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+DICBALLC_00607	gene	oppF_2
+DICBALLC_00608	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+DICBALLC_00608	gene	oppD_3
+DICBALLC_00609	CDS	appA_2	Oligopeptide-binding protein AppA
+DICBALLC_00609	gene	appA_2
+DICBALLC_00610	tRNA	tRNA-Ser(tga)
+DICBALLC_00610	gene
+DICBALLC_00611	CDS	hypothetical protein
+DICBALLC_00611	gene
+DICBALLC_00612	CDS	hypothetical protein
+DICBALLC_00612	gene
+DICBALLC_00613	CDS	ribN	Riboflavin transporter
+DICBALLC_00613	gene	ribN
+DICBALLC_00614	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+DICBALLC_00614	gene	polC_3
+DICBALLC_00615	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+DICBALLC_00615	gene	ecfT_2
+DICBALLC_00616	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+DICBALLC_00616	gene	truA_2
+DICBALLC_00617	CDS	hypothetical protein
+DICBALLC_00617	gene
+DICBALLC_00618	CDS	mdtE	Multidrug resistance protein MdtE
+DICBALLC_00618	gene	mdtE
+DICBALLC_00619	CDS	hypothetical protein
+DICBALLC_00619	gene
+DICBALLC_00620	CDS	hypothetical protein
+DICBALLC_00620	gene
+DICBALLC_00621	CDS	hypothetical protein
+DICBALLC_00621	gene
+DICBALLC_00622	CDS	hypothetical protein
+DICBALLC_00622	gene
+DICBALLC_00623	CDS	uvrC	UvrABC system protein C
+DICBALLC_00623	gene	uvrC
+DICBALLC_00624	CDS	uvrA	UvrABC system protein A
+DICBALLC_00624	gene	uvrA
+DICBALLC_00625	CDS	hypothetical protein
+DICBALLC_00625	gene
+DICBALLC_00626	CDS	hypothetical protein
+DICBALLC_00626	gene
+DICBALLC_00627	CDS	hypothetical protein
+DICBALLC_00627	gene
+DICBALLC_00628	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+DICBALLC_00628	gene	yddA
+DICBALLC_00629	CDS	trxA	Thioredoxin
+DICBALLC_00629	gene	trxA
+DICBALLC_00630	CDS	hypothetical protein
+DICBALLC_00630	gene
+DICBALLC_00631	CDS	hypothetical protein
+DICBALLC_00631	gene
+DICBALLC_00632	CDS	hypothetical protein
+DICBALLC_00632	gene
+DICBALLC_00633	CDS	hypothetical protein
+DICBALLC_00633	gene
+DICBALLC_00634	CDS	hypothetical protein
+DICBALLC_00634	gene
+DICBALLC_00635	CDS	hypothetical protein
+DICBALLC_00635	gene
+DICBALLC_00636	CDS	PhoH-like protein
+DICBALLC_00636	gene
+DICBALLC_00637	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+DICBALLC_00637	gene	ybeY
+DICBALLC_00638	CDS	cdd	3.5.4.5	Cytidine deaminase
+DICBALLC_00638	gene	cdd
+DICBALLC_00639	CDS	fecE	Fe(3+) dicitrate transport ATP-binding protein FecE
+DICBALLC_00639	gene	fecE
+DICBALLC_00640	CDS	hmuU_1	Hemin transport system permease protein HmuU
+DICBALLC_00640	gene	hmuU_1
+DICBALLC_00641	CDS	fcuA_2	Ferrichrome receptor FcuA
+DICBALLC_00641	gene	fcuA_2
+DICBALLC_00642	CDS	hypothetical protein
+DICBALLC_00642	gene
+DICBALLC_00643	CDS	hypothetical protein
+DICBALLC_00643	gene
+DICBALLC_00644	CDS	hypothetical protein
+DICBALLC_00644	gene
+DICBALLC_00645	CDS	hypothetical protein
+DICBALLC_00645	gene
+DICBALLC_00646	CDS	lon2	3.4.21.53	Lon protease 2
+DICBALLC_00646	gene	lon2
+DICBALLC_00647	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+DICBALLC_00647	gene	dnaC
+DICBALLC_00648	CDS	hypothetical protein
+DICBALLC_00648	gene
+DICBALLC_00649	CDS	Virulence protein
+DICBALLC_00649	gene
+DICBALLC_00650	CDS	hypothetical protein
+DICBALLC_00650	gene
+DICBALLC_00651	CDS	hypothetical protein
+DICBALLC_00651	gene
+DICBALLC_00652	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+DICBALLC_00652	gene	lpxA
+DICBALLC_00653	CDS	hypothetical protein
+DICBALLC_00653	gene
+DICBALLC_00654	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+DICBALLC_00654	gene	fabZ
+DICBALLC_00655	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+DICBALLC_00655	gene	lpxC
+DICBALLC_00656	CDS	hypothetical protein
+DICBALLC_00656	gene
+DICBALLC_00657	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+DICBALLC_00657	gene	ribBA
+DICBALLC_00658	CDS	ribE	2.5.1.9	Riboflavin synthase
+DICBALLC_00658	gene	ribE
+DICBALLC_00659	CDS	ribD	Riboflavin biosynthesis protein RibD
+DICBALLC_00659	gene	ribD
+DICBALLC_00660	CDS	tmk	2.7.4.9	Thymidylate kinase
+DICBALLC_00660	gene	tmk
+DICBALLC_00661	CDS	kstR2	HTH-type transcriptional repressor KstR2
+DICBALLC_00661	gene	kstR2
+DICBALLC_00662	CDS	hypothetical protein
+DICBALLC_00662	gene
+DICBALLC_00663	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+DICBALLC_00663	gene	polC_4
+DICBALLC_00664	CDS	hypothetical protein
+DICBALLC_00664	gene
+DICBALLC_00665	CDS	hypothetical protein
+DICBALLC_00665	gene
+DICBALLC_00666	CDS	hypothetical protein
+DICBALLC_00666	gene
+DICBALLC_00667	CDS	hypothetical protein
+DICBALLC_00667	gene
+DICBALLC_00668	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+DICBALLC_00668	gene	addB
+DICBALLC_00669	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+DICBALLC_00669	gene	addA
+DICBALLC_00670	CDS	hypothetical protein
+DICBALLC_00670	gene
+DICBALLC_00671	CDS	hypothetical protein
+DICBALLC_00671	gene
+DICBALLC_00672	CDS	hypothetical protein
+DICBALLC_00672	gene
+DICBALLC_00673	CDS	hypothetical protein
+DICBALLC_00673	gene
+DICBALLC_00674	CDS	yohK	Inner membrane protein YohK
+DICBALLC_00674	gene	yohK
+DICBALLC_00675	CDS	lrgA	Antiholin-like protein LrgA
+DICBALLC_00675	gene	lrgA
+DICBALLC_00676	CDS	cmk_2	2.7.4.25	Cytidylate kinase
+DICBALLC_00676	gene	cmk_2
+DICBALLC_00677	CDS	hypothetical protein
+DICBALLC_00677	gene
+DICBALLC_00678	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+DICBALLC_00678	gene
+DICBALLC_00679	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+DICBALLC_00679	gene	eptC_2
+DICBALLC_00680	CDS	tfdS	HTH-type transcriptional regulator TfdS
+DICBALLC_00680	gene	tfdS
+DICBALLC_00681	CDS	hypothetical protein
+DICBALLC_00681	gene
+DICBALLC_00682	CDS	hypothetical protein
+DICBALLC_00682	gene
+DICBALLC_00683	CDS	yicL	putative inner membrane transporter YicL
+DICBALLC_00683	gene	yicL
+DICBALLC_00684	CDS	lepA	3.6.5.-	Elongation factor 4
+DICBALLC_00684	gene	lepA
+DICBALLC_00685	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+DICBALLC_00685	gene	rpoB
+DICBALLC_00686	CDS	hypothetical protein
+DICBALLC_00686	gene
+DICBALLC_00687	CDS	gspF	Putative type II secretion system protein F
+DICBALLC_00687	gene	gspF
+DICBALLC_00688	CDS	pilT	Twitching mobility protein
+DICBALLC_00688	gene	pilT
+DICBALLC_00689	CDS	hxcR	putative type II secretion system protein HxcR
+DICBALLC_00689	gene	hxcR
+DICBALLC_00690	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+DICBALLC_00690	gene	speE
+DICBALLC_00691	CDS	prfC	Peptide chain release factor 3
+DICBALLC_00691	gene	prfC
+DICBALLC_00692	CDS	hypothetical protein
+DICBALLC_00692	gene
+DICBALLC_00693	CDS	hypothetical protein
+DICBALLC_00693	gene
+DICBALLC_00694	CDS	hypothetical protein
+DICBALLC_00694	gene
+DICBALLC_00695	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+DICBALLC_00695	gene	msrAB_1
+DICBALLC_00696	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+DICBALLC_00696	gene	msrAB_2
+DICBALLC_00697	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+DICBALLC_00697	gene	dsbD
+DICBALLC_00698	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+DICBALLC_00698	gene	cadA
+DICBALLC_00699	CDS	hypothetical protein
+DICBALLC_00699	gene
+DICBALLC_00700	CDS	ziaR	Transcriptional repressor SmtB 
+DICBALLC_00700	gene	ziaR
+DICBALLC_00701	CDS	hypothetical protein
+DICBALLC_00701	gene
+DICBALLC_00702	CDS	hypothetical protein
+DICBALLC_00702	gene
+DICBALLC_00703	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+DICBALLC_00703	gene	apeA
+DICBALLC_00704	CDS	hypothetical protein
+DICBALLC_00704	gene
+DICBALLC_00705	CDS	gcdB	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+DICBALLC_00705	gene	gcdB
+DICBALLC_00706	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+DICBALLC_00706	gene	brnQ
+DICBALLC_00707	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+DICBALLC_00707	gene	proA
+DICBALLC_00708	CDS	hypothetical protein
+DICBALLC_00708	gene
+DICBALLC_00709	CDS	hypothetical protein
+DICBALLC_00709	gene
+DICBALLC_00710	CDS	trkH	Trk system potassium uptake protein TrkH
+DICBALLC_00710	gene	trkH
+DICBALLC_00711	CDS	trkA	Trk system potassium uptake protein TrkA
+DICBALLC_00711	gene	trkA
+DICBALLC_00712	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+DICBALLC_00712	gene	ykoC
+DICBALLC_00713	CDS	ykoD_2	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+DICBALLC_00713	gene	ykoD_2
+DICBALLC_00714	CDS	hypothetical protein
+DICBALLC_00714	gene
+DICBALLC_00715	CDS	hypothetical protein
+DICBALLC_00715	gene
+DICBALLC_00716	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+DICBALLC_00716	gene	draG
+DICBALLC_00717	CDS	hypothetical protein
+DICBALLC_00717	gene
+DICBALLC_00718	CDS	hypothetical protein
+DICBALLC_00718	gene
+DICBALLC_00719	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+DICBALLC_00719	gene	cfiB
+DICBALLC_00720	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+DICBALLC_00720	gene	dfx
+DICBALLC_00721	CDS	rd	1.-.-.-	Rubredoxin
+DICBALLC_00721	gene	rd
+DICBALLC_00722	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+DICBALLC_00722	gene	mleN_2
+DICBALLC_00723	CDS	hypothetical protein
+DICBALLC_00723	gene
+DICBALLC_00724	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+DICBALLC_00724	gene	fprA1
+DICBALLC_00725	CDS	mexA	Multidrug resistance protein MexA
+DICBALLC_00725	gene	mexA
+DICBALLC_00726	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+DICBALLC_00726	gene
+DICBALLC_00727	CDS	hypothetical protein
+DICBALLC_00727	gene
+DICBALLC_00728	CDS	mrgA	Metalloregulation DNA-binding stress protein
+DICBALLC_00728	gene	mrgA
+DICBALLC_00729	CDS	hypothetical protein
+DICBALLC_00729	gene
+DICBALLC_00730	CDS	hypothetical protein
+DICBALLC_00730	gene
+DICBALLC_00731	CDS	hypothetical protein
+DICBALLC_00731	gene
+DICBALLC_00732	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+DICBALLC_00732	gene	potB
+DICBALLC_00733	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+DICBALLC_00733	gene	ydcV
+DICBALLC_00734	CDS	inhA	4.2.1.103	Isonitrile hydratase
+DICBALLC_00734	gene	inhA
+DICBALLC_00735	CDS	potD_1	Spermidine/putrescine-binding periplasmic protein
+DICBALLC_00735	gene	potD_1
+DICBALLC_00736	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+DICBALLC_00736	gene	mnmC
+DICBALLC_00737	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+DICBALLC_00737	gene	rluB
+DICBALLC_00738	CDS	scpB	Segregation and condensation protein B
+DICBALLC_00738	gene	scpB
+DICBALLC_00739	CDS	scpA_3	Segregation and condensation protein A
+DICBALLC_00739	gene	scpA_3
+DICBALLC_00740	CDS	hypothetical protein
+DICBALLC_00740	gene
+DICBALLC_00741	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+DICBALLC_00741	gene	sufU
+DICBALLC_00742	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+DICBALLC_00742	gene	sufS
+DICBALLC_00743	CDS	sufD	FeS cluster assembly protein SufD
+DICBALLC_00743	gene	sufD
+DICBALLC_00744	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+DICBALLC_00744	gene	fic
+DICBALLC_00745	CDS	actP	3.6.3.4	Copper-transporting P-type ATPase
+DICBALLC_00745	gene	actP
+DICBALLC_00746	CDS	hypothetical protein
+DICBALLC_00746	gene
+DICBALLC_00747	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+DICBALLC_00747	gene	rsmG
+DICBALLC_00748	CDS	hypothetical protein
+DICBALLC_00748	gene
+DICBALLC_00749	CDS	hypothetical protein
+DICBALLC_00749	gene
+DICBALLC_00750	CDS	hypothetical protein
+DICBALLC_00750	gene
+DICBALLC_00751	CDS	hypothetical protein
+DICBALLC_00751	gene
+DICBALLC_00752	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+DICBALLC_00752	gene	rclA
+DICBALLC_00753	CDS	ygaZ	Inner membrane protein YgaZ
+DICBALLC_00753	gene	ygaZ
+DICBALLC_00754	CDS	hypothetical protein
+DICBALLC_00754	gene
+DICBALLC_00755	CDS	hypothetical protein
+DICBALLC_00755	gene
+DICBALLC_00756	CDS	eptC_3	2.7.-.-	Phosphoethanolamine transferase EptC
+DICBALLC_00756	gene	eptC_3
+DICBALLC_00757	CDS	hypothetical protein
+DICBALLC_00757	gene
+DICBALLC_00758	CDS	hypothetical protein
+DICBALLC_00758	gene
+DICBALLC_00759	CDS	ffh	Signal recognition particle protein
+DICBALLC_00759	gene	ffh
+DICBALLC_00760	CDS	rpsP	30S ribosomal protein S16
+DICBALLC_00760	gene	rpsP
+DICBALLC_00761	CDS	hypothetical protein
+DICBALLC_00761	gene
+DICBALLC_00762	CDS	hypothetical protein
+DICBALLC_00762	gene
+DICBALLC_00763	CDS	hypothetical protein
+DICBALLC_00763	gene
+DICBALLC_00764	CDS	hypothetical protein
+DICBALLC_00764	gene
+DICBALLC_00765	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+DICBALLC_00765	gene	csoR_2
+DICBALLC_00766	CDS	hypothetical protein
+DICBALLC_00766	gene
+DICBALLC_00767	CDS	hypothetical protein
+DICBALLC_00767	gene
+DICBALLC_00768	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+DICBALLC_00768	gene	bcp
+DICBALLC_00769	CDS	hypothetical protein
+DICBALLC_00769	gene
+DICBALLC_00770	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+DICBALLC_00770	gene	mfd
+DICBALLC_00771	CDS	ata	Adhesin Ata autotransporter
+DICBALLC_00771	gene	ata
+DICBALLC_00772	CDS	hypothetical protein
+DICBALLC_00772	gene
+DICBALLC_00773	CDS	hypothetical protein
+DICBALLC_00773	gene
+DICBALLC_00774	CDS	hypothetical protein
+DICBALLC_00774	gene
+DICBALLC_00775	CDS	dcd	3.5.4.13	dCTP deaminase
+DICBALLC_00775	gene	dcd
+DICBALLC_00776	CDS	hypothetical protein
+DICBALLC_00776	gene
+DICBALLC_00777	CDS	hypothetical protein
+DICBALLC_00777	gene
+DICBALLC_00778	CDS	hypothetical protein
+DICBALLC_00778	gene
+DICBALLC_00779	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+DICBALLC_00779	gene	mnmE
+DICBALLC_00780	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+DICBALLC_00780	gene	hemL
+DICBALLC_00781	CDS	hypothetical protein
+DICBALLC_00781	gene
+DICBALLC_00782	CDS	hypothetical protein
+DICBALLC_00782	gene
+DICBALLC_00783	CDS	hypothetical protein
+DICBALLC_00783	gene
+DICBALLC_00784	CDS	hypothetical protein
+DICBALLC_00784	gene
+DICBALLC_00785	CDS	hypothetical protein
+DICBALLC_00785	gene
+DICBALLC_00786	CDS	hypothetical protein
+DICBALLC_00786	gene
+DICBALLC_00787	CDS	alsT_2	Amino-acid carrier protein AlsT
+DICBALLC_00787	gene	alsT_2
+DICBALLC_00788	CDS	hypothetical protein
+DICBALLC_00788	gene
+DICBALLC_00789	CDS	hypothetical protein
+DICBALLC_00789	gene
+DICBALLC_00790	CDS	hypothetical protein
+DICBALLC_00790	gene
+DICBALLC_00791	CDS	cirA_3	Colicin I receptor
+DICBALLC_00791	gene	cirA_3
+DICBALLC_00792	CDS	nfo	3.1.21.2	putative endonuclease 4
+DICBALLC_00792	gene	nfo
+DICBALLC_00793	CDS	hypothetical protein
+DICBALLC_00793	gene
+DICBALLC_00794	CDS	hypothetical protein
+DICBALLC_00794	gene
+DICBALLC_00795	CDS	rpsH	30S ribosomal protein S8
+DICBALLC_00795	gene	rpsH
+DICBALLC_00796	CDS	rpsN2	Alternate 30S ribosomal protein S14
+DICBALLC_00796	gene	rpsN2
+DICBALLC_00797	CDS	rplE	50S ribosomal protein L5
+DICBALLC_00797	gene	rplE
+DICBALLC_00798	CDS	rplX	50S ribosomal protein L24
+DICBALLC_00798	gene	rplX
+DICBALLC_00799	CDS	rplN	50S ribosomal protein L14
+DICBALLC_00799	gene	rplN
+DICBALLC_00800	CDS	rpsQ	30S ribosomal protein S17
+DICBALLC_00800	gene	rpsQ
+DICBALLC_00801	CDS	rpmC	50S ribosomal protein L29
+DICBALLC_00801	gene	rpmC
+DICBALLC_00802	CDS	rplP	50S ribosomal protein L16
+DICBALLC_00802	gene	rplP
+DICBALLC_00803	CDS	rpsC	30S ribosomal protein S3
+DICBALLC_00803	gene	rpsC
+DICBALLC_00804	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+DICBALLC_00804	gene	tyrA
+DICBALLC_00805	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+DICBALLC_00805	gene	aroB
+DICBALLC_00806	tRNA	tRNA-Arg(cct)
+DICBALLC_00806	gene
+DICBALLC_00807	CDS	hypothetical protein
+DICBALLC_00807	gene
+DICBALLC_00808	CDS	hypothetical protein
+DICBALLC_00808	gene
+DICBALLC_00809	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+DICBALLC_00809	gene	sdcS_1
+DICBALLC_00810	CDS	hypothetical protein
+DICBALLC_00810	gene
+DICBALLC_00811	CDS	hypothetical protein
+DICBALLC_00811	gene
+DICBALLC_00812	CDS	ideR	Iron-dependent repressor IdeR
+DICBALLC_00812	gene	ideR
+DICBALLC_00813	CDS	mexR	Multidrug resistance operon repressor
+DICBALLC_00813	gene	mexR
+DICBALLC_00814	CDS	putative transcriptional regulatory protein/MSMEI_2866
+DICBALLC_00814	gene
+DICBALLC_00815	CDS	hypothetical protein
+DICBALLC_00815	gene
+DICBALLC_00816	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+DICBALLC_00816	gene	trmD
+DICBALLC_00817	CDS	mta	HTH-type transcriptional activator mta
+DICBALLC_00817	gene	mta
+DICBALLC_00818	CDS	hypothetical protein
+DICBALLC_00818	gene
+DICBALLC_00819	CDS	hypothetical protein
+DICBALLC_00819	gene
+DICBALLC_00820	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+DICBALLC_00820	gene	yfbR
+DICBALLC_00821	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+DICBALLC_00821	gene	thiD
+DICBALLC_00822	CDS	hypothetical protein
+DICBALLC_00822	gene
+DICBALLC_00823	CDS	hypothetical protein
+DICBALLC_00823	gene
+DICBALLC_00824	CDS	hypothetical protein
+DICBALLC_00824	gene
+DICBALLC_00825	CDS	hypothetical protein
+DICBALLC_00825	gene
+DICBALLC_00826	CDS	ydcP	3.4.-.-	putative protease YdcP
+DICBALLC_00826	gene	ydcP
+DICBALLC_00827	CDS	hypothetical protein
+DICBALLC_00827	gene
+DICBALLC_00828	CDS	hypothetical protein
+DICBALLC_00828	gene
+DICBALLC_00829	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+DICBALLC_00829	gene	phoR_2
+DICBALLC_00830	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+DICBALLC_00830	gene	yheS
+DICBALLC_00831	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+DICBALLC_00831	gene	pilQ
+DICBALLC_00832	CDS	hypothetical protein
+DICBALLC_00832	gene
+DICBALLC_00833	CDS	potA	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+DICBALLC_00833	gene	potA
+DICBALLC_00834	CDS	potD_2	Spermidine/putrescine-binding periplasmic protein
+DICBALLC_00834	gene	potD_2
+DICBALLC_00835	CDS	fepC	Ferric enterobactin transport ATP-binding protein FepC
+DICBALLC_00835	gene	fepC
+DICBALLC_00836	CDS	yclQ	putative ABC transporter solute-binding protein YclQ
+DICBALLC_00836	gene	yclQ
+DICBALLC_00837	CDS	hypothetical protein
+DICBALLC_00837	gene
+DICBALLC_00838	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+DICBALLC_00838	gene	purB
+DICBALLC_00839	CDS	hypothetical protein
+DICBALLC_00839	gene
+DICBALLC_00840	CDS	hypothetical protein
+DICBALLC_00840	gene
+DICBALLC_00841	CDS	hypothetical protein
+DICBALLC_00841	gene
+DICBALLC_00842	CDS	hypothetical protein
+DICBALLC_00842	gene
+DICBALLC_00843	CDS	hypothetical protein
+DICBALLC_00843	gene
+DICBALLC_00844	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+DICBALLC_00844	gene	recQ
+DICBALLC_00845	CDS	hypothetical protein
+DICBALLC_00845	gene
+DICBALLC_00846	CDS	comM	Competence protein ComM
+DICBALLC_00846	gene	comM
+DICBALLC_00847	CDS	hypothetical protein
+DICBALLC_00847	gene
+DICBALLC_00848	CDS	1.-.-.-	Putative NAD(P)H nitroreductase
+DICBALLC_00848	gene
+DICBALLC_00849	CDS	hypothetical protein
+DICBALLC_00849	gene
+DICBALLC_00850	CDS	Oxalate-binding protein
+DICBALLC_00850	gene
+DICBALLC_00851	CDS	fbiB	6.3.2.31	Coenzyme F420:L-glutamate ligase
+DICBALLC_00851	gene	fbiB
+DICBALLC_00852	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+DICBALLC_00852	gene	mnaA
+DICBALLC_00853	CDS	hypothetical protein
+DICBALLC_00853	gene
+DICBALLC_00854	CDS	hypothetical protein
+DICBALLC_00854	gene
+DICBALLC_00855	CDS	atpB_2	ATP synthase subunit a
+DICBALLC_00855	gene	atpB_2
+DICBALLC_00856	CDS	atpE_2	ATP synthase subunit c
+DICBALLC_00856	gene	atpE_2
+DICBALLC_00857	CDS	hypothetical protein
+DICBALLC_00857	gene
+DICBALLC_00858	CDS	hypothetical protein
+DICBALLC_00858	gene
+DICBALLC_00859	CDS	hypothetical protein
+DICBALLC_00859	gene
+DICBALLC_00860	CDS	hypothetical protein
+DICBALLC_00860	gene
+DICBALLC_00861	CDS	cas6f	3.1.-.-	CRISPR-associated endonuclease Cas6/Csy4
+DICBALLC_00861	gene	cas6f
+DICBALLC_00862	CDS	csy3	CRISPR-associated protein Csy3
+DICBALLC_00862	gene	csy3
+DICBALLC_00863	CDS	csy2	CRISPR-associated protein Csy2
+DICBALLC_00863	gene	csy2
+DICBALLC_00864	CDS	aroL	2.7.1.71	Shikimate kinase 2
+DICBALLC_00864	gene	aroL
+DICBALLC_00865	CDS	hypothetical protein
+DICBALLC_00865	gene
+DICBALLC_00866	CDS	hypothetical protein
+DICBALLC_00866	gene
+DICBALLC_00867	CDS	hypothetical protein
+DICBALLC_00867	gene
+DICBALLC_00868	CDS	glnP_2	Glutamine transport system permease protein GlnP
+DICBALLC_00868	gene	glnP_2
+DICBALLC_00869	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+DICBALLC_00869	gene	glnM
+DICBALLC_00870	CDS	nfrA2_1	1.5.1.39	FMN reductase [NAD(P)H]
+DICBALLC_00870	gene	nfrA2_1
+DICBALLC_00871	CDS	sufB	FeS cluster assembly protein SufB
+DICBALLC_00871	gene	sufB
+DICBALLC_00872	CDS	sufC	Vegetative protein 296
+DICBALLC_00872	gene	sufC
+DICBALLC_00873	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+DICBALLC_00873	gene	livH
+DICBALLC_00874	CDS	hypothetical protein
+DICBALLC_00874	gene
+DICBALLC_00875	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+DICBALLC_00875	gene	opuBA_1
+DICBALLC_00876	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+DICBALLC_00876	gene	livF
+DICBALLC_00877	CDS	orr	5.1.1.12	Ornithine racemase
+DICBALLC_00877	gene	orr
+DICBALLC_00878	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+DICBALLC_00878	gene	frp
+DICBALLC_00879	CDS	hypothetical protein
+DICBALLC_00879	gene
+DICBALLC_00880	CDS	hypothetical protein
+DICBALLC_00880	gene
+DICBALLC_00881	CDS	hypothetical protein
+DICBALLC_00881	gene
+DICBALLC_00882	CDS	hypothetical protein
+DICBALLC_00882	gene
+DICBALLC_00883	CDS	epsJ	2.4.-.-	putative glycosyltransferase EpsJ
+DICBALLC_00883	gene	epsJ
+DICBALLC_00884	CDS	hypothetical protein
+DICBALLC_00884	gene
+DICBALLC_00885	CDS	hypothetical protein
+DICBALLC_00885	gene
+DICBALLC_00886	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+DICBALLC_00886	gene	acpS
+DICBALLC_00887	CDS	rpsT	30S ribosomal protein S20
+DICBALLC_00887	gene	rpsT
+DICBALLC_00888	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+DICBALLC_00888	gene	purD
+DICBALLC_00889	CDS	hypothetical protein
+DICBALLC_00889	gene
+DICBALLC_00890	CDS	hypothetical protein
+DICBALLC_00890	gene
+DICBALLC_00891	CDS	hypothetical protein
+DICBALLC_00891	gene
+DICBALLC_00892	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+DICBALLC_00892	gene	pth
+DICBALLC_00893	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+DICBALLC_00893	gene	prs
+DICBALLC_00894	CDS	glmU	Bifunctional protein GlmU
+DICBALLC_00894	gene	glmU
+DICBALLC_00895	CDS	hypothetical protein
+DICBALLC_00895	gene
+DICBALLC_00896	CDS	yvgN	1.1.1.-	Glyoxal reductase
+DICBALLC_00896	gene	yvgN
+DICBALLC_00897	CDS	tal	2.2.1.2	Transaldolase
+DICBALLC_00897	gene	tal
+DICBALLC_00898	CDS	gltC_3	HTH-type transcriptional regulator GltC
+DICBALLC_00898	gene	gltC_3
+DICBALLC_00899	CDS	hypothetical protein
+DICBALLC_00899	gene
+DICBALLC_00900	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+DICBALLC_00900	gene	pgi
+DICBALLC_00901	CDS	arnT_3	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+DICBALLC_00901	gene	arnT_3
+DICBALLC_00902	CDS	galE1	5.1.3.2	UDP-glucose 4-epimerase
+DICBALLC_00902	gene	galE1
+DICBALLC_00903	CDS	pheA	P-protein
+DICBALLC_00903	gene	pheA
+DICBALLC_00904	CDS	metQ	D-methionine-binding lipoprotein MetQ
+DICBALLC_00904	gene	metQ
+DICBALLC_00905	tRNA	tRNA-Ala(cgc)
+DICBALLC_00905	gene
+DICBALLC_00906	CDS	hypothetical protein
+DICBALLC_00906	gene
+DICBALLC_00907	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+DICBALLC_00907	gene	esiB_2
+DICBALLC_00908	CDS	zupT	Zinc transporter ZupT
+DICBALLC_00908	gene	zupT
+DICBALLC_00909	CDS	hypothetical protein
+DICBALLC_00909	gene
+DICBALLC_00910	CDS	hypothetical protein
+DICBALLC_00910	gene
+DICBALLC_00911	CDS	folA	1.5.1.3	Dihydrofolate reductase
+DICBALLC_00911	gene	folA
+DICBALLC_00912	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+DICBALLC_00912	gene	thyA1
+DICBALLC_00913	CDS	hypothetical protein
+DICBALLC_00913	gene
+DICBALLC_00914	CDS	hypothetical protein
+DICBALLC_00914	gene
+DICBALLC_00915	CDS	hypothetical protein
+DICBALLC_00915	gene
+DICBALLC_00916	CDS	hypothetical protein
+DICBALLC_00916	gene
+DICBALLC_00917	CDS	hypothetical protein
+DICBALLC_00917	gene
+DICBALLC_00918	CDS	hypothetical protein
+DICBALLC_00918	gene
+DICBALLC_00919	CDS	hypothetical protein
+DICBALLC_00919	gene
+DICBALLC_00920	CDS	hypothetical protein
+DICBALLC_00920	gene
+DICBALLC_00921	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+DICBALLC_00921	gene	sdcS_2
+DICBALLC_00922	CDS	hypothetical protein
+DICBALLC_00922	gene
+DICBALLC_00923	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+DICBALLC_00923	gene	ulaF
+DICBALLC_00924	CDS	hypothetical protein
+DICBALLC_00924	gene
+DICBALLC_00925	CDS	mscL	Large-conductance mechanosensitive channel
+DICBALLC_00925	gene	mscL
+DICBALLC_00926	tRNA	tRNA-Leu(tag)
+DICBALLC_00926	gene
+DICBALLC_00927	CDS	hypothetical protein
+DICBALLC_00927	gene
+DICBALLC_00928	CDS	hypothetical protein
+DICBALLC_00928	gene
+DICBALLC_00929	CDS	hypothetical protein
+DICBALLC_00929	gene
+DICBALLC_00930	CDS	hypothetical protein
+DICBALLC_00930	gene
+DICBALLC_00931	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+DICBALLC_00931	gene	dgt
+DICBALLC_00932	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+DICBALLC_00932	gene	menH
+DICBALLC_00933	CDS	mdtG	Multidrug resistance protein MdtG
+DICBALLC_00933	gene	mdtG
+DICBALLC_00934	CDS	hypothetical protein
+DICBALLC_00934	gene
+DICBALLC_00935	CDS	hmuU_2	Hemin transport system permease protein HmuU
+DICBALLC_00935	gene	hmuU_2
+DICBALLC_00936	CDS	hypothetical protein
+DICBALLC_00936	gene
+DICBALLC_00937	CDS	hypothetical protein
+DICBALLC_00937	gene
+DICBALLC_00938	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+DICBALLC_00938	gene	amaA
+DICBALLC_00939	CDS	hypothetical protein
+DICBALLC_00939	gene
+DICBALLC_00940	CDS	yjiG	Inner membrane protein YjiG
+DICBALLC_00940	gene	yjiG
+DICBALLC_00941	CDS	hypothetical protein
+DICBALLC_00941	gene
+DICBALLC_00942	tRNA	tRNA-Gly(ccc)
+DICBALLC_00942	gene
+DICBALLC_00943	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+DICBALLC_00943	gene	glyQ
+DICBALLC_00944	CDS	polC_5	2.7.7.7	DNA polymerase III PolC-type
+DICBALLC_00944	gene	polC_5
+DICBALLC_00945	CDS	hypothetical protein
+DICBALLC_00945	gene
+DICBALLC_00946	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+DICBALLC_00946	gene	flK
+DICBALLC_00947	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+DICBALLC_00947	gene	mltG
+DICBALLC_00948	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DICBALLC_00948	gene	cpdA_2
+DICBALLC_00949	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+DICBALLC_00949	gene	mutY
+DICBALLC_00950	CDS	hypothetical protein
+DICBALLC_00950	gene
+DICBALLC_00951	CDS	hypothetical protein
+DICBALLC_00951	gene
+DICBALLC_00952	CDS	sbcD_1	Nuclease SbcCD subunit D
+DICBALLC_00952	gene	sbcD_1
+DICBALLC_00953	CDS	hypothetical protein
+DICBALLC_00953	gene
+DICBALLC_00954	CDS	hypothetical protein
+DICBALLC_00954	gene
+DICBALLC_00955	CDS	hypothetical protein
+DICBALLC_00955	gene
+DICBALLC_00956	CDS	nikB_2	Nickel transport system permease protein NikB
+DICBALLC_00956	gene	nikB_2
+DICBALLC_00957	CDS	gsiB	Glutathione-binding protein GsiB
+DICBALLC_00957	gene	gsiB
+DICBALLC_00958	CDS	ybhR	Inner membrane transport permease YbhR
+DICBALLC_00958	gene	ybhR
+DICBALLC_00959	CDS	yttP	putative HTH-type transcriptional regulator YttP
+DICBALLC_00959	gene	yttP
+DICBALLC_00960	CDS	hypothetical protein
+DICBALLC_00960	gene
+DICBALLC_00961	CDS	hypothetical protein
+DICBALLC_00961	gene
+DICBALLC_00962	CDS	btuB_3	Vitamin B12 transporter BtuB
+DICBALLC_00962	gene	btuB_3
+DICBALLC_00963	CDS	hypothetical protein
+DICBALLC_00963	gene
+DICBALLC_00964	CDS	hypothetical protein
+DICBALLC_00964	gene
+DICBALLC_00965	CDS	hypothetical protein
+DICBALLC_00965	gene
+DICBALLC_00966	CDS	hypothetical protein
+DICBALLC_00966	gene
+DICBALLC_00967	CDS	hypothetical protein
+DICBALLC_00967	gene
+DICBALLC_00968	CDS	hypothetical protein
+DICBALLC_00968	gene
+DICBALLC_00969	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+DICBALLC_00969	gene	aldA
+DICBALLC_00970	CDS	hypothetical protein
+DICBALLC_00970	gene
+DICBALLC_00971	CDS	hypothetical protein
+DICBALLC_00971	gene
+DICBALLC_00972	CDS	sulD	Bifunctional folate synthesis protein
+DICBALLC_00972	gene	sulD
+DICBALLC_00973	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+DICBALLC_00973	gene	folB
+DICBALLC_00974	CDS	folP	2.5.1.15	Dihydropteroate synthase
+DICBALLC_00974	gene	folP
+DICBALLC_00975	CDS	hypothetical protein
+DICBALLC_00975	gene
+DICBALLC_00976	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+DICBALLC_00976	gene	lcfB
+DICBALLC_00977	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+DICBALLC_00977	gene	bchI_1
+DICBALLC_00978	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+DICBALLC_00978	gene	bchI_2
+DICBALLC_00979	CDS	hypothetical protein
+DICBALLC_00979	gene
+DICBALLC_00980	CDS	hypothetical protein
+DICBALLC_00980	gene
+DICBALLC_00981	CDS	gdpP_2	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+DICBALLC_00981	gene	gdpP_2
+DICBALLC_00982	CDS	rplI_2	50S ribosomal protein L9
+DICBALLC_00982	gene	rplI_2
+DICBALLC_00983	CDS	hypothetical protein
+DICBALLC_00983	gene
+DICBALLC_00984	CDS	fliY_2	L-cystine-binding protein FliY
+DICBALLC_00984	gene	fliY_2
+DICBALLC_00985	CDS	hypothetical protein
+DICBALLC_00985	gene
+DICBALLC_00986	CDS	nifD	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+DICBALLC_00986	gene	nifD
+DICBALLC_00987	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+DICBALLC_00987	gene	rlmCD
+DICBALLC_00988	CDS	hypothetical protein
+DICBALLC_00988	gene
+DICBALLC_00989	CDS	trxB	1.8.1.9	Thioredoxin reductase
+DICBALLC_00989	gene	trxB
+DICBALLC_00990	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+DICBALLC_00990	gene	ahpC
+DICBALLC_00991	CDS	hypothetical protein
+DICBALLC_00991	gene
+DICBALLC_00992	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+DICBALLC_00992	gene	tcyC
+DICBALLC_00993	CDS	tcyL	L-cystine transport system permease protein TcyL
+DICBALLC_00993	gene	tcyL
+DICBALLC_00994	CDS	hypothetical protein
+DICBALLC_00994	gene
+DICBALLC_00995	CDS	rfaF	2.-.-.-	ADP-heptose--LPS heptosyltransferase 2
+DICBALLC_00995	gene	rfaF
+DICBALLC_00996	CDS	hypothetical protein
+DICBALLC_00996	gene
+DICBALLC_00997	CDS	rhaS	HTH-type transcriptional activator RhaS
+DICBALLC_00997	gene	rhaS
+DICBALLC_00998	CDS	gltP	Proton/glutamate-aspartate symporter
+DICBALLC_00998	gene	gltP
+DICBALLC_00999	CDS	hypothetical protein
+DICBALLC_00999	gene
+DICBALLC_01000	CDS	pyrG	6.3.4.2	CTP synthase
+DICBALLC_01000	gene	pyrG
+DICBALLC_01001	CDS	hypothetical protein
+DICBALLC_01001	gene
+DICBALLC_01002	CDS	hypothetical protein
+DICBALLC_01002	gene
+DICBALLC_01003	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+DICBALLC_01003	gene	mnmG
+DICBALLC_01004	CDS	hypothetical protein
+DICBALLC_01004	gene
+DICBALLC_01005	CDS	hypothetical protein
+DICBALLC_01005	gene
+DICBALLC_01006	CDS	hypothetical protein
+DICBALLC_01006	gene
+DICBALLC_01007	CDS	hypothetical protein
+DICBALLC_01007	gene
+DICBALLC_01008	CDS	hypothetical protein
+DICBALLC_01008	gene
+DICBALLC_01009	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+DICBALLC_01009	gene	xpt
+DICBALLC_01010	CDS	hypothetical protein
+DICBALLC_01010	gene
+DICBALLC_01011	CDS	hypothetical protein
+DICBALLC_01011	gene
+DICBALLC_01012	CDS	hypothetical protein
+DICBALLC_01012	gene
+DICBALLC_01013	CDS	hypothetical protein
+DICBALLC_01013	gene
+DICBALLC_01014	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+DICBALLC_01014	gene	corC_2
+DICBALLC_01015	CDS	era	GTPase Era
+DICBALLC_01015	gene	era
+DICBALLC_01016	CDS	argH	4.3.2.1	Argininosuccinate lyase
+DICBALLC_01016	gene	argH
+DICBALLC_01017	CDS	hypothetical protein
+DICBALLC_01017	gene
+DICBALLC_01018	CDS	hypothetical protein
+DICBALLC_01018	gene
+DICBALLC_01019	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+DICBALLC_01019	gene	pfkA
+DICBALLC_01020	CDS	sbcD_2	Nuclease SbcCD subunit D
+DICBALLC_01020	gene	sbcD_2
+DICBALLC_01021	CDS	topA	5.99.1.2	DNA topoisomerase 1
+DICBALLC_01021	gene	topA
+DICBALLC_01022	CDS	nfrA2_2	1.5.1.39	FMN reductase [NAD(P)H]
+DICBALLC_01022	gene	nfrA2_2
+DICBALLC_01023	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+DICBALLC_01023	gene	yabJ
+DICBALLC_01024	CDS	hypothetical protein
+DICBALLC_01024	gene
+DICBALLC_01025	CDS	gumD	2.7.8.31	UDP-glucose:undecaprenyl-phosphate glucose-1-phosphate transferase
+DICBALLC_01025	gene	gumD
+DICBALLC_01026	CDS	hypothetical protein
+DICBALLC_01026	gene
+DICBALLC_01027	CDS	hypothetical protein
+DICBALLC_01027	gene
+DICBALLC_01028	CDS	yxeO	3.6.3.-	putative amino-acid import ATP-binding protein YxeO
+DICBALLC_01028	gene	yxeO
+DICBALLC_01029	CDS	glnH_3	ABC transporter glutamine-binding protein GlnH
+DICBALLC_01029	gene	glnH_3
+DICBALLC_01030	CDS	hypothetical protein
+DICBALLC_01030	gene
+DICBALLC_01031	CDS	hypothetical protein
+DICBALLC_01031	gene
+DICBALLC_01032	CDS	irtA_2	3.6.3.-	Iron import ATP-binding/permease protein IrtA
+DICBALLC_01032	gene	irtA_2
+DICBALLC_01033	CDS	hypothetical protein
+DICBALLC_01033	gene
+DICBALLC_01034	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+DICBALLC_01034	gene	mnhA1
+DICBALLC_01035	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+DICBALLC_01035	gene	lysS
+DICBALLC_01036	CDS	hypothetical protein
+DICBALLC_01036	gene
+DICBALLC_01037	CDS	hypothetical protein
+DICBALLC_01037	gene
+DICBALLC_01038	CDS	hypothetical protein
+DICBALLC_01038	gene
+DICBALLC_01039	CDS	hypothetical protein
+DICBALLC_01039	gene
+DICBALLC_01040	CDS	hypothetical protein
+DICBALLC_01040	gene
+DICBALLC_01041	CDS	hypothetical protein
+DICBALLC_01041	gene
+DICBALLC_01042	CDS	hypothetical protein
+DICBALLC_01042	gene
+DICBALLC_01043	CDS	perR_2	Transcriptional regulator PerR
+DICBALLC_01043	gene	perR_2
+DICBALLC_01044	CDS	udp	2.4.2.3	Uridine phosphorylase
+DICBALLC_01044	gene	udp
+DICBALLC_01045	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+DICBALLC_01045	gene	dctM
+DICBALLC_01046	CDS	alsT_3	Amino-acid carrier protein AlsT
+DICBALLC_01046	gene	alsT_3
+DICBALLC_01047	CDS	hypothetical protein
+DICBALLC_01047	gene
+DICBALLC_01048	CDS	putative ABC transporter ATP-binding protein
+DICBALLC_01048	gene
+DICBALLC_01049	CDS	hypothetical protein
+DICBALLC_01049	gene
+DICBALLC_01050	CDS	hypothetical protein
+DICBALLC_01050	gene
+DICBALLC_01051	CDS	hypothetical protein
+DICBALLC_01051	gene
+DICBALLC_01052	CDS	hypothetical protein
+DICBALLC_01052	gene
+DICBALLC_01053	CDS	mepA	Multidrug export protein MepA
+DICBALLC_01053	gene	mepA
+DICBALLC_01054	CDS	hypothetical protein
+DICBALLC_01054	gene
+DICBALLC_01055	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+DICBALLC_01055	gene	opuBA_2
+DICBALLC_01056	CDS	hypothetical protein
+DICBALLC_01056	gene

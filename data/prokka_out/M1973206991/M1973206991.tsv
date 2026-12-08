@@ -1,0 +1,2645 @@
+locus_tag	ftype	gene	EC_number	product
+KMMEGMKF_00001	CDS	hypothetical protein
+KMMEGMKF_00001	gene
+KMMEGMKF_00002	CDS	ribD	Riboflavin biosynthesis protein RibD
+KMMEGMKF_00002	gene	ribD
+KMMEGMKF_00003	CDS	ribE	2.5.1.9	Riboflavin synthase
+KMMEGMKF_00003	gene	ribE
+KMMEGMKF_00004	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+KMMEGMKF_00004	gene	ribBA
+KMMEGMKF_00005	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+KMMEGMKF_00005	gene	ribH
+KMMEGMKF_00006	CDS	hypothetical protein
+KMMEGMKF_00006	gene
+KMMEGMKF_00007	CDS	folP	2.5.1.15	Dihydropteroate synthase
+KMMEGMKF_00007	gene	folP
+KMMEGMKF_00008	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+KMMEGMKF_00008	gene	folB
+KMMEGMKF_00009	CDS	sulD	Bifunctional folate synthesis protein
+KMMEGMKF_00009	gene	sulD
+KMMEGMKF_00010	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+KMMEGMKF_00010	gene	mfd
+KMMEGMKF_00011	CDS	spoVB	Stage V sporulation protein B
+KMMEGMKF_00011	gene	spoVB
+KMMEGMKF_00012	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+KMMEGMKF_00012	gene	mazG
+KMMEGMKF_00013	CDS	hup	DNA-binding protein HU
+KMMEGMKF_00013	gene	hup
+KMMEGMKF_00014	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+KMMEGMKF_00014	gene	speF_1
+KMMEGMKF_00015	CDS	potE_1	Putrescine transporter PotE
+KMMEGMKF_00015	gene	potE_1
+KMMEGMKF_00016	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+KMMEGMKF_00016	gene	speF_2
+KMMEGMKF_00017	CDS	gltC_1	HTH-type transcriptional regulator GltC
+KMMEGMKF_00017	gene	gltC_1
+KMMEGMKF_00018	CDS	hypothetical protein
+KMMEGMKF_00018	gene
+KMMEGMKF_00019	CDS	norM	Multidrug resistance protein NorM
+KMMEGMKF_00019	gene	norM
+KMMEGMKF_00020	CDS	3.1.3.5	5'-nucleotidase
+KMMEGMKF_00020	gene
+KMMEGMKF_00021	CDS	hypothetical protein
+KMMEGMKF_00021	gene
+KMMEGMKF_00022	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+KMMEGMKF_00022	gene	pspE
+KMMEGMKF_00023	CDS	hypothetical protein
+KMMEGMKF_00023	gene
+KMMEGMKF_00024	CDS	chrA1	Chromate transport protein
+KMMEGMKF_00024	gene	chrA1
+KMMEGMKF_00025	CDS	srpC	putative chromate transport protein
+KMMEGMKF_00025	gene	srpC
+KMMEGMKF_00026	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+KMMEGMKF_00026	gene	citC
+KMMEGMKF_00027	CDS	rpsF	30S ribosomal protein S6
+KMMEGMKF_00027	gene	rpsF
+KMMEGMKF_00028	CDS	ssb	Single-stranded DNA-binding protein
+KMMEGMKF_00028	gene	ssb
+KMMEGMKF_00029	CDS	rpsR	30S ribosomal protein S18
+KMMEGMKF_00029	gene	rpsR
+KMMEGMKF_00030	CDS	hypothetical protein
+KMMEGMKF_00030	gene
+KMMEGMKF_00031	CDS	hypothetical protein
+KMMEGMKF_00031	gene
+KMMEGMKF_00032	CDS	hypothetical protein
+KMMEGMKF_00032	gene
+KMMEGMKF_00033	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+KMMEGMKF_00033	gene	arnT_1
+KMMEGMKF_00034	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+KMMEGMKF_00034	gene	arnT_2
+KMMEGMKF_00035	CDS	putative membrane protein
+KMMEGMKF_00035	gene
+KMMEGMKF_00036	CDS	glnH_1	Glutamine-binding periplasmic protein
+KMMEGMKF_00036	gene	glnH_1
+KMMEGMKF_00037	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+KMMEGMKF_00037	gene	lysA
+KMMEGMKF_00038	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+KMMEGMKF_00038	gene	dapH
+KMMEGMKF_00039	CDS	1.13.12.16	Nitronate monooxygenase
+KMMEGMKF_00039	gene
+KMMEGMKF_00040	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+KMMEGMKF_00040	gene	gap1
+KMMEGMKF_00041	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+KMMEGMKF_00041	gene	pgk
+KMMEGMKF_00042	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+KMMEGMKF_00042	gene	tpiA
+KMMEGMKF_00043	CDS	eno	4.2.1.11	Enolase
+KMMEGMKF_00043	gene	eno
+KMMEGMKF_00044	CDS	arlR	Response regulator ArlR
+KMMEGMKF_00044	gene	arlR
+KMMEGMKF_00045	CDS	rnmV	3.1.26.8	Ribonuclease M5
+KMMEGMKF_00045	gene	rnmV
+KMMEGMKF_00046	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+KMMEGMKF_00046	gene	rsmA
+KMMEGMKF_00047	CDS	serS	6.1.1.11	Serine--tRNA ligase
+KMMEGMKF_00047	gene	serS
+KMMEGMKF_00048	CDS	hypothetical protein
+KMMEGMKF_00048	gene
+KMMEGMKF_00049	CDS	hypothetical protein
+KMMEGMKF_00049	gene
+KMMEGMKF_00050	CDS	hypothetical protein
+KMMEGMKF_00050	gene
+KMMEGMKF_00051	CDS	hypothetical protein
+KMMEGMKF_00051	gene
+KMMEGMKF_00052	CDS	hypothetical protein
+KMMEGMKF_00052	gene
+KMMEGMKF_00053	CDS	fieF	Ferrous-iron efflux pump FieF
+KMMEGMKF_00053	gene	fieF
+KMMEGMKF_00054	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+KMMEGMKF_00054	gene	pgdS
+KMMEGMKF_00055	CDS	3.5.1.111	2-oxoglutaramate amidase
+KMMEGMKF_00055	gene
+KMMEGMKF_00056	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+KMMEGMKF_00056	gene	alaS
+KMMEGMKF_00057	CDS	hypothetical protein
+KMMEGMKF_00057	gene
+KMMEGMKF_00058	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+KMMEGMKF_00058	gene	yrrK
+KMMEGMKF_00059	CDS	hypothetical protein
+KMMEGMKF_00059	gene
+KMMEGMKF_00060	CDS	yhaO	putative metallophosphoesterase YhaO
+KMMEGMKF_00060	gene	yhaO
+KMMEGMKF_00061	CDS	recF	DNA replication and repair protein RecF
+KMMEGMKF_00061	gene	recF
+KMMEGMKF_00062	CDS	hypothetical protein
+KMMEGMKF_00062	gene
+KMMEGMKF_00063	CDS	rpsB	30S ribosomal protein S2
+KMMEGMKF_00063	gene	rpsB
+KMMEGMKF_00064	CDS	tsf	Elongation factor Ts
+KMMEGMKF_00064	gene	tsf
+KMMEGMKF_00065	CDS	pyrH	2.7.4.22	Uridylate kinase
+KMMEGMKF_00065	gene	pyrH
+KMMEGMKF_00066	CDS	frr	Ribosome-recycling factor
+KMMEGMKF_00066	gene	frr
+KMMEGMKF_00067	CDS	hypothetical protein
+KMMEGMKF_00067	gene
+KMMEGMKF_00068	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+KMMEGMKF_00068	gene	uppS
+KMMEGMKF_00069	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+KMMEGMKF_00069	gene	cdsA
+KMMEGMKF_00070	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+KMMEGMKF_00070	gene	dxr
+KMMEGMKF_00071	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+KMMEGMKF_00071	gene	rasP
+KMMEGMKF_00072	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+KMMEGMKF_00072	gene	ispG
+KMMEGMKF_00073	CDS	proS	6.1.1.15	Proline--tRNA ligase
+KMMEGMKF_00073	gene	proS
+KMMEGMKF_00074	CDS	hypothetical protein
+KMMEGMKF_00074	gene
+KMMEGMKF_00075	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+KMMEGMKF_00075	gene	recD2
+KMMEGMKF_00076	CDS	hypothetical protein
+KMMEGMKF_00076	gene
+KMMEGMKF_00077	CDS	hypothetical protein
+KMMEGMKF_00077	gene
+KMMEGMKF_00078	CDS	polA	2.7.7.7	DNA polymerase I
+KMMEGMKF_00078	gene	polA
+KMMEGMKF_00079	CDS	coaE	2.7.1.24	Dephospho-CoA kinase
+KMMEGMKF_00079	gene	coaE
+KMMEGMKF_00080	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+KMMEGMKF_00080	gene	slt
+KMMEGMKF_00081	CDS	hypothetical protein
+KMMEGMKF_00081	gene
+KMMEGMKF_00082	CDS	rimP	Ribosome maturation factor RimP
+KMMEGMKF_00082	gene	rimP
+KMMEGMKF_00083	CDS	nusA	Transcription termination/antitermination protein NusA
+KMMEGMKF_00083	gene	nusA
+KMMEGMKF_00084	CDS	hypothetical protein
+KMMEGMKF_00084	gene
+KMMEGMKF_00085	CDS	rplGA	putative ribosomal protein YlxQ
+KMMEGMKF_00085	gene	rplGA
+KMMEGMKF_00086	CDS	infB	Translation initiation factor IF-2
+KMMEGMKF_00086	gene	infB
+KMMEGMKF_00087	CDS	rbfA	Ribosome-binding factor A
+KMMEGMKF_00087	gene	rbfA
+KMMEGMKF_00088	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+KMMEGMKF_00088	gene	nrnA
+KMMEGMKF_00089	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+KMMEGMKF_00089	gene	truB
+KMMEGMKF_00090	CDS	ribF	Riboflavin biosynthesis protein RibF
+KMMEGMKF_00090	gene	ribF
+KMMEGMKF_00091	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+KMMEGMKF_00091	gene	lysN
+KMMEGMKF_00092	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+KMMEGMKF_00092	gene	ghrB
+KMMEGMKF_00093	CDS	hypothetical protein
+KMMEGMKF_00093	gene
+KMMEGMKF_00094	CDS	butA	1.1.1.304	Diacetyl reductase [(S)-acetoin forming]
+KMMEGMKF_00094	gene	butA
+KMMEGMKF_00095	CDS	hypothetical protein
+KMMEGMKF_00095	gene
+KMMEGMKF_00096	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+KMMEGMKF_00096	gene	rpfG
+KMMEGMKF_00097	CDS	hypothetical protein
+KMMEGMKF_00097	gene
+KMMEGMKF_00098	CDS	hypothetical protein
+KMMEGMKF_00098	gene
+KMMEGMKF_00099	CDS	hypothetical protein
+KMMEGMKF_00099	gene
+KMMEGMKF_00100	CDS	rny	3.1.-.-	Ribonuclease Y
+KMMEGMKF_00100	gene	rny
+KMMEGMKF_00101	CDS	htrA	Putative serine protease HtrA
+KMMEGMKF_00101	gene	htrA
+KMMEGMKF_00102	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+KMMEGMKF_00102	gene	rlmH
+KMMEGMKF_00103	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+KMMEGMKF_00103	gene	guaB_1
+KMMEGMKF_00104	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+KMMEGMKF_00104	gene	murAA
+KMMEGMKF_00105	CDS	mreB	Rod shape-determining protein MreB
+KMMEGMKF_00105	gene	mreB
+KMMEGMKF_00106	CDS	hypothetical protein
+KMMEGMKF_00106	gene
+KMMEGMKF_00107	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+KMMEGMKF_00107	gene	spoIVB
+KMMEGMKF_00108	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+KMMEGMKF_00108	gene	mlaE
+KMMEGMKF_00109	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+KMMEGMKF_00109	gene	mkl
+KMMEGMKF_00110	CDS	hypothetical protein
+KMMEGMKF_00110	gene
+KMMEGMKF_00111	CDS	tolC	Outer membrane protein TolC
+KMMEGMKF_00111	gene	tolC
+KMMEGMKF_00112	CDS	hypothetical protein
+KMMEGMKF_00112	gene
+KMMEGMKF_00113	CDS	fliA	RNA polymerase sigma factor FliA
+KMMEGMKF_00113	gene	fliA
+KMMEGMKF_00114	CDS	hypothetical protein
+KMMEGMKF_00114	gene
+KMMEGMKF_00115	CDS	bamA	Outer membrane protein assembly factor BamA
+KMMEGMKF_00115	gene	bamA
+KMMEGMKF_00116	CDS	hypothetical protein
+KMMEGMKF_00116	gene
+KMMEGMKF_00117	CDS	hypothetical protein
+KMMEGMKF_00117	gene
+KMMEGMKF_00118	CDS	hypothetical protein
+KMMEGMKF_00118	gene
+KMMEGMKF_00119	CDS	hypothetical protein
+KMMEGMKF_00119	gene
+KMMEGMKF_00120	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+KMMEGMKF_00120	gene	lpxD
+KMMEGMKF_00121	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+KMMEGMKF_00121	gene
+KMMEGMKF_00122	CDS	hypothetical protein
+KMMEGMKF_00122	gene
+KMMEGMKF_00123	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+KMMEGMKF_00123	gene	thrZ
+KMMEGMKF_00124	CDS	ahpF	1.8.1.-	Alkyl hydroperoxide reductase subunit F
+KMMEGMKF_00124	gene	ahpF
+KMMEGMKF_00125	CDS	nth	4.2.99.18	Endonuclease III
+KMMEGMKF_00125	gene	nth
+KMMEGMKF_00126	CDS	hypothetical protein
+KMMEGMKF_00126	gene
+KMMEGMKF_00127	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+KMMEGMKF_00127	gene	pncA
+KMMEGMKF_00128	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+KMMEGMKF_00128	gene	thiL
+KMMEGMKF_00129	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+KMMEGMKF_00129	gene	gpmA
+KMMEGMKF_00130	CDS	hypothetical protein
+KMMEGMKF_00130	gene
+KMMEGMKF_00131	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+KMMEGMKF_00131	gene	tsaE
+KMMEGMKF_00132	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+KMMEGMKF_00132	gene	tsaB
+KMMEGMKF_00133	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+KMMEGMKF_00133	gene	rimI
+KMMEGMKF_00134	CDS	tsaD	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+KMMEGMKF_00134	gene	tsaD
+KMMEGMKF_00135	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+KMMEGMKF_00135	gene	pdtaS
+KMMEGMKF_00136	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+KMMEGMKF_00136	gene	pdtaR
+KMMEGMKF_00137	CDS	hypothetical protein
+KMMEGMKF_00137	gene
+KMMEGMKF_00138	CDS	hrcA	Heat-inducible transcription repressor HrcA
+KMMEGMKF_00138	gene	hrcA
+KMMEGMKF_00139	CDS	grpE	Protein GrpE
+KMMEGMKF_00139	gene	grpE
+KMMEGMKF_00140	CDS	dnaK	Chaperone protein DnaK
+KMMEGMKF_00140	gene	dnaK
+KMMEGMKF_00141	CDS	dnaJ	Chaperone protein DnaJ
+KMMEGMKF_00141	gene	dnaJ
+KMMEGMKF_00142	CDS	hypothetical protein
+KMMEGMKF_00142	gene
+KMMEGMKF_00143	CDS	recR	Recombination protein RecR
+KMMEGMKF_00143	gene	recR
+KMMEGMKF_00144	CDS	Nucleoid-associated protein
+KMMEGMKF_00144	gene
+KMMEGMKF_00145	CDS	dnaX	2.7.7.7	DNA polymerase III subunit tau
+KMMEGMKF_00145	gene	dnaX
+KMMEGMKF_00146	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+KMMEGMKF_00146	gene	fumC
+KMMEGMKF_00147	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+KMMEGMKF_00147	gene	murB_1
+KMMEGMKF_00148	CDS	hypothetical protein
+KMMEGMKF_00148	gene
+KMMEGMKF_00149	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+KMMEGMKF_00149	gene	miaB
+KMMEGMKF_00150	CDS	mutS	DNA mismatch repair protein MutS
+KMMEGMKF_00150	gene	mutS
+KMMEGMKF_00151	CDS	mutL	DNA mismatch repair protein MutL
+KMMEGMKF_00151	gene	mutL
+KMMEGMKF_00152	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+KMMEGMKF_00152	gene	rsmJ
+KMMEGMKF_00153	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+KMMEGMKF_00153	gene	miaA
+KMMEGMKF_00154	CDS	hfq	RNA-binding protein Hfq
+KMMEGMKF_00154	gene	hfq
+KMMEGMKF_00155	CDS	hypothetical protein
+KMMEGMKF_00155	gene
+KMMEGMKF_00156	tRNA	tRNA-Val(gac)
+KMMEGMKF_00156	gene
+KMMEGMKF_00157	tRNA	tRNA-Asp(gtc)
+KMMEGMKF_00157	gene
+KMMEGMKF_00158	tRNA	tRNA-Gly(gcc)
+KMMEGMKF_00158	gene
+KMMEGMKF_00159	tRNA	tRNA-Cys(gca)
+KMMEGMKF_00159	gene
+KMMEGMKF_00160	tRNA	tRNA-Leu(taa)
+KMMEGMKF_00160	gene
+KMMEGMKF_00161	CDS	ybaK	4.2.-.-	Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+KMMEGMKF_00161	gene	ybaK
+KMMEGMKF_00162	tRNA	tRNA-Val(tac)
+KMMEGMKF_00162	gene
+KMMEGMKF_00163	CDS	hypothetical protein
+KMMEGMKF_00163	gene
+KMMEGMKF_00164	CDS	hypothetical protein
+KMMEGMKF_00164	gene
+KMMEGMKF_00165	tRNA	tRNA-Asn(gtt)
+KMMEGMKF_00165	gene
+KMMEGMKF_00166	tRNA	tRNA-Glu(ttc)
+KMMEGMKF_00166	gene
+KMMEGMKF_00167	tRNA	tRNA-Val(tac)
+KMMEGMKF_00167	gene
+KMMEGMKF_00168	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+KMMEGMKF_00168	gene	cshA
+KMMEGMKF_00169	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+KMMEGMKF_00169	gene	nadE
+KMMEGMKF_00170	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein YqeR
+KMMEGMKF_00170	gene	hemN
+KMMEGMKF_00171	CDS	PhoH-like protein
+KMMEGMKF_00171	gene
+KMMEGMKF_00172	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+KMMEGMKF_00172	gene	ybeY
+KMMEGMKF_00173	CDS	cdd	3.5.4.5	Cytidine deaminase
+KMMEGMKF_00173	gene	cdd
+KMMEGMKF_00174	CDS	era	GTPase Era
+KMMEGMKF_00174	gene	era
+KMMEGMKF_00175	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+KMMEGMKF_00175	gene	corC_1
+KMMEGMKF_00176	CDS	recO	DNA repair protein RecO
+KMMEGMKF_00176	gene	recO
+KMMEGMKF_00177	CDS	sstT	Serine/threonine transporter SstT
+KMMEGMKF_00177	gene	sstT
+KMMEGMKF_00178	CDS	hypothetical protein
+KMMEGMKF_00178	gene
+KMMEGMKF_00179	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+KMMEGMKF_00179	gene	lpxB
+KMMEGMKF_00180	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+KMMEGMKF_00180	gene
+KMMEGMKF_00181	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+KMMEGMKF_00181	gene	waaA
+KMMEGMKF_00182	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+KMMEGMKF_00182	gene	lpxK
+KMMEGMKF_00183	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+KMMEGMKF_00183	gene	kdsB
+KMMEGMKF_00184	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+KMMEGMKF_00184	gene	kdsA
+KMMEGMKF_00185	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+KMMEGMKF_00185	gene	kdsD
+KMMEGMKF_00186	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+KMMEGMKF_00186	gene	kdsC
+KMMEGMKF_00187	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+KMMEGMKF_00187	gene
+KMMEGMKF_00188	CDS	hypothetical protein
+KMMEGMKF_00188	gene
+KMMEGMKF_00189	CDS	lptD_1	LPS-assembly protein LptD
+KMMEGMKF_00189	gene	lptD_1
+KMMEGMKF_00190	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+KMMEGMKF_00190	gene	lptB
+KMMEGMKF_00191	CDS	hypothetical protein
+KMMEGMKF_00191	gene
+KMMEGMKF_00192	CDS	smc_1	Chromosome partition protein Smc
+KMMEGMKF_00192	gene	smc_1
+KMMEGMKF_00193	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+KMMEGMKF_00193	gene	yqgF
+KMMEGMKF_00194	tRNA	tRNA-Pro(tgg)
+KMMEGMKF_00194	gene
+KMMEGMKF_00195	tRNA	tRNA-Arg(tct)
+KMMEGMKF_00195	gene
+KMMEGMKF_00196	CDS	sigA	RNA polymerase sigma factor SigA
+KMMEGMKF_00196	gene	sigA
+KMMEGMKF_00197	CDS	rplS	50S ribosomal protein L19
+KMMEGMKF_00197	gene	rplS
+KMMEGMKF_00198	CDS	hypothetical protein
+KMMEGMKF_00198	gene
+KMMEGMKF_00199	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+KMMEGMKF_00199	gene	trmL
+KMMEGMKF_00200	CDS	hypothetical protein
+KMMEGMKF_00200	gene
+KMMEGMKF_00201	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+KMMEGMKF_00201	gene	murB_2
+KMMEGMKF_00202	CDS	groS	10 kDa chaperonin
+KMMEGMKF_00202	gene	groS
+KMMEGMKF_00203	CDS	groL	60 kDa chaperonin
+KMMEGMKF_00203	gene	groL
+KMMEGMKF_00204	CDS	hypothetical protein
+KMMEGMKF_00204	gene
+KMMEGMKF_00205	CDS	hypothetical protein
+KMMEGMKF_00205	gene
+KMMEGMKF_00206	CDS	hypothetical protein
+KMMEGMKF_00206	gene
+KMMEGMKF_00207	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+KMMEGMKF_00207	gene	cobT_1
+KMMEGMKF_00208	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+KMMEGMKF_00208	gene	cobT_2
+KMMEGMKF_00209	CDS	hypothetical protein
+KMMEGMKF_00209	gene
+KMMEGMKF_00210	tRNA	tRNA-Gly(gcc)
+KMMEGMKF_00210	gene
+KMMEGMKF_00211	tRNA	tRNA-Asn(gtt)
+KMMEGMKF_00211	gene
+KMMEGMKF_00212	tRNA	tRNA-Gln(ctg)
+KMMEGMKF_00212	gene
+KMMEGMKF_00213	tRNA	tRNA-Lys(ttt)
+KMMEGMKF_00213	gene
+KMMEGMKF_00214	tRNA	tRNA-Glu(ttc)
+KMMEGMKF_00214	gene
+KMMEGMKF_00215	tRNA	tRNA-Val(tac)
+KMMEGMKF_00215	gene
+KMMEGMKF_00216	tRNA	tRNA-Asp(gtc)
+KMMEGMKF_00216	gene
+KMMEGMKF_00217	tRNA	tRNA-Phe(gaa)
+KMMEGMKF_00217	gene
+KMMEGMKF_00218	tRNA	tRNA-Leu(gag)
+KMMEGMKF_00218	gene
+KMMEGMKF_00219	tRNA	tRNA-Leu(cag)
+KMMEGMKF_00219	gene
+KMMEGMKF_00220	CDS	ktrB	Ktr system potassium uptake protein B
+KMMEGMKF_00220	gene	ktrB
+KMMEGMKF_00221	CDS	ktrA	Ktr system potassium uptake protein A
+KMMEGMKF_00221	gene	ktrA
+KMMEGMKF_00222	CDS	3.1.-.-	Putative esterase
+KMMEGMKF_00222	gene
+KMMEGMKF_00223	CDS	murI	5.1.1.3	Glutamate racemase
+KMMEGMKF_00223	gene	murI
+KMMEGMKF_00224	CDS	hypothetical protein
+KMMEGMKF_00224	gene
+KMMEGMKF_00225	CDS	hypothetical protein
+KMMEGMKF_00225	gene
+KMMEGMKF_00226	CDS	rpmB	50S ribosomal protein L28
+KMMEGMKF_00226	gene	rpmB
+KMMEGMKF_00227	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+KMMEGMKF_00227	gene	recG
+KMMEGMKF_00228	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+KMMEGMKF_00228	gene	guaB_2
+KMMEGMKF_00229	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+KMMEGMKF_00229	gene	tagA
+KMMEGMKF_00230	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+KMMEGMKF_00230	gene	psd
+KMMEGMKF_00231	CDS	hypothetical protein
+KMMEGMKF_00231	gene
+KMMEGMKF_00232	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+KMMEGMKF_00232	gene
+KMMEGMKF_00233	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+KMMEGMKF_00233	gene	surE
+KMMEGMKF_00234	tRNA	tRNA-Leu(caa)
+KMMEGMKF_00234	gene
+KMMEGMKF_00235	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+KMMEGMKF_00235	gene	amaA
+KMMEGMKF_00236	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+KMMEGMKF_00236	gene	cshE
+KMMEGMKF_00237	CDS	hypothetical protein
+KMMEGMKF_00237	gene
+KMMEGMKF_00238	CDS	panT	Pantothenic acid transporter PanT
+KMMEGMKF_00238	gene	panT
+KMMEGMKF_00239	CDS	hypothetical protein
+KMMEGMKF_00239	gene
+KMMEGMKF_00240	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+KMMEGMKF_00240	gene	bepA
+KMMEGMKF_00241	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+KMMEGMKF_00241	gene	dacB
+KMMEGMKF_00242	CDS	ftsL	Cell division protein FtsL
+KMMEGMKF_00242	gene	ftsL
+KMMEGMKF_00243	CDS	yugI	General stress protein 13
+KMMEGMKF_00243	gene	yugI
+KMMEGMKF_00244	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+KMMEGMKF_00244	gene	ppx_1
+KMMEGMKF_00245	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+KMMEGMKF_00245	gene	tilS
+KMMEGMKF_00246	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+KMMEGMKF_00246	gene	hpt
+KMMEGMKF_00247	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+KMMEGMKF_00247	gene	ftsH
+KMMEGMKF_00248	CDS	rplM	50S ribosomal protein L13
+KMMEGMKF_00248	gene	rplM
+KMMEGMKF_00249	CDS	rpsI	30S ribosomal protein S9
+KMMEGMKF_00249	gene	rpsI
+KMMEGMKF_00250	CDS	hypothetical protein
+KMMEGMKF_00250	gene
+KMMEGMKF_00251	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+KMMEGMKF_00251	gene
+KMMEGMKF_00252	CDS	1.1.1.38	NAD-dependent malic enzyme
+KMMEGMKF_00252	gene
+KMMEGMKF_00253	CDS	cca	2.7.7.72	CCA-adding enzyme
+KMMEGMKF_00253	gene	cca
+KMMEGMKF_00254	CDS	spoVD	Stage V sporulation protein D
+KMMEGMKF_00254	gene	spoVD
+KMMEGMKF_00255	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+KMMEGMKF_00255	gene	fhs
+KMMEGMKF_00256	CDS	folD	Bifunctional protein FolD protein
+KMMEGMKF_00256	gene	folD
+KMMEGMKF_00257	CDS	mscS	Small-conductance mechanosensitive channel
+KMMEGMKF_00257	gene	mscS
+KMMEGMKF_00258	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+KMMEGMKF_00258	gene	ecfA1_1
+KMMEGMKF_00259	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+KMMEGMKF_00259	gene	ecfA2_1
+KMMEGMKF_00260	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+KMMEGMKF_00260	gene	ecfT_1
+KMMEGMKF_00261	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+KMMEGMKF_00261	gene	queF
+KMMEGMKF_00262	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+KMMEGMKF_00262	gene	ppx_2
+KMMEGMKF_00263	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+KMMEGMKF_00263	gene	gppA
+KMMEGMKF_00264	CDS	ppk	2.7.4.1	Polyphosphate kinase
+KMMEGMKF_00264	gene	ppk
+KMMEGMKF_00265	CDS	yocH_1	Cell wall-binding protein YocH
+KMMEGMKF_00265	gene	yocH_1
+KMMEGMKF_00266	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+KMMEGMKF_00266	gene	lspA
+KMMEGMKF_00267	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+KMMEGMKF_00267	gene	rluD_1
+KMMEGMKF_00268	CDS	3.4.11.-	putative aminopeptidase
+KMMEGMKF_00268	gene
+KMMEGMKF_00269	tmRNA	ssrA	transfer-messenger RNA, SsrA
+KMMEGMKF_00269	gene	ssrA
+KMMEGMKF_00270	CDS	trxA_1	Thioredoxin
+KMMEGMKF_00270	gene	trxA_1
+KMMEGMKF_00271	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+KMMEGMKF_00271	gene	thiM
+KMMEGMKF_00272	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+KMMEGMKF_00272	gene	thiE
+KMMEGMKF_00273	CDS	tuf_1	Elongation factor Tu
+KMMEGMKF_00273	gene	tuf_1
+KMMEGMKF_00274	CDS	hypothetical protein
+KMMEGMKF_00274	gene
+KMMEGMKF_00275	tRNA	tRNA-Cys(gca)
+KMMEGMKF_00275	gene
+KMMEGMKF_00276	CDS	ansA	3.5.1.1	putative L-asparaginase
+KMMEGMKF_00276	gene	ansA
+KMMEGMKF_00277	CDS	Leu/Ile/Val-binding protein 
+KMMEGMKF_00277	gene
+KMMEGMKF_00278	CDS	hypothetical protein
+KMMEGMKF_00278	gene
+KMMEGMKF_00279	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+KMMEGMKF_00279	gene	tag
+KMMEGMKF_00280	CDS	hypothetical protein
+KMMEGMKF_00280	gene
+KMMEGMKF_00281	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+KMMEGMKF_00281	gene	mnmA
+KMMEGMKF_00282	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+KMMEGMKF_00282	gene	fabM
+KMMEGMKF_00283	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+KMMEGMKF_00283	gene	dcuB
+KMMEGMKF_00284	CDS	pbpF_1	Penicillin-binding protein 1F
+KMMEGMKF_00284	gene	pbpF_1
+KMMEGMKF_00285	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+KMMEGMKF_00285	gene	gyrB
+KMMEGMKF_00286	CDS	rpsJ	30S ribosomal protein S10
+KMMEGMKF_00286	gene	rpsJ
+KMMEGMKF_00287	CDS	rplC	50S ribosomal protein L3
+KMMEGMKF_00287	gene	rplC
+KMMEGMKF_00288	CDS	rplD	50S ribosomal protein L4
+KMMEGMKF_00288	gene	rplD
+KMMEGMKF_00289	CDS	rplW	50S ribosomal protein L23
+KMMEGMKF_00289	gene	rplW
+KMMEGMKF_00290	CDS	rplB	50S ribosomal protein L2
+KMMEGMKF_00290	gene	rplB
+KMMEGMKF_00291	CDS	rpsS	30S ribosomal protein S19
+KMMEGMKF_00291	gene	rpsS
+KMMEGMKF_00292	CDS	rplV	50S ribosomal protein L22
+KMMEGMKF_00292	gene	rplV
+KMMEGMKF_00293	CDS	rpsC	30S ribosomal protein S3
+KMMEGMKF_00293	gene	rpsC
+KMMEGMKF_00294	CDS	rplP	50S ribosomal protein L16
+KMMEGMKF_00294	gene	rplP
+KMMEGMKF_00295	CDS	rpmC	50S ribosomal protein L29
+KMMEGMKF_00295	gene	rpmC
+KMMEGMKF_00296	CDS	rpsQ	30S ribosomal protein S17
+KMMEGMKF_00296	gene	rpsQ
+KMMEGMKF_00297	CDS	rplN	50S ribosomal protein L14
+KMMEGMKF_00297	gene	rplN
+KMMEGMKF_00298	CDS	rplX	50S ribosomal protein L24
+KMMEGMKF_00298	gene	rplX
+KMMEGMKF_00299	CDS	rplE	50S ribosomal protein L5
+KMMEGMKF_00299	gene	rplE
+KMMEGMKF_00300	CDS	rpsN2	Alternate 30S ribosomal protein S14
+KMMEGMKF_00300	gene	rpsN2
+KMMEGMKF_00301	CDS	rpsH	30S ribosomal protein S8
+KMMEGMKF_00301	gene	rpsH
+KMMEGMKF_00302	CDS	rplF	50S ribosomal protein L6
+KMMEGMKF_00302	gene	rplF
+KMMEGMKF_00303	CDS	rplR	50S ribosomal protein L18
+KMMEGMKF_00303	gene	rplR
+KMMEGMKF_00304	CDS	rpsE	30S ribosomal protein S5
+KMMEGMKF_00304	gene	rpsE
+KMMEGMKF_00305	CDS	rpmD	50S ribosomal protein L30
+KMMEGMKF_00305	gene	rpmD
+KMMEGMKF_00306	CDS	rplO	50S ribosomal protein L15
+KMMEGMKF_00306	gene	rplO
+KMMEGMKF_00307	CDS	secY	Protein translocase subunit SecY
+KMMEGMKF_00307	gene	secY
+KMMEGMKF_00308	CDS	adk	2.7.4.3	Adenylate kinase
+KMMEGMKF_00308	gene	adk
+KMMEGMKF_00309	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+KMMEGMKF_00309	gene	map
+KMMEGMKF_00310	CDS	infA	Translation initiation factor IF-1
+KMMEGMKF_00310	gene	infA
+KMMEGMKF_00311	CDS	rpsM	30S ribosomal protein S13
+KMMEGMKF_00311	gene	rpsM
+KMMEGMKF_00312	CDS	rpsK	30S ribosomal protein S11
+KMMEGMKF_00312	gene	rpsK
+KMMEGMKF_00313	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+KMMEGMKF_00313	gene	rpoA
+KMMEGMKF_00314	CDS	rplQ	50S ribosomal protein L17
+KMMEGMKF_00314	gene	rplQ
+KMMEGMKF_00315	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+KMMEGMKF_00315	gene	polC_1
+KMMEGMKF_00316	CDS	ribN	Riboflavin transporter
+KMMEGMKF_00316	gene	ribN
+KMMEGMKF_00317	CDS	hypothetical protein
+KMMEGMKF_00317	gene
+KMMEGMKF_00318	CDS	hypothetical protein
+KMMEGMKF_00318	gene
+KMMEGMKF_00319	tRNA	tRNA-Ser(tga)
+KMMEGMKF_00319	gene
+KMMEGMKF_00320	tRNA	tRNA-Ser(gga)
+KMMEGMKF_00320	gene
+KMMEGMKF_00321	CDS	hypothetical protein
+KMMEGMKF_00321	gene
+KMMEGMKF_00322	CDS	hypothetical protein
+KMMEGMKF_00322	gene
+KMMEGMKF_00323	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+KMMEGMKF_00323	gene	apbE_1
+KMMEGMKF_00324	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+KMMEGMKF_00324	gene	frdB
+KMMEGMKF_00325	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+KMMEGMKF_00325	gene	frdA
+KMMEGMKF_00326	CDS	hypothetical protein
+KMMEGMKF_00326	gene
+KMMEGMKF_00327	CDS	hypothetical protein
+KMMEGMKF_00327	gene
+KMMEGMKF_00328	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+KMMEGMKF_00328	gene	apbE_2
+KMMEGMKF_00329	CDS	exbB_1	Biopolymer transport protein ExbB
+KMMEGMKF_00329	gene	exbB_1
+KMMEGMKF_00330	CDS	hypothetical protein
+KMMEGMKF_00330	gene
+KMMEGMKF_00331	CDS	hypothetical protein
+KMMEGMKF_00331	gene
+KMMEGMKF_00332	CDS	efeU	Ferrous iron permease EfeU
+KMMEGMKF_00332	gene	efeU
+KMMEGMKF_00333	CDS	tpd	34 kDa membrane antigen
+KMMEGMKF_00333	gene	tpd
+KMMEGMKF_00334	CDS	hypothetical protein
+KMMEGMKF_00334	gene
+KMMEGMKF_00335	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+KMMEGMKF_00335	gene	macB_1
+KMMEGMKF_00336	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+KMMEGMKF_00336	gene	macB_2
+KMMEGMKF_00337	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+KMMEGMKF_00337	gene	yknY
+KMMEGMKF_00338	CDS	hypothetical protein
+KMMEGMKF_00338	gene
+KMMEGMKF_00339	CDS	hypothetical protein
+KMMEGMKF_00339	gene
+KMMEGMKF_00340	CDS	hypothetical protein
+KMMEGMKF_00340	gene
+KMMEGMKF_00341	CDS	hypothetical protein
+KMMEGMKF_00341	gene
+KMMEGMKF_00342	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+KMMEGMKF_00342	gene	ftnA
+KMMEGMKF_00343	CDS	der	GTPase Der
+KMMEGMKF_00343	gene	der
+KMMEGMKF_00344	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+KMMEGMKF_00344	gene	plsY
+KMMEGMKF_00345	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+KMMEGMKF_00345	gene	gpsA
+KMMEGMKF_00346	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+KMMEGMKF_00346	gene	rsmD
+KMMEGMKF_00347	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+KMMEGMKF_00347	gene	coaD
+KMMEGMKF_00348	CDS	hypothetical protein
+KMMEGMKF_00348	gene
+KMMEGMKF_00349	CDS	comEA	ComE operon protein 1
+KMMEGMKF_00349	gene	comEA
+KMMEGMKF_00350	CDS	comEC_1	ComE operon protein 3
+KMMEGMKF_00350	gene	comEC_1
+KMMEGMKF_00351	CDS	hypothetical protein
+KMMEGMKF_00351	gene
+KMMEGMKF_00352	CDS	vanW	Vancomycin B-type resistance protein VanW
+KMMEGMKF_00352	gene	vanW
+KMMEGMKF_00353	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+KMMEGMKF_00353	gene	polC_2
+KMMEGMKF_00354	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+KMMEGMKF_00354	gene	queG
+KMMEGMKF_00355	CDS	2.7.1.176	Toxin zeta
+KMMEGMKF_00355	gene
+KMMEGMKF_00356	CDS	hypothetical protein
+KMMEGMKF_00356	gene
+KMMEGMKF_00357	CDS	hypothetical protein
+KMMEGMKF_00357	gene
+KMMEGMKF_00358	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+KMMEGMKF_00358	gene	sdhB
+KMMEGMKF_00359	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+KMMEGMKF_00359	gene	sdhA
+KMMEGMKF_00360	tRNA	tRNA-Pro(cgg)
+KMMEGMKF_00360	gene
+KMMEGMKF_00361	tRNA	tRNA-Gly(tcc)
+KMMEGMKF_00361	gene
+KMMEGMKF_00362	CDS	hypothetical protein
+KMMEGMKF_00362	gene
+KMMEGMKF_00363	CDS	hypothetical protein
+KMMEGMKF_00363	gene
+KMMEGMKF_00364	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+KMMEGMKF_00364	gene
+KMMEGMKF_00365	CDS	hypothetical protein
+KMMEGMKF_00365	gene
+KMMEGMKF_00366	CDS	hypothetical protein
+KMMEGMKF_00366	gene
+KMMEGMKF_00367	CDS	lptD_2	LPS-assembly protein LptD
+KMMEGMKF_00367	gene	lptD_2
+KMMEGMKF_00368	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+KMMEGMKF_00368	gene	pgi
+KMMEGMKF_00369	CDS	hypothetical protein
+KMMEGMKF_00369	gene
+KMMEGMKF_00370	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+KMMEGMKF_00370	gene	pilQ
+KMMEGMKF_00371	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+KMMEGMKF_00371	gene	yheS
+KMMEGMKF_00372	CDS	hypothetical protein
+KMMEGMKF_00372	gene
+KMMEGMKF_00373	CDS	hypothetical protein
+KMMEGMKF_00373	gene
+KMMEGMKF_00374	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+KMMEGMKF_00374	gene	phoR_1
+KMMEGMKF_00375	CDS	hypothetical protein
+KMMEGMKF_00375	gene
+KMMEGMKF_00376	CDS	fapR	Transcription factor FapR
+KMMEGMKF_00376	gene	fapR
+KMMEGMKF_00377	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+KMMEGMKF_00377	gene	plsX
+KMMEGMKF_00378	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+KMMEGMKF_00378	gene	fabH
+KMMEGMKF_00379	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+KMMEGMKF_00379	gene	fabD
+KMMEGMKF_00380	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+KMMEGMKF_00380	gene	fabG
+KMMEGMKF_00381	CDS	acpP	Acyl carrier protein
+KMMEGMKF_00381	gene	acpP
+KMMEGMKF_00382	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+KMMEGMKF_00382	gene	fabF
+KMMEGMKF_00383	CDS	rnc	3.1.26.3	Ribonuclease 3
+KMMEGMKF_00383	gene	rnc
+KMMEGMKF_00384	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+KMMEGMKF_00384	gene	menI
+KMMEGMKF_00385	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+KMMEGMKF_00385	gene	btuR
+KMMEGMKF_00386	CDS	ydjZ	TVP38/TMEM64 family inner membrane protein YdjZ
+KMMEGMKF_00386	gene	ydjZ
+KMMEGMKF_00387	CDS	valS	6.1.1.9	Valine--tRNA ligase
+KMMEGMKF_00387	gene	valS
+KMMEGMKF_00388	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+KMMEGMKF_00388	gene	fpgS
+KMMEGMKF_00389	CDS	rbr	Rubrerythrin
+KMMEGMKF_00389	gene	rbr
+KMMEGMKF_00390	CDS	hypothetical protein
+KMMEGMKF_00390	gene
+KMMEGMKF_00391	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+KMMEGMKF_00391	gene	pitA
+KMMEGMKF_00392	CDS	rbgA	Ribosome biogenesis GTPase A
+KMMEGMKF_00392	gene	rbgA
+KMMEGMKF_00393	CDS	rnhB	3.1.26.4	Ribonuclease HII
+KMMEGMKF_00393	gene	rnhB
+KMMEGMKF_00394	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+KMMEGMKF_00394	gene	csoR_1
+KMMEGMKF_00395	CDS	cysG	Siroheme synthase
+KMMEGMKF_00395	gene	cysG
+KMMEGMKF_00396	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+KMMEGMKF_00396	gene	hemA
+KMMEGMKF_00397	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+KMMEGMKF_00397	gene	hemC
+KMMEGMKF_00398	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+KMMEGMKF_00398	gene	nasF
+KMMEGMKF_00399	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+KMMEGMKF_00399	gene	hemB
+KMMEGMKF_00400	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+KMMEGMKF_00400	gene	hemL
+KMMEGMKF_00401	CDS	hypothetical protein
+KMMEGMKF_00401	gene
+KMMEGMKF_00402	CDS	hypothetical protein
+KMMEGMKF_00402	gene
+KMMEGMKF_00403	CDS	hypothetical protein
+KMMEGMKF_00403	gene
+KMMEGMKF_00404	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+KMMEGMKF_00404	gene	purF_1
+KMMEGMKF_00405	CDS	hypothetical protein
+KMMEGMKF_00405	gene
+KMMEGMKF_00406	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+KMMEGMKF_00406	gene	ugtP
+KMMEGMKF_00407	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+KMMEGMKF_00407	gene	gtaB
+KMMEGMKF_00408	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+KMMEGMKF_00408	gene	galE
+KMMEGMKF_00409	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+KMMEGMKF_00409	gene	pgcA
+KMMEGMKF_00410	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+KMMEGMKF_00410	gene	glnQ_1
+KMMEGMKF_00411	CDS	glnP_1	Glutamine transport system permease protein GlnP
+KMMEGMKF_00411	gene	glnP_1
+KMMEGMKF_00412	CDS	fliY_1	L-cystine-binding protein FliY
+KMMEGMKF_00412	gene	fliY_1
+KMMEGMKF_00413	CDS	artP	Arginine-binding extracellular protein ArtP
+KMMEGMKF_00413	gene	artP
+KMMEGMKF_00414	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+KMMEGMKF_00414	gene	rsuA
+KMMEGMKF_00415	CDS	regX3	Sensory transduction protein regX3
+KMMEGMKF_00415	gene	regX3
+KMMEGMKF_00416	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+KMMEGMKF_00416	gene	nikE
+KMMEGMKF_00417	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+KMMEGMKF_00417	gene	oppD_1
+KMMEGMKF_00418	CDS	dppC	Dipeptide transport system permease protein DppC
+KMMEGMKF_00418	gene	dppC
+KMMEGMKF_00419	CDS	dppB	Dipeptide transport system permease protein DppB
+KMMEGMKF_00419	gene	dppB
+KMMEGMKF_00420	CDS	appA	Oligopeptide-binding protein AppA
+KMMEGMKF_00420	gene	appA
+KMMEGMKF_00421	CDS	hypothetical protein
+KMMEGMKF_00421	gene
+KMMEGMKF_00422	CDS	hypothetical protein
+KMMEGMKF_00422	gene
+KMMEGMKF_00423	CDS	hypothetical protein
+KMMEGMKF_00423	gene
+KMMEGMKF_00424	CDS	hypothetical protein
+KMMEGMKF_00424	gene
+KMMEGMKF_00425	CDS	hypothetical protein
+KMMEGMKF_00425	gene
+KMMEGMKF_00426	CDS	mleN	Malate-2H(+)/Na(+)-lactate antiporter
+KMMEGMKF_00426	gene	mleN
+KMMEGMKF_00427	CDS	hypothetical protein
+KMMEGMKF_00427	gene
+KMMEGMKF_00428	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+KMMEGMKF_00428	gene	fprA1
+KMMEGMKF_00429	CDS	mexA	Multidrug resistance protein MexA
+KMMEGMKF_00429	gene	mexA
+KMMEGMKF_00430	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+KMMEGMKF_00430	gene
+KMMEGMKF_00431	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+KMMEGMKF_00431	gene	ogt
+KMMEGMKF_00432	CDS	smc_2	Chromosome partition protein Smc
+KMMEGMKF_00432	gene	smc_2
+KMMEGMKF_00433	CDS	ftsY	Signal recognition particle receptor FtsY
+KMMEGMKF_00433	gene	ftsY
+KMMEGMKF_00434	CDS	hypothetical protein
+KMMEGMKF_00434	gene
+KMMEGMKF_00435	CDS	hypothetical protein
+KMMEGMKF_00435	gene
+KMMEGMKF_00436	CDS	yofA	HTH-type transcriptional regulator YofA
+KMMEGMKF_00436	gene	yofA
+KMMEGMKF_00437	CDS	hypothetical protein
+KMMEGMKF_00437	gene
+KMMEGMKF_00438	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+KMMEGMKF_00438	gene	pspA
+KMMEGMKF_00439	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+KMMEGMKF_00439	gene	serA
+KMMEGMKF_00440	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+KMMEGMKF_00440	gene	serC
+KMMEGMKF_00441	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+KMMEGMKF_00441	gene	pth
+KMMEGMKF_00442	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+KMMEGMKF_00442	gene	prs
+KMMEGMKF_00443	CDS	glmU	Bifunctional protein GlmU
+KMMEGMKF_00443	gene	glmU
+KMMEGMKF_00444	CDS	yocH_2	Cell wall-binding protein YocH
+KMMEGMKF_00444	gene	yocH_2
+KMMEGMKF_00445	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+KMMEGMKF_00445	gene	trpS
+KMMEGMKF_00446	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+KMMEGMKF_00446	gene	glmS
+KMMEGMKF_00447	CDS	hypothetical protein
+KMMEGMKF_00447	gene
+KMMEGMKF_00448	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+KMMEGMKF_00448	gene	sppA
+KMMEGMKF_00449	tRNA	tRNA-Glu(ctc)
+KMMEGMKF_00449	gene
+KMMEGMKF_00450	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+KMMEGMKF_00450	gene	coaX
+KMMEGMKF_00451	CDS	bioY2	Biotin transporter BioY2
+KMMEGMKF_00451	gene	bioY2
+KMMEGMKF_00452	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+KMMEGMKF_00452	gene	birA
+KMMEGMKF_00453	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+KMMEGMKF_00453	gene	clpY
+KMMEGMKF_00454	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+KMMEGMKF_00454	gene	hslV
+KMMEGMKF_00455	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+KMMEGMKF_00455	gene	trmFO
+KMMEGMKF_00456	CDS	topA	5.99.1.2	DNA topoisomerase 1
+KMMEGMKF_00456	gene	topA
+KMMEGMKF_00457	CDS	dprA	DNA processing protein DprA
+KMMEGMKF_00457	gene	dprA
+KMMEGMKF_00458	CDS	comM	Competence protein ComM
+KMMEGMKF_00458	gene	comM
+KMMEGMKF_00459	CDS	hypothetical protein
+KMMEGMKF_00459	gene
+KMMEGMKF_00460	CDS	hypothetical protein
+KMMEGMKF_00460	gene
+KMMEGMKF_00461	CDS	cas2	3.1.-.-	CRISPR-associated endoribonuclease Cas2
+KMMEGMKF_00461	gene	cas2
+KMMEGMKF_00462	CDS	cas1_1	3.1.-.-	CRISPR-associated endonuclease Cas1
+KMMEGMKF_00462	gene	cas1_1
+KMMEGMKF_00463	CDS	csm6	CRISPR-associated protein Csm6
+KMMEGMKF_00463	gene	csm6
+KMMEGMKF_00464	CDS	cas6	3.1.-.-	CRISPR-associated endoribonuclease Cas6
+KMMEGMKF_00464	gene	cas6
+KMMEGMKF_00465	CDS	hypothetical protein
+KMMEGMKF_00465	gene
+KMMEGMKF_00466	CDS	hypothetical protein
+KMMEGMKF_00466	gene
+KMMEGMKF_00467	CDS	csm4	CRISPR type III-associated RAMP protein Csm4
+KMMEGMKF_00467	gene	csm4
+KMMEGMKF_00468	CDS	csm3	CRISPR type III-associated RAMP protein Csm3
+KMMEGMKF_00468	gene	csm3
+KMMEGMKF_00469	CDS	csm2	CRISPR type III-associated protein Csm2
+KMMEGMKF_00469	gene	csm2
+KMMEGMKF_00470	CDS	CRISPR-associated protein Cas10/Csm1
+KMMEGMKF_00470	gene
+KMMEGMKF_00471	CDS	cas6f	3.1.-.-	CRISPR-associated endonuclease Cas6/Csy4
+KMMEGMKF_00471	gene	cas6f
+KMMEGMKF_00472	CDS	csy3	CRISPR-associated protein Csy3
+KMMEGMKF_00472	gene	csy3
+KMMEGMKF_00473	CDS	csy2	CRISPR-associated protein Csy2
+KMMEGMKF_00473	gene	csy2
+KMMEGMKF_00474	CDS	csy1	CRISPR-associated protein Csy1
+KMMEGMKF_00474	gene	csy1
+KMMEGMKF_00475	CDS	cas3	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+KMMEGMKF_00475	gene	cas3
+KMMEGMKF_00476	CDS	cas1_2	3.1.-.-	CRISPR-associated endonuclease Cas1
+KMMEGMKF_00476	gene	cas1_2
+KMMEGMKF_00477	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+KMMEGMKF_00477	gene	phoR_2
+KMMEGMKF_00478	CDS	tcrA	Transcriptional regulatory protein TcrA
+KMMEGMKF_00478	gene	tcrA
+KMMEGMKF_00479	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+KMMEGMKF_00479	gene	ywaC
+KMMEGMKF_00480	CDS	trpA	4.2.1.20	Tryptophan synthase alpha chain
+KMMEGMKF_00480	gene	trpA
+KMMEGMKF_00481	CDS	rluC_1	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+KMMEGMKF_00481	gene	rluC_1
+KMMEGMKF_00482	CDS	yijE	putative cystine transporter YijE
+KMMEGMKF_00482	gene	yijE
+KMMEGMKF_00483	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+KMMEGMKF_00483	gene	yidA_1
+KMMEGMKF_00484	CDS	5.1.3.2	UDP-glucose 4-epimerase
+KMMEGMKF_00484	gene
+KMMEGMKF_00485	CDS	srrA	Transcriptional regulatory protein SrrA
+KMMEGMKF_00485	gene	srrA
+KMMEGMKF_00486	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+KMMEGMKF_00486	gene	exoA
+KMMEGMKF_00487	CDS	hypothetical protein
+KMMEGMKF_00487	gene
+KMMEGMKF_00488	CDS	hypothetical protein
+KMMEGMKF_00488	gene
+KMMEGMKF_00489	CDS	cptA	2.7.-.-	Phosphoethanolamine transferase CptA
+KMMEGMKF_00489	gene	cptA
+KMMEGMKF_00490	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+KMMEGMKF_00490	gene	trmB
+KMMEGMKF_00491	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+KMMEGMKF_00491	gene	ftsW
+KMMEGMKF_00492	CDS	hypothetical protein
+KMMEGMKF_00492	gene
+KMMEGMKF_00493	CDS	hypothetical protein
+KMMEGMKF_00493	gene
+KMMEGMKF_00494	CDS	hypothetical protein
+KMMEGMKF_00494	gene
+KMMEGMKF_00495	CDS	hypothetical protein
+KMMEGMKF_00495	gene
+KMMEGMKF_00496	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+KMMEGMKF_00496	gene	dnaE
+KMMEGMKF_00497	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+KMMEGMKF_00497	gene	carD
+KMMEGMKF_00498	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+KMMEGMKF_00498	gene	carE
+KMMEGMKF_00499	CDS	dat	2.6.1.21	D-alanine aminotransferase
+KMMEGMKF_00499	gene	dat
+KMMEGMKF_00500	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+KMMEGMKF_00500	gene	ruvC
+KMMEGMKF_00501	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+KMMEGMKF_00501	gene	ruvA
+KMMEGMKF_00502	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+KMMEGMKF_00502	gene	ruvB
+KMMEGMKF_00503	CDS	hypothetical protein
+KMMEGMKF_00503	gene
+KMMEGMKF_00504	CDS	lytB	Amidase enhancer
+KMMEGMKF_00504	gene	lytB
+KMMEGMKF_00505	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+KMMEGMKF_00505	gene	queA
+KMMEGMKF_00506	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+KMMEGMKF_00506	gene	tgt
+KMMEGMKF_00507	CDS	hypothetical protein
+KMMEGMKF_00507	gene
+KMMEGMKF_00508	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+KMMEGMKF_00508	gene	ygfA
+KMMEGMKF_00509	CDS	hypothetical protein
+KMMEGMKF_00509	gene
+KMMEGMKF_00510	CDS	hypothetical protein
+KMMEGMKF_00510	gene
+KMMEGMKF_00511	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+KMMEGMKF_00511	gene	nifH1
+KMMEGMKF_00512	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+KMMEGMKF_00512	gene	nifD_1
+KMMEGMKF_00513	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+KMMEGMKF_00513	gene	nifD_2
+KMMEGMKF_00514	CDS	yfiY_1	putative siderophore-binding lipoprotein YfiY
+KMMEGMKF_00514	gene	yfiY_1
+KMMEGMKF_00515	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+KMMEGMKF_00515	gene	cobN
+KMMEGMKF_00516	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+KMMEGMKF_00516	gene	mftC
+KMMEGMKF_00517	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+KMMEGMKF_00517	gene	bchI_1
+KMMEGMKF_00518	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+KMMEGMKF_00518	gene	bchI_2
+KMMEGMKF_00519	CDS	hypothetical protein
+KMMEGMKF_00519	gene
+KMMEGMKF_00520	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+KMMEGMKF_00520	gene	bcp
+KMMEGMKF_00521	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+KMMEGMKF_00521	gene	csoR_2
+KMMEGMKF_00522	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+KMMEGMKF_00522	gene	copA
+KMMEGMKF_00523	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+KMMEGMKF_00523	gene	fic
+KMMEGMKF_00524	CDS	mdtN	Multidrug resistance protein MdtN
+KMMEGMKF_00524	gene	mdtN
+KMMEGMKF_00525	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+KMMEGMKF_00525	gene	ybhF
+KMMEGMKF_00526	CDS	ybhS	Inner membrane transport permease YbhS
+KMMEGMKF_00526	gene	ybhS
+KMMEGMKF_00527	CDS	ybhR	Inner membrane transport permease YbhR
+KMMEGMKF_00527	gene	ybhR
+KMMEGMKF_00528	CDS	yttP	putative HTH-type transcriptional regulator YttP
+KMMEGMKF_00528	gene	yttP
+KMMEGMKF_00529	CDS	hypothetical protein
+KMMEGMKF_00529	gene
+KMMEGMKF_00530	CDS	hypothetical protein
+KMMEGMKF_00530	gene
+KMMEGMKF_00531	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+KMMEGMKF_00531	gene	tatD
+KMMEGMKF_00532	CDS	hypothetical protein
+KMMEGMKF_00532	gene
+KMMEGMKF_00533	CDS	hypothetical protein
+KMMEGMKF_00533	gene
+KMMEGMKF_00534	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+KMMEGMKF_00534	gene	aldA
+KMMEGMKF_00535	CDS	hypothetical protein
+KMMEGMKF_00535	gene
+KMMEGMKF_00536	CDS	tetA	Tetracycline resistance protein, class B
+KMMEGMKF_00536	gene	tetA
+KMMEGMKF_00537	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+KMMEGMKF_00537	gene	menH
+KMMEGMKF_00538	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+KMMEGMKF_00538	gene	dgt
+KMMEGMKF_00539	CDS	hypothetical protein
+KMMEGMKF_00539	gene
+KMMEGMKF_00540	CDS	arnT_3	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+KMMEGMKF_00540	gene	arnT_3
+KMMEGMKF_00541	CDS	galE1	5.1.3.2	UDP-glucose 4-epimerase
+KMMEGMKF_00541	gene	galE1
+KMMEGMKF_00542	CDS	cynR	HTH-type transcriptional regulator CynR
+KMMEGMKF_00542	gene	cynR
+KMMEGMKF_00543	CDS	hypothetical protein
+KMMEGMKF_00543	gene
+KMMEGMKF_00544	CDS	hypothetical protein
+KMMEGMKF_00544	gene
+KMMEGMKF_00545	CDS	sdcS	Sodium-dependent dicarboxylate transporter SdcS
+KMMEGMKF_00545	gene	sdcS
+KMMEGMKF_00546	CDS	hypothetical protein
+KMMEGMKF_00546	gene
+KMMEGMKF_00547	CDS	hypothetical protein
+KMMEGMKF_00547	gene
+KMMEGMKF_00548	CDS	hypothetical protein
+KMMEGMKF_00548	gene
+KMMEGMKF_00549	CDS	hypothetical protein
+KMMEGMKF_00549	gene
+KMMEGMKF_00550	CDS	hypothetical protein
+KMMEGMKF_00550	gene
+KMMEGMKF_00551	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+KMMEGMKF_00551	gene	clcA
+KMMEGMKF_00552	CDS	hypothetical protein
+KMMEGMKF_00552	gene
+KMMEGMKF_00553	CDS	nfo	3.1.21.2	putative endonuclease 4
+KMMEGMKF_00553	gene	nfo
+KMMEGMKF_00554	CDS	hypothetical protein
+KMMEGMKF_00554	gene
+KMMEGMKF_00555	CDS	sbcD	Nuclease SbcCD subunit D
+KMMEGMKF_00555	gene	sbcD
+KMMEGMKF_00556	CDS	sbcC	Nuclease SbcCD subunit C
+KMMEGMKF_00556	gene	sbcC
+KMMEGMKF_00557	CDS	slmA	Nucleoid occlusion factor SlmA
+KMMEGMKF_00557	gene	slmA
+KMMEGMKF_00558	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+KMMEGMKF_00558	gene	ddpA_1
+KMMEGMKF_00559	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+KMMEGMKF_00559	gene	tyrS
+KMMEGMKF_00560	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+KMMEGMKF_00560	gene	gloA
+KMMEGMKF_00561	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+KMMEGMKF_00561	gene	tcdA
+KMMEGMKF_00562	CDS	hypothetical protein
+KMMEGMKF_00562	gene
+KMMEGMKF_00563	CDS	hypothetical protein
+KMMEGMKF_00563	gene
+KMMEGMKF_00564	CDS	hypothetical protein
+KMMEGMKF_00564	gene
+KMMEGMKF_00565	CDS	hypothetical protein
+KMMEGMKF_00565	gene
+KMMEGMKF_00566	CDS	hypothetical protein
+KMMEGMKF_00566	gene
+KMMEGMKF_00567	CDS	hypothetical protein
+KMMEGMKF_00567	gene
+KMMEGMKF_00568	CDS	rluC_2	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+KMMEGMKF_00568	gene	rluC_2
+KMMEGMKF_00569	CDS	hypothetical protein
+KMMEGMKF_00569	gene
+KMMEGMKF_00570	CDS	hypothetical protein
+KMMEGMKF_00570	gene
+KMMEGMKF_00571	CDS	hypothetical protein
+KMMEGMKF_00571	gene
+KMMEGMKF_00572	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+KMMEGMKF_00572	gene	gluD
+KMMEGMKF_00573	CDS	hypothetical protein
+KMMEGMKF_00573	gene
+KMMEGMKF_00574	CDS	hypothetical protein
+KMMEGMKF_00574	gene
+KMMEGMKF_00575	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+KMMEGMKF_00575	gene	purL
+KMMEGMKF_00576	CDS	hypothetical protein
+KMMEGMKF_00576	gene
+KMMEGMKF_00577	CDS	hypothetical protein
+KMMEGMKF_00577	gene
+KMMEGMKF_00578	CDS	mntP_1	manganese efflux pump MntP
+KMMEGMKF_00578	gene	mntP_1
+KMMEGMKF_00579	CDS	mntP_2	manganese efflux pump MntP
+KMMEGMKF_00579	gene	mntP_2
+KMMEGMKF_00580	CDS	hypothetical protein
+KMMEGMKF_00580	gene
+KMMEGMKF_00581	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+KMMEGMKF_00581	gene	clpP
+KMMEGMKF_00582	CDS	tig	5.2.1.8	Trigger factor
+KMMEGMKF_00582	gene	tig
+KMMEGMKF_00583	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+KMMEGMKF_00583	gene	dagK
+KMMEGMKF_00584	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+KMMEGMKF_00584	gene	dctM
+KMMEGMKF_00585	CDS	hypothetical protein
+KMMEGMKF_00585	gene
+KMMEGMKF_00586	CDS	hypothetical protein
+KMMEGMKF_00586	gene
+KMMEGMKF_00587	CDS	dcd	3.5.4.13	dCTP deaminase
+KMMEGMKF_00587	gene	dcd
+KMMEGMKF_00588	CDS	hypothetical protein
+KMMEGMKF_00588	gene
+KMMEGMKF_00589	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+KMMEGMKF_00589	gene	speE
+KMMEGMKF_00590	CDS	prfC	Peptide chain release factor 3
+KMMEGMKF_00590	gene	prfC
+KMMEGMKF_00591	CDS	hypothetical protein
+KMMEGMKF_00591	gene
+KMMEGMKF_00592	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+KMMEGMKF_00592	gene	opuBA_1
+KMMEGMKF_00593	CDS	opuCB	Carnitine transport permease protein OpuCB
+KMMEGMKF_00593	gene	opuCB
+KMMEGMKF_00594	CDS	yjmD	1.-.-.-	putative zinc-type alcohol dehydrogenase-like protein YjmD
+KMMEGMKF_00594	gene	yjmD
+KMMEGMKF_00595	CDS	hypothetical protein
+KMMEGMKF_00595	gene
+KMMEGMKF_00596	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+KMMEGMKF_00596	gene	gndA
+KMMEGMKF_00597	CDS	phnS	Putative 2-aminoethylphosphonate-binding periplasmic protein
+KMMEGMKF_00597	gene	phnS
+KMMEGMKF_00598	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+KMMEGMKF_00598	gene	ugpC
+KMMEGMKF_00599	CDS	modB_1	Molybdenum transport system permease protein ModB
+KMMEGMKF_00599	gene	modB_1
+KMMEGMKF_00600	CDS	adh	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+KMMEGMKF_00600	gene	adh
+KMMEGMKF_00601	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+KMMEGMKF_00601	gene	nrdZ
+KMMEGMKF_00602	CDS	ldhB	1.1.1.27	L-lactate dehydrogenase 2
+KMMEGMKF_00602	gene	ldhB
+KMMEGMKF_00603	CDS	hypothetical protein
+KMMEGMKF_00603	gene
+KMMEGMKF_00604	CDS	putative transcriptional regulatory protein/MSMEI_2866
+KMMEGMKF_00604	gene
+KMMEGMKF_00605	CDS	hypothetical protein
+KMMEGMKF_00605	gene
+KMMEGMKF_00606	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+KMMEGMKF_00606	gene	trmD
+KMMEGMKF_00607	CDS	rimM	Ribosome maturation factor RimM
+KMMEGMKF_00607	gene	rimM
+KMMEGMKF_00608	CDS	hypothetical protein
+KMMEGMKF_00608	gene
+KMMEGMKF_00609	CDS	hypothetical protein
+KMMEGMKF_00609	gene
+KMMEGMKF_00610	CDS	rpsP	30S ribosomal protein S16
+KMMEGMKF_00610	gene	rpsP
+KMMEGMKF_00611	CDS	ffh	Signal recognition particle protein
+KMMEGMKF_00611	gene	ffh
+KMMEGMKF_00612	CDS	hypothetical protein
+KMMEGMKF_00612	gene
+KMMEGMKF_00613	CDS	fiu	Catecholate siderophore receptor Fiu
+KMMEGMKF_00613	gene	fiu
+KMMEGMKF_00614	CDS	3.5.1.111	2-oxoglutaramate amidase
+KMMEGMKF_00614	gene
+KMMEGMKF_00615	CDS	hypothetical protein
+KMMEGMKF_00615	gene
+KMMEGMKF_00616	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+KMMEGMKF_00616	gene	addA
+KMMEGMKF_00617	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+KMMEGMKF_00617	gene	addB
+KMMEGMKF_00618	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+KMMEGMKF_00618	gene	ahpC
+KMMEGMKF_00619	CDS	trxB	1.8.1.9	Thioredoxin reductase
+KMMEGMKF_00619	gene	trxB
+KMMEGMKF_00620	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+KMMEGMKF_00620	gene	mnhA1
+KMMEGMKF_00621	CDS	hycD	Formate hydrogenlyase subunit 4
+KMMEGMKF_00621	gene	hycD
+KMMEGMKF_00622	CDS	hycG	Formate hydrogenlyase subunit 7
+KMMEGMKF_00622	gene	hycG
+KMMEGMKF_00623	CDS	hypothetical protein
+KMMEGMKF_00623	gene
+KMMEGMKF_00624	CDS	hycE	Formate hydrogenlyase subunit 5
+KMMEGMKF_00624	gene	hycE
+KMMEGMKF_00625	CDS	ndhI	1.6.5.-	NAD(P)H-quinone oxidoreductase subunit I
+KMMEGMKF_00625	gene	ndhI
+KMMEGMKF_00626	CDS	hypA	hydrogenase nickel incorporation protein HypA
+KMMEGMKF_00626	gene	hypA
+KMMEGMKF_00627	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+KMMEGMKF_00627	gene	hypB
+KMMEGMKF_00628	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+KMMEGMKF_00628	gene	hypF
+KMMEGMKF_00629	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+KMMEGMKF_00629	gene	hypC
+KMMEGMKF_00630	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+KMMEGMKF_00630	gene	hypD
+KMMEGMKF_00631	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+KMMEGMKF_00631	gene	hypE
+KMMEGMKF_00632	CDS	glnH_2	Glutamine-binding periplasmic protein
+KMMEGMKF_00632	gene	glnH_2
+KMMEGMKF_00633	CDS	sufC	Vegetative protein 296
+KMMEGMKF_00633	gene	sufC
+KMMEGMKF_00634	CDS	sufB	FeS cluster assembly protein SufB
+KMMEGMKF_00634	gene	sufB
+KMMEGMKF_00635	CDS	sufD	FeS cluster assembly protein SufD
+KMMEGMKF_00635	gene	sufD
+KMMEGMKF_00636	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+KMMEGMKF_00636	gene	sufS
+KMMEGMKF_00637	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+KMMEGMKF_00637	gene	sufU
+KMMEGMKF_00638	CDS	hypothetical protein
+KMMEGMKF_00638	gene
+KMMEGMKF_00639	CDS	Putative universal stress protein
+KMMEGMKF_00639	gene
+KMMEGMKF_00640	CDS	rnj	3.1.-.-	Ribonuclease J
+KMMEGMKF_00640	gene	rnj
+KMMEGMKF_00641	CDS	hypothetical protein
+KMMEGMKF_00641	gene
+KMMEGMKF_00642	CDS	hypothetical protein
+KMMEGMKF_00642	gene
+KMMEGMKF_00643	CDS	hypothetical protein
+KMMEGMKF_00643	gene
+KMMEGMKF_00644	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+KMMEGMKF_00644	gene	folE
+KMMEGMKF_00645	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+KMMEGMKF_00645	gene	queE
+KMMEGMKF_00646	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+KMMEGMKF_00646	gene	queD
+KMMEGMKF_00647	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+KMMEGMKF_00647	gene	queC
+KMMEGMKF_00648	CDS	hypothetical protein
+KMMEGMKF_00648	gene
+KMMEGMKF_00649	tRNA	tRNA-Ala(cgc)
+KMMEGMKF_00649	gene
+KMMEGMKF_00650	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+KMMEGMKF_00650	gene	metQ_1
+KMMEGMKF_00651	CDS	pheA	P-protein
+KMMEGMKF_00651	gene	pheA
+KMMEGMKF_00652	CDS	hypothetical protein
+KMMEGMKF_00652	gene
+KMMEGMKF_00653	CDS	gspF	Putative type II secretion system protein F
+KMMEGMKF_00653	gene	gspF
+KMMEGMKF_00654	CDS	pilT	Twitching mobility protein
+KMMEGMKF_00654	gene	pilT
+KMMEGMKF_00655	CDS	gspE	Putative type II secretion system protein E
+KMMEGMKF_00655	gene	gspE
+KMMEGMKF_00656	CDS	hypothetical protein
+KMMEGMKF_00656	gene
+KMMEGMKF_00657	CDS	hypothetical protein
+KMMEGMKF_00657	gene
+KMMEGMKF_00658	CDS	hypothetical protein
+KMMEGMKF_00658	gene
+KMMEGMKF_00659	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+KMMEGMKF_00659	gene	yfkJ
+KMMEGMKF_00660	CDS	fliU	Flagellar biosynthetic protein FliU
+KMMEGMKF_00660	gene	fliU
+KMMEGMKF_00661	CDS	hypothetical protein
+KMMEGMKF_00661	gene
+KMMEGMKF_00662	CDS	hypothetical protein
+KMMEGMKF_00662	gene
+KMMEGMKF_00663	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+KMMEGMKF_00663	gene	pncB2
+KMMEGMKF_00664	CDS	hypothetical protein
+KMMEGMKF_00664	gene
+KMMEGMKF_00665	CDS	hypothetical protein
+KMMEGMKF_00665	gene
+KMMEGMKF_00666	CDS	ydcP	3.4.-.-	putative protease YdcP
+KMMEGMKF_00666	gene	ydcP
+KMMEGMKF_00667	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+KMMEGMKF_00667	gene	yfiC
+KMMEGMKF_00668	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+KMMEGMKF_00668	gene	mltG
+KMMEGMKF_00669	CDS	flK_1	3.1.2.29	Fluoroacetyl-CoA thioesterase
+KMMEGMKF_00669	gene	flK_1
+KMMEGMKF_00670	CDS	hypothetical protein
+KMMEGMKF_00670	gene
+KMMEGMKF_00671	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+KMMEGMKF_00671	gene	pbuO
+KMMEGMKF_00672	CDS	hypothetical protein
+KMMEGMKF_00672	gene
+KMMEGMKF_00673	CDS	hypothetical protein
+KMMEGMKF_00673	gene
+KMMEGMKF_00674	CDS	hypothetical protein
+KMMEGMKF_00674	gene
+KMMEGMKF_00675	CDS	hypothetical protein
+KMMEGMKF_00675	gene
+KMMEGMKF_00676	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+KMMEGMKF_00676	gene	mutB_1
+KMMEGMKF_00677	CDS	mutB_2	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+KMMEGMKF_00677	gene	mutB_2
+KMMEGMKF_00678	CDS	argK	3.6.5.-	GTPase ArgK
+KMMEGMKF_00678	gene	argK
+KMMEGMKF_00679	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+KMMEGMKF_00679	gene	msrA
+KMMEGMKF_00680	CDS	abgT	p-aminobenzoyl-glutamate transport protein
+KMMEGMKF_00680	gene	abgT
+KMMEGMKF_00681	CDS	yxeP_1	3.-.-.-	putative hydrolase YxeP
+KMMEGMKF_00681	gene	yxeP_1
+KMMEGMKF_00682	CDS	yxeP_2	3.-.-.-	putative hydrolase YxeP
+KMMEGMKF_00682	gene	yxeP_2
+KMMEGMKF_00683	CDS	hypothetical protein
+KMMEGMKF_00683	gene
+KMMEGMKF_00684	CDS	tfdS	HTH-type transcriptional regulator TfdS
+KMMEGMKF_00684	gene	tfdS
+KMMEGMKF_00685	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+KMMEGMKF_00685	gene
+KMMEGMKF_00686	CDS	hypothetical protein
+KMMEGMKF_00686	gene
+KMMEGMKF_00687	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+KMMEGMKF_00687	gene	ecfA1_2
+KMMEGMKF_00688	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+KMMEGMKF_00688	gene	ecfA2_2
+KMMEGMKF_00689	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+KMMEGMKF_00689	gene	ecfT_2
+KMMEGMKF_00690	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+KMMEGMKF_00690	gene	truA_1
+KMMEGMKF_00691	CDS	hypothetical protein
+KMMEGMKF_00691	gene
+KMMEGMKF_00692	CDS	mdtE	Multidrug resistance protein MdtE
+KMMEGMKF_00692	gene	mdtE
+KMMEGMKF_00693	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+KMMEGMKF_00693	gene	cnrA
+KMMEGMKF_00694	CDS	Putative universal stress protein
+KMMEGMKF_00694	gene
+KMMEGMKF_00695	CDS	Putative universal stress protein
+KMMEGMKF_00695	gene
+KMMEGMKF_00696	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+KMMEGMKF_00696	gene	teaD
+KMMEGMKF_00697	CDS	typA	GTP-binding protein TypA/BipA
+KMMEGMKF_00697	gene	typA
+KMMEGMKF_00698	CDS	hypothetical protein
+KMMEGMKF_00698	gene
+KMMEGMKF_00699	CDS	hypothetical protein
+KMMEGMKF_00699	gene
+KMMEGMKF_00700	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+KMMEGMKF_00700	gene	upp
+KMMEGMKF_00701	CDS	hypothetical protein
+KMMEGMKF_00701	gene
+KMMEGMKF_00702	CDS	potE_2	Putrescine transporter PotE
+KMMEGMKF_00702	gene	potE_2
+KMMEGMKF_00703	CDS	hypothetical protein
+KMMEGMKF_00703	gene
+KMMEGMKF_00704	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+KMMEGMKF_00704	gene	act
+KMMEGMKF_00705	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+KMMEGMKF_00705	gene	dut
+KMMEGMKF_00706	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+KMMEGMKF_00706	gene	pnp
+KMMEGMKF_00707	CDS	rpsO	30S ribosomal protein S15
+KMMEGMKF_00707	gene	rpsO
+KMMEGMKF_00708	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+KMMEGMKF_00708	gene	yxdL
+KMMEGMKF_00709	CDS	hypothetical protein
+KMMEGMKF_00709	gene
+KMMEGMKF_00710	CDS	hypothetical protein
+KMMEGMKF_00710	gene
+KMMEGMKF_00711	CDS	hypothetical protein
+KMMEGMKF_00711	gene
+KMMEGMKF_00712	CDS	uvrC	UvrABC system protein C
+KMMEGMKF_00712	gene	uvrC
+KMMEGMKF_00713	CDS	uvrA	UvrABC system protein A
+KMMEGMKF_00713	gene	uvrA
+KMMEGMKF_00714	CDS	uvrB	UvrABC system protein B
+KMMEGMKF_00714	gene	uvrB
+KMMEGMKF_00715	CDS	hypothetical protein
+KMMEGMKF_00715	gene
+KMMEGMKF_00716	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+KMMEGMKF_00716	gene	gatB
+KMMEGMKF_00717	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+KMMEGMKF_00717	gene	gatA
+KMMEGMKF_00718	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+KMMEGMKF_00718	gene	gatC
+KMMEGMKF_00719	CDS	ligA	6.5.1.2	DNA ligase
+KMMEGMKF_00719	gene	ligA
+KMMEGMKF_00720	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+KMMEGMKF_00720	gene	pcrA
+KMMEGMKF_00721	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+KMMEGMKF_00721	gene	ppaC
+KMMEGMKF_00722	CDS	bepE	Efflux pump membrane transporter BepE
+KMMEGMKF_00722	gene	bepE
+KMMEGMKF_00723	CDS	bepF	Efflux pump periplasmic linker BepF
+KMMEGMKF_00723	gene	bepF
+KMMEGMKF_00724	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+KMMEGMKF_00724	gene	mnmG
+KMMEGMKF_00725	CDS	hypothetical protein
+KMMEGMKF_00725	gene
+KMMEGMKF_00726	CDS	hypothetical protein
+KMMEGMKF_00726	gene
+KMMEGMKF_00727	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+KMMEGMKF_00727	gene	tyrA
+KMMEGMKF_00728	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+KMMEGMKF_00728	gene	aroB
+KMMEGMKF_00729	tRNA	tRNA-Arg(cct)
+KMMEGMKF_00729	gene
+KMMEGMKF_00730	CDS	hypothetical protein
+KMMEGMKF_00730	gene
+KMMEGMKF_00731	CDS	hypothetical protein
+KMMEGMKF_00731	gene
+KMMEGMKF_00732	CDS	hypothetical protein
+KMMEGMKF_00732	gene
+KMMEGMKF_00733	CDS	hypothetical protein
+KMMEGMKF_00733	gene
+KMMEGMKF_00734	CDS	hypothetical protein
+KMMEGMKF_00734	gene
+KMMEGMKF_00735	CDS	rfaF	2.-.-.-	ADP-heptose--LPS heptosyltransferase 2
+KMMEGMKF_00735	gene	rfaF
+KMMEGMKF_00736	CDS	hldE	Bifunctional protein HldE
+KMMEGMKF_00736	gene	hldE
+KMMEGMKF_00737	CDS	hldD	5.1.3.20	ADP-L-glycero-D-manno-heptose-6-epimerase
+KMMEGMKF_00737	gene	hldD
+KMMEGMKF_00738	CDS	hypothetical protein
+KMMEGMKF_00738	gene
+KMMEGMKF_00739	CDS	hypothetical protein
+KMMEGMKF_00739	gene
+KMMEGMKF_00740	CDS	hypothetical protein
+KMMEGMKF_00740	gene
+KMMEGMKF_00741	CDS	hypothetical protein
+KMMEGMKF_00741	gene
+KMMEGMKF_00742	CDS	gtf1	2.4.1.-	Glycosyltransferase Gtf1
+KMMEGMKF_00742	gene	gtf1
+KMMEGMKF_00743	CDS	hypothetical protein
+KMMEGMKF_00743	gene
+KMMEGMKF_00744	CDS	hypothetical protein
+KMMEGMKF_00744	gene
+KMMEGMKF_00745	CDS	yvgN	1.1.1.-	Glyoxal reductase
+KMMEGMKF_00745	gene	yvgN
+KMMEGMKF_00746	CDS	hypothetical protein
+KMMEGMKF_00746	gene
+KMMEGMKF_00747	CDS	ata_1	Adhesin Ata autotransporter
+KMMEGMKF_00747	gene	ata_1
+KMMEGMKF_00748	CDS	hypothetical protein
+KMMEGMKF_00748	gene
+KMMEGMKF_00749	CDS	ata_2	Adhesin Ata autotransporter
+KMMEGMKF_00749	gene	ata_2
+KMMEGMKF_00750	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+KMMEGMKF_00750	gene	korA
+KMMEGMKF_00751	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+KMMEGMKF_00751	gene	korB
+KMMEGMKF_00752	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+KMMEGMKF_00752	gene	esiB_1
+KMMEGMKF_00753	CDS	yigZ	IMPACT family member YigZ
+KMMEGMKF_00753	gene	yigZ
+KMMEGMKF_00754	CDS	alsT_1	Amino-acid carrier protein AlsT
+KMMEGMKF_00754	gene	alsT_1
+KMMEGMKF_00755	CDS	orr	5.1.1.12	Ornithine racemase
+KMMEGMKF_00755	gene	orr
+KMMEGMKF_00756	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+KMMEGMKF_00756	gene	frp
+KMMEGMKF_00757	CDS	hypothetical protein
+KMMEGMKF_00757	gene
+KMMEGMKF_00758	CDS	hypothetical protein
+KMMEGMKF_00758	gene
+KMMEGMKF_00759	CDS	acrR	HTH-type transcriptional regulator AcrR
+KMMEGMKF_00759	gene	acrR
+KMMEGMKF_00760	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+KMMEGMKF_00760	gene	corC_2
+KMMEGMKF_00761	CDS	hypothetical protein
+KMMEGMKF_00761	gene
+KMMEGMKF_00762	CDS	yfiY_2	putative siderophore-binding lipoprotein YfiY
+KMMEGMKF_00762	gene	yfiY_2
+KMMEGMKF_00763	CDS	hypothetical protein
+KMMEGMKF_00763	gene
+KMMEGMKF_00764	CDS	hypothetical protein
+KMMEGMKF_00764	gene
+KMMEGMKF_00765	CDS	hypothetical protein
+KMMEGMKF_00765	gene
+KMMEGMKF_00766	CDS	mepA	Multidrug export protein MepA
+KMMEGMKF_00766	gene	mepA
+KMMEGMKF_00767	CDS	hopD2	3.1.3.48	Effector protein hopD2
+KMMEGMKF_00767	gene	hopD2
+KMMEGMKF_00768	CDS	hypothetical protein
+KMMEGMKF_00768	gene
+KMMEGMKF_00769	CDS	hypothetical protein
+KMMEGMKF_00769	gene
+KMMEGMKF_00770	CDS	hypothetical protein
+KMMEGMKF_00770	gene
+KMMEGMKF_00771	CDS	hypothetical protein
+KMMEGMKF_00771	gene
+KMMEGMKF_00772	CDS	hypothetical protein
+KMMEGMKF_00772	gene
+KMMEGMKF_00773	CDS	hypothetical protein
+KMMEGMKF_00773	gene
+KMMEGMKF_00774	CDS	hypothetical protein
+KMMEGMKF_00774	gene
+KMMEGMKF_00775	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+KMMEGMKF_00775	gene	rlmCD
+KMMEGMKF_00776	CDS	hypothetical protein
+KMMEGMKF_00776	gene
+KMMEGMKF_00777	CDS	hadI_1	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+KMMEGMKF_00777	gene	hadI_1
+KMMEGMKF_00778	CDS	fcuA	Ferrichrome receptor FcuA
+KMMEGMKF_00778	gene	fcuA
+KMMEGMKF_00779	CDS	hypothetical protein
+KMMEGMKF_00779	gene
+KMMEGMKF_00780	CDS	mta	HTH-type transcriptional activator mta
+KMMEGMKF_00780	gene	mta
+KMMEGMKF_00781	CDS	hypothetical protein
+KMMEGMKF_00781	gene
+KMMEGMKF_00782	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+KMMEGMKF_00782	gene	yfbR
+KMMEGMKF_00783	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+KMMEGMKF_00783	gene	thiD
+KMMEGMKF_00784	CDS	hypothetical protein
+KMMEGMKF_00784	gene
+KMMEGMKF_00785	CDS	hypothetical protein
+KMMEGMKF_00785	gene
+KMMEGMKF_00786	CDS	hypothetical protein
+KMMEGMKF_00786	gene
+KMMEGMKF_00787	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+KMMEGMKF_00787	gene	purA
+KMMEGMKF_00788	tRNA	tRNA-Gly(ccc)
+KMMEGMKF_00788	gene
+KMMEGMKF_00789	CDS	hypothetical protein
+KMMEGMKF_00789	gene
+KMMEGMKF_00790	CDS	yjiG	Inner membrane protein YjiG
+KMMEGMKF_00790	gene	yjiG
+KMMEGMKF_00791	CDS	yxeP_3	3.-.-.-	putative hydrolase YxeP
+KMMEGMKF_00791	gene	yxeP_3
+KMMEGMKF_00792	CDS	hypothetical protein
+KMMEGMKF_00792	gene
+KMMEGMKF_00793	CDS	hypothetical protein
+KMMEGMKF_00793	gene
+KMMEGMKF_00794	CDS	hypothetical protein
+KMMEGMKF_00794	gene
+KMMEGMKF_00795	CDS	hypothetical protein
+KMMEGMKF_00795	gene
+KMMEGMKF_00796	CDS	hypothetical protein
+KMMEGMKF_00796	gene
+KMMEGMKF_00797	CDS	hypothetical protein
+KMMEGMKF_00797	gene
+KMMEGMKF_00798	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+KMMEGMKF_00798	gene	rclA
+KMMEGMKF_00799	CDS	ygaZ	Inner membrane protein YgaZ
+KMMEGMKF_00799	gene	ygaZ
+KMMEGMKF_00800	CDS	hypothetical protein
+KMMEGMKF_00800	gene
+KMMEGMKF_00801	CDS	hypothetical protein
+KMMEGMKF_00801	gene
+KMMEGMKF_00802	CDS	hypothetical protein
+KMMEGMKF_00802	gene
+KMMEGMKF_00803	CDS	fyuA	Pesticin receptor
+KMMEGMKF_00803	gene	fyuA
+KMMEGMKF_00804	CDS	nikA_1	Nickel-binding periplasmic protein
+KMMEGMKF_00804	gene	nikA_1
+KMMEGMKF_00805	CDS	cmoM	2.1.1.-	tRNA 5-carboxymethoxyuridine methyltransferase
+KMMEGMKF_00805	gene	cmoM
+KMMEGMKF_00806	CDS	nikB_1	Nickel transport system permease protein NikB
+KMMEGMKF_00806	gene	nikB_1
+KMMEGMKF_00807	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+KMMEGMKF_00807	gene	gsiD_1
+KMMEGMKF_00808	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+KMMEGMKF_00808	gene	oppF_1
+KMMEGMKF_00809	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+KMMEGMKF_00809	gene	oppF_2
+KMMEGMKF_00810	CDS	hypothetical protein
+KMMEGMKF_00810	gene
+KMMEGMKF_00811	CDS	hypothetical protein
+KMMEGMKF_00811	gene
+KMMEGMKF_00812	CDS	hypothetical protein
+KMMEGMKF_00812	gene
+KMMEGMKF_00813	tRNA	tRNA-Thr(cgt)
+KMMEGMKF_00813	gene
+KMMEGMKF_00814	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+KMMEGMKF_00814	gene	ydfG
+KMMEGMKF_00815	CDS	hypothetical protein
+KMMEGMKF_00815	gene
+KMMEGMKF_00816	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+KMMEGMKF_00816	gene	patB
+KMMEGMKF_00817	CDS	hypothetical protein
+KMMEGMKF_00817	gene
+KMMEGMKF_00818	CDS	glnH_3	ABC transporter glutamine-binding protein GlnH
+KMMEGMKF_00818	gene	glnH_3
+KMMEGMKF_00819	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+KMMEGMKF_00819	gene	glnQ_2
+KMMEGMKF_00820	CDS	glnP_2	Glutamine transport system permease protein GlnP
+KMMEGMKF_00820	gene	glnP_2
+KMMEGMKF_00821	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+KMMEGMKF_00821	gene	glnM
+KMMEGMKF_00822	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+KMMEGMKF_00822	gene	nfrA2
+KMMEGMKF_00823	CDS	tcyJ	L-cystine-binding protein TcyJ
+KMMEGMKF_00823	gene	tcyJ
+KMMEGMKF_00824	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+KMMEGMKF_00824	gene	dus
+KMMEGMKF_00825	CDS	hypothetical protein
+KMMEGMKF_00825	gene
+KMMEGMKF_00826	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+KMMEGMKF_00826	gene	purE_1
+KMMEGMKF_00827	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+KMMEGMKF_00827	gene	purC
+KMMEGMKF_00828	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+KMMEGMKF_00828	gene	purF_2
+KMMEGMKF_00829	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+KMMEGMKF_00829	gene	purM
+KMMEGMKF_00830	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+KMMEGMKF_00830	gene	purN
+KMMEGMKF_00831	CDS	purH	Bifunctional purine biosynthesis protein PurH
+KMMEGMKF_00831	gene	purH
+KMMEGMKF_00832	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+KMMEGMKF_00832	gene	purD
+KMMEGMKF_00833	CDS	rpsT	30S ribosomal protein S20
+KMMEGMKF_00833	gene	rpsT
+KMMEGMKF_00834	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+KMMEGMKF_00834	gene	acpS
+KMMEGMKF_00835	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+KMMEGMKF_00835	gene	nnr
+KMMEGMKF_00836	CDS	comEC_2	ComE operon protein 3
+KMMEGMKF_00836	gene	comEC_2
+KMMEGMKF_00837	CDS	hypothetical protein
+KMMEGMKF_00837	gene
+KMMEGMKF_00838	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+KMMEGMKF_00838	gene	ddh
+KMMEGMKF_00839	tRNA	tRNA-Ser(gct)
+KMMEGMKF_00839	gene
+KMMEGMKF_00840	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+KMMEGMKF_00840	gene	potB
+KMMEGMKF_00841	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+KMMEGMKF_00841	gene	potA_1
+KMMEGMKF_00842	CDS	hypothetical protein
+KMMEGMKF_00842	gene
+KMMEGMKF_00843	CDS	hypothetical protein
+KMMEGMKF_00843	gene
+KMMEGMKF_00844	CDS	hypothetical protein
+KMMEGMKF_00844	gene
+KMMEGMKF_00845	CDS	hypothetical protein
+KMMEGMKF_00845	gene
+KMMEGMKF_00846	CDS	hypothetical protein
+KMMEGMKF_00846	gene
+KMMEGMKF_00847	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+KMMEGMKF_00847	gene	ulaF
+KMMEGMKF_00848	CDS	hypothetical protein
+KMMEGMKF_00848	gene
+KMMEGMKF_00849	CDS	mscL	Large-conductance mechanosensitive channel
+KMMEGMKF_00849	gene	mscL
+KMMEGMKF_00850	tRNA	tRNA-Leu(tag)
+KMMEGMKF_00850	gene
+KMMEGMKF_00851	CDS	hypothetical protein
+KMMEGMKF_00851	gene
+KMMEGMKF_00852	CDS	hypothetical protein
+KMMEGMKF_00852	gene
+KMMEGMKF_00853	CDS	hypothetical protein
+KMMEGMKF_00853	gene
+KMMEGMKF_00854	CDS	smtB	HTH-type transcriptional repressor SmtB
+KMMEGMKF_00854	gene	smtB
+KMMEGMKF_00855	CDS	hypothetical protein
+KMMEGMKF_00855	gene
+KMMEGMKF_00856	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+KMMEGMKF_00856	gene	cadA
+KMMEGMKF_00857	CDS	hypothetical protein
+KMMEGMKF_00857	gene
+KMMEGMKF_00858	CDS	hypothetical protein
+KMMEGMKF_00858	gene
+KMMEGMKF_00859	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+KMMEGMKF_00859	gene	clpX
+KMMEGMKF_00860	CDS	lon1	3.4.21.53	Lon protease 1
+KMMEGMKF_00860	gene	lon1
+KMMEGMKF_00861	CDS	engB	putative GTP-binding protein EngB
+KMMEGMKF_00861	gene	engB
+KMMEGMKF_00862	CDS	hypothetical protein
+KMMEGMKF_00862	gene
+KMMEGMKF_00863	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+KMMEGMKF_00863	gene	mtnW
+KMMEGMKF_00864	CDS	2.4.-.-	putative glycosyltransferase
+KMMEGMKF_00864	gene
+KMMEGMKF_00865	CDS	hypothetical protein
+KMMEGMKF_00865	gene
+KMMEGMKF_00866	CDS	hypothetical protein
+KMMEGMKF_00866	gene
+KMMEGMKF_00867	CDS	hypothetical protein
+KMMEGMKF_00867	gene
+KMMEGMKF_00868	CDS	hypothetical protein
+KMMEGMKF_00868	gene
+KMMEGMKF_00869	CDS	hypothetical protein
+KMMEGMKF_00869	gene
+KMMEGMKF_00870	CDS	hypothetical protein
+KMMEGMKF_00870	gene
+KMMEGMKF_00871	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+KMMEGMKF_00871	gene	braC
+KMMEGMKF_00872	CDS	hypothetical protein
+KMMEGMKF_00872	gene
+KMMEGMKF_00873	CDS	26 kDa periplasmic immunogenic protein
+KMMEGMKF_00873	gene
+KMMEGMKF_00874	CDS	rpmG2	50S ribosomal protein L33 2
+KMMEGMKF_00874	gene	rpmG2
+KMMEGMKF_00875	CDS	secE	Protein translocase subunit SecE
+KMMEGMKF_00875	gene	secE
+KMMEGMKF_00876	CDS	nusG	Transcription termination/antitermination protein NusG
+KMMEGMKF_00876	gene	nusG
+KMMEGMKF_00877	CDS	rplK	50S ribosomal protein L11
+KMMEGMKF_00877	gene	rplK
+KMMEGMKF_00878	CDS	rplA	50S ribosomal protein L1
+KMMEGMKF_00878	gene	rplA
+KMMEGMKF_00879	CDS	rplJ	50S ribosomal protein L10
+KMMEGMKF_00879	gene	rplJ
+KMMEGMKF_00880	CDS	rplL	50S ribosomal protein L7/L12
+KMMEGMKF_00880	gene	rplL
+KMMEGMKF_00881	CDS	Putative prophage phiRv2 integrase
+KMMEGMKF_00881	gene
+KMMEGMKF_00882	CDS	hypothetical protein
+KMMEGMKF_00882	gene
+KMMEGMKF_00883	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+KMMEGMKF_00883	gene	gdpP
+KMMEGMKF_00884	CDS	rplI	50S ribosomal protein L9
+KMMEGMKF_00884	gene	rplI
+KMMEGMKF_00885	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+KMMEGMKF_00885	gene	bioW
+KMMEGMKF_00886	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+KMMEGMKF_00886	gene	bioF
+KMMEGMKF_00887	CDS	hypothetical protein
+KMMEGMKF_00887	gene
+KMMEGMKF_00888	CDS	lon2	3.4.21.53	Lon protease 2
+KMMEGMKF_00888	gene	lon2
+KMMEGMKF_00889	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+KMMEGMKF_00889	gene	dnaC
+KMMEGMKF_00890	CDS	hypothetical protein
+KMMEGMKF_00890	gene
+KMMEGMKF_00891	CDS	Virulence protein
+KMMEGMKF_00891	gene
+KMMEGMKF_00892	CDS	hypothetical protein
+KMMEGMKF_00892	gene
+KMMEGMKF_00893	CDS	hypothetical protein
+KMMEGMKF_00893	gene
+KMMEGMKF_00894	CDS	putative transporter
+KMMEGMKF_00894	gene
+KMMEGMKF_00895	CDS	hypothetical protein
+KMMEGMKF_00895	gene
+KMMEGMKF_00896	CDS	hypothetical protein
+KMMEGMKF_00896	gene
+KMMEGMKF_00897	CDS	hypothetical protein
+KMMEGMKF_00897	gene
+KMMEGMKF_00898	CDS	hypothetical protein
+KMMEGMKF_00898	gene
+KMMEGMKF_00899	CDS	hypothetical protein
+KMMEGMKF_00899	gene
+KMMEGMKF_00900	CDS	hypothetical protein
+KMMEGMKF_00900	gene
+KMMEGMKF_00901	CDS	hypothetical protein
+KMMEGMKF_00901	gene
+KMMEGMKF_00902	CDS	yusV	putative siderophore transport system ATP-binding protein YusV
+KMMEGMKF_00902	gene	yusV
+KMMEGMKF_00903	CDS	hmuU_1	Hemin transport system permease protein HmuU
+KMMEGMKF_00903	gene	hmuU_1
+KMMEGMKF_00904	CDS	hypothetical protein
+KMMEGMKF_00904	gene
+KMMEGMKF_00905	CDS	hxuC	Heme/hemopexin utilization protein C
+KMMEGMKF_00905	gene	hxuC
+KMMEGMKF_00906	CDS	S-adenosyl-L-methionine-binding protein
+KMMEGMKF_00906	gene
+KMMEGMKF_00907	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+KMMEGMKF_00907	gene	apeB
+KMMEGMKF_00908	CDS	hypothetical protein
+KMMEGMKF_00908	gene
+KMMEGMKF_00909	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+KMMEGMKF_00909	gene	truA_2
+KMMEGMKF_00910	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+KMMEGMKF_00910	gene	yidA_2
+KMMEGMKF_00911	CDS	yvcJ	Nucleotide-binding protein YvcJ
+KMMEGMKF_00911	gene	yvcJ
+KMMEGMKF_00912	CDS	Gluconeogenesis factor
+KMMEGMKF_00912	gene
+KMMEGMKF_00913	CDS	whiA	Putative sporulation transcription regulator WhiA
+KMMEGMKF_00913	gene	whiA
+KMMEGMKF_00914	CDS	hypothetical protein
+KMMEGMKF_00914	gene
+KMMEGMKF_00915	CDS	hypothetical protein
+KMMEGMKF_00915	gene
+KMMEGMKF_00916	tRNA	tRNA-Thr(tgt)
+KMMEGMKF_00916	gene
+KMMEGMKF_00917	tRNA	tRNA-Tyr(gta)
+KMMEGMKF_00917	gene
+KMMEGMKF_00918	tRNA	tRNA-Met(cat)
+KMMEGMKF_00918	gene
+KMMEGMKF_00919	tRNA	tRNA-Thr(ggt)
+KMMEGMKF_00919	gene
+KMMEGMKF_00920	tRNA	tRNA-Met(cat)
+KMMEGMKF_00920	gene
+KMMEGMKF_00921	CDS	fusA	Elongation factor G
+KMMEGMKF_00921	gene	fusA
+KMMEGMKF_00922	CDS	rpsG	30S ribosomal protein S7
+KMMEGMKF_00922	gene	rpsG
+KMMEGMKF_00923	CDS	rpsL	30S ribosomal protein S12
+KMMEGMKF_00923	gene	rpsL
+KMMEGMKF_00924	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+KMMEGMKF_00924	gene	rplGB
+KMMEGMKF_00925	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+KMMEGMKF_00925	gene	fas6
+KMMEGMKF_00926	CDS	hypothetical protein
+KMMEGMKF_00926	gene
+KMMEGMKF_00927	CDS	hadI_2	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+KMMEGMKF_00927	gene	hadI_2
+KMMEGMKF_00928	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+KMMEGMKF_00928	gene	ybiH
+KMMEGMKF_00929	CDS	hypothetical protein
+KMMEGMKF_00929	gene
+KMMEGMKF_00930	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+KMMEGMKF_00930	gene	polC_3
+KMMEGMKF_00931	CDS	hypothetical protein
+KMMEGMKF_00931	gene
+KMMEGMKF_00932	CDS	hypothetical protein
+KMMEGMKF_00932	gene
+KMMEGMKF_00933	CDS	cstA	Carbon starvation protein A
+KMMEGMKF_00933	gene	cstA
+KMMEGMKF_00934	CDS	hypothetical protein
+KMMEGMKF_00934	gene
+KMMEGMKF_00935	CDS	hypothetical protein
+KMMEGMKF_00935	gene
+KMMEGMKF_00936	CDS	hypothetical protein
+KMMEGMKF_00936	gene
+KMMEGMKF_00937	CDS	hypothetical protein
+KMMEGMKF_00937	gene
+KMMEGMKF_00938	CDS	btuB_1	Vitamin B12 transporter BtuB
+KMMEGMKF_00938	gene	btuB_1
+KMMEGMKF_00939	CDS	hypothetical protein
+KMMEGMKF_00939	gene
+KMMEGMKF_00940	CDS	hypothetical protein
+KMMEGMKF_00940	gene
+KMMEGMKF_00941	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+KMMEGMKF_00941	gene	pfkA
+KMMEGMKF_00942	CDS	hypothetical protein
+KMMEGMKF_00942	gene
+KMMEGMKF_00943	CDS	aroL	2.7.1.71	Shikimate kinase 2
+KMMEGMKF_00943	gene	aroL
+KMMEGMKF_00944	CDS	hypothetical protein
+KMMEGMKF_00944	gene
+KMMEGMKF_00945	CDS	hypothetical protein
+KMMEGMKF_00945	gene
+KMMEGMKF_00946	CDS	hypothetical protein
+KMMEGMKF_00946	gene
+KMMEGMKF_00947	CDS	hypothetical protein
+KMMEGMKF_00947	gene
+KMMEGMKF_00948	CDS	hypothetical protein
+KMMEGMKF_00948	gene
+KMMEGMKF_00949	CDS	folA	1.5.1.3	Dihydrofolate reductase
+KMMEGMKF_00949	gene	folA
+KMMEGMKF_00950	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+KMMEGMKF_00950	gene	thyA1
+KMMEGMKF_00951	CDS	hypothetical protein
+KMMEGMKF_00951	gene
+KMMEGMKF_00952	CDS	bceA	Bacitracin export ATP-binding protein BceA
+KMMEGMKF_00952	gene	bceA
+KMMEGMKF_00953	CDS	hypothetical protein
+KMMEGMKF_00953	gene
+KMMEGMKF_00954	CDS	hypothetical protein
+KMMEGMKF_00954	gene
+KMMEGMKF_00955	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+KMMEGMKF_00955	gene	mnmE
+KMMEGMKF_00956	CDS	hypothetical protein
+KMMEGMKF_00956	gene
+KMMEGMKF_00957	CDS	hypothetical protein
+KMMEGMKF_00957	gene
+KMMEGMKF_00958	CDS	hypothetical protein
+KMMEGMKF_00958	gene
+KMMEGMKF_00959	CDS	hypothetical protein
+KMMEGMKF_00959	gene
+KMMEGMKF_00960	CDS	cat1	2.8.3.-	Succinyl-CoA:coenzyme A transferase
+KMMEGMKF_00960	gene	cat1
+KMMEGMKF_00961	CDS	mutB_3	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+KMMEGMKF_00961	gene	mutB_3
+KMMEGMKF_00962	CDS	scpA_1	5.4.99.2	Methylmalonyl-CoA mutase
+KMMEGMKF_00962	gene	scpA_1
+KMMEGMKF_00963	CDS	3.6.-.-	putative GTPase
+KMMEGMKF_00963	gene
+KMMEGMKF_00964	CDS	hypothetical protein
+KMMEGMKF_00964	gene
+KMMEGMKF_00965	CDS	pccB	6.4.1.3	Propionyl-CoA carboxylase beta chain
+KMMEGMKF_00965	gene	pccB
+KMMEGMKF_00966	CDS	hypothetical protein
+KMMEGMKF_00966	gene
+KMMEGMKF_00967	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+KMMEGMKF_00967	gene	gcdC
+KMMEGMKF_00968	CDS	mutB_4	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+KMMEGMKF_00968	gene	mutB_4
+KMMEGMKF_00969	CDS	hypothetical protein
+KMMEGMKF_00969	gene
+KMMEGMKF_00970	CDS	alsT_2	Amino-acid carrier protein AlsT
+KMMEGMKF_00970	gene	alsT_2
+KMMEGMKF_00971	CDS	hypothetical protein
+KMMEGMKF_00971	gene
+KMMEGMKF_00972	CDS	rpsD	30S ribosomal protein S4
+KMMEGMKF_00972	gene	rpsD
+KMMEGMKF_00973	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+KMMEGMKF_00973	gene	speF_3
+KMMEGMKF_00974	CDS	scpA_2	Segregation and condensation protein A
+KMMEGMKF_00974	gene	scpA_2
+KMMEGMKF_00975	CDS	scpB	Segregation and condensation protein B
+KMMEGMKF_00975	gene	scpB
+KMMEGMKF_00976	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+KMMEGMKF_00976	gene	rluB
+KMMEGMKF_00977	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+KMMEGMKF_00977	gene	mnmC
+KMMEGMKF_00978	CDS	cmk	2.7.4.25	Cytidylate kinase
+KMMEGMKF_00978	gene	cmk
+KMMEGMKF_00979	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+KMMEGMKF_00979	gene	plsC
+KMMEGMKF_00980	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+KMMEGMKF_00980	gene	ispH
+KMMEGMKF_00981	CDS	bioY_1	Biotin transporter BioY
+KMMEGMKF_00981	gene	bioY_1
+KMMEGMKF_00982	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+KMMEGMKF_00982	gene	sodA
+KMMEGMKF_00983	tRNA	tRNA-Thr(cgt)
+KMMEGMKF_00983	gene
+KMMEGMKF_00984	CDS	hypothetical protein
+KMMEGMKF_00984	gene
+KMMEGMKF_00985	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+KMMEGMKF_00985	gene	rpoC
+KMMEGMKF_00986	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+KMMEGMKF_00986	gene	rpoB
+KMMEGMKF_00987	CDS	rd	1.-.-.-	Rubredoxin
+KMMEGMKF_00987	gene	rd
+KMMEGMKF_00988	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+KMMEGMKF_00988	gene	dfx
+KMMEGMKF_00989	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+KMMEGMKF_00989	gene	cfiB
+KMMEGMKF_00990	CDS	hypothetical protein
+KMMEGMKF_00990	gene
+KMMEGMKF_00991	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+KMMEGMKF_00991	gene	purE_2
+KMMEGMKF_00992	CDS	hypothetical protein
+KMMEGMKF_00992	gene
+KMMEGMKF_00993	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+KMMEGMKF_00993	gene	lpxC
+KMMEGMKF_00994	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+KMMEGMKF_00994	gene	fabZ
+KMMEGMKF_00995	CDS	hypothetical protein
+KMMEGMKF_00995	gene
+KMMEGMKF_00996	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+KMMEGMKF_00996	gene	lpxA
+KMMEGMKF_00997	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+KMMEGMKF_00997	gene	gabR
+KMMEGMKF_00998	CDS	hypothetical protein
+KMMEGMKF_00998	gene
+KMMEGMKF_00999	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+KMMEGMKF_00999	gene	draG
+KMMEGMKF_01000	CDS	hypothetical protein
+KMMEGMKF_01000	gene
+KMMEGMKF_01001	CDS	hypothetical protein
+KMMEGMKF_01001	gene
+KMMEGMKF_01002	CDS	doc	Toxin Doc
+KMMEGMKF_01002	gene	doc
+KMMEGMKF_01003	CDS	hypothetical protein
+KMMEGMKF_01003	gene
+KMMEGMKF_01004	CDS	atpE	ATP synthase subunit c
+KMMEGMKF_01004	gene	atpE
+KMMEGMKF_01005	CDS	atpB	ATP synthase subunit a
+KMMEGMKF_01005	gene	atpB
+KMMEGMKF_01006	CDS	hypothetical protein
+KMMEGMKF_01006	gene
+KMMEGMKF_01007	CDS	hypothetical protein
+KMMEGMKF_01007	gene
+KMMEGMKF_01008	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+KMMEGMKF_01008	gene	mnaA
+KMMEGMKF_01009	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+KMMEGMKF_01009	gene	tagO
+KMMEGMKF_01010	CDS	hypothetical protein
+KMMEGMKF_01010	gene
+KMMEGMKF_01011	CDS	yidC	Membrane protein insertase YidC
+KMMEGMKF_01011	gene	yidC
+KMMEGMKF_01012	CDS	yidD	Putative membrane protein insertion efficiency factor
+KMMEGMKF_01012	gene	yidD
+KMMEGMKF_01013	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+KMMEGMKF_01013	gene	rnpA
+KMMEGMKF_01014	CDS	rpmH	50S ribosomal protein L34
+KMMEGMKF_01014	gene	rpmH
+KMMEGMKF_01015	CDS	hypothetical protein
+KMMEGMKF_01015	gene
+KMMEGMKF_01016	CDS	modB_2	Molybdenum transport system permease protein ModB
+KMMEGMKF_01016	gene	modB_2
+KMMEGMKF_01017	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+KMMEGMKF_01017	gene	potA_2
+KMMEGMKF_01018	CDS	futA1_1	Iron uptake protein A1
+KMMEGMKF_01018	gene	futA1_1
+KMMEGMKF_01019	CDS	xanP	Xanthine permease XanP
+KMMEGMKF_01019	gene	xanP
+KMMEGMKF_01020	CDS	hypothetical protein
+KMMEGMKF_01020	gene
+KMMEGMKF_01021	CDS	hypothetical protein
+KMMEGMKF_01021	gene
+KMMEGMKF_01022	CDS	hypothetical protein
+KMMEGMKF_01022	gene
+KMMEGMKF_01023	CDS	hypothetical protein
+KMMEGMKF_01023	gene
+KMMEGMKF_01024	CDS	trxA_2	Thioredoxin
+KMMEGMKF_01024	gene	trxA_2
+KMMEGMKF_01025	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+KMMEGMKF_01025	gene	yddA
+KMMEGMKF_01026	CDS	hypothetical protein
+KMMEGMKF_01026	gene
+KMMEGMKF_01027	CDS	hypothetical protein
+KMMEGMKF_01027	gene
+KMMEGMKF_01028	CDS	hypothetical protein
+KMMEGMKF_01028	gene
+KMMEGMKF_01029	CDS	hypothetical protein
+KMMEGMKF_01029	gene
+KMMEGMKF_01030	CDS	vsr	3.1.-.-	Very short patch repair protein
+KMMEGMKF_01030	gene	vsr
+KMMEGMKF_01031	CDS	ecoRIIR	3.1.21.4	Type-2 restriction enzyme EcoRII
+KMMEGMKF_01031	gene	ecoRIIR
+KMMEGMKF_01032	CDS	dcm	2.1.1.37	DNA-cytosine methyltransferase
+KMMEGMKF_01032	gene	dcm
+KMMEGMKF_01033	CDS	hypothetical protein
+KMMEGMKF_01033	gene
+KMMEGMKF_01034	CDS	hypothetical protein
+KMMEGMKF_01034	gene
+KMMEGMKF_01035	CDS	nikA_2	Nickel-binding periplasmic protein
+KMMEGMKF_01035	gene	nikA_2
+KMMEGMKF_01036	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+KMMEGMKF_01036	gene	ddpC
+KMMEGMKF_01037	CDS	nikB_2	Nickel transport system permease protein NikB
+KMMEGMKF_01037	gene	nikB_2
+KMMEGMKF_01038	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+KMMEGMKF_01038	gene	yqfL
+KMMEGMKF_01039	CDS	ccpN	Transcriptional repressor CcpN
+KMMEGMKF_01039	gene	ccpN
+KMMEGMKF_01040	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+KMMEGMKF_01040	gene	ppsA
+KMMEGMKF_01041	CDS	putative transporter
+KMMEGMKF_01041	gene
+KMMEGMKF_01042	tRNA	tRNA-Gln(ttg)
+KMMEGMKF_01042	gene
+KMMEGMKF_01043	tRNA	tRNA-His(gtg)
+KMMEGMKF_01043	gene
+KMMEGMKF_01044	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+KMMEGMKF_01044	gene	fchA
+KMMEGMKF_01045	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+KMMEGMKF_01045	gene	gyrA
+KMMEGMKF_01046	CDS	hypothetical protein
+KMMEGMKF_01046	gene
+KMMEGMKF_01047	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+KMMEGMKF_01047	gene	cpdA_1
+KMMEGMKF_01048	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+KMMEGMKF_01048	gene	mutY
+KMMEGMKF_01049	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+KMMEGMKF_01049	gene	mutX
+KMMEGMKF_01050	CDS	hypothetical protein
+KMMEGMKF_01050	gene
+KMMEGMKF_01051	CDS	hypothetical protein
+KMMEGMKF_01051	gene
+KMMEGMKF_01052	CDS	hypothetical protein
+KMMEGMKF_01052	gene
+KMMEGMKF_01053	CDS	hypothetical protein
+KMMEGMKF_01053	gene
+KMMEGMKF_01054	CDS	hypothetical protein
+KMMEGMKF_01054	gene
+KMMEGMKF_01055	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+KMMEGMKF_01055	gene	bcrC
+KMMEGMKF_01056	CDS	hypothetical protein
+KMMEGMKF_01056	gene
+KMMEGMKF_01057	CDS	hypothetical protein
+KMMEGMKF_01057	gene
+KMMEGMKF_01058	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+KMMEGMKF_01058	gene	oppF_3
+KMMEGMKF_01059	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+KMMEGMKF_01059	gene	oppD_2
+KMMEGMKF_01060	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+KMMEGMKF_01060	gene	yfkO
+KMMEGMKF_01061	CDS	hypothetical protein
+KMMEGMKF_01061	gene
+KMMEGMKF_01062	CDS	Oxalate-binding protein
+KMMEGMKF_01062	gene
+KMMEGMKF_01063	CDS	fbiB_1	6.3.2.31	Coenzyme F420:L-glutamate ligase
+KMMEGMKF_01063	gene	fbiB_1
+KMMEGMKF_01064	CDS	fbiB_2	6.3.2.31	Coenzyme F420:L-glutamate ligase
+KMMEGMKF_01064	gene	fbiB_2
+KMMEGMKF_01065	CDS	2.3.1.-	Acetyltransferase
+KMMEGMKF_01065	gene
+KMMEGMKF_01066	CDS	hypothetical protein
+KMMEGMKF_01066	gene
+KMMEGMKF_01067	CDS	hypothetical protein
+KMMEGMKF_01067	gene
+KMMEGMKF_01068	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+KMMEGMKF_01068	gene	tcyL_1
+KMMEGMKF_01069	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+KMMEGMKF_01069	gene	tcyL_2
+KMMEGMKF_01070	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+KMMEGMKF_01070	gene	tcyC
+KMMEGMKF_01071	CDS	hypothetical protein
+KMMEGMKF_01071	gene
+KMMEGMKF_01072	CDS	odh	1.5.1.28	Opine dehydrogenase
+KMMEGMKF_01072	gene	odh
+KMMEGMKF_01073	CDS	hypothetical protein
+KMMEGMKF_01073	gene
+KMMEGMKF_01074	CDS	yfdC	Inner membrane protein YfdC
+KMMEGMKF_01074	gene	yfdC
+KMMEGMKF_01075	CDS	hypothetical protein
+KMMEGMKF_01075	gene
+KMMEGMKF_01076	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+KMMEGMKF_01076	gene	siaM
+KMMEGMKF_01077	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+KMMEGMKF_01077	gene	apeA
+KMMEGMKF_01078	CDS	hypothetical protein
+KMMEGMKF_01078	gene
+KMMEGMKF_01079	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+KMMEGMKF_01079	gene	gcdB_1
+KMMEGMKF_01080	CDS	hypothetical protein
+KMMEGMKF_01080	gene
+KMMEGMKF_01081	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+KMMEGMKF_01081	gene	msrAB_1
+KMMEGMKF_01082	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+KMMEGMKF_01082	gene	msrAB_2
+KMMEGMKF_01083	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+KMMEGMKF_01083	gene	dsbD
+KMMEGMKF_01084	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+KMMEGMKF_01084	gene	gcdB_2
+KMMEGMKF_01085	CDS	hypothetical protein
+KMMEGMKF_01085	gene
+KMMEGMKF_01086	CDS	hypothetical protein
+KMMEGMKF_01086	gene
+KMMEGMKF_01087	CDS	bioY_2	Biotin transporter BioY
+KMMEGMKF_01087	gene	bioY_2
+KMMEGMKF_01088	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+KMMEGMKF_01088	gene	bioD1
+KMMEGMKF_01089	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+KMMEGMKF_01089	gene	bioA
+KMMEGMKF_01090	CDS	flK_2	3.1.2.29	Fluoroacetyl-CoA thioesterase
+KMMEGMKF_01090	gene	flK_2
+KMMEGMKF_01091	CDS	hypothetical protein
+KMMEGMKF_01091	gene
+KMMEGMKF_01092	CDS	gcdB_3	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+KMMEGMKF_01092	gene	gcdB_3
+KMMEGMKF_01093	CDS	ypdB	Transcriptional regulatory protein YpdB
+KMMEGMKF_01093	gene	ypdB
+KMMEGMKF_01094	CDS	ypdA	2.7.13.3	Sensor histidine kinase YpdA
+KMMEGMKF_01094	gene	ypdA
+KMMEGMKF_01095	CDS	hypothetical protein
+KMMEGMKF_01095	gene
+KMMEGMKF_01096	CDS	hypothetical protein
+KMMEGMKF_01096	gene
+KMMEGMKF_01097	CDS	hypothetical protein
+KMMEGMKF_01097	gene
+KMMEGMKF_01098	CDS	slpA	S-layer protein SlpA
+KMMEGMKF_01098	gene	slpA
+KMMEGMKF_01099	CDS	hypothetical protein
+KMMEGMKF_01099	gene
+KMMEGMKF_01100	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+KMMEGMKF_01100	gene	esiB_2
+KMMEGMKF_01101	CDS	zupT	Zinc transporter ZupT
+KMMEGMKF_01101	gene	zupT
+KMMEGMKF_01102	CDS	hypothetical protein
+KMMEGMKF_01102	gene
+KMMEGMKF_01103	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+KMMEGMKF_01103	gene	argS
+KMMEGMKF_01104	CDS	pyrG	6.3.4.2	CTP synthase
+KMMEGMKF_01104	gene	pyrG
+KMMEGMKF_01105	CDS	hypothetical protein
+KMMEGMKF_01105	gene
+KMMEGMKF_01106	CDS	hypothetical protein
+KMMEGMKF_01106	gene
+KMMEGMKF_01107	CDS	dinB	2.7.7.7	DNA polymerase IV
+KMMEGMKF_01107	gene	dinB
+KMMEGMKF_01108	CDS	pepT	3.4.11.4	Peptidase T
+KMMEGMKF_01108	gene	pepT
+KMMEGMKF_01109	CDS	hypothetical protein
+KMMEGMKF_01109	gene
+KMMEGMKF_01110	CDS	hypothetical protein
+KMMEGMKF_01110	gene
+KMMEGMKF_01111	CDS	hypothetical protein
+KMMEGMKF_01111	gene
+KMMEGMKF_01112	CDS	hypothetical protein
+KMMEGMKF_01112	gene
+KMMEGMKF_01113	CDS	hypothetical protein
+KMMEGMKF_01113	gene
+KMMEGMKF_01114	CDS	hypothetical protein
+KMMEGMKF_01114	gene
+KMMEGMKF_01115	CDS	hypothetical protein
+KMMEGMKF_01115	gene
+KMMEGMKF_01116	CDS	hypothetical protein
+KMMEGMKF_01116	gene
+KMMEGMKF_01117	CDS	hypothetical protein
+KMMEGMKF_01117	gene
+KMMEGMKF_01118	CDS	hypothetical protein
+KMMEGMKF_01118	gene
+KMMEGMKF_01119	CDS	hypothetical protein
+KMMEGMKF_01119	gene
+KMMEGMKF_01120	CDS	hypothetical protein
+KMMEGMKF_01120	gene
+KMMEGMKF_01121	CDS	perR	Transcriptional regulator PerR
+KMMEGMKF_01121	gene	perR
+KMMEGMKF_01122	CDS	hypothetical protein
+KMMEGMKF_01122	gene
+KMMEGMKF_01123	CDS	psaA	Manganese ABC transporter substrate-binding lipoprotein
+KMMEGMKF_01123	gene	psaA
+KMMEGMKF_01124	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+KMMEGMKF_01124	gene	znuC_1
+KMMEGMKF_01125	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+KMMEGMKF_01125	gene	znuB
+KMMEGMKF_01126	CDS	hypothetical protein
+KMMEGMKF_01126	gene
+KMMEGMKF_01127	CDS	mleA	4.1.1.101	Malolactic enzyme
+KMMEGMKF_01127	gene	mleA
+KMMEGMKF_01128	CDS	hypothetical protein
+KMMEGMKF_01128	gene
+KMMEGMKF_01129	CDS	hypothetical protein
+KMMEGMKF_01129	gene
+KMMEGMKF_01130	CDS	hypothetical protein
+KMMEGMKF_01130	gene
+KMMEGMKF_01131	CDS	hypothetical protein
+KMMEGMKF_01131	gene
+KMMEGMKF_01132	CDS	hypothetical protein
+KMMEGMKF_01132	gene
+KMMEGMKF_01133	CDS	omp-alpha	Outer membrane protein alpha
+KMMEGMKF_01133	gene	omp-alpha
+KMMEGMKF_01134	CDS	hypothetical protein
+KMMEGMKF_01134	gene
+KMMEGMKF_01135	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+KMMEGMKF_01135	gene	cobB
+KMMEGMKF_01136	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+KMMEGMKF_01136	gene	rluD_2
+KMMEGMKF_01137	CDS	hypothetical protein
+KMMEGMKF_01137	gene
+KMMEGMKF_01138	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+KMMEGMKF_01138	gene	cpdA_2
+KMMEGMKF_01139	CDS	hypothetical protein
+KMMEGMKF_01139	gene
+KMMEGMKF_01140	CDS	fliY_2	L-cystine-binding protein FliY
+KMMEGMKF_01140	gene	fliY_2
+KMMEGMKF_01141	CDS	artQ	Arginine transport system permease protein ArtQ
+KMMEGMKF_01141	gene	artQ
+KMMEGMKF_01142	CDS	occP	Octopine permease ATP-binding protein P
+KMMEGMKF_01142	gene	occP
+KMMEGMKF_01143	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+KMMEGMKF_01143	gene	loiP
+KMMEGMKF_01144	CDS	hypothetical protein
+KMMEGMKF_01144	gene
+KMMEGMKF_01145	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+KMMEGMKF_01145	gene	rebM
+KMMEGMKF_01146	CDS	divIVA	Septum site-determining protein DivIVA
+KMMEGMKF_01146	gene	divIVA
+KMMEGMKF_01147	CDS	hypothetical protein
+KMMEGMKF_01147	gene
+KMMEGMKF_01148	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+KMMEGMKF_01148	gene	proC
+KMMEGMKF_01149	CDS	sepF_1	Cell division protein SepF
+KMMEGMKF_01149	gene	sepF_1
+KMMEGMKF_01150	CDS	sepF_2	Cell division protein SepF
+KMMEGMKF_01150	gene	sepF_2
+KMMEGMKF_01151	CDS	hypothetical protein
+KMMEGMKF_01151	gene
+KMMEGMKF_01152	CDS	hypothetical protein
+KMMEGMKF_01152	gene
+KMMEGMKF_01153	CDS	hypothetical protein
+KMMEGMKF_01153	gene
+KMMEGMKF_01154	CDS	exbB_2	Biopolymer transport protein ExbB
+KMMEGMKF_01154	gene	exbB_2
+KMMEGMKF_01155	CDS	hypothetical protein
+KMMEGMKF_01155	gene
+KMMEGMKF_01156	CDS	hypothetical protein
+KMMEGMKF_01156	gene
+KMMEGMKF_01157	CDS	hypothetical protein
+KMMEGMKF_01157	gene
+KMMEGMKF_01158	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+KMMEGMKF_01158	gene	glyS
+KMMEGMKF_01159	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+KMMEGMKF_01159	gene	glyQ
+KMMEGMKF_01160	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+KMMEGMKF_01160	gene	polC_4
+KMMEGMKF_01161	CDS	hypothetical protein
+KMMEGMKF_01161	gene
+KMMEGMKF_01162	CDS	hypothetical protein
+KMMEGMKF_01162	gene
+KMMEGMKF_01163	CDS	hypothetical protein
+KMMEGMKF_01163	gene
+KMMEGMKF_01164	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+KMMEGMKF_01164	gene	ydcU
+KMMEGMKF_01165	CDS	futA1_2	Iron uptake protein A1
+KMMEGMKF_01165	gene	futA1_2
+KMMEGMKF_01166	CDS	pbpF_2	Penicillin-binding protein 1F
+KMMEGMKF_01166	gene	pbpF_2
+KMMEGMKF_01167	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+KMMEGMKF_01167	gene	nrdD
+KMMEGMKF_01168	CDS	hypothetical protein
+KMMEGMKF_01168	gene
+KMMEGMKF_01169	CDS	gsiC	Glutathione transport system permease protein GsiC
+KMMEGMKF_01169	gene	gsiC
+KMMEGMKF_01170	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+KMMEGMKF_01170	gene	gsiD_2
+KMMEGMKF_01171	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+KMMEGMKF_01171	gene	ddpA_2
+KMMEGMKF_01172	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+KMMEGMKF_01172	gene	oppD_3
+KMMEGMKF_01173	CDS	oppF_4	Oligopeptide transport ATP-binding protein OppF
+KMMEGMKF_01173	gene	oppF_4
+KMMEGMKF_01174	CDS	btuB_2	Vitamin B12 transporter BtuB
+KMMEGMKF_01174	gene	btuB_2
+KMMEGMKF_01175	CDS	hypothetical protein
+KMMEGMKF_01175	gene
+KMMEGMKF_01176	CDS	hypothetical protein
+KMMEGMKF_01176	gene
+KMMEGMKF_01177	CDS	gltC_2	HTH-type transcriptional regulator GltC
+KMMEGMKF_01177	gene	gltC_2
+KMMEGMKF_01178	CDS	hypothetical protein
+KMMEGMKF_01178	gene
+KMMEGMKF_01179	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+KMMEGMKF_01179	gene	cdaA
+KMMEGMKF_01180	CDS	cdaR	CdaA regulatory protein CdaR
+KMMEGMKF_01180	gene	cdaR
+KMMEGMKF_01181	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+KMMEGMKF_01181	gene	glmM
+KMMEGMKF_01182	CDS	hypothetical protein
+KMMEGMKF_01182	gene
+KMMEGMKF_01183	CDS	arfA	Peptidoglycan-binding protein ArfA
+KMMEGMKF_01183	gene	arfA
+KMMEGMKF_01184	CDS	GTP cyclohydrolase 1 type 2 
+KMMEGMKF_01184	gene
+KMMEGMKF_01185	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+KMMEGMKF_01185	gene	gph
+KMMEGMKF_01186	CDS	sglT	Sodium/glucose cotransporter
+KMMEGMKF_01186	gene	sglT
+KMMEGMKF_01187	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+KMMEGMKF_01187	gene	soj
+KMMEGMKF_01188	CDS	parB	putative chromosome-partitioning protein ParB
+KMMEGMKF_01188	gene	parB
+KMMEGMKF_01189	CDS	hypothetical protein
+KMMEGMKF_01189	gene
+KMMEGMKF_01190	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+KMMEGMKF_01190	gene	mepM
+KMMEGMKF_01191	CDS	hypothetical protein
+KMMEGMKF_01191	gene
+KMMEGMKF_01192	CDS	hypothetical protein
+KMMEGMKF_01192	gene
+KMMEGMKF_01193	CDS	hypothetical protein
+KMMEGMKF_01193	gene
+KMMEGMKF_01194	CDS	hypothetical protein
+KMMEGMKF_01194	gene
+KMMEGMKF_01195	CDS	btaE	Autotransporter adhesin BtaE
+KMMEGMKF_01195	gene	btaE
+KMMEGMKF_01196	CDS	hypothetical protein
+KMMEGMKF_01196	gene
+KMMEGMKF_01197	CDS	hypothetical protein
+KMMEGMKF_01197	gene
+KMMEGMKF_01198	CDS	ubiE	2.1.1.163	Ubiquinone/menaquinone biosynthesis C-methyltransferase UbiE
+KMMEGMKF_01198	gene	ubiE
+KMMEGMKF_01199	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+KMMEGMKF_01199	gene	ispE
+KMMEGMKF_01200	CDS	hypothetical protein
+KMMEGMKF_01200	gene
+KMMEGMKF_01201	CDS	hypothetical protein
+KMMEGMKF_01201	gene
+KMMEGMKF_01202	CDS	hypothetical protein
+KMMEGMKF_01202	gene
+KMMEGMKF_01203	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+KMMEGMKF_01203	gene	metQ_2
+KMMEGMKF_01204	CDS	ideR	Iron-dependent repressor IdeR
+KMMEGMKF_01204	gene	ideR
+KMMEGMKF_01205	CDS	alsT_3	Amino-acid carrier protein AlsT
+KMMEGMKF_01205	gene	alsT_3
+KMMEGMKF_01206	CDS	hypothetical protein
+KMMEGMKF_01206	gene
+KMMEGMKF_01207	CDS	alsT_4	Amino-acid carrier protein AlsT
+KMMEGMKF_01207	gene	alsT_4
+KMMEGMKF_01208	CDS	hypothetical protein
+KMMEGMKF_01208	gene
+KMMEGMKF_01209	CDS	hypothetical protein
+KMMEGMKF_01209	gene
+KMMEGMKF_01210	CDS	hypothetical protein
+KMMEGMKF_01210	gene
+KMMEGMKF_01211	CDS	hypothetical protein
+KMMEGMKF_01211	gene
+KMMEGMKF_01212	CDS	hypothetical protein
+KMMEGMKF_01212	gene
+KMMEGMKF_01213	CDS	hypothetical protein
+KMMEGMKF_01213	gene
+KMMEGMKF_01214	CDS	hypothetical protein
+KMMEGMKF_01214	gene
+KMMEGMKF_01215	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+KMMEGMKF_01215	gene
+KMMEGMKF_01216	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+KMMEGMKF_01216	gene	mggB
+KMMEGMKF_01217	CDS	hypothetical protein
+KMMEGMKF_01217	gene
+KMMEGMKF_01218	rRNA	5S ribosomal RNA
+KMMEGMKF_01218	gene
+KMMEGMKF_01219	CDS	yfmC	Fe(3+)-citrate-binding protein YfmC
+KMMEGMKF_01219	gene	yfmC
+KMMEGMKF_01220	CDS	fepC_1	Ferric enterobactin transport ATP-binding protein FepC
+KMMEGMKF_01220	gene	fepC_1
+KMMEGMKF_01221	CDS	hmuU_2	Hemin transport system permease protein HmuU
+KMMEGMKF_01221	gene	hmuU_2
+KMMEGMKF_01222	CDS	Barstar
+KMMEGMKF_01222	gene
+KMMEGMKF_01223	CDS	3.1.27.-	Ribonuclease
+KMMEGMKF_01223	gene
+KMMEGMKF_01224	CDS	gltC_3	HTH-type transcriptional regulator GltC
+KMMEGMKF_01224	gene	gltC_3
+KMMEGMKF_01225	CDS	tal	2.2.1.2	Transaldolase
+KMMEGMKF_01225	gene	tal
+KMMEGMKF_01226	CDS	hypothetical protein
+KMMEGMKF_01226	gene
+KMMEGMKF_01227	CDS	hypothetical protein
+KMMEGMKF_01227	gene
+KMMEGMKF_01228	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+KMMEGMKF_01228	gene	lcfB
+KMMEGMKF_01229	CDS	troA	Periplasmic zinc-binding protein TroA
+KMMEGMKF_01229	gene	troA
+KMMEGMKF_01230	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+KMMEGMKF_01230	gene	znuC_2
+KMMEGMKF_01231	CDS	mntB_1	Manganese transport system membrane protein MntB
+KMMEGMKF_01231	gene	mntB_1
+KMMEGMKF_01232	CDS	mntB_2	Manganese transport system membrane protein MntB
+KMMEGMKF_01232	gene	mntB_2
+KMMEGMKF_01233	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+KMMEGMKF_01233	gene	deoC
+KMMEGMKF_01234	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+KMMEGMKF_01234	gene	livF
+KMMEGMKF_01235	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+KMMEGMKF_01235	gene	opuBA_2
+KMMEGMKF_01236	CDS	hypothetical protein
+KMMEGMKF_01236	gene
+KMMEGMKF_01237	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+KMMEGMKF_01237	gene	livH
+KMMEGMKF_01238	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+KMMEGMKF_01238	gene	guaB_3
+KMMEGMKF_01239	CDS	tuf_2	Elongation factor Tu
+KMMEGMKF_01239	gene	tuf_2
+KMMEGMKF_01240	CDS	hypothetical protein
+KMMEGMKF_01240	gene
+KMMEGMKF_01241	CDS	hmuU_3	Hemin transport system permease protein HmuU
+KMMEGMKF_01241	gene	hmuU_3
+KMMEGMKF_01242	CDS	fepC_2	Ferric enterobactin transport ATP-binding protein FepC
+KMMEGMKF_01242	gene	fepC_2
+KMMEGMKF_01243	CDS	hypothetical protein
+KMMEGMKF_01243	gene
+KMMEGMKF_01244	CDS	rnjA	3.1.-.-	Ribonuclease J1
+KMMEGMKF_01244	gene	rnjA
+KMMEGMKF_01245	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+KMMEGMKF_01245	gene	recQ
+KMMEGMKF_01246	CDS	corA	Cobalt/magnesium transport protein CorA
+KMMEGMKF_01246	gene	corA
+KMMEGMKF_01247	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+KMMEGMKF_01247	gene	brnQ
+KMMEGMKF_01248	CDS	hypothetical protein
+KMMEGMKF_01248	gene
+KMMEGMKF_01249	CDS	hypothetical protein
+KMMEGMKF_01249	gene
+KMMEGMKF_01250	CDS	alsT_5	Amino-acid carrier protein AlsT
+KMMEGMKF_01250	gene	alsT_5
+KMMEGMKF_01251	CDS	hypothetical protein
+KMMEGMKF_01251	gene
+KMMEGMKF_01252	CDS	gltP	Proton/glutamate-aspartate symporter
+KMMEGMKF_01252	gene	gltP
+KMMEGMKF_01253	CDS	rhaS	HTH-type transcriptional activator RhaS
+KMMEGMKF_01253	gene	rhaS
+KMMEGMKF_01254	CDS	mrgA	Metalloregulation DNA-binding stress protein
+KMMEGMKF_01254	gene	mrgA
+KMMEGMKF_01255	CDS	hypothetical protein
+KMMEGMKF_01255	gene
+KMMEGMKF_01256	CDS	atpC	ATP synthase epsilon chain
+KMMEGMKF_01256	gene	atpC
+KMMEGMKF_01257	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+KMMEGMKF_01257	gene	atpD
+KMMEGMKF_01258	CDS	atpG	ATP synthase gamma chain
+KMMEGMKF_01258	gene	atpG
+KMMEGMKF_01259	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+KMMEGMKF_01259	gene	atpA
+KMMEGMKF_01260	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+KMMEGMKF_01260	gene	atpH
+KMMEGMKF_01261	CDS	atpF	ATP synthase subunit b
+KMMEGMKF_01261	gene	atpF
+KMMEGMKF_01262	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+KMMEGMKF_01262	gene	mtaB
+KMMEGMKF_01263	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+KMMEGMKF_01263	gene
+KMMEGMKF_01264	CDS	rpsU	30S ribosomal protein S21
+KMMEGMKF_01264	gene	rpsU
+KMMEGMKF_01265	CDS	hypothetical protein
+KMMEGMKF_01265	gene
+KMMEGMKF_01266	CDS	glnA	6.3.1.2	Glutamine synthetase
+KMMEGMKF_01266	gene	glnA
+KMMEGMKF_01267	CDS	hypothetical protein
+KMMEGMKF_01267	gene
+KMMEGMKF_01268	CDS	hypothetical protein
+KMMEGMKF_01268	gene
+KMMEGMKF_01269	CDS	xcpT	Type II secretion system protein G
+KMMEGMKF_01269	gene	xcpT
+KMMEGMKF_01270	tRNA	tRNA-Ser(gct)
+KMMEGMKF_01270	gene
+KMMEGMKF_01271	CDS	hypothetical protein
+KMMEGMKF_01271	gene
+KMMEGMKF_01272	CDS	hypothetical protein
+KMMEGMKF_01272	gene
+KMMEGMKF_01273	CDS	hypothetical protein
+KMMEGMKF_01273	gene
+KMMEGMKF_01274	CDS	pyrE	2.4.2.10	Orotate phosphoribosyltransferase
+KMMEGMKF_01274	gene	pyrE
+KMMEGMKF_01275	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+KMMEGMKF_01275	gene	guaA
+KMMEGMKF_01276	CDS	uraA	Uracil permease
+KMMEGMKF_01276	gene	uraA
+KMMEGMKF_01277	CDS	hypothetical protein
+KMMEGMKF_01277	gene
+KMMEGMKF_01278	CDS	btuB_3	Vitamin B12 transporter BtuB
+KMMEGMKF_01278	gene	btuB_3
+KMMEGMKF_01279	CDS	hypothetical protein
+KMMEGMKF_01279	gene
+KMMEGMKF_01280	CDS	hypothetical protein
+KMMEGMKF_01280	gene
+KMMEGMKF_01281	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+KMMEGMKF_01281	gene	lysS
+KMMEGMKF_01282	CDS	greA	Transcription elongation factor GreA
+KMMEGMKF_01282	gene	greA
+KMMEGMKF_01283	CDS	hypothetical protein
+KMMEGMKF_01283	gene
+KMMEGMKF_01284	CDS	hypothetical protein
+KMMEGMKF_01284	gene
+KMMEGMKF_01285	CDS	hypothetical protein
+KMMEGMKF_01285	gene
+KMMEGMKF_01286	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+KMMEGMKF_01286	gene	ileS
+KMMEGMKF_01287	CDS	hypothetical protein
+KMMEGMKF_01287	gene
+KMMEGMKF_01288	CDS	hypothetical protein
+KMMEGMKF_01288	gene
+KMMEGMKF_01289	CDS	hypothetical protein
+KMMEGMKF_01289	gene
+KMMEGMKF_01290	CDS	hypothetical protein
+KMMEGMKF_01290	gene
+KMMEGMKF_01291	CDS	hypothetical protein
+KMMEGMKF_01291	gene
+KMMEGMKF_01292	CDS	hypothetical protein
+KMMEGMKF_01292	gene
+KMMEGMKF_01293	CDS	hypothetical protein
+KMMEGMKF_01293	gene
+KMMEGMKF_01294	CDS	hypothetical protein
+KMMEGMKF_01294	gene
+KMMEGMKF_01295	CDS	hypothetical protein
+KMMEGMKF_01295	gene
+KMMEGMKF_01296	CDS	hypothetical protein
+KMMEGMKF_01296	gene
+KMMEGMKF_01297	CDS	yhjX	putative MFS-type transporter YhjX
+KMMEGMKF_01297	gene	yhjX
+KMMEGMKF_01298	CDS	cirA_1	Colicin I receptor
+KMMEGMKF_01298	gene	cirA_1
+KMMEGMKF_01299	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+KMMEGMKF_01299	gene	xpt
+KMMEGMKF_01300	CDS	ata_3	Adhesin Ata autotransporter
+KMMEGMKF_01300	gene	ata_3
+KMMEGMKF_01301	CDS	hypothetical protein
+KMMEGMKF_01301	gene
+KMMEGMKF_01302	CDS	cirA_2	Colicin I receptor
+KMMEGMKF_01302	gene	cirA_2
+KMMEGMKF_01303	CDS	hypothetical protein
+KMMEGMKF_01303	gene
+KMMEGMKF_01304	CDS	argG	6.3.4.5	Argininosuccinate synthase
+KMMEGMKF_01304	gene	argG
+KMMEGMKF_01305	CDS	argH	4.3.2.1	Argininosuccinate lyase
+KMMEGMKF_01305	gene	argH
+KMMEGMKF_01306	CDS	1.18.1.2	Ferredoxin--NADP reductase
+KMMEGMKF_01306	gene
+KMMEGMKF_01307	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+KMMEGMKF_01307	gene	ydcV
+KMMEGMKF_01308	CDS	inhA	4.2.1.103	Isonitrile hydratase
+KMMEGMKF_01308	gene	inhA
+KMMEGMKF_01309	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+KMMEGMKF_01309	gene	potD
+KMMEGMKF_01310	CDS	hypothetical protein
+KMMEGMKF_01310	gene
+KMMEGMKF_01311	CDS	hypothetical protein
+KMMEGMKF_01311	gene
+KMMEGMKF_01312	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+KMMEGMKF_01312	gene	yabJ
+KMMEGMKF_01313	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+KMMEGMKF_01313	gene	nfrA1
+KMMEGMKF_01314	CDS	hypothetical protein
+KMMEGMKF_01314	gene
+KMMEGMKF_01315	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+KMMEGMKF_01315	gene	madA
+KMMEGMKF_01316	CDS	hypothetical protein
+KMMEGMKF_01316	gene
+KMMEGMKF_01317	CDS	hypothetical protein
+KMMEGMKF_01317	gene
+KMMEGMKF_01318	CDS	hypothetical protein
+KMMEGMKF_01318	gene
+KMMEGMKF_01319	CDS	hypothetical protein
+KMMEGMKF_01319	gene
+KMMEGMKF_01320	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+KMMEGMKF_01320	gene	rsmG
+KMMEGMKF_01321	CDS	hypothetical protein
+KMMEGMKF_01321	gene
+KMMEGMKF_01322	CDS	18 kDa heat shock protein
+KMMEGMKF_01322	gene

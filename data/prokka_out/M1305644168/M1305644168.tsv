@@ -1,0 +1,1971 @@
+locus_tag	ftype	gene	EC_number	product
+KCNBOKBD_00001	CDS	hypothetical protein
+KCNBOKBD_00001	gene
+KCNBOKBD_00002	CDS	proS	6.1.1.15	Proline--tRNA ligase
+KCNBOKBD_00002	gene	proS
+KCNBOKBD_00003	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+KCNBOKBD_00003	gene	ispG
+KCNBOKBD_00004	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+KCNBOKBD_00004	gene	rasP
+KCNBOKBD_00005	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+KCNBOKBD_00005	gene	dxr
+KCNBOKBD_00006	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+KCNBOKBD_00006	gene	cdsA
+KCNBOKBD_00007	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+KCNBOKBD_00007	gene	uppS
+KCNBOKBD_00008	CDS	hypothetical protein
+KCNBOKBD_00008	gene
+KCNBOKBD_00009	CDS	frr	Ribosome-recycling factor
+KCNBOKBD_00009	gene	frr
+KCNBOKBD_00010	CDS	pyrH	2.7.4.22	Uridylate kinase
+KCNBOKBD_00010	gene	pyrH
+KCNBOKBD_00011	CDS	tsf	Elongation factor Ts
+KCNBOKBD_00011	gene	tsf
+KCNBOKBD_00012	CDS	rpsB	30S ribosomal protein S2
+KCNBOKBD_00012	gene	rpsB
+KCNBOKBD_00013	CDS	hypothetical protein
+KCNBOKBD_00013	gene
+KCNBOKBD_00014	CDS	recF	DNA replication and repair protein RecF
+KCNBOKBD_00014	gene	recF
+KCNBOKBD_00015	CDS	yhaO	putative metallophosphoesterase YhaO
+KCNBOKBD_00015	gene	yhaO
+KCNBOKBD_00016	CDS	hypothetical protein
+KCNBOKBD_00016	gene
+KCNBOKBD_00017	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+KCNBOKBD_00017	gene	yrrK
+KCNBOKBD_00018	CDS	hypothetical protein
+KCNBOKBD_00018	gene
+KCNBOKBD_00019	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+KCNBOKBD_00019	gene	alaS
+KCNBOKBD_00020	CDS	3.5.1.111	2-oxoglutaramate amidase
+KCNBOKBD_00020	gene
+KCNBOKBD_00021	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+KCNBOKBD_00021	gene	pgdS
+KCNBOKBD_00022	CDS	fieF	Ferrous-iron efflux pump FieF
+KCNBOKBD_00022	gene	fieF
+KCNBOKBD_00023	CDS	hypothetical protein
+KCNBOKBD_00023	gene
+KCNBOKBD_00024	CDS	hypothetical protein
+KCNBOKBD_00024	gene
+KCNBOKBD_00025	CDS	hypothetical protein
+KCNBOKBD_00025	gene
+KCNBOKBD_00026	CDS	hypothetical protein
+KCNBOKBD_00026	gene
+KCNBOKBD_00027	CDS	hypothetical protein
+KCNBOKBD_00027	gene
+KCNBOKBD_00028	CDS	serS	6.1.1.11	Serine--tRNA ligase
+KCNBOKBD_00028	gene	serS
+KCNBOKBD_00029	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+KCNBOKBD_00029	gene	rsmA
+KCNBOKBD_00030	CDS	rnmV	3.1.26.8	Ribonuclease M5
+KCNBOKBD_00030	gene	rnmV
+KCNBOKBD_00031	CDS	arlR	Response regulator ArlR
+KCNBOKBD_00031	gene	arlR
+KCNBOKBD_00032	CDS	eno	4.2.1.11	Enolase
+KCNBOKBD_00032	gene	eno
+KCNBOKBD_00033	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+KCNBOKBD_00033	gene	tpiA
+KCNBOKBD_00034	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+KCNBOKBD_00034	gene	pgk
+KCNBOKBD_00035	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+KCNBOKBD_00035	gene	gap1
+KCNBOKBD_00036	CDS	1.13.12.16	Nitronate monooxygenase
+KCNBOKBD_00036	gene
+KCNBOKBD_00037	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+KCNBOKBD_00037	gene	dapH
+KCNBOKBD_00038	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+KCNBOKBD_00038	gene	lysA
+KCNBOKBD_00039	CDS	glnH	Glutamine-binding periplasmic protein
+KCNBOKBD_00039	gene	glnH
+KCNBOKBD_00040	CDS	putative membrane protein
+KCNBOKBD_00040	gene
+KCNBOKBD_00041	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+KCNBOKBD_00041	gene	arnT_1
+KCNBOKBD_00042	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+KCNBOKBD_00042	gene	arnT_2
+KCNBOKBD_00043	CDS	hypothetical protein
+KCNBOKBD_00043	gene
+KCNBOKBD_00044	CDS	hypothetical protein
+KCNBOKBD_00044	gene
+KCNBOKBD_00045	CDS	cysG	Siroheme synthase
+KCNBOKBD_00045	gene	cysG
+KCNBOKBD_00046	CDS	csoR	Copper-sensing transcriptional repressor CsoR
+KCNBOKBD_00046	gene	csoR
+KCNBOKBD_00047	CDS	rnhB	3.1.26.4	Ribonuclease HII
+KCNBOKBD_00047	gene	rnhB
+KCNBOKBD_00048	CDS	rbgA	Ribosome biogenesis GTPase A
+KCNBOKBD_00048	gene	rbgA
+KCNBOKBD_00049	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+KCNBOKBD_00049	gene	pitA
+KCNBOKBD_00050	CDS	hypothetical protein
+KCNBOKBD_00050	gene
+KCNBOKBD_00051	CDS	rbr	Rubrerythrin
+KCNBOKBD_00051	gene	rbr
+KCNBOKBD_00052	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+KCNBOKBD_00052	gene	fpgS
+KCNBOKBD_00053	CDS	valS	6.1.1.9	Valine--tRNA ligase
+KCNBOKBD_00053	gene	valS
+KCNBOKBD_00054	CDS	ydjZ	TVP38/TMEM64 family inner membrane protein YdjZ
+KCNBOKBD_00054	gene	ydjZ
+KCNBOKBD_00055	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+KCNBOKBD_00055	gene	btuR
+KCNBOKBD_00056	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+KCNBOKBD_00056	gene	menI
+KCNBOKBD_00057	CDS	rnc	3.1.26.3	Ribonuclease 3
+KCNBOKBD_00057	gene	rnc
+KCNBOKBD_00058	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+KCNBOKBD_00058	gene	fabF
+KCNBOKBD_00059	CDS	acpP	Acyl carrier protein
+KCNBOKBD_00059	gene	acpP
+KCNBOKBD_00060	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+KCNBOKBD_00060	gene	fabG
+KCNBOKBD_00061	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+KCNBOKBD_00061	gene	fabD
+KCNBOKBD_00062	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+KCNBOKBD_00062	gene	fabH
+KCNBOKBD_00063	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+KCNBOKBD_00063	gene	plsX
+KCNBOKBD_00064	CDS	fapR	Transcription factor FapR
+KCNBOKBD_00064	gene	fapR
+KCNBOKBD_00065	CDS	hypothetical protein
+KCNBOKBD_00065	gene
+KCNBOKBD_00066	CDS	pyrE	2.4.2.10	Orotate phosphoribosyltransferase
+KCNBOKBD_00066	gene	pyrE
+KCNBOKBD_00067	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+KCNBOKBD_00067	gene	pyrF
+KCNBOKBD_00068	CDS	hypothetical protein
+KCNBOKBD_00068	gene
+KCNBOKBD_00069	CDS	hypothetical protein
+KCNBOKBD_00069	gene
+KCNBOKBD_00070	CDS	pgaB_1	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+KCNBOKBD_00070	gene	pgaB_1
+KCNBOKBD_00071	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+KCNBOKBD_00071	gene	cwlC
+KCNBOKBD_00072	CDS	hypothetical protein
+KCNBOKBD_00072	gene
+KCNBOKBD_00073	CDS	smpB	SsrA-binding protein
+KCNBOKBD_00073	gene	smpB
+KCNBOKBD_00074	CDS	rnr	3.1.13.1	Ribonuclease R
+KCNBOKBD_00074	gene	rnr
+KCNBOKBD_00075	CDS	secG	putative protein-export membrane protein SecG
+KCNBOKBD_00075	gene	secG
+KCNBOKBD_00076	CDS	hypothetical protein
+KCNBOKBD_00076	gene
+KCNBOKBD_00077	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+KCNBOKBD_00077	gene
+KCNBOKBD_00078	CDS	hypothetical protein
+KCNBOKBD_00078	gene
+KCNBOKBD_00079	CDS	hypothetical protein
+KCNBOKBD_00079	gene
+KCNBOKBD_00080	CDS	polA	2.7.7.7	DNA polymerase I
+KCNBOKBD_00080	gene	polA
+KCNBOKBD_00081	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+KCNBOKBD_00081	gene	coaE_1
+KCNBOKBD_00082	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+KCNBOKBD_00082	gene	slt
+KCNBOKBD_00083	CDS	hypothetical protein
+KCNBOKBD_00083	gene
+KCNBOKBD_00084	CDS	rimP	Ribosome maturation factor RimP
+KCNBOKBD_00084	gene	rimP
+KCNBOKBD_00085	CDS	nusA	Transcription termination/antitermination protein NusA
+KCNBOKBD_00085	gene	nusA
+KCNBOKBD_00086	CDS	hypothetical protein
+KCNBOKBD_00086	gene
+KCNBOKBD_00087	CDS	rplGA	putative ribosomal protein YlxQ
+KCNBOKBD_00087	gene	rplGA
+KCNBOKBD_00088	CDS	infB	Translation initiation factor IF-2
+KCNBOKBD_00088	gene	infB
+KCNBOKBD_00089	CDS	rbfA	Ribosome-binding factor A
+KCNBOKBD_00089	gene	rbfA
+KCNBOKBD_00090	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+KCNBOKBD_00090	gene	nrnA
+KCNBOKBD_00091	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+KCNBOKBD_00091	gene	truB
+KCNBOKBD_00092	CDS	ribF	Riboflavin biosynthesis protein RibF
+KCNBOKBD_00092	gene	ribF
+KCNBOKBD_00093	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+KCNBOKBD_00093	gene	lysN
+KCNBOKBD_00094	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+KCNBOKBD_00094	gene	ghrB
+KCNBOKBD_00095	CDS	hypothetical protein
+KCNBOKBD_00095	gene
+KCNBOKBD_00096	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+KCNBOKBD_00096	gene	bacC
+KCNBOKBD_00097	CDS	hypothetical protein
+KCNBOKBD_00097	gene
+KCNBOKBD_00098	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+KCNBOKBD_00098	gene	rpfG
+KCNBOKBD_00099	CDS	hypothetical protein
+KCNBOKBD_00099	gene
+KCNBOKBD_00100	CDS	hypothetical protein
+KCNBOKBD_00100	gene
+KCNBOKBD_00101	CDS	hypothetical protein
+KCNBOKBD_00101	gene
+KCNBOKBD_00102	CDS	rny	3.1.-.-	Ribonuclease Y
+KCNBOKBD_00102	gene	rny
+KCNBOKBD_00103	CDS	htrA	Putative serine protease HtrA
+KCNBOKBD_00103	gene	htrA
+KCNBOKBD_00104	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+KCNBOKBD_00104	gene	dcuB
+KCNBOKBD_00105	CDS	pbpF	Penicillin-binding protein 1F
+KCNBOKBD_00105	gene	pbpF
+KCNBOKBD_00106	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+KCNBOKBD_00106	gene	gyrB
+KCNBOKBD_00107	CDS	rpsJ	30S ribosomal protein S10
+KCNBOKBD_00107	gene	rpsJ
+KCNBOKBD_00108	CDS	rplC	50S ribosomal protein L3
+KCNBOKBD_00108	gene	rplC
+KCNBOKBD_00109	CDS	rplD	50S ribosomal protein L4
+KCNBOKBD_00109	gene	rplD
+KCNBOKBD_00110	CDS	rplW	50S ribosomal protein L23
+KCNBOKBD_00110	gene	rplW
+KCNBOKBD_00111	CDS	rplB	50S ribosomal protein L2
+KCNBOKBD_00111	gene	rplB
+KCNBOKBD_00112	CDS	rpsS	30S ribosomal protein S19
+KCNBOKBD_00112	gene	rpsS
+KCNBOKBD_00113	CDS	rplV	50S ribosomal protein L22
+KCNBOKBD_00113	gene	rplV
+KCNBOKBD_00114	CDS	rpsC	30S ribosomal protein S3
+KCNBOKBD_00114	gene	rpsC
+KCNBOKBD_00115	CDS	rplP	50S ribosomal protein L16
+KCNBOKBD_00115	gene	rplP
+KCNBOKBD_00116	CDS	rpmC	50S ribosomal protein L29
+KCNBOKBD_00116	gene	rpmC
+KCNBOKBD_00117	CDS	rpsQ	30S ribosomal protein S17
+KCNBOKBD_00117	gene	rpsQ
+KCNBOKBD_00118	CDS	rplN	50S ribosomal protein L14
+KCNBOKBD_00118	gene	rplN
+KCNBOKBD_00119	CDS	rplX	50S ribosomal protein L24
+KCNBOKBD_00119	gene	rplX
+KCNBOKBD_00120	CDS	rplE	50S ribosomal protein L5
+KCNBOKBD_00120	gene	rplE
+KCNBOKBD_00121	CDS	rpsN2	Alternate 30S ribosomal protein S14
+KCNBOKBD_00121	gene	rpsN2
+KCNBOKBD_00122	CDS	rpsH	30S ribosomal protein S8
+KCNBOKBD_00122	gene	rpsH
+KCNBOKBD_00123	CDS	rplF	50S ribosomal protein L6
+KCNBOKBD_00123	gene	rplF
+KCNBOKBD_00124	CDS	rplR	50S ribosomal protein L18
+KCNBOKBD_00124	gene	rplR
+KCNBOKBD_00125	CDS	rpsE	30S ribosomal protein S5
+KCNBOKBD_00125	gene	rpsE
+KCNBOKBD_00126	CDS	rpmD	50S ribosomal protein L30
+KCNBOKBD_00126	gene	rpmD
+KCNBOKBD_00127	CDS	rplO	50S ribosomal protein L15
+KCNBOKBD_00127	gene	rplO
+KCNBOKBD_00128	CDS	secY	Protein translocase subunit SecY
+KCNBOKBD_00128	gene	secY
+KCNBOKBD_00129	CDS	adk	2.7.4.3	Adenylate kinase
+KCNBOKBD_00129	gene	adk
+KCNBOKBD_00130	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+KCNBOKBD_00130	gene	map
+KCNBOKBD_00131	CDS	infA	Translation initiation factor IF-1
+KCNBOKBD_00131	gene	infA
+KCNBOKBD_00132	CDS	rpsM	30S ribosomal protein S13
+KCNBOKBD_00132	gene	rpsM
+KCNBOKBD_00133	CDS	rpsK	30S ribosomal protein S11
+KCNBOKBD_00133	gene	rpsK
+KCNBOKBD_00134	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+KCNBOKBD_00134	gene	rpoA
+KCNBOKBD_00135	CDS	rplQ	50S ribosomal protein L17
+KCNBOKBD_00135	gene	rplQ
+KCNBOKBD_00136	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+KCNBOKBD_00136	gene	polC_1
+KCNBOKBD_00137	CDS	ribN	Riboflavin transporter
+KCNBOKBD_00137	gene	ribN
+KCNBOKBD_00138	CDS	hypothetical protein
+KCNBOKBD_00138	gene
+KCNBOKBD_00139	CDS	clpP_1	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+KCNBOKBD_00139	gene	clpP_1
+KCNBOKBD_00140	CDS	tig	5.2.1.8	Trigger factor
+KCNBOKBD_00140	gene	tig
+KCNBOKBD_00141	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+KCNBOKBD_00141	gene	dagK
+KCNBOKBD_00142	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+KCNBOKBD_00142	gene	dctM
+KCNBOKBD_00143	CDS	hypothetical protein
+KCNBOKBD_00143	gene
+KCNBOKBD_00144	CDS	hypothetical protein
+KCNBOKBD_00144	gene
+KCNBOKBD_00145	CDS	dcd	3.5.4.13	dCTP deaminase
+KCNBOKBD_00145	gene	dcd
+KCNBOKBD_00146	CDS	hypothetical protein
+KCNBOKBD_00146	gene
+KCNBOKBD_00147	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+KCNBOKBD_00147	gene	speE
+KCNBOKBD_00148	CDS	prfC	Peptide chain release factor 3
+KCNBOKBD_00148	gene	prfC
+KCNBOKBD_00149	CDS	hypothetical protein
+KCNBOKBD_00149	gene
+KCNBOKBD_00150	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+KCNBOKBD_00150	gene	opuBA_1
+KCNBOKBD_00151	CDS	opuCB	Carnitine transport permease protein OpuCB
+KCNBOKBD_00151	gene	opuCB
+KCNBOKBD_00152	CDS	adh_1	1.1.1.1	Alcohol dehydrogenase
+KCNBOKBD_00152	gene	adh_1
+KCNBOKBD_00153	CDS	hypothetical protein
+KCNBOKBD_00153	gene
+KCNBOKBD_00154	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+KCNBOKBD_00154	gene	gndA
+KCNBOKBD_00155	CDS	futA1_1	Iron uptake protein A1
+KCNBOKBD_00155	gene	futA1_1
+KCNBOKBD_00156	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+KCNBOKBD_00156	gene	ugpC
+KCNBOKBD_00157	CDS	cysW	Sulfate transport system permease protein CysW
+KCNBOKBD_00157	gene	cysW
+KCNBOKBD_00158	CDS	hypothetical protein
+KCNBOKBD_00158	gene
+KCNBOKBD_00159	CDS	hypothetical protein
+KCNBOKBD_00159	gene
+KCNBOKBD_00160	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+KCNBOKBD_00160	gene	apbE_1
+KCNBOKBD_00161	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+KCNBOKBD_00161	gene	frdB
+KCNBOKBD_00162	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+KCNBOKBD_00162	gene	frdA
+KCNBOKBD_00163	CDS	hypothetical protein
+KCNBOKBD_00163	gene
+KCNBOKBD_00164	CDS	hypothetical protein
+KCNBOKBD_00164	gene
+KCNBOKBD_00165	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+KCNBOKBD_00165	gene	apbE_2
+KCNBOKBD_00166	CDS	exbB	Biopolymer transport protein ExbB
+KCNBOKBD_00166	gene	exbB
+KCNBOKBD_00167	CDS	hypothetical protein
+KCNBOKBD_00167	gene
+KCNBOKBD_00168	CDS	hypothetical protein
+KCNBOKBD_00168	gene
+KCNBOKBD_00169	CDS	efeU	Ferrous iron permease EfeU
+KCNBOKBD_00169	gene	efeU
+KCNBOKBD_00170	CDS	tpd	34 kDa membrane antigen
+KCNBOKBD_00170	gene	tpd
+KCNBOKBD_00171	CDS	hypothetical protein
+KCNBOKBD_00171	gene
+KCNBOKBD_00172	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+KCNBOKBD_00172	gene	macB_1
+KCNBOKBD_00173	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+KCNBOKBD_00173	gene	macB_2
+KCNBOKBD_00174	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+KCNBOKBD_00174	gene	yknY
+KCNBOKBD_00175	CDS	hypothetical protein
+KCNBOKBD_00175	gene
+KCNBOKBD_00176	CDS	hypothetical protein
+KCNBOKBD_00176	gene
+KCNBOKBD_00177	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+KCNBOKBD_00177	gene	rsuA
+KCNBOKBD_00178	CDS	artP_1	Arginine-binding extracellular protein ArtP
+KCNBOKBD_00178	gene	artP_1
+KCNBOKBD_00179	CDS	fliY	L-cystine-binding protein FliY
+KCNBOKBD_00179	gene	fliY
+KCNBOKBD_00180	CDS	glnP	Glutamine transport system permease protein GlnP
+KCNBOKBD_00180	gene	glnP
+KCNBOKBD_00181	CDS	glnQ	Glutamine transport ATP-binding protein GlnQ
+KCNBOKBD_00181	gene	glnQ
+KCNBOKBD_00182	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+KCNBOKBD_00182	gene	pgcA
+KCNBOKBD_00183	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+KCNBOKBD_00183	gene	galE
+KCNBOKBD_00184	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+KCNBOKBD_00184	gene	gtaB
+KCNBOKBD_00185	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+KCNBOKBD_00185	gene	ugtP
+KCNBOKBD_00186	CDS	hypothetical protein
+KCNBOKBD_00186	gene
+KCNBOKBD_00187	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+KCNBOKBD_00187	gene	purF_1
+KCNBOKBD_00188	CDS	hypothetical protein
+KCNBOKBD_00188	gene
+KCNBOKBD_00189	CDS	hypothetical protein
+KCNBOKBD_00189	gene
+KCNBOKBD_00190	CDS	hypothetical protein
+KCNBOKBD_00190	gene
+KCNBOKBD_00191	CDS	typA	GTP-binding protein TypA/BipA
+KCNBOKBD_00191	gene	typA
+KCNBOKBD_00192	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+KCNBOKBD_00192	gene	teaD
+KCNBOKBD_00193	CDS	Putative universal stress protein
+KCNBOKBD_00193	gene
+KCNBOKBD_00194	CDS	Putative universal stress protein
+KCNBOKBD_00194	gene
+KCNBOKBD_00195	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+KCNBOKBD_00195	gene	cnrA
+KCNBOKBD_00196	CDS	mdtE	Multidrug resistance protein MdtE
+KCNBOKBD_00196	gene	mdtE
+KCNBOKBD_00197	CDS	hypothetical protein
+KCNBOKBD_00197	gene
+KCNBOKBD_00198	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+KCNBOKBD_00198	gene	truA_1
+KCNBOKBD_00199	CDS	ecfT	Energy-coupling factor transporter transmembrane protein EcfT
+KCNBOKBD_00199	gene	ecfT
+KCNBOKBD_00200	CDS	ecfA2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+KCNBOKBD_00200	gene	ecfA2
+KCNBOKBD_00201	CDS	ecfA1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+KCNBOKBD_00201	gene	ecfA1
+KCNBOKBD_00202	CDS	adh_2	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+KCNBOKBD_00202	gene	adh_2
+KCNBOKBD_00203	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+KCNBOKBD_00203	gene	nrdZ
+KCNBOKBD_00204	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+KCNBOKBD_00204	gene	ldhB_1
+KCNBOKBD_00205	CDS	hypothetical protein
+KCNBOKBD_00205	gene
+KCNBOKBD_00206	CDS	putative transcriptional regulatory protein/MSMEI_2866
+KCNBOKBD_00206	gene
+KCNBOKBD_00207	CDS	hypothetical protein
+KCNBOKBD_00207	gene
+KCNBOKBD_00208	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+KCNBOKBD_00208	gene	trmD
+KCNBOKBD_00209	CDS	rimM	Ribosome maturation factor RimM
+KCNBOKBD_00209	gene	rimM
+KCNBOKBD_00210	CDS	hypothetical protein
+KCNBOKBD_00210	gene
+KCNBOKBD_00211	CDS	hypothetical protein
+KCNBOKBD_00211	gene
+KCNBOKBD_00212	CDS	rpsP	30S ribosomal protein S16
+KCNBOKBD_00212	gene	rpsP
+KCNBOKBD_00213	CDS	ffh	Signal recognition particle protein
+KCNBOKBD_00213	gene	ffh
+KCNBOKBD_00214	CDS	hypothetical protein
+KCNBOKBD_00214	gene
+KCNBOKBD_00215	CDS	hypothetical protein
+KCNBOKBD_00215	gene
+KCNBOKBD_00216	CDS	hypothetical protein
+KCNBOKBD_00216	gene
+KCNBOKBD_00217	CDS	ziaR	Transcriptional repressor SmtB 
+KCNBOKBD_00217	gene	ziaR
+KCNBOKBD_00218	CDS	atpC	ATP synthase epsilon chain
+KCNBOKBD_00218	gene	atpC
+KCNBOKBD_00219	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+KCNBOKBD_00219	gene	atpD
+KCNBOKBD_00220	CDS	atpG	ATP synthase gamma chain
+KCNBOKBD_00220	gene	atpG
+KCNBOKBD_00221	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+KCNBOKBD_00221	gene	atpA
+KCNBOKBD_00222	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+KCNBOKBD_00222	gene	atpH
+KCNBOKBD_00223	CDS	atpF	ATP synthase subunit b
+KCNBOKBD_00223	gene	atpF
+KCNBOKBD_00224	CDS	atpE	ATP synthase subunit c
+KCNBOKBD_00224	gene	atpE
+KCNBOKBD_00225	CDS	atpB	ATP synthase subunit a
+KCNBOKBD_00225	gene	atpB
+KCNBOKBD_00226	CDS	hypothetical protein
+KCNBOKBD_00226	gene
+KCNBOKBD_00227	CDS	hypothetical protein
+KCNBOKBD_00227	gene
+KCNBOKBD_00228	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+KCNBOKBD_00228	gene	mnaA
+KCNBOKBD_00229	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+KCNBOKBD_00229	gene	tagO
+KCNBOKBD_00230	CDS	hypothetical protein
+KCNBOKBD_00230	gene
+KCNBOKBD_00231	CDS	yidC	Membrane protein insertase YidC
+KCNBOKBD_00231	gene	yidC
+KCNBOKBD_00232	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+KCNBOKBD_00232	gene	sodA
+KCNBOKBD_00233	CDS	bioY_1	Biotin transporter BioY
+KCNBOKBD_00233	gene	bioY_1
+KCNBOKBD_00234	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+KCNBOKBD_00234	gene	ispH
+KCNBOKBD_00235	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+KCNBOKBD_00235	gene	plsC
+KCNBOKBD_00236	CDS	cmk_1	2.7.4.25	Cytidylate kinase
+KCNBOKBD_00236	gene	cmk_1
+KCNBOKBD_00237	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+KCNBOKBD_00237	gene	mnmC
+KCNBOKBD_00238	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+KCNBOKBD_00238	gene	rluB
+KCNBOKBD_00239	CDS	scpB	Segregation and condensation protein B
+KCNBOKBD_00239	gene	scpB
+KCNBOKBD_00240	CDS	scpA_1	Segregation and condensation protein A
+KCNBOKBD_00240	gene	scpA_1
+KCNBOKBD_00241	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+KCNBOKBD_00241	gene	speF_1
+KCNBOKBD_00242	CDS	rpsD	30S ribosomal protein S4
+KCNBOKBD_00242	gene	rpsD
+KCNBOKBD_00243	CDS	hypothetical protein
+KCNBOKBD_00243	gene
+KCNBOKBD_00244	CDS	alsT_1	Amino-acid carrier protein AlsT
+KCNBOKBD_00244	gene	alsT_1
+KCNBOKBD_00245	CDS	hypothetical protein
+KCNBOKBD_00245	gene
+KCNBOKBD_00246	CDS	glmU	Bifunctional protein GlmU
+KCNBOKBD_00246	gene	glmU
+KCNBOKBD_00247	CDS	yocH	Cell wall-binding protein YocH
+KCNBOKBD_00247	gene	yocH
+KCNBOKBD_00248	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+KCNBOKBD_00248	gene	trpS
+KCNBOKBD_00249	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+KCNBOKBD_00249	gene	glmS
+KCNBOKBD_00250	CDS	hypothetical protein
+KCNBOKBD_00250	gene
+KCNBOKBD_00251	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+KCNBOKBD_00251	gene	sppA
+KCNBOKBD_00252	tRNA	tRNA-Glu(ctc)
+KCNBOKBD_00252	gene
+KCNBOKBD_00253	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+KCNBOKBD_00253	gene	coaX
+KCNBOKBD_00254	CDS	bioY_2	Biotin transporter BioY
+KCNBOKBD_00254	gene	bioY_2
+KCNBOKBD_00255	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+KCNBOKBD_00255	gene	birA
+KCNBOKBD_00256	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+KCNBOKBD_00256	gene	clpY
+KCNBOKBD_00257	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+KCNBOKBD_00257	gene	hslV
+KCNBOKBD_00258	CDS	era	GTPase Era
+KCNBOKBD_00258	gene	era
+KCNBOKBD_00259	CDS	cdd	3.5.4.5	Cytidine deaminase
+KCNBOKBD_00259	gene	cdd
+KCNBOKBD_00260	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+KCNBOKBD_00260	gene	ybeY
+KCNBOKBD_00261	CDS	PhoH-like protein
+KCNBOKBD_00261	gene
+KCNBOKBD_00262	CDS	hypothetical protein
+KCNBOKBD_00262	gene
+KCNBOKBD_00263	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+KCNBOKBD_00263	gene	nadE
+KCNBOKBD_00264	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+KCNBOKBD_00264	gene	cshA
+KCNBOKBD_00265	tRNA	tRNA-Val(tac)
+KCNBOKBD_00265	gene
+KCNBOKBD_00266	tRNA	tRNA-Glu(ttc)
+KCNBOKBD_00266	gene
+KCNBOKBD_00267	tRNA	tRNA-Asn(gtt)
+KCNBOKBD_00267	gene
+KCNBOKBD_00268	CDS	hypothetical protein
+KCNBOKBD_00268	gene
+KCNBOKBD_00269	CDS	hypothetical protein
+KCNBOKBD_00269	gene
+KCNBOKBD_00270	tRNA	tRNA-Val(tac)
+KCNBOKBD_00270	gene
+KCNBOKBD_00271	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+KCNBOKBD_00271	gene	serC
+KCNBOKBD_00272	CDS	trkH_1	Trk system potassium uptake protein TrkH
+KCNBOKBD_00272	gene	trkH_1
+KCNBOKBD_00273	CDS	htpX	3.4.24.-	Protease HtpX
+KCNBOKBD_00273	gene	htpX
+KCNBOKBD_00274	CDS	hypothetical protein
+KCNBOKBD_00274	gene
+KCNBOKBD_00275	CDS	hypothetical protein
+KCNBOKBD_00275	gene
+KCNBOKBD_00276	CDS	hypothetical protein
+KCNBOKBD_00276	gene
+KCNBOKBD_00277	CDS	perR_1	Peroxide operon regulator
+KCNBOKBD_00277	gene	perR_1
+KCNBOKBD_00278	CDS	hypothetical protein
+KCNBOKBD_00278	gene
+KCNBOKBD_00279	CDS	hypothetical protein
+KCNBOKBD_00279	gene
+KCNBOKBD_00280	CDS	hypothetical protein
+KCNBOKBD_00280	gene
+KCNBOKBD_00281	CDS	hypothetical protein
+KCNBOKBD_00281	gene
+KCNBOKBD_00282	CDS	fhuC	3.6.3.34	Iron(3+)-hydroxamate import ATP-binding protein FhuC
+KCNBOKBD_00282	gene	fhuC
+KCNBOKBD_00283	CDS	hmuU_1	Hemin transport system permease protein HmuU
+KCNBOKBD_00283	gene	hmuU_1
+KCNBOKBD_00284	CDS	btuF	Vitamin B12-binding protein
+KCNBOKBD_00284	gene	btuF
+KCNBOKBD_00285	CDS	fcuA_1	Ferrichrome receptor FcuA
+KCNBOKBD_00285	gene	fcuA_1
+KCNBOKBD_00286	tRNA	tRNA-Ala(ggc)
+KCNBOKBD_00286	gene
+KCNBOKBD_00287	CDS	hypothetical protein
+KCNBOKBD_00287	gene
+KCNBOKBD_00288	CDS	hypothetical protein
+KCNBOKBD_00288	gene
+KCNBOKBD_00289	CDS	cirA_1	Colicin I receptor
+KCNBOKBD_00289	gene	cirA_1
+KCNBOKBD_00290	CDS	hypothetical protein
+KCNBOKBD_00290	gene
+KCNBOKBD_00291	CDS	hypothetical protein
+KCNBOKBD_00291	gene
+KCNBOKBD_00292	CDS	hypothetical protein
+KCNBOKBD_00292	gene
+KCNBOKBD_00293	CDS	hypothetical protein
+KCNBOKBD_00293	gene
+KCNBOKBD_00294	CDS	hypothetical protein
+KCNBOKBD_00294	gene
+KCNBOKBD_00295	CDS	hypothetical protein
+KCNBOKBD_00295	gene
+KCNBOKBD_00296	CDS	hypothetical protein
+KCNBOKBD_00296	gene
+KCNBOKBD_00297	CDS	hypothetical protein
+KCNBOKBD_00297	gene
+KCNBOKBD_00298	CDS	hypothetical protein
+KCNBOKBD_00298	gene
+KCNBOKBD_00299	CDS	hypothetical protein
+KCNBOKBD_00299	gene
+KCNBOKBD_00300	CDS	hypothetical protein
+KCNBOKBD_00300	gene
+KCNBOKBD_00301	CDS	hypothetical protein
+KCNBOKBD_00301	gene
+KCNBOKBD_00302	CDS	hypothetical protein
+KCNBOKBD_00302	gene
+KCNBOKBD_00303	CDS	hypothetical protein
+KCNBOKBD_00303	gene
+KCNBOKBD_00304	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+KCNBOKBD_00304	gene	yddA
+KCNBOKBD_00305	CDS	trxA	Thioredoxin
+KCNBOKBD_00305	gene	trxA
+KCNBOKBD_00306	CDS	hypothetical protein
+KCNBOKBD_00306	gene
+KCNBOKBD_00307	CDS	hypothetical protein
+KCNBOKBD_00307	gene
+KCNBOKBD_00308	CDS	hypothetical protein
+KCNBOKBD_00308	gene
+KCNBOKBD_00309	CDS	hypothetical protein
+KCNBOKBD_00309	gene
+KCNBOKBD_00310	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+KCNBOKBD_00310	gene	rpoB
+KCNBOKBD_00311	CDS	rd	1.-.-.-	Rubredoxin
+KCNBOKBD_00311	gene	rd
+KCNBOKBD_00312	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+KCNBOKBD_00312	gene	dfx
+KCNBOKBD_00313	CDS	cfiA	6.4.1.7	2-oxoglutarate carboxylase large subunit
+KCNBOKBD_00313	gene	cfiA
+KCNBOKBD_00314	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+KCNBOKBD_00314	gene	gcdC
+KCNBOKBD_00315	CDS	hypothetical protein
+KCNBOKBD_00315	gene
+KCNBOKBD_00316	CDS	pccB	6.4.1.3	Propionyl-CoA carboxylase beta chain
+KCNBOKBD_00316	gene	pccB
+KCNBOKBD_00317	CDS	hypothetical protein
+KCNBOKBD_00317	gene
+KCNBOKBD_00318	CDS	3.6.-.-	putative GTPase
+KCNBOKBD_00318	gene
+KCNBOKBD_00319	CDS	scpA_2	5.4.99.2	Methylmalonyl-CoA mutase
+KCNBOKBD_00319	gene	scpA_2
+KCNBOKBD_00320	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+KCNBOKBD_00320	gene	mutB_1
+KCNBOKBD_00321	CDS	cat1	2.8.3.-	Succinyl-CoA:coenzyme A transferase
+KCNBOKBD_00321	gene	cat1
+KCNBOKBD_00322	CDS	hypothetical protein
+KCNBOKBD_00322	gene
+KCNBOKBD_00323	CDS	hypothetical protein
+KCNBOKBD_00323	gene
+KCNBOKBD_00324	CDS	hypothetical protein
+KCNBOKBD_00324	gene
+KCNBOKBD_00325	CDS	hypothetical protein
+KCNBOKBD_00325	gene
+KCNBOKBD_00326	CDS	hypothetical protein
+KCNBOKBD_00326	gene
+KCNBOKBD_00327	CDS	gltC_1	HTH-type transcriptional regulator GltC
+KCNBOKBD_00327	gene	gltC_1
+KCNBOKBD_00328	CDS	hypothetical protein
+KCNBOKBD_00328	gene
+KCNBOKBD_00329	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+KCNBOKBD_00329	gene	cdaA
+KCNBOKBD_00330	CDS	cdaR	CdaA regulatory protein CdaR
+KCNBOKBD_00330	gene	cdaR
+KCNBOKBD_00331	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+KCNBOKBD_00331	gene	glmM
+KCNBOKBD_00332	CDS	hypothetical protein
+KCNBOKBD_00332	gene
+KCNBOKBD_00333	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+KCNBOKBD_00333	gene	nfrA1
+KCNBOKBD_00334	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+KCNBOKBD_00334	gene	yabJ
+KCNBOKBD_00335	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+KCNBOKBD_00335	gene	ybiH
+KCNBOKBD_00336	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+KCNBOKBD_00336	gene	hadI
+KCNBOKBD_00337	CDS	hypothetical protein
+KCNBOKBD_00337	gene
+KCNBOKBD_00338	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+KCNBOKBD_00338	gene	fas6
+KCNBOKBD_00339	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+KCNBOKBD_00339	gene	rplGB
+KCNBOKBD_00340	CDS	rpsL	30S ribosomal protein S12
+KCNBOKBD_00340	gene	rpsL
+KCNBOKBD_00341	CDS	rpsG	30S ribosomal protein S7
+KCNBOKBD_00341	gene	rpsG
+KCNBOKBD_00342	CDS	fusA	Elongation factor G
+KCNBOKBD_00342	gene	fusA
+KCNBOKBD_00343	CDS	spoVB	Stage V sporulation protein B
+KCNBOKBD_00343	gene	spoVB
+KCNBOKBD_00344	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+KCNBOKBD_00344	gene	mazG
+KCNBOKBD_00345	CDS	hup	DNA-binding protein HU
+KCNBOKBD_00345	gene	hup
+KCNBOKBD_00346	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+KCNBOKBD_00346	gene	speF_2
+KCNBOKBD_00347	CDS	potE	Putrescine transporter PotE
+KCNBOKBD_00347	gene	potE
+KCNBOKBD_00348	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+KCNBOKBD_00348	gene	speF_3
+KCNBOKBD_00349	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+KCNBOKBD_00349	gene	pgi
+KCNBOKBD_00350	CDS	hypothetical protein
+KCNBOKBD_00350	gene
+KCNBOKBD_00351	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+KCNBOKBD_00351	gene	pilQ
+KCNBOKBD_00352	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+KCNBOKBD_00352	gene	yheS
+KCNBOKBD_00353	CDS	hypothetical protein
+KCNBOKBD_00353	gene
+KCNBOKBD_00354	CDS	hypothetical protein
+KCNBOKBD_00354	gene
+KCNBOKBD_00355	CDS	phoR	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+KCNBOKBD_00355	gene	phoR
+KCNBOKBD_00356	CDS	hypothetical protein
+KCNBOKBD_00356	gene
+KCNBOKBD_00357	CDS	hypothetical protein
+KCNBOKBD_00357	gene
+KCNBOKBD_00358	CDS	hypothetical protein
+KCNBOKBD_00358	gene
+KCNBOKBD_00359	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+KCNBOKBD_00359	gene	rluC
+KCNBOKBD_00360	CDS	hypothetical protein
+KCNBOKBD_00360	gene
+KCNBOKBD_00361	CDS	hypothetical protein
+KCNBOKBD_00361	gene
+KCNBOKBD_00362	CDS	hypothetical protein
+KCNBOKBD_00362	gene
+KCNBOKBD_00363	CDS	hypothetical protein
+KCNBOKBD_00363	gene
+KCNBOKBD_00364	CDS	hypothetical protein
+KCNBOKBD_00364	gene
+KCNBOKBD_00365	CDS	hypothetical protein
+KCNBOKBD_00365	gene
+KCNBOKBD_00366	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+KCNBOKBD_00366	gene	tcdA
+KCNBOKBD_00367	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+KCNBOKBD_00367	gene	gloA
+KCNBOKBD_00368	CDS	hypothetical protein
+KCNBOKBD_00368	gene
+KCNBOKBD_00369	CDS	hypothetical protein
+KCNBOKBD_00369	gene
+KCNBOKBD_00370	CDS	hypothetical protein
+KCNBOKBD_00370	gene
+KCNBOKBD_00371	CDS	hypothetical protein
+KCNBOKBD_00371	gene
+KCNBOKBD_00372	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+KCNBOKBD_00372	gene	ftnA
+KCNBOKBD_00373	CDS	der	GTPase Der
+KCNBOKBD_00373	gene	der
+KCNBOKBD_00374	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+KCNBOKBD_00374	gene	plsY
+KCNBOKBD_00375	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+KCNBOKBD_00375	gene	gpsA
+KCNBOKBD_00376	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+KCNBOKBD_00376	gene	rsmD
+KCNBOKBD_00377	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+KCNBOKBD_00377	gene	coaD
+KCNBOKBD_00378	CDS	hypothetical protein
+KCNBOKBD_00378	gene
+KCNBOKBD_00379	CDS	comEA	ComE operon protein 1
+KCNBOKBD_00379	gene	comEA
+KCNBOKBD_00380	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+KCNBOKBD_00380	gene	hypF
+KCNBOKBD_00381	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+KCNBOKBD_00381	gene	hypC
+KCNBOKBD_00382	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+KCNBOKBD_00382	gene	hypD
+KCNBOKBD_00383	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+KCNBOKBD_00383	gene	hypE
+KCNBOKBD_00384	CDS	artP_2	Arginine-binding extracellular protein ArtP
+KCNBOKBD_00384	gene	artP_2
+KCNBOKBD_00385	CDS	sufC	Vegetative protein 296
+KCNBOKBD_00385	gene	sufC
+KCNBOKBD_00386	CDS	sufB	FeS cluster assembly protein SufB
+KCNBOKBD_00386	gene	sufB
+KCNBOKBD_00387	CDS	sufD	FeS cluster assembly protein SufD
+KCNBOKBD_00387	gene	sufD
+KCNBOKBD_00388	CDS	sulD	Bifunctional folate synthesis protein
+KCNBOKBD_00388	gene	sulD
+KCNBOKBD_00389	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+KCNBOKBD_00389	gene	folB
+KCNBOKBD_00390	CDS	folP	2.5.1.15	Dihydropteroate synthase
+KCNBOKBD_00390	gene	folP
+KCNBOKBD_00391	CDS	hypothetical protein
+KCNBOKBD_00391	gene
+KCNBOKBD_00392	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+KCNBOKBD_00392	gene	ribH
+KCNBOKBD_00393	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+KCNBOKBD_00393	gene	ribBA
+KCNBOKBD_00394	CDS	ribE	2.5.1.9	Riboflavin synthase
+KCNBOKBD_00394	gene	ribE
+KCNBOKBD_00395	CDS	ribD	Riboflavin biosynthesis protein RibD
+KCNBOKBD_00395	gene	ribD
+KCNBOKBD_00396	CDS	tmk	2.7.4.9	Thymidylate kinase
+KCNBOKBD_00396	gene	tmk
+KCNBOKBD_00397	tRNA	tRNA-Gly(gcc)
+KCNBOKBD_00397	gene
+KCNBOKBD_00398	tRNA	tRNA-Asn(gtt)
+KCNBOKBD_00398	gene
+KCNBOKBD_00399	tRNA	tRNA-Gln(ctg)
+KCNBOKBD_00399	gene
+KCNBOKBD_00400	tRNA	tRNA-Lys(ttt)
+KCNBOKBD_00400	gene
+KCNBOKBD_00401	tRNA	tRNA-Glu(ttc)
+KCNBOKBD_00401	gene
+KCNBOKBD_00402	tRNA	tRNA-Val(tac)
+KCNBOKBD_00402	gene
+KCNBOKBD_00403	tRNA	tRNA-Asp(gtc)
+KCNBOKBD_00403	gene
+KCNBOKBD_00404	tRNA	tRNA-Phe(gaa)
+KCNBOKBD_00404	gene
+KCNBOKBD_00405	tRNA	tRNA-Leu(gag)
+KCNBOKBD_00405	gene
+KCNBOKBD_00406	tRNA	tRNA-Leu(cag)
+KCNBOKBD_00406	gene
+KCNBOKBD_00407	CDS	ktrB	Ktr system potassium uptake protein B
+KCNBOKBD_00407	gene	ktrB
+KCNBOKBD_00408	CDS	ktrA	Ktr system potassium uptake protein A
+KCNBOKBD_00408	gene	ktrA
+KCNBOKBD_00409	CDS	3.1.-.-	Putative esterase
+KCNBOKBD_00409	gene
+KCNBOKBD_00410	CDS	murI	5.1.1.3	Glutamate racemase
+KCNBOKBD_00410	gene	murI
+KCNBOKBD_00411	CDS	hypothetical protein
+KCNBOKBD_00411	gene
+KCNBOKBD_00412	CDS	hypothetical protein
+KCNBOKBD_00412	gene
+KCNBOKBD_00413	CDS	rpmB	50S ribosomal protein L28
+KCNBOKBD_00413	gene	rpmB
+KCNBOKBD_00414	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+KCNBOKBD_00414	gene	recG
+KCNBOKBD_00415	CDS	hypothetical protein
+KCNBOKBD_00415	gene
+KCNBOKBD_00416	tRNA	tRNA-Gln(ttg)
+KCNBOKBD_00416	gene
+KCNBOKBD_00417	tRNA	tRNA-His(gtg)
+KCNBOKBD_00417	gene
+KCNBOKBD_00418	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+KCNBOKBD_00418	gene	fchA
+KCNBOKBD_00419	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+KCNBOKBD_00419	gene	clcA
+KCNBOKBD_00420	CDS	hypothetical protein
+KCNBOKBD_00420	gene
+KCNBOKBD_00421	CDS	hypothetical protein
+KCNBOKBD_00421	gene
+KCNBOKBD_00422	CDS	hypothetical protein
+KCNBOKBD_00422	gene
+KCNBOKBD_00423	tRNA	tRNA-Gly(tcc)
+KCNBOKBD_00423	gene
+KCNBOKBD_00424	tRNA	tRNA-Pro(cgg)
+KCNBOKBD_00424	gene
+KCNBOKBD_00425	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+KCNBOKBD_00425	gene	sdhA
+KCNBOKBD_00426	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+KCNBOKBD_00426	gene	sdhB
+KCNBOKBD_00427	CDS	hypothetical protein
+KCNBOKBD_00427	gene
+KCNBOKBD_00428	CDS	hypothetical protein
+KCNBOKBD_00428	gene
+KCNBOKBD_00429	CDS	2.7.1.176	Toxin zeta
+KCNBOKBD_00429	gene
+KCNBOKBD_00430	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+KCNBOKBD_00430	gene	queG
+KCNBOKBD_00431	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+KCNBOKBD_00431	gene	polC_2
+KCNBOKBD_00432	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+KCNBOKBD_00432	gene	guaB_1
+KCNBOKBD_00433	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+KCNBOKBD_00433	gene	tagA
+KCNBOKBD_00434	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+KCNBOKBD_00434	gene	psd
+KCNBOKBD_00435	CDS	hypothetical protein
+KCNBOKBD_00435	gene
+KCNBOKBD_00436	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+KCNBOKBD_00436	gene
+KCNBOKBD_00437	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+KCNBOKBD_00437	gene	surE
+KCNBOKBD_00438	tRNA	tRNA-Leu(caa)
+KCNBOKBD_00438	gene
+KCNBOKBD_00439	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+KCNBOKBD_00439	gene	amaA
+KCNBOKBD_00440	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+KCNBOKBD_00440	gene	cshE
+KCNBOKBD_00441	CDS	btuB_1	Vitamin B12 transporter BtuB
+KCNBOKBD_00441	gene	btuB_1
+KCNBOKBD_00442	CDS	hypothetical protein
+KCNBOKBD_00442	gene
+KCNBOKBD_00443	CDS	uraA	Uracil permease
+KCNBOKBD_00443	gene	uraA
+KCNBOKBD_00444	CDS	hypothetical protein
+KCNBOKBD_00444	gene
+KCNBOKBD_00445	CDS	hypothetical protein
+KCNBOKBD_00445	gene
+KCNBOKBD_00446	CDS	hypothetical protein
+KCNBOKBD_00446	gene
+KCNBOKBD_00447	CDS	hypothetical protein
+KCNBOKBD_00447	gene
+KCNBOKBD_00448	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+KCNBOKBD_00448	gene	ahpC
+KCNBOKBD_00449	CDS	trxB	1.8.1.9	Thioredoxin reductase
+KCNBOKBD_00449	gene	trxB
+KCNBOKBD_00450	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+KCNBOKBD_00450	gene	mnhA1
+KCNBOKBD_00451	CDS	hycD	Formate hydrogenlyase subunit 4
+KCNBOKBD_00451	gene	hycD
+KCNBOKBD_00452	CDS	hycG	Formate hydrogenlyase subunit 7
+KCNBOKBD_00452	gene	hycG
+KCNBOKBD_00453	CDS	hypothetical protein
+KCNBOKBD_00453	gene
+KCNBOKBD_00454	CDS	hycE	Formate hydrogenlyase subunit 5
+KCNBOKBD_00454	gene	hycE
+KCNBOKBD_00455	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+KCNBOKBD_00455	gene	nrdD
+KCNBOKBD_00456	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+KCNBOKBD_00456	gene	nrdG
+KCNBOKBD_00457	CDS	hypothetical protein
+KCNBOKBD_00457	gene
+KCNBOKBD_00458	CDS	cirA_2	Colicin I receptor
+KCNBOKBD_00458	gene	cirA_2
+KCNBOKBD_00459	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+KCNBOKBD_00459	gene	ulaF
+KCNBOKBD_00460	CDS	hypothetical protein
+KCNBOKBD_00460	gene
+KCNBOKBD_00461	CDS	mscL	Large-conductance mechanosensitive channel
+KCNBOKBD_00461	gene	mscL
+KCNBOKBD_00462	tRNA	tRNA-Leu(tag)
+KCNBOKBD_00462	gene
+KCNBOKBD_00463	CDS	hypothetical protein
+KCNBOKBD_00463	gene
+KCNBOKBD_00464	CDS	hypothetical protein
+KCNBOKBD_00464	gene
+KCNBOKBD_00465	CDS	hypothetical protein
+KCNBOKBD_00465	gene
+KCNBOKBD_00466	CDS	hypothetical protein
+KCNBOKBD_00466	gene
+KCNBOKBD_00467	CDS	fbiB_1	6.3.2.31	Coenzyme F420:L-glutamate ligase
+KCNBOKBD_00467	gene	fbiB_1
+KCNBOKBD_00468	CDS	fbiB_2	6.3.2.31	Coenzyme F420:L-glutamate ligase
+KCNBOKBD_00468	gene	fbiB_2
+KCNBOKBD_00469	CDS	Oxalate-binding protein
+KCNBOKBD_00469	gene
+KCNBOKBD_00470	CDS	hypothetical protein
+KCNBOKBD_00470	gene
+KCNBOKBD_00471	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+KCNBOKBD_00471	gene	yfkO
+KCNBOKBD_00472	CDS	yeeO	putative FMN/FAD exporter YeeO
+KCNBOKBD_00472	gene	yeeO
+KCNBOKBD_00473	CDS	hypothetical protein
+KCNBOKBD_00473	gene
+KCNBOKBD_00474	CDS	hypothetical protein
+KCNBOKBD_00474	gene
+KCNBOKBD_00475	CDS	hypothetical protein
+KCNBOKBD_00475	gene
+KCNBOKBD_00476	CDS	hypothetical protein
+KCNBOKBD_00476	gene
+KCNBOKBD_00477	CDS	cynR	HTH-type transcriptional regulator CynR
+KCNBOKBD_00477	gene	cynR
+KCNBOKBD_00478	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+KCNBOKBD_00478	gene	dgt
+KCNBOKBD_00479	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+KCNBOKBD_00479	gene	menH
+KCNBOKBD_00480	CDS	tetA	Tetracycline resistance protein, class B
+KCNBOKBD_00480	gene	tetA
+KCNBOKBD_00481	CDS	tpf1	Antigen TpF1
+KCNBOKBD_00481	gene	tpf1
+KCNBOKBD_00482	CDS	hypothetical protein
+KCNBOKBD_00482	gene
+KCNBOKBD_00483	CDS	hypothetical protein
+KCNBOKBD_00483	gene
+KCNBOKBD_00484	CDS	cstA	Carbon starvation protein A
+KCNBOKBD_00484	gene	cstA
+KCNBOKBD_00485	CDS	hypothetical protein
+KCNBOKBD_00485	gene
+KCNBOKBD_00486	CDS	hypothetical protein
+KCNBOKBD_00486	gene
+KCNBOKBD_00487	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+KCNBOKBD_00487	gene	polC_3
+KCNBOKBD_00488	CDS	hypothetical protein
+KCNBOKBD_00488	gene
+KCNBOKBD_00489	CDS	hypothetical protein
+KCNBOKBD_00489	gene
+KCNBOKBD_00490	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+KCNBOKBD_00490	gene	pspE
+KCNBOKBD_00491	CDS	hypothetical protein
+KCNBOKBD_00491	gene
+KCNBOKBD_00492	CDS	chrA1	Chromate transport protein
+KCNBOKBD_00492	gene	chrA1
+KCNBOKBD_00493	CDS	srpC	putative chromate transport protein
+KCNBOKBD_00493	gene	srpC
+KCNBOKBD_00494	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+KCNBOKBD_00494	gene	citC
+KCNBOKBD_00495	CDS	rpsF	30S ribosomal protein S6
+KCNBOKBD_00495	gene	rpsF
+KCNBOKBD_00496	CDS	ssb	Single-stranded DNA-binding protein
+KCNBOKBD_00496	gene	ssb
+KCNBOKBD_00497	CDS	rpsR	30S ribosomal protein S18
+KCNBOKBD_00497	gene	rpsR
+KCNBOKBD_00498	CDS	hypothetical protein
+KCNBOKBD_00498	gene
+KCNBOKBD_00499	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+KCNBOKBD_00499	gene	lcfB
+KCNBOKBD_00500	CDS	hypothetical protein
+KCNBOKBD_00500	gene
+KCNBOKBD_00501	CDS	troA	Periplasmic zinc-binding protein TroA
+KCNBOKBD_00501	gene	troA
+KCNBOKBD_00502	CDS	znuC	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+KCNBOKBD_00502	gene	znuC
+KCNBOKBD_00503	CDS	mntB_1	Manganese transport system membrane protein MntB
+KCNBOKBD_00503	gene	mntB_1
+KCNBOKBD_00504	CDS	mntB_2	Manganese transport system membrane protein MntB
+KCNBOKBD_00504	gene	mntB_2
+KCNBOKBD_00505	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+KCNBOKBD_00505	gene	deoC
+KCNBOKBD_00506	CDS	rpsT	30S ribosomal protein S20
+KCNBOKBD_00506	gene	rpsT
+KCNBOKBD_00507	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+KCNBOKBD_00507	gene	purD
+KCNBOKBD_00508	CDS	purH	Bifunctional purine biosynthesis protein PurH
+KCNBOKBD_00508	gene	purH
+KCNBOKBD_00509	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+KCNBOKBD_00509	gene	purN
+KCNBOKBD_00510	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+KCNBOKBD_00510	gene	purM
+KCNBOKBD_00511	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+KCNBOKBD_00511	gene	purF_2
+KCNBOKBD_00512	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+KCNBOKBD_00512	gene	purC
+KCNBOKBD_00513	CDS	hypothetical protein
+KCNBOKBD_00513	gene
+KCNBOKBD_00514	CDS	comM	Competence protein ComM
+KCNBOKBD_00514	gene	comM
+KCNBOKBD_00515	CDS	dprA	DNA processing protein DprA
+KCNBOKBD_00515	gene	dprA
+KCNBOKBD_00516	CDS	topA	5.99.1.2	DNA topoisomerase 1
+KCNBOKBD_00516	gene	topA
+KCNBOKBD_00517	CDS	hypothetical protein
+KCNBOKBD_00517	gene
+KCNBOKBD_00518	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+KCNBOKBD_00518	gene	purL
+KCNBOKBD_00519	CDS	hypothetical protein
+KCNBOKBD_00519	gene
+KCNBOKBD_00520	CDS	hypothetical protein
+KCNBOKBD_00520	gene
+KCNBOKBD_00521	CDS	hypothetical protein
+KCNBOKBD_00521	gene
+KCNBOKBD_00522	CDS	hypothetical protein
+KCNBOKBD_00522	gene
+KCNBOKBD_00523	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+KCNBOKBD_00523	gene	ileS
+KCNBOKBD_00524	CDS	hypothetical protein
+KCNBOKBD_00524	gene
+KCNBOKBD_00525	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+KCNBOKBD_00525	gene	deoD
+KCNBOKBD_00526	CDS	hypothetical protein
+KCNBOKBD_00526	gene
+KCNBOKBD_00527	CDS	smc_1	Chromosome partition protein Smc
+KCNBOKBD_00527	gene	smc_1
+KCNBOKBD_00528	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+KCNBOKBD_00528	gene	ogt
+KCNBOKBD_00529	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+KCNBOKBD_00529	gene
+KCNBOKBD_00530	CDS	mexA	Multidrug resistance protein MexA
+KCNBOKBD_00530	gene	mexA
+KCNBOKBD_00531	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+KCNBOKBD_00531	gene	fprA1
+KCNBOKBD_00532	CDS	hypothetical protein
+KCNBOKBD_00532	gene
+KCNBOKBD_00533	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+KCNBOKBD_00533	gene	mleN_1
+KCNBOKBD_00534	CDS	hypothetical protein
+KCNBOKBD_00534	gene
+KCNBOKBD_00535	CDS	hmuU_2	Hemin transport system permease protein HmuU
+KCNBOKBD_00535	gene	hmuU_2
+KCNBOKBD_00536	CDS	fcuA_2	Ferrichrome receptor FcuA
+KCNBOKBD_00536	gene	fcuA_2
+KCNBOKBD_00537	CDS	fcuA_3	Ferrichrome receptor FcuA
+KCNBOKBD_00537	gene	fcuA_3
+KCNBOKBD_00538	CDS	hypothetical protein
+KCNBOKBD_00538	gene
+KCNBOKBD_00539	CDS	hypothetical protein
+KCNBOKBD_00539	gene
+KCNBOKBD_00540	CDS	cirA_3	Colicin I receptor
+KCNBOKBD_00540	gene	cirA_3
+KCNBOKBD_00541	CDS	fepC	Ferric enterobactin transport ATP-binding protein FepC
+KCNBOKBD_00541	gene	fepC
+KCNBOKBD_00542	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+KCNBOKBD_00542	gene	guaB_2
+KCNBOKBD_00543	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+KCNBOKBD_00543	gene	livH
+KCNBOKBD_00544	CDS	hypothetical protein
+KCNBOKBD_00544	gene
+KCNBOKBD_00545	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+KCNBOKBD_00545	gene	opuBA_2
+KCNBOKBD_00546	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+KCNBOKBD_00546	gene	livF
+KCNBOKBD_00547	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+KCNBOKBD_00547	gene	bcp
+KCNBOKBD_00548	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+KCNBOKBD_00548	gene	potA_1
+KCNBOKBD_00549	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+KCNBOKBD_00549	gene	ydcU
+KCNBOKBD_00550	CDS	futA1_2	Iron uptake protein A1
+KCNBOKBD_00550	gene	futA1_2
+KCNBOKBD_00551	CDS	mrcA	Penicillin-binding protein 1A
+KCNBOKBD_00551	gene	mrcA
+KCNBOKBD_00552	CDS	btuB_2	Vitamin B12 transporter BtuB
+KCNBOKBD_00552	gene	btuB_2
+KCNBOKBD_00553	CDS	sbcC	Nuclease SbcCD subunit C
+KCNBOKBD_00553	gene	sbcC
+KCNBOKBD_00554	CDS	slmA	Nucleoid occlusion factor SlmA
+KCNBOKBD_00554	gene	slmA
+KCNBOKBD_00555	CDS	ddpA	putative D,D-dipeptide-binding periplasmic protein DdpA
+KCNBOKBD_00555	gene	ddpA
+KCNBOKBD_00556	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+KCNBOKBD_00556	gene	tyrS
+KCNBOKBD_00557	CDS	clpP_2	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+KCNBOKBD_00557	gene	clpP_2
+KCNBOKBD_00558	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+KCNBOKBD_00558	gene	clpX
+KCNBOKBD_00559	CDS	lon1	3.4.21.53	Lon protease 1
+KCNBOKBD_00559	gene	lon1
+KCNBOKBD_00560	CDS	engB	putative GTP-binding protein EngB
+KCNBOKBD_00560	gene	engB
+KCNBOKBD_00561	CDS	hypothetical protein
+KCNBOKBD_00561	gene
+KCNBOKBD_00562	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+KCNBOKBD_00562	gene	gcdB_1
+KCNBOKBD_00563	CDS	btuB_3	Vitamin B12 transporter BtuB
+KCNBOKBD_00563	gene	btuB_3
+KCNBOKBD_00564	CDS	hypothetical protein
+KCNBOKBD_00564	gene
+KCNBOKBD_00565	CDS	mutY_1	3.2.2.-	Adenine DNA glycosylase
+KCNBOKBD_00565	gene	mutY_1
+KCNBOKBD_00566	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+KCNBOKBD_00566	gene	mutX
+KCNBOKBD_00567	CDS	hypothetical protein
+KCNBOKBD_00567	gene
+KCNBOKBD_00568	CDS	hypothetical protein
+KCNBOKBD_00568	gene
+KCNBOKBD_00569	CDS	hypothetical protein
+KCNBOKBD_00569	gene
+KCNBOKBD_00570	CDS	hypothetical protein
+KCNBOKBD_00570	gene
+KCNBOKBD_00571	CDS	hypothetical protein
+KCNBOKBD_00571	gene
+KCNBOKBD_00572	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+KCNBOKBD_00572	gene	glyQ
+KCNBOKBD_00573	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+KCNBOKBD_00573	gene	glyS
+KCNBOKBD_00574	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+KCNBOKBD_00574	gene	ynhG
+KCNBOKBD_00575	CDS	hypothetical protein
+KCNBOKBD_00575	gene
+KCNBOKBD_00576	CDS	hypothetical protein
+KCNBOKBD_00576	gene
+KCNBOKBD_00577	CDS	greA	Transcription elongation factor GreA
+KCNBOKBD_00577	gene	greA
+KCNBOKBD_00578	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+KCNBOKBD_00578	gene	lysS
+KCNBOKBD_00579	CDS	hypothetical protein
+KCNBOKBD_00579	gene
+KCNBOKBD_00580	CDS	hypothetical protein
+KCNBOKBD_00580	gene
+KCNBOKBD_00581	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+KCNBOKBD_00581	gene	yxeP
+KCNBOKBD_00582	CDS	yjiG	Inner membrane protein YjiG
+KCNBOKBD_00582	gene	yjiG
+KCNBOKBD_00583	CDS	hypothetical protein
+KCNBOKBD_00583	gene
+KCNBOKBD_00584	tRNA	tRNA-Gly(ccc)
+KCNBOKBD_00584	gene
+KCNBOKBD_00585	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+KCNBOKBD_00585	gene	purA
+KCNBOKBD_00586	CDS	hypothetical protein
+KCNBOKBD_00586	gene
+KCNBOKBD_00587	CDS	hypothetical protein
+KCNBOKBD_00587	gene
+KCNBOKBD_00588	CDS	sepF_1	Cell division protein SepF
+KCNBOKBD_00588	gene	sepF_1
+KCNBOKBD_00589	CDS	sepF_2	Cell division protein SepF
+KCNBOKBD_00589	gene	sepF_2
+KCNBOKBD_00590	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+KCNBOKBD_00590	gene	proC
+KCNBOKBD_00591	CDS	hypothetical protein
+KCNBOKBD_00591	gene
+KCNBOKBD_00592	CDS	divIVA	Septum site-determining protein DivIVA
+KCNBOKBD_00592	gene	divIVA
+KCNBOKBD_00593	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+KCNBOKBD_00593	gene	rebM
+KCNBOKBD_00594	CDS	nucA	3.1.30.-	Nuclease
+KCNBOKBD_00594	gene	nucA
+KCNBOKBD_00595	CDS	hypothetical protein
+KCNBOKBD_00595	gene
+KCNBOKBD_00596	CDS	hypothetical protein
+KCNBOKBD_00596	gene
+KCNBOKBD_00597	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+KCNBOKBD_00597	gene	cysS
+KCNBOKBD_00598	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+KCNBOKBD_00598	gene	mrnC
+KCNBOKBD_00599	CDS	hypothetical protein
+KCNBOKBD_00599	gene
+KCNBOKBD_00600	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+KCNBOKBD_00600	gene	gdpP
+KCNBOKBD_00601	CDS	rplI	50S ribosomal protein L9
+KCNBOKBD_00601	gene	rplI
+KCNBOKBD_00602	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+KCNBOKBD_00602	gene	bioW
+KCNBOKBD_00603	CDS	rnj	3.1.-.-	Ribonuclease J
+KCNBOKBD_00603	gene	rnj
+KCNBOKBD_00604	CDS	hypothetical protein
+KCNBOKBD_00604	gene
+KCNBOKBD_00605	CDS	hypothetical protein
+KCNBOKBD_00605	gene
+KCNBOKBD_00606	CDS	hypothetical protein
+KCNBOKBD_00606	gene
+KCNBOKBD_00607	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+KCNBOKBD_00607	gene	folE
+KCNBOKBD_00608	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+KCNBOKBD_00608	gene	queE
+KCNBOKBD_00609	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+KCNBOKBD_00609	gene	queD
+KCNBOKBD_00610	CDS	macA	Macrolide export protein MacA
+KCNBOKBD_00610	gene	macA
+KCNBOKBD_00611	CDS	mdtB	Multidrug resistance protein MdtB
+KCNBOKBD_00611	gene	mdtB
+KCNBOKBD_00612	CDS	hypothetical protein
+KCNBOKBD_00612	gene
+KCNBOKBD_00613	CDS	hypothetical protein
+KCNBOKBD_00613	gene
+KCNBOKBD_00614	CDS	vanW	Vancomycin B-type resistance protein VanW
+KCNBOKBD_00614	gene	vanW
+KCNBOKBD_00615	CDS	hypothetical protein
+KCNBOKBD_00615	gene
+KCNBOKBD_00616	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+KCNBOKBD_00616	gene	tcyC
+KCNBOKBD_00617	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+KCNBOKBD_00617	gene	tcyL_1
+KCNBOKBD_00618	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+KCNBOKBD_00618	gene	tcyL_2
+KCNBOKBD_00619	CDS	dnaJ	Chaperone protein DnaJ
+KCNBOKBD_00619	gene	dnaJ
+KCNBOKBD_00620	CDS	yhaI	Inner membrane protein YhaI
+KCNBOKBD_00620	gene	yhaI
+KCNBOKBD_00621	CDS	psaA	Manganese ABC transporter substrate-binding lipoprotein
+KCNBOKBD_00621	gene	psaA
+KCNBOKBD_00622	CDS	hypothetical protein
+KCNBOKBD_00622	gene
+KCNBOKBD_00623	CDS	perR_2	Transcriptional regulator PerR
+KCNBOKBD_00623	gene	perR_2
+KCNBOKBD_00624	CDS	udp	2.4.2.3	Uridine phosphorylase
+KCNBOKBD_00624	gene	udp
+KCNBOKBD_00625	CDS	hypothetical protein
+KCNBOKBD_00625	gene
+KCNBOKBD_00626	CDS	hypothetical protein
+KCNBOKBD_00626	gene
+KCNBOKBD_00627	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+KCNBOKBD_00627	gene	hemL
+KCNBOKBD_00628	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+KCNBOKBD_00628	gene	hemB
+KCNBOKBD_00629	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+KCNBOKBD_00629	gene	nasF
+KCNBOKBD_00630	CDS	nfo	3.1.21.2	putative endonuclease 4
+KCNBOKBD_00630	gene	nfo
+KCNBOKBD_00631	CDS	hypothetical protein
+KCNBOKBD_00631	gene
+KCNBOKBD_00632	CDS	hypothetical protein
+KCNBOKBD_00632	gene
+KCNBOKBD_00633	CDS	hypothetical protein
+KCNBOKBD_00633	gene
+KCNBOKBD_00634	CDS	gspF	Putative type II secretion system protein F
+KCNBOKBD_00634	gene	gspF
+KCNBOKBD_00635	CDS	pilT	Twitching mobility protein
+KCNBOKBD_00635	gene	pilT
+KCNBOKBD_00636	CDS	gspE	Putative type II secretion system protein E
+KCNBOKBD_00636	gene	gspE
+KCNBOKBD_00637	CDS	hypothetical protein
+KCNBOKBD_00637	gene
+KCNBOKBD_00638	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+KCNBOKBD_00638	gene	mleN_2
+KCNBOKBD_00639	CDS	mntP	putative manganese efflux pump MntP
+KCNBOKBD_00639	gene	mntP
+KCNBOKBD_00640	CDS	hypothetical protein
+KCNBOKBD_00640	gene
+KCNBOKBD_00641	CDS	hypothetical protein
+KCNBOKBD_00641	gene
+KCNBOKBD_00642	CDS	yvgN	1.1.1.-	Glyoxal reductase
+KCNBOKBD_00642	gene	yvgN
+KCNBOKBD_00643	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+KCNBOKBD_00643	gene	bshA
+KCNBOKBD_00644	CDS	pgaB_2	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+KCNBOKBD_00644	gene	pgaB_2
+KCNBOKBD_00645	CDS	hypothetical protein
+KCNBOKBD_00645	gene
+KCNBOKBD_00646	CDS	whiA	Putative sporulation transcription regulator WhiA
+KCNBOKBD_00646	gene	whiA
+KCNBOKBD_00647	CDS	Gluconeogenesis factor
+KCNBOKBD_00647	gene
+KCNBOKBD_00648	CDS	yvcJ	Nucleotide-binding protein YvcJ
+KCNBOKBD_00648	gene	yvcJ
+KCNBOKBD_00649	CDS	yidA	3.1.3.23	Sugar phosphatase YidA
+KCNBOKBD_00649	gene	yidA
+KCNBOKBD_00650	CDS	hypothetical protein
+KCNBOKBD_00650	gene
+KCNBOKBD_00651	CDS	hypothetical protein
+KCNBOKBD_00651	gene
+KCNBOKBD_00652	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+KCNBOKBD_00652	gene	gcdB_2
+KCNBOKBD_00653	CDS	hypothetical protein
+KCNBOKBD_00653	gene
+KCNBOKBD_00654	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+KCNBOKBD_00654	gene	msrAB_1
+KCNBOKBD_00655	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+KCNBOKBD_00655	gene	msrAB_2
+KCNBOKBD_00656	CDS	hypothetical protein
+KCNBOKBD_00656	gene
+KCNBOKBD_00657	CDS	acrR	HTH-type transcriptional regulator AcrR
+KCNBOKBD_00657	gene	acrR
+KCNBOKBD_00658	CDS	corC	Magnesium and cobalt efflux protein CorC
+KCNBOKBD_00658	gene	corC
+KCNBOKBD_00659	CDS	hypothetical protein
+KCNBOKBD_00659	gene
+KCNBOKBD_00660	CDS	yfiY	putative siderophore-binding lipoprotein YfiY
+KCNBOKBD_00660	gene	yfiY
+KCNBOKBD_00661	CDS	hypothetical protein
+KCNBOKBD_00661	gene
+KCNBOKBD_00662	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+KCNBOKBD_00662	gene	purB
+KCNBOKBD_00663	CDS	1.18.1.2	Ferredoxin--NADP reductase
+KCNBOKBD_00663	gene
+KCNBOKBD_00664	CDS	5.3.2.-	putative tautomerase
+KCNBOKBD_00664	gene
+KCNBOKBD_00665	CDS	26 kDa periplasmic immunogenic protein
+KCNBOKBD_00665	gene
+KCNBOKBD_00666	CDS	rpmG2	50S ribosomal protein L33 2
+KCNBOKBD_00666	gene	rpmG2
+KCNBOKBD_00667	CDS	secE	Protein translocase subunit SecE
+KCNBOKBD_00667	gene	secE
+KCNBOKBD_00668	CDS	nusG	Transcription termination/antitermination protein NusG
+KCNBOKBD_00668	gene	nusG
+KCNBOKBD_00669	CDS	rplK	50S ribosomal protein L11
+KCNBOKBD_00669	gene	rplK
+KCNBOKBD_00670	CDS	rplA	50S ribosomal protein L1
+KCNBOKBD_00670	gene	rplA
+KCNBOKBD_00671	CDS	rplJ	50S ribosomal protein L10
+KCNBOKBD_00671	gene	rplJ
+KCNBOKBD_00672	CDS	mutS	DNA mismatch repair protein MutS
+KCNBOKBD_00672	gene	mutS
+KCNBOKBD_00673	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+KCNBOKBD_00673	gene	miaB
+KCNBOKBD_00674	CDS	hypothetical protein
+KCNBOKBD_00674	gene
+KCNBOKBD_00675	CDS	ansB	3.5.1.1	L-asparaginase 2
+KCNBOKBD_00675	gene	ansB
+KCNBOKBD_00676	tRNA	tRNA-Cys(gca)
+KCNBOKBD_00676	gene
+KCNBOKBD_00677	CDS	hypothetical protein
+KCNBOKBD_00677	gene
+KCNBOKBD_00678	CDS	tuf_1	Elongation factor Tu
+KCNBOKBD_00678	gene	tuf_1
+KCNBOKBD_00679	CDS	hypothetical protein
+KCNBOKBD_00679	gene
+KCNBOKBD_00680	CDS	tfdR	HTH-type transcriptional regulator TdfR
+KCNBOKBD_00680	gene	tfdR
+KCNBOKBD_00681	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+KCNBOKBD_00681	gene	eptC_1
+KCNBOKBD_00682	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+KCNBOKBD_00682	gene
+KCNBOKBD_00683	CDS	hypothetical protein
+KCNBOKBD_00683	gene
+KCNBOKBD_00684	CDS	lolD	3.6.3.-	Lipoprotein-releasing system ATP-binding protein LolD
+KCNBOKBD_00684	gene	lolD
+KCNBOKBD_00685	CDS	hypothetical protein
+KCNBOKBD_00685	gene
+KCNBOKBD_00686	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+KCNBOKBD_00686	gene	mltG
+KCNBOKBD_00687	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+KCNBOKBD_00687	gene	yfiC
+KCNBOKBD_00688	CDS	ydcP	3.4.-.-	putative protease YdcP
+KCNBOKBD_00688	gene	ydcP
+KCNBOKBD_00689	CDS	hypothetical protein
+KCNBOKBD_00689	gene
+KCNBOKBD_00690	CDS	hypothetical protein
+KCNBOKBD_00690	gene
+KCNBOKBD_00691	CDS	hypothetical protein
+KCNBOKBD_00691	gene
+KCNBOKBD_00692	CDS	yrrB	TPR repeat-containing protein YrrB
+KCNBOKBD_00692	gene	yrrB
+KCNBOKBD_00693	CDS	hypothetical protein
+KCNBOKBD_00693	gene
+KCNBOKBD_00694	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+KCNBOKBD_00694	gene	gyrA
+KCNBOKBD_00695	CDS	hypothetical protein
+KCNBOKBD_00695	gene
+KCNBOKBD_00696	CDS	hypothetical protein
+KCNBOKBD_00696	gene
+KCNBOKBD_00697	CDS	hypothetical protein
+KCNBOKBD_00697	gene
+KCNBOKBD_00698	CDS	btuB_4	Vitamin B12 transporter BtuB
+KCNBOKBD_00698	gene	btuB_4
+KCNBOKBD_00699	CDS	hypothetical protein
+KCNBOKBD_00699	gene
+KCNBOKBD_00700	CDS	hypothetical protein
+KCNBOKBD_00700	gene
+KCNBOKBD_00701	CDS	hypothetical protein
+KCNBOKBD_00701	gene
+KCNBOKBD_00702	CDS	lptD	LPS-assembly protein LptD
+KCNBOKBD_00702	gene	lptD
+KCNBOKBD_00703	CDS	hypothetical protein
+KCNBOKBD_00703	gene
+KCNBOKBD_00704	CDS	hypothetical protein
+KCNBOKBD_00704	gene
+KCNBOKBD_00705	CDS	2.4.-.-	putative glycosyltransferase
+KCNBOKBD_00705	gene
+KCNBOKBD_00706	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+KCNBOKBD_00706	gene	mtnW
+KCNBOKBD_00707	CDS	hypothetical protein
+KCNBOKBD_00707	gene
+KCNBOKBD_00708	CDS	hypothetical protein
+KCNBOKBD_00708	gene
+KCNBOKBD_00709	CDS	hypothetical protein
+KCNBOKBD_00709	gene
+KCNBOKBD_00710	CDS	hypothetical protein
+KCNBOKBD_00710	gene
+KCNBOKBD_00711	CDS	pepT	3.4.11.4	Peptidase T
+KCNBOKBD_00711	gene	pepT
+KCNBOKBD_00712	CDS	hypothetical protein
+KCNBOKBD_00712	gene
+KCNBOKBD_00713	CDS	hypothetical protein
+KCNBOKBD_00713	gene
+KCNBOKBD_00714	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+KCNBOKBD_00714	gene	ldhB_2
+KCNBOKBD_00715	CDS	hypothetical protein
+KCNBOKBD_00715	gene
+KCNBOKBD_00716	CDS	scpA_3	5.4.99.2	Methylmalonyl-CoA mutase
+KCNBOKBD_00716	gene	scpA_3
+KCNBOKBD_00717	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+KCNBOKBD_00717	gene	mutB_2
+KCNBOKBD_00718	CDS	hypothetical protein
+KCNBOKBD_00718	gene
+KCNBOKBD_00719	CDS	arfA	Peptidoglycan-binding protein ArfA
+KCNBOKBD_00719	gene	arfA
+KCNBOKBD_00720	CDS	GTP cyclohydrolase 1 type 2 
+KCNBOKBD_00720	gene
+KCNBOKBD_00721	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+KCNBOKBD_00721	gene	gph
+KCNBOKBD_00722	CDS	hypothetical protein
+KCNBOKBD_00722	gene
+KCNBOKBD_00723	CDS	hypothetical protein
+KCNBOKBD_00723	gene
+KCNBOKBD_00724	CDS	hypothetical protein
+KCNBOKBD_00724	gene
+KCNBOKBD_00725	CDS	corA	Cobalt/magnesium transport protein CorA
+KCNBOKBD_00725	gene	corA
+KCNBOKBD_00726	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+KCNBOKBD_00726	gene	brnQ
+KCNBOKBD_00727	CDS	hypothetical protein
+KCNBOKBD_00727	gene
+KCNBOKBD_00728	CDS	hypothetical protein
+KCNBOKBD_00728	gene
+KCNBOKBD_00729	CDS	hypothetical protein
+KCNBOKBD_00729	gene
+KCNBOKBD_00730	CDS	yohK	Inner membrane protein YohK
+KCNBOKBD_00730	gene	yohK
+KCNBOKBD_00731	CDS	lrgA	Antiholin-like protein LrgA
+KCNBOKBD_00731	gene	lrgA
+KCNBOKBD_00732	CDS	cmk_2	2.7.4.25	Cytidylate kinase
+KCNBOKBD_00732	gene	cmk_2
+KCNBOKBD_00733	CDS	ybhR	Inner membrane transport permease YbhR
+KCNBOKBD_00733	gene	ybhR
+KCNBOKBD_00734	CDS	yttP	putative HTH-type transcriptional regulator YttP
+KCNBOKBD_00734	gene	yttP
+KCNBOKBD_00735	CDS	hypothetical protein
+KCNBOKBD_00735	gene
+KCNBOKBD_00736	CDS	hypothetical protein
+KCNBOKBD_00736	gene
+KCNBOKBD_00737	CDS	hypothetical protein
+KCNBOKBD_00737	gene
+KCNBOKBD_00738	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+KCNBOKBD_00738	gene	tatD
+KCNBOKBD_00739	CDS	hypothetical protein
+KCNBOKBD_00739	gene
+KCNBOKBD_00740	CDS	bioB	2.8.1.6	Biotin synthase
+KCNBOKBD_00740	gene	bioB
+KCNBOKBD_00741	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+KCNBOKBD_00741	gene	coaE_2
+KCNBOKBD_00742	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+KCNBOKBD_00742	gene	bcrC
+KCNBOKBD_00743	CDS	hypothetical protein
+KCNBOKBD_00743	gene
+KCNBOKBD_00744	CDS	hypothetical protein
+KCNBOKBD_00744	gene
+KCNBOKBD_00745	CDS	oppF	Oligopeptide transport ATP-binding protein OppF
+KCNBOKBD_00745	gene	oppF
+KCNBOKBD_00746	CDS	oppD	Oligopeptide transport ATP-binding protein OppD
+KCNBOKBD_00746	gene	oppD
+KCNBOKBD_00747	CDS	hypothetical protein
+KCNBOKBD_00747	gene
+KCNBOKBD_00748	CDS	cirA_4	Colicin I receptor
+KCNBOKBD_00748	gene	cirA_4
+KCNBOKBD_00749	CDS	hypothetical protein
+KCNBOKBD_00749	gene
+KCNBOKBD_00750	CDS	hypothetical protein
+KCNBOKBD_00750	gene
+KCNBOKBD_00751	CDS	hypothetical protein
+KCNBOKBD_00751	gene
+KCNBOKBD_00752	CDS	ideR	Iron-dependent repressor IdeR
+KCNBOKBD_00752	gene	ideR
+KCNBOKBD_00753	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+KCNBOKBD_00753	gene	metQ_1
+KCNBOKBD_00754	CDS	mutB_3	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+KCNBOKBD_00754	gene	mutB_3
+KCNBOKBD_00755	CDS	argK	3.6.5.-	GTPase ArgK
+KCNBOKBD_00755	gene	argK
+KCNBOKBD_00756	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+KCNBOKBD_00756	gene	msrA
+KCNBOKBD_00757	CDS	hypothetical protein
+KCNBOKBD_00757	gene
+KCNBOKBD_00758	CDS	hypothetical protein
+KCNBOKBD_00758	gene
+KCNBOKBD_00759	CDS	esiB	Secretory immunoglobulin A-binding protein EsiB
+KCNBOKBD_00759	gene	esiB
+KCNBOKBD_00760	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+KCNBOKBD_00760	gene	korB
+KCNBOKBD_00761	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+KCNBOKBD_00761	gene	korA
+KCNBOKBD_00762	CDS	hypothetical protein
+KCNBOKBD_00762	gene
+KCNBOKBD_00763	CDS	hypothetical protein
+KCNBOKBD_00763	gene
+KCNBOKBD_00764	CDS	hypothetical protein
+KCNBOKBD_00764	gene
+KCNBOKBD_00765	CDS	parB	putative chromosome-partitioning protein ParB
+KCNBOKBD_00765	gene	parB
+KCNBOKBD_00766	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+KCNBOKBD_00766	gene	soj
+KCNBOKBD_00767	CDS	hypothetical protein
+KCNBOKBD_00767	gene
+KCNBOKBD_00768	CDS	hypothetical protein
+KCNBOKBD_00768	gene
+KCNBOKBD_00769	CDS	hypothetical protein
+KCNBOKBD_00769	gene
+KCNBOKBD_00770	CDS	hypothetical protein
+KCNBOKBD_00770	gene
+KCNBOKBD_00771	CDS	hypothetical protein
+KCNBOKBD_00771	gene
+KCNBOKBD_00772	CDS	pheA	P-protein
+KCNBOKBD_00772	gene	pheA
+KCNBOKBD_00773	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+KCNBOKBD_00773	gene	metQ_2
+KCNBOKBD_00774	tRNA	tRNA-Ala(cgc)
+KCNBOKBD_00774	gene
+KCNBOKBD_00775	CDS	hypothetical protein
+KCNBOKBD_00775	gene
+KCNBOKBD_00776	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+KCNBOKBD_00776	gene	queC
+KCNBOKBD_00777	CDS	tuf_2	Elongation factor Tu
+KCNBOKBD_00777	gene	tuf_2
+KCNBOKBD_00778	CDS	hypothetical protein
+KCNBOKBD_00778	gene
+KCNBOKBD_00779	CDS	hmuU_3	Hemin transport system permease protein HmuU
+KCNBOKBD_00779	gene	hmuU_3
+KCNBOKBD_00780	CDS	1.6.5.2	NAD(P)H dehydrogenase (quinone)
+KCNBOKBD_00780	gene
+KCNBOKBD_00781	CDS	hypothetical protein
+KCNBOKBD_00781	gene
+KCNBOKBD_00782	CDS	hypothetical protein
+KCNBOKBD_00782	gene
+KCNBOKBD_00783	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+KCNBOKBD_00783	gene	cpdA_1
+KCNBOKBD_00784	CDS	hypothetical protein
+KCNBOKBD_00784	gene
+KCNBOKBD_00785	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+KCNBOKBD_00785	gene	mnmG
+KCNBOKBD_00786	CDS	hypothetical protein
+KCNBOKBD_00786	gene
+KCNBOKBD_00787	CDS	Leu/Ile/Val-binding protein 
+KCNBOKBD_00787	gene
+KCNBOKBD_00788	CDS	hypothetical protein
+KCNBOKBD_00788	gene
+KCNBOKBD_00789	CDS	hypothetical protein
+KCNBOKBD_00789	gene
+KCNBOKBD_00790	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+KCNBOKBD_00790	gene	gluD
+KCNBOKBD_00791	CDS	hypothetical protein
+KCNBOKBD_00791	gene
+KCNBOKBD_00792	CDS	mleA	4.1.1.101	Malolactic enzyme
+KCNBOKBD_00792	gene	mleA
+KCNBOKBD_00793	CDS	hypothetical protein
+KCNBOKBD_00793	gene
+KCNBOKBD_00794	CDS	hypothetical protein
+KCNBOKBD_00794	gene
+KCNBOKBD_00795	CDS	hypothetical protein
+KCNBOKBD_00795	gene
+KCNBOKBD_00796	tRNA	tRNA-Arg(cct)
+KCNBOKBD_00796	gene
+KCNBOKBD_00797	CDS	hypothetical protein
+KCNBOKBD_00797	gene
+KCNBOKBD_00798	CDS	hypothetical protein
+KCNBOKBD_00798	gene
+KCNBOKBD_00799	CDS	hypothetical protein
+KCNBOKBD_00799	gene
+KCNBOKBD_00800	CDS	hypothetical protein
+KCNBOKBD_00800	gene
+KCNBOKBD_00801	CDS	hypothetical protein
+KCNBOKBD_00801	gene
+KCNBOKBD_00802	CDS	hypothetical protein
+KCNBOKBD_00802	gene
+KCNBOKBD_00803	CDS	hypothetical protein
+KCNBOKBD_00803	gene
+KCNBOKBD_00804	CDS	hxlR	HTH-type transcriptional activator HxlR
+KCNBOKBD_00804	gene	hxlR
+KCNBOKBD_00805	CDS	rluD	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+KCNBOKBD_00805	gene	rluD
+KCNBOKBD_00806	CDS	hypothetical protein
+KCNBOKBD_00806	gene
+KCNBOKBD_00807	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+KCNBOKBD_00807	gene	cpdA_2
+KCNBOKBD_00808	CDS	hypothetical protein
+KCNBOKBD_00808	gene
+KCNBOKBD_00809	CDS	hypothetical protein
+KCNBOKBD_00809	gene
+KCNBOKBD_00810	CDS	hypothetical protein
+KCNBOKBD_00810	gene
+KCNBOKBD_00811	CDS	hypothetical protein
+KCNBOKBD_00811	gene
+KCNBOKBD_00812	CDS	hypothetical protein
+KCNBOKBD_00812	gene
+KCNBOKBD_00813	CDS	trkA	Trk system potassium uptake protein TrkA
+KCNBOKBD_00813	gene	trkA
+KCNBOKBD_00814	CDS	trkH_2	Trk system potassium uptake protein TrkH
+KCNBOKBD_00814	gene	trkH_2
+KCNBOKBD_00815	CDS	xerC	Tyrosine recombinase XerC
+KCNBOKBD_00815	gene	xerC
+KCNBOKBD_00816	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+KCNBOKBD_00816	gene	truA_2
+KCNBOKBD_00817	CDS	hypothetical protein
+KCNBOKBD_00817	gene
+KCNBOKBD_00818	CDS	3.1.3.5	5'-nucleotidase
+KCNBOKBD_00818	gene
+KCNBOKBD_00819	CDS	norM	Multidrug resistance protein NorM
+KCNBOKBD_00819	gene	norM
+KCNBOKBD_00820	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+KCNBOKBD_00820	gene	draG
+KCNBOKBD_00821	CDS	hypothetical protein
+KCNBOKBD_00821	gene
+KCNBOKBD_00822	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+KCNBOKBD_00822	gene	gabR
+KCNBOKBD_00823	CDS	hypothetical protein
+KCNBOKBD_00823	gene
+KCNBOKBD_00824	CDS	gsiC	Glutathione transport system permease protein GsiC
+KCNBOKBD_00824	gene	gsiC
+KCNBOKBD_00825	CDS	hypothetical protein
+KCNBOKBD_00825	gene
+KCNBOKBD_00826	CDS	hypothetical protein
+KCNBOKBD_00826	gene
+KCNBOKBD_00827	CDS	3.5.1.111	2-oxoglutaramate amidase
+KCNBOKBD_00827	gene
+KCNBOKBD_00828	CDS	fecA	Fe(3+) dicitrate transport protein FecA
+KCNBOKBD_00828	gene	fecA
+KCNBOKBD_00829	CDS	hypothetical protein
+KCNBOKBD_00829	gene
+KCNBOKBD_00830	CDS	ygaZ	Inner membrane protein YgaZ
+KCNBOKBD_00830	gene	ygaZ
+KCNBOKBD_00831	CDS	hypothetical protein
+KCNBOKBD_00831	gene
+KCNBOKBD_00832	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+KCNBOKBD_00832	gene	rclA
+KCNBOKBD_00833	CDS	omp-alpha	Outer membrane protein alpha
+KCNBOKBD_00833	gene	omp-alpha
+KCNBOKBD_00834	CDS	hypothetical protein
+KCNBOKBD_00834	gene
+KCNBOKBD_00835	CDS	hypothetical protein
+KCNBOKBD_00835	gene
+KCNBOKBD_00836	CDS	hypothetical protein
+KCNBOKBD_00836	gene
+KCNBOKBD_00837	CDS	hypothetical protein
+KCNBOKBD_00837	gene
+KCNBOKBD_00838	CDS	hypothetical protein
+KCNBOKBD_00838	gene
+KCNBOKBD_00839	CDS	alsT_2	Amino-acid carrier protein AlsT
+KCNBOKBD_00839	gene	alsT_2
+KCNBOKBD_00840	CDS	orr_1	5.1.1.12	Ornithine racemase
+KCNBOKBD_00840	gene	orr_1
+KCNBOKBD_00841	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+KCNBOKBD_00841	gene	acpS
+KCNBOKBD_00842	CDS	nnr_1	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+KCNBOKBD_00842	gene	nnr_1
+KCNBOKBD_00843	CDS	comEC_1	ComE operon protein 3
+KCNBOKBD_00843	gene	comEC_1
+KCNBOKBD_00844	CDS	argG_1	6.3.4.5	Argininosuccinate synthase
+KCNBOKBD_00844	gene	argG_1
+KCNBOKBD_00845	CDS	argH	4.3.2.1	Argininosuccinate lyase
+KCNBOKBD_00845	gene	argH
+KCNBOKBD_00846	CDS	3.5.1.111	2-oxoglutaramate amidase
+KCNBOKBD_00846	gene
+KCNBOKBD_00847	CDS	thiD_1	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+KCNBOKBD_00847	gene	thiD_1
+KCNBOKBD_00848	CDS	hypothetical protein
+KCNBOKBD_00848	gene
+KCNBOKBD_00849	CDS	hypothetical protein
+KCNBOKBD_00849	gene
+KCNBOKBD_00850	CDS	hypothetical protein
+KCNBOKBD_00850	gene
+KCNBOKBD_00851	CDS	inhA	4.2.1.103	Isonitrile hydratase
+KCNBOKBD_00851	gene	inhA
+KCNBOKBD_00852	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+KCNBOKBD_00852	gene	ydcV
+KCNBOKBD_00853	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+KCNBOKBD_00853	gene	potB
+KCNBOKBD_00854	CDS	hypothetical protein
+KCNBOKBD_00854	gene
+KCNBOKBD_00855	CDS	purE	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+KCNBOKBD_00855	gene	purE
+KCNBOKBD_00856	CDS	hypothetical protein
+KCNBOKBD_00856	gene
+KCNBOKBD_00857	CDS	hypothetical protein
+KCNBOKBD_00857	gene
+KCNBOKBD_00858	CDS	hypothetical protein
+KCNBOKBD_00858	gene
+KCNBOKBD_00859	CDS	hypothetical protein
+KCNBOKBD_00859	gene
+KCNBOKBD_00860	CDS	hypothetical protein
+KCNBOKBD_00860	gene
+KCNBOKBD_00861	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+KCNBOKBD_00861	gene	cpdA_3
+KCNBOKBD_00862	CDS	mutY_2	3.2.2.-	Adenine DNA glycosylase
+KCNBOKBD_00862	gene	mutY_2
+KCNBOKBD_00863	CDS	rnd	3.1.13.5	Ribonuclease D
+KCNBOKBD_00863	gene	rnd
+KCNBOKBD_00864	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+KCNBOKBD_00864	gene	tyrA
+KCNBOKBD_00865	CDS	hypothetical protein
+KCNBOKBD_00865	gene
+KCNBOKBD_00866	CDS	hypothetical protein
+KCNBOKBD_00866	gene
+KCNBOKBD_00867	CDS	nfrA2_1	1.5.1.39	FMN reductase [NAD(P)H]
+KCNBOKBD_00867	gene	nfrA2_1
+KCNBOKBD_00868	CDS	orr_2	5.1.1.12	Ornithine racemase
+KCNBOKBD_00868	gene	orr_2
+KCNBOKBD_00869	CDS	hypothetical protein
+KCNBOKBD_00869	gene
+KCNBOKBD_00870	CDS	Virulence protein
+KCNBOKBD_00870	gene
+KCNBOKBD_00871	CDS	hypothetical protein
+KCNBOKBD_00871	gene
+KCNBOKBD_00872	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+KCNBOKBD_00872	gene	dnaC
+KCNBOKBD_00873	CDS	hypothetical protein
+KCNBOKBD_00873	gene
+KCNBOKBD_00874	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+KCNBOKBD_00874	gene	potA_2
+KCNBOKBD_00875	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+KCNBOKBD_00875	gene	potD
+KCNBOKBD_00876	CDS	lon2	3.4.21.53	Lon protease 2
+KCNBOKBD_00876	gene	lon2
+KCNBOKBD_00877	CDS	hypothetical protein
+KCNBOKBD_00877	gene
+KCNBOKBD_00878	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+KCNBOKBD_00878	gene	tag
+KCNBOKBD_00879	CDS	bioY_3	Biotin transporter BioY
+KCNBOKBD_00879	gene	bioY_3
+KCNBOKBD_00880	CDS	hypothetical protein
+KCNBOKBD_00880	gene
+KCNBOKBD_00881	CDS	hypothetical protein
+KCNBOKBD_00881	gene
+KCNBOKBD_00882	CDS	smc_2	Chromosome partition protein Smc
+KCNBOKBD_00882	gene	smc_2
+KCNBOKBD_00883	CDS	hypothetical protein
+KCNBOKBD_00883	gene
+KCNBOKBD_00884	CDS	hypothetical protein
+KCNBOKBD_00884	gene
+KCNBOKBD_00885	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+KCNBOKBD_00885	gene	argS
+KCNBOKBD_00886	CDS	hypothetical protein
+KCNBOKBD_00886	gene
+KCNBOKBD_00887	CDS	odh	1.5.1.28	Opine dehydrogenase
+KCNBOKBD_00887	gene	odh
+KCNBOKBD_00888	CDS	hypothetical protein
+KCNBOKBD_00888	gene
+KCNBOKBD_00889	CDS	Putative universal stress protein
+KCNBOKBD_00889	gene
+KCNBOKBD_00890	CDS	hypothetical protein
+KCNBOKBD_00890	gene
+KCNBOKBD_00891	CDS	hypothetical protein
+KCNBOKBD_00891	gene
+KCNBOKBD_00892	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+KCNBOKBD_00892	gene	eptC_2
+KCNBOKBD_00893	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+KCNBOKBD_00893	gene	mnmE
+KCNBOKBD_00894	CDS	hypothetical protein
+KCNBOKBD_00894	gene
+KCNBOKBD_00895	CDS	hypothetical protein
+KCNBOKBD_00895	gene
+KCNBOKBD_00896	CDS	hypothetical protein
+KCNBOKBD_00896	gene
+KCNBOKBD_00897	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+KCNBOKBD_00897	gene	lpxC
+KCNBOKBD_00898	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+KCNBOKBD_00898	gene	fabZ
+KCNBOKBD_00899	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+KCNBOKBD_00899	gene	lpxA
+KCNBOKBD_00900	CDS	hypothetical protein
+KCNBOKBD_00900	gene
+KCNBOKBD_00901	CDS	rpmH	50S ribosomal protein L34
+KCNBOKBD_00901	gene	rpmH
+KCNBOKBD_00902	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+KCNBOKBD_00902	gene	rnpA
+KCNBOKBD_00903	CDS	yidD	Putative membrane protein insertion efficiency factor
+KCNBOKBD_00903	gene	yidD
+KCNBOKBD_00904	CDS	argG_2	6.3.4.5	Argininosuccinate synthase
+KCNBOKBD_00904	gene	argG_2
+KCNBOKBD_00905	CDS	hypothetical protein
+KCNBOKBD_00905	gene
+KCNBOKBD_00906	CDS	hypothetical protein
+KCNBOKBD_00906	gene
+KCNBOKBD_00907	CDS	zupT	Zinc transporter ZupT
+KCNBOKBD_00907	gene	zupT
+KCNBOKBD_00908	CDS	hypothetical protein
+KCNBOKBD_00908	gene
+KCNBOKBD_00909	CDS	thiD_2	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+KCNBOKBD_00909	gene	thiD_2
+KCNBOKBD_00910	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+KCNBOKBD_00910	gene	yfbR
+KCNBOKBD_00911	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+KCNBOKBD_00911	gene	thyA1
+KCNBOKBD_00912	CDS	folA	1.5.1.3	Dihydrofolate reductase
+KCNBOKBD_00912	gene	folA
+KCNBOKBD_00913	CDS	hypothetical protein
+KCNBOKBD_00913	gene
+KCNBOKBD_00914	CDS	hypothetical protein
+KCNBOKBD_00914	gene
+KCNBOKBD_00915	CDS	hypothetical protein
+KCNBOKBD_00915	gene
+KCNBOKBD_00916	CDS	btuD	3.6.3.33	Vitamin B12 import ATP-binding protein BtuD
+KCNBOKBD_00916	gene	btuD
+KCNBOKBD_00917	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+KCNBOKBD_00917	gene	znuB
+KCNBOKBD_00918	CDS	hypothetical protein
+KCNBOKBD_00918	gene
+KCNBOKBD_00919	CDS	tcyJ	L-cystine-binding protein TcyJ
+KCNBOKBD_00919	gene	tcyJ
+KCNBOKBD_00920	CDS	hypothetical protein
+KCNBOKBD_00920	gene
+KCNBOKBD_00921	CDS	hypothetical protein
+KCNBOKBD_00921	gene
+KCNBOKBD_00922	tRNA	tRNA-Thr(tgt)
+KCNBOKBD_00922	gene
+KCNBOKBD_00923	tRNA	tRNA-Tyr(gta)
+KCNBOKBD_00923	gene
+KCNBOKBD_00924	tRNA	tRNA-Met(cat)
+KCNBOKBD_00924	gene
+KCNBOKBD_00925	tRNA	tRNA-Thr(ggt)
+KCNBOKBD_00925	gene
+KCNBOKBD_00926	tRNA	tRNA-Met(cat)
+KCNBOKBD_00926	gene
+KCNBOKBD_00927	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+KCNBOKBD_00927	gene	glnM
+KCNBOKBD_00928	CDS	nfrA2_2	1.5.1.39	FMN reductase [NAD(P)H]
+KCNBOKBD_00928	gene	nfrA2_2
+KCNBOKBD_00929	CDS	gltC_2	HTH-type transcriptional regulator GltC
+KCNBOKBD_00929	gene	gltC_2
+KCNBOKBD_00930	CDS	3.1.27.-	Ribonuclease
+KCNBOKBD_00930	gene
+KCNBOKBD_00931	CDS	sbcD	Nuclease SbcCD subunit D
+KCNBOKBD_00931	gene	sbcD
+KCNBOKBD_00932	CDS	ybhF_1	putative ABC transporter ATP-binding protein YbhF
+KCNBOKBD_00932	gene	ybhF_1
+KCNBOKBD_00933	CDS	ybhS_1	Inner membrane transport permease YbhS
+KCNBOKBD_00933	gene	ybhS_1
+KCNBOKBD_00934	CDS	dinB	2.7.7.7	DNA polymerase IV
+KCNBOKBD_00934	gene	dinB
+KCNBOKBD_00935	CDS	hypothetical protein
+KCNBOKBD_00935	gene
+KCNBOKBD_00936	CDS	pbuG	Guanine/hypoxanthine permease PbuG
+KCNBOKBD_00936	gene	pbuG
+KCNBOKBD_00937	CDS	hypothetical protein
+KCNBOKBD_00937	gene
+KCNBOKBD_00938	CDS	hopD2	3.1.3.48	Effector protein hopD2
+KCNBOKBD_00938	gene	hopD2
+KCNBOKBD_00939	CDS	hypothetical protein
+KCNBOKBD_00939	gene
+KCNBOKBD_00940	CDS	hypothetical protein
+KCNBOKBD_00940	gene
+KCNBOKBD_00941	CDS	tal	2.2.1.2	Transaldolase
+KCNBOKBD_00941	gene	tal
+KCNBOKBD_00942	CDS	hypothetical protein
+KCNBOKBD_00942	gene
+KCNBOKBD_00943	CDS	hypothetical protein
+KCNBOKBD_00943	gene
+KCNBOKBD_00944	CDS	hypothetical protein
+KCNBOKBD_00944	gene
+KCNBOKBD_00945	CDS	hypothetical protein
+KCNBOKBD_00945	gene
+KCNBOKBD_00946	tRNA	tRNA-Ser(tga)
+KCNBOKBD_00946	gene
+KCNBOKBD_00947	CDS	hypothetical protein
+KCNBOKBD_00947	gene
+KCNBOKBD_00948	CDS	putative transporter
+KCNBOKBD_00948	gene
+KCNBOKBD_00949	CDS	mrgA	Metalloregulation DNA-binding stress protein
+KCNBOKBD_00949	gene	mrgA
+KCNBOKBD_00950	CDS	melR	Melibiose operon regulatory protein
+KCNBOKBD_00950	gene	melR
+KCNBOKBD_00951	CDS	yfdC	Inner membrane protein YfdC
+KCNBOKBD_00951	gene	yfdC
+KCNBOKBD_00952	CDS	hypothetical protein
+KCNBOKBD_00952	gene
+KCNBOKBD_00953	CDS	prn	Pertactin autotransporter
+KCNBOKBD_00953	gene	prn
+KCNBOKBD_00954	CDS	hypothetical protein
+KCNBOKBD_00954	gene
+KCNBOKBD_00955	CDS	hypothetical protein
+KCNBOKBD_00955	gene
+KCNBOKBD_00956	CDS	hypothetical protein
+KCNBOKBD_00956	gene
+KCNBOKBD_00957	CDS	hypothetical protein
+KCNBOKBD_00957	gene
+KCNBOKBD_00958	CDS	ybhF_2	putative ABC transporter ATP-binding protein YbhF
+KCNBOKBD_00958	gene	ybhF_2
+KCNBOKBD_00959	CDS	ybhS_2	Inner membrane transport permease YbhS
+KCNBOKBD_00959	gene	ybhS_2
+KCNBOKBD_00960	CDS	ybhS_3	Inner membrane transport permease YbhS
+KCNBOKBD_00960	gene	ybhS_3
+KCNBOKBD_00961	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+KCNBOKBD_00961	gene	rsmG
+KCNBOKBD_00962	CDS	hypothetical protein
+KCNBOKBD_00962	gene
+KCNBOKBD_00963	CDS	hypothetical protein
+KCNBOKBD_00963	gene
+KCNBOKBD_00964	CDS	hypothetical protein
+KCNBOKBD_00964	gene
+KCNBOKBD_00965	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+KCNBOKBD_00965	gene	bioF
+KCNBOKBD_00966	CDS	hypothetical protein
+KCNBOKBD_00966	gene
+KCNBOKBD_00967	CDS	hypothetical protein
+KCNBOKBD_00967	gene
+KCNBOKBD_00968	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+KCNBOKBD_00968	gene	flK
+KCNBOKBD_00969	CDS	hypothetical protein
+KCNBOKBD_00969	gene
+KCNBOKBD_00970	CDS	hypothetical protein
+KCNBOKBD_00970	gene
+KCNBOKBD_00971	CDS	hypothetical protein
+KCNBOKBD_00971	gene
+KCNBOKBD_00972	CDS	hypothetical protein
+KCNBOKBD_00972	gene
+KCNBOKBD_00973	CDS	hypothetical protein
+KCNBOKBD_00973	gene
+KCNBOKBD_00974	CDS	hypothetical protein
+KCNBOKBD_00974	gene
+KCNBOKBD_00975	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+KCNBOKBD_00975	gene	cobB
+KCNBOKBD_00976	CDS	pyrG	6.3.4.2	CTP synthase
+KCNBOKBD_00976	gene	pyrG
+KCNBOKBD_00977	CDS	hypothetical protein
+KCNBOKBD_00977	gene
+KCNBOKBD_00978	CDS	hypothetical protein
+KCNBOKBD_00978	gene
+KCNBOKBD_00979	CDS	putative transporter
+KCNBOKBD_00979	gene
+KCNBOKBD_00980	CDS	nnr_2	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+KCNBOKBD_00980	gene	nnr_2
+KCNBOKBD_00981	CDS	comEC_2	ComE operon protein 3
+KCNBOKBD_00981	gene	comEC_2
+KCNBOKBD_00982	CDS	hypothetical protein
+KCNBOKBD_00982	gene
+KCNBOKBD_00983	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+KCNBOKBD_00983	gene	addA
+KCNBOKBD_00984	CDS	hypothetical protein
+KCNBOKBD_00984	gene
+KCNBOKBD_00985	CDS	mdtN	Multidrug resistance protein MdtN
+KCNBOKBD_00985	gene	mdtN

@@ -1,0 +1,2601 @@
+locus_tag	ftype	gene	EC_number	product
+HGFAMPMN_00001	CDS	prfA	Peptide chain release factor 1
+HGFAMPMN_00001	gene	prfA
+HGFAMPMN_00002	CDS	prmC	2.1.1.297	Release factor glutamine methyltransferase
+HGFAMPMN_00002	gene	prmC
+HGFAMPMN_00003	CDS	ywlC	2.7.7.87	Threonylcarbamoyl-AMP synthase
+HGFAMPMN_00003	gene	ywlC
+HGFAMPMN_00004	CDS	ywlF	5.3.1.-	Putative sugar phosphate isomerase YwlF
+HGFAMPMN_00004	gene	ywlF
+HGFAMPMN_00005	CDS	hypothetical protein
+HGFAMPMN_00005	gene
+HGFAMPMN_00006	CDS	glyA	2.1.2.1	Serine hydroxymethyltransferase
+HGFAMPMN_00006	gene	glyA
+HGFAMPMN_00007	CDS	macA	Macrolide export protein MacA
+HGFAMPMN_00007	gene	macA
+HGFAMPMN_00008	CDS	yknY_1	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+HGFAMPMN_00008	gene	yknY_1
+HGFAMPMN_00009	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+HGFAMPMN_00009	gene	macB_1
+HGFAMPMN_00010	CDS	acdA	1.3.99.-	Acyl-CoA dehydrogenase
+HGFAMPMN_00010	gene	acdA
+HGFAMPMN_00011	CDS	pheS	6.1.1.20	Phenylalanine--tRNA ligase alpha subunit
+HGFAMPMN_00011	gene	pheS
+HGFAMPMN_00012	CDS	pheT	6.1.1.20	Phenylalanine--tRNA ligase beta subunit
+HGFAMPMN_00012	gene	pheT
+HGFAMPMN_00013	CDS	speH	4.1.1.50	S-adenosylmethionine decarboxylase proenzyme
+HGFAMPMN_00013	gene	speH
+HGFAMPMN_00014	CDS	rplU	50S ribosomal protein L21
+HGFAMPMN_00014	gene	rplU
+HGFAMPMN_00015	CDS	hypothetical protein
+HGFAMPMN_00015	gene
+HGFAMPMN_00016	CDS	rpmA	50S ribosomal protein L27
+HGFAMPMN_00016	gene	rpmA
+HGFAMPMN_00017	CDS	hypothetical protein
+HGFAMPMN_00017	gene
+HGFAMPMN_00018	tRNA	tRNA-Ser(cga)
+HGFAMPMN_00018	gene
+HGFAMPMN_00019	CDS	tadA	3.5.4.33	tRNA-specific adenosine deaminase
+HGFAMPMN_00019	gene	tadA
+HGFAMPMN_00020	CDS	hypothetical protein
+HGFAMPMN_00020	gene
+HGFAMPMN_00021	CDS	recJ	3.1.-.-	Single-stranded-DNA-specific exonuclease RecJ
+HGFAMPMN_00021	gene	recJ
+HGFAMPMN_00022	CDS	relA	2.7.6.5	GTP pyrophosphokinase
+HGFAMPMN_00022	gene	relA
+HGFAMPMN_00023	CDS	dtd	3.1.1.96	D-aminoacyl-tRNA deacylase
+HGFAMPMN_00023	gene	dtd
+HGFAMPMN_00024	CDS	3.-.-.-	putative metallo-hydrolase
+HGFAMPMN_00024	gene
+HGFAMPMN_00025	CDS	hypothetical protein
+HGFAMPMN_00025	gene
+HGFAMPMN_00026	CDS	fur	Ferric uptake regulation protein
+HGFAMPMN_00026	gene	fur
+HGFAMPMN_00027	CDS	hisS	6.1.1.21	Histidine--tRNA ligase
+HGFAMPMN_00027	gene	hisS
+HGFAMPMN_00028	CDS	aspS	6.1.1.12	Aspartate--tRNA ligase
+HGFAMPMN_00028	gene	aspS
+HGFAMPMN_00029	CDS	putative AAA domain-containing protein
+HGFAMPMN_00029	gene
+HGFAMPMN_00030	CDS	spoIIIE	DNA translocase SpoIIIE
+HGFAMPMN_00030	gene	spoIIIE
+HGFAMPMN_00031	CDS	hypothetical protein
+HGFAMPMN_00031	gene
+HGFAMPMN_00032	CDS	rimO	2.8.4.4	Ribosomal protein S12 methylthiotransferase RimO
+HGFAMPMN_00032	gene	rimO
+HGFAMPMN_00033	CDS	cinA	Putative competence-damage inducible protein
+HGFAMPMN_00033	gene	cinA
+HGFAMPMN_00034	CDS	recA	Protein RecA
+HGFAMPMN_00034	gene	recA
+HGFAMPMN_00035	CDS	recX	Regulatory protein RecX
+HGFAMPMN_00035	gene	recX
+HGFAMPMN_00036	CDS	ctsR	Transcriptional regulator CtsR
+HGFAMPMN_00036	gene	ctsR
+HGFAMPMN_00037	CDS	mcsA	Protein-arginine kinase activator protein
+HGFAMPMN_00037	gene	mcsA
+HGFAMPMN_00038	CDS	clpC	ATP-dependent Clp protease ATP-binding subunit ClpC
+HGFAMPMN_00038	gene	clpC
+HGFAMPMN_00039	CDS	radA	3.6.4.-	DNA repair protein RadA
+HGFAMPMN_00039	gene	radA
+HGFAMPMN_00040	CDS	yacL	3.1.-.-	putative PIN and TRAM-domain containing protein YacL
+HGFAMPMN_00040	gene	yacL
+HGFAMPMN_00041	CDS	ispDF	Bifunctional enzyme IspD/IspF
+HGFAMPMN_00041	gene	ispDF
+HGFAMPMN_00042	CDS	gltX_1	6.1.1.17	Glutamate--tRNA ligase
+HGFAMPMN_00042	gene	gltX_1
+HGFAMPMN_00043	CDS	glnP_1	Glutamine transport system permease protein GlnP
+HGFAMPMN_00043	gene	glnP_1
+HGFAMPMN_00044	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+HGFAMPMN_00044	gene	glnQ_1
+HGFAMPMN_00045	CDS	cspC	Cold shock protein CspC
+HGFAMPMN_00045	gene	cspC
+HGFAMPMN_00046	CDS	yvyD	Ribosome hibernation promotion factor
+HGFAMPMN_00046	gene	yvyD
+HGFAMPMN_00047	CDS	secA	Protein translocase subunit SecA
+HGFAMPMN_00047	gene	secA
+HGFAMPMN_00048	CDS	prfB	Peptide chain release factor 2
+HGFAMPMN_00048	gene	prfB
+HGFAMPMN_00049	CDS	hypothetical protein
+HGFAMPMN_00049	gene
+HGFAMPMN_00050	CDS	hypothetical protein
+HGFAMPMN_00050	gene
+HGFAMPMN_00051	CDS	tktA	2.2.1.1	Transketolase 1
+HGFAMPMN_00051	gene	tktA
+HGFAMPMN_00052	CDS	dxs	2.2.1.7	1-deoxy-D-xylulose-5-phosphate synthase
+HGFAMPMN_00052	gene	dxs
+HGFAMPMN_00053	CDS	ftsE	Cell division ATP-binding protein FtsE
+HGFAMPMN_00053	gene	ftsE
+HGFAMPMN_00054	CDS	ftsX	Cell division protein FtsX
+HGFAMPMN_00054	gene	ftsX
+HGFAMPMN_00055	CDS	envC	Murein hydrolase activator EnvC
+HGFAMPMN_00055	gene	envC
+HGFAMPMN_00056	CDS	ctpB	3.4.21.102	Carboxy-terminal processing protease CtpB
+HGFAMPMN_00056	gene	ctpB
+HGFAMPMN_00057	CDS	obg	3.6.5.-	GTPase Obg
+HGFAMPMN_00057	gene	obg
+HGFAMPMN_00058	CDS	yhbY	RNA-binding protein YhbY
+HGFAMPMN_00058	gene	yhbY
+HGFAMPMN_00059	CDS	proB	2.7.2.11	Glutamate 5-kinase
+HGFAMPMN_00059	gene	proB
+HGFAMPMN_00060	CDS	nadD	2.7.7.18	putative nicotinate-nucleotide adenylyltransferase
+HGFAMPMN_00060	gene	nadD
+HGFAMPMN_00061	CDS	hypothetical protein
+HGFAMPMN_00061	gene
+HGFAMPMN_00062	CDS	yvhJ	Putative transcriptional regulator YvhJ
+HGFAMPMN_00062	gene	yvhJ
+HGFAMPMN_00063	CDS	rsfS	Ribosomal silencing factor RsfS
+HGFAMPMN_00063	gene	rsfS
+HGFAMPMN_00064	CDS	cvfB	Conserved virulence factor B
+HGFAMPMN_00064	gene	cvfB
+HGFAMPMN_00065	CDS	lexA	3.4.21.88	LexA repressor
+HGFAMPMN_00065	gene	lexA
+HGFAMPMN_00066	CDS	yneA	Cell division suppressor protein YneA
+HGFAMPMN_00066	gene	yneA
+HGFAMPMN_00067	CDS	xerC	Tyrosine recombinase XerC
+HGFAMPMN_00067	gene	xerC
+HGFAMPMN_00068	CDS	cobD_1	4.1.1.81	Threonine-phosphate decarboxylase
+HGFAMPMN_00068	gene	cobD_1
+HGFAMPMN_00069	CDS	pduX	2.7.1.177	L-threonine kinase
+HGFAMPMN_00069	gene	pduX
+HGFAMPMN_00070	CDS	cobS	2.7.8.26	Adenosylcobinamide-GDP ribazoletransferase
+HGFAMPMN_00070	gene	cobS
+HGFAMPMN_00071	CDS	cobD_2	Cobalamin biosynthesis protein CobD
+HGFAMPMN_00071	gene	cobD_2
+HGFAMPMN_00072	CDS	cobQ	Cobyric acid synthase
+HGFAMPMN_00072	gene	cobQ
+HGFAMPMN_00073	CDS	cobU	2.7.1.156	Bifunctional adenosylcobalamin biosynthesis protein CobU
+HGFAMPMN_00073	gene	cobU
+HGFAMPMN_00074	CDS	hypothetical protein
+HGFAMPMN_00074	gene
+HGFAMPMN_00075	CDS	hypothetical protein
+HGFAMPMN_00075	gene
+HGFAMPMN_00076	CDS	DegV domain-containing protein
+HGFAMPMN_00076	gene
+HGFAMPMN_00077	CDS	hypothetical protein
+HGFAMPMN_00077	gene
+HGFAMPMN_00078	CDS	mutS2	3.1.-.-	Endonuclease MutS2
+HGFAMPMN_00078	gene	mutS2
+HGFAMPMN_00079	CDS	yvqK	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+HGFAMPMN_00079	gene	yvqK
+HGFAMPMN_00080	CDS	ndkA	2.7.4.6	Nucleoside diphosphate kinase
+HGFAMPMN_00080	gene	ndkA
+HGFAMPMN_00081	CDS	htpX	3.4.24.-	Protease HtpX 
+HGFAMPMN_00081	gene	htpX
+HGFAMPMN_00082	tRNA	tRNA-Pro(ggg)
+HGFAMPMN_00082	gene
+HGFAMPMN_00083	CDS	thrB	2.7.1.39	Homoserine kinase
+HGFAMPMN_00083	gene	thrB
+HGFAMPMN_00084	CDS	hom	1.1.1.3	Homoserine dehydrogenase
+HGFAMPMN_00084	gene	hom
+HGFAMPMN_00085	CDS	hypothetical protein
+HGFAMPMN_00085	gene
+HGFAMPMN_00086	CDS	3.5.1.-	Carbohydrate deacetylase
+HGFAMPMN_00086	gene
+HGFAMPMN_00087	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+HGFAMPMN_00087	gene
+HGFAMPMN_00088	CDS	rfaC	2.-.-.-	Lipopolysaccharide heptosyltransferase 1
+HGFAMPMN_00088	gene	rfaC
+HGFAMPMN_00089	CDS	gmhB	3.1.3.82	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+HGFAMPMN_00089	gene	gmhB
+HGFAMPMN_00090	CDS	gmhA	5.3.1.28	Phosphoheptose isomerase
+HGFAMPMN_00090	gene	gmhA
+HGFAMPMN_00091	CDS	nrdR	Transcriptional repressor NrdR
+HGFAMPMN_00091	gene	nrdR
+HGFAMPMN_00092	CDS	ftsZ	Cell division protein FtsZ
+HGFAMPMN_00092	gene	ftsZ
+HGFAMPMN_00093	CDS	divIB	Cell division protein DivIB
+HGFAMPMN_00093	gene	divIB
+HGFAMPMN_00094	CDS	ddlB	6.3.2.4	D-alanine--D-alanine ligase B
+HGFAMPMN_00094	gene	ddlB
+HGFAMPMN_00095	CDS	murC	6.3.2.8	UDP-N-acetylmuramate--L-alanine ligase
+HGFAMPMN_00095	gene	murC
+HGFAMPMN_00096	CDS	murG	2.4.1.227	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+HGFAMPMN_00096	gene	murG
+HGFAMPMN_00097	CDS	murD	6.3.2.9	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+HGFAMPMN_00097	gene	murD
+HGFAMPMN_00098	CDS	mraY	2.7.8.13	Phospho-N-acetylmuramoyl-pentapeptide-transferase
+HGFAMPMN_00098	gene	mraY
+HGFAMPMN_00099	CDS	murF	6.3.2.10	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+HGFAMPMN_00099	gene	murF
+HGFAMPMN_00100	CDS	murE	6.3.2.13	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase
+HGFAMPMN_00100	gene	murE
+HGFAMPMN_00101	CDS	ftsL_1	Cell division protein FtsL
+HGFAMPMN_00101	gene	ftsL_1
+HGFAMPMN_00102	CDS	rsmH	2.1.1.199	Ribosomal RNA small subunit methyltransferase H
+HGFAMPMN_00102	gene	rsmH
+HGFAMPMN_00103	CDS	mraZ	Transcriptional regulator MraZ
+HGFAMPMN_00103	gene	mraZ
+HGFAMPMN_00104	CDS	gltX_2	6.1.1.17	Glutamate--tRNA ligase
+HGFAMPMN_00104	gene	gltX_2
+HGFAMPMN_00105	CDS	hypothetical protein
+HGFAMPMN_00105	gene
+HGFAMPMN_00106	CDS	lysC	2.7.2.4	Aspartokinase
+HGFAMPMN_00106	gene	lysC
+HGFAMPMN_00107	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+HGFAMPMN_00107	gene	cobO
+HGFAMPMN_00108	CDS	cbiA	6.3.5.11	Cobyrinate a,c-diamide synthase
+HGFAMPMN_00108	gene	cbiA
+HGFAMPMN_00109	CDS	cbiL	2.1.1.151	Cobalt-precorrin-2 C(20)-methyltransferase
+HGFAMPMN_00109	gene	cbiL
+HGFAMPMN_00110	CDS	hypothetical protein
+HGFAMPMN_00110	gene
+HGFAMPMN_00111	CDS	yijE	putative cystine transporter YijE
+HGFAMPMN_00111	gene	yijE
+HGFAMPMN_00112	CDS	hypothetical protein
+HGFAMPMN_00112	gene
+HGFAMPMN_00113	CDS	rluC_1	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+HGFAMPMN_00113	gene	rluC_1
+HGFAMPMN_00114	CDS	trpA	4.2.1.20	Tryptophan synthase alpha chain
+HGFAMPMN_00114	gene	trpA
+HGFAMPMN_00115	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+HGFAMPMN_00115	gene	trpB
+HGFAMPMN_00116	CDS	xcpT	Type II secretion system protein G
+HGFAMPMN_00116	gene	xcpT
+HGFAMPMN_00117	CDS	hypothetical protein
+HGFAMPMN_00117	gene
+HGFAMPMN_00118	CDS	hypothetical protein
+HGFAMPMN_00118	gene
+HGFAMPMN_00119	CDS	glnA	6.3.1.2	Glutamine synthetase
+HGFAMPMN_00119	gene	glnA
+HGFAMPMN_00120	CDS	hypothetical protein
+HGFAMPMN_00120	gene
+HGFAMPMN_00121	CDS	rpsU	30S ribosomal protein S21
+HGFAMPMN_00121	gene	rpsU
+HGFAMPMN_00122	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+HGFAMPMN_00122	gene
+HGFAMPMN_00123	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+HGFAMPMN_00123	gene	mtaB
+HGFAMPMN_00124	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+HGFAMPMN_00124	gene	act
+HGFAMPMN_00125	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+HGFAMPMN_00125	gene	dut
+HGFAMPMN_00126	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+HGFAMPMN_00126	gene	pnp
+HGFAMPMN_00127	CDS	rpsO	30S ribosomal protein S15
+HGFAMPMN_00127	gene	rpsO
+HGFAMPMN_00128	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+HGFAMPMN_00128	gene	yxdL
+HGFAMPMN_00129	CDS	hypothetical protein
+HGFAMPMN_00129	gene
+HGFAMPMN_00130	CDS	hypothetical protein
+HGFAMPMN_00130	gene
+HGFAMPMN_00131	CDS	hypothetical protein
+HGFAMPMN_00131	gene
+HGFAMPMN_00132	CDS	uvrC	UvrABC system protein C
+HGFAMPMN_00132	gene	uvrC
+HGFAMPMN_00133	CDS	uvrA	UvrABC system protein A
+HGFAMPMN_00133	gene	uvrA
+HGFAMPMN_00134	CDS	uvrB	UvrABC system protein B
+HGFAMPMN_00134	gene	uvrB
+HGFAMPMN_00135	CDS	hypothetical protein
+HGFAMPMN_00135	gene
+HGFAMPMN_00136	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+HGFAMPMN_00136	gene	gatB
+HGFAMPMN_00137	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+HGFAMPMN_00137	gene	gatA
+HGFAMPMN_00138	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+HGFAMPMN_00138	gene	gatC
+HGFAMPMN_00139	CDS	ligA	6.5.1.2	DNA ligase
+HGFAMPMN_00139	gene	ligA
+HGFAMPMN_00140	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+HGFAMPMN_00140	gene	pcrA
+HGFAMPMN_00141	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+HGFAMPMN_00141	gene	ppaC
+HGFAMPMN_00142	CDS	arpB	Antibiotic efflux pump membrane transporter ArpB
+HGFAMPMN_00142	gene	arpB
+HGFAMPMN_00143	CDS	srrA	Transcriptional regulatory protein SrrA
+HGFAMPMN_00143	gene	srrA
+HGFAMPMN_00144	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+HGFAMPMN_00144	gene	exoA
+HGFAMPMN_00145	CDS	hypothetical protein
+HGFAMPMN_00145	gene
+HGFAMPMN_00146	CDS	hypothetical protein
+HGFAMPMN_00146	gene
+HGFAMPMN_00147	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+HGFAMPMN_00147	gene	eptC_1
+HGFAMPMN_00148	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+HGFAMPMN_00148	gene	trmB
+HGFAMPMN_00149	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+HGFAMPMN_00149	gene	ftsW
+HGFAMPMN_00150	CDS	hypothetical protein
+HGFAMPMN_00150	gene
+HGFAMPMN_00151	CDS	hypothetical protein
+HGFAMPMN_00151	gene
+HGFAMPMN_00152	CDS	hypothetical protein
+HGFAMPMN_00152	gene
+HGFAMPMN_00153	CDS	hypothetical protein
+HGFAMPMN_00153	gene
+HGFAMPMN_00154	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+HGFAMPMN_00154	gene	dnaE
+HGFAMPMN_00155	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+HGFAMPMN_00155	gene	carD
+HGFAMPMN_00156	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+HGFAMPMN_00156	gene	carE
+HGFAMPMN_00157	CDS	dat	2.6.1.21	D-alanine aminotransferase
+HGFAMPMN_00157	gene	dat
+HGFAMPMN_00158	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+HGFAMPMN_00158	gene	ruvC
+HGFAMPMN_00159	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+HGFAMPMN_00159	gene	ruvA
+HGFAMPMN_00160	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+HGFAMPMN_00160	gene	ruvB
+HGFAMPMN_00161	CDS	hypothetical protein
+HGFAMPMN_00161	gene
+HGFAMPMN_00162	CDS	lytB	Amidase enhancer
+HGFAMPMN_00162	gene	lytB
+HGFAMPMN_00163	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+HGFAMPMN_00163	gene	queA
+HGFAMPMN_00164	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+HGFAMPMN_00164	gene	tgt
+HGFAMPMN_00165	CDS	hypothetical protein
+HGFAMPMN_00165	gene
+HGFAMPMN_00166	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+HGFAMPMN_00166	gene	ygfA
+HGFAMPMN_00167	CDS	hypothetical protein
+HGFAMPMN_00167	gene
+HGFAMPMN_00168	CDS	hypothetical protein
+HGFAMPMN_00168	gene
+HGFAMPMN_00169	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+HGFAMPMN_00169	gene	nifH1
+HGFAMPMN_00170	CDS	nifD	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+HGFAMPMN_00170	gene	nifD
+HGFAMPMN_00171	CDS	hypothetical protein
+HGFAMPMN_00171	gene
+HGFAMPMN_00172	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+HGFAMPMN_00172	gene	uppS
+HGFAMPMN_00173	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+HGFAMPMN_00173	gene	cdsA
+HGFAMPMN_00174	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+HGFAMPMN_00174	gene	dxr
+HGFAMPMN_00175	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+HGFAMPMN_00175	gene	rasP
+HGFAMPMN_00176	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+HGFAMPMN_00176	gene	ispG
+HGFAMPMN_00177	CDS	proS	6.1.1.15	Proline--tRNA ligase
+HGFAMPMN_00177	gene	proS
+HGFAMPMN_00178	CDS	hypothetical protein
+HGFAMPMN_00178	gene
+HGFAMPMN_00179	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+HGFAMPMN_00179	gene	recD2
+HGFAMPMN_00180	CDS	hypothetical protein
+HGFAMPMN_00180	gene
+HGFAMPMN_00181	CDS	hypothetical protein
+HGFAMPMN_00181	gene
+HGFAMPMN_00182	CDS	polA	2.7.7.7	DNA polymerase I
+HGFAMPMN_00182	gene	polA
+HGFAMPMN_00183	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+HGFAMPMN_00183	gene	coaE_1
+HGFAMPMN_00184	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+HGFAMPMN_00184	gene	slt
+HGFAMPMN_00185	CDS	hypothetical protein
+HGFAMPMN_00185	gene
+HGFAMPMN_00186	CDS	rimP	Ribosome maturation factor RimP
+HGFAMPMN_00186	gene	rimP
+HGFAMPMN_00187	CDS	nusA	Transcription termination/antitermination protein NusA
+HGFAMPMN_00187	gene	nusA
+HGFAMPMN_00188	CDS	hypothetical protein
+HGFAMPMN_00188	gene
+HGFAMPMN_00189	CDS	rplGA	putative ribosomal protein YlxQ
+HGFAMPMN_00189	gene	rplGA
+HGFAMPMN_00190	CDS	infB	Translation initiation factor IF-2
+HGFAMPMN_00190	gene	infB
+HGFAMPMN_00191	CDS	rbfA	Ribosome-binding factor A
+HGFAMPMN_00191	gene	rbfA
+HGFAMPMN_00192	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+HGFAMPMN_00192	gene	nrnA
+HGFAMPMN_00193	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+HGFAMPMN_00193	gene	truB
+HGFAMPMN_00194	CDS	ribF	Riboflavin biosynthesis protein RibF
+HGFAMPMN_00194	gene	ribF
+HGFAMPMN_00195	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+HGFAMPMN_00195	gene	lysN
+HGFAMPMN_00196	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+HGFAMPMN_00196	gene	ghrB
+HGFAMPMN_00197	CDS	hypothetical protein
+HGFAMPMN_00197	gene
+HGFAMPMN_00198	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+HGFAMPMN_00198	gene	bacC
+HGFAMPMN_00199	CDS	hypothetical protein
+HGFAMPMN_00199	gene
+HGFAMPMN_00200	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+HGFAMPMN_00200	gene	carB
+HGFAMPMN_00201	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+HGFAMPMN_00201	gene	pyrK
+HGFAMPMN_00202	CDS	pyrDB	1.3.1.14	Dihydroorotate dehydrogenase B (NAD(+)), catalytic subunit
+HGFAMPMN_00202	gene	pyrDB
+HGFAMPMN_00203	CDS	hypothetical protein
+HGFAMPMN_00203	gene
+HGFAMPMN_00204	CDS	dnaX_1	2.7.7.7	DNA polymerase III subunit gamma/tau
+HGFAMPMN_00204	gene	dnaX_1
+HGFAMPMN_00205	CDS	hypothetical protein
+HGFAMPMN_00205	gene
+HGFAMPMN_00206	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+HGFAMPMN_00206	gene	yfiC
+HGFAMPMN_00207	CDS	rsmI	2.1.1.198	Ribosomal RNA small subunit methyltransferase I
+HGFAMPMN_00207	gene	rsmI
+HGFAMPMN_00208	CDS	metG	6.1.1.10	Methionine--tRNA ligase
+HGFAMPMN_00208	gene	metG
+HGFAMPMN_00209	CDS	dtd3	3.1.1.96	D-aminoacyl-tRNA deacylase
+HGFAMPMN_00209	gene	dtd3
+HGFAMPMN_00210	CDS	hypothetical protein
+HGFAMPMN_00210	gene
+HGFAMPMN_00211	CDS	glpX	3.1.3.11	Fructose-1,6-bisphosphatase class 2
+HGFAMPMN_00211	gene	glpX
+HGFAMPMN_00212	CDS	hypothetical protein
+HGFAMPMN_00212	gene
+HGFAMPMN_00213	CDS	hypothetical protein
+HGFAMPMN_00213	gene
+HGFAMPMN_00214	CDS	sipT	3.4.21.89	Signal peptidase I T
+HGFAMPMN_00214	gene	sipT
+HGFAMPMN_00215	CDS	dapL	2.6.1.83	LL-diaminopimelate aminotransferase
+HGFAMPMN_00215	gene	dapL
+HGFAMPMN_00216	CDS	ychF	Ribosome-binding ATPase YchF
+HGFAMPMN_00216	gene	ychF
+HGFAMPMN_00217	CDS	sfsA	Sugar fermentation stimulation protein A
+HGFAMPMN_00217	gene	sfsA
+HGFAMPMN_00218	CDS	lgt	2.4.99.-	Prolipoprotein diacylglyceryl transferase
+HGFAMPMN_00218	gene	lgt
+HGFAMPMN_00219	CDS	ydhD	3.2.-.-	Putative sporulation-specific glycosylase YdhD
+HGFAMPMN_00219	gene	ydhD
+HGFAMPMN_00220	CDS	leuS	6.1.1.4	Leucine--tRNA ligase
+HGFAMPMN_00220	gene	leuS
+HGFAMPMN_00221	CDS	4.3.2.3	Ureidoglycolate lyase
+HGFAMPMN_00221	gene
+HGFAMPMN_00222	CDS	glnS	6.1.1.18	Glutamine--tRNA ligase
+HGFAMPMN_00222	gene	glnS
+HGFAMPMN_00223	CDS	hypothetical protein
+HGFAMPMN_00223	gene
+HGFAMPMN_00224	tRNA	tRNA-Leu(taa)
+HGFAMPMN_00224	gene
+HGFAMPMN_00225	tRNA	tRNA-Cys(gca)
+HGFAMPMN_00225	gene
+HGFAMPMN_00226	tRNA	tRNA-Gly(gcc)
+HGFAMPMN_00226	gene
+HGFAMPMN_00227	tRNA	tRNA-Asp(gtc)
+HGFAMPMN_00227	gene
+HGFAMPMN_00228	CDS	hypothetical protein
+HGFAMPMN_00228	gene
+HGFAMPMN_00229	CDS	hypothetical protein
+HGFAMPMN_00229	gene
+HGFAMPMN_00230	CDS	hypothetical protein
+HGFAMPMN_00230	gene
+HGFAMPMN_00231	CDS	Putative prophage phiRv2 integrase
+HGFAMPMN_00231	gene
+HGFAMPMN_00232	tRNA	tRNA-Val(gac)
+HGFAMPMN_00232	gene
+HGFAMPMN_00233	CDS	hypothetical protein
+HGFAMPMN_00233	gene
+HGFAMPMN_00234	CDS	hfq	RNA-binding protein Hfq
+HGFAMPMN_00234	gene	hfq
+HGFAMPMN_00235	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+HGFAMPMN_00235	gene	miaA
+HGFAMPMN_00236	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+HGFAMPMN_00236	gene	rsmJ
+HGFAMPMN_00237	CDS	mutL	DNA mismatch repair protein MutL
+HGFAMPMN_00237	gene	mutL
+HGFAMPMN_00238	CDS	mutS	DNA mismatch repair protein MutS
+HGFAMPMN_00238	gene	mutS
+HGFAMPMN_00239	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+HGFAMPMN_00239	gene	miaB
+HGFAMPMN_00240	CDS	hypothetical protein
+HGFAMPMN_00240	gene
+HGFAMPMN_00241	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+HGFAMPMN_00241	gene	murB_1
+HGFAMPMN_00242	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+HGFAMPMN_00242	gene	fumC
+HGFAMPMN_00243	CDS	dnaX_2	2.7.7.7	DNA polymerase III subunit tau
+HGFAMPMN_00243	gene	dnaX_2
+HGFAMPMN_00244	CDS	Nucleoid-associated protein
+HGFAMPMN_00244	gene
+HGFAMPMN_00245	CDS	recR	Recombination protein RecR
+HGFAMPMN_00245	gene	recR
+HGFAMPMN_00246	CDS	hypothetical protein
+HGFAMPMN_00246	gene
+HGFAMPMN_00247	CDS	dnaJ	Chaperone protein DnaJ
+HGFAMPMN_00247	gene	dnaJ
+HGFAMPMN_00248	CDS	dnaK	Chaperone protein DnaK
+HGFAMPMN_00248	gene	dnaK
+HGFAMPMN_00249	CDS	grpE	Protein GrpE
+HGFAMPMN_00249	gene	grpE
+HGFAMPMN_00250	CDS	hrcA	Heat-inducible transcription repressor HrcA
+HGFAMPMN_00250	gene	hrcA
+HGFAMPMN_00251	CDS	hmuU_1	Hemin transport system permease protein HmuU
+HGFAMPMN_00251	gene	hmuU_1
+HGFAMPMN_00252	CDS	cbiC	5.4.99.60	Cobalt-precorrin-8 methylmutase
+HGFAMPMN_00252	gene	cbiC
+HGFAMPMN_00253	CDS	cbiJ	1.3.1.106	Cobalt-precorrin-6A reductase
+HGFAMPMN_00253	gene	cbiJ
+HGFAMPMN_00254	CDS	cbiH	2.1.1.-	putative cobalt-factor III C(17)-methyltransferase
+HGFAMPMN_00254	gene	cbiH
+HGFAMPMN_00255	CDS	cbiG	3.7.1.12	Cobalt-precorrin-5A hydrolase
+HGFAMPMN_00255	gene	cbiG
+HGFAMPMN_00256	CDS	cbiF	2.1.1.271	Cobalt-precorrin-4 C(11)-methyltransferase
+HGFAMPMN_00256	gene	cbiF
+HGFAMPMN_00257	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+HGFAMPMN_00257	gene	cbiT
+HGFAMPMN_00258	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+HGFAMPMN_00258	gene	cbiE
+HGFAMPMN_00259	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+HGFAMPMN_00259	gene	cbiD
+HGFAMPMN_00260	CDS	hypothetical protein
+HGFAMPMN_00260	gene
+HGFAMPMN_00261	CDS	fba	4.1.2.13	Fructose-bisphosphate aldolase
+HGFAMPMN_00261	gene	fba
+HGFAMPMN_00262	CDS	rplT	50S ribosomal protein L20
+HGFAMPMN_00262	gene	rplT
+HGFAMPMN_00263	CDS	rpmI	50S ribosomal protein L35
+HGFAMPMN_00263	gene	rpmI
+HGFAMPMN_00264	CDS	infC	Translation initiation factor IF-3
+HGFAMPMN_00264	gene	infC
+HGFAMPMN_00265	CDS	hypothetical protein
+HGFAMPMN_00265	gene
+HGFAMPMN_00266	CDS	thrZ_1	6.1.1.3	Threonine--tRNA ligase 2
+HGFAMPMN_00266	gene	thrZ_1
+HGFAMPMN_00267	CDS	hypothetical protein
+HGFAMPMN_00267	gene
+HGFAMPMN_00268	CDS	algC	5.4.2.2	Phosphomannomutase/phosphoglucomutase
+HGFAMPMN_00268	gene	algC
+HGFAMPMN_00269	CDS	hypothetical protein
+HGFAMPMN_00269	gene
+HGFAMPMN_00270	CDS	metN	3.6.3.-	Methionine import ATP-binding protein MetN
+HGFAMPMN_00270	gene	metN
+HGFAMPMN_00271	CDS	metI	D-methionine transport system permease protein MetI
+HGFAMPMN_00271	gene	metI
+HGFAMPMN_00272	CDS	rnhA	3.1.26.4	Ribonuclease H
+HGFAMPMN_00272	gene	rnhA
+HGFAMPMN_00273	CDS	hypothetical protein
+HGFAMPMN_00273	gene
+HGFAMPMN_00274	CDS	hldE	Bifunctional protein HldE
+HGFAMPMN_00274	gene	hldE
+HGFAMPMN_00275	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+HGFAMPMN_00275	gene
+HGFAMPMN_00276	CDS	hypothetical protein
+HGFAMPMN_00276	gene
+HGFAMPMN_00277	CDS	def	3.5.1.88	Peptide deformylase
+HGFAMPMN_00277	gene	def
+HGFAMPMN_00278	CDS	priA	3.6.4.-	Primosomal protein N'
+HGFAMPMN_00278	gene	priA
+HGFAMPMN_00279	CDS	metK	2.5.1.6	S-adenosylmethionine synthase
+HGFAMPMN_00279	gene	metK
+HGFAMPMN_00280	CDS	coaBC	Coenzyme A biosynthesis bifunctional protein CoaBC
+HGFAMPMN_00280	gene	coaBC
+HGFAMPMN_00281	CDS	rpoZ	2.7.7.6	DNA-directed RNA polymerase subunit omega
+HGFAMPMN_00281	gene	rpoZ
+HGFAMPMN_00282	CDS	gmk	2.7.4.8	Guanylate kinase
+HGFAMPMN_00282	gene	gmk
+HGFAMPMN_00283	CDS	hypothetical protein
+HGFAMPMN_00283	gene
+HGFAMPMN_00284	CDS	hypothetical protein
+HGFAMPMN_00284	gene
+HGFAMPMN_00285	CDS	dapF	5.1.1.7	Diaminopimelate epimerase
+HGFAMPMN_00285	gene	dapF
+HGFAMPMN_00286	CDS	hypothetical protein
+HGFAMPMN_00286	gene
+HGFAMPMN_00287	CDS	dapA	4.3.3.7	4-hydroxy-tetrahydrodipicolinate synthase
+HGFAMPMN_00287	gene	dapA
+HGFAMPMN_00288	CDS	asd	1.2.1.11	Aspartate-semialdehyde dehydrogenase
+HGFAMPMN_00288	gene	asd
+HGFAMPMN_00289	CDS	dapB	1.17.1.8	4-hydroxy-tetrahydrodipicolinate reductase
+HGFAMPMN_00289	gene	dapB
+HGFAMPMN_00290	CDS	recN	DNA repair protein RecN
+HGFAMPMN_00290	gene	recN
+HGFAMPMN_00291	CDS	argR	Arginine repressor
+HGFAMPMN_00291	gene	argR
+HGFAMPMN_00292	CDS	nadK	2.7.1.23	NAD kinase
+HGFAMPMN_00292	gene	nadK
+HGFAMPMN_00293	CDS	tlyA	Hemolysin A
+HGFAMPMN_00293	gene	tlyA
+HGFAMPMN_00294	CDS	2.5.1.10	Farnesyl diphosphate synthase
+HGFAMPMN_00294	gene
+HGFAMPMN_00295	CDS	xseB	3.1.11.6	Exodeoxyribonuclease 7 small subunit
+HGFAMPMN_00295	gene	xseB
+HGFAMPMN_00296	CDS	xseA	3.1.11.6	Exodeoxyribonuclease 7 large subunit
+HGFAMPMN_00296	gene	xseA
+HGFAMPMN_00297	CDS	tsaD_1	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+HGFAMPMN_00297	gene	tsaD_1
+HGFAMPMN_00298	CDS	nusB	N utilization substance protein B 
+HGFAMPMN_00298	gene	nusB
+HGFAMPMN_00299	CDS	hypothetical protein
+HGFAMPMN_00299	gene
+HGFAMPMN_00300	CDS	Alkaline shock protein 23
+HGFAMPMN_00300	gene
+HGFAMPMN_00301	CDS	efp	Elongation factor P
+HGFAMPMN_00301	gene	efp
+HGFAMPMN_00302	CDS	ypdF	3.4.11.-	Aminopeptidase YpdF
+HGFAMPMN_00302	gene	ypdF
+HGFAMPMN_00303	CDS	hypothetical protein
+HGFAMPMN_00303	gene
+HGFAMPMN_00304	CDS	rplS	50S ribosomal protein L19
+HGFAMPMN_00304	gene	rplS
+HGFAMPMN_00305	CDS	sigA_1	RNA polymerase sigma factor SigA
+HGFAMPMN_00305	gene	sigA_1
+HGFAMPMN_00306	tRNA	tRNA-Arg(tct)
+HGFAMPMN_00306	gene
+HGFAMPMN_00307	tRNA	tRNA-Pro(tgg)
+HGFAMPMN_00307	gene
+HGFAMPMN_00308	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+HGFAMPMN_00308	gene	yqgF
+HGFAMPMN_00309	CDS	smc_1	Chromosome partition protein Smc
+HGFAMPMN_00309	gene	smc_1
+HGFAMPMN_00310	CDS	hypothetical protein
+HGFAMPMN_00310	gene
+HGFAMPMN_00311	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+HGFAMPMN_00311	gene	lptB
+HGFAMPMN_00312	CDS	lptD_1	LPS-assembly protein LptD
+HGFAMPMN_00312	gene	lptD_1
+HGFAMPMN_00313	CDS	hypothetical protein
+HGFAMPMN_00313	gene
+HGFAMPMN_00314	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+HGFAMPMN_00314	gene
+HGFAMPMN_00315	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+HGFAMPMN_00315	gene	kdsC
+HGFAMPMN_00316	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+HGFAMPMN_00316	gene	kdsD
+HGFAMPMN_00317	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+HGFAMPMN_00317	gene	kdsA
+HGFAMPMN_00318	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+HGFAMPMN_00318	gene	kdsB
+HGFAMPMN_00319	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+HGFAMPMN_00319	gene	lpxK
+HGFAMPMN_00320	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+HGFAMPMN_00320	gene	waaA
+HGFAMPMN_00321	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+HGFAMPMN_00321	gene
+HGFAMPMN_00322	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+HGFAMPMN_00322	gene	lpxB
+HGFAMPMN_00323	CDS	hypothetical protein
+HGFAMPMN_00323	gene
+HGFAMPMN_00324	CDS	sstT	Serine/threonine transporter SstT
+HGFAMPMN_00324	gene	sstT
+HGFAMPMN_00325	CDS	recO	DNA repair protein RecO
+HGFAMPMN_00325	gene	recO
+HGFAMPMN_00326	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+HGFAMPMN_00326	gene	corC_1
+HGFAMPMN_00327	CDS	era	GTPase Era
+HGFAMPMN_00327	gene	era
+HGFAMPMN_00328	CDS	recF	DNA replication and repair protein RecF
+HGFAMPMN_00328	gene	recF
+HGFAMPMN_00329	CDS	yhaO	putative metallophosphoesterase YhaO
+HGFAMPMN_00329	gene	yhaO
+HGFAMPMN_00330	CDS	hypothetical protein
+HGFAMPMN_00330	gene
+HGFAMPMN_00331	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+HGFAMPMN_00331	gene	yrrK
+HGFAMPMN_00332	CDS	hypothetical protein
+HGFAMPMN_00332	gene
+HGFAMPMN_00333	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+HGFAMPMN_00333	gene	alaS
+HGFAMPMN_00334	CDS	3.5.1.111	2-oxoglutaramate amidase
+HGFAMPMN_00334	gene
+HGFAMPMN_00335	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+HGFAMPMN_00335	gene	pgdS
+HGFAMPMN_00336	CDS	fieF	Ferrous-iron efflux pump FieF
+HGFAMPMN_00336	gene	fieF
+HGFAMPMN_00337	CDS	hypothetical protein
+HGFAMPMN_00337	gene
+HGFAMPMN_00338	CDS	hypothetical protein
+HGFAMPMN_00338	gene
+HGFAMPMN_00339	CDS	hypothetical protein
+HGFAMPMN_00339	gene
+HGFAMPMN_00340	CDS	hypothetical protein
+HGFAMPMN_00340	gene
+HGFAMPMN_00341	CDS	hypothetical protein
+HGFAMPMN_00341	gene
+HGFAMPMN_00342	CDS	serS	6.1.1.11	Serine--tRNA ligase
+HGFAMPMN_00342	gene	serS
+HGFAMPMN_00343	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+HGFAMPMN_00343	gene	rsmA
+HGFAMPMN_00344	CDS	rnmV	3.1.26.8	Ribonuclease M5
+HGFAMPMN_00344	gene	rnmV
+HGFAMPMN_00345	CDS	arlR	Response regulator ArlR
+HGFAMPMN_00345	gene	arlR
+HGFAMPMN_00346	CDS	eno	4.2.1.11	Enolase
+HGFAMPMN_00346	gene	eno
+HGFAMPMN_00347	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+HGFAMPMN_00347	gene	tpiA
+HGFAMPMN_00348	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+HGFAMPMN_00348	gene	pgk
+HGFAMPMN_00349	CDS	appA	Oligopeptide-binding protein AppA
+HGFAMPMN_00349	gene	appA
+HGFAMPMN_00350	CDS	dppB	Dipeptide transport system permease protein DppB
+HGFAMPMN_00350	gene	dppB
+HGFAMPMN_00351	CDS	oppC	Oligopeptide transport system permease protein OppC
+HGFAMPMN_00351	gene	oppC
+HGFAMPMN_00352	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+HGFAMPMN_00352	gene	oppD_1
+HGFAMPMN_00353	CDS	nikE_1	3.6.3.24	Nickel import ATP-binding protein NikE
+HGFAMPMN_00353	gene	nikE_1
+HGFAMPMN_00354	CDS	regX3	Sensory transduction protein regX3
+HGFAMPMN_00354	gene	regX3
+HGFAMPMN_00355	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+HGFAMPMN_00355	gene	rsuA
+HGFAMPMN_00356	CDS	artP_1	Arginine-binding extracellular protein ArtP
+HGFAMPMN_00356	gene	artP_1
+HGFAMPMN_00357	CDS	fliY_1	L-cystine-binding protein FliY
+HGFAMPMN_00357	gene	fliY_1
+HGFAMPMN_00358	CDS	glnP_2	Glutamine transport system permease protein GlnP
+HGFAMPMN_00358	gene	glnP_2
+HGFAMPMN_00359	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+HGFAMPMN_00359	gene	glnQ_2
+HGFAMPMN_00360	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+HGFAMPMN_00360	gene	pgcA
+HGFAMPMN_00361	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+HGFAMPMN_00361	gene	galE
+HGFAMPMN_00362	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+HGFAMPMN_00362	gene	gtaB
+HGFAMPMN_00363	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+HGFAMPMN_00363	gene	ugtP
+HGFAMPMN_00364	CDS	hypothetical protein
+HGFAMPMN_00364	gene
+HGFAMPMN_00365	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+HGFAMPMN_00365	gene	purF_1
+HGFAMPMN_00366	CDS	hypothetical protein
+HGFAMPMN_00366	gene
+HGFAMPMN_00367	CDS	hypothetical protein
+HGFAMPMN_00367	gene
+HGFAMPMN_00368	CDS	hemL_1	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+HGFAMPMN_00368	gene	hemL_1
+HGFAMPMN_00369	CDS	rplQ	50S ribosomal protein L17
+HGFAMPMN_00369	gene	rplQ
+HGFAMPMN_00370	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+HGFAMPMN_00370	gene	rpoA
+HGFAMPMN_00371	CDS	rpsK	30S ribosomal protein S11
+HGFAMPMN_00371	gene	rpsK
+HGFAMPMN_00372	CDS	rpsM	30S ribosomal protein S13
+HGFAMPMN_00372	gene	rpsM
+HGFAMPMN_00373	CDS	infA	Translation initiation factor IF-1
+HGFAMPMN_00373	gene	infA
+HGFAMPMN_00374	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+HGFAMPMN_00374	gene	map
+HGFAMPMN_00375	CDS	adk	2.7.4.3	Adenylate kinase
+HGFAMPMN_00375	gene	adk
+HGFAMPMN_00376	CDS	secY	Protein translocase subunit SecY
+HGFAMPMN_00376	gene	secY
+HGFAMPMN_00377	CDS	rplO	50S ribosomal protein L15
+HGFAMPMN_00377	gene	rplO
+HGFAMPMN_00378	CDS	rpmD	50S ribosomal protein L30
+HGFAMPMN_00378	gene	rpmD
+HGFAMPMN_00379	CDS	rpsE	30S ribosomal protein S5
+HGFAMPMN_00379	gene	rpsE
+HGFAMPMN_00380	CDS	rplR	50S ribosomal protein L18
+HGFAMPMN_00380	gene	rplR
+HGFAMPMN_00381	CDS	rplF	50S ribosomal protein L6
+HGFAMPMN_00381	gene	rplF
+HGFAMPMN_00382	CDS	rpsH	30S ribosomal protein S8
+HGFAMPMN_00382	gene	rpsH
+HGFAMPMN_00383	CDS	rpsN2	Alternate 30S ribosomal protein S14
+HGFAMPMN_00383	gene	rpsN2
+HGFAMPMN_00384	CDS	rplE	50S ribosomal protein L5
+HGFAMPMN_00384	gene	rplE
+HGFAMPMN_00385	CDS	rplX	50S ribosomal protein L24
+HGFAMPMN_00385	gene	rplX
+HGFAMPMN_00386	CDS	rplN	50S ribosomal protein L14
+HGFAMPMN_00386	gene	rplN
+HGFAMPMN_00387	CDS	rpsQ	30S ribosomal protein S17
+HGFAMPMN_00387	gene	rpsQ
+HGFAMPMN_00388	CDS	rpmC	50S ribosomal protein L29
+HGFAMPMN_00388	gene	rpmC
+HGFAMPMN_00389	CDS	rplP	50S ribosomal protein L16
+HGFAMPMN_00389	gene	rplP
+HGFAMPMN_00390	CDS	rpsC	30S ribosomal protein S3
+HGFAMPMN_00390	gene	rpsC
+HGFAMPMN_00391	CDS	rplV	50S ribosomal protein L22
+HGFAMPMN_00391	gene	rplV
+HGFAMPMN_00392	CDS	rpsS	30S ribosomal protein S19
+HGFAMPMN_00392	gene	rpsS
+HGFAMPMN_00393	CDS	rplB	50S ribosomal protein L2
+HGFAMPMN_00393	gene	rplB
+HGFAMPMN_00394	CDS	rplW	50S ribosomal protein L23
+HGFAMPMN_00394	gene	rplW
+HGFAMPMN_00395	CDS	rplD	50S ribosomal protein L4
+HGFAMPMN_00395	gene	rplD
+HGFAMPMN_00396	CDS	rplC	50S ribosomal protein L3
+HGFAMPMN_00396	gene	rplC
+HGFAMPMN_00397	CDS	rpsJ	30S ribosomal protein S10
+HGFAMPMN_00397	gene	rpsJ
+HGFAMPMN_00398	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+HGFAMPMN_00398	gene	gyrB
+HGFAMPMN_00399	CDS	pbpF	Penicillin-binding protein 1F
+HGFAMPMN_00399	gene	pbpF
+HGFAMPMN_00400	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+HGFAMPMN_00400	gene	dcuB
+HGFAMPMN_00401	CDS	hypothetical protein
+HGFAMPMN_00401	gene
+HGFAMPMN_00402	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+HGFAMPMN_00402	gene	ribH
+HGFAMPMN_00403	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+HGFAMPMN_00403	gene	ribBA
+HGFAMPMN_00404	CDS	ribE	2.5.1.9	Riboflavin synthase
+HGFAMPMN_00404	gene	ribE
+HGFAMPMN_00405	CDS	ribD	Riboflavin biosynthesis protein RibD
+HGFAMPMN_00405	gene	ribD
+HGFAMPMN_00406	CDS	tmk	2.7.4.9	Thymidylate kinase
+HGFAMPMN_00406	gene	tmk
+HGFAMPMN_00407	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+HGFAMPMN_00407	gene	pth
+HGFAMPMN_00408	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+HGFAMPMN_00408	gene	prs
+HGFAMPMN_00409	CDS	glmU	Bifunctional protein GlmU
+HGFAMPMN_00409	gene	glmU
+HGFAMPMN_00410	CDS	yocH_1	Cell wall-binding protein YocH
+HGFAMPMN_00410	gene	yocH_1
+HGFAMPMN_00411	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+HGFAMPMN_00411	gene	trpS
+HGFAMPMN_00412	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+HGFAMPMN_00412	gene	glmS
+HGFAMPMN_00413	CDS	hypothetical protein
+HGFAMPMN_00413	gene
+HGFAMPMN_00414	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+HGFAMPMN_00414	gene	sppA
+HGFAMPMN_00415	tRNA	tRNA-Glu(ctc)
+HGFAMPMN_00415	gene
+HGFAMPMN_00416	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+HGFAMPMN_00416	gene	coaX
+HGFAMPMN_00417	CDS	bioY_1	Biotin transporter BioY
+HGFAMPMN_00417	gene	bioY_1
+HGFAMPMN_00418	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+HGFAMPMN_00418	gene	birA
+HGFAMPMN_00419	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+HGFAMPMN_00419	gene	clpY
+HGFAMPMN_00420	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+HGFAMPMN_00420	gene
+HGFAMPMN_00421	CDS	hypothetical protein
+HGFAMPMN_00421	gene
+HGFAMPMN_00422	CDS	secG	putative protein-export membrane protein SecG
+HGFAMPMN_00422	gene	secG
+HGFAMPMN_00423	CDS	rnr	3.1.13.1	Ribonuclease R
+HGFAMPMN_00423	gene	rnr
+HGFAMPMN_00424	CDS	smpB	SsrA-binding protein
+HGFAMPMN_00424	gene	smpB
+HGFAMPMN_00425	CDS	hypothetical protein
+HGFAMPMN_00425	gene
+HGFAMPMN_00426	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+HGFAMPMN_00426	gene	cwlC
+HGFAMPMN_00427	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+HGFAMPMN_00427	gene	pgaB
+HGFAMPMN_00428	CDS	hypothetical protein
+HGFAMPMN_00428	gene
+HGFAMPMN_00429	CDS	hypothetical protein
+HGFAMPMN_00429	gene
+HGFAMPMN_00430	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+HGFAMPMN_00430	gene	pyrF
+HGFAMPMN_00431	CDS	pyrE	2.4.2.10	Orotate phosphoribosyltransferase
+HGFAMPMN_00431	gene	pyrE
+HGFAMPMN_00432	CDS	hypothetical protein
+HGFAMPMN_00432	gene
+HGFAMPMN_00433	CDS	fapR	Transcription factor FapR
+HGFAMPMN_00433	gene	fapR
+HGFAMPMN_00434	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+HGFAMPMN_00434	gene	plsX
+HGFAMPMN_00435	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+HGFAMPMN_00435	gene	fabH
+HGFAMPMN_00436	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+HGFAMPMN_00436	gene	fabD
+HGFAMPMN_00437	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+HGFAMPMN_00437	gene	fabG
+HGFAMPMN_00438	CDS	acpP	Acyl carrier protein
+HGFAMPMN_00438	gene	acpP
+HGFAMPMN_00439	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+HGFAMPMN_00439	gene	fabF
+HGFAMPMN_00440	CDS	hypothetical protein
+HGFAMPMN_00440	gene
+HGFAMPMN_00441	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+HGFAMPMN_00441	gene	rlmH
+HGFAMPMN_00442	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+HGFAMPMN_00442	gene	guaB_1
+HGFAMPMN_00443	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+HGFAMPMN_00443	gene	murAA
+HGFAMPMN_00444	CDS	mreB_1	Rod shape-determining protein MreB
+HGFAMPMN_00444	gene	mreB_1
+HGFAMPMN_00445	CDS	hypothetical protein
+HGFAMPMN_00445	gene
+HGFAMPMN_00446	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+HGFAMPMN_00446	gene	spoIVB
+HGFAMPMN_00447	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+HGFAMPMN_00447	gene	mlaE
+HGFAMPMN_00448	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+HGFAMPMN_00448	gene	mkl
+HGFAMPMN_00449	CDS	hypothetical protein
+HGFAMPMN_00449	gene
+HGFAMPMN_00450	CDS	tolC	Outer membrane protein TolC
+HGFAMPMN_00450	gene	tolC
+HGFAMPMN_00451	CDS	hypothetical protein
+HGFAMPMN_00451	gene
+HGFAMPMN_00452	CDS	fliA	RNA polymerase sigma factor FliA
+HGFAMPMN_00452	gene	fliA
+HGFAMPMN_00453	CDS	hypothetical protein
+HGFAMPMN_00453	gene
+HGFAMPMN_00454	CDS	bamA	Outer membrane protein assembly factor BamA
+HGFAMPMN_00454	gene	bamA
+HGFAMPMN_00455	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+HGFAMPMN_00455	gene	msrA
+HGFAMPMN_00456	CDS	hypothetical protein
+HGFAMPMN_00456	gene
+HGFAMPMN_00457	CDS	hypothetical protein
+HGFAMPMN_00457	gene
+HGFAMPMN_00458	CDS	hypothetical protein
+HGFAMPMN_00458	gene
+HGFAMPMN_00459	CDS	tfdR	HTH-type transcriptional regulator TdfR
+HGFAMPMN_00459	gene	tfdR
+HGFAMPMN_00460	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+HGFAMPMN_00460	gene	eptC_2
+HGFAMPMN_00461	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+HGFAMPMN_00461	gene
+HGFAMPMN_00462	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+HGFAMPMN_00462	gene	ecfA1_1
+HGFAMPMN_00463	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+HGFAMPMN_00463	gene	ecfA2_1
+HGFAMPMN_00464	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+HGFAMPMN_00464	gene	ecfT_1
+HGFAMPMN_00465	CDS	truA	5.4.99.12	tRNA pseudouridine synthase A
+HGFAMPMN_00465	gene	truA
+HGFAMPMN_00466	CDS	hypothetical protein
+HGFAMPMN_00466	gene
+HGFAMPMN_00467	CDS	mdtE	Multidrug resistance protein MdtE
+HGFAMPMN_00467	gene	mdtE
+HGFAMPMN_00468	CDS	swrC	Swarming motility protein SwrC
+HGFAMPMN_00468	gene	swrC
+HGFAMPMN_00469	CDS	Putative universal stress protein
+HGFAMPMN_00469	gene
+HGFAMPMN_00470	CDS	Putative universal stress protein
+HGFAMPMN_00470	gene
+HGFAMPMN_00471	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+HGFAMPMN_00471	gene	teaD
+HGFAMPMN_00472	CDS	typA	GTP-binding protein TypA/BipA
+HGFAMPMN_00472	gene	typA
+HGFAMPMN_00473	CDS	exbD	Biopolymer transport protein ExbD
+HGFAMPMN_00473	gene	exbD
+HGFAMPMN_00474	CDS	exbB_1	Biopolymer transport protein ExbB
+HGFAMPMN_00474	gene	exbB_1
+HGFAMPMN_00475	CDS	hypothetical protein
+HGFAMPMN_00475	gene
+HGFAMPMN_00476	CDS	hypothetical protein
+HGFAMPMN_00476	gene
+HGFAMPMN_00477	CDS	hypothetical protein
+HGFAMPMN_00477	gene
+HGFAMPMN_00478	CDS	hypothetical protein
+HGFAMPMN_00478	gene
+HGFAMPMN_00479	CDS	hypothetical protein
+HGFAMPMN_00479	gene
+HGFAMPMN_00480	CDS	putP	Sodium/proline symporter
+HGFAMPMN_00480	gene	putP
+HGFAMPMN_00481	CDS	GTP cyclohydrolase 1 type 2 
+HGFAMPMN_00481	gene
+HGFAMPMN_00482	CDS	trmK	2.1.1.217	tRNA (adenine(22)-N(1))-methyltransferase
+HGFAMPMN_00482	gene	trmK
+HGFAMPMN_00483	tRNA	tRNA-Met(cat)
+HGFAMPMN_00483	gene
+HGFAMPMN_00484	CDS	sigA_2	RNA polymerase sigma factor SigA
+HGFAMPMN_00484	gene	sigA_2
+HGFAMPMN_00485	CDS	dnaG	2.7.7.-	DNA primase
+HGFAMPMN_00485	gene	dnaG
+HGFAMPMN_00486	CDS	hypothetical protein
+HGFAMPMN_00486	gene
+HGFAMPMN_00487	CDS	uppP	3.6.1.27	Undecaprenyl-diphosphatase
+HGFAMPMN_00487	gene	uppP
+HGFAMPMN_00488	CDS	hypothetical protein
+HGFAMPMN_00488	gene
+HGFAMPMN_00489	CDS	patA	2.6.1.-	Putative N-acetyl-LL-diaminopimelate aminotransferase
+HGFAMPMN_00489	gene	patA
+HGFAMPMN_00490	CDS	Flavodoxin
+HGFAMPMN_00490	gene
+HGFAMPMN_00491	CDS	Flavodoxin
+HGFAMPMN_00491	gene
+HGFAMPMN_00492	CDS	hypothetical protein
+HGFAMPMN_00492	gene
+HGFAMPMN_00493	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+HGFAMPMN_00493	gene	phoR_1
+HGFAMPMN_00494	CDS	hypothetical protein
+HGFAMPMN_00494	gene
+HGFAMPMN_00495	CDS	hypothetical protein
+HGFAMPMN_00495	gene
+HGFAMPMN_00496	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+HGFAMPMN_00496	gene	yheS
+HGFAMPMN_00497	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+HGFAMPMN_00497	gene	pilQ
+HGFAMPMN_00498	CDS	hypothetical protein
+HGFAMPMN_00498	gene
+HGFAMPMN_00499	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+HGFAMPMN_00499	gene	pgi
+HGFAMPMN_00500	CDS	lptD_2	LPS-assembly protein LptD
+HGFAMPMN_00500	gene	lptD_2
+HGFAMPMN_00501	CDS	hypothetical protein
+HGFAMPMN_00501	gene
+HGFAMPMN_00502	CDS	hypothetical protein
+HGFAMPMN_00502	gene
+HGFAMPMN_00503	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+HGFAMPMN_00503	gene
+HGFAMPMN_00504	CDS	hypothetical protein
+HGFAMPMN_00504	gene
+HGFAMPMN_00505	CDS	hypothetical protein
+HGFAMPMN_00505	gene
+HGFAMPMN_00506	CDS	hypothetical protein
+HGFAMPMN_00506	gene
+HGFAMPMN_00507	CDS	hypothetical protein
+HGFAMPMN_00507	gene
+HGFAMPMN_00508	CDS	hypothetical protein
+HGFAMPMN_00508	gene
+HGFAMPMN_00509	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+HGFAMPMN_00509	gene	polC_1
+HGFAMPMN_00510	CDS	hypothetical protein
+HGFAMPMN_00510	gene
+HGFAMPMN_00511	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+HGFAMPMN_00511	gene	ybiH
+HGFAMPMN_00512	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+HGFAMPMN_00512	gene	hadI
+HGFAMPMN_00513	CDS	hypothetical protein
+HGFAMPMN_00513	gene
+HGFAMPMN_00514	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+HGFAMPMN_00514	gene	fas6
+HGFAMPMN_00515	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+HGFAMPMN_00515	gene	rplGB
+HGFAMPMN_00516	CDS	rpsL	30S ribosomal protein S12
+HGFAMPMN_00516	gene	rpsL
+HGFAMPMN_00517	CDS	rpsG	30S ribosomal protein S7
+HGFAMPMN_00517	gene	rpsG
+HGFAMPMN_00518	CDS	fusA	Elongation factor G
+HGFAMPMN_00518	gene	fusA
+HGFAMPMN_00519	CDS	rpsF	30S ribosomal protein S6
+HGFAMPMN_00519	gene	rpsF
+HGFAMPMN_00520	CDS	ssb	Single-stranded DNA-binding protein
+HGFAMPMN_00520	gene	ssb
+HGFAMPMN_00521	CDS	rpsR	30S ribosomal protein S18
+HGFAMPMN_00521	gene	rpsR
+HGFAMPMN_00522	CDS	hypothetical protein
+HGFAMPMN_00522	gene
+HGFAMPMN_00523	CDS	hypothetical protein
+HGFAMPMN_00523	gene
+HGFAMPMN_00524	CDS	hypothetical protein
+HGFAMPMN_00524	gene
+HGFAMPMN_00525	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+HGFAMPMN_00525	gene	arnT_1
+HGFAMPMN_00526	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+HGFAMPMN_00526	gene	arnT_2
+HGFAMPMN_00527	CDS	putative membrane protein
+HGFAMPMN_00527	gene
+HGFAMPMN_00528	CDS	glnH_1	Glutamine-binding periplasmic protein
+HGFAMPMN_00528	gene	glnH_1
+HGFAMPMN_00529	CDS	hypothetical protein
+HGFAMPMN_00529	gene
+HGFAMPMN_00530	CDS	ywnA	Putative HTH-type transcriptional regulator YwnA
+HGFAMPMN_00530	gene	ywnA
+HGFAMPMN_00531	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+HGFAMPMN_00531	gene	lysA
+HGFAMPMN_00532	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+HGFAMPMN_00532	gene	dapH
+HGFAMPMN_00533	CDS	1.13.12.16	Nitronate monooxygenase
+HGFAMPMN_00533	gene
+HGFAMPMN_00534	CDS	hypothetical protein
+HGFAMPMN_00534	gene
+HGFAMPMN_00535	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+HGFAMPMN_00535	gene	fhs
+HGFAMPMN_00536	CDS	spoVD	Stage V sporulation protein D
+HGFAMPMN_00536	gene	spoVD
+HGFAMPMN_00537	CDS	cca	2.7.7.72	CCA-adding enzyme
+HGFAMPMN_00537	gene	cca
+HGFAMPMN_00538	CDS	1.1.1.38	NAD-dependent malic enzyme
+HGFAMPMN_00538	gene
+HGFAMPMN_00539	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+HGFAMPMN_00539	gene
+HGFAMPMN_00540	CDS	hypothetical protein
+HGFAMPMN_00540	gene
+HGFAMPMN_00541	CDS	rpsI	30S ribosomal protein S9
+HGFAMPMN_00541	gene	rpsI
+HGFAMPMN_00542	CDS	rplM	50S ribosomal protein L13
+HGFAMPMN_00542	gene	rplM
+HGFAMPMN_00543	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+HGFAMPMN_00543	gene	ftsH
+HGFAMPMN_00544	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+HGFAMPMN_00544	gene	hpt
+HGFAMPMN_00545	CDS	hypothetical protein
+HGFAMPMN_00545	gene
+HGFAMPMN_00546	CDS	thrZ_2	6.1.1.3	Threonine--tRNA ligase 2
+HGFAMPMN_00546	gene	thrZ_2
+HGFAMPMN_00547	CDS	ahpF	1.6.99.3	NADH dehydrogenase
+HGFAMPMN_00547	gene	ahpF
+HGFAMPMN_00548	CDS	nth	4.2.99.18	Endonuclease III
+HGFAMPMN_00548	gene	nth
+HGFAMPMN_00549	CDS	hypothetical protein
+HGFAMPMN_00549	gene
+HGFAMPMN_00550	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+HGFAMPMN_00550	gene	pncA
+HGFAMPMN_00551	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+HGFAMPMN_00551	gene	thiL
+HGFAMPMN_00552	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+HGFAMPMN_00552	gene	gpmA
+HGFAMPMN_00553	CDS	hypothetical protein
+HGFAMPMN_00553	gene
+HGFAMPMN_00554	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+HGFAMPMN_00554	gene	tsaE
+HGFAMPMN_00555	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+HGFAMPMN_00555	gene	tsaB
+HGFAMPMN_00556	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+HGFAMPMN_00556	gene	rimI
+HGFAMPMN_00557	CDS	tsaD_2	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+HGFAMPMN_00557	gene	tsaD_2
+HGFAMPMN_00558	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+HGFAMPMN_00558	gene	pdtaS
+HGFAMPMN_00559	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+HGFAMPMN_00559	gene	pdtaR
+HGFAMPMN_00560	CDS	hypothetical protein
+HGFAMPMN_00560	gene
+HGFAMPMN_00561	CDS	hypothetical protein
+HGFAMPMN_00561	gene
+HGFAMPMN_00562	CDS	hypothetical protein
+HGFAMPMN_00562	gene
+HGFAMPMN_00563	CDS	2.4.-.-	putative glycosyltransferase
+HGFAMPMN_00563	gene
+HGFAMPMN_00564	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+HGFAMPMN_00564	gene	mtnW
+HGFAMPMN_00565	CDS	hypothetical protein
+HGFAMPMN_00565	gene
+HGFAMPMN_00566	CDS	engB	putative GTP-binding protein EngB
+HGFAMPMN_00566	gene	engB
+HGFAMPMN_00567	CDS	lon1	3.4.21.53	Lon protease 1
+HGFAMPMN_00567	gene	lon1
+HGFAMPMN_00568	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+HGFAMPMN_00568	gene	clpX
+HGFAMPMN_00569	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+HGFAMPMN_00569	gene	clpP
+HGFAMPMN_00570	CDS	tig	5.2.1.8	Trigger factor
+HGFAMPMN_00570	gene	tig
+HGFAMPMN_00571	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+HGFAMPMN_00571	gene	dagK
+HGFAMPMN_00572	CDS	trxA_1	Thioredoxin
+HGFAMPMN_00572	gene	trxA_1
+HGFAMPMN_00573	CDS	rng	3.1.26.-	Ribonuclease G
+HGFAMPMN_00573	gene	rng
+HGFAMPMN_00574	CDS	hypothetical protein
+HGFAMPMN_00574	gene
+HGFAMPMN_00575	CDS	hypothetical protein
+HGFAMPMN_00575	gene
+HGFAMPMN_00576	CDS	mrdB	2.4.1.129	Peptidoglycan glycosyltransferase MrdB
+HGFAMPMN_00576	gene	mrdB
+HGFAMPMN_00577	CDS	minD	Septum site-determining protein MinD
+HGFAMPMN_00577	gene	minD
+HGFAMPMN_00578	CDS	mrdA	3.4.16.4	Peptidoglycan D,D-transpeptidase MrdA
+HGFAMPMN_00578	gene	mrdA
+HGFAMPMN_00579	CDS	hypothetical protein
+HGFAMPMN_00579	gene
+HGFAMPMN_00580	CDS	mreC	Cell shape-determining protein MreC
+HGFAMPMN_00580	gene	mreC
+HGFAMPMN_00581	CDS	mreB_2	Rod shape-determining protein MreB
+HGFAMPMN_00581	gene	mreB_2
+HGFAMPMN_00582	CDS	hypothetical protein
+HGFAMPMN_00582	gene
+HGFAMPMN_00583	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+HGFAMPMN_00583	gene	braC
+HGFAMPMN_00584	CDS	hypothetical protein
+HGFAMPMN_00584	gene
+HGFAMPMN_00585	CDS	26 kDa periplasmic immunogenic protein
+HGFAMPMN_00585	gene
+HGFAMPMN_00586	CDS	rpmG2	50S ribosomal protein L33 2
+HGFAMPMN_00586	gene	rpmG2
+HGFAMPMN_00587	CDS	secE	Protein translocase subunit SecE
+HGFAMPMN_00587	gene	secE
+HGFAMPMN_00588	CDS	nusG	Transcription termination/antitermination protein NusG
+HGFAMPMN_00588	gene	nusG
+HGFAMPMN_00589	CDS	rplK	50S ribosomal protein L11
+HGFAMPMN_00589	gene	rplK
+HGFAMPMN_00590	CDS	rplA	50S ribosomal protein L1
+HGFAMPMN_00590	gene	rplA
+HGFAMPMN_00591	CDS	rplJ	50S ribosomal protein L10
+HGFAMPMN_00591	gene	rplJ
+HGFAMPMN_00592	CDS	rplL	50S ribosomal protein L7/L12
+HGFAMPMN_00592	gene	rplL
+HGFAMPMN_00593	CDS	btuB_1	Vitamin B12 transporter BtuB
+HGFAMPMN_00593	gene	btuB_1
+HGFAMPMN_00594	CDS	hypothetical protein
+HGFAMPMN_00594	gene
+HGFAMPMN_00595	CDS	hypothetical protein
+HGFAMPMN_00595	gene
+HGFAMPMN_00596	CDS	relG	3.1.-.-	Toxin RelG
+HGFAMPMN_00596	gene	relG
+HGFAMPMN_00597	CDS	por	1.2.7.1	Pyruvate synthase
+HGFAMPMN_00597	gene	por
+HGFAMPMN_00598	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+HGFAMPMN_00598	gene	csoR_1
+HGFAMPMN_00599	CDS	rnhB	3.1.26.4	Ribonuclease HII
+HGFAMPMN_00599	gene	rnhB
+HGFAMPMN_00600	CDS	rbgA	Ribosome biogenesis GTPase A
+HGFAMPMN_00600	gene	rbgA
+HGFAMPMN_00601	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+HGFAMPMN_00601	gene	pitA
+HGFAMPMN_00602	CDS	hypothetical protein
+HGFAMPMN_00602	gene
+HGFAMPMN_00603	CDS	rbr	Rubrerythrin
+HGFAMPMN_00603	gene	rbr
+HGFAMPMN_00604	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+HGFAMPMN_00604	gene	fpgS
+HGFAMPMN_00605	CDS	valS	6.1.1.9	Valine--tRNA ligase
+HGFAMPMN_00605	gene	valS
+HGFAMPMN_00606	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+HGFAMPMN_00606	gene	ydjZ_1
+HGFAMPMN_00607	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+HGFAMPMN_00607	gene	btuR
+HGFAMPMN_00608	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+HGFAMPMN_00608	gene	menI
+HGFAMPMN_00609	CDS	rnc	3.1.26.3	Ribonuclease 3
+HGFAMPMN_00609	gene	rnc
+HGFAMPMN_00610	CDS	hypothetical protein
+HGFAMPMN_00610	gene
+HGFAMPMN_00611	CDS	rpmB	50S ribosomal protein L28
+HGFAMPMN_00611	gene	rpmB
+HGFAMPMN_00612	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+HGFAMPMN_00612	gene	recG
+HGFAMPMN_00613	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+HGFAMPMN_00613	gene	guaB_2
+HGFAMPMN_00614	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+HGFAMPMN_00614	gene	tagA
+HGFAMPMN_00615	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+HGFAMPMN_00615	gene	psd
+HGFAMPMN_00616	CDS	hypothetical protein
+HGFAMPMN_00616	gene
+HGFAMPMN_00617	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+HGFAMPMN_00617	gene
+HGFAMPMN_00618	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+HGFAMPMN_00618	gene	surE
+HGFAMPMN_00619	tRNA	tRNA-Leu(caa)
+HGFAMPMN_00619	gene
+HGFAMPMN_00620	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+HGFAMPMN_00620	gene	amaA
+HGFAMPMN_00621	CDS	hypothetical protein
+HGFAMPMN_00621	gene
+HGFAMPMN_00622	CDS	hypothetical protein
+HGFAMPMN_00622	gene
+HGFAMPMN_00623	CDS	fyuA	Pesticin receptor
+HGFAMPMN_00623	gene	fyuA
+HGFAMPMN_00624	CDS	nikA	Nickel-binding periplasmic protein
+HGFAMPMN_00624	gene	nikA
+HGFAMPMN_00625	CDS	cmoM	2.1.1.-	tRNA 5-carboxymethoxyuridine methyltransferase
+HGFAMPMN_00625	gene	cmoM
+HGFAMPMN_00626	CDS	nikB	Nickel transport system permease protein NikB
+HGFAMPMN_00626	gene	nikB
+HGFAMPMN_00627	CDS	gsiD	Glutathione transport system permease protein GsiD
+HGFAMPMN_00627	gene	gsiD
+HGFAMPMN_00628	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+HGFAMPMN_00628	gene	oppD_2
+HGFAMPMN_00629	CDS	nikE_2	3.6.3.24	Nickel import ATP-binding protein NikE
+HGFAMPMN_00629	gene	nikE_2
+HGFAMPMN_00630	CDS	hypothetical protein
+HGFAMPMN_00630	gene
+HGFAMPMN_00631	CDS	hypothetical protein
+HGFAMPMN_00631	gene
+HGFAMPMN_00632	tRNA	tRNA-Leu(cag)
+HGFAMPMN_00632	gene
+HGFAMPMN_00633	tRNA	tRNA-Leu(gag)
+HGFAMPMN_00633	gene
+HGFAMPMN_00634	tRNA	tRNA-Phe(gaa)
+HGFAMPMN_00634	gene
+HGFAMPMN_00635	tRNA	tRNA-Asp(gtc)
+HGFAMPMN_00635	gene
+HGFAMPMN_00636	tRNA	tRNA-Val(tac)
+HGFAMPMN_00636	gene
+HGFAMPMN_00637	tRNA	tRNA-Glu(ttc)
+HGFAMPMN_00637	gene
+HGFAMPMN_00638	tRNA	tRNA-Lys(ttt)
+HGFAMPMN_00638	gene
+HGFAMPMN_00639	tRNA	tRNA-Gln(ctg)
+HGFAMPMN_00639	gene
+HGFAMPMN_00640	tRNA	tRNA-Asn(gtt)
+HGFAMPMN_00640	gene
+HGFAMPMN_00641	tRNA	tRNA-Gly(gcc)
+HGFAMPMN_00641	gene
+HGFAMPMN_00642	CDS	hypothetical protein
+HGFAMPMN_00642	gene
+HGFAMPMN_00643	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+HGFAMPMN_00643	gene	cobT_1
+HGFAMPMN_00644	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+HGFAMPMN_00644	gene	cobT_2
+HGFAMPMN_00645	CDS	hypothetical protein
+HGFAMPMN_00645	gene
+HGFAMPMN_00646	CDS	hypothetical protein
+HGFAMPMN_00646	gene
+HGFAMPMN_00647	CDS	hypothetical protein
+HGFAMPMN_00647	gene
+HGFAMPMN_00648	CDS	groL	60 kDa chaperonin
+HGFAMPMN_00648	gene	groL
+HGFAMPMN_00649	CDS	groS	10 kDa chaperonin
+HGFAMPMN_00649	gene	groS
+HGFAMPMN_00650	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+HGFAMPMN_00650	gene	murB_2
+HGFAMPMN_00651	CDS	hypothetical protein
+HGFAMPMN_00651	gene
+HGFAMPMN_00652	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+HGFAMPMN_00652	gene	trmL
+HGFAMPMN_00653	CDS	hypothetical protein
+HGFAMPMN_00653	gene
+HGFAMPMN_00654	CDS	pccB	6.4.1.3	Propionyl-CoA carboxylase beta chain
+HGFAMPMN_00654	gene	pccB
+HGFAMPMN_00655	CDS	hypothetical protein
+HGFAMPMN_00655	gene
+HGFAMPMN_00656	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+HGFAMPMN_00656	gene	gcdC
+HGFAMPMN_00657	CDS	mutB_1	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+HGFAMPMN_00657	gene	mutB_1
+HGFAMPMN_00658	CDS	scpA_1	5.4.99.2	Methylmalonyl-CoA mutase
+HGFAMPMN_00658	gene	scpA_1
+HGFAMPMN_00659	CDS	mutB_2	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+HGFAMPMN_00659	gene	mutB_2
+HGFAMPMN_00660	CDS	argK	3.6.5.-	GTPase ArgK
+HGFAMPMN_00660	gene	argK
+HGFAMPMN_00661	CDS	cfiA	6.4.1.7	2-oxoglutarate carboxylase large subunit
+HGFAMPMN_00661	gene	cfiA
+HGFAMPMN_00662	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+HGFAMPMN_00662	gene	dfx
+HGFAMPMN_00663	CDS	rd	1.-.-.-	Rubredoxin
+HGFAMPMN_00663	gene	rd
+HGFAMPMN_00664	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+HGFAMPMN_00664	gene	rpoB
+HGFAMPMN_00665	CDS	hypothetical protein
+HGFAMPMN_00665	gene
+HGFAMPMN_00666	CDS	hypothetical protein
+HGFAMPMN_00666	gene
+HGFAMPMN_00667	CDS	gspE	Putative type II secretion system protein E
+HGFAMPMN_00667	gene	gspE
+HGFAMPMN_00668	CDS	pilT	Twitching mobility protein
+HGFAMPMN_00668	gene	pilT
+HGFAMPMN_00669	CDS	gspF	Putative type II secretion system protein F
+HGFAMPMN_00669	gene	gspF
+HGFAMPMN_00670	CDS	hypothetical protein
+HGFAMPMN_00670	gene
+HGFAMPMN_00671	CDS	pheA	P-protein
+HGFAMPMN_00671	gene	pheA
+HGFAMPMN_00672	CDS	metQ	D-methionine-binding lipoprotein MetQ
+HGFAMPMN_00672	gene	metQ
+HGFAMPMN_00673	CDS	hypothetical protein
+HGFAMPMN_00673	gene
+HGFAMPMN_00674	CDS	bacA	Vitamin B12 transport ATP-binding protein BacA
+HGFAMPMN_00674	gene	bacA
+HGFAMPMN_00675	CDS	fhuA	Ferrichrome-iron receptor
+HGFAMPMN_00675	gene	fhuA
+HGFAMPMN_00676	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+HGFAMPMN_00676	gene	ppx_1
+HGFAMPMN_00677	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+HGFAMPMN_00677	gene	gppA
+HGFAMPMN_00678	CDS	ppk	2.7.4.1	Polyphosphate kinase
+HGFAMPMN_00678	gene	ppk
+HGFAMPMN_00679	CDS	yocH_2	Cell wall-binding protein YocH
+HGFAMPMN_00679	gene	yocH_2
+HGFAMPMN_00680	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+HGFAMPMN_00680	gene	lspA
+HGFAMPMN_00681	CDS	rluD	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+HGFAMPMN_00681	gene	rluD
+HGFAMPMN_00682	CDS	3.4.11.-	putative aminopeptidase
+HGFAMPMN_00682	gene
+HGFAMPMN_00683	CDS	hypothetical protein
+HGFAMPMN_00683	gene
+HGFAMPMN_00684	CDS	fcuA	Ferrichrome receptor FcuA
+HGFAMPMN_00684	gene	fcuA
+HGFAMPMN_00685	tRNA	tRNA-Gln(ttg)
+HGFAMPMN_00685	gene
+HGFAMPMN_00686	tRNA	tRNA-His(gtg)
+HGFAMPMN_00686	gene
+HGFAMPMN_00687	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+HGFAMPMN_00687	gene	fchA
+HGFAMPMN_00688	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+HGFAMPMN_00688	gene	clcA
+HGFAMPMN_00689	CDS	hypothetical protein
+HGFAMPMN_00689	gene
+HGFAMPMN_00690	CDS	hypothetical protein
+HGFAMPMN_00690	gene
+HGFAMPMN_00691	CDS	gltC_1	HTH-type transcriptional regulator GltC
+HGFAMPMN_00691	gene	gltC_1
+HGFAMPMN_00692	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+HGFAMPMN_00692	gene	speF_1
+HGFAMPMN_00693	CDS	potE_1	Putrescine transporter PotE
+HGFAMPMN_00693	gene	potE_1
+HGFAMPMN_00694	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+HGFAMPMN_00694	gene	speF_2
+HGFAMPMN_00695	CDS	hup	DNA-binding protein HU
+HGFAMPMN_00695	gene	hup
+HGFAMPMN_00696	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+HGFAMPMN_00696	gene	mazG
+HGFAMPMN_00697	CDS	hypothetical protein
+HGFAMPMN_00697	gene
+HGFAMPMN_00698	CDS	nfrA2_1	1.5.1.39	FMN reductase [NAD(P)H]
+HGFAMPMN_00698	gene	nfrA2_1
+HGFAMPMN_00699	CDS	orr	5.1.1.12	Ornithine racemase
+HGFAMPMN_00699	gene	orr
+HGFAMPMN_00700	CDS	alsT_1	Amino-acid carrier protein AlsT
+HGFAMPMN_00700	gene	alsT_1
+HGFAMPMN_00701	CDS	yigZ	IMPACT family member YigZ
+HGFAMPMN_00701	gene	yigZ
+HGFAMPMN_00702	CDS	esiB	Secretory immunoglobulin A-binding protein EsiB
+HGFAMPMN_00702	gene	esiB
+HGFAMPMN_00703	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+HGFAMPMN_00703	gene	korB
+HGFAMPMN_00704	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+HGFAMPMN_00704	gene	korA
+HGFAMPMN_00705	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+HGFAMPMN_00705	gene	ugpC
+HGFAMPMN_00706	CDS	futA1_1	Iron uptake protein A1
+HGFAMPMN_00706	gene	futA1_1
+HGFAMPMN_00707	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+HGFAMPMN_00707	gene	gndA
+HGFAMPMN_00708	CDS	hypothetical protein
+HGFAMPMN_00708	gene
+HGFAMPMN_00709	CDS	yjmD	1.-.-.-	putative zinc-type alcohol dehydrogenase-like protein YjmD
+HGFAMPMN_00709	gene	yjmD
+HGFAMPMN_00710	CDS	opuCB	Carnitine transport permease protein OpuCB
+HGFAMPMN_00710	gene	opuCB
+HGFAMPMN_00711	CDS	opuBA	Choline transport ATP-binding protein OpuBA
+HGFAMPMN_00711	gene	opuBA
+HGFAMPMN_00712	CDS	hypothetical protein
+HGFAMPMN_00712	gene
+HGFAMPMN_00713	CDS	prfC	Peptide chain release factor 3
+HGFAMPMN_00713	gene	prfC
+HGFAMPMN_00714	CDS	hypothetical protein
+HGFAMPMN_00714	gene
+HGFAMPMN_00715	CDS	hypothetical protein
+HGFAMPMN_00715	gene
+HGFAMPMN_00716	CDS	eptC_3	2.7.-.-	Phosphoethanolamine transferase EptC
+HGFAMPMN_00716	gene	eptC_3
+HGFAMPMN_00717	CDS	hypothetical protein
+HGFAMPMN_00717	gene
+HGFAMPMN_00718	CDS	icaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+HGFAMPMN_00718	gene	icaB
+HGFAMPMN_00719	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+HGFAMPMN_00719	gene	bshA
+HGFAMPMN_00720	CDS	yvgN	1.1.1.-	Glyoxal reductase
+HGFAMPMN_00720	gene	yvgN
+HGFAMPMN_00721	tRNA	tRNA-Gly(tcc)
+HGFAMPMN_00721	gene
+HGFAMPMN_00722	tRNA	tRNA-Pro(cgg)
+HGFAMPMN_00722	gene
+HGFAMPMN_00723	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+HGFAMPMN_00723	gene	sdhA
+HGFAMPMN_00724	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+HGFAMPMN_00724	gene	sdhB
+HGFAMPMN_00725	CDS	hypothetical protein
+HGFAMPMN_00725	gene
+HGFAMPMN_00726	CDS	hypothetical protein
+HGFAMPMN_00726	gene
+HGFAMPMN_00727	CDS	2.7.1.176	Toxin zeta
+HGFAMPMN_00727	gene
+HGFAMPMN_00728	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+HGFAMPMN_00728	gene	queG
+HGFAMPMN_00729	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+HGFAMPMN_00729	gene	polC_2
+HGFAMPMN_00730	CDS	hypothetical protein
+HGFAMPMN_00730	gene
+HGFAMPMN_00731	CDS	hypothetical protein
+HGFAMPMN_00731	gene
+HGFAMPMN_00732	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+HGFAMPMN_00732	gene	csoR_2
+HGFAMPMN_00733	CDS	hypothetical protein
+HGFAMPMN_00733	gene
+HGFAMPMN_00734	CDS	hypothetical protein
+HGFAMPMN_00734	gene
+HGFAMPMN_00735	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+HGFAMPMN_00735	gene	bcp
+HGFAMPMN_00736	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+HGFAMPMN_00736	gene	potA_1
+HGFAMPMN_00737	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+HGFAMPMN_00737	gene	ydcU
+HGFAMPMN_00738	CDS	pgtC	Phosphoglycerate transport regulatory protein PgtC
+HGFAMPMN_00738	gene	pgtC
+HGFAMPMN_00739	CDS	hypothetical protein
+HGFAMPMN_00739	gene
+HGFAMPMN_00740	CDS	hypothetical protein
+HGFAMPMN_00740	gene
+HGFAMPMN_00741	CDS	hypothetical protein
+HGFAMPMN_00741	gene
+HGFAMPMN_00742	CDS	perR_1	Peroxide operon regulator
+HGFAMPMN_00742	gene	perR_1
+HGFAMPMN_00743	CDS	hypothetical protein
+HGFAMPMN_00743	gene
+HGFAMPMN_00744	CDS	hypothetical protein
+HGFAMPMN_00744	gene
+HGFAMPMN_00745	CDS	hypothetical protein
+HGFAMPMN_00745	gene
+HGFAMPMN_00746	CDS	hypothetical protein
+HGFAMPMN_00746	gene
+HGFAMPMN_00747	CDS	panT	Pantothenic acid transporter PanT
+HGFAMPMN_00747	gene	panT
+HGFAMPMN_00748	CDS	hypothetical protein
+HGFAMPMN_00748	gene
+HGFAMPMN_00749	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+HGFAMPMN_00749	gene	bepA
+HGFAMPMN_00750	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+HGFAMPMN_00750	gene	dacB
+HGFAMPMN_00751	CDS	ftsL_2	Cell division protein FtsL
+HGFAMPMN_00751	gene	ftsL_2
+HGFAMPMN_00752	CDS	yugI	General stress protein 13
+HGFAMPMN_00752	gene	yugI
+HGFAMPMN_00753	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+HGFAMPMN_00753	gene	ppx_2
+HGFAMPMN_00754	CDS	mleN	Malate-2H(+)/Na(+)-lactate antiporter
+HGFAMPMN_00754	gene	mleN
+HGFAMPMN_00755	CDS	cpdA	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+HGFAMPMN_00755	gene	cpdA
+HGFAMPMN_00756	CDS	hypothetical protein
+HGFAMPMN_00756	gene
+HGFAMPMN_00757	CDS	hypothetical protein
+HGFAMPMN_00757	gene
+HGFAMPMN_00758	CDS	hypothetical protein
+HGFAMPMN_00758	gene
+HGFAMPMN_00759	CDS	hypothetical protein
+HGFAMPMN_00759	gene
+HGFAMPMN_00760	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+HGFAMPMN_00760	gene	brnQ
+HGFAMPMN_00761	CDS	corA	Cobalt/magnesium transport protein CorA
+HGFAMPMN_00761	gene	corA
+HGFAMPMN_00762	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+HGFAMPMN_00762	gene	recQ
+HGFAMPMN_00763	CDS	potD_1	Spermidine/putrescine-binding periplasmic protein
+HGFAMPMN_00763	gene	potD_1
+HGFAMPMN_00764	CDS	inhA_1	4.2.1.103	Isonitrile hydratase
+HGFAMPMN_00764	gene	inhA_1
+HGFAMPMN_00765	CDS	rsmB	2.1.1.176	Ribosomal RNA small subunit methyltransferase B
+HGFAMPMN_00765	gene	rsmB
+HGFAMPMN_00766	CDS	rlmN	2.1.1.192	putative dual-specificity RNA methyltransferase RlmN
+HGFAMPMN_00766	gene	rlmN
+HGFAMPMN_00767	CDS	stp	3.1.3.16	Serine/threonine phosphatase stp
+HGFAMPMN_00767	gene	stp
+HGFAMPMN_00768	CDS	prkC	2.7.11.1	Serine/threonine-protein kinase PrkC
+HGFAMPMN_00768	gene	prkC
+HGFAMPMN_00769	CDS	rsgA	3.6.1.-	Small ribosomal subunit biogenesis GTPase RsgA
+HGFAMPMN_00769	gene	rsgA
+HGFAMPMN_00770	CDS	rpe	5.1.3.1	Ribulose-phosphate 3-epimerase
+HGFAMPMN_00770	gene	rpe
+HGFAMPMN_00771	CDS	hslO	33 kDa chaperonin
+HGFAMPMN_00771	gene	hslO
+HGFAMPMN_00772	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+HGFAMPMN_00772	gene	purE_1
+HGFAMPMN_00773	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+HGFAMPMN_00773	gene	purC
+HGFAMPMN_00774	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+HGFAMPMN_00774	gene	purF_2
+HGFAMPMN_00775	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+HGFAMPMN_00775	gene	purM
+HGFAMPMN_00776	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+HGFAMPMN_00776	gene	purN
+HGFAMPMN_00777	CDS	purH	Bifunctional purine biosynthesis protein PurH
+HGFAMPMN_00777	gene	purH
+HGFAMPMN_00778	CDS	purD_1	6.3.4.13	Phosphoribosylamine--glycine ligase
+HGFAMPMN_00778	gene	purD_1
+HGFAMPMN_00779	CDS	btuB_2	Vitamin B12 transporter BtuB
+HGFAMPMN_00779	gene	btuB_2
+HGFAMPMN_00780	CDS	yhjX	putative MFS-type transporter YhjX
+HGFAMPMN_00780	gene	yhjX
+HGFAMPMN_00781	CDS	aspC	2.6.1.1	Aspartate aminotransferase
+HGFAMPMN_00781	gene	aspC
+HGFAMPMN_00782	CDS	alsT_2	Amino-acid carrier protein AlsT
+HGFAMPMN_00782	gene	alsT_2
+HGFAMPMN_00783	CDS	hypothetical protein
+HGFAMPMN_00783	gene
+HGFAMPMN_00784	CDS	rpsD	30S ribosomal protein S4
+HGFAMPMN_00784	gene	rpsD
+HGFAMPMN_00785	CDS	hypothetical protein
+HGFAMPMN_00785	gene
+HGFAMPMN_00786	CDS	ffh	Signal recognition particle protein
+HGFAMPMN_00786	gene	ffh
+HGFAMPMN_00787	CDS	rpsP	30S ribosomal protein S16
+HGFAMPMN_00787	gene	rpsP
+HGFAMPMN_00788	CDS	hypothetical protein
+HGFAMPMN_00788	gene
+HGFAMPMN_00789	CDS	hypothetical protein
+HGFAMPMN_00789	gene
+HGFAMPMN_00790	CDS	rimM	Ribosome maturation factor RimM
+HGFAMPMN_00790	gene	rimM
+HGFAMPMN_00791	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+HGFAMPMN_00791	gene	trmD
+HGFAMPMN_00792	CDS	hypothetical protein
+HGFAMPMN_00792	gene
+HGFAMPMN_00793	CDS	pmpR	Transcriptional regulatory protein PmpR
+HGFAMPMN_00793	gene	pmpR
+HGFAMPMN_00794	CDS	hypothetical protein
+HGFAMPMN_00794	gene
+HGFAMPMN_00795	CDS	ldhB	1.1.1.27	L-lactate dehydrogenase 2
+HGFAMPMN_00795	gene	ldhB
+HGFAMPMN_00796	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+HGFAMPMN_00796	gene	bchI_1
+HGFAMPMN_00797	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+HGFAMPMN_00797	gene	mftC
+HGFAMPMN_00798	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+HGFAMPMN_00798	gene	cobN
+HGFAMPMN_00799	CDS	yfiY	putative siderophore-binding lipoprotein YfiY
+HGFAMPMN_00799	gene	yfiY
+HGFAMPMN_00800	CDS	hypothetical protein
+HGFAMPMN_00800	gene
+HGFAMPMN_00801	CDS	hypothetical protein
+HGFAMPMN_00801	gene
+HGFAMPMN_00802	CDS	dcd	3.5.4.13	dCTP deaminase
+HGFAMPMN_00802	gene	dcd
+HGFAMPMN_00803	CDS	hypothetical protein
+HGFAMPMN_00803	gene
+HGFAMPMN_00804	CDS	hypothetical protein
+HGFAMPMN_00804	gene
+HGFAMPMN_00805	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+HGFAMPMN_00805	gene	dctM
+HGFAMPMN_00806	CDS	hypothetical protein
+HGFAMPMN_00806	gene
+HGFAMPMN_00807	CDS	atpF	ATP synthase subunit b
+HGFAMPMN_00807	gene	atpF
+HGFAMPMN_00808	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+HGFAMPMN_00808	gene	atpH
+HGFAMPMN_00809	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+HGFAMPMN_00809	gene	atpA
+HGFAMPMN_00810	CDS	atpG	ATP synthase gamma chain
+HGFAMPMN_00810	gene	atpG
+HGFAMPMN_00811	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+HGFAMPMN_00811	gene	atpD
+HGFAMPMN_00812	CDS	atpC	ATP synthase epsilon chain
+HGFAMPMN_00812	gene	atpC
+HGFAMPMN_00813	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+HGFAMPMN_00813	gene	ywaC
+HGFAMPMN_00814	CDS	tcrA	Transcriptional regulatory protein TcrA
+HGFAMPMN_00814	gene	tcrA
+HGFAMPMN_00815	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+HGFAMPMN_00815	gene	phoR_2
+HGFAMPMN_00816	CDS	cas1	3.1.-.-	CRISPR-associated endonuclease Cas1
+HGFAMPMN_00816	gene	cas1
+HGFAMPMN_00817	CDS	hypothetical protein
+HGFAMPMN_00817	gene
+HGFAMPMN_00818	CDS	ddpA	putative D,D-dipeptide-binding periplasmic protein DdpA
+HGFAMPMN_00818	gene	ddpA
+HGFAMPMN_00819	CDS	slmA	Nucleoid occlusion factor SlmA
+HGFAMPMN_00819	gene	slmA
+HGFAMPMN_00820	CDS	sbcC_1	Nuclease SbcCD subunit C
+HGFAMPMN_00820	gene	sbcC_1
+HGFAMPMN_00821	CDS	sbcD_1	Nuclease SbcCD subunit D
+HGFAMPMN_00821	gene	sbcD_1
+HGFAMPMN_00822	CDS	hypothetical protein
+HGFAMPMN_00822	gene
+HGFAMPMN_00823	CDS	spoVB	Stage V sporulation protein B
+HGFAMPMN_00823	gene	spoVB
+HGFAMPMN_00824	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+HGFAMPMN_00824	gene	mfd
+HGFAMPMN_00825	CDS	sulD	Bifunctional folate synthesis protein
+HGFAMPMN_00825	gene	sulD
+HGFAMPMN_00826	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+HGFAMPMN_00826	gene	folB
+HGFAMPMN_00827	CDS	folP	2.5.1.15	Dihydropteroate synthase
+HGFAMPMN_00827	gene	folP
+HGFAMPMN_00828	CDS	der	GTPase Der
+HGFAMPMN_00828	gene	der
+HGFAMPMN_00829	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+HGFAMPMN_00829	gene	plsY
+HGFAMPMN_00830	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+HGFAMPMN_00830	gene	gpsA
+HGFAMPMN_00831	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+HGFAMPMN_00831	gene	rsmD
+HGFAMPMN_00832	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+HGFAMPMN_00832	gene	coaD
+HGFAMPMN_00833	CDS	hypothetical protein
+HGFAMPMN_00833	gene
+HGFAMPMN_00834	CDS	comEA	ComE operon protein 1
+HGFAMPMN_00834	gene	comEA
+HGFAMPMN_00835	CDS	hypothetical protein
+HGFAMPMN_00835	gene
+HGFAMPMN_00836	CDS	hycE	Formate hydrogenlyase subunit 5
+HGFAMPMN_00836	gene	hycE
+HGFAMPMN_00837	CDS	nuoI	1.6.5.11	NADH-quinone oxidoreductase subunit I
+HGFAMPMN_00837	gene	nuoI
+HGFAMPMN_00838	CDS	hypA	hydrogenase nickel incorporation protein HypA
+HGFAMPMN_00838	gene	hypA
+HGFAMPMN_00839	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+HGFAMPMN_00839	gene	hypB
+HGFAMPMN_00840	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+HGFAMPMN_00840	gene	hypF
+HGFAMPMN_00841	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+HGFAMPMN_00841	gene	hypC
+HGFAMPMN_00842	tRNA	tRNA-Asn(gtt)
+HGFAMPMN_00842	gene
+HGFAMPMN_00843	tRNA	tRNA-Glu(ttc)
+HGFAMPMN_00843	gene
+HGFAMPMN_00844	tRNA	tRNA-Val(tac)
+HGFAMPMN_00844	gene
+HGFAMPMN_00845	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+HGFAMPMN_00845	gene	cshA
+HGFAMPMN_00846	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+HGFAMPMN_00846	gene	nadE
+HGFAMPMN_00847	CDS	hypothetical protein
+HGFAMPMN_00847	gene
+HGFAMPMN_00848	CDS	PhoH-like protein
+HGFAMPMN_00848	gene
+HGFAMPMN_00849	CDS	hypothetical protein
+HGFAMPMN_00849	gene
+HGFAMPMN_00850	CDS	hypothetical protein
+HGFAMPMN_00850	gene
+HGFAMPMN_00851	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+HGFAMPMN_00851	gene	lysS
+HGFAMPMN_00852	CDS	greA	Transcription elongation factor GreA
+HGFAMPMN_00852	gene	greA
+HGFAMPMN_00853	CDS	hypothetical protein
+HGFAMPMN_00853	gene
+HGFAMPMN_00854	CDS	hypothetical protein
+HGFAMPMN_00854	gene
+HGFAMPMN_00855	CDS	vanW	Vancomycin B-type resistance protein VanW
+HGFAMPMN_00855	gene	vanW
+HGFAMPMN_00856	CDS	hypothetical protein
+HGFAMPMN_00856	gene
+HGFAMPMN_00857	CDS	comEC	ComE operon protein 3
+HGFAMPMN_00857	gene	comEC
+HGFAMPMN_00858	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+HGFAMPMN_00858	gene	citC
+HGFAMPMN_00859	CDS	srpC	putative chromate transport protein
+HGFAMPMN_00859	gene	srpC
+HGFAMPMN_00860	CDS	chrA1	Chromate transport protein
+HGFAMPMN_00860	gene	chrA1
+HGFAMPMN_00861	CDS	hypothetical protein
+HGFAMPMN_00861	gene
+HGFAMPMN_00862	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+HGFAMPMN_00862	gene	pspE
+HGFAMPMN_00863	CDS	hypothetical protein
+HGFAMPMN_00863	gene
+HGFAMPMN_00864	CDS	gltC_2	HTH-type transcriptional regulator GltC
+HGFAMPMN_00864	gene	gltC_2
+HGFAMPMN_00865	CDS	3.1.27.-	Ribonuclease
+HGFAMPMN_00865	gene
+HGFAMPMN_00866	CDS	Barstar
+HGFAMPMN_00866	gene
+HGFAMPMN_00867	CDS	hmuU_2	Hemin transport system permease protein HmuU
+HGFAMPMN_00867	gene	hmuU_2
+HGFAMPMN_00868	CDS	fepC	Ferric enterobactin transport ATP-binding protein FepC
+HGFAMPMN_00868	gene	fepC
+HGFAMPMN_00869	CDS	yfmC	Fe(3+)-citrate-binding protein YfmC
+HGFAMPMN_00869	gene	yfmC
+HGFAMPMN_00870	CDS	hypothetical protein
+HGFAMPMN_00870	gene
+HGFAMPMN_00871	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+HGFAMPMN_00871	gene	madA
+HGFAMPMN_00872	CDS	tpd	34 kDa membrane antigen
+HGFAMPMN_00872	gene	tpd
+HGFAMPMN_00873	CDS	hypothetical protein
+HGFAMPMN_00873	gene
+HGFAMPMN_00874	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+HGFAMPMN_00874	gene	macB_2
+HGFAMPMN_00875	CDS	macB_3	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+HGFAMPMN_00875	gene	macB_3
+HGFAMPMN_00876	CDS	yknY_2	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+HGFAMPMN_00876	gene	yknY_2
+HGFAMPMN_00877	CDS	hypothetical protein
+HGFAMPMN_00877	gene
+HGFAMPMN_00878	CDS	hypothetical protein
+HGFAMPMN_00878	gene
+HGFAMPMN_00879	CDS	sbcD_2	Nuclease SbcCD subunit D
+HGFAMPMN_00879	gene	sbcD_2
+HGFAMPMN_00880	CDS	sbcC_2	Nuclease SbcCD subunit C
+HGFAMPMN_00880	gene	sbcC_2
+HGFAMPMN_00881	CDS	hypothetical protein
+HGFAMPMN_00881	gene
+HGFAMPMN_00882	CDS	tyrS1	6.1.1.1	Tyrosine--tRNA ligase 1
+HGFAMPMN_00882	gene	tyrS1
+HGFAMPMN_00883	CDS	hypothetical protein
+HGFAMPMN_00883	gene
+HGFAMPMN_00884	CDS	scpA_2	Segregation and condensation protein A
+HGFAMPMN_00884	gene	scpA_2
+HGFAMPMN_00885	CDS	scpB	Segregation and condensation protein B
+HGFAMPMN_00885	gene	scpB
+HGFAMPMN_00886	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+HGFAMPMN_00886	gene	rluB
+HGFAMPMN_00887	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+HGFAMPMN_00887	gene	mnmC
+HGFAMPMN_00888	CDS	cmk	2.7.4.25	Cytidylate kinase
+HGFAMPMN_00888	gene	cmk
+HGFAMPMN_00889	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+HGFAMPMN_00889	gene	rebM
+HGFAMPMN_00890	CDS	divIVA	Septum site-determining protein DivIVA
+HGFAMPMN_00890	gene	divIVA
+HGFAMPMN_00891	CDS	hypothetical protein
+HGFAMPMN_00891	gene
+HGFAMPMN_00892	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+HGFAMPMN_00892	gene	proC
+HGFAMPMN_00893	CDS	sepF_1	Cell division protein SepF
+HGFAMPMN_00893	gene	sepF_1
+HGFAMPMN_00894	CDS	sepF_2	Cell division protein SepF
+HGFAMPMN_00894	gene	sepF_2
+HGFAMPMN_00895	CDS	hypothetical protein
+HGFAMPMN_00895	gene
+HGFAMPMN_00896	CDS	hypothetical protein
+HGFAMPMN_00896	gene
+HGFAMPMN_00897	CDS	hypothetical protein
+HGFAMPMN_00897	gene
+HGFAMPMN_00898	CDS	hypothetical protein
+HGFAMPMN_00898	gene
+HGFAMPMN_00899	CDS	rluC_2	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+HGFAMPMN_00899	gene	rluC_2
+HGFAMPMN_00900	CDS	hypothetical protein
+HGFAMPMN_00900	gene
+HGFAMPMN_00901	CDS	hypothetical protein
+HGFAMPMN_00901	gene
+HGFAMPMN_00902	CDS	hypothetical protein
+HGFAMPMN_00902	gene
+HGFAMPMN_00903	CDS	hypothetical protein
+HGFAMPMN_00903	gene
+HGFAMPMN_00904	CDS	hypothetical protein
+HGFAMPMN_00904	gene
+HGFAMPMN_00905	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+HGFAMPMN_00905	gene	ispE
+HGFAMPMN_00906	CDS	slpA_1	S-layer protein SlpA
+HGFAMPMN_00906	gene	slpA_1
+HGFAMPMN_00907	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+HGFAMPMN_00907	gene	hemB
+HGFAMPMN_00908	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+HGFAMPMN_00908	gene	nasF
+HGFAMPMN_00909	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+HGFAMPMN_00909	gene	hemC
+HGFAMPMN_00910	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+HGFAMPMN_00910	gene	hemA
+HGFAMPMN_00911	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+HGFAMPMN_00911	gene	carA
+HGFAMPMN_00912	CDS	pyrC	3.5.2.3	Dihydroorotase
+HGFAMPMN_00912	gene	pyrC
+HGFAMPMN_00913	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+HGFAMPMN_00913	gene	pyrB
+HGFAMPMN_00914	CDS	hypothetical protein
+HGFAMPMN_00914	gene
+HGFAMPMN_00915	CDS	trkH	Trk system potassium uptake protein TrkH
+HGFAMPMN_00915	gene	trkH
+HGFAMPMN_00916	CDS	trkA	Trk system potassium uptake protein TrkA
+HGFAMPMN_00916	gene	trkA
+HGFAMPMN_00917	CDS	hypothetical protein
+HGFAMPMN_00917	gene
+HGFAMPMN_00918	CDS	rny	3.1.-.-	Ribonuclease Y
+HGFAMPMN_00918	gene	rny
+HGFAMPMN_00919	CDS	hypothetical protein
+HGFAMPMN_00919	gene
+HGFAMPMN_00920	CDS	hypothetical protein
+HGFAMPMN_00920	gene
+HGFAMPMN_00921	CDS	hypothetical protein
+HGFAMPMN_00921	gene
+HGFAMPMN_00922	CDS	Virulence protein
+HGFAMPMN_00922	gene
+HGFAMPMN_00923	CDS	hypothetical protein
+HGFAMPMN_00923	gene
+HGFAMPMN_00924	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+HGFAMPMN_00924	gene	dnaC
+HGFAMPMN_00925	CDS	lon2	3.4.21.53	Lon protease 2
+HGFAMPMN_00925	gene	lon2
+HGFAMPMN_00926	CDS	hypothetical protein
+HGFAMPMN_00926	gene
+HGFAMPMN_00927	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+HGFAMPMN_00927	gene	ileS
+HGFAMPMN_00928	CDS	hypothetical protein
+HGFAMPMN_00928	gene
+HGFAMPMN_00929	CDS	hypothetical protein
+HGFAMPMN_00929	gene
+HGFAMPMN_00930	CDS	hypothetical protein
+HGFAMPMN_00930	gene
+HGFAMPMN_00931	CDS	acrR	HTH-type transcriptional regulator AcrR
+HGFAMPMN_00931	gene	acrR
+HGFAMPMN_00932	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+HGFAMPMN_00932	gene	corC_2
+HGFAMPMN_00933	CDS	hypothetical protein
+HGFAMPMN_00933	gene
+HGFAMPMN_00934	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+HGFAMPMN_00934	gene	lpxC
+HGFAMPMN_00935	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+HGFAMPMN_00935	gene	fabZ
+HGFAMPMN_00936	CDS	hypothetical protein
+HGFAMPMN_00936	gene
+HGFAMPMN_00937	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+HGFAMPMN_00937	gene	lpxA
+HGFAMPMN_00938	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+HGFAMPMN_00938	gene	gabR
+HGFAMPMN_00939	CDS	hypothetical protein
+HGFAMPMN_00939	gene
+HGFAMPMN_00940	CDS	yicL	putative inner membrane transporter YicL
+HGFAMPMN_00940	gene	yicL
+HGFAMPMN_00941	CDS	lepA	3.6.5.-	Elongation factor 4
+HGFAMPMN_00941	gene	lepA
+HGFAMPMN_00942	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+HGFAMPMN_00942	gene	hemN
+HGFAMPMN_00943	tRNA	tRNA-Thr(cgt)
+HGFAMPMN_00943	gene
+HGFAMPMN_00944	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+HGFAMPMN_00944	gene	sodA
+HGFAMPMN_00945	CDS	bioY_2	Biotin transporter BioY
+HGFAMPMN_00945	gene	bioY_2
+HGFAMPMN_00946	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+HGFAMPMN_00946	gene	ispH
+HGFAMPMN_00947	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+HGFAMPMN_00947	gene	plsC
+HGFAMPMN_00948	CDS	hypothetical protein
+HGFAMPMN_00948	gene
+HGFAMPMN_00949	CDS	hypothetical protein
+HGFAMPMN_00949	gene
+HGFAMPMN_00950	CDS	hypothetical protein
+HGFAMPMN_00950	gene
+HGFAMPMN_00951	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+HGFAMPMN_00951	gene	cysS
+HGFAMPMN_00952	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+HGFAMPMN_00952	gene	mrnC
+HGFAMPMN_00953	CDS	hypothetical protein
+HGFAMPMN_00953	gene
+HGFAMPMN_00954	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+HGFAMPMN_00954	gene	patB
+HGFAMPMN_00955	CDS	hypothetical protein
+HGFAMPMN_00955	gene
+HGFAMPMN_00956	CDS	glnH_2	ABC transporter glutamine-binding protein GlnH
+HGFAMPMN_00956	gene	glnH_2
+HGFAMPMN_00957	CDS	glnQ_3	Glutamine transport ATP-binding protein GlnQ
+HGFAMPMN_00957	gene	glnQ_3
+HGFAMPMN_00958	CDS	hypothetical protein
+HGFAMPMN_00958	gene
+HGFAMPMN_00959	CDS	hypothetical protein
+HGFAMPMN_00959	gene
+HGFAMPMN_00960	CDS	hypothetical protein
+HGFAMPMN_00960	gene
+HGFAMPMN_00961	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+HGFAMPMN_00961	gene	folE
+HGFAMPMN_00962	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+HGFAMPMN_00962	gene	queE
+HGFAMPMN_00963	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+HGFAMPMN_00963	gene	queD
+HGFAMPMN_00964	CDS	hypothetical protein
+HGFAMPMN_00964	gene
+HGFAMPMN_00965	CDS	hypothetical protein
+HGFAMPMN_00965	gene
+HGFAMPMN_00966	CDS	hypothetical protein
+HGFAMPMN_00966	gene
+HGFAMPMN_00967	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+HGFAMPMN_00967	gene	sdcS_1
+HGFAMPMN_00968	CDS	hypothetical protein
+HGFAMPMN_00968	gene
+HGFAMPMN_00969	CDS	rpsB	30S ribosomal protein S2
+HGFAMPMN_00969	gene	rpsB
+HGFAMPMN_00970	CDS	tsf	Elongation factor Ts
+HGFAMPMN_00970	gene	tsf
+HGFAMPMN_00971	CDS	pyrH	2.7.4.22	Uridylate kinase
+HGFAMPMN_00971	gene	pyrH
+HGFAMPMN_00972	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+HGFAMPMN_00972	gene	ecfT_2
+HGFAMPMN_00973	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+HGFAMPMN_00973	gene	ecfA2_2
+HGFAMPMN_00974	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+HGFAMPMN_00974	gene	ecfA1_2
+HGFAMPMN_00975	CDS	mscS	Small-conductance mechanosensitive channel
+HGFAMPMN_00975	gene	mscS
+HGFAMPMN_00976	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+HGFAMPMN_00976	gene	polC_3
+HGFAMPMN_00977	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+HGFAMPMN_00977	gene	glyQ
+HGFAMPMN_00978	CDS	glyS_1	6.1.1.14	Glycine--tRNA ligase beta subunit
+HGFAMPMN_00978	gene	glyS_1
+HGFAMPMN_00979	CDS	hypothetical protein
+HGFAMPMN_00979	gene
+HGFAMPMN_00980	CDS	hypothetical protein
+HGFAMPMN_00980	gene
+HGFAMPMN_00981	CDS	hypothetical protein
+HGFAMPMN_00981	gene
+HGFAMPMN_00982	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+HGFAMPMN_00982	gene	lpxD
+HGFAMPMN_00983	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+HGFAMPMN_00983	gene
+HGFAMPMN_00984	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+HGFAMPMN_00984	gene	dus
+HGFAMPMN_00985	CDS	tcyJ	L-cystine-binding protein TcyJ
+HGFAMPMN_00985	gene	tcyJ
+HGFAMPMN_00986	CDS	nfrA2_2	1.5.1.39	FMN reductase [NAD(P)H]
+HGFAMPMN_00986	gene	nfrA2_2
+HGFAMPMN_00987	CDS	hypothetical protein
+HGFAMPMN_00987	gene
+HGFAMPMN_00988	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+HGFAMPMN_00988	gene	tagO
+HGFAMPMN_00989	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+HGFAMPMN_00989	gene	mnaA
+HGFAMPMN_00990	CDS	hypothetical protein
+HGFAMPMN_00990	gene
+HGFAMPMN_00991	CDS	hypothetical protein
+HGFAMPMN_00991	gene
+HGFAMPMN_00992	CDS	atpB	ATP synthase subunit a
+HGFAMPMN_00992	gene	atpB
+HGFAMPMN_00993	CDS	atpE	ATP synthase subunit c
+HGFAMPMN_00993	gene	atpE
+HGFAMPMN_00994	CDS	mrgA	Metalloregulation DNA-binding stress protein
+HGFAMPMN_00994	gene	mrgA
+HGFAMPMN_00995	CDS	rhaS	HTH-type transcriptional activator RhaS
+HGFAMPMN_00995	gene	rhaS
+HGFAMPMN_00996	CDS	gltP	Proton/glutamate-aspartate symporter
+HGFAMPMN_00996	gene	gltP
+HGFAMPMN_00997	CDS	hypothetical protein
+HGFAMPMN_00997	gene
+HGFAMPMN_00998	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+HGFAMPMN_00998	gene	nrdD
+HGFAMPMN_00999	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+HGFAMPMN_00999	gene	nrdG
+HGFAMPMN_01000	CDS	hypothetical protein
+HGFAMPMN_01000	gene
+HGFAMPMN_01001	CDS	hypothetical protein
+HGFAMPMN_01001	gene
+HGFAMPMN_01002	CDS	hypothetical protein
+HGFAMPMN_01002	gene
+HGFAMPMN_01003	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+HGFAMPMN_01003	gene
+HGFAMPMN_01004	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+HGFAMPMN_01004	gene	mggB
+HGFAMPMN_01005	CDS	hypothetical protein
+HGFAMPMN_01005	gene
+HGFAMPMN_01006	CDS	hypothetical protein
+HGFAMPMN_01006	gene
+HGFAMPMN_01007	CDS	hypothetical protein
+HGFAMPMN_01007	gene
+HGFAMPMN_01008	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+HGFAMPMN_01008	gene	mutX
+HGFAMPMN_01009	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+HGFAMPMN_01009	gene	mutY
+HGFAMPMN_01010	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+HGFAMPMN_01010	gene	gyrA
+HGFAMPMN_01011	CDS	hypothetical protein
+HGFAMPMN_01011	gene
+HGFAMPMN_01012	tRNA	tRNA-Met(cat)
+HGFAMPMN_01012	gene
+HGFAMPMN_01013	tRNA	tRNA-Thr(ggt)
+HGFAMPMN_01013	gene
+HGFAMPMN_01014	tRNA	tRNA-Met(cat)
+HGFAMPMN_01014	gene
+HGFAMPMN_01015	tRNA	tRNA-Tyr(gta)
+HGFAMPMN_01015	gene
+HGFAMPMN_01016	tRNA	tRNA-Thr(tgt)
+HGFAMPMN_01016	gene
+HGFAMPMN_01017	CDS	hypothetical protein
+HGFAMPMN_01017	gene
+HGFAMPMN_01018	CDS	hypothetical protein
+HGFAMPMN_01018	gene
+HGFAMPMN_01019	CDS	whiA	Putative sporulation transcription regulator WhiA
+HGFAMPMN_01019	gene	whiA
+HGFAMPMN_01020	CDS	Gluconeogenesis factor
+HGFAMPMN_01020	gene
+HGFAMPMN_01021	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+HGFAMPMN_01021	gene	ppsA
+HGFAMPMN_01022	CDS	putative transporter
+HGFAMPMN_01022	gene
+HGFAMPMN_01023	CDS	tal	2.2.1.2	Transaldolase
+HGFAMPMN_01023	gene	tal
+HGFAMPMN_01024	CDS	hypothetical protein
+HGFAMPMN_01024	gene
+HGFAMPMN_01025	CDS	hypothetical protein
+HGFAMPMN_01025	gene
+HGFAMPMN_01026	CDS	hypothetical protein
+HGFAMPMN_01026	gene
+HGFAMPMN_01027	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+HGFAMPMN_01027	gene	pspA
+HGFAMPMN_01028	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+HGFAMPMN_01028	gene	serA
+HGFAMPMN_01029	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+HGFAMPMN_01029	gene	serC
+HGFAMPMN_01030	CDS	hypothetical protein
+HGFAMPMN_01030	gene
+HGFAMPMN_01031	CDS	hypothetical protein
+HGFAMPMN_01031	gene
+HGFAMPMN_01032	CDS	S-adenosyl-L-methionine-binding protein
+HGFAMPMN_01032	gene
+HGFAMPMN_01033	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+HGFAMPMN_01033	gene	apeB
+HGFAMPMN_01034	CDS	hypothetical protein
+HGFAMPMN_01034	gene
+HGFAMPMN_01035	CDS	hypothetical protein
+HGFAMPMN_01035	gene
+HGFAMPMN_01036	CDS	slpA_2	S-layer protein SlpA
+HGFAMPMN_01036	gene	slpA_2
+HGFAMPMN_01037	CDS	hypothetical protein
+HGFAMPMN_01037	gene
+HGFAMPMN_01038	CDS	hypothetical protein
+HGFAMPMN_01038	gene
+HGFAMPMN_01039	CDS	hypothetical protein
+HGFAMPMN_01039	gene
+HGFAMPMN_01040	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+HGFAMPMN_01040	gene	sdcS_2
+HGFAMPMN_01041	CDS	hypothetical protein
+HGFAMPMN_01041	gene
+HGFAMPMN_01042	CDS	ribN	Riboflavin transporter
+HGFAMPMN_01042	gene	ribN
+HGFAMPMN_01043	CDS	hypothetical protein
+HGFAMPMN_01043	gene
+HGFAMPMN_01044	CDS	hypothetical protein
+HGFAMPMN_01044	gene
+HGFAMPMN_01045	tRNA	tRNA-Ser(tga)
+HGFAMPMN_01045	gene
+HGFAMPMN_01046	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+HGFAMPMN_01046	gene	addB
+HGFAMPMN_01047	CDS	hypothetical protein
+HGFAMPMN_01047	gene
+HGFAMPMN_01048	CDS	hypothetical protein
+HGFAMPMN_01048	gene
+HGFAMPMN_01049	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+HGFAMPMN_01049	gene	proA
+HGFAMPMN_01050	CDS	hypothetical protein
+HGFAMPMN_01050	gene
+HGFAMPMN_01051	CDS	hypothetical protein
+HGFAMPMN_01051	gene
+HGFAMPMN_01052	CDS	trxB	1.8.1.9	Thioredoxin reductase
+HGFAMPMN_01052	gene	trxB
+HGFAMPMN_01053	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+HGFAMPMN_01053	gene	ahpC
+HGFAMPMN_01054	CDS	hypothetical protein
+HGFAMPMN_01054	gene
+HGFAMPMN_01055	CDS	hypothetical protein
+HGFAMPMN_01055	gene
+HGFAMPMN_01056	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+HGFAMPMN_01056	gene	mnmG
+HGFAMPMN_01057	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+HGFAMPMN_01057	gene	aroB
+HGFAMPMN_01058	tRNA	tRNA-Arg(cct)
+HGFAMPMN_01058	gene
+HGFAMPMN_01059	CDS	dprA	DNA processing protein DprA
+HGFAMPMN_01059	gene	dprA
+HGFAMPMN_01060	CDS	topA	5.99.1.2	DNA topoisomerase 1
+HGFAMPMN_01060	gene	topA
+HGFAMPMN_01061	CDS	znuC	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+HGFAMPMN_01061	gene	znuC
+HGFAMPMN_01062	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+HGFAMPMN_01062	gene	znuA
+HGFAMPMN_01063	CDS	hypothetical protein
+HGFAMPMN_01063	gene
+HGFAMPMN_01064	CDS	perR_2	Transcriptional regulator PerR
+HGFAMPMN_01064	gene	perR_2
+HGFAMPMN_01065	CDS	hmuU_3	Hemin transport system permease protein HmuU
+HGFAMPMN_01065	gene	hmuU_3
+HGFAMPMN_01066	CDS	hypothetical protein
+HGFAMPMN_01066	gene
+HGFAMPMN_01067	CDS	tuf1	Elongation factor Tu
+HGFAMPMN_01067	gene	tuf1
+HGFAMPMN_01068	CDS	hypothetical protein
+HGFAMPMN_01068	gene
+HGFAMPMN_01069	CDS	hypothetical protein
+HGFAMPMN_01069	gene
+HGFAMPMN_01070	CDS	hypothetical protein
+HGFAMPMN_01070	gene
+HGFAMPMN_01071	CDS	hypothetical protein
+HGFAMPMN_01071	gene
+HGFAMPMN_01072	CDS	hypothetical protein
+HGFAMPMN_01072	gene
+HGFAMPMN_01073	CDS	hypothetical protein
+HGFAMPMN_01073	gene
+HGFAMPMN_01074	CDS	uraA	Uracil permease
+HGFAMPMN_01074	gene	uraA
+HGFAMPMN_01075	CDS	hypothetical protein
+HGFAMPMN_01075	gene
+HGFAMPMN_01076	CDS	futA1_2	Iron uptake protein A1
+HGFAMPMN_01076	gene	futA1_2
+HGFAMPMN_01077	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+HGFAMPMN_01077	gene	potA_2
+HGFAMPMN_01078	CDS	hypothetical protein
+HGFAMPMN_01078	gene
+HGFAMPMN_01079	CDS	Leu/Ile/Val-binding protein 
+HGFAMPMN_01079	gene
+HGFAMPMN_01080	CDS	ansA	3.5.1.1	putative L-asparaginase
+HGFAMPMN_01080	gene	ansA
+HGFAMPMN_01081	CDS	hypD_1	Hydrogenase expression/formation protein HypD
+HGFAMPMN_01081	gene	hypD_1
+HGFAMPMN_01082	CDS	hypE_1	Hydrogenase isoenzymes formation protein HypE
+HGFAMPMN_01082	gene	hypE_1
+HGFAMPMN_01083	CDS	artP_2	Arginine-binding extracellular protein ArtP
+HGFAMPMN_01083	gene	artP_2
+HGFAMPMN_01084	CDS	hypothetical protein
+HGFAMPMN_01084	gene
+HGFAMPMN_01085	CDS	hypothetical protein
+HGFAMPMN_01085	gene
+HGFAMPMN_01086	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+HGFAMPMN_01086	gene	rpoC
+HGFAMPMN_01087	CDS	hypothetical protein
+HGFAMPMN_01087	gene
+HGFAMPMN_01088	CDS	ftsY	Signal recognition particle receptor FtsY
+HGFAMPMN_01088	gene	ftsY
+HGFAMPMN_01089	CDS	smc_2	Chromosome partition protein Smc
+HGFAMPMN_01089	gene	smc_2
+HGFAMPMN_01090	CDS	3.1.3.5	5'-nucleotidase
+HGFAMPMN_01090	gene
+HGFAMPMN_01091	CDS	norM	Multidrug resistance protein NorM
+HGFAMPMN_01091	gene	norM
+HGFAMPMN_01092	CDS	hypothetical protein
+HGFAMPMN_01092	gene
+HGFAMPMN_01093	CDS	slpA_3	S-layer protein SlpA
+HGFAMPMN_01093	gene	slpA_3
+HGFAMPMN_01094	CDS	hypothetical protein
+HGFAMPMN_01094	gene
+HGFAMPMN_01095	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+HGFAMPMN_01095	gene	lcfB
+HGFAMPMN_01096	CDS	hypothetical protein
+HGFAMPMN_01096	gene
+HGFAMPMN_01097	CDS	3.1.-.-	Putative esterase
+HGFAMPMN_01097	gene
+HGFAMPMN_01098	CDS	ktrA	Ktr system potassium uptake protein A
+HGFAMPMN_01098	gene	ktrA
+HGFAMPMN_01099	CDS	ktrB	Ktr system potassium uptake protein B
+HGFAMPMN_01099	gene	ktrB
+HGFAMPMN_01100	CDS	hypothetical protein
+HGFAMPMN_01100	gene
+HGFAMPMN_01101	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+HGFAMPMN_01101	gene	deoC
+HGFAMPMN_01102	CDS	mntB	Manganese transport system membrane protein MntB
+HGFAMPMN_01102	gene	mntB
+HGFAMPMN_01103	CDS	zupT	Zinc transporter ZupT
+HGFAMPMN_01103	gene	zupT
+HGFAMPMN_01104	CDS	hypothetical protein
+HGFAMPMN_01104	gene
+HGFAMPMN_01105	CDS	hypothetical protein
+HGFAMPMN_01105	gene
+HGFAMPMN_01106	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+HGFAMPMN_01106	gene	ynhG
+HGFAMPMN_01107	CDS	hypothetical protein
+HGFAMPMN_01107	gene
+HGFAMPMN_01108	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+HGFAMPMN_01108	gene	cobB
+HGFAMPMN_01109	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+HGFAMPMN_01109	gene	apeA
+HGFAMPMN_01110	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+HGFAMPMN_01110	gene	nrdZ
+HGFAMPMN_01111	CDS	ahcY	3.3.1.1	Adenosylhomocysteinase
+HGFAMPMN_01111	gene	ahcY
+HGFAMPMN_01112	CDS	mtnA	5.3.1.23	Methylthioribose-1-phosphate isomerase
+HGFAMPMN_01112	gene	mtnA
+HGFAMPMN_01113	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+HGFAMPMN_01113	gene	soj
+HGFAMPMN_01114	CDS	actP	Cation/acetate symporter ActP
+HGFAMPMN_01114	gene	actP
+HGFAMPMN_01115	CDS	hypothetical protein
+HGFAMPMN_01115	gene
+HGFAMPMN_01116	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+HGFAMPMN_01116	gene	bchI_2
+HGFAMPMN_01117	CDS	artQ	Arginine transport system permease protein ArtQ
+HGFAMPMN_01117	gene	artQ
+HGFAMPMN_01118	CDS	fliY_2	L-cystine-binding protein FliY
+HGFAMPMN_01118	gene	fliY_2
+HGFAMPMN_01119	CDS	cirA	Colicin I receptor
+HGFAMPMN_01119	gene	cirA
+HGFAMPMN_01120	CDS	sufB	FeS cluster assembly protein SufB
+HGFAMPMN_01120	gene	sufB
+HGFAMPMN_01121	CDS	sufD	FeS cluster assembly protein SufD
+HGFAMPMN_01121	gene	sufD
+HGFAMPMN_01122	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+HGFAMPMN_01122	gene	sufS
+HGFAMPMN_01123	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+HGFAMPMN_01123	gene	thiE
+HGFAMPMN_01124	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+HGFAMPMN_01124	gene	thiM
+HGFAMPMN_01125	CDS	trxA_2	Thioredoxin
+HGFAMPMN_01125	gene	trxA_2
+HGFAMPMN_01126	tmRNA	ssrA	transfer-messenger RNA, SsrA
+HGFAMPMN_01126	gene	ssrA
+HGFAMPMN_01127	CDS	hypothetical protein
+HGFAMPMN_01127	gene
+HGFAMPMN_01128	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+HGFAMPMN_01128	gene	gcdB_1
+HGFAMPMN_01129	CDS	hypothetical protein
+HGFAMPMN_01129	gene
+HGFAMPMN_01130	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+HGFAMPMN_01130	gene	livH
+HGFAMPMN_01131	CDS	hypothetical protein
+HGFAMPMN_01131	gene
+HGFAMPMN_01132	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+HGFAMPMN_01132	gene	frdA
+HGFAMPMN_01133	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+HGFAMPMN_01133	gene	frdB
+HGFAMPMN_01134	CDS	hypothetical protein
+HGFAMPMN_01134	gene
+HGFAMPMN_01135	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+HGFAMPMN_01135	gene	ogt
+HGFAMPMN_01136	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+HGFAMPMN_01136	gene	potB
+HGFAMPMN_01137	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+HGFAMPMN_01137	gene	potA_3
+HGFAMPMN_01138	CDS	rpmH	50S ribosomal protein L34
+HGFAMPMN_01138	gene	rpmH
+HGFAMPMN_01139	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+HGFAMPMN_01139	gene	rnpA
+HGFAMPMN_01140	CDS	yidD	Putative membrane protein insertion efficiency factor
+HGFAMPMN_01140	gene	yidD
+HGFAMPMN_01141	CDS	yidC	Membrane protein insertase YidC
+HGFAMPMN_01141	gene	yidC
+HGFAMPMN_01142	CDS	hypothetical protein
+HGFAMPMN_01142	gene
+HGFAMPMN_01143	CDS	purQ	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurQ
+HGFAMPMN_01143	gene	purQ
+HGFAMPMN_01144	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+HGFAMPMN_01144	gene	fabM
+HGFAMPMN_01145	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+HGFAMPMN_01145	gene	mnmA
+HGFAMPMN_01146	CDS	hypothetical protein
+HGFAMPMN_01146	gene
+HGFAMPMN_01147	CDS	potE_2	Putrescine transporter PotE
+HGFAMPMN_01147	gene	potE_2
+HGFAMPMN_01148	CDS	hypothetical protein
+HGFAMPMN_01148	gene
+HGFAMPMN_01149	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+HGFAMPMN_01149	gene	upp
+HGFAMPMN_01150	CDS	hypothetical protein
+HGFAMPMN_01150	gene
+HGFAMPMN_01151	CDS	hypothetical protein
+HGFAMPMN_01151	gene
+HGFAMPMN_01152	CDS	hypothetical protein
+HGFAMPMN_01152	gene
+HGFAMPMN_01153	CDS	hypothetical protein
+HGFAMPMN_01153	gene
+HGFAMPMN_01154	CDS	hypothetical protein
+HGFAMPMN_01154	gene
+HGFAMPMN_01155	CDS	hypothetical protein
+HGFAMPMN_01155	gene
+HGFAMPMN_01156	CDS	hypothetical protein
+HGFAMPMN_01156	gene
+HGFAMPMN_01157	CDS	hypothetical protein
+HGFAMPMN_01157	gene
+HGFAMPMN_01158	CDS	hypothetical protein
+HGFAMPMN_01158	gene
+HGFAMPMN_01159	tRNA	tRNA-Lys(ctt)
+HGFAMPMN_01159	gene
+HGFAMPMN_01160	CDS	thrC	4.2.3.1	Threonine synthase
+HGFAMPMN_01160	gene	thrC
+HGFAMPMN_01161	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+HGFAMPMN_01161	gene	ydjZ_2
+HGFAMPMN_01162	CDS	hypothetical protein
+HGFAMPMN_01162	gene
+HGFAMPMN_01163	CDS	efeU	Ferrous iron permease EfeU
+HGFAMPMN_01163	gene	efeU
+HGFAMPMN_01164	CDS	yvcJ	Nucleotide-binding protein YvcJ
+HGFAMPMN_01164	gene	yvcJ
+HGFAMPMN_01165	CDS	yidA	3.1.3.23	Sugar phosphatase YidA
+HGFAMPMN_01165	gene	yidA
+HGFAMPMN_01166	CDS	ybhR	Inner membrane transport permease YbhR
+HGFAMPMN_01166	gene	ybhR
+HGFAMPMN_01167	CDS	ybhS	Inner membrane transport permease YbhS
+HGFAMPMN_01167	gene	ybhS
+HGFAMPMN_01168	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+HGFAMPMN_01168	gene	bioW
+HGFAMPMN_01169	CDS	rplI	50S ribosomal protein L9
+HGFAMPMN_01169	gene	rplI
+HGFAMPMN_01170	CDS	hypothetical protein
+HGFAMPMN_01170	gene
+HGFAMPMN_01171	CDS	hypothetical protein
+HGFAMPMN_01171	gene
+HGFAMPMN_01172	CDS	hypothetical protein
+HGFAMPMN_01172	gene
+HGFAMPMN_01173	CDS	hypothetical protein
+HGFAMPMN_01173	gene
+HGFAMPMN_01174	CDS	hypothetical protein
+HGFAMPMN_01174	gene
+HGFAMPMN_01175	CDS	hypothetical protein
+HGFAMPMN_01175	gene
+HGFAMPMN_01176	CDS	hypothetical protein
+HGFAMPMN_01176	gene
+HGFAMPMN_01177	CDS	hypothetical protein
+HGFAMPMN_01177	gene
+HGFAMPMN_01178	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+HGFAMPMN_01178	gene	tcyC
+HGFAMPMN_01179	CDS	bioY_3	Biotin transporter BioY
+HGFAMPMN_01179	gene	bioY_3
+HGFAMPMN_01180	CDS	hypothetical protein
+HGFAMPMN_01180	gene
+HGFAMPMN_01181	CDS	hypothetical protein
+HGFAMPMN_01181	gene
+HGFAMPMN_01182	CDS	hypD_2	Hydrogenase expression/formation protein HypD
+HGFAMPMN_01182	gene	hypD_2
+HGFAMPMN_01183	CDS	hypE_2	Hydrogenase isoenzymes formation protein HypE
+HGFAMPMN_01183	gene	hypE_2
+HGFAMPMN_01184	CDS	artP_3	Arginine-binding extracellular protein ArtP
+HGFAMPMN_01184	gene	artP_3
+HGFAMPMN_01185	CDS	hypothetical protein
+HGFAMPMN_01185	gene
+HGFAMPMN_01186	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+HGFAMPMN_01186	gene	coaE_2
+HGFAMPMN_01187	CDS	18 kDa heat shock protein
+HGFAMPMN_01187	gene
+HGFAMPMN_01188	CDS	inhA_2	4.2.1.103	Isonitrile hydratase
+HGFAMPMN_01188	gene	inhA_2
+HGFAMPMN_01189	CDS	potD_2	Spermidine/putrescine-binding periplasmic protein
+HGFAMPMN_01189	gene	potD_2
+HGFAMPMN_01190	CDS	hypothetical protein
+HGFAMPMN_01190	gene
+HGFAMPMN_01191	CDS	hypothetical protein
+HGFAMPMN_01191	gene
+HGFAMPMN_01192	CDS	hypothetical protein
+HGFAMPMN_01192	gene
+HGFAMPMN_01193	CDS	hypothetical protein
+HGFAMPMN_01193	gene
+HGFAMPMN_01194	CDS	hisP	Histidine transport ATP-binding protein HisP
+HGFAMPMN_01194	gene	hisP
+HGFAMPMN_01195	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+HGFAMPMN_01195	gene	loiP
+HGFAMPMN_01196	CDS	hypothetical protein
+HGFAMPMN_01196	gene
+HGFAMPMN_01197	CDS	hypothetical protein
+HGFAMPMN_01197	gene
+HGFAMPMN_01198	CDS	hypothetical protein
+HGFAMPMN_01198	gene
+HGFAMPMN_01199	tRNA	tRNA-Val(tac)
+HGFAMPMN_01199	gene
+HGFAMPMN_01200	CDS	hypothetical protein
+HGFAMPMN_01200	gene
+HGFAMPMN_01201	CDS	hypothetical protein
+HGFAMPMN_01201	gene
+HGFAMPMN_01202	CDS	hypothetical protein
+HGFAMPMN_01202	gene
+HGFAMPMN_01203	CDS	hypothetical protein
+HGFAMPMN_01203	gene
+HGFAMPMN_01204	CDS	hypothetical protein
+HGFAMPMN_01204	gene
+HGFAMPMN_01205	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+HGFAMPMN_01205	gene	acpS
+HGFAMPMN_01206	CDS	rpsT	30S ribosomal protein S20
+HGFAMPMN_01206	gene	rpsT
+HGFAMPMN_01207	CDS	purD_2	6.3.4.13	Phosphoribosylamine--glycine ligase
+HGFAMPMN_01207	gene	purD_2
+HGFAMPMN_01208	CDS	apbE	2.7.1.180	FAD:protein FMN transferase
+HGFAMPMN_01208	gene	apbE
+HGFAMPMN_01209	CDS	exbB_2	Biopolymer transport protein ExbB
+HGFAMPMN_01209	gene	exbB_2
+HGFAMPMN_01210	CDS	hypothetical protein
+HGFAMPMN_01210	gene
+HGFAMPMN_01211	CDS	ideR	Iron-dependent repressor IdeR
+HGFAMPMN_01211	gene	ideR
+HGFAMPMN_01212	CDS	hypothetical protein
+HGFAMPMN_01212	gene
+HGFAMPMN_01213	CDS	gltC_3	HTH-type transcriptional regulator GltC
+HGFAMPMN_01213	gene	gltC_3
+HGFAMPMN_01214	CDS	alr	5.1.1.1	Alanine racemase
+HGFAMPMN_01214	gene	alr
+HGFAMPMN_01215	CDS	hypothetical protein
+HGFAMPMN_01215	gene
+HGFAMPMN_01216	CDS	hypothetical protein
+HGFAMPMN_01216	gene
+HGFAMPMN_01217	CDS	hypothetical protein
+HGFAMPMN_01217	gene
+HGFAMPMN_01218	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+HGFAMPMN_01218	gene	thiD
+HGFAMPMN_01219	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+HGFAMPMN_01219	gene	msrAB_1
+HGFAMPMN_01220	CDS	hypothetical protein
+HGFAMPMN_01220	gene
+HGFAMPMN_01221	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+HGFAMPMN_01221	gene	gcdB_2
+HGFAMPMN_01222	CDS	udp	2.4.2.3	Uridine phosphorylase
+HGFAMPMN_01222	gene	udp
+HGFAMPMN_01223	CDS	hypothetical protein
+HGFAMPMN_01223	gene
+HGFAMPMN_01224	CDS	mdtG	Multidrug resistance protein MdtG
+HGFAMPMN_01224	gene	mdtG
+HGFAMPMN_01225	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+HGFAMPMN_01225	gene	menH
+HGFAMPMN_01226	CDS	hypothetical protein
+HGFAMPMN_01226	gene
+HGFAMPMN_01227	CDS	ykoD	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+HGFAMPMN_01227	gene	ykoD
+HGFAMPMN_01228	CDS	hypothetical protein
+HGFAMPMN_01228	gene
+HGFAMPMN_01229	CDS	hypothetical protein
+HGFAMPMN_01229	gene
+HGFAMPMN_01230	CDS	hypothetical protein
+HGFAMPMN_01230	gene
+HGFAMPMN_01231	CDS	mscL	Large-conductance mechanosensitive channel
+HGFAMPMN_01231	gene	mscL
+HGFAMPMN_01232	tRNA	tRNA-Leu(tag)
+HGFAMPMN_01232	gene
+HGFAMPMN_01233	CDS	Oxalate-binding protein
+HGFAMPMN_01233	gene
+HGFAMPMN_01234	CDS	hypothetical protein
+HGFAMPMN_01234	gene
+HGFAMPMN_01235	CDS	hypothetical protein
+HGFAMPMN_01235	gene
+HGFAMPMN_01236	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+HGFAMPMN_01236	gene	cdaA
+HGFAMPMN_01237	CDS	cdaR	CdaA regulatory protein CdaR
+HGFAMPMN_01237	gene	cdaR
+HGFAMPMN_01238	CDS	hypothetical protein
+HGFAMPMN_01238	gene
+HGFAMPMN_01239	CDS	hypothetical protein
+HGFAMPMN_01239	gene
+HGFAMPMN_01240	CDS	hypothetical protein
+HGFAMPMN_01240	gene
+HGFAMPMN_01241	CDS	hypothetical protein
+HGFAMPMN_01241	gene
+HGFAMPMN_01242	CDS	hypothetical protein
+HGFAMPMN_01242	gene
+HGFAMPMN_01243	CDS	hypothetical protein
+HGFAMPMN_01243	gene
+HGFAMPMN_01244	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+HGFAMPMN_01244	gene	purE_2
+HGFAMPMN_01245	CDS	hypothetical protein
+HGFAMPMN_01245	gene
+HGFAMPMN_01246	CDS	ydcP	3.4.-.-	putative protease YdcP
+HGFAMPMN_01246	gene	ydcP
+HGFAMPMN_01247	CDS	hypothetical protein
+HGFAMPMN_01247	gene
+HGFAMPMN_01248	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+HGFAMPMN_01248	gene	fic
+HGFAMPMN_01249	CDS	5.3.2.-	putative tautomerase
+HGFAMPMN_01249	gene
+HGFAMPMN_01250	CDS	hypothetical protein
+HGFAMPMN_01250	gene
+HGFAMPMN_01251	CDS	hypothetical protein
+HGFAMPMN_01251	gene
+HGFAMPMN_01252	CDS	pyrG	6.3.4.2	CTP synthase
+HGFAMPMN_01252	gene	pyrG
+HGFAMPMN_01253	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+HGFAMPMN_01253	gene	argS
+HGFAMPMN_01254	CDS	hypothetical protein
+HGFAMPMN_01254	gene
+HGFAMPMN_01255	CDS	hypothetical protein
+HGFAMPMN_01255	gene
+HGFAMPMN_01256	CDS	hypothetical protein
+HGFAMPMN_01256	gene
+HGFAMPMN_01257	CDS	mdtN	Multidrug resistance protein MdtN
+HGFAMPMN_01257	gene	mdtN
+HGFAMPMN_01258	CDS	bchD	6.6.1.1	Magnesium-chelatase 60 kDa subunit
+HGFAMPMN_01258	gene	bchD
+HGFAMPMN_01259	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+HGFAMPMN_01259	gene	glmM
+HGFAMPMN_01260	CDS	hypothetical protein
+HGFAMPMN_01260	gene
+HGFAMPMN_01261	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+HGFAMPMN_01261	gene	nfrA1
+HGFAMPMN_01262	CDS	sdpR	Transcriptional repressor SdpR
+HGFAMPMN_01262	gene	sdpR
+HGFAMPMN_01263	CDS	hypothetical protein
+HGFAMPMN_01263	gene
+HGFAMPMN_01264	CDS	dinB	2.7.7.7	DNA polymerase IV
+HGFAMPMN_01264	gene	dinB
+HGFAMPMN_01265	CDS	hypothetical protein
+HGFAMPMN_01265	gene
+HGFAMPMN_01266	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+HGFAMPMN_01266	gene	thyA1
+HGFAMPMN_01267	CDS	folA	1.5.1.3	Dihydrofolate reductase
+HGFAMPMN_01267	gene	folA
+HGFAMPMN_01268	CDS	hypothetical protein
+HGFAMPMN_01268	gene
+HGFAMPMN_01269	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+HGFAMPMN_01269	gene	msrAB_2
+HGFAMPMN_01270	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+HGFAMPMN_01270	gene	dsbD
+HGFAMPMN_01271	CDS	hypothetical protein
+HGFAMPMN_01271	gene
+HGFAMPMN_01272	CDS	mntP	putative manganese efflux pump MntP
+HGFAMPMN_01272	gene	mntP
+HGFAMPMN_01273	CDS	hypothetical protein
+HGFAMPMN_01273	gene
+HGFAMPMN_01274	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+HGFAMPMN_01274	gene	mepM
+HGFAMPMN_01275	CDS	mdtA	Multidrug resistance protein MdtA
+HGFAMPMN_01275	gene	mdtA
+HGFAMPMN_01276	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+HGFAMPMN_01276	gene
+HGFAMPMN_01277	CDS	hypothetical protein
+HGFAMPMN_01277	gene
+HGFAMPMN_01278	CDS	hypothetical protein
+HGFAMPMN_01278	gene
+HGFAMPMN_01279	CDS	hypothetical protein
+HGFAMPMN_01279	gene
+HGFAMPMN_01280	CDS	acp	Sodium/proton-dependent alanine carrier protein
+HGFAMPMN_01280	gene	acp
+HGFAMPMN_01281	CDS	hypothetical protein
+HGFAMPMN_01281	gene
+HGFAMPMN_01282	CDS	hypothetical protein
+HGFAMPMN_01282	gene
+HGFAMPMN_01283	CDS	hypothetical protein
+HGFAMPMN_01283	gene
+HGFAMPMN_01284	CDS	purE_3	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+HGFAMPMN_01284	gene	purE_3
+HGFAMPMN_01285	CDS	hypothetical protein
+HGFAMPMN_01285	gene
+HGFAMPMN_01286	CDS	glyS_2	6.1.1.14	Glycine--tRNA ligase beta subunit
+HGFAMPMN_01286	gene	glyS_2
+HGFAMPMN_01287	CDS	hypothetical protein
+HGFAMPMN_01287	gene
+HGFAMPMN_01288	CDS	trxA_3	Thioredoxin
+HGFAMPMN_01288	gene	trxA_3
+HGFAMPMN_01289	CDS	hypothetical protein
+HGFAMPMN_01289	gene
+HGFAMPMN_01290	CDS	hypothetical protein
+HGFAMPMN_01290	gene
+HGFAMPMN_01291	CDS	hypothetical protein
+HGFAMPMN_01291	gene
+HGFAMPMN_01292	tRNA	tRNA-Ser(gct)
+HGFAMPMN_01292	gene
+HGFAMPMN_01293	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+HGFAMPMN_01293	gene	ddh
+HGFAMPMN_01294	CDS	hypothetical protein
+HGFAMPMN_01294	gene
+HGFAMPMN_01295	CDS	hypothetical protein
+HGFAMPMN_01295	gene
+HGFAMPMN_01296	CDS	hemL_2	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+HGFAMPMN_01296	gene	hemL_2
+HGFAMPMN_01297	CDS	nfo	3.1.21.2	putative endonuclease 4
+HGFAMPMN_01297	gene	nfo
+HGFAMPMN_01298	CDS	hypothetical protein
+HGFAMPMN_01298	gene
+HGFAMPMN_01299	CDS	hypothetical protein
+HGFAMPMN_01299	gene
+HGFAMPMN_01300	CDS	5.3.2.-	putative tautomerase
+HGFAMPMN_01300	gene

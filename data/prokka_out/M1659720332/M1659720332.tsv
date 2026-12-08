@@ -1,0 +1,2365 @@
+locus_tag	ftype	gene	EC_number	product
+DBNIGDEH_00001	CDS	orr	5.1.1.12	Ornithine racemase
+DBNIGDEH_00001	gene	orr
+DBNIGDEH_00002	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+DBNIGDEH_00002	gene	frp
+DBNIGDEH_00003	CDS	hypothetical protein
+DBNIGDEH_00003	gene
+DBNIGDEH_00004	CDS	hypothetical protein
+DBNIGDEH_00004	gene
+DBNIGDEH_00005	CDS	acrR	HTH-type transcriptional regulator AcrR
+DBNIGDEH_00005	gene	acrR
+DBNIGDEH_00006	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+DBNIGDEH_00006	gene	corC_1
+DBNIGDEH_00007	CDS	hypothetical protein
+DBNIGDEH_00007	gene
+DBNIGDEH_00008	CDS	yhfQ	Putative ABC transporter substrate-binding lipoprotein YhfQ
+DBNIGDEH_00008	gene	yhfQ
+DBNIGDEH_00009	CDS	hypothetical protein
+DBNIGDEH_00009	gene
+DBNIGDEH_00010	CDS	hypothetical protein
+DBNIGDEH_00010	gene
+DBNIGDEH_00011	CDS	hypothetical protein
+DBNIGDEH_00011	gene
+DBNIGDEH_00012	CDS	hypothetical protein
+DBNIGDEH_00012	gene
+DBNIGDEH_00013	CDS	uraA	Uracil permease
+DBNIGDEH_00013	gene	uraA
+DBNIGDEH_00014	CDS	rpsG	30S ribosomal protein S7
+DBNIGDEH_00014	gene	rpsG
+DBNIGDEH_00015	CDS	rpsL	30S ribosomal protein S12
+DBNIGDEH_00015	gene	rpsL
+DBNIGDEH_00016	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+DBNIGDEH_00016	gene	rplGB
+DBNIGDEH_00017	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+DBNIGDEH_00017	gene	fas6
+DBNIGDEH_00018	CDS	hypothetical protein
+DBNIGDEH_00018	gene
+DBNIGDEH_00019	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+DBNIGDEH_00019	gene	hadI
+DBNIGDEH_00020	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+DBNIGDEH_00020	gene	ybiH
+DBNIGDEH_00021	CDS	hypothetical protein
+DBNIGDEH_00021	gene
+DBNIGDEH_00022	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+DBNIGDEH_00022	gene	polC_1
+DBNIGDEH_00023	CDS	hypothetical protein
+DBNIGDEH_00023	gene
+DBNIGDEH_00024	CDS	por	1.2.7.1	Pyruvate synthase
+DBNIGDEH_00024	gene	por
+DBNIGDEH_00025	CDS	hypothetical protein
+DBNIGDEH_00025	gene
+DBNIGDEH_00026	CDS	cirA_1	Colicin I receptor
+DBNIGDEH_00026	gene	cirA_1
+DBNIGDEH_00027	CDS	rplL	50S ribosomal protein L7/L12
+DBNIGDEH_00027	gene	rplL
+DBNIGDEH_00028	CDS	rplJ	50S ribosomal protein L10
+DBNIGDEH_00028	gene	rplJ
+DBNIGDEH_00029	CDS	rplA	50S ribosomal protein L1
+DBNIGDEH_00029	gene	rplA
+DBNIGDEH_00030	CDS	rplK	50S ribosomal protein L11
+DBNIGDEH_00030	gene	rplK
+DBNIGDEH_00031	CDS	nusG	Transcription termination/antitermination protein NusG
+DBNIGDEH_00031	gene	nusG
+DBNIGDEH_00032	CDS	secE	Protein translocase subunit SecE
+DBNIGDEH_00032	gene	secE
+DBNIGDEH_00033	CDS	rpmG2	50S ribosomal protein L33 2
+DBNIGDEH_00033	gene	rpmG2
+DBNIGDEH_00034	CDS	hypothetical protein
+DBNIGDEH_00034	gene
+DBNIGDEH_00035	CDS	fliU	Flagellar biosynthetic protein FliU
+DBNIGDEH_00035	gene	fliU
+DBNIGDEH_00036	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+DBNIGDEH_00036	gene	yfkJ
+DBNIGDEH_00037	CDS	hypothetical protein
+DBNIGDEH_00037	gene
+DBNIGDEH_00038	CDS	hypothetical protein
+DBNIGDEH_00038	gene
+DBNIGDEH_00039	CDS	hypothetical protein
+DBNIGDEH_00039	gene
+DBNIGDEH_00040	CDS	gspE	Putative type II secretion system protein E
+DBNIGDEH_00040	gene	gspE
+DBNIGDEH_00041	CDS	pilT	Twitching mobility protein
+DBNIGDEH_00041	gene	pilT
+DBNIGDEH_00042	CDS	gspF	Putative type II secretion system protein F
+DBNIGDEH_00042	gene	gspF
+DBNIGDEH_00043	CDS	hypothetical protein
+DBNIGDEH_00043	gene
+DBNIGDEH_00044	CDS	hypothetical protein
+DBNIGDEH_00044	gene
+DBNIGDEH_00045	CDS	hypothetical protein
+DBNIGDEH_00045	gene
+DBNIGDEH_00046	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+DBNIGDEH_00046	gene	lysS
+DBNIGDEH_00047	CDS	greA	Transcription elongation factor GreA
+DBNIGDEH_00047	gene	greA
+DBNIGDEH_00048	CDS	hypothetical protein
+DBNIGDEH_00048	gene
+DBNIGDEH_00049	CDS	potE	Putrescine transporter PotE
+DBNIGDEH_00049	gene	potE
+DBNIGDEH_00050	CDS	hypothetical protein
+DBNIGDEH_00050	gene
+DBNIGDEH_00051	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+DBNIGDEH_00051	gene	upp
+DBNIGDEH_00052	CDS	hypothetical protein
+DBNIGDEH_00052	gene
+DBNIGDEH_00053	CDS	hypothetical protein
+DBNIGDEH_00053	gene
+DBNIGDEH_00054	CDS	typA	GTP-binding protein TypA/BipA 
+DBNIGDEH_00054	gene	typA
+DBNIGDEH_00055	CDS	hypothetical protein
+DBNIGDEH_00055	gene
+DBNIGDEH_00056	CDS	hypothetical protein
+DBNIGDEH_00056	gene
+DBNIGDEH_00057	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+DBNIGDEH_00057	gene	ftsW
+DBNIGDEH_00058	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+DBNIGDEH_00058	gene	trmB
+DBNIGDEH_00059	CDS	cptA	2.7.-.-	Phosphoethanolamine transferase CptA
+DBNIGDEH_00059	gene	cptA
+DBNIGDEH_00060	CDS	hypothetical protein
+DBNIGDEH_00060	gene
+DBNIGDEH_00061	CDS	hypothetical protein
+DBNIGDEH_00061	gene
+DBNIGDEH_00062	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+DBNIGDEH_00062	gene	exoA
+DBNIGDEH_00063	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+DBNIGDEH_00063	gene	nrdZ
+DBNIGDEH_00064	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+DBNIGDEH_00064	gene	ldhB_1
+DBNIGDEH_00065	CDS	hypothetical protein
+DBNIGDEH_00065	gene
+DBNIGDEH_00066	CDS	putative transcriptional regulatory protein/MSMEI_2866
+DBNIGDEH_00066	gene
+DBNIGDEH_00067	CDS	hypothetical protein
+DBNIGDEH_00067	gene
+DBNIGDEH_00068	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+DBNIGDEH_00068	gene	trmD
+DBNIGDEH_00069	CDS	rimM	Ribosome maturation factor RimM
+DBNIGDEH_00069	gene	rimM
+DBNIGDEH_00070	CDS	hypothetical protein
+DBNIGDEH_00070	gene
+DBNIGDEH_00071	CDS	hypothetical protein
+DBNIGDEH_00071	gene
+DBNIGDEH_00072	CDS	rpsP	30S ribosomal protein S16
+DBNIGDEH_00072	gene	rpsP
+DBNIGDEH_00073	CDS	ffh	Signal recognition particle protein
+DBNIGDEH_00073	gene	ffh
+DBNIGDEH_00074	CDS	hypothetical protein
+DBNIGDEH_00074	gene
+DBNIGDEH_00075	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+DBNIGDEH_00075	gene	proA
+DBNIGDEH_00076	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+DBNIGDEH_00076	gene	brnQ
+DBNIGDEH_00077	CDS	corA	Cobalt/magnesium transport protein CorA
+DBNIGDEH_00077	gene	corA
+DBNIGDEH_00078	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+DBNIGDEH_00078	gene	recQ
+DBNIGDEH_00079	CDS	tufA	Elongation factor Tu-A
+DBNIGDEH_00079	gene	tufA
+DBNIGDEH_00080	tRNA	tRNA-Met(cat)
+DBNIGDEH_00080	gene
+DBNIGDEH_00081	tRNA	tRNA-Thr(ggt)
+DBNIGDEH_00081	gene
+DBNIGDEH_00082	tRNA	tRNA-Met(cat)
+DBNIGDEH_00082	gene
+DBNIGDEH_00083	tRNA	tRNA-Tyr(gta)
+DBNIGDEH_00083	gene
+DBNIGDEH_00084	tRNA	tRNA-Thr(tgt)
+DBNIGDEH_00084	gene
+DBNIGDEH_00085	CDS	hypothetical protein
+DBNIGDEH_00085	gene
+DBNIGDEH_00086	CDS	hypothetical protein
+DBNIGDEH_00086	gene
+DBNIGDEH_00087	CDS	whiA	Putative sporulation transcription regulator WhiA
+DBNIGDEH_00087	gene	whiA
+DBNIGDEH_00088	CDS	Gluconeogenesis factor
+DBNIGDEH_00088	gene
+DBNIGDEH_00089	CDS	yvcJ	Nucleotide-binding protein YvcJ
+DBNIGDEH_00089	gene	yvcJ
+DBNIGDEH_00090	CDS	yidA	3.1.3.23	Sugar phosphatase YidA
+DBNIGDEH_00090	gene	yidA
+DBNIGDEH_00091	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+DBNIGDEH_00091	gene	truA_1
+DBNIGDEH_00092	CDS	hypothetical protein
+DBNIGDEH_00092	gene
+DBNIGDEH_00093	CDS	hypothetical protein
+DBNIGDEH_00093	gene
+DBNIGDEH_00094	CDS	hypothetical protein
+DBNIGDEH_00094	gene
+DBNIGDEH_00095	CDS	hypothetical protein
+DBNIGDEH_00095	gene
+DBNIGDEH_00096	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+DBNIGDEH_00096	gene	cadA
+DBNIGDEH_00097	CDS	hypothetical protein
+DBNIGDEH_00097	gene
+DBNIGDEH_00098	CDS	smtB	HTH-type transcriptional repressor SmtB
+DBNIGDEH_00098	gene	smtB
+DBNIGDEH_00099	CDS	phnV	Putative 2-aminoethylphosphonate transport system permease protein PhnV
+DBNIGDEH_00099	gene	phnV
+DBNIGDEH_00100	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+DBNIGDEH_00100	gene	potA_1
+DBNIGDEH_00101	CDS	futA1	Iron uptake protein A1
+DBNIGDEH_00101	gene	futA1
+DBNIGDEH_00102	CDS	hypothetical protein
+DBNIGDEH_00102	gene
+DBNIGDEH_00103	CDS	btuB_1	Vitamin B12 transporter BtuB
+DBNIGDEH_00103	gene	btuB_1
+DBNIGDEH_00104	CDS	cirA_2	Colicin I receptor
+DBNIGDEH_00104	gene	cirA_2
+DBNIGDEH_00105	CDS	tcyK	L-cystine-binding protein TcyK
+DBNIGDEH_00105	gene	tcyK
+DBNIGDEH_00106	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+DBNIGDEH_00106	gene	dus
+DBNIGDEH_00107	CDS	hypothetical protein
+DBNIGDEH_00107	gene
+DBNIGDEH_00108	CDS	purE	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+DBNIGDEH_00108	gene	purE
+DBNIGDEH_00109	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+DBNIGDEH_00109	gene	purC
+DBNIGDEH_00110	CDS	hypothetical protein
+DBNIGDEH_00110	gene
+DBNIGDEH_00111	CDS	5.3.2.-	putative tautomerase
+DBNIGDEH_00111	gene
+DBNIGDEH_00112	CDS	mepA	Multidrug export protein MepA
+DBNIGDEH_00112	gene	mepA
+DBNIGDEH_00113	CDS	hopD2	3.1.3.48	Effector protein hopD2
+DBNIGDEH_00113	gene	hopD2
+DBNIGDEH_00114	CDS	hypothetical protein
+DBNIGDEH_00114	gene
+DBNIGDEH_00115	CDS	hypothetical protein
+DBNIGDEH_00115	gene
+DBNIGDEH_00116	CDS	hypothetical protein
+DBNIGDEH_00116	gene
+DBNIGDEH_00117	CDS	hypothetical protein
+DBNIGDEH_00117	gene
+DBNIGDEH_00118	CDS	hypothetical protein
+DBNIGDEH_00118	gene
+DBNIGDEH_00119	CDS	hypothetical protein
+DBNIGDEH_00119	gene
+DBNIGDEH_00120	CDS	hypothetical protein
+DBNIGDEH_00120	gene
+DBNIGDEH_00121	CDS	cirA_3	Colicin I receptor
+DBNIGDEH_00121	gene	cirA_3
+DBNIGDEH_00122	CDS	hypothetical protein
+DBNIGDEH_00122	gene
+DBNIGDEH_00123	CDS	hypothetical protein
+DBNIGDEH_00123	gene
+DBNIGDEH_00124	tRNA	tRNA-Ala(ggc)
+DBNIGDEH_00124	gene
+DBNIGDEH_00125	CDS	troA	Periplasmic zinc-binding protein TroA
+DBNIGDEH_00125	gene	troA
+DBNIGDEH_00126	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+DBNIGDEH_00126	gene	lcfB
+DBNIGDEH_00127	CDS	hypothetical protein
+DBNIGDEH_00127	gene
+DBNIGDEH_00128	CDS	hypothetical protein
+DBNIGDEH_00128	gene
+DBNIGDEH_00129	CDS	hypothetical protein
+DBNIGDEH_00129	gene
+DBNIGDEH_00130	CDS	hypothetical protein
+DBNIGDEH_00130	gene
+DBNIGDEH_00131	CDS	hypothetical protein
+DBNIGDEH_00131	gene
+DBNIGDEH_00132	CDS	hypothetical protein
+DBNIGDEH_00132	gene
+DBNIGDEH_00133	CDS	hypothetical protein
+DBNIGDEH_00133	gene
+DBNIGDEH_00134	CDS	hypothetical protein
+DBNIGDEH_00134	gene
+DBNIGDEH_00135	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+DBNIGDEH_00135	gene	ispE
+DBNIGDEH_00136	CDS	slpA	S-layer protein SlpA
+DBNIGDEH_00136	gene	slpA
+DBNIGDEH_00137	CDS	hypothetical protein
+DBNIGDEH_00137	gene
+DBNIGDEH_00138	CDS	mscL	Large-conductance mechanosensitive channel
+DBNIGDEH_00138	gene	mscL
+DBNIGDEH_00139	tRNA	tRNA-Leu(tag)
+DBNIGDEH_00139	gene
+DBNIGDEH_00140	CDS	hypothetical protein
+DBNIGDEH_00140	gene
+DBNIGDEH_00141	CDS	hypothetical protein
+DBNIGDEH_00141	gene
+DBNIGDEH_00142	CDS	hypothetical protein
+DBNIGDEH_00142	gene
+DBNIGDEH_00143	CDS	hypothetical protein
+DBNIGDEH_00143	gene
+DBNIGDEH_00144	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+DBNIGDEH_00144	gene	pbuO
+DBNIGDEH_00145	CDS	2.7.1.176	Toxin zeta
+DBNIGDEH_00145	gene
+DBNIGDEH_00146	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+DBNIGDEH_00146	gene	queG
+DBNIGDEH_00147	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+DBNIGDEH_00147	gene	polC_2
+DBNIGDEH_00148	CDS	vanW	Vancomycin B-type resistance protein VanW
+DBNIGDEH_00148	gene	vanW
+DBNIGDEH_00149	CDS	btuD	3.6.3.33	Vitamin B12 import ATP-binding protein BtuD
+DBNIGDEH_00149	gene	btuD
+DBNIGDEH_00150	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+DBNIGDEH_00150	gene	znuB
+DBNIGDEH_00151	CDS	hypothetical protein
+DBNIGDEH_00151	gene
+DBNIGDEH_00152	CDS	mleA	4.1.1.101	Malolactic enzyme
+DBNIGDEH_00152	gene	mleA
+DBNIGDEH_00153	CDS	hypothetical protein
+DBNIGDEH_00153	gene
+DBNIGDEH_00154	CDS	hypothetical protein
+DBNIGDEH_00154	gene
+DBNIGDEH_00155	CDS	hypothetical protein
+DBNIGDEH_00155	gene
+DBNIGDEH_00156	CDS	hypothetical protein
+DBNIGDEH_00156	gene
+DBNIGDEH_00157	CDS	hypothetical protein
+DBNIGDEH_00157	gene
+DBNIGDEH_00158	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+DBNIGDEH_00158	gene	fic
+DBNIGDEH_00159	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+DBNIGDEH_00159	gene	pfkA
+DBNIGDEH_00160	CDS	hypothetical protein
+DBNIGDEH_00160	gene
+DBNIGDEH_00161	CDS	aroL	2.7.1.71	Shikimate kinase 2
+DBNIGDEH_00161	gene	aroL
+DBNIGDEH_00162	CDS	hypothetical protein
+DBNIGDEH_00162	gene
+DBNIGDEH_00163	CDS	hypothetical protein
+DBNIGDEH_00163	gene
+DBNIGDEH_00164	CDS	hypothetical protein
+DBNIGDEH_00164	gene
+DBNIGDEH_00165	CDS	hypothetical protein
+DBNIGDEH_00165	gene
+DBNIGDEH_00166	CDS	gltC_1	HTH-type transcriptional regulator GltC
+DBNIGDEH_00166	gene	gltC_1
+DBNIGDEH_00167	CDS	hypothetical protein
+DBNIGDEH_00167	gene
+DBNIGDEH_00168	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+DBNIGDEH_00168	gene	cdaA
+DBNIGDEH_00169	CDS	cdaR	CdaA regulatory protein CdaR
+DBNIGDEH_00169	gene	cdaR
+DBNIGDEH_00170	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+DBNIGDEH_00170	gene	glmM
+DBNIGDEH_00171	CDS	infA	Translation initiation factor IF-1
+DBNIGDEH_00171	gene	infA
+DBNIGDEH_00172	CDS	rpsM	30S ribosomal protein S13
+DBNIGDEH_00172	gene	rpsM
+DBNIGDEH_00173	CDS	rpsK	30S ribosomal protein S11
+DBNIGDEH_00173	gene	rpsK
+DBNIGDEH_00174	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+DBNIGDEH_00174	gene	rpoA
+DBNIGDEH_00175	CDS	rplQ	50S ribosomal protein L17
+DBNIGDEH_00175	gene	rplQ
+DBNIGDEH_00176	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+DBNIGDEH_00176	gene	polC_3
+DBNIGDEH_00177	CDS	ribN	Riboflavin transporter
+DBNIGDEH_00177	gene	ribN
+DBNIGDEH_00178	CDS	hypothetical protein
+DBNIGDEH_00178	gene
+DBNIGDEH_00179	CDS	hypothetical protein
+DBNIGDEH_00179	gene
+DBNIGDEH_00180	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+DBNIGDEH_00180	gene	ykoC
+DBNIGDEH_00181	CDS	ykoD	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+DBNIGDEH_00181	gene	ykoD
+DBNIGDEH_00182	CDS	hypothetical protein
+DBNIGDEH_00182	gene
+DBNIGDEH_00183	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+DBNIGDEH_00183	gene	bchI_1
+DBNIGDEH_00184	CDS	lptD_1	LPS-assembly protein LptD
+DBNIGDEH_00184	gene	lptD_1
+DBNIGDEH_00185	CDS	hypothetical protein
+DBNIGDEH_00185	gene
+DBNIGDEH_00186	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+DBNIGDEH_00186	gene
+DBNIGDEH_00187	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+DBNIGDEH_00187	gene	kdsC
+DBNIGDEH_00188	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+DBNIGDEH_00188	gene	kdsD
+DBNIGDEH_00189	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+DBNIGDEH_00189	gene	kdsA
+DBNIGDEH_00190	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+DBNIGDEH_00190	gene	kdsB
+DBNIGDEH_00191	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+DBNIGDEH_00191	gene	lpxK
+DBNIGDEH_00192	CDS	apbE	2.7.1.180	FAD:protein FMN transferase
+DBNIGDEH_00192	gene	apbE
+DBNIGDEH_00193	CDS	exbB_1	Biopolymer transport protein ExbB
+DBNIGDEH_00193	gene	exbB_1
+DBNIGDEH_00194	CDS	hypothetical protein
+DBNIGDEH_00194	gene
+DBNIGDEH_00195	CDS	hypothetical protein
+DBNIGDEH_00195	gene
+DBNIGDEH_00196	CDS	efeU	Ferrous iron permease EfeU
+DBNIGDEH_00196	gene	efeU
+DBNIGDEH_00197	CDS	tpd	34 kDa membrane antigen
+DBNIGDEH_00197	gene	tpd
+DBNIGDEH_00198	CDS	hypothetical protein
+DBNIGDEH_00198	gene
+DBNIGDEH_00199	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+DBNIGDEH_00199	gene	glmS
+DBNIGDEH_00200	CDS	hypothetical protein
+DBNIGDEH_00200	gene
+DBNIGDEH_00201	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+DBNIGDEH_00201	gene	sppA
+DBNIGDEH_00202	tRNA	tRNA-Glu(ctc)
+DBNIGDEH_00202	gene
+DBNIGDEH_00203	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+DBNIGDEH_00203	gene	coaX
+DBNIGDEH_00204	CDS	bioY_1	Biotin transporter BioY
+DBNIGDEH_00204	gene	bioY_1
+DBNIGDEH_00205	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+DBNIGDEH_00205	gene	birA
+DBNIGDEH_00206	CDS	hypothetical protein
+DBNIGDEH_00206	gene
+DBNIGDEH_00207	CDS	hypothetical protein
+DBNIGDEH_00207	gene
+DBNIGDEH_00208	CDS	hypothetical protein
+DBNIGDEH_00208	gene
+DBNIGDEH_00209	CDS	hypothetical protein
+DBNIGDEH_00209	gene
+DBNIGDEH_00210	CDS	hypothetical protein
+DBNIGDEH_00210	gene
+DBNIGDEH_00211	CDS	hypothetical protein
+DBNIGDEH_00211	gene
+DBNIGDEH_00212	CDS	hypothetical protein
+DBNIGDEH_00212	gene
+DBNIGDEH_00213	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+DBNIGDEH_00213	gene	braC
+DBNIGDEH_00214	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+DBNIGDEH_00214	gene	purA
+DBNIGDEH_00215	tRNA	tRNA-Gly(ccc)
+DBNIGDEH_00215	gene
+DBNIGDEH_00216	CDS	hypothetical protein
+DBNIGDEH_00216	gene
+DBNIGDEH_00217	CDS	yjiG	Inner membrane protein YjiG
+DBNIGDEH_00217	gene	yjiG
+DBNIGDEH_00218	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+DBNIGDEH_00218	gene	yxeP
+DBNIGDEH_00219	CDS	hypothetical protein
+DBNIGDEH_00219	gene
+DBNIGDEH_00220	CDS	hypothetical protein
+DBNIGDEH_00220	gene
+DBNIGDEH_00221	CDS	argR	Arginine repressor
+DBNIGDEH_00221	gene	argR
+DBNIGDEH_00222	CDS	nadK	2.7.1.23	NAD kinase
+DBNIGDEH_00222	gene	nadK
+DBNIGDEH_00223	CDS	tlyA	Hemolysin A
+DBNIGDEH_00223	gene	tlyA
+DBNIGDEH_00224	CDS	2.5.1.10	Farnesyl diphosphate synthase
+DBNIGDEH_00224	gene
+DBNIGDEH_00225	CDS	xseB	3.1.11.6	Exodeoxyribonuclease 7 small subunit
+DBNIGDEH_00225	gene	xseB
+DBNIGDEH_00226	CDS	xseA	3.1.11.6	Exodeoxyribonuclease 7 large subunit
+DBNIGDEH_00226	gene	xseA
+DBNIGDEH_00227	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+DBNIGDEH_00227	gene	mfd
+DBNIGDEH_00228	CDS	spoVB	Stage V sporulation protein B
+DBNIGDEH_00228	gene	spoVB
+DBNIGDEH_00229	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+DBNIGDEH_00229	gene	mazG
+DBNIGDEH_00230	CDS	hup	DNA-binding protein HU
+DBNIGDEH_00230	gene	hup
+DBNIGDEH_00231	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+DBNIGDEH_00231	gene	znuA
+DBNIGDEH_00232	CDS	hypothetical protein
+DBNIGDEH_00232	gene
+DBNIGDEH_00233	CDS	perR_1	Transcriptional regulator PerR
+DBNIGDEH_00233	gene	perR_1
+DBNIGDEH_00234	CDS	udp	2.4.2.3	Uridine phosphorylase
+DBNIGDEH_00234	gene	udp
+DBNIGDEH_00235	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+DBNIGDEH_00235	gene	mnmE
+DBNIGDEH_00236	CDS	hypothetical protein
+DBNIGDEH_00236	gene
+DBNIGDEH_00237	CDS	alsT_1	Amino-acid carrier protein AlsT
+DBNIGDEH_00237	gene	alsT_1
+DBNIGDEH_00238	CDS	alsT_2	Amino-acid carrier protein AlsT
+DBNIGDEH_00238	gene	alsT_2
+DBNIGDEH_00239	CDS	hypothetical protein
+DBNIGDEH_00239	gene
+DBNIGDEH_00240	CDS	hypothetical protein
+DBNIGDEH_00240	gene
+DBNIGDEH_00241	CDS	hypothetical protein
+DBNIGDEH_00241	gene
+DBNIGDEH_00242	CDS	sstT	Serine/threonine transporter SstT
+DBNIGDEH_00242	gene	sstT
+DBNIGDEH_00243	CDS	recO	DNA repair protein RecO
+DBNIGDEH_00243	gene	recO
+DBNIGDEH_00244	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+DBNIGDEH_00244	gene	corC_2
+DBNIGDEH_00245	CDS	era	GTPase Era
+DBNIGDEH_00245	gene	era
+DBNIGDEH_00246	CDS	cdd	3.5.4.5	Cytidine deaminase
+DBNIGDEH_00246	gene	cdd
+DBNIGDEH_00247	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+DBNIGDEH_00247	gene	ybeY
+DBNIGDEH_00248	CDS	PhoH-like protein
+DBNIGDEH_00248	gene
+DBNIGDEH_00249	CDS	hypothetical protein
+DBNIGDEH_00249	gene
+DBNIGDEH_00250	CDS	hypothetical protein
+DBNIGDEH_00250	gene
+DBNIGDEH_00251	CDS	hypothetical protein
+DBNIGDEH_00251	gene
+DBNIGDEH_00252	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+DBNIGDEH_00252	gene	sufU
+DBNIGDEH_00253	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+DBNIGDEH_00253	gene	sufS
+DBNIGDEH_00254	tRNA	tRNA-Cys(gca)
+DBNIGDEH_00254	gene
+DBNIGDEH_00255	tRNA	tRNA-Leu(taa)
+DBNIGDEH_00255	gene
+DBNIGDEH_00256	CDS	ybaK	4.2.-.-	Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+DBNIGDEH_00256	gene	ybaK
+DBNIGDEH_00257	CDS	recF	DNA replication and repair protein RecF
+DBNIGDEH_00257	gene	recF
+DBNIGDEH_00258	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+DBNIGDEH_00258	gene	pyrB
+DBNIGDEH_00259	CDS	pyrC	3.5.2.3	Dihydroorotase
+DBNIGDEH_00259	gene	pyrC
+DBNIGDEH_00260	CDS	hypothetical protein
+DBNIGDEH_00260	gene
+DBNIGDEH_00261	CDS	hypothetical protein
+DBNIGDEH_00261	gene
+DBNIGDEH_00262	CDS	hypothetical protein
+DBNIGDEH_00262	gene
+DBNIGDEH_00263	CDS	hypothetical protein
+DBNIGDEH_00263	gene
+DBNIGDEH_00264	CDS	hypothetical protein
+DBNIGDEH_00264	gene
+DBNIGDEH_00265	CDS	hypothetical protein
+DBNIGDEH_00265	gene
+DBNIGDEH_00266	CDS	hypothetical protein
+DBNIGDEH_00266	gene
+DBNIGDEH_00267	CDS	hypothetical protein
+DBNIGDEH_00267	gene
+DBNIGDEH_00268	CDS	mutL_1	DNA mismatch repair protein MutL
+DBNIGDEH_00268	gene	mutL_1
+DBNIGDEH_00269	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+DBNIGDEH_00269	gene	rsmJ
+DBNIGDEH_00270	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+DBNIGDEH_00270	gene	miaA
+DBNIGDEH_00271	CDS	hfq	RNA-binding protein Hfq
+DBNIGDEH_00271	gene	hfq
+DBNIGDEH_00272	CDS	hypothetical protein
+DBNIGDEH_00272	gene
+DBNIGDEH_00273	tRNA	tRNA-Val(gac)
+DBNIGDEH_00273	gene
+DBNIGDEH_00274	tRNA	tRNA-Asp(gtc)
+DBNIGDEH_00274	gene
+DBNIGDEH_00275	tRNA	tRNA-Phe(gaa)
+DBNIGDEH_00275	gene
+DBNIGDEH_00276	tRNA	tRNA-Leu(gag)
+DBNIGDEH_00276	gene
+DBNIGDEH_00277	tRNA	tRNA-Leu(cag)
+DBNIGDEH_00277	gene
+DBNIGDEH_00278	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+DBNIGDEH_00278	gene	potA_2
+DBNIGDEH_00279	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+DBNIGDEH_00279	gene	potB
+DBNIGDEH_00280	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+DBNIGDEH_00280	gene	ydcV
+DBNIGDEH_00281	CDS	inhA	4.2.1.103	Isonitrile hydratase
+DBNIGDEH_00281	gene	inhA
+DBNIGDEH_00282	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+DBNIGDEH_00282	gene	potD
+DBNIGDEH_00283	CDS	cirA_4	Colicin I receptor
+DBNIGDEH_00283	gene	cirA_4
+DBNIGDEH_00284	CDS	hypothetical protein
+DBNIGDEH_00284	gene
+DBNIGDEH_00285	CDS	btuB_2	Vitamin B12 transporter BtuB
+DBNIGDEH_00285	gene	btuB_2
+DBNIGDEH_00286	CDS	hypothetical protein
+DBNIGDEH_00286	gene
+DBNIGDEH_00287	CDS	hypothetical protein
+DBNIGDEH_00287	gene
+DBNIGDEH_00288	CDS	hypothetical protein
+DBNIGDEH_00288	gene
+DBNIGDEH_00289	CDS	sdcS	Sodium-dependent dicarboxylate transporter SdcS
+DBNIGDEH_00289	gene	sdcS
+DBNIGDEH_00290	CDS	glpX	3.1.3.11	Fructose-1,6-bisphosphatase class 2
+DBNIGDEH_00290	gene	glpX
+DBNIGDEH_00291	CDS	sipT	3.4.21.89	Signal peptidase I T
+DBNIGDEH_00291	gene	sipT
+DBNIGDEH_00292	CDS	dapL	2.6.1.83	LL-diaminopimelate aminotransferase
+DBNIGDEH_00292	gene	dapL
+DBNIGDEH_00293	CDS	ychF	Ribosome-binding ATPase YchF
+DBNIGDEH_00293	gene	ychF
+DBNIGDEH_00294	CDS	mrdA	3.4.16.4	Peptidoglycan D,D-transpeptidase MrdA
+DBNIGDEH_00294	gene	mrdA
+DBNIGDEH_00295	CDS	minD	Septum site-determining protein MinD
+DBNIGDEH_00295	gene	minD
+DBNIGDEH_00296	CDS	mrdB	2.4.1.129	Peptidoglycan glycosyltransferase MrdB
+DBNIGDEH_00296	gene	mrdB
+DBNIGDEH_00297	CDS	hypothetical protein
+DBNIGDEH_00297	gene
+DBNIGDEH_00298	CDS	hypothetical protein
+DBNIGDEH_00298	gene
+DBNIGDEH_00299	CDS	hypothetical protein
+DBNIGDEH_00299	gene
+DBNIGDEH_00300	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+DBNIGDEH_00300	gene	siaM
+DBNIGDEH_00301	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+DBNIGDEH_00301	gene	ghrB
+DBNIGDEH_00302	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+DBNIGDEH_00302	gene	lysN
+DBNIGDEH_00303	CDS	ribF	Riboflavin biosynthesis protein RibF
+DBNIGDEH_00303	gene	ribF
+DBNIGDEH_00304	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+DBNIGDEH_00304	gene	truB
+DBNIGDEH_00305	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+DBNIGDEH_00305	gene	guaA
+DBNIGDEH_00306	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+DBNIGDEH_00306	gene	pyrE_1
+DBNIGDEH_00307	CDS	hypothetical protein
+DBNIGDEH_00307	gene
+DBNIGDEH_00308	CDS	rnc	3.1.26.3	Ribonuclease 3
+DBNIGDEH_00308	gene	rnc
+DBNIGDEH_00309	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+DBNIGDEH_00309	gene	fabF
+DBNIGDEH_00310	CDS	acpP	Acyl carrier protein
+DBNIGDEH_00310	gene	acpP
+DBNIGDEH_00311	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+DBNIGDEH_00311	gene	fabG
+DBNIGDEH_00312	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+DBNIGDEH_00312	gene	fabD
+DBNIGDEH_00313	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+DBNIGDEH_00313	gene	fabH
+DBNIGDEH_00314	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+DBNIGDEH_00314	gene	trpS
+DBNIGDEH_00315	CDS	yocH	Cell wall-binding protein YocH
+DBNIGDEH_00315	gene	yocH
+DBNIGDEH_00316	CDS	glmU	Bifunctional protein GlmU
+DBNIGDEH_00316	gene	glmU
+DBNIGDEH_00317	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+DBNIGDEH_00317	gene	prs
+DBNIGDEH_00318	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+DBNIGDEH_00318	gene	rpoB
+DBNIGDEH_00319	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+DBNIGDEH_00319	gene	rpoC
+DBNIGDEH_00320	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+DBNIGDEH_00320	gene	tagO
+DBNIGDEH_00321	CDS	hypothetical protein
+DBNIGDEH_00321	gene
+DBNIGDEH_00322	CDS	yidC	Membrane protein insertase YidC
+DBNIGDEH_00322	gene	yidC
+DBNIGDEH_00323	CDS	yidD	Putative membrane protein insertion efficiency factor
+DBNIGDEH_00323	gene	yidD
+DBNIGDEH_00324	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+DBNIGDEH_00324	gene	rnpA
+DBNIGDEH_00325	CDS	rpmH	50S ribosomal protein L34
+DBNIGDEH_00325	gene	rpmH
+DBNIGDEH_00326	CDS	hypothetical protein
+DBNIGDEH_00326	gene
+DBNIGDEH_00327	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+DBNIGDEH_00327	gene	sdhB
+DBNIGDEH_00328	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+DBNIGDEH_00328	gene	sdhA
+DBNIGDEH_00329	tRNA	tRNA-Pro(cgg)
+DBNIGDEH_00329	gene
+DBNIGDEH_00330	tRNA	tRNA-Gly(tcc)
+DBNIGDEH_00330	gene
+DBNIGDEH_00331	CDS	hypothetical protein
+DBNIGDEH_00331	gene
+DBNIGDEH_00332	CDS	hypothetical protein
+DBNIGDEH_00332	gene
+DBNIGDEH_00333	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+DBNIGDEH_00333	gene
+DBNIGDEH_00334	CDS	tetA	Tetracycline resistance protein, class B
+DBNIGDEH_00334	gene	tetA
+DBNIGDEH_00335	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+DBNIGDEH_00335	gene	menH
+DBNIGDEH_00336	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+DBNIGDEH_00336	gene	dgt
+DBNIGDEH_00337	CDS	cynR	HTH-type transcriptional regulator CynR
+DBNIGDEH_00337	gene	cynR
+DBNIGDEH_00338	CDS	hypothetical protein
+DBNIGDEH_00338	gene
+DBNIGDEH_00339	CDS	hypothetical protein
+DBNIGDEH_00339	gene
+DBNIGDEH_00340	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+DBNIGDEH_00340	gene	nifH1
+DBNIGDEH_00341	CDS	nifD	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+DBNIGDEH_00341	gene	nifD
+DBNIGDEH_00342	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+DBNIGDEH_00342	gene	oppD_1
+DBNIGDEH_00343	CDS	oppF	Oligopeptide transport ATP-binding protein OppF
+DBNIGDEH_00343	gene	oppF
+DBNIGDEH_00344	CDS	hypothetical protein
+DBNIGDEH_00344	gene
+DBNIGDEH_00345	CDS	hypothetical protein
+DBNIGDEH_00345	gene
+DBNIGDEH_00346	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+DBNIGDEH_00346	gene	bcrC
+DBNIGDEH_00347	CDS	hypothetical protein
+DBNIGDEH_00347	gene
+DBNIGDEH_00348	CDS	hypothetical protein
+DBNIGDEH_00348	gene
+DBNIGDEH_00349	CDS	hypothetical protein
+DBNIGDEH_00349	gene
+DBNIGDEH_00350	CDS	hypothetical protein
+DBNIGDEH_00350	gene
+DBNIGDEH_00351	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+DBNIGDEH_00351	gene	cobT_1
+DBNIGDEH_00352	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+DBNIGDEH_00352	gene	cobT_2
+DBNIGDEH_00353	CDS	hypothetical protein
+DBNIGDEH_00353	gene
+DBNIGDEH_00354	CDS	gsiB	Glutathione-binding protein GsiB
+DBNIGDEH_00354	gene	gsiB
+DBNIGDEH_00355	CDS	fcuA_1	Ferrichrome receptor FcuA
+DBNIGDEH_00355	gene	fcuA_1
+DBNIGDEH_00356	CDS	bioB	2.8.1.6	Biotin synthase
+DBNIGDEH_00356	gene	bioB
+DBNIGDEH_00357	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+DBNIGDEH_00357	gene	fabM
+DBNIGDEH_00358	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+DBNIGDEH_00358	gene	mnmA
+DBNIGDEH_00359	CDS	hypothetical protein
+DBNIGDEH_00359	gene
+DBNIGDEH_00360	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+DBNIGDEH_00360	gene	purD
+DBNIGDEH_00361	CDS	rpsT	30S ribosomal protein S20
+DBNIGDEH_00361	gene	rpsT
+DBNIGDEH_00362	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+DBNIGDEH_00362	gene	acpS
+DBNIGDEH_00363	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+DBNIGDEH_00363	gene	nnr
+DBNIGDEH_00364	CDS	comEC_1	ComE operon protein 3
+DBNIGDEH_00364	gene	comEC_1
+DBNIGDEH_00365	CDS	hypothetical protein
+DBNIGDEH_00365	gene
+DBNIGDEH_00366	CDS	hypothetical protein
+DBNIGDEH_00366	gene
+DBNIGDEH_00367	CDS	hypothetical protein
+DBNIGDEH_00367	gene
+DBNIGDEH_00368	CDS	hypothetical protein
+DBNIGDEH_00368	gene
+DBNIGDEH_00369	CDS	hypothetical protein
+DBNIGDEH_00369	gene
+DBNIGDEH_00370	CDS	zupT	Zinc transporter ZupT
+DBNIGDEH_00370	gene	zupT
+DBNIGDEH_00371	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+DBNIGDEH_00371	gene	esiB_1
+DBNIGDEH_00372	CDS	hypothetical protein
+DBNIGDEH_00372	gene
+DBNIGDEH_00373	CDS	hypothetical protein
+DBNIGDEH_00373	gene
+DBNIGDEH_00374	CDS	hypothetical protein
+DBNIGDEH_00374	gene
+DBNIGDEH_00375	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+DBNIGDEH_00375	gene	folE
+DBNIGDEH_00376	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+DBNIGDEH_00376	gene	queE
+DBNIGDEH_00377	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+DBNIGDEH_00377	gene	queD
+DBNIGDEH_00378	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+DBNIGDEH_00378	gene	queC
+DBNIGDEH_00379	CDS	hypothetical protein
+DBNIGDEH_00379	gene
+DBNIGDEH_00380	CDS	hypothetical protein
+DBNIGDEH_00380	gene
+DBNIGDEH_00381	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+DBNIGDEH_00381	gene	deoD
+DBNIGDEH_00382	CDS	hypothetical protein
+DBNIGDEH_00382	gene
+DBNIGDEH_00383	CDS	hypothetical protein
+DBNIGDEH_00383	gene
+DBNIGDEH_00384	CDS	hypothetical protein
+DBNIGDEH_00384	gene
+DBNIGDEH_00385	CDS	hypothetical protein
+DBNIGDEH_00385	gene
+DBNIGDEH_00386	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+DBNIGDEH_00386	gene	csoR_1
+DBNIGDEH_00387	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+DBNIGDEH_00387	gene	bcp
+DBNIGDEH_00388	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+DBNIGDEH_00388	gene	potA_3
+DBNIGDEH_00389	CDS	cysW_1	Sulfate transport system permease protein CysW
+DBNIGDEH_00389	gene	cysW_1
+DBNIGDEH_00390	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+DBNIGDEH_00390	gene	gyrA
+DBNIGDEH_00391	CDS	hypothetical protein
+DBNIGDEH_00391	gene
+DBNIGDEH_00392	CDS	hypothetical protein
+DBNIGDEH_00392	gene
+DBNIGDEH_00393	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+DBNIGDEH_00393	gene	draG
+DBNIGDEH_00394	CDS	hypothetical protein
+DBNIGDEH_00394	gene
+DBNIGDEH_00395	CDS	hypothetical protein
+DBNIGDEH_00395	gene
+DBNIGDEH_00396	CDS	dcd	3.5.4.13	dCTP deaminase
+DBNIGDEH_00396	gene	dcd
+DBNIGDEH_00397	CDS	hypothetical protein
+DBNIGDEH_00397	gene
+DBNIGDEH_00398	CDS	hypothetical protein
+DBNIGDEH_00398	gene
+DBNIGDEH_00399	CDS	hypothetical protein
+DBNIGDEH_00399	gene
+DBNIGDEH_00400	CDS	3.4.21.-	putative peptidase
+DBNIGDEH_00400	gene
+DBNIGDEH_00401	CDS	hypothetical protein
+DBNIGDEH_00401	gene
+DBNIGDEH_00402	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+DBNIGDEH_00402	gene	tatD
+DBNIGDEH_00403	CDS	hypothetical protein
+DBNIGDEH_00403	gene
+DBNIGDEH_00404	CDS	hypothetical protein
+DBNIGDEH_00404	gene
+DBNIGDEH_00405	CDS	hypothetical protein
+DBNIGDEH_00405	gene
+DBNIGDEH_00406	CDS	hypothetical protein
+DBNIGDEH_00406	gene
+DBNIGDEH_00407	CDS	hypothetical protein
+DBNIGDEH_00407	gene
+DBNIGDEH_00408	CDS	fliA	RNA polymerase sigma factor FliA
+DBNIGDEH_00408	gene	fliA
+DBNIGDEH_00409	CDS	hypothetical protein
+DBNIGDEH_00409	gene
+DBNIGDEH_00410	CDS	hypothetical protein
+DBNIGDEH_00410	gene
+DBNIGDEH_00411	CDS	hypothetical protein
+DBNIGDEH_00411	gene
+DBNIGDEH_00412	CDS	hypothetical protein
+DBNIGDEH_00412	gene
+DBNIGDEH_00413	CDS	cas1	3.1.-.-	CRISPR-associated endonuclease Cas1
+DBNIGDEH_00413	gene	cas1
+DBNIGDEH_00414	CDS	cas2	3.1.-.-	CRISPR-associated endonuclease Cas2
+DBNIGDEH_00414	gene	cas2
+DBNIGDEH_00415	CDS	hypothetical protein
+DBNIGDEH_00415	gene
+DBNIGDEH_00416	CDS	ideR	Iron-dependent repressor IdeR
+DBNIGDEH_00416	gene	ideR
+DBNIGDEH_00417	CDS	alsT_3	Amino-acid carrier protein AlsT
+DBNIGDEH_00417	gene	alsT_3
+DBNIGDEH_00418	CDS	appA_1	Oligopeptide-binding protein AppA
+DBNIGDEH_00418	gene	appA_1
+DBNIGDEH_00419	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+DBNIGDEH_00419	gene	tyrS
+DBNIGDEH_00420	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+DBNIGDEH_00420	gene	gloA
+DBNIGDEH_00421	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+DBNIGDEH_00421	gene	tcdA
+DBNIGDEH_00422	CDS	hypothetical protein
+DBNIGDEH_00422	gene
+DBNIGDEH_00423	CDS	hypothetical protein
+DBNIGDEH_00423	gene
+DBNIGDEH_00424	CDS	hypothetical protein
+DBNIGDEH_00424	gene
+DBNIGDEH_00425	CDS	hypothetical protein
+DBNIGDEH_00425	gene
+DBNIGDEH_00426	CDS	hypothetical protein
+DBNIGDEH_00426	gene
+DBNIGDEH_00427	CDS	yneA	Cell division suppressor protein YneA
+DBNIGDEH_00427	gene	yneA
+DBNIGDEH_00428	CDS	hypothetical protein
+DBNIGDEH_00428	gene
+DBNIGDEH_00429	CDS	hypothetical protein
+DBNIGDEH_00429	gene
+DBNIGDEH_00430	CDS	hypothetical protein
+DBNIGDEH_00430	gene
+DBNIGDEH_00431	CDS	cirA_5	Colicin I receptor
+DBNIGDEH_00431	gene	cirA_5
+DBNIGDEH_00432	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+DBNIGDEH_00432	gene	mleN_1
+DBNIGDEH_00433	CDS	mntP	putative manganese efflux pump MntP
+DBNIGDEH_00433	gene	mntP
+DBNIGDEH_00434	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+DBNIGDEH_00434	gene	bacC
+DBNIGDEH_00435	CDS	hypothetical protein
+DBNIGDEH_00435	gene
+DBNIGDEH_00436	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+DBNIGDEH_00436	gene	rpfG
+DBNIGDEH_00437	CDS	hypothetical protein
+DBNIGDEH_00437	gene
+DBNIGDEH_00438	CDS	hypothetical protein
+DBNIGDEH_00438	gene
+DBNIGDEH_00439	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+DBNIGDEH_00439	gene	cobO
+DBNIGDEH_00440	CDS	lysC	2.7.2.4	Aspartokinase
+DBNIGDEH_00440	gene	lysC
+DBNIGDEH_00441	CDS	nusB	N utilization substance protein B 
+DBNIGDEH_00441	gene	nusB
+DBNIGDEH_00442	CDS	hypothetical protein
+DBNIGDEH_00442	gene
+DBNIGDEH_00443	CDS	Alkaline shock protein 23
+DBNIGDEH_00443	gene
+DBNIGDEH_00444	CDS	efp	Elongation factor P
+DBNIGDEH_00444	gene	efp
+DBNIGDEH_00445	CDS	ypdF	3.4.11.-	Aminopeptidase YpdF
+DBNIGDEH_00445	gene	ypdF
+DBNIGDEH_00446	CDS	pspA_1	3.1.3.3	Phosphoserine phosphatase 1
+DBNIGDEH_00446	gene	pspA_1
+DBNIGDEH_00447	CDS	cobD_1	4.1.1.81	Threonine-phosphate decarboxylase
+DBNIGDEH_00447	gene	cobD_1
+DBNIGDEH_00448	CDS	ygaZ	Inner membrane protein YgaZ
+DBNIGDEH_00448	gene	ygaZ
+DBNIGDEH_00449	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+DBNIGDEH_00449	gene	rclA
+DBNIGDEH_00450	CDS	hypothetical protein
+DBNIGDEH_00450	gene
+DBNIGDEH_00451	CDS	hypothetical protein
+DBNIGDEH_00451	gene
+DBNIGDEH_00452	CDS	hypothetical protein
+DBNIGDEH_00452	gene
+DBNIGDEH_00453	CDS	hypothetical protein
+DBNIGDEH_00453	gene
+DBNIGDEH_00454	CDS	hypothetical protein
+DBNIGDEH_00454	gene
+DBNIGDEH_00455	CDS	mexA	Multidrug resistance protein MexA
+DBNIGDEH_00455	gene	mexA
+DBNIGDEH_00456	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+DBNIGDEH_00456	gene
+DBNIGDEH_00457	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+DBNIGDEH_00457	gene	ogt
+DBNIGDEH_00458	CDS	hypothetical protein
+DBNIGDEH_00458	gene
+DBNIGDEH_00459	CDS	hypothetical protein
+DBNIGDEH_00459	gene
+DBNIGDEH_00460	CDS	chrA1	Chromate transport protein
+DBNIGDEH_00460	gene	chrA1
+DBNIGDEH_00461	CDS	srpC	putative chromate transport protein
+DBNIGDEH_00461	gene	srpC
+DBNIGDEH_00462	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+DBNIGDEH_00462	gene	citC
+DBNIGDEH_00463	CDS	rpsF	30S ribosomal protein S6
+DBNIGDEH_00463	gene	rpsF
+DBNIGDEH_00464	CDS	hypothetical protein
+DBNIGDEH_00464	gene
+DBNIGDEH_00465	CDS	hypothetical protein
+DBNIGDEH_00465	gene
+DBNIGDEH_00466	CDS	phnS	Putative 2-aminoethylphosphonate-binding periplasmic protein
+DBNIGDEH_00466	gene	phnS
+DBNIGDEH_00467	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+DBNIGDEH_00467	gene	ugpC
+DBNIGDEH_00468	CDS	cysW_2	Sulfate transport system permease protein CysW
+DBNIGDEH_00468	gene	cysW_2
+DBNIGDEH_00469	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+DBNIGDEH_00469	gene	dfx
+DBNIGDEH_00470	CDS	rd	1.-.-.-	Rubredoxin
+DBNIGDEH_00470	gene	rd
+DBNIGDEH_00471	CDS	hypothetical protein
+DBNIGDEH_00471	gene
+DBNIGDEH_00472	CDS	hypothetical protein
+DBNIGDEH_00472	gene
+DBNIGDEH_00473	CDS	hypothetical protein
+DBNIGDEH_00473	gene
+DBNIGDEH_00474	CDS	hypothetical protein
+DBNIGDEH_00474	gene
+DBNIGDEH_00475	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+DBNIGDEH_00475	gene	mleN_2
+DBNIGDEH_00476	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DBNIGDEH_00476	gene	cpdA_1
+DBNIGDEH_00477	CDS	hypothetical protein
+DBNIGDEH_00477	gene
+DBNIGDEH_00478	CDS	infB	Translation initiation factor IF-2
+DBNIGDEH_00478	gene	infB
+DBNIGDEH_00479	CDS	rbfA	Ribosome-binding factor A
+DBNIGDEH_00479	gene	rbfA
+DBNIGDEH_00480	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+DBNIGDEH_00480	gene	nrnA
+DBNIGDEH_00481	CDS	rplO	50S ribosomal protein L15
+DBNIGDEH_00481	gene	rplO
+DBNIGDEH_00482	CDS	rpmD	50S ribosomal protein L30
+DBNIGDEH_00482	gene	rpmD
+DBNIGDEH_00483	CDS	rpsE	30S ribosomal protein S5
+DBNIGDEH_00483	gene	rpsE
+DBNIGDEH_00484	CDS	rplR	50S ribosomal protein L18
+DBNIGDEH_00484	gene	rplR
+DBNIGDEH_00485	CDS	rplF	50S ribosomal protein L6
+DBNIGDEH_00485	gene	rplF
+DBNIGDEH_00486	CDS	rpsH	30S ribosomal protein S8
+DBNIGDEH_00486	gene	rpsH
+DBNIGDEH_00487	CDS	rpsN2	Alternate 30S ribosomal protein S14
+DBNIGDEH_00487	gene	rpsN2
+DBNIGDEH_00488	CDS	rplE	50S ribosomal protein L5
+DBNIGDEH_00488	gene	rplE
+DBNIGDEH_00489	CDS	rplX	50S ribosomal protein L24
+DBNIGDEH_00489	gene	rplX
+DBNIGDEH_00490	CDS	patA	2.6.1.-	Putative N-acetyl-LL-diaminopimelate aminotransferase
+DBNIGDEH_00490	gene	patA
+DBNIGDEH_00491	CDS	Flavodoxin
+DBNIGDEH_00491	gene
+DBNIGDEH_00492	CDS	Flavodoxin
+DBNIGDEH_00492	gene
+DBNIGDEH_00493	CDS	hypothetical protein
+DBNIGDEH_00493	gene
+DBNIGDEH_00494	CDS	glnS	6.1.1.18	Glutamine--tRNA ligase
+DBNIGDEH_00494	gene	glnS
+DBNIGDEH_00495	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+DBNIGDEH_00495	gene	serC
+DBNIGDEH_00496	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+DBNIGDEH_00496	gene	serA
+DBNIGDEH_00497	CDS	pspA_2	3.1.3.3	Phosphoserine phosphatase 1
+DBNIGDEH_00497	gene	pspA_2
+DBNIGDEH_00498	CDS	hypothetical protein
+DBNIGDEH_00498	gene
+DBNIGDEH_00499	CDS	hypothetical protein
+DBNIGDEH_00499	gene
+DBNIGDEH_00500	CDS	hypothetical protein
+DBNIGDEH_00500	gene
+DBNIGDEH_00501	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+DBNIGDEH_00501	gene	abgB
+DBNIGDEH_00502	CDS	pucK	Uric acid permease PucK
+DBNIGDEH_00502	gene	pucK
+DBNIGDEH_00503	CDS	hypothetical protein
+DBNIGDEH_00503	gene
+DBNIGDEH_00504	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+DBNIGDEH_00504	gene	thyA1
+DBNIGDEH_00505	CDS	folA	1.5.1.3	Dihydrofolate reductase
+DBNIGDEH_00505	gene	folA
+DBNIGDEH_00506	CDS	hypothetical protein
+DBNIGDEH_00506	gene
+DBNIGDEH_00507	CDS	hypothetical protein
+DBNIGDEH_00507	gene
+DBNIGDEH_00508	CDS	ecfA2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+DBNIGDEH_00508	gene	ecfA2
+DBNIGDEH_00509	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+DBNIGDEH_00509	gene	ecfT_1
+DBNIGDEH_00510	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+DBNIGDEH_00510	gene	truA_2
+DBNIGDEH_00511	CDS	hypothetical protein
+DBNIGDEH_00511	gene
+DBNIGDEH_00512	CDS	hypothetical protein
+DBNIGDEH_00512	gene
+DBNIGDEH_00513	CDS	hypothetical protein
+DBNIGDEH_00513	gene
+DBNIGDEH_00514	CDS	hypothetical protein
+DBNIGDEH_00514	gene
+DBNIGDEH_00515	CDS	hypothetical protein
+DBNIGDEH_00515	gene
+DBNIGDEH_00516	CDS	hypothetical protein
+DBNIGDEH_00516	gene
+DBNIGDEH_00517	CDS	hypothetical protein
+DBNIGDEH_00517	gene
+DBNIGDEH_00518	CDS	hypothetical protein
+DBNIGDEH_00518	gene
+DBNIGDEH_00519	CDS	bacA	Vitamin B12 transport ATP-binding protein BacA
+DBNIGDEH_00519	gene	bacA
+DBNIGDEH_00520	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+DBNIGDEH_00520	gene	ribBA
+DBNIGDEH_00521	CDS	ribE	2.5.1.9	Riboflavin synthase
+DBNIGDEH_00521	gene	ribE
+DBNIGDEH_00522	CDS	ribD	Riboflavin biosynthesis protein RibD
+DBNIGDEH_00522	gene	ribD
+DBNIGDEH_00523	CDS	tmk	2.7.4.9	Thymidylate kinase
+DBNIGDEH_00523	gene	tmk
+DBNIGDEH_00524	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+DBNIGDEH_00524	gene	hslV
+DBNIGDEH_00525	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+DBNIGDEH_00525	gene	trmFO
+DBNIGDEH_00526	CDS	topA	5.99.1.2	DNA topoisomerase 1
+DBNIGDEH_00526	gene	topA
+DBNIGDEH_00527	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+DBNIGDEH_00527	gene	ftsH
+DBNIGDEH_00528	CDS	rplM	50S ribosomal protein L13
+DBNIGDEH_00528	gene	rplM
+DBNIGDEH_00529	CDS	rpsI	30S ribosomal protein S9
+DBNIGDEH_00529	gene	rpsI
+DBNIGDEH_00530	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+DBNIGDEH_00530	gene	recD2
+DBNIGDEH_00531	CDS	hypothetical protein
+DBNIGDEH_00531	gene
+DBNIGDEH_00532	CDS	proS	6.1.1.15	Proline--tRNA ligase
+DBNIGDEH_00532	gene	proS
+DBNIGDEH_00533	CDS	hypothetical protein
+DBNIGDEH_00533	gene
+DBNIGDEH_00534	CDS	hypothetical protein
+DBNIGDEH_00534	gene
+DBNIGDEH_00535	CDS	hypothetical protein
+DBNIGDEH_00535	gene
+DBNIGDEH_00536	CDS	hypothetical protein
+DBNIGDEH_00536	gene
+DBNIGDEH_00537	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+DBNIGDEH_00537	gene	yabJ
+DBNIGDEH_00538	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+DBNIGDEH_00538	gene	nfrA1
+DBNIGDEH_00539	CDS	omp-alpha	Outer membrane protein alpha
+DBNIGDEH_00539	gene	omp-alpha
+DBNIGDEH_00540	CDS	hypothetical protein
+DBNIGDEH_00540	gene
+DBNIGDEH_00541	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+DBNIGDEH_00541	gene	korA
+DBNIGDEH_00542	CDS	hypothetical protein
+DBNIGDEH_00542	gene
+DBNIGDEH_00543	tRNA	tRNA-Gln(ttg)
+DBNIGDEH_00543	gene
+DBNIGDEH_00544	tRNA	tRNA-His(gtg)
+DBNIGDEH_00544	gene
+DBNIGDEH_00545	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+DBNIGDEH_00545	gene	fchA
+DBNIGDEH_00546	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+DBNIGDEH_00546	gene	clcA
+DBNIGDEH_00547	CDS	hypothetical protein
+DBNIGDEH_00547	gene
+DBNIGDEH_00548	CDS	groS	10 kDa chaperonin
+DBNIGDEH_00548	gene	groS
+DBNIGDEH_00549	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+DBNIGDEH_00549	gene	murB_1
+DBNIGDEH_00550	CDS	hypothetical protein
+DBNIGDEH_00550	gene
+DBNIGDEH_00551	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+DBNIGDEH_00551	gene	trmL
+DBNIGDEH_00552	CDS	hypothetical protein
+DBNIGDEH_00552	gene
+DBNIGDEH_00553	CDS	rplS	50S ribosomal protein L19
+DBNIGDEH_00553	gene	rplS
+DBNIGDEH_00554	CDS	sigA	RNA polymerase sigma factor SigA
+DBNIGDEH_00554	gene	sigA
+DBNIGDEH_00555	CDS	sbcD	Nuclease SbcCD subunit D
+DBNIGDEH_00555	gene	sbcD
+DBNIGDEH_00556	CDS	hypothetical protein
+DBNIGDEH_00556	gene
+DBNIGDEH_00557	CDS	nfo	3.1.21.2	putative endonuclease 4
+DBNIGDEH_00557	gene	nfo
+DBNIGDEH_00558	CDS	hypothetical protein
+DBNIGDEH_00558	gene
+DBNIGDEH_00559	CDS	Virulence protein
+DBNIGDEH_00559	gene
+DBNIGDEH_00560	CDS	hypothetical protein
+DBNIGDEH_00560	gene
+DBNIGDEH_00561	CDS	hypothetical protein
+DBNIGDEH_00561	gene
+DBNIGDEH_00562	CDS	putative transporter
+DBNIGDEH_00562	gene
+DBNIGDEH_00563	CDS	hypothetical protein
+DBNIGDEH_00563	gene
+DBNIGDEH_00564	CDS	hypothetical protein
+DBNIGDEH_00564	gene
+DBNIGDEH_00565	CDS	hypothetical protein
+DBNIGDEH_00565	gene
+DBNIGDEH_00566	CDS	ftsY	Signal recognition particle receptor FtsY
+DBNIGDEH_00566	gene	ftsY
+DBNIGDEH_00567	CDS	smc	Chromosome partition protein Smc
+DBNIGDEH_00567	gene	smc
+DBNIGDEH_00568	CDS	hypothetical protein
+DBNIGDEH_00568	gene
+DBNIGDEH_00569	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+DBNIGDEH_00569	gene	queA
+DBNIGDEH_00570	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+DBNIGDEH_00570	gene	tgt
+DBNIGDEH_00571	CDS	hypothetical protein
+DBNIGDEH_00571	gene
+DBNIGDEH_00572	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+DBNIGDEH_00572	gene	ygfA
+DBNIGDEH_00573	CDS	lgt	2.4.99.-	Prolipoprotein diacylglyceryl transferase
+DBNIGDEH_00573	gene	lgt
+DBNIGDEH_00574	CDS	ydhD	3.2.-.-	Putative sporulation-specific glycosylase YdhD
+DBNIGDEH_00574	gene	ydhD
+DBNIGDEH_00575	CDS	hypothetical protein
+DBNIGDEH_00575	gene
+DBNIGDEH_00576	CDS	fliY_1	L-cystine-binding protein FliY
+DBNIGDEH_00576	gene	fliY_1
+DBNIGDEH_00577	CDS	glnP	Glutamine transport system permease protein GlnP
+DBNIGDEH_00577	gene	glnP
+DBNIGDEH_00578	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+DBNIGDEH_00578	gene	glnQ_1
+DBNIGDEH_00579	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+DBNIGDEH_00579	gene	pgcA
+DBNIGDEH_00580	CDS	hypothetical protein
+DBNIGDEH_00580	gene
+DBNIGDEH_00581	CDS	lptD_2	LPS-assembly protein LptD
+DBNIGDEH_00581	gene	lptD_2
+DBNIGDEH_00582	CDS	hypothetical protein
+DBNIGDEH_00582	gene
+DBNIGDEH_00583	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+DBNIGDEH_00583	gene	trpB
+DBNIGDEH_00584	CDS	trpA	4.2.1.20	Tryptophan synthase alpha chain
+DBNIGDEH_00584	gene	trpA
+DBNIGDEH_00585	CDS	rluC_1	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+DBNIGDEH_00585	gene	rluC_1
+DBNIGDEH_00586	CDS	lon1	3.4.21.53	Lon protease 1
+DBNIGDEH_00586	gene	lon1
+DBNIGDEH_00587	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+DBNIGDEH_00587	gene	clpX
+DBNIGDEH_00588	CDS	smpB	SsrA-binding protein
+DBNIGDEH_00588	gene	smpB
+DBNIGDEH_00589	CDS	hypothetical protein
+DBNIGDEH_00589	gene
+DBNIGDEH_00590	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+DBNIGDEH_00590	gene	cwlC
+DBNIGDEH_00591	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+DBNIGDEH_00591	gene	pgaB
+DBNIGDEH_00592	CDS	cobU	2.7.1.156	Bifunctional adenosylcobalamin biosynthesis protein CobU
+DBNIGDEH_00592	gene	cobU
+DBNIGDEH_00593	CDS	hypothetical protein
+DBNIGDEH_00593	gene
+DBNIGDEH_00594	CDS	hypothetical protein
+DBNIGDEH_00594	gene
+DBNIGDEH_00595	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+DBNIGDEH_00595	gene
+DBNIGDEH_00596	CDS	rfaC	2.-.-.-	Lipopolysaccharide heptosyltransferase 1
+DBNIGDEH_00596	gene	rfaC
+DBNIGDEH_00597	CDS	gmhB	3.1.3.82	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+DBNIGDEH_00597	gene	gmhB
+DBNIGDEH_00598	CDS	gmhA1	5.3.1.28	Phosphoheptose isomerase 1
+DBNIGDEH_00598	gene	gmhA1
+DBNIGDEH_00599	CDS	nrdR	Transcriptional repressor NrdR
+DBNIGDEH_00599	gene	nrdR
+DBNIGDEH_00600	CDS	hypothetical protein
+DBNIGDEH_00600	gene
+DBNIGDEH_00601	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+DBNIGDEH_00601	gene	pdtaR
+DBNIGDEH_00602	CDS	hypothetical protein
+DBNIGDEH_00602	gene
+DBNIGDEH_00603	CDS	hrcA	Heat-inducible transcription repressor HrcA
+DBNIGDEH_00603	gene	hrcA
+DBNIGDEH_00604	CDS	grpE	Protein GrpE
+DBNIGDEH_00604	gene	grpE
+DBNIGDEH_00605	CDS	hypothetical protein
+DBNIGDEH_00605	gene
+DBNIGDEH_00606	CDS	hypothetical protein
+DBNIGDEH_00606	gene
+DBNIGDEH_00607	CDS	hypothetical protein
+DBNIGDEH_00607	gene
+DBNIGDEH_00608	CDS	hypothetical protein
+DBNIGDEH_00608	gene
+DBNIGDEH_00609	CDS	hypothetical protein
+DBNIGDEH_00609	gene
+DBNIGDEH_00610	CDS	hypothetical protein
+DBNIGDEH_00610	gene
+DBNIGDEH_00611	CDS	hypothetical protein
+DBNIGDEH_00611	gene
+DBNIGDEH_00612	CDS	fcuA_2	Ferrichrome receptor FcuA
+DBNIGDEH_00612	gene	fcuA_2
+DBNIGDEH_00613	CDS	hypothetical protein
+DBNIGDEH_00613	gene
+DBNIGDEH_00614	CDS	hypothetical protein
+DBNIGDEH_00614	gene
+DBNIGDEH_00615	CDS	hypothetical protein
+DBNIGDEH_00615	gene
+DBNIGDEH_00616	CDS	hypothetical protein
+DBNIGDEH_00616	gene
+DBNIGDEH_00617	CDS	hypothetical protein
+DBNIGDEH_00617	gene
+DBNIGDEH_00618	CDS	hypothetical protein
+DBNIGDEH_00618	gene
+DBNIGDEH_00619	CDS	hypothetical protein
+DBNIGDEH_00619	gene
+DBNIGDEH_00620	CDS	hypothetical protein
+DBNIGDEH_00620	gene
+DBNIGDEH_00621	CDS	artP_1	Arginine-binding extracellular protein ArtP
+DBNIGDEH_00621	gene	artP_1
+DBNIGDEH_00622	CDS	sufC	Vegetative protein 296
+DBNIGDEH_00622	gene	sufC
+DBNIGDEH_00623	CDS	hypothetical protein
+DBNIGDEH_00623	gene
+DBNIGDEH_00624	CDS	opuBA	Choline transport ATP-binding protein OpuBA
+DBNIGDEH_00624	gene	opuBA
+DBNIGDEH_00625	CDS	opuCB	Glycine betaine/carnitine/choline transport system permease protein OpuCB
+DBNIGDEH_00625	gene	opuCB
+DBNIGDEH_00626	CDS	yjmD	1.-.-.-	putative zinc-type alcohol dehydrogenase-like protein YjmD
+DBNIGDEH_00626	gene	yjmD
+DBNIGDEH_00627	CDS	hypothetical protein
+DBNIGDEH_00627	gene
+DBNIGDEH_00628	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+DBNIGDEH_00628	gene	carE
+DBNIGDEH_00629	CDS	dat	2.6.1.21	D-alanine aminotransferase
+DBNIGDEH_00629	gene	dat
+DBNIGDEH_00630	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+DBNIGDEH_00630	gene	ruvC
+DBNIGDEH_00631	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+DBNIGDEH_00631	gene	ruvA
+DBNIGDEH_00632	CDS	hypothetical protein
+DBNIGDEH_00632	gene
+DBNIGDEH_00633	CDS	rluC_2	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+DBNIGDEH_00633	gene	rluC_2
+DBNIGDEH_00634	CDS	hypothetical protein
+DBNIGDEH_00634	gene
+DBNIGDEH_00635	CDS	hypothetical protein
+DBNIGDEH_00635	gene
+DBNIGDEH_00636	CDS	rpmA	50S ribosomal protein L27
+DBNIGDEH_00636	gene	rpmA
+DBNIGDEH_00637	CDS	hypothetical protein
+DBNIGDEH_00637	gene
+DBNIGDEH_00638	CDS	rplU	50S ribosomal protein L21
+DBNIGDEH_00638	gene	rplU
+DBNIGDEH_00639	CDS	hypothetical protein
+DBNIGDEH_00639	gene
+DBNIGDEH_00640	CDS	hypothetical protein
+DBNIGDEH_00640	gene
+DBNIGDEH_00641	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DBNIGDEH_00641	gene	cpdA_2
+DBNIGDEH_00642	CDS	hypothetical protein
+DBNIGDEH_00642	gene
+DBNIGDEH_00643	CDS	hypothetical protein
+DBNIGDEH_00643	gene
+DBNIGDEH_00644	CDS	hypothetical protein
+DBNIGDEH_00644	gene
+DBNIGDEH_00645	CDS	hypothetical protein
+DBNIGDEH_00645	gene
+DBNIGDEH_00646	CDS	yttP	putative HTH-type transcriptional regulator YttP
+DBNIGDEH_00646	gene	yttP
+DBNIGDEH_00647	CDS	ybhR	Inner membrane transport permease YbhR
+DBNIGDEH_00647	gene	ybhR
+DBNIGDEH_00648	CDS	ybhS	Inner membrane transport permease YbhS
+DBNIGDEH_00648	gene	ybhS
+DBNIGDEH_00649	CDS	ybhF_1	putative ABC transporter ATP-binding protein YbhF
+DBNIGDEH_00649	gene	ybhF_1
+DBNIGDEH_00650	CDS	hypothetical protein
+DBNIGDEH_00650	gene
+DBNIGDEH_00651	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+DBNIGDEH_00651	gene	lpxC
+DBNIGDEH_00652	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+DBNIGDEH_00652	gene	fabZ
+DBNIGDEH_00653	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+DBNIGDEH_00653	gene	lpxA
+DBNIGDEH_00654	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+DBNIGDEH_00654	gene	gabR
+DBNIGDEH_00655	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+DBNIGDEH_00655	gene	pgk
+DBNIGDEH_00656	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+DBNIGDEH_00656	gene	tpiA
+DBNIGDEH_00657	CDS	eno	4.2.1.11	Enolase
+DBNIGDEH_00657	gene	eno
+DBNIGDEH_00658	CDS	hypothetical protein
+DBNIGDEH_00658	gene
+DBNIGDEH_00659	CDS	hypothetical protein
+DBNIGDEH_00659	gene
+DBNIGDEH_00660	CDS	hypothetical protein
+DBNIGDEH_00660	gene
+DBNIGDEH_00661	CDS	hypothetical protein
+DBNIGDEH_00661	gene
+DBNIGDEH_00662	CDS	prn	Pertactin autotransporter
+DBNIGDEH_00662	gene	prn
+DBNIGDEH_00663	CDS	yehU	2.7.13.3	Sensor histidine kinase YehU
+DBNIGDEH_00663	gene	yehU
+DBNIGDEH_00664	CDS	lytR	Sensory transduction protein LytR
+DBNIGDEH_00664	gene	lytR
+DBNIGDEH_00665	CDS	hypothetical protein
+DBNIGDEH_00665	gene
+DBNIGDEH_00666	CDS	cirA_6	Colicin I receptor
+DBNIGDEH_00666	gene	cirA_6
+DBNIGDEH_00667	CDS	hypothetical protein
+DBNIGDEH_00667	gene
+DBNIGDEH_00668	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+DBNIGDEH_00668	gene	hemN
+DBNIGDEH_00669	CDS	lepA	3.6.5.-	Elongation factor 4
+DBNIGDEH_00669	gene	lepA
+DBNIGDEH_00670	CDS	hypothetical protein
+DBNIGDEH_00670	gene
+DBNIGDEH_00671	tRNA	tRNA-Ser(gga)
+DBNIGDEH_00671	gene
+DBNIGDEH_00672	tRNA	tRNA-Ser(tga)
+DBNIGDEH_00672	gene
+DBNIGDEH_00673	CDS	hypothetical protein
+DBNIGDEH_00673	gene
+DBNIGDEH_00674	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+DBNIGDEH_00674	gene	ydfG
+DBNIGDEH_00675	tRNA	tRNA-Thr(cgt)
+DBNIGDEH_00675	gene
+DBNIGDEH_00676	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+DBNIGDEH_00676	gene	sodA
+DBNIGDEH_00677	CDS	bioY_2	Biotin transporter BioY
+DBNIGDEH_00677	gene	bioY_2
+DBNIGDEH_00678	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+DBNIGDEH_00678	gene	nadE
+DBNIGDEH_00679	CDS	hypothetical protein
+DBNIGDEH_00679	gene
+DBNIGDEH_00680	CDS	ypdA	2.7.13.3	Sensor histidine kinase YpdA
+DBNIGDEH_00680	gene	ypdA
+DBNIGDEH_00681	CDS	ypdB	Transcriptional regulatory protein YpdB
+DBNIGDEH_00681	gene	ypdB
+DBNIGDEH_00682	CDS	gcdB	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+DBNIGDEH_00682	gene	gcdB
+DBNIGDEH_00683	CDS	rsmB	2.1.1.176	Ribosomal RNA small subunit methyltransferase B
+DBNIGDEH_00683	gene	rsmB
+DBNIGDEH_00684	CDS	fmt	2.1.2.9	Methionyl-tRNA formyltransferase
+DBNIGDEH_00684	gene	fmt
+DBNIGDEH_00685	CDS	def	3.5.1.88	Peptide deformylase
+DBNIGDEH_00685	gene	def
+DBNIGDEH_00686	CDS	glnH	Glutamine-binding periplasmic protein
+DBNIGDEH_00686	gene	glnH
+DBNIGDEH_00687	CDS	putative membrane protein
+DBNIGDEH_00687	gene
+DBNIGDEH_00688	CDS	hypothetical protein
+DBNIGDEH_00688	gene
+DBNIGDEH_00689	CDS	dprA	DNA processing protein DprA
+DBNIGDEH_00689	gene	dprA
+DBNIGDEH_00690	CDS	comM	Competence protein ComM
+DBNIGDEH_00690	gene	comM
+DBNIGDEH_00691	CDS	hypothetical protein
+DBNIGDEH_00691	gene
+DBNIGDEH_00692	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+DBNIGDEH_00692	gene	clpP
+DBNIGDEH_00693	CDS	tig	5.2.1.8	Trigger factor
+DBNIGDEH_00693	gene	tig
+DBNIGDEH_00694	CDS	hypothetical protein
+DBNIGDEH_00694	gene
+DBNIGDEH_00695	CDS	hypothetical protein
+DBNIGDEH_00695	gene
+DBNIGDEH_00696	CDS	rnjA	3.1.-.-	Ribonuclease J1
+DBNIGDEH_00696	gene	rnjA
+DBNIGDEH_00697	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+DBNIGDEH_00697	gene	esiB_2
+DBNIGDEH_00698	CDS	yigZ	IMPACT family member YigZ
+DBNIGDEH_00698	gene	yigZ
+DBNIGDEH_00699	CDS	hypothetical protein
+DBNIGDEH_00699	gene
+DBNIGDEH_00700	CDS	hldE	Bifunctional protein HldE
+DBNIGDEH_00700	gene	hldE
+DBNIGDEH_00701	CDS	hypothetical protein
+DBNIGDEH_00701	gene
+DBNIGDEH_00702	CDS	rnhA	3.1.26.4	Ribonuclease H
+DBNIGDEH_00702	gene	rnhA
+DBNIGDEH_00703	CDS	rluD	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+DBNIGDEH_00703	gene	rluD
+DBNIGDEH_00704	CDS	hypothetical protein
+DBNIGDEH_00704	gene
+DBNIGDEH_00705	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DBNIGDEH_00705	gene	cpdA_3
+DBNIGDEH_00706	CDS	hypothetical protein
+DBNIGDEH_00706	gene
+DBNIGDEH_00707	CDS	hypothetical protein
+DBNIGDEH_00707	gene
+DBNIGDEH_00708	CDS	hypothetical protein
+DBNIGDEH_00708	gene
+DBNIGDEH_00709	CDS	hypothetical protein
+DBNIGDEH_00709	gene
+DBNIGDEH_00710	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+DBNIGDEH_00710	gene	thiL
+DBNIGDEH_00711	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+DBNIGDEH_00711	gene	gpmA
+DBNIGDEH_00712	CDS	hypothetical protein
+DBNIGDEH_00712	gene
+DBNIGDEH_00713	CDS	hypothetical protein
+DBNIGDEH_00713	gene
+DBNIGDEH_00714	CDS	hypothetical protein
+DBNIGDEH_00714	gene
+DBNIGDEH_00715	CDS	hypothetical protein
+DBNIGDEH_00715	gene
+DBNIGDEH_00716	CDS	rny	3.1.-.-	Ribonuclease Y
+DBNIGDEH_00716	gene	rny
+DBNIGDEH_00717	CDS	htrA	Putative serine protease HtrA
+DBNIGDEH_00717	gene	htrA
+DBNIGDEH_00718	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+DBNIGDEH_00718	gene	rlmH
+DBNIGDEH_00719	CDS	guaB	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+DBNIGDEH_00719	gene	guaB
+DBNIGDEH_00720	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+DBNIGDEH_00720	gene	thrZ
+DBNIGDEH_00721	CDS	yfiC_1	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+DBNIGDEH_00721	gene	yfiC_1
+DBNIGDEH_00722	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+DBNIGDEH_00722	gene	mltG
+DBNIGDEH_00723	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+DBNIGDEH_00723	gene	flK
+DBNIGDEH_00724	CDS	hypothetical protein
+DBNIGDEH_00724	gene
+DBNIGDEH_00725	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+DBNIGDEH_00725	gene	tyrA
+DBNIGDEH_00726	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+DBNIGDEH_00726	gene	aroB
+DBNIGDEH_00727	CDS	hypothetical protein
+DBNIGDEH_00727	gene
+DBNIGDEH_00728	CDS	hypothetical protein
+DBNIGDEH_00728	gene
+DBNIGDEH_00729	CDS	hypothetical protein
+DBNIGDEH_00729	gene
+DBNIGDEH_00730	CDS	hypothetical protein
+DBNIGDEH_00730	gene
+DBNIGDEH_00731	CDS	ywlC	2.7.7.87	Threonylcarbamoyl-AMP synthase
+DBNIGDEH_00731	gene	ywlC
+DBNIGDEH_00732	CDS	ywlF	5.3.1.-	Putative sugar phosphate isomerase YwlF
+DBNIGDEH_00732	gene	ywlF
+DBNIGDEH_00733	CDS	hypothetical protein
+DBNIGDEH_00733	gene
+DBNIGDEH_00734	CDS	glyA	2.1.2.1	Serine hydroxymethyltransferase
+DBNIGDEH_00734	gene	glyA
+DBNIGDEH_00735	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+DBNIGDEH_00735	gene	pyrK
+DBNIGDEH_00736	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+DBNIGDEH_00736	gene	carB
+DBNIGDEH_00737	CDS	hmuU_1	Hemin transport system permease protein HmuU
+DBNIGDEH_00737	gene	hmuU_1
+DBNIGDEH_00738	CDS	hypothetical protein
+DBNIGDEH_00738	gene
+DBNIGDEH_00739	CDS	tuf	Elongation factor Tu
+DBNIGDEH_00739	gene	tuf
+DBNIGDEH_00740	CDS	parB	putative chromosome-partitioning protein ParB
+DBNIGDEH_00740	gene	parB
+DBNIGDEH_00741	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+DBNIGDEH_00741	gene	soj
+DBNIGDEH_00742	CDS	hypothetical protein
+DBNIGDEH_00742	gene
+DBNIGDEH_00743	CDS	serS	6.1.1.11	Serine--tRNA ligase
+DBNIGDEH_00743	gene	serS
+DBNIGDEH_00744	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+DBNIGDEH_00744	gene	rsmA
+DBNIGDEH_00745	CDS	hypothetical protein
+DBNIGDEH_00745	gene
+DBNIGDEH_00746	CDS	yhaO	putative metallophosphoesterase YhaO
+DBNIGDEH_00746	gene	yhaO
+DBNIGDEH_00747	CDS	arfA	Peptidoglycan-binding protein ArfA
+DBNIGDEH_00747	gene	arfA
+DBNIGDEH_00748	CDS	GTP cyclohydrolase 1 type 2 
+DBNIGDEH_00748	gene
+DBNIGDEH_00749	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+DBNIGDEH_00749	gene	gph
+DBNIGDEH_00750	CDS	hypothetical protein
+DBNIGDEH_00750	gene
+DBNIGDEH_00751	CDS	htpX	3.4.24.-	Protease HtpX 
+DBNIGDEH_00751	gene	htpX
+DBNIGDEH_00752	tRNA	tRNA-Pro(ggg)
+DBNIGDEH_00752	gene
+DBNIGDEH_00753	CDS	thrB	2.7.1.39	Homoserine kinase
+DBNIGDEH_00753	gene	thrB
+DBNIGDEH_00754	CDS	hom	1.1.1.3	Homoserine dehydrogenase
+DBNIGDEH_00754	gene	hom
+DBNIGDEH_00755	CDS	cmk	2.7.4.25	Cytidylate kinase
+DBNIGDEH_00755	gene	cmk
+DBNIGDEH_00756	CDS	lrgA	Antiholin-like protein LrgA
+DBNIGDEH_00756	gene	lrgA
+DBNIGDEH_00757	CDS	yohK	Inner membrane protein YohK
+DBNIGDEH_00757	gene	yohK
+DBNIGDEH_00758	CDS	hypothetical protein
+DBNIGDEH_00758	gene
+DBNIGDEH_00759	CDS	hypothetical protein
+DBNIGDEH_00759	gene
+DBNIGDEH_00760	CDS	pduX	2.7.1.177	L-threonine kinase
+DBNIGDEH_00760	gene	pduX
+DBNIGDEH_00761	CDS	cobS	2.7.8.26	Adenosylcobinamide-GDP ribazoletransferase
+DBNIGDEH_00761	gene	cobS
+DBNIGDEH_00762	CDS	cobD_2	Cobalamin biosynthesis protein CobD
+DBNIGDEH_00762	gene	cobD_2
+DBNIGDEH_00763	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+DBNIGDEH_00763	gene	gdpP
+DBNIGDEH_00764	CDS	rplI	50S ribosomal protein L9
+DBNIGDEH_00764	gene	rplI
+DBNIGDEH_00765	CDS	pdaA	3.5.1.-	Peptidoglycan-N-acetylmuramic acid deacetylase PdaA
+DBNIGDEH_00765	gene	pdaA
+DBNIGDEH_00766	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+DBNIGDEH_00766	gene	bshA
+DBNIGDEH_00767	CDS	rpmE2	50S ribosomal protein L31 type B
+DBNIGDEH_00767	gene	rpmE2
+DBNIGDEH_00768	CDS	prfA	Peptide chain release factor 1
+DBNIGDEH_00768	gene	prfA
+DBNIGDEH_00769	CDS	prmC	2.1.1.297	Release factor glutamine methyltransferase
+DBNIGDEH_00769	gene	prmC
+DBNIGDEH_00770	CDS	dapF	5.1.1.7	Diaminopimelate epimerase
+DBNIGDEH_00770	gene	dapF
+DBNIGDEH_00771	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+DBNIGDEH_00771	gene	ydjZ_1
+DBNIGDEH_00772	CDS	thrC	4.2.3.1	Threonine synthase
+DBNIGDEH_00772	gene	thrC
+DBNIGDEH_00773	CDS	argG	6.3.4.5	Argininosuccinate synthase
+DBNIGDEH_00773	gene	argG
+DBNIGDEH_00774	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+DBNIGDEH_00774	gene	rebM
+DBNIGDEH_00775	CDS	hypothetical protein
+DBNIGDEH_00775	gene
+DBNIGDEH_00776	CDS	hypothetical protein
+DBNIGDEH_00776	gene
+DBNIGDEH_00777	CDS	lolD	3.6.3.-	Lipoprotein-releasing system ATP-binding protein LolD
+DBNIGDEH_00777	gene	lolD
+DBNIGDEH_00778	CDS	hypothetical protein
+DBNIGDEH_00778	gene
+DBNIGDEH_00779	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+DBNIGDEH_00779	gene	teaD
+DBNIGDEH_00780	CDS	Putative universal stress protein
+DBNIGDEH_00780	gene
+DBNIGDEH_00781	CDS	Putative universal stress protein
+DBNIGDEH_00781	gene
+DBNIGDEH_00782	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+DBNIGDEH_00782	gene	cnrA
+DBNIGDEH_00783	CDS	hypothetical protein
+DBNIGDEH_00783	gene
+DBNIGDEH_00784	CDS	hypothetical protein
+DBNIGDEH_00784	gene
+DBNIGDEH_00785	CDS	hypothetical protein
+DBNIGDEH_00785	gene
+DBNIGDEH_00786	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+DBNIGDEH_00786	gene	mutX
+DBNIGDEH_00787	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+DBNIGDEH_00787	gene	ddpC
+DBNIGDEH_00788	CDS	nikA	Nickel-binding periplasmic protein
+DBNIGDEH_00788	gene	nikA
+DBNIGDEH_00789	CDS	rplC	50S ribosomal protein L3
+DBNIGDEH_00789	gene	rplC
+DBNIGDEH_00790	CDS	rpsJ	30S ribosomal protein S10
+DBNIGDEH_00790	gene	rpsJ
+DBNIGDEH_00791	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+DBNIGDEH_00791	gene	gyrB
+DBNIGDEH_00792	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+DBNIGDEH_00792	gene	ulaF
+DBNIGDEH_00793	CDS	hypothetical protein
+DBNIGDEH_00793	gene
+DBNIGDEH_00794	CDS	hypothetical protein
+DBNIGDEH_00794	gene
+DBNIGDEH_00795	CDS	hmuU_2	Hemin transport system permease protein HmuU
+DBNIGDEH_00795	gene	hmuU_2
+DBNIGDEH_00796	CDS	btuF	Vitamin B12-binding protein
+DBNIGDEH_00796	gene	btuF
+DBNIGDEH_00797	CDS	hmuU_3	Hemin transport system permease protein HmuU
+DBNIGDEH_00797	gene	hmuU_3
+DBNIGDEH_00798	CDS	yusV	putative siderophore transport system ATP-binding protein YusV
+DBNIGDEH_00798	gene	yusV
+DBNIGDEH_00799	CDS	isdE	High-affinity heme uptake system protein IsdE
+DBNIGDEH_00799	gene	isdE
+DBNIGDEH_00800	CDS	cbiK	4.99.1.3	Sirohydrochlorin cobaltochelatase
+DBNIGDEH_00800	gene	cbiK
+DBNIGDEH_00801	CDS	hypothetical protein
+DBNIGDEH_00801	gene
+DBNIGDEH_00802	CDS	hypothetical protein
+DBNIGDEH_00802	gene
+DBNIGDEH_00803	CDS	hypothetical protein
+DBNIGDEH_00803	gene
+DBNIGDEH_00804	CDS	mraY	2.7.8.13	Phospho-N-acetylmuramoyl-pentapeptide-transferase
+DBNIGDEH_00804	gene	mraY
+DBNIGDEH_00805	CDS	murF	6.3.2.10	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+DBNIGDEH_00805	gene	murF
+DBNIGDEH_00806	CDS	hypothetical protein
+DBNIGDEH_00806	gene
+DBNIGDEH_00807	CDS	hycE	Formate hydrogenlyase subunit 5
+DBNIGDEH_00807	gene	hycE
+DBNIGDEH_00808	CDS	hypothetical protein
+DBNIGDEH_00808	gene
+DBNIGDEH_00809	CDS	murC	6.3.2.8	UDP-N-acetylmuramate--L-alanine ligase
+DBNIGDEH_00809	gene	murC
+DBNIGDEH_00810	CDS	ddlB	6.3.2.4	D-alanine--D-alanine ligase B
+DBNIGDEH_00810	gene	ddlB
+DBNIGDEH_00811	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+DBNIGDEH_00811	gene	alaS
+DBNIGDEH_00812	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+DBNIGDEH_00812	gene	deoC
+DBNIGDEH_00813	CDS	mntB_1	Manganese transport system membrane protein MntB
+DBNIGDEH_00813	gene	mntB_1
+DBNIGDEH_00814	CDS	mntB_2	Manganese transport system membrane protein MntB
+DBNIGDEH_00814	gene	mntB_2
+DBNIGDEH_00815	CDS	hypothetical protein
+DBNIGDEH_00815	gene
+DBNIGDEH_00816	CDS	hypothetical protein
+DBNIGDEH_00816	gene
+DBNIGDEH_00817	CDS	perR_2	Peroxide operon regulator
+DBNIGDEH_00817	gene	perR_2
+DBNIGDEH_00818	CDS	hypothetical protein
+DBNIGDEH_00818	gene
+DBNIGDEH_00819	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+DBNIGDEH_00819	gene
+DBNIGDEH_00820	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+DBNIGDEH_00820	gene	yknY
+DBNIGDEH_00821	CDS	hypothetical protein
+DBNIGDEH_00821	gene
+DBNIGDEH_00822	CDS	hypothetical protein
+DBNIGDEH_00822	gene
+DBNIGDEH_00823	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+DBNIGDEH_00823	gene	btuR
+DBNIGDEH_00824	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+DBNIGDEH_00824	gene	ydjZ_2
+DBNIGDEH_00825	CDS	hypothetical protein
+DBNIGDEH_00825	gene
+DBNIGDEH_00826	CDS	hypothetical protein
+DBNIGDEH_00826	gene
+DBNIGDEH_00827	CDS	hypothetical protein
+DBNIGDEH_00827	gene
+DBNIGDEH_00828	CDS	hypothetical protein
+DBNIGDEH_00828	gene
+DBNIGDEH_00829	CDS	btuB_3	Vitamin B12 transporter BtuB
+DBNIGDEH_00829	gene	btuB_3
+DBNIGDEH_00830	CDS	hypothetical protein
+DBNIGDEH_00830	gene
+DBNIGDEH_00831	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+DBNIGDEH_00831	gene	msrAB_1
+DBNIGDEH_00832	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+DBNIGDEH_00832	gene	msrAB_2
+DBNIGDEH_00833	CDS	hypothetical protein
+DBNIGDEH_00833	gene
+DBNIGDEH_00834	CDS	hypothetical protein
+DBNIGDEH_00834	gene
+DBNIGDEH_00835	CDS	hypothetical protein
+DBNIGDEH_00835	gene
+DBNIGDEH_00836	CDS	hypothetical protein
+DBNIGDEH_00836	gene
+DBNIGDEH_00837	CDS	hypothetical protein
+DBNIGDEH_00837	gene
+DBNIGDEH_00838	CDS	hypothetical protein
+DBNIGDEH_00838	gene
+DBNIGDEH_00839	CDS	hypothetical protein
+DBNIGDEH_00839	gene
+DBNIGDEH_00840	CDS	hypothetical protein
+DBNIGDEH_00840	gene
+DBNIGDEH_00841	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+DBNIGDEH_00841	gene	cbiD
+DBNIGDEH_00842	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+DBNIGDEH_00842	gene	cbiE
+DBNIGDEH_00843	CDS	hypothetical protein
+DBNIGDEH_00843	gene
+DBNIGDEH_00844	CDS	bepE	Efflux pump membrane transporter BepE
+DBNIGDEH_00844	gene	bepE
+DBNIGDEH_00845	CDS	putative ABC transporter ATP-binding protein
+DBNIGDEH_00845	gene
+DBNIGDEH_00846	CDS	mutS2	3.1.-.-	Endonuclease MutS2
+DBNIGDEH_00846	gene	mutS2
+DBNIGDEH_00847	CDS	hypothetical protein
+DBNIGDEH_00847	gene
+DBNIGDEH_00848	CDS	DegV domain-containing protein
+DBNIGDEH_00848	gene
+DBNIGDEH_00849	CDS	hypothetical protein
+DBNIGDEH_00849	gene
+DBNIGDEH_00850	CDS	hypothetical protein
+DBNIGDEH_00850	gene
+DBNIGDEH_00851	CDS	hypothetical protein
+DBNIGDEH_00851	gene
+DBNIGDEH_00852	CDS	hypothetical protein
+DBNIGDEH_00852	gene
+DBNIGDEH_00853	CDS	rbgA	Ribosome biogenesis GTPase A
+DBNIGDEH_00853	gene	rbgA
+DBNIGDEH_00854	CDS	rnhB	3.1.26.4	Ribonuclease HII
+DBNIGDEH_00854	gene	rnhB
+DBNIGDEH_00855	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+DBNIGDEH_00855	gene	csoR_2
+DBNIGDEH_00856	CDS	sirC	1.3.1.76	Precorrin-2 dehydrogenase
+DBNIGDEH_00856	gene	sirC
+DBNIGDEH_00857	CDS	hypothetical protein
+DBNIGDEH_00857	gene
+DBNIGDEH_00858	CDS	hypothetical protein
+DBNIGDEH_00858	gene
+DBNIGDEH_00859	CDS	Barstar
+DBNIGDEH_00859	gene
+DBNIGDEH_00860	CDS	3.1.27.-	Ribonuclease
+DBNIGDEH_00860	gene
+DBNIGDEH_00861	CDS	gltC_2	HTH-type transcriptional regulator GltC
+DBNIGDEH_00861	gene	gltC_2
+DBNIGDEH_00862	CDS	4.3.2.3	Ureidoglycolate lyase
+DBNIGDEH_00862	gene
+DBNIGDEH_00863	CDS	leuS	6.1.1.4	Leucine--tRNA ligase
+DBNIGDEH_00863	gene	leuS
+DBNIGDEH_00864	CDS	mtnA	5.3.1.23	Methylthioribose-1-phosphate isomerase
+DBNIGDEH_00864	gene	mtnA
+DBNIGDEH_00865	CDS	2.4.2.44	S-methyl-5'-thioinosine phosphorylase
+DBNIGDEH_00865	gene
+DBNIGDEH_00866	CDS	hypothetical protein
+DBNIGDEH_00866	gene
+DBNIGDEH_00867	CDS	atpG	ATP synthase gamma chain
+DBNIGDEH_00867	gene	atpG
+DBNIGDEH_00868	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+DBNIGDEH_00868	gene	atpA
+DBNIGDEH_00869	CDS	hypothetical protein
+DBNIGDEH_00869	gene
+DBNIGDEH_00870	CDS	hypothetical protein
+DBNIGDEH_00870	gene
+DBNIGDEH_00871	CDS	murG	2.4.1.227	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+DBNIGDEH_00871	gene	murG
+DBNIGDEH_00872	CDS	murD	6.3.2.9	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+DBNIGDEH_00872	gene	murD
+DBNIGDEH_00873	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+DBNIGDEH_00873	gene	hpt
+DBNIGDEH_00874	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+DBNIGDEH_00874	gene	tilS
+DBNIGDEH_00875	CDS	hypothetical protein
+DBNIGDEH_00875	gene
+DBNIGDEH_00876	CDS	hypothetical protein
+DBNIGDEH_00876	gene
+DBNIGDEH_00877	CDS	dinB	2.7.7.7	DNA polymerase IV
+DBNIGDEH_00877	gene	dinB
+DBNIGDEH_00878	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+DBNIGDEH_00878	gene	gatC
+DBNIGDEH_00879	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+DBNIGDEH_00879	gene	gatA
+DBNIGDEH_00880	CDS	speF	4.1.1.17	Inducible ornithine decarboxylase
+DBNIGDEH_00880	gene	speF
+DBNIGDEH_00881	CDS	alsT_4	Amino-acid carrier protein AlsT
+DBNIGDEH_00881	gene	alsT_4
+DBNIGDEH_00882	CDS	hypothetical protein
+DBNIGDEH_00882	gene
+DBNIGDEH_00883	CDS	rpsD	30S ribosomal protein S4
+DBNIGDEH_00883	gene	rpsD
+DBNIGDEH_00884	CDS	hypothetical protein
+DBNIGDEH_00884	gene
+DBNIGDEH_00885	CDS	hypothetical protein
+DBNIGDEH_00885	gene
+DBNIGDEH_00886	CDS	hypothetical protein
+DBNIGDEH_00886	gene
+DBNIGDEH_00887	CDS	hypothetical protein
+DBNIGDEH_00887	gene
+DBNIGDEH_00888	CDS	polA	2.7.7.7	DNA polymerase I
+DBNIGDEH_00888	gene	polA
+DBNIGDEH_00889	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+DBNIGDEH_00889	gene	coaE_1
+DBNIGDEH_00890	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+DBNIGDEH_00890	gene	slt
+DBNIGDEH_00891	CDS	hypothetical protein
+DBNIGDEH_00891	gene
+DBNIGDEH_00892	CDS	fecB	Fe(3+) dicitrate-binding periplasmic protein
+DBNIGDEH_00892	gene	fecB
+DBNIGDEH_00893	CDS	hypothetical protein
+DBNIGDEH_00893	gene
+DBNIGDEH_00894	CDS	tktA	2.2.1.1	Transketolase 1
+DBNIGDEH_00894	gene	tktA
+DBNIGDEH_00895	CDS	glnA	6.3.1.2	Glutamine synthetase
+DBNIGDEH_00895	gene	glnA
+DBNIGDEH_00896	CDS	hypothetical protein
+DBNIGDEH_00896	gene
+DBNIGDEH_00897	CDS	hypothetical protein
+DBNIGDEH_00897	gene
+DBNIGDEH_00898	CDS	prfB	Peptide chain release factor 2
+DBNIGDEH_00898	gene	prfB
+DBNIGDEH_00899	CDS	fbiB	6.3.2.31	Coenzyme F420:L-glutamate ligase
+DBNIGDEH_00899	gene	fbiB
+DBNIGDEH_00900	CDS	Oxalate-binding protein
+DBNIGDEH_00900	gene
+DBNIGDEH_00901	CDS	hypothetical protein
+DBNIGDEH_00901	gene
+DBNIGDEH_00902	CDS	purF	2.4.2.14	Amidophosphoribosyltransferase
+DBNIGDEH_00902	gene	purF
+DBNIGDEH_00903	CDS	hypothetical protein
+DBNIGDEH_00903	gene
+DBNIGDEH_00904	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+DBNIGDEH_00904	gene	frdA
+DBNIGDEH_00905	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+DBNIGDEH_00905	gene	frdB
+DBNIGDEH_00906	CDS	hypothetical protein
+DBNIGDEH_00906	gene
+DBNIGDEH_00907	CDS	appA_2	Oligopeptide-binding protein AppA
+DBNIGDEH_00907	gene	appA_2
+DBNIGDEH_00908	CDS	hypothetical protein
+DBNIGDEH_00908	gene
+DBNIGDEH_00909	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+DBNIGDEH_00909	gene	bioF
+DBNIGDEH_00910	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+DBNIGDEH_00910	gene	bioW
+DBNIGDEH_00911	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+DBNIGDEH_00911	gene	ftnA
+DBNIGDEH_00912	CDS	hypothetical protein
+DBNIGDEH_00912	gene
+DBNIGDEH_00913	CDS	hypothetical protein
+DBNIGDEH_00913	gene
+DBNIGDEH_00914	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+DBNIGDEH_00914	gene	ispG
+DBNIGDEH_00915	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+DBNIGDEH_00915	gene	rasP
+DBNIGDEH_00916	CDS	3.5.1.111	2-oxoglutaramate amidase
+DBNIGDEH_00916	gene
+DBNIGDEH_00917	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+DBNIGDEH_00917	gene	pgdS
+DBNIGDEH_00918	CDS	hypothetical protein
+DBNIGDEH_00918	gene
+DBNIGDEH_00919	CDS	mdtN	Multidrug resistance protein MdtN
+DBNIGDEH_00919	gene	mdtN
+DBNIGDEH_00920	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+DBNIGDEH_00920	gene	tcyL_1
+DBNIGDEH_00921	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+DBNIGDEH_00921	gene	tcyL_2
+DBNIGDEH_00922	CDS	tcyN	3.6.3.-	L-cystine import ATP-binding protein TcyN
+DBNIGDEH_00922	gene	tcyN
+DBNIGDEH_00923	CDS	hypothetical protein
+DBNIGDEH_00923	gene
+DBNIGDEH_00924	CDS	putative transporter
+DBNIGDEH_00924	gene
+DBNIGDEH_00925	CDS	dnaK	Chaperone protein DnaK
+DBNIGDEH_00925	gene	dnaK
+DBNIGDEH_00926	CDS	dnaJ	Chaperone protein DnaJ
+DBNIGDEH_00926	gene	dnaJ
+DBNIGDEH_00927	CDS	hypothetical protein
+DBNIGDEH_00927	gene
+DBNIGDEH_00928	CDS	oppC	Oligopeptide transport system permease protein OppC
+DBNIGDEH_00928	gene	oppC
+DBNIGDEH_00929	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+DBNIGDEH_00929	gene	oppD_2
+DBNIGDEH_00930	CDS	ydiO	2.1.1.37	putative BsuMI modification methylase subunit YdiO
+DBNIGDEH_00930	gene	ydiO
+DBNIGDEH_00931	CDS	mutL_2	DNA mismatch repair protein MutL
+DBNIGDEH_00931	gene	mutL_2
+DBNIGDEH_00932	CDS	stp	3.1.3.16	Serine/threonine phosphatase stp
+DBNIGDEH_00932	gene	stp
+DBNIGDEH_00933	CDS	rlmN	2.1.1.192	putative dual-specificity RNA methyltransferase RlmN
+DBNIGDEH_00933	gene	rlmN
+DBNIGDEH_00934	CDS	hypothetical protein
+DBNIGDEH_00934	gene
+DBNIGDEH_00935	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+DBNIGDEH_00935	gene	nrdD
+DBNIGDEH_00936	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+DBNIGDEH_00936	gene	nrdG
+DBNIGDEH_00937	CDS	hypothetical protein
+DBNIGDEH_00937	gene
+DBNIGDEH_00938	CDS	cirA_7	Colicin I receptor
+DBNIGDEH_00938	gene	cirA_7
+DBNIGDEH_00939	CDS	hypothetical protein
+DBNIGDEH_00939	gene
+DBNIGDEH_00940	CDS	hypothetical protein
+DBNIGDEH_00940	gene
+DBNIGDEH_00941	CDS	hypothetical protein
+DBNIGDEH_00941	gene
+DBNIGDEH_00942	CDS	hypothetical protein
+DBNIGDEH_00942	gene
+DBNIGDEH_00943	CDS	hypothetical protein
+DBNIGDEH_00943	gene
+DBNIGDEH_00944	CDS	hypothetical protein
+DBNIGDEH_00944	gene
+DBNIGDEH_00945	CDS	hycD	Formate hydrogenlyase subunit 4
+DBNIGDEH_00945	gene	hycD
+DBNIGDEH_00946	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+DBNIGDEH_00946	gene	mnhA1
+DBNIGDEH_00947	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+DBNIGDEH_00947	gene	hypF
+DBNIGDEH_00948	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+DBNIGDEH_00948	gene	hypC
+DBNIGDEH_00949	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+DBNIGDEH_00949	gene	hypD
+DBNIGDEH_00950	CDS	tolC	Outer membrane protein TolC
+DBNIGDEH_00950	gene	tolC
+DBNIGDEH_00951	CDS	tal	2.2.1.2	Transaldolase
+DBNIGDEH_00951	gene	tal
+DBNIGDEH_00952	CDS	hypothetical protein
+DBNIGDEH_00952	gene
+DBNIGDEH_00953	CDS	hypothetical protein
+DBNIGDEH_00953	gene
+DBNIGDEH_00954	CDS	trxB	1.8.1.9	Thioredoxin reductase
+DBNIGDEH_00954	gene	trxB
+DBNIGDEH_00955	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+DBNIGDEH_00955	gene	ahpC
+DBNIGDEH_00956	CDS	hypothetical protein
+DBNIGDEH_00956	gene
+DBNIGDEH_00957	CDS	tyrB	2.6.1.5	Tyrosine aminotransferase
+DBNIGDEH_00957	gene	tyrB
+DBNIGDEH_00958	CDS	spoVD	Stage V sporulation protein D
+DBNIGDEH_00958	gene	spoVD
+DBNIGDEH_00959	CDS	scpB	Segregation and condensation protein B
+DBNIGDEH_00959	gene	scpB
+DBNIGDEH_00960	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+DBNIGDEH_00960	gene	rluB
+DBNIGDEH_00961	CDS	hypothetical protein
+DBNIGDEH_00961	gene
+DBNIGDEH_00962	CDS	artM	Arginine transport ATP-binding protein ArtM
+DBNIGDEH_00962	gene	artM
+DBNIGDEH_00963	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+DBNIGDEH_00963	gene	loiP
+DBNIGDEH_00964	CDS	hypothetical protein
+DBNIGDEH_00964	gene
+DBNIGDEH_00965	CDS	S-adenosyl-L-methionine-binding protein
+DBNIGDEH_00965	gene
+DBNIGDEH_00966	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+DBNIGDEH_00966	gene	apeB
+DBNIGDEH_00967	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+DBNIGDEH_00967	gene	cdsA
+DBNIGDEH_00968	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+DBNIGDEH_00968	gene	uppS
+DBNIGDEH_00969	CDS	hypothetical protein
+DBNIGDEH_00969	gene
+DBNIGDEH_00970	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+DBNIGDEH_00970	gene	hemB
+DBNIGDEH_00971	CDS	mutS	DNA mismatch repair protein MutS
+DBNIGDEH_00971	gene	mutS
+DBNIGDEH_00972	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+DBNIGDEH_00972	gene	fhs
+DBNIGDEH_00973	CDS	folD	Bifunctional protein FolD protein
+DBNIGDEH_00973	gene	folD
+DBNIGDEH_00974	CDS	mscS	Small-conductance mechanosensitive channel
+DBNIGDEH_00974	gene	mscS
+DBNIGDEH_00975	CDS	hypothetical protein
+DBNIGDEH_00975	gene
+DBNIGDEH_00976	CDS	hypothetical protein
+DBNIGDEH_00976	gene
+DBNIGDEH_00977	rRNA	5S ribosomal RNA
+DBNIGDEH_00977	gene
+DBNIGDEH_00978	CDS	hypothetical protein
+DBNIGDEH_00978	gene
+DBNIGDEH_00979	CDS	putP	Sodium/proline symporter
+DBNIGDEH_00979	gene	putP
+DBNIGDEH_00980	CDS	hypothetical protein
+DBNIGDEH_00980	gene
+DBNIGDEH_00981	CDS	hypothetical protein
+DBNIGDEH_00981	gene
+DBNIGDEH_00982	CDS	hypothetical protein
+DBNIGDEH_00982	gene
+DBNIGDEH_00983	CDS	hypothetical protein
+DBNIGDEH_00983	gene
+DBNIGDEH_00984	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+DBNIGDEH_00984	gene	pitA
+DBNIGDEH_00985	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+DBNIGDEH_00985	gene	murAA
+DBNIGDEH_00986	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+DBNIGDEH_00986	gene
+DBNIGDEH_00987	CDS	hypothetical protein
+DBNIGDEH_00987	gene
+DBNIGDEH_00988	CDS	atpC	ATP synthase epsilon chain
+DBNIGDEH_00988	gene	atpC
+DBNIGDEH_00989	CDS	3.5.1.111	2-oxoglutaramate amidase
+DBNIGDEH_00989	gene
+DBNIGDEH_00990	CDS	hypothetical protein
+DBNIGDEH_00990	gene
+DBNIGDEH_00991	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+DBNIGDEH_00991	gene	addA
+DBNIGDEH_00992	CDS	cinA	Putative competence-damage inducible protein
+DBNIGDEH_00992	gene	cinA
+DBNIGDEH_00993	CDS	rimO	2.8.4.4	Ribosomal protein S12 methylthiotransferase RimO
+DBNIGDEH_00993	gene	rimO
+DBNIGDEH_00994	CDS	hypothetical protein
+DBNIGDEH_00994	gene
+DBNIGDEH_00995	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+DBNIGDEH_00995	gene	dctM
+DBNIGDEH_00996	CDS	dnaG	2.7.7.-	DNA primase
+DBNIGDEH_00996	gene	dnaG
+DBNIGDEH_00997	CDS	hypothetical protein
+DBNIGDEH_00997	gene
+DBNIGDEH_00998	CDS	hypothetical protein
+DBNIGDEH_00998	gene
+DBNIGDEH_00999	CDS	hypothetical protein
+DBNIGDEH_00999	gene
+DBNIGDEH_01000	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+DBNIGDEH_01000	gene	amaA
+DBNIGDEH_01001	CDS	hypothetical protein
+DBNIGDEH_01001	gene
+DBNIGDEH_01002	tRNA	tRNA-Ala(cgc)
+DBNIGDEH_01002	gene
+DBNIGDEH_01003	CDS	yfiC_2	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+DBNIGDEH_01003	gene	yfiC_2
+DBNIGDEH_01004	CDS	hypothetical protein
+DBNIGDEH_01004	gene
+DBNIGDEH_01005	CDS	hypothetical protein
+DBNIGDEH_01005	gene
+DBNIGDEH_01006	CDS	hypothetical protein
+DBNIGDEH_01006	gene
+DBNIGDEH_01007	CDS	hypothetical protein
+DBNIGDEH_01007	gene
+DBNIGDEH_01008	CDS	hypothetical protein
+DBNIGDEH_01008	gene
+DBNIGDEH_01009	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+DBNIGDEH_01009	gene	fumC
+DBNIGDEH_01010	tRNA	tRNA-Ser(gct)
+DBNIGDEH_01010	gene
+DBNIGDEH_01011	CDS	hypothetical protein
+DBNIGDEH_01011	gene
+DBNIGDEH_01012	CDS	hypothetical protein
+DBNIGDEH_01012	gene
+DBNIGDEH_01013	CDS	hypothetical protein
+DBNIGDEH_01013	gene
+DBNIGDEH_01014	CDS	hypothetical protein
+DBNIGDEH_01014	gene
+DBNIGDEH_01015	CDS	purQ	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurQ
+DBNIGDEH_01015	gene	purQ
+DBNIGDEH_01016	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+DBNIGDEH_01016	gene	yqfL
+DBNIGDEH_01017	CDS	hypothetical protein
+DBNIGDEH_01017	gene
+DBNIGDEH_01018	CDS	comEA	ComE operon protein 1
+DBNIGDEH_01018	gene	comEA
+DBNIGDEH_01019	CDS	rsgA	3.6.1.-	Small ribosomal subunit biogenesis GTPase RsgA
+DBNIGDEH_01019	gene	rsgA
+DBNIGDEH_01020	CDS	hypothetical protein
+DBNIGDEH_01020	gene
+DBNIGDEH_01021	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+DBNIGDEH_01021	gene	bepA
+DBNIGDEH_01022	CDS	hypothetical protein
+DBNIGDEH_01022	gene
+DBNIGDEH_01023	CDS	ybhF_2	putative ABC transporter ATP-binding protein YbhF
+DBNIGDEH_01023	gene	ybhF_2
+DBNIGDEH_01024	CDS	oadB	4.1.1.3	Oxaloacetate decarboxylase beta chain
+DBNIGDEH_01024	gene	oadB
+DBNIGDEH_01025	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+DBNIGDEH_01025	gene	apeA
+DBNIGDEH_01026	CDS	hypothetical protein
+DBNIGDEH_01026	gene
+DBNIGDEH_01027	CDS	hypothetical protein
+DBNIGDEH_01027	gene
+DBNIGDEH_01028	CDS	Putative universal stress protein
+DBNIGDEH_01028	gene
+DBNIGDEH_01029	CDS	hypothetical protein
+DBNIGDEH_01029	gene
+DBNIGDEH_01030	CDS	hypothetical protein
+DBNIGDEH_01030	gene
+DBNIGDEH_01031	CDS	fur	Ferric uptake regulation protein
+DBNIGDEH_01031	gene	fur
+DBNIGDEH_01032	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+DBNIGDEH_01032	gene	hemC
+DBNIGDEH_01033	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+DBNIGDEH_01033	gene	hemA
+DBNIGDEH_01034	CDS	hypothetical protein
+DBNIGDEH_01034	gene
+DBNIGDEH_01035	CDS	hypothetical protein
+DBNIGDEH_01035	gene
+DBNIGDEH_01036	CDS	hypothetical protein
+DBNIGDEH_01036	gene
+DBNIGDEH_01037	CDS	hypothetical protein
+DBNIGDEH_01037	gene
+DBNIGDEH_01038	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+DBNIGDEH_01038	gene	queF
+DBNIGDEH_01039	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+DBNIGDEH_01039	gene	ecfT_2
+DBNIGDEH_01040	CDS	ispF	4.6.1.12	2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase
+DBNIGDEH_01040	gene	ispF
+DBNIGDEH_01041	CDS	rplW	50S ribosomal protein L23
+DBNIGDEH_01041	gene	rplW
+DBNIGDEH_01042	CDS	rplB	50S ribosomal protein L2
+DBNIGDEH_01042	gene	rplB
+DBNIGDEH_01043	CDS	rpsS	30S ribosomal protein S19
+DBNIGDEH_01043	gene	rpsS
+DBNIGDEH_01044	CDS	rplV	50S ribosomal protein L22
+DBNIGDEH_01044	gene	rplV
+DBNIGDEH_01045	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+DBNIGDEH_01045	gene	carA
+DBNIGDEH_01046	CDS	hypothetical protein
+DBNIGDEH_01046	gene
+DBNIGDEH_01047	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+DBNIGDEH_01047	gene	fpgS
+DBNIGDEH_01048	CDS	valS	6.1.1.9	Valine--tRNA ligase
+DBNIGDEH_01048	gene	valS
+DBNIGDEH_01049	CDS	putative AAA domain-containing protein
+DBNIGDEH_01049	gene
+DBNIGDEH_01050	CDS	hypothetical protein
+DBNIGDEH_01050	gene
+DBNIGDEH_01051	CDS	3.4.13.-	Putative dipeptidase
+DBNIGDEH_01051	gene
+DBNIGDEH_01052	CDS	nfuA	Fe/S biogenesis protein NfuA
+DBNIGDEH_01052	gene	nfuA
+DBNIGDEH_01053	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+DBNIGDEH_01053	gene	thiD
+DBNIGDEH_01054	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+DBNIGDEH_01054	gene	yfbR
+DBNIGDEH_01055	CDS	hypothetical protein
+DBNIGDEH_01055	gene
+DBNIGDEH_01056	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+DBNIGDEH_01056	gene	purB
+DBNIGDEH_01057	CDS	hypothetical protein
+DBNIGDEH_01057	gene
+DBNIGDEH_01058	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+DBNIGDEH_01058	gene	rsmG
+DBNIGDEH_01059	CDS	pyrG	6.3.4.2	CTP synthase
+DBNIGDEH_01059	gene	pyrG
+DBNIGDEH_01060	CDS	groL	60 kDa chaperonin
+DBNIGDEH_01060	gene	groL
+DBNIGDEH_01061	CDS	hypothetical protein
+DBNIGDEH_01061	gene
+DBNIGDEH_01062	CDS	artP_2	Arginine-binding extracellular protein ArtP
+DBNIGDEH_01062	gene	artP_2
+DBNIGDEH_01063	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+DBNIGDEH_01063	gene	rsuA
+DBNIGDEH_01064	CDS	hypothetical protein
+DBNIGDEH_01064	gene
+DBNIGDEH_01065	CDS	hypothetical protein
+DBNIGDEH_01065	gene
+DBNIGDEH_01066	CDS	uvrB	UvrABC system protein B
+DBNIGDEH_01066	gene	uvrB
+DBNIGDEH_01067	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+DBNIGDEH_01067	gene	bioA
+DBNIGDEH_01068	CDS	bioD	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD
+DBNIGDEH_01068	gene	bioD
+DBNIGDEH_01069	CDS	hypothetical protein
+DBNIGDEH_01069	gene
+DBNIGDEH_01070	CDS	hypothetical protein
+DBNIGDEH_01070	gene
+DBNIGDEH_01071	CDS	hypothetical protein
+DBNIGDEH_01071	gene
+DBNIGDEH_01072	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+DBNIGDEH_01072	gene	bchI_2
+DBNIGDEH_01073	CDS	hypothetical protein
+DBNIGDEH_01073	gene
+DBNIGDEH_01074	CDS	priA	3.6.4.-	Primosomal protein N'
+DBNIGDEH_01074	gene	priA
+DBNIGDEH_01075	CDS	comEC_2	ComE operon protein 3
+DBNIGDEH_01075	gene	comEC_2
+DBNIGDEH_01076	CDS	ctsR	Transcriptional regulator CtsR
+DBNIGDEH_01076	gene	ctsR
+DBNIGDEH_01077	CDS	mcsA	Protein-arginine kinase activator protein
+DBNIGDEH_01077	gene	mcsA
+DBNIGDEH_01078	CDS	ybiT	putative ABC transporter ATP-binding protein YbiT
+DBNIGDEH_01078	gene	ybiT
+DBNIGDEH_01079	CDS	hypothetical protein
+DBNIGDEH_01079	gene
+DBNIGDEH_01080	CDS	hypothetical protein
+DBNIGDEH_01080	gene
+DBNIGDEH_01081	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+DBNIGDEH_01081	gene	gpsA
+DBNIGDEH_01082	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+DBNIGDEH_01082	gene	rsmD
+DBNIGDEH_01083	CDS	hypothetical protein
+DBNIGDEH_01083	gene
+DBNIGDEH_01084	CDS	hypothetical protein
+DBNIGDEH_01084	gene
+DBNIGDEH_01085	CDS	odh	1.5.1.28	Opine dehydrogenase
+DBNIGDEH_01085	gene	odh
+DBNIGDEH_01086	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+DBNIGDEH_01086	gene	lpxD
+DBNIGDEH_01087	CDS	hypothetical protein
+DBNIGDEH_01087	gene
+DBNIGDEH_01088	CDS	tsaD	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+DBNIGDEH_01088	gene	tsaD
+DBNIGDEH_01089	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+DBNIGDEH_01089	gene	rimI
+DBNIGDEH_01090	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+DBNIGDEH_01090	gene	coaE_2
+DBNIGDEH_01091	CDS	hypothetical protein
+DBNIGDEH_01091	gene
+DBNIGDEH_01092	CDS	hypothetical protein
+DBNIGDEH_01092	gene
+DBNIGDEH_01093	CDS	xerC	Tyrosine recombinase XerC
+DBNIGDEH_01093	gene	xerC
+DBNIGDEH_01094	CDS	hypothetical protein
+DBNIGDEH_01094	gene
+DBNIGDEH_01095	CDS	hypothetical protein
+DBNIGDEH_01095	gene
+DBNIGDEH_01096	CDS	nusA	Transcription termination/antitermination protein NusA
+DBNIGDEH_01096	gene	nusA
+DBNIGDEH_01097	CDS	rimP	Ribosome maturation factor RimP
+DBNIGDEH_01097	gene	rimP
+DBNIGDEH_01098	CDS	hypothetical protein
+DBNIGDEH_01098	gene
+DBNIGDEH_01099	CDS	hypothetical protein
+DBNIGDEH_01099	gene
+DBNIGDEH_01100	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+DBNIGDEH_01100	gene	glyQ
+DBNIGDEH_01101	CDS	mrcA	Penicillin-binding protein 1A
+DBNIGDEH_01101	gene	mrcA
+DBNIGDEH_01102	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+DBNIGDEH_01102	gene	pyrF
+DBNIGDEH_01103	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+DBNIGDEH_01103	gene	pyrE_2
+DBNIGDEH_01104	CDS	hypothetical protein
+DBNIGDEH_01104	gene
+DBNIGDEH_01105	CDS	mreB	Rod shape-determining protein MreB
+DBNIGDEH_01105	gene	mreB
+DBNIGDEH_01106	CDS	hypothetical protein
+DBNIGDEH_01106	gene
+DBNIGDEH_01107	CDS	mboIIM	2.1.1.72	Modification methylase MboII
+DBNIGDEH_01107	gene	mboIIM
+DBNIGDEH_01108	CDS	hypothetical protein
+DBNIGDEH_01108	gene
+DBNIGDEH_01109	CDS	hypothetical protein
+DBNIGDEH_01109	gene
+DBNIGDEH_01110	CDS	ansB	3.5.1.1	L-asparaginase 2
+DBNIGDEH_01110	gene	ansB
+DBNIGDEH_01111	tRNA	tRNA-Cys(gca)
+DBNIGDEH_01111	gene
+DBNIGDEH_01112	CDS	adh	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+DBNIGDEH_01112	gene	adh
+DBNIGDEH_01113	CDS	argK	3.6.5.-	GTPase ArgK
+DBNIGDEH_01113	gene	argK
+DBNIGDEH_01114	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+DBNIGDEH_01114	gene	msrA
+DBNIGDEH_01115	CDS	hypothetical protein
+DBNIGDEH_01115	gene
+DBNIGDEH_01116	CDS	hypothetical protein
+DBNIGDEH_01116	gene
+DBNIGDEH_01117	CDS	hypothetical protein
+DBNIGDEH_01117	gene
+DBNIGDEH_01118	CDS	hypothetical protein
+DBNIGDEH_01118	gene
+DBNIGDEH_01119	CDS	hypothetical protein
+DBNIGDEH_01119	gene
+DBNIGDEH_01120	CDS	hypothetical protein
+DBNIGDEH_01120	gene
+DBNIGDEH_01121	CDS	hypothetical protein
+DBNIGDEH_01121	gene
+DBNIGDEH_01122	CDS	hypothetical protein
+DBNIGDEH_01122	gene
+DBNIGDEH_01123	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+DBNIGDEH_01123	gene	ldhB_2
+DBNIGDEH_01124	CDS	clpB	Chaperone protein ClpB
+DBNIGDEH_01124	gene	clpB
+DBNIGDEH_01125	CDS	slmA	Nucleoid occlusion factor SlmA
+DBNIGDEH_01125	gene	slmA
+DBNIGDEH_01126	CDS	rpsC	30S ribosomal protein S3
+DBNIGDEH_01126	gene	rpsC
+DBNIGDEH_01127	CDS	rplP	50S ribosomal protein L16
+DBNIGDEH_01127	gene	rplP
+DBNIGDEH_01128	CDS	rpmC	50S ribosomal protein L29
+DBNIGDEH_01128	gene	rpmC
+DBNIGDEH_01129	CDS	rpsQ	30S ribosomal protein S17
+DBNIGDEH_01129	gene	rpsQ
+DBNIGDEH_01130	CDS	rplN	50S ribosomal protein L14
+DBNIGDEH_01130	gene	rplN
+DBNIGDEH_01131	CDS	hypA	hydrogenase nickel incorporation protein HypA
+DBNIGDEH_01131	gene	hypA
+DBNIGDEH_01132	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+DBNIGDEH_01132	gene	hypB
+DBNIGDEH_01133	CDS	hypothetical protein
+DBNIGDEH_01133	gene
+DBNIGDEH_01134	CDS	dapB	1.17.1.8	4-hydroxy-tetrahydrodipicolinate reductase
+DBNIGDEH_01134	gene	dapB
+DBNIGDEH_01135	CDS	asd	1.2.1.11	Aspartate-semialdehyde dehydrogenase
+DBNIGDEH_01135	gene	asd
+DBNIGDEH_01136	CDS	hypothetical protein
+DBNIGDEH_01136	gene
+DBNIGDEH_01137	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+DBNIGDEH_01137	gene	mepM
+DBNIGDEH_01138	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+DBNIGDEH_01138	gene	yfkO
+DBNIGDEH_01139	CDS	hypothetical protein
+DBNIGDEH_01139	gene
+DBNIGDEH_01140	CDS	hypothetical protein
+DBNIGDEH_01140	gene
+DBNIGDEH_01141	CDS	hypothetical protein
+DBNIGDEH_01141	gene
+DBNIGDEH_01142	CDS	hypothetical protein
+DBNIGDEH_01142	gene
+DBNIGDEH_01143	CDS	hypothetical protein
+DBNIGDEH_01143	gene
+DBNIGDEH_01144	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+DBNIGDEH_01144	gene	murB_2
+DBNIGDEH_01145	CDS	der	GTPase Der
+DBNIGDEH_01145	gene	der
+DBNIGDEH_01146	CDS	plsY_1	2.3.1.-	Glycerol-3-phosphate acyltransferase
+DBNIGDEH_01146	gene	plsY_1
+DBNIGDEH_01147	CDS	plsY_2	2.3.1.15	Glycerol-3-phosphate acyltransferase
+DBNIGDEH_01147	gene	plsY_2
+DBNIGDEH_01148	CDS	hypothetical protein
+DBNIGDEH_01148	gene
+DBNIGDEH_01149	CDS	sufD	FeS cluster assembly protein SufD
+DBNIGDEH_01149	gene	sufD
+DBNIGDEH_01150	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+DBNIGDEH_01150	gene	pilQ
+DBNIGDEH_01151	CDS	hypothetical protein
+DBNIGDEH_01151	gene
+DBNIGDEH_01152	CDS	exbB_2	Biopolymer transport protein ExbB
+DBNIGDEH_01152	gene	exbB_2
+DBNIGDEH_01153	CDS	ecfA1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+DBNIGDEH_01153	gene	ecfA1
+DBNIGDEH_01154	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+DBNIGDEH_01154	gene	glnQ_2
+DBNIGDEH_01155	CDS	hypothetical protein
+DBNIGDEH_01155	gene
+DBNIGDEH_01156	CDS	metK	2.5.1.6	S-adenosylmethionine synthase
+DBNIGDEH_01156	gene	metK
+DBNIGDEH_01157	CDS	cbiL	2.1.1.151	Cobalt-precorrin-2 C(20)-methyltransferase
+DBNIGDEH_01157	gene	cbiL
+DBNIGDEH_01158	CDS	trkA	Trk system potassium uptake protein TrkA
+DBNIGDEH_01158	gene	trkA
+DBNIGDEH_01159	CDS	yhbY	RNA-binding protein YhbY
+DBNIGDEH_01159	gene	yhbY
+DBNIGDEH_01160	CDS	proB	2.7.2.11	Glutamate 5-kinase
+DBNIGDEH_01160	gene	proB
+DBNIGDEH_01161	CDS	hypothetical protein
+DBNIGDEH_01161	gene
+DBNIGDEH_01162	CDS	rpsU	30S ribosomal protein S21
+DBNIGDEH_01162	gene	rpsU
+DBNIGDEH_01163	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+DBNIGDEH_01163	gene	thiE
+DBNIGDEH_01164	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+DBNIGDEH_01164	gene	thiM
+DBNIGDEH_01165	CDS	yijE	putative cystine transporter YijE
+DBNIGDEH_01165	gene	yijE
+DBNIGDEH_01166	CDS	hypothetical protein
+DBNIGDEH_01166	gene
+DBNIGDEH_01167	CDS	hypothetical protein
+DBNIGDEH_01167	gene
+DBNIGDEH_01168	CDS	fliY_2	L-cystine-binding protein FliY
+DBNIGDEH_01168	gene	fliY_2
+DBNIGDEH_01169	CDS	hypothetical protein
+DBNIGDEH_01169	gene
+DBNIGDEH_01170	CDS	hypothetical protein
+DBNIGDEH_01170	gene
+DBNIGDEH_01171	CDS	hypothetical protein
+DBNIGDEH_01171	gene
+DBNIGDEH_01172	CDS	dtd3	3.1.1.96	D-aminoacyl-tRNA deacylase
+DBNIGDEH_01172	gene	dtd3
+DBNIGDEH_01173	CDS	hypothetical protein
+DBNIGDEH_01173	gene
+DBNIGDEH_01174	CDS	hypothetical protein
+DBNIGDEH_01174	gene
+DBNIGDEH_01175	CDS	hypothetical protein
+DBNIGDEH_01175	gene
+DBNIGDEH_01176	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+DBNIGDEH_01176	gene	pcrA
+DBNIGDEH_01177	CDS	hypothetical protein
+DBNIGDEH_01177	gene
+DBNIGDEH_01178	CDS	aspS	6.1.1.12	Aspartate--tRNA ligase
+DBNIGDEH_01178	gene	aspS
+DBNIGDEH_01179	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+DBNIGDEH_01179	gene	livF
+DBNIGDEH_01180	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+DBNIGDEH_01180	gene
+DBNIGDEH_01181	CDS	hypothetical protein
+DBNIGDEH_01181	gene
+DBNIGDEH_01182	CDS	hypothetical protein
+DBNIGDEH_01182	gene

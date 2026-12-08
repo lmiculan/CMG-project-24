@@ -1,0 +1,3319 @@
+locus_tag	ftype	gene	EC_number	product
+IPIINMCE_00001	CDS	oppC	Oligopeptide transport system permease protein OppC
+IPIINMCE_00001	gene	oppC
+IPIINMCE_00002	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+IPIINMCE_00002	gene	oppD_1
+IPIINMCE_00003	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+IPIINMCE_00003	gene	nikE
+IPIINMCE_00004	CDS	regX3	Sensory transduction protein regX3
+IPIINMCE_00004	gene	regX3
+IPIINMCE_00005	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+IPIINMCE_00005	gene	rsuA
+IPIINMCE_00006	CDS	artP_1	Arginine-binding extracellular protein ArtP
+IPIINMCE_00006	gene	artP_1
+IPIINMCE_00007	CDS	fliY_1	L-cystine-binding protein FliY
+IPIINMCE_00007	gene	fliY_1
+IPIINMCE_00008	CDS	glnP_1	Glutamine transport system permease protein GlnP
+IPIINMCE_00008	gene	glnP_1
+IPIINMCE_00009	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+IPIINMCE_00009	gene	glnQ_1
+IPIINMCE_00010	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+IPIINMCE_00010	gene	pgcA
+IPIINMCE_00011	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+IPIINMCE_00011	gene	galE
+IPIINMCE_00012	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+IPIINMCE_00012	gene	gtaB
+IPIINMCE_00013	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+IPIINMCE_00013	gene	ugtP
+IPIINMCE_00014	CDS	hypothetical protein
+IPIINMCE_00014	gene
+IPIINMCE_00015	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+IPIINMCE_00015	gene	purF_1
+IPIINMCE_00016	CDS	hypothetical protein
+IPIINMCE_00016	gene
+IPIINMCE_00017	CDS	hypothetical protein
+IPIINMCE_00017	gene
+IPIINMCE_00018	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+IPIINMCE_00018	gene	hemL
+IPIINMCE_00019	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+IPIINMCE_00019	gene	hemB
+IPIINMCE_00020	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+IPIINMCE_00020	gene	nasF
+IPIINMCE_00021	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+IPIINMCE_00021	gene	hemC
+IPIINMCE_00022	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+IPIINMCE_00022	gene	hemA
+IPIINMCE_00023	CDS	cysG	Siroheme synthase
+IPIINMCE_00023	gene	cysG
+IPIINMCE_00024	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+IPIINMCE_00024	gene	csoR_1
+IPIINMCE_00025	CDS	rnhB	3.1.26.4	Ribonuclease HII
+IPIINMCE_00025	gene	rnhB
+IPIINMCE_00026	CDS	rbgA	Ribosome biogenesis GTPase A
+IPIINMCE_00026	gene	rbgA
+IPIINMCE_00027	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+IPIINMCE_00027	gene	pitA
+IPIINMCE_00028	CDS	hypothetical protein
+IPIINMCE_00028	gene
+IPIINMCE_00029	CDS	rbr	Rubrerythrin
+IPIINMCE_00029	gene	rbr
+IPIINMCE_00030	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+IPIINMCE_00030	gene	fpgS
+IPIINMCE_00031	CDS	valS	6.1.1.9	Valine--tRNA ligase
+IPIINMCE_00031	gene	valS
+IPIINMCE_00032	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+IPIINMCE_00032	gene	ydjZ_1
+IPIINMCE_00033	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+IPIINMCE_00033	gene	btuR
+IPIINMCE_00034	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+IPIINMCE_00034	gene	menI
+IPIINMCE_00035	CDS	rnc	3.1.26.3	Ribonuclease 3
+IPIINMCE_00035	gene	rnc
+IPIINMCE_00036	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+IPIINMCE_00036	gene	fabF
+IPIINMCE_00037	CDS	acpP	Acyl carrier protein
+IPIINMCE_00037	gene	acpP
+IPIINMCE_00038	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+IPIINMCE_00038	gene	fabG
+IPIINMCE_00039	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+IPIINMCE_00039	gene	fabD
+IPIINMCE_00040	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+IPIINMCE_00040	gene	fabH
+IPIINMCE_00041	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+IPIINMCE_00041	gene	plsX
+IPIINMCE_00042	CDS	fapR	Transcription factor FapR
+IPIINMCE_00042	gene	fapR
+IPIINMCE_00043	CDS	hypothetical protein
+IPIINMCE_00043	gene
+IPIINMCE_00044	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+IPIINMCE_00044	gene	pyrE_1
+IPIINMCE_00045	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+IPIINMCE_00045	gene	pyrF
+IPIINMCE_00046	CDS	hypothetical protein
+IPIINMCE_00046	gene
+IPIINMCE_00047	CDS	hypothetical protein
+IPIINMCE_00047	gene
+IPIINMCE_00048	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+IPIINMCE_00048	gene	pgaB
+IPIINMCE_00049	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+IPIINMCE_00049	gene	cwlC
+IPIINMCE_00050	CDS	hypothetical protein
+IPIINMCE_00050	gene
+IPIINMCE_00051	CDS	smpB	SsrA-binding protein
+IPIINMCE_00051	gene	smpB
+IPIINMCE_00052	CDS	rnr	3.1.13.1	Ribonuclease R
+IPIINMCE_00052	gene	rnr
+IPIINMCE_00053	CDS	secG	putative protein-export membrane protein SecG
+IPIINMCE_00053	gene	secG
+IPIINMCE_00054	CDS	hypothetical protein
+IPIINMCE_00054	gene
+IPIINMCE_00055	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+IPIINMCE_00055	gene
+IPIINMCE_00056	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+IPIINMCE_00056	gene	mrnC
+IPIINMCE_00057	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+IPIINMCE_00057	gene	cysS
+IPIINMCE_00058	CDS	hypothetical protein
+IPIINMCE_00058	gene
+IPIINMCE_00059	CDS	hypothetical protein
+IPIINMCE_00059	gene
+IPIINMCE_00060	CDS	sspA	3.4.21.19	Glutamyl endopeptidase
+IPIINMCE_00060	gene	sspA
+IPIINMCE_00061	CDS	fepC_1	Ferric enterobactin transport ATP-binding protein FepC
+IPIINMCE_00061	gene	fepC_1
+IPIINMCE_00062	CDS	hmuU_1	Hemin transport system permease protein HmuU
+IPIINMCE_00062	gene	hmuU_1
+IPIINMCE_00063	CDS	isdE_1	High-affinity heme uptake system protein IsdE
+IPIINMCE_00063	gene	isdE_1
+IPIINMCE_00064	CDS	hypothetical protein
+IPIINMCE_00064	gene
+IPIINMCE_00065	CDS	hypothetical protein
+IPIINMCE_00065	gene
+IPIINMCE_00066	CDS	hypothetical protein
+IPIINMCE_00066	gene
+IPIINMCE_00067	CDS	hypothetical protein
+IPIINMCE_00067	gene
+IPIINMCE_00068	CDS	hypothetical protein
+IPIINMCE_00068	gene
+IPIINMCE_00069	CDS	hypothetical protein
+IPIINMCE_00069	gene
+IPIINMCE_00070	CDS	hypothetical protein
+IPIINMCE_00070	gene
+IPIINMCE_00071	CDS	hypothetical protein
+IPIINMCE_00071	gene
+IPIINMCE_00072	CDS	hsdR	3.1.21.3	Type I restriction enzyme EcoR124II R protein
+IPIINMCE_00072	gene	hsdR
+IPIINMCE_00073	CDS	hypothetical protein
+IPIINMCE_00073	gene
+IPIINMCE_00074	CDS	hypothetical protein
+IPIINMCE_00074	gene
+IPIINMCE_00075	CDS	xerD	Tyrosine recombinase XerD
+IPIINMCE_00075	gene	xerD
+IPIINMCE_00076	CDS	mtaD	3.5.4.28	5-methylthioadenosine/S-adenosylhomocysteine deaminase
+IPIINMCE_00076	gene	mtaD
+IPIINMCE_00077	CDS	ahcY	3.3.1.1	Adenosylhomocysteinase
+IPIINMCE_00077	gene	ahcY
+IPIINMCE_00078	CDS	mtnA	5.3.1.23	Methylthioribose-1-phosphate isomerase
+IPIINMCE_00078	gene	mtnA
+IPIINMCE_00079	CDS	2.4.2.44	S-methyl-5'-thioinosine phosphorylase
+IPIINMCE_00079	gene
+IPIINMCE_00080	CDS	hslO	33 kDa chaperonin
+IPIINMCE_00080	gene	hslO
+IPIINMCE_00081	CDS	rpe	5.1.3.1	Ribulose-phosphate 3-epimerase
+IPIINMCE_00081	gene	rpe
+IPIINMCE_00082	CDS	rsgA	3.6.1.-	Small ribosomal subunit biogenesis GTPase RsgA
+IPIINMCE_00082	gene	rsgA
+IPIINMCE_00083	CDS	prkC	2.7.11.1	Serine/threonine-protein kinase PrkC
+IPIINMCE_00083	gene	prkC
+IPIINMCE_00084	CDS	stp	3.1.3.16	Serine/threonine phosphatase stp
+IPIINMCE_00084	gene	stp
+IPIINMCE_00085	CDS	rlmN	2.1.1.192	putative dual-specificity RNA methyltransferase RlmN
+IPIINMCE_00085	gene	rlmN
+IPIINMCE_00086	CDS	rsmB	2.1.1.176	Ribosomal RNA small subunit methyltransferase B
+IPIINMCE_00086	gene	rsmB
+IPIINMCE_00087	CDS	fmt	2.1.2.9	Methionyl-tRNA formyltransferase
+IPIINMCE_00087	gene	fmt
+IPIINMCE_00088	CDS	def	3.5.1.88	Peptide deformylase
+IPIINMCE_00088	gene	def
+IPIINMCE_00089	CDS	priA	3.6.4.-	Primosomal protein N'
+IPIINMCE_00089	gene	priA
+IPIINMCE_00090	CDS	metK	2.5.1.6	S-adenosylmethionine synthase
+IPIINMCE_00090	gene	metK
+IPIINMCE_00091	CDS	coaBC	Coenzyme A biosynthesis bifunctional protein CoaBC
+IPIINMCE_00091	gene	coaBC
+IPIINMCE_00092	CDS	rpoZ	2.7.7.6	DNA-directed RNA polymerase subunit omega
+IPIINMCE_00092	gene	rpoZ
+IPIINMCE_00093	CDS	gmk	2.7.4.8	Guanylate kinase
+IPIINMCE_00093	gene	gmk
+IPIINMCE_00094	CDS	hypothetical protein
+IPIINMCE_00094	gene
+IPIINMCE_00095	CDS	hypothetical protein
+IPIINMCE_00095	gene
+IPIINMCE_00096	CDS	dapF	5.1.1.7	Diaminopimelate epimerase
+IPIINMCE_00096	gene	dapF
+IPIINMCE_00097	CDS	hypothetical protein
+IPIINMCE_00097	gene
+IPIINMCE_00098	CDS	dapA	4.3.3.7	4-hydroxy-tetrahydrodipicolinate synthase
+IPIINMCE_00098	gene	dapA
+IPIINMCE_00099	CDS	asd	1.2.1.11	Aspartate-semialdehyde dehydrogenase
+IPIINMCE_00099	gene	asd
+IPIINMCE_00100	CDS	dapB	1.17.1.8	4-hydroxy-tetrahydrodipicolinate reductase
+IPIINMCE_00100	gene	dapB
+IPIINMCE_00101	CDS	recN	DNA repair protein RecN
+IPIINMCE_00101	gene	recN
+IPIINMCE_00102	CDS	argR	Arginine repressor
+IPIINMCE_00102	gene	argR
+IPIINMCE_00103	CDS	nadK	2.7.1.23	NAD kinase
+IPIINMCE_00103	gene	nadK
+IPIINMCE_00104	CDS	tlyA	Hemolysin A
+IPIINMCE_00104	gene	tlyA
+IPIINMCE_00105	CDS	2.5.1.10	Farnesyl diphosphate synthase
+IPIINMCE_00105	gene
+IPIINMCE_00106	CDS	xseB	3.1.11.6	Exodeoxyribonuclease 7 small subunit
+IPIINMCE_00106	gene	xseB
+IPIINMCE_00107	CDS	xseA	3.1.11.6	Exodeoxyribonuclease 7 large subunit
+IPIINMCE_00107	gene	xseA
+IPIINMCE_00108	CDS	tsaD_1	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+IPIINMCE_00108	gene	tsaD_1
+IPIINMCE_00109	CDS	nusB	N utilization substance protein B 
+IPIINMCE_00109	gene	nusB
+IPIINMCE_00110	CDS	hypothetical protein
+IPIINMCE_00110	gene
+IPIINMCE_00111	CDS	hypothetical protein
+IPIINMCE_00111	gene
+IPIINMCE_00112	CDS	efp	Elongation factor P
+IPIINMCE_00112	gene	efp
+IPIINMCE_00113	CDS	ypdF	3.4.11.-	Aminopeptidase YpdF
+IPIINMCE_00113	gene	ypdF
+IPIINMCE_00114	CDS	pspA_1	3.1.3.3	Phosphoserine phosphatase 1
+IPIINMCE_00114	gene	pspA_1
+IPIINMCE_00115	CDS	cobD_1	4.1.1.81	Threonine-phosphate decarboxylase
+IPIINMCE_00115	gene	cobD_1
+IPIINMCE_00116	CDS	pduX	2.7.1.177	L-threonine kinase
+IPIINMCE_00116	gene	pduX
+IPIINMCE_00117	CDS	cobS	2.7.8.26	Adenosylcobinamide-GDP ribazoletransferase
+IPIINMCE_00117	gene	cobS
+IPIINMCE_00118	CDS	cobD_2	Cobalamin biosynthesis protein CobD
+IPIINMCE_00118	gene	cobD_2
+IPIINMCE_00119	CDS	cobQ	Cobyric acid synthase
+IPIINMCE_00119	gene	cobQ
+IPIINMCE_00120	CDS	cobU	2.7.1.156	Bifunctional adenosylcobalamin biosynthesis protein CobU
+IPIINMCE_00120	gene	cobU
+IPIINMCE_00121	CDS	hypothetical protein
+IPIINMCE_00121	gene
+IPIINMCE_00122	CDS	hypothetical protein
+IPIINMCE_00122	gene
+IPIINMCE_00123	CDS	DegV domain-containing protein
+IPIINMCE_00123	gene
+IPIINMCE_00124	CDS	hypothetical protein
+IPIINMCE_00124	gene
+IPIINMCE_00125	CDS	mutS2	3.1.-.-	Endonuclease MutS2
+IPIINMCE_00125	gene	mutS2
+IPIINMCE_00126	CDS	yvqK	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+IPIINMCE_00126	gene	yvqK
+IPIINMCE_00127	CDS	ndkA	2.7.4.6	Nucleoside diphosphate kinase
+IPIINMCE_00127	gene	ndkA
+IPIINMCE_00128	CDS	htpX_1	3.4.24.-	Protease HtpX 
+IPIINMCE_00128	gene	htpX_1
+IPIINMCE_00129	tRNA	tRNA-Pro(ggg)
+IPIINMCE_00129	gene
+IPIINMCE_00130	CDS	thrB	2.7.1.39	Homoserine kinase
+IPIINMCE_00130	gene	thrB
+IPIINMCE_00131	CDS	hom	1.1.1.3	Homoserine dehydrogenase
+IPIINMCE_00131	gene	hom
+IPIINMCE_00132	CDS	hypothetical protein
+IPIINMCE_00132	gene
+IPIINMCE_00133	CDS	3.5.1.-	Carbohydrate deacetylase
+IPIINMCE_00133	gene
+IPIINMCE_00134	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+IPIINMCE_00134	gene
+IPIINMCE_00135	CDS	rfaC	2.-.-.-	Lipopolysaccharide heptosyltransferase 1
+IPIINMCE_00135	gene	rfaC
+IPIINMCE_00136	CDS	gmhB	3.1.3.82	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+IPIINMCE_00136	gene	gmhB
+IPIINMCE_00137	CDS	gmhA	5.3.1.28	Phosphoheptose isomerase
+IPIINMCE_00137	gene	gmhA
+IPIINMCE_00138	CDS	nrdR	Transcriptional repressor NrdR
+IPIINMCE_00138	gene	nrdR
+IPIINMCE_00139	CDS	ftsZ	Cell division protein FtsZ
+IPIINMCE_00139	gene	ftsZ
+IPIINMCE_00140	CDS	divIB	Cell division protein DivIB
+IPIINMCE_00140	gene	divIB
+IPIINMCE_00141	CDS	ddlB	6.3.2.4	D-alanine--D-alanine ligase B
+IPIINMCE_00141	gene	ddlB
+IPIINMCE_00142	CDS	murC	6.3.2.8	UDP-N-acetylmuramate--L-alanine ligase
+IPIINMCE_00142	gene	murC
+IPIINMCE_00143	CDS	murG	2.4.1.227	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+IPIINMCE_00143	gene	murG
+IPIINMCE_00144	CDS	murD	6.3.2.9	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+IPIINMCE_00144	gene	murD
+IPIINMCE_00145	CDS	mraY	2.7.8.13	Phospho-N-acetylmuramoyl-pentapeptide-transferase
+IPIINMCE_00145	gene	mraY
+IPIINMCE_00146	CDS	murF	6.3.2.10	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+IPIINMCE_00146	gene	murF
+IPIINMCE_00147	CDS	murE	6.3.2.13	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase
+IPIINMCE_00147	gene	murE
+IPIINMCE_00148	CDS	ftsL_1	Cell division protein FtsL
+IPIINMCE_00148	gene	ftsL_1
+IPIINMCE_00149	CDS	rsmH	2.1.1.199	Ribosomal RNA small subunit methyltransferase H
+IPIINMCE_00149	gene	rsmH
+IPIINMCE_00150	CDS	mraZ	Transcriptional regulator MraZ
+IPIINMCE_00150	gene	mraZ
+IPIINMCE_00151	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+IPIINMCE_00151	gene	bchI_1
+IPIINMCE_00152	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+IPIINMCE_00152	gene	bchI_2
+IPIINMCE_00153	CDS	hypothetical protein
+IPIINMCE_00153	gene
+IPIINMCE_00154	CDS	ykoD	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+IPIINMCE_00154	gene	ykoD
+IPIINMCE_00155	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+IPIINMCE_00155	gene	ykoC
+IPIINMCE_00156	CDS	hypothetical protein
+IPIINMCE_00156	gene
+IPIINMCE_00157	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+IPIINMCE_00157	gene
+IPIINMCE_00158	CDS	hldE	Bifunctional protein HldE
+IPIINMCE_00158	gene	hldE
+IPIINMCE_00159	CDS	hypothetical protein
+IPIINMCE_00159	gene
+IPIINMCE_00160	CDS	rnhA	3.1.26.4	Ribonuclease H
+IPIINMCE_00160	gene	rnhA
+IPIINMCE_00161	CDS	metI	D-methionine transport system permease protein MetI
+IPIINMCE_00161	gene	metI
+IPIINMCE_00162	CDS	metN	3.6.3.-	Methionine import ATP-binding protein MetN
+IPIINMCE_00162	gene	metN
+IPIINMCE_00163	CDS	hypothetical protein
+IPIINMCE_00163	gene
+IPIINMCE_00164	CDS	algC	5.4.2.2	Phosphomannomutase/phosphoglucomutase
+IPIINMCE_00164	gene	algC
+IPIINMCE_00165	CDS	hypothetical protein
+IPIINMCE_00165	gene
+IPIINMCE_00166	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+IPIINMCE_00166	gene	thrZ
+IPIINMCE_00167	CDS	hypothetical protein
+IPIINMCE_00167	gene
+IPIINMCE_00168	CDS	infC	Translation initiation factor IF-3
+IPIINMCE_00168	gene	infC
+IPIINMCE_00169	CDS	rpmI	50S ribosomal protein L35
+IPIINMCE_00169	gene	rpmI
+IPIINMCE_00170	CDS	rplT	50S ribosomal protein L20
+IPIINMCE_00170	gene	rplT
+IPIINMCE_00171	CDS	fba	4.1.2.13	Fructose-bisphosphate aldolase
+IPIINMCE_00171	gene	fba
+IPIINMCE_00172	CDS	hypothetical protein
+IPIINMCE_00172	gene
+IPIINMCE_00173	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+IPIINMCE_00173	gene	cbiD
+IPIINMCE_00174	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+IPIINMCE_00174	gene	cbiE
+IPIINMCE_00175	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+IPIINMCE_00175	gene	cbiT
+IPIINMCE_00176	CDS	cbiF	2.1.1.271	Cobalt-precorrin-4 C(11)-methyltransferase
+IPIINMCE_00176	gene	cbiF
+IPIINMCE_00177	CDS	cbiG	3.7.1.12	Cobalt-precorrin-5A hydrolase
+IPIINMCE_00177	gene	cbiG
+IPIINMCE_00178	CDS	cbiH	2.1.1.-	putative cobalt-factor III C(17)-methyltransferase
+IPIINMCE_00178	gene	cbiH
+IPIINMCE_00179	CDS	cbiJ	1.3.1.106	Cobalt-precorrin-6A reductase
+IPIINMCE_00179	gene	cbiJ
+IPIINMCE_00180	CDS	cbiC	5.4.99.60	Cobalt-precorrin-8 methylmutase
+IPIINMCE_00180	gene	cbiC
+IPIINMCE_00181	CDS	hmuU_2	Hemin transport system permease protein HmuU
+IPIINMCE_00181	gene	hmuU_2
+IPIINMCE_00182	CDS	yusV	putative siderophore transport system ATP-binding protein YusV
+IPIINMCE_00182	gene	yusV
+IPIINMCE_00183	CDS	isdE_2	High-affinity heme uptake system protein IsdE
+IPIINMCE_00183	gene	isdE_2
+IPIINMCE_00184	CDS	cbiK	4.99.1.3	Sirohydrochlorin cobaltochelatase
+IPIINMCE_00184	gene	cbiK
+IPIINMCE_00185	CDS	mreB_1	Rod shape-determining protein MreB
+IPIINMCE_00185	gene	mreB_1
+IPIINMCE_00186	CDS	mreC	Cell shape-determining protein MreC
+IPIINMCE_00186	gene	mreC
+IPIINMCE_00187	CDS	hypothetical protein
+IPIINMCE_00187	gene
+IPIINMCE_00188	CDS	mrdA	3.4.16.4	Peptidoglycan D,D-transpeptidase MrdA
+IPIINMCE_00188	gene	mrdA
+IPIINMCE_00189	CDS	minD	Septum site-determining protein MinD
+IPIINMCE_00189	gene	minD
+IPIINMCE_00190	CDS	mrdB	2.4.1.129	Peptidoglycan glycosyltransferase MrdB
+IPIINMCE_00190	gene	mrdB
+IPIINMCE_00191	CDS	hypothetical protein
+IPIINMCE_00191	gene
+IPIINMCE_00192	CDS	hypothetical protein
+IPIINMCE_00192	gene
+IPIINMCE_00193	CDS	rng	3.1.26.-	Ribonuclease G
+IPIINMCE_00193	gene	rng
+IPIINMCE_00194	CDS	trxA_1	Thioredoxin
+IPIINMCE_00194	gene	trxA_1
+IPIINMCE_00195	CDS	rpmE2	50S ribosomal protein L31 type B
+IPIINMCE_00195	gene	rpmE2
+IPIINMCE_00196	CDS	hypothetical protein
+IPIINMCE_00196	gene
+IPIINMCE_00197	CDS	prfA	Peptide chain release factor 1
+IPIINMCE_00197	gene	prfA
+IPIINMCE_00198	CDS	prmC	2.1.1.297	Release factor glutamine methyltransferase
+IPIINMCE_00198	gene	prmC
+IPIINMCE_00199	CDS	ywlC	2.7.7.87	Threonylcarbamoyl-AMP synthase
+IPIINMCE_00199	gene	ywlC
+IPIINMCE_00200	CDS	ywlF	5.3.1.-	Putative sugar phosphate isomerase YwlF
+IPIINMCE_00200	gene	ywlF
+IPIINMCE_00201	CDS	hypothetical protein
+IPIINMCE_00201	gene
+IPIINMCE_00202	CDS	glyA	2.1.2.1	Serine hydroxymethyltransferase
+IPIINMCE_00202	gene	glyA
+IPIINMCE_00203	CDS	macA	Macrolide export protein MacA
+IPIINMCE_00203	gene	macA
+IPIINMCE_00204	CDS	yknY_1	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+IPIINMCE_00204	gene	yknY_1
+IPIINMCE_00205	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+IPIINMCE_00205	gene	macB_1
+IPIINMCE_00206	CDS	acdA	1.3.99.-	Acyl-CoA dehydrogenase
+IPIINMCE_00206	gene	acdA
+IPIINMCE_00207	CDS	hypothetical protein
+IPIINMCE_00207	gene
+IPIINMCE_00208	CDS	arnT	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+IPIINMCE_00208	gene	arnT
+IPIINMCE_00209	CDS	hypothetical protein
+IPIINMCE_00209	gene
+IPIINMCE_00210	CDS	hypothetical protein
+IPIINMCE_00210	gene
+IPIINMCE_00211	CDS	hypothetical protein
+IPIINMCE_00211	gene
+IPIINMCE_00212	CDS	rpsR	30S ribosomal protein S18
+IPIINMCE_00212	gene	rpsR
+IPIINMCE_00213	CDS	ssb	Single-stranded DNA-binding protein
+IPIINMCE_00213	gene	ssb
+IPIINMCE_00214	CDS	rpsF	30S ribosomal protein S6
+IPIINMCE_00214	gene	rpsF
+IPIINMCE_00215	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+IPIINMCE_00215	gene	citC
+IPIINMCE_00216	CDS	srpC	putative chromate transport protein
+IPIINMCE_00216	gene	srpC
+IPIINMCE_00217	CDS	chrA1	Chromate transport protein
+IPIINMCE_00217	gene	chrA1
+IPIINMCE_00218	CDS	hypothetical protein
+IPIINMCE_00218	gene
+IPIINMCE_00219	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+IPIINMCE_00219	gene	pspE
+IPIINMCE_00220	CDS	hypothetical protein
+IPIINMCE_00220	gene
+IPIINMCE_00221	CDS	3.1.3.5	5'-nucleotidase
+IPIINMCE_00221	gene
+IPIINMCE_00222	CDS	norM	Multidrug resistance protein NorM
+IPIINMCE_00222	gene	norM
+IPIINMCE_00223	CDS	hypothetical protein
+IPIINMCE_00223	gene
+IPIINMCE_00224	CDS	gltC_1	HTH-type transcriptional regulator GltC
+IPIINMCE_00224	gene	gltC_1
+IPIINMCE_00225	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+IPIINMCE_00225	gene	speF_1
+IPIINMCE_00226	CDS	potE_1	Putrescine transporter PotE
+IPIINMCE_00226	gene	potE_1
+IPIINMCE_00227	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+IPIINMCE_00227	gene	speF_2
+IPIINMCE_00228	CDS	hup	DNA-binding protein HU
+IPIINMCE_00228	gene	hup
+IPIINMCE_00229	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+IPIINMCE_00229	gene	mazG
+IPIINMCE_00230	CDS	spoVB	Stage V sporulation protein B
+IPIINMCE_00230	gene	spoVB
+IPIINMCE_00231	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+IPIINMCE_00231	gene	mfd
+IPIINMCE_00232	CDS	sulD	Bifunctional folate synthesis protein
+IPIINMCE_00232	gene	sulD
+IPIINMCE_00233	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+IPIINMCE_00233	gene	folB
+IPIINMCE_00234	CDS	folP	2.5.1.15	Dihydropteroate synthase
+IPIINMCE_00234	gene	folP
+IPIINMCE_00235	CDS	hypothetical protein
+IPIINMCE_00235	gene
+IPIINMCE_00236	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+IPIINMCE_00236	gene	ribH
+IPIINMCE_00237	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+IPIINMCE_00237	gene	ribBA
+IPIINMCE_00238	CDS	ribE	2.5.1.9	Riboflavin synthase
+IPIINMCE_00238	gene	ribE
+IPIINMCE_00239	CDS	ribD	Riboflavin biosynthesis protein RibD
+IPIINMCE_00239	gene	ribD
+IPIINMCE_00240	CDS	tmk	2.7.4.9	Thymidylate kinase
+IPIINMCE_00240	gene	tmk
+IPIINMCE_00241	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+IPIINMCE_00241	gene	pth
+IPIINMCE_00242	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+IPIINMCE_00242	gene	prs
+IPIINMCE_00243	CDS	glmU	Bifunctional protein GlmU
+IPIINMCE_00243	gene	glmU
+IPIINMCE_00244	CDS	yocH_1	Cell wall-binding protein YocH
+IPIINMCE_00244	gene	yocH_1
+IPIINMCE_00245	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+IPIINMCE_00245	gene	trpS
+IPIINMCE_00246	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+IPIINMCE_00246	gene	glmS
+IPIINMCE_00247	CDS	hypothetical protein
+IPIINMCE_00247	gene
+IPIINMCE_00248	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+IPIINMCE_00248	gene	sppA
+IPIINMCE_00249	tRNA	tRNA-Glu(ctc)
+IPIINMCE_00249	gene
+IPIINMCE_00250	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+IPIINMCE_00250	gene	coaX
+IPIINMCE_00251	CDS	bioY_1	Biotin transporter BioY
+IPIINMCE_00251	gene	bioY_1
+IPIINMCE_00252	CDS	acrR	HTH-type transcriptional regulator AcrR
+IPIINMCE_00252	gene	acrR
+IPIINMCE_00253	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+IPIINMCE_00253	gene	corC_1
+IPIINMCE_00254	CDS	hypothetical protein
+IPIINMCE_00254	gene
+IPIINMCE_00255	CDS	yfiY_1	putative siderophore-binding lipoprotein YfiY
+IPIINMCE_00255	gene	yfiY_1
+IPIINMCE_00256	CDS	hypothetical protein
+IPIINMCE_00256	gene
+IPIINMCE_00257	CDS	hypothetical protein
+IPIINMCE_00257	gene
+IPIINMCE_00258	CDS	hypothetical protein
+IPIINMCE_00258	gene
+IPIINMCE_00259	CDS	hypothetical protein
+IPIINMCE_00259	gene
+IPIINMCE_00260	CDS	uraA	Uracil permease
+IPIINMCE_00260	gene	uraA
+IPIINMCE_00261	CDS	hypothetical protein
+IPIINMCE_00261	gene
+IPIINMCE_00262	CDS	btuB_1	Vitamin B12 transporter BtuB
+IPIINMCE_00262	gene	btuB_1
+IPIINMCE_00263	CDS	hypothetical protein
+IPIINMCE_00263	gene
+IPIINMCE_00264	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+IPIINMCE_00264	gene	potD
+IPIINMCE_00265	CDS	inhA	4.2.1.103	Isonitrile hydratase
+IPIINMCE_00265	gene	inhA
+IPIINMCE_00266	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+IPIINMCE_00266	gene	ydcV
+IPIINMCE_00267	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+IPIINMCE_00267	gene	potB
+IPIINMCE_00268	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+IPIINMCE_00268	gene	potA_1
+IPIINMCE_00269	CDS	hypothetical protein
+IPIINMCE_00269	gene
+IPIINMCE_00270	CDS	hypothetical protein
+IPIINMCE_00270	gene
+IPIINMCE_00271	CDS	hypothetical protein
+IPIINMCE_00271	gene
+IPIINMCE_00272	CDS	hypothetical protein
+IPIINMCE_00272	gene
+IPIINMCE_00273	CDS	hypothetical protein
+IPIINMCE_00273	gene
+IPIINMCE_00274	CDS	hypothetical protein
+IPIINMCE_00274	gene
+IPIINMCE_00275	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+IPIINMCE_00275	gene	ulaF
+IPIINMCE_00276	CDS	hypothetical protein
+IPIINMCE_00276	gene
+IPIINMCE_00277	CDS	mscL	Large-conductance mechanosensitive channel
+IPIINMCE_00277	gene	mscL
+IPIINMCE_00278	tRNA	tRNA-Leu(tag)
+IPIINMCE_00278	gene
+IPIINMCE_00279	CDS	hypothetical protein
+IPIINMCE_00279	gene
+IPIINMCE_00280	CDS	hypothetical protein
+IPIINMCE_00280	gene
+IPIINMCE_00281	CDS	hypothetical protein
+IPIINMCE_00281	gene
+IPIINMCE_00282	CDS	slpA_1	S-layer protein SlpA
+IPIINMCE_00282	gene	slpA_1
+IPIINMCE_00283	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+IPIINMCE_00283	gene	esiB_1
+IPIINMCE_00284	CDS	zupT	Zinc transporter ZupT
+IPIINMCE_00284	gene	zupT
+IPIINMCE_00285	CDS	hypothetical protein
+IPIINMCE_00285	gene
+IPIINMCE_00286	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+IPIINMCE_00286	gene	argS
+IPIINMCE_00287	CDS	pyrG	6.3.4.2	CTP synthase
+IPIINMCE_00287	gene	pyrG
+IPIINMCE_00288	CDS	hypothetical protein
+IPIINMCE_00288	gene
+IPIINMCE_00289	CDS	hypothetical protein
+IPIINMCE_00289	gene
+IPIINMCE_00290	tRNA	tRNA-Arg(cct)
+IPIINMCE_00290	gene
+IPIINMCE_00291	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+IPIINMCE_00291	gene	aroB
+IPIINMCE_00292	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+IPIINMCE_00292	gene	tyrA
+IPIINMCE_00293	CDS	hypothetical protein
+IPIINMCE_00293	gene
+IPIINMCE_00294	CDS	hypothetical protein
+IPIINMCE_00294	gene
+IPIINMCE_00295	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+IPIINMCE_00295	gene	mnmG
+IPIINMCE_00296	CDS	hypothetical protein
+IPIINMCE_00296	gene
+IPIINMCE_00297	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+IPIINMCE_00297	gene	lcfB
+IPIINMCE_00298	CDS	troA	Periplasmic zinc-binding protein TroA
+IPIINMCE_00298	gene	troA
+IPIINMCE_00299	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+IPIINMCE_00299	gene	znuC_1
+IPIINMCE_00300	CDS	mntB_1	Manganese transport system membrane protein MntB
+IPIINMCE_00300	gene	mntB_1
+IPIINMCE_00301	CDS	mntB_2	Manganese transport system membrane protein MntB
+IPIINMCE_00301	gene	mntB_2
+IPIINMCE_00302	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+IPIINMCE_00302	gene	deoC
+IPIINMCE_00303	CDS	hypothetical protein
+IPIINMCE_00303	gene
+IPIINMCE_00304	CDS	odh	1.5.1.28	Opine dehydrogenase
+IPIINMCE_00304	gene	odh
+IPIINMCE_00305	CDS	hypothetical protein
+IPIINMCE_00305	gene
+IPIINMCE_00306	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+IPIINMCE_00306	gene	tcyC
+IPIINMCE_00307	CDS	hypothetical protein
+IPIINMCE_00307	gene
+IPIINMCE_00308	CDS	tcyL	L-cystine transport system permease protein TcyL
+IPIINMCE_00308	gene	tcyL
+IPIINMCE_00309	CDS	dnaJ_1	Chaperone protein DnaJ
+IPIINMCE_00309	gene	dnaJ_1
+IPIINMCE_00310	CDS	yhaI	Inner membrane protein YhaI
+IPIINMCE_00310	gene	yhaI
+IPIINMCE_00311	CDS	hypothetical protein
+IPIINMCE_00311	gene
+IPIINMCE_00312	CDS	hypothetical protein
+IPIINMCE_00312	gene
+IPIINMCE_00313	CDS	hypothetical protein
+IPIINMCE_00313	gene
+IPIINMCE_00314	CDS	fbiB_1	6.3.2.31	Coenzyme F420:L-glutamate ligase
+IPIINMCE_00314	gene	fbiB_1
+IPIINMCE_00315	CDS	fbiB_2	6.3.2.31	Coenzyme F420:L-glutamate ligase
+IPIINMCE_00315	gene	fbiB_2
+IPIINMCE_00316	CDS	Oxalate-binding protein
+IPIINMCE_00316	gene
+IPIINMCE_00317	CDS	hypothetical protein
+IPIINMCE_00317	gene
+IPIINMCE_00318	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+IPIINMCE_00318	gene	yfkO
+IPIINMCE_00319	CDS	yeeO	putative FMN/FAD exporter YeeO
+IPIINMCE_00319	gene	yeeO
+IPIINMCE_00320	CDS	hypothetical protein
+IPIINMCE_00320	gene
+IPIINMCE_00321	CDS	hypothetical protein
+IPIINMCE_00321	gene
+IPIINMCE_00322	CDS	hypothetical protein
+IPIINMCE_00322	gene
+IPIINMCE_00323	CDS	hypothetical protein
+IPIINMCE_00323	gene
+IPIINMCE_00324	CDS	hypothetical protein
+IPIINMCE_00324	gene
+IPIINMCE_00325	CDS	hypothetical protein
+IPIINMCE_00325	gene
+IPIINMCE_00326	CDS	hypothetical protein
+IPIINMCE_00326	gene
+IPIINMCE_00327	CDS	hypothetical protein
+IPIINMCE_00327	gene
+IPIINMCE_00328	CDS	hypothetical protein
+IPIINMCE_00328	gene
+IPIINMCE_00329	CDS	hypothetical protein
+IPIINMCE_00329	gene
+IPIINMCE_00330	CDS	hypothetical protein
+IPIINMCE_00330	gene
+IPIINMCE_00331	CDS	hypothetical protein
+IPIINMCE_00331	gene
+IPIINMCE_00332	CDS	hypothetical protein
+IPIINMCE_00332	gene
+IPIINMCE_00333	CDS	gltX_1	6.1.1.17	Glutamate--tRNA ligase
+IPIINMCE_00333	gene	gltX_1
+IPIINMCE_00334	CDS	hypothetical protein
+IPIINMCE_00334	gene
+IPIINMCE_00335	CDS	lysC	2.7.2.4	Aspartokinase
+IPIINMCE_00335	gene	lysC
+IPIINMCE_00336	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+IPIINMCE_00336	gene	cobO
+IPIINMCE_00337	CDS	cbiA	6.3.5.11	Cobyrinate a,c-diamide synthase
+IPIINMCE_00337	gene	cbiA
+IPIINMCE_00338	CDS	cbiL	2.1.1.151	Cobalt-precorrin-2 C(20)-methyltransferase
+IPIINMCE_00338	gene	cbiL
+IPIINMCE_00339	CDS	hypothetical protein
+IPIINMCE_00339	gene
+IPIINMCE_00340	CDS	exbD_1	Biopolymer transport protein ExbD
+IPIINMCE_00340	gene	exbD_1
+IPIINMCE_00341	CDS	exbB_1	Biopolymer transport protein ExbB
+IPIINMCE_00341	gene	exbB_1
+IPIINMCE_00342	CDS	hypothetical protein
+IPIINMCE_00342	gene
+IPIINMCE_00343	CDS	hypothetical protein
+IPIINMCE_00343	gene
+IPIINMCE_00344	CDS	hypothetical protein
+IPIINMCE_00344	gene
+IPIINMCE_00345	CDS	hypothetical protein
+IPIINMCE_00345	gene
+IPIINMCE_00346	CDS	hypothetical protein
+IPIINMCE_00346	gene
+IPIINMCE_00347	CDS	hypothetical protein
+IPIINMCE_00347	gene
+IPIINMCE_00348	CDS	putP	Sodium/proline symporter
+IPIINMCE_00348	gene	putP
+IPIINMCE_00349	CDS	GTP cyclohydrolase 1 type 2 
+IPIINMCE_00349	gene
+IPIINMCE_00350	CDS	trmK	2.1.1.217	tRNA (adenine(22)-N(1))-methyltransferase
+IPIINMCE_00350	gene	trmK
+IPIINMCE_00351	tRNA	tRNA-Met(cat)
+IPIINMCE_00351	gene
+IPIINMCE_00352	CDS	sigA_1	RNA polymerase sigma factor SigA
+IPIINMCE_00352	gene	sigA_1
+IPIINMCE_00353	CDS	dnaG	2.7.7.-	DNA primase
+IPIINMCE_00353	gene	dnaG
+IPIINMCE_00354	CDS	hypothetical protein
+IPIINMCE_00354	gene
+IPIINMCE_00355	CDS	uppP	3.6.1.27	Undecaprenyl-diphosphatase
+IPIINMCE_00355	gene	uppP
+IPIINMCE_00356	CDS	hypothetical protein
+IPIINMCE_00356	gene
+IPIINMCE_00357	CDS	patA_1	2.6.1.-	Putative N-acetyl-LL-diaminopimelate aminotransferase
+IPIINMCE_00357	gene	patA_1
+IPIINMCE_00358	CDS	Flavodoxin
+IPIINMCE_00358	gene
+IPIINMCE_00359	CDS	Flavodoxin
+IPIINMCE_00359	gene
+IPIINMCE_00360	CDS	hypothetical protein
+IPIINMCE_00360	gene
+IPIINMCE_00361	CDS	glnS	6.1.1.18	Glutamine--tRNA ligase
+IPIINMCE_00361	gene	glnS
+IPIINMCE_00362	CDS	4.3.2.3	Ureidoglycolate lyase
+IPIINMCE_00362	gene
+IPIINMCE_00363	CDS	leuS	6.1.1.4	Leucine--tRNA ligase
+IPIINMCE_00363	gene	leuS
+IPIINMCE_00364	CDS	ydhD	3.2.-.-	Putative sporulation-specific glycosylase YdhD
+IPIINMCE_00364	gene	ydhD
+IPIINMCE_00365	CDS	lgt	2.4.99.-	Prolipoprotein diacylglyceryl transferase
+IPIINMCE_00365	gene	lgt
+IPIINMCE_00366	CDS	sfsA	Sugar fermentation stimulation protein A
+IPIINMCE_00366	gene	sfsA
+IPIINMCE_00367	CDS	ychF	Ribosome-binding ATPase YchF
+IPIINMCE_00367	gene	ychF
+IPIINMCE_00368	CDS	dapL	2.6.1.83	LL-diaminopimelate aminotransferase
+IPIINMCE_00368	gene	dapL
+IPIINMCE_00369	CDS	sipT	3.4.21.89	Signal peptidase I T
+IPIINMCE_00369	gene	sipT
+IPIINMCE_00370	CDS	glpX	3.1.3.11	Fructose-1,6-bisphosphatase class 2
+IPIINMCE_00370	gene	glpX
+IPIINMCE_00371	CDS	hypothetical protein
+IPIINMCE_00371	gene
+IPIINMCE_00372	CDS	ftsL_2	Cell division protein FtsL
+IPIINMCE_00372	gene	ftsL_2
+IPIINMCE_00373	CDS	yugI	General stress protein 13
+IPIINMCE_00373	gene	yugI
+IPIINMCE_00374	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+IPIINMCE_00374	gene	ppx_1
+IPIINMCE_00375	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+IPIINMCE_00375	gene	tilS
+IPIINMCE_00376	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+IPIINMCE_00376	gene	hpt
+IPIINMCE_00377	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+IPIINMCE_00377	gene	ftsH
+IPIINMCE_00378	CDS	rplM	50S ribosomal protein L13
+IPIINMCE_00378	gene	rplM
+IPIINMCE_00379	CDS	rpsI	30S ribosomal protein S9
+IPIINMCE_00379	gene	rpsI
+IPIINMCE_00380	CDS	hypothetical protein
+IPIINMCE_00380	gene
+IPIINMCE_00381	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+IPIINMCE_00381	gene
+IPIINMCE_00382	CDS	1.1.1.38	NAD-dependent malic enzyme
+IPIINMCE_00382	gene
+IPIINMCE_00383	CDS	cca	2.7.7.72	CCA-adding enzyme
+IPIINMCE_00383	gene	cca
+IPIINMCE_00384	CDS	spoVD	Stage V sporulation protein D
+IPIINMCE_00384	gene	spoVD
+IPIINMCE_00385	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+IPIINMCE_00385	gene	fhs
+IPIINMCE_00386	CDS	folD	Bifunctional protein FolD protein
+IPIINMCE_00386	gene	folD
+IPIINMCE_00387	CDS	mscS	Small-conductance mechanosensitive channel
+IPIINMCE_00387	gene	mscS
+IPIINMCE_00388	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+IPIINMCE_00388	gene	ecfA1_1
+IPIINMCE_00389	CDS	ecfA2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+IPIINMCE_00389	gene	ecfA2
+IPIINMCE_00390	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+IPIINMCE_00390	gene	ecfT_1
+IPIINMCE_00391	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+IPIINMCE_00391	gene	queF
+IPIINMCE_00392	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+IPIINMCE_00392	gene	ppx_2
+IPIINMCE_00393	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+IPIINMCE_00393	gene	gppA
+IPIINMCE_00394	CDS	ppk	2.7.4.1	Polyphosphate kinase
+IPIINMCE_00394	gene	ppk
+IPIINMCE_00395	CDS	yocH_2	Cell wall-binding protein YocH
+IPIINMCE_00395	gene	yocH_2
+IPIINMCE_00396	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+IPIINMCE_00396	gene	lspA
+IPIINMCE_00397	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+IPIINMCE_00397	gene	rluD_1
+IPIINMCE_00398	CDS	3.4.11.-	putative aminopeptidase
+IPIINMCE_00398	gene
+IPIINMCE_00399	tmRNA	ssrA	transfer-messenger RNA, SsrA
+IPIINMCE_00399	gene	ssrA
+IPIINMCE_00400	CDS	trxA_2	Thioredoxin
+IPIINMCE_00400	gene	trxA_2
+IPIINMCE_00401	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+IPIINMCE_00401	gene	thiM
+IPIINMCE_00402	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+IPIINMCE_00402	gene	thiE
+IPIINMCE_00403	CDS	alsT_1	Amino-acid carrier protein AlsT
+IPIINMCE_00403	gene	alsT_1
+IPIINMCE_00404	CDS	ideR	Iron-dependent repressor IdeR
+IPIINMCE_00404	gene	ideR
+IPIINMCE_00405	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+IPIINMCE_00405	gene	metQ_1
+IPIINMCE_00406	CDS	hypothetical protein
+IPIINMCE_00406	gene
+IPIINMCE_00407	CDS	hypothetical protein
+IPIINMCE_00407	gene
+IPIINMCE_00408	CDS	hypothetical protein
+IPIINMCE_00408	gene
+IPIINMCE_00409	CDS	hypothetical protein
+IPIINMCE_00409	gene
+IPIINMCE_00410	CDS	hypothetical protein
+IPIINMCE_00410	gene
+IPIINMCE_00411	CDS	hypothetical protein
+IPIINMCE_00411	gene
+IPIINMCE_00412	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+IPIINMCE_00412	gene	rpoC
+IPIINMCE_00413	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+IPIINMCE_00413	gene	rpoB
+IPIINMCE_00414	CDS	rubA	Rubredoxin
+IPIINMCE_00414	gene	rubA
+IPIINMCE_00415	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+IPIINMCE_00415	gene	dfx
+IPIINMCE_00416	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+IPIINMCE_00416	gene	cfiB
+IPIINMCE_00417	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+IPIINMCE_00417	gene	ldhB_1
+IPIINMCE_00418	CDS	hypothetical protein
+IPIINMCE_00418	gene
+IPIINMCE_00419	CDS	hypothetical protein
+IPIINMCE_00419	gene
+IPIINMCE_00420	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+IPIINMCE_00420	gene	oppF_1
+IPIINMCE_00421	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+IPIINMCE_00421	gene	oppD_2
+IPIINMCE_00422	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+IPIINMCE_00422	gene	gsiD_1
+IPIINMCE_00423	CDS	nikB_1	Nickel transport system permease protein NikB
+IPIINMCE_00423	gene	nikB_1
+IPIINMCE_00424	CDS	cmoM	2.1.1.-	tRNA 5-carboxymethoxyuridine methyltransferase
+IPIINMCE_00424	gene	cmoM
+IPIINMCE_00425	CDS	nikA_1	Nickel-binding periplasmic protein
+IPIINMCE_00425	gene	nikA_1
+IPIINMCE_00426	CDS	fyuA	Pesticin receptor
+IPIINMCE_00426	gene	fyuA
+IPIINMCE_00427	CDS	hypothetical protein
+IPIINMCE_00427	gene
+IPIINMCE_00428	CDS	hypothetical protein
+IPIINMCE_00428	gene
+IPIINMCE_00429	CDS	yheH	3.6.3.-	putative multidrug resistance ABC transporter ATP-binding/permease protein YheH
+IPIINMCE_00429	gene	yheH
+IPIINMCE_00430	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+IPIINMCE_00430	gene	waaA
+IPIINMCE_00431	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+IPIINMCE_00431	gene	lpxK
+IPIINMCE_00432	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+IPIINMCE_00432	gene	kdsB
+IPIINMCE_00433	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+IPIINMCE_00433	gene	kdsA
+IPIINMCE_00434	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+IPIINMCE_00434	gene	kdsD
+IPIINMCE_00435	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+IPIINMCE_00435	gene	kdsC
+IPIINMCE_00436	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+IPIINMCE_00436	gene
+IPIINMCE_00437	CDS	hypothetical protein
+IPIINMCE_00437	gene
+IPIINMCE_00438	CDS	lptD_1	LPS-assembly protein LptD
+IPIINMCE_00438	gene	lptD_1
+IPIINMCE_00439	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+IPIINMCE_00439	gene	lptB
+IPIINMCE_00440	CDS	hypothetical protein
+IPIINMCE_00440	gene
+IPIINMCE_00441	CDS	smc_1	Chromosome partition protein Smc
+IPIINMCE_00441	gene	smc_1
+IPIINMCE_00442	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+IPIINMCE_00442	gene	yqgF
+IPIINMCE_00443	tRNA	tRNA-Pro(tgg)
+IPIINMCE_00443	gene
+IPIINMCE_00444	tRNA	tRNA-Arg(tct)
+IPIINMCE_00444	gene
+IPIINMCE_00445	CDS	sigA_2	RNA polymerase sigma factor SigA
+IPIINMCE_00445	gene	sigA_2
+IPIINMCE_00446	CDS	rplS	50S ribosomal protein L19
+IPIINMCE_00446	gene	rplS
+IPIINMCE_00447	CDS	hypothetical protein
+IPIINMCE_00447	gene
+IPIINMCE_00448	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+IPIINMCE_00448	gene	trmL
+IPIINMCE_00449	CDS	hypothetical protein
+IPIINMCE_00449	gene
+IPIINMCE_00450	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+IPIINMCE_00450	gene	murB_1
+IPIINMCE_00451	CDS	groS	10 kDa chaperonin
+IPIINMCE_00451	gene	groS
+IPIINMCE_00452	CDS	groL	60 kDa chaperonin
+IPIINMCE_00452	gene	groL
+IPIINMCE_00453	CDS	hypothetical protein
+IPIINMCE_00453	gene
+IPIINMCE_00454	CDS	hypothetical protein
+IPIINMCE_00454	gene
+IPIINMCE_00455	CDS	hypothetical protein
+IPIINMCE_00455	gene
+IPIINMCE_00456	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+IPIINMCE_00456	gene	cobT_1
+IPIINMCE_00457	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+IPIINMCE_00457	gene	cobT_2
+IPIINMCE_00458	CDS	hypothetical protein
+IPIINMCE_00458	gene
+IPIINMCE_00459	tRNA	tRNA-Gly(gcc)
+IPIINMCE_00459	gene
+IPIINMCE_00460	tRNA	tRNA-Asn(gtt)
+IPIINMCE_00460	gene
+IPIINMCE_00461	tRNA	tRNA-Gln(ctg)
+IPIINMCE_00461	gene
+IPIINMCE_00462	tRNA	tRNA-Lys(ttt)
+IPIINMCE_00462	gene
+IPIINMCE_00463	tRNA	tRNA-Glu(ttc)
+IPIINMCE_00463	gene
+IPIINMCE_00464	tRNA	tRNA-Val(tac)
+IPIINMCE_00464	gene
+IPIINMCE_00465	tRNA	tRNA-Asp(gtc)
+IPIINMCE_00465	gene
+IPIINMCE_00466	tRNA	tRNA-Phe(gaa)
+IPIINMCE_00466	gene
+IPIINMCE_00467	tRNA	tRNA-Leu(gag)
+IPIINMCE_00467	gene
+IPIINMCE_00468	tRNA	tRNA-Leu(cag)
+IPIINMCE_00468	gene
+IPIINMCE_00469	CDS	ktrB	Ktr system potassium uptake protein B
+IPIINMCE_00469	gene	ktrB
+IPIINMCE_00470	CDS	ktrA	Ktr system potassium uptake protein A
+IPIINMCE_00470	gene	ktrA
+IPIINMCE_00471	CDS	3.1.-.-	Putative esterase
+IPIINMCE_00471	gene
+IPIINMCE_00472	CDS	murI	5.1.1.3	Glutamate racemase
+IPIINMCE_00472	gene	murI
+IPIINMCE_00473	CDS	hypothetical protein
+IPIINMCE_00473	gene
+IPIINMCE_00474	CDS	hypothetical protein
+IPIINMCE_00474	gene
+IPIINMCE_00475	CDS	rpmB	50S ribosomal protein L28
+IPIINMCE_00475	gene	rpmB
+IPIINMCE_00476	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+IPIINMCE_00476	gene	recG
+IPIINMCE_00477	CDS	hypothetical protein
+IPIINMCE_00477	gene
+IPIINMCE_00478	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+IPIINMCE_00478	gene	guaA
+IPIINMCE_00479	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+IPIINMCE_00479	gene	pyrE_2
+IPIINMCE_00480	CDS	hypothetical protein
+IPIINMCE_00480	gene
+IPIINMCE_00481	CDS	hypothetical protein
+IPIINMCE_00481	gene
+IPIINMCE_00482	CDS	hypothetical protein
+IPIINMCE_00482	gene
+IPIINMCE_00483	tRNA	tRNA-Ser(gct)
+IPIINMCE_00483	gene
+IPIINMCE_00484	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+IPIINMCE_00484	gene	ddh
+IPIINMCE_00485	CDS	hypothetical protein
+IPIINMCE_00485	gene
+IPIINMCE_00486	CDS	comEC_1	ComE operon protein 3
+IPIINMCE_00486	gene	comEC_1
+IPIINMCE_00487	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+IPIINMCE_00487	gene	nnr
+IPIINMCE_00488	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+IPIINMCE_00488	gene	acpS
+IPIINMCE_00489	CDS	rpsT	30S ribosomal protein S20
+IPIINMCE_00489	gene	rpsT
+IPIINMCE_00490	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+IPIINMCE_00490	gene	purD
+IPIINMCE_00491	CDS	purH	Bifunctional purine biosynthesis protein PurH
+IPIINMCE_00491	gene	purH
+IPIINMCE_00492	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+IPIINMCE_00492	gene	purN
+IPIINMCE_00493	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+IPIINMCE_00493	gene	purM
+IPIINMCE_00494	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+IPIINMCE_00494	gene	purF_2
+IPIINMCE_00495	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+IPIINMCE_00495	gene	purC
+IPIINMCE_00496	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+IPIINMCE_00496	gene	purE_1
+IPIINMCE_00497	CDS	hypothetical protein
+IPIINMCE_00497	gene
+IPIINMCE_00498	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+IPIINMCE_00498	gene	dus
+IPIINMCE_00499	CDS	tcyJ	L-cystine-binding protein TcyJ
+IPIINMCE_00499	gene	tcyJ
+IPIINMCE_00500	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+IPIINMCE_00500	gene	nfrA2
+IPIINMCE_00501	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+IPIINMCE_00501	gene	glnM
+IPIINMCE_00502	CDS	glnP_2	Glutamine transport system permease protein GlnP
+IPIINMCE_00502	gene	glnP_2
+IPIINMCE_00503	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+IPIINMCE_00503	gene	glnQ_2
+IPIINMCE_00504	CDS	glnH_1	ABC transporter glutamine-binding protein GlnH
+IPIINMCE_00504	gene	glnH_1
+IPIINMCE_00505	CDS	hypothetical protein
+IPIINMCE_00505	gene
+IPIINMCE_00506	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+IPIINMCE_00506	gene	patB
+IPIINMCE_00507	CDS	yrrB	TPR repeat-containing protein YrrB
+IPIINMCE_00507	gene	yrrB
+IPIINMCE_00508	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+IPIINMCE_00508	gene	ydfG
+IPIINMCE_00509	tRNA	tRNA-Thr(cgt)
+IPIINMCE_00509	gene
+IPIINMCE_00510	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+IPIINMCE_00510	gene	sodA
+IPIINMCE_00511	CDS	hypothetical protein
+IPIINMCE_00511	gene
+IPIINMCE_00512	CDS	recR	Recombination protein RecR
+IPIINMCE_00512	gene	recR
+IPIINMCE_00513	CDS	Nucleoid-associated protein
+IPIINMCE_00513	gene
+IPIINMCE_00514	CDS	dnaX_1	2.7.7.7	DNA polymerase III subunit tau
+IPIINMCE_00514	gene	dnaX_1
+IPIINMCE_00515	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+IPIINMCE_00515	gene	fumC
+IPIINMCE_00516	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+IPIINMCE_00516	gene	murB_2
+IPIINMCE_00517	CDS	hypothetical protein
+IPIINMCE_00517	gene
+IPIINMCE_00518	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+IPIINMCE_00518	gene	miaB
+IPIINMCE_00519	CDS	mutS	DNA mismatch repair protein MutS
+IPIINMCE_00519	gene	mutS
+IPIINMCE_00520	CDS	mutL	DNA mismatch repair protein MutL
+IPIINMCE_00520	gene	mutL
+IPIINMCE_00521	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+IPIINMCE_00521	gene	rsmJ
+IPIINMCE_00522	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+IPIINMCE_00522	gene	miaA
+IPIINMCE_00523	CDS	hfq	RNA-binding protein Hfq
+IPIINMCE_00523	gene	hfq
+IPIINMCE_00524	CDS	hypothetical protein
+IPIINMCE_00524	gene
+IPIINMCE_00525	tRNA	tRNA-Val(gac)
+IPIINMCE_00525	gene
+IPIINMCE_00526	tRNA	tRNA-Asp(gtc)
+IPIINMCE_00526	gene
+IPIINMCE_00527	tRNA	tRNA-Gly(gcc)
+IPIINMCE_00527	gene
+IPIINMCE_00528	tRNA	tRNA-Cys(gca)
+IPIINMCE_00528	gene
+IPIINMCE_00529	tRNA	tRNA-Leu(taa)
+IPIINMCE_00529	gene
+IPIINMCE_00530	CDS	ybaK	4.2.-.-	Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+IPIINMCE_00530	gene	ybaK
+IPIINMCE_00531	CDS	recF_1	DNA replication and repair protein RecF
+IPIINMCE_00531	gene	recF_1
+IPIINMCE_00532	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+IPIINMCE_00532	gene	pyrB
+IPIINMCE_00533	CDS	pyrC	3.5.2.3	Dihydroorotase
+IPIINMCE_00533	gene	pyrC
+IPIINMCE_00534	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+IPIINMCE_00534	gene	carA
+IPIINMCE_00535	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+IPIINMCE_00535	gene	carB
+IPIINMCE_00536	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+IPIINMCE_00536	gene	pyrK
+IPIINMCE_00537	CDS	pyrDB	1.3.1.14	Dihydroorotate dehydrogenase B (NAD(+)), catalytic subunit
+IPIINMCE_00537	gene	pyrDB
+IPIINMCE_00538	CDS	dnaX_2	2.7.7.7	DNA polymerase III subunit gamma/tau
+IPIINMCE_00538	gene	dnaX_2
+IPIINMCE_00539	CDS	hypothetical protein
+IPIINMCE_00539	gene
+IPIINMCE_00540	CDS	yfiC_1	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+IPIINMCE_00540	gene	yfiC_1
+IPIINMCE_00541	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+IPIINMCE_00541	gene	mltG
+IPIINMCE_00542	CDS	yfiC_2	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+IPIINMCE_00542	gene	yfiC_2
+IPIINMCE_00543	CDS	ydcP	3.4.-.-	putative protease YdcP
+IPIINMCE_00543	gene	ydcP
+IPIINMCE_00544	CDS	hypothetical protein
+IPIINMCE_00544	gene
+IPIINMCE_00545	CDS	hypothetical protein
+IPIINMCE_00545	gene
+IPIINMCE_00546	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+IPIINMCE_00546	gene	pncB2
+IPIINMCE_00547	CDS	hypothetical protein
+IPIINMCE_00547	gene
+IPIINMCE_00548	CDS	hypothetical protein
+IPIINMCE_00548	gene
+IPIINMCE_00549	CDS	fliU	Flagellar biosynthetic protein FliU
+IPIINMCE_00549	gene	fliU
+IPIINMCE_00550	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+IPIINMCE_00550	gene	yfkJ
+IPIINMCE_00551	CDS	hypothetical protein
+IPIINMCE_00551	gene
+IPIINMCE_00552	CDS	hypothetical protein
+IPIINMCE_00552	gene
+IPIINMCE_00553	CDS	gspE	Putative type II secretion system protein E
+IPIINMCE_00553	gene	gspE
+IPIINMCE_00554	CDS	pilT	Twitching mobility protein
+IPIINMCE_00554	gene	pilT
+IPIINMCE_00555	CDS	gspF	Putative type II secretion system protein F
+IPIINMCE_00555	gene	gspF
+IPIINMCE_00556	CDS	hypothetical protein
+IPIINMCE_00556	gene
+IPIINMCE_00557	CDS	pheA	P-protein
+IPIINMCE_00557	gene	pheA
+IPIINMCE_00558	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+IPIINMCE_00558	gene	metQ_2
+IPIINMCE_00559	tRNA	tRNA-Ala(cgc)
+IPIINMCE_00559	gene
+IPIINMCE_00560	CDS	hypothetical protein
+IPIINMCE_00560	gene
+IPIINMCE_00561	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+IPIINMCE_00561	gene	queC
+IPIINMCE_00562	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+IPIINMCE_00562	gene	queD
+IPIINMCE_00563	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+IPIINMCE_00563	gene	queE
+IPIINMCE_00564	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+IPIINMCE_00564	gene	folE
+IPIINMCE_00565	CDS	hypothetical protein
+IPIINMCE_00565	gene
+IPIINMCE_00566	CDS	hypothetical protein
+IPIINMCE_00566	gene
+IPIINMCE_00567	CDS	hypothetical protein
+IPIINMCE_00567	gene
+IPIINMCE_00568	CDS	rnj	3.1.-.-	Ribonuclease J
+IPIINMCE_00568	gene	rnj
+IPIINMCE_00569	CDS	Putative universal stress protein
+IPIINMCE_00569	gene
+IPIINMCE_00570	CDS	hypothetical protein
+IPIINMCE_00570	gene
+IPIINMCE_00571	CDS	hypothetical protein
+IPIINMCE_00571	gene
+IPIINMCE_00572	CDS	hypothetical protein
+IPIINMCE_00572	gene
+IPIINMCE_00573	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+IPIINMCE_00573	gene	thiD
+IPIINMCE_00574	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+IPIINMCE_00574	gene	yfbR
+IPIINMCE_00575	CDS	hypothetical protein
+IPIINMCE_00575	gene
+IPIINMCE_00576	CDS	fieF	Ferrous-iron efflux pump FieF
+IPIINMCE_00576	gene	fieF
+IPIINMCE_00577	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+IPIINMCE_00577	gene	pgdS
+IPIINMCE_00578	CDS	3.5.1.111	2-oxoglutaramate amidase
+IPIINMCE_00578	gene
+IPIINMCE_00579	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+IPIINMCE_00579	gene	alaS
+IPIINMCE_00580	CDS	hypothetical protein
+IPIINMCE_00580	gene
+IPIINMCE_00581	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+IPIINMCE_00581	gene	yrrK
+IPIINMCE_00582	CDS	hypothetical protein
+IPIINMCE_00582	gene
+IPIINMCE_00583	CDS	yhaO	putative metallophosphoesterase YhaO
+IPIINMCE_00583	gene	yhaO
+IPIINMCE_00584	CDS	recF_2	DNA replication and repair protein RecF
+IPIINMCE_00584	gene	recF_2
+IPIINMCE_00585	CDS	hypothetical protein
+IPIINMCE_00585	gene
+IPIINMCE_00586	CDS	rpsB	30S ribosomal protein S2
+IPIINMCE_00586	gene	rpsB
+IPIINMCE_00587	CDS	tsf	Elongation factor Ts
+IPIINMCE_00587	gene	tsf
+IPIINMCE_00588	CDS	pyrH	2.7.4.22	Uridylate kinase
+IPIINMCE_00588	gene	pyrH
+IPIINMCE_00589	CDS	frr	Ribosome-recycling factor
+IPIINMCE_00589	gene	frr
+IPIINMCE_00590	CDS	hypothetical protein
+IPIINMCE_00590	gene
+IPIINMCE_00591	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+IPIINMCE_00591	gene	uppS
+IPIINMCE_00592	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+IPIINMCE_00592	gene	cdsA
+IPIINMCE_00593	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+IPIINMCE_00593	gene	dxr
+IPIINMCE_00594	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+IPIINMCE_00594	gene	rasP
+IPIINMCE_00595	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+IPIINMCE_00595	gene	ispG
+IPIINMCE_00596	CDS	proS	6.1.1.15	Proline--tRNA ligase
+IPIINMCE_00596	gene	proS
+IPIINMCE_00597	CDS	hypothetical protein
+IPIINMCE_00597	gene
+IPIINMCE_00598	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+IPIINMCE_00598	gene	recD2
+IPIINMCE_00599	CDS	hypothetical protein
+IPIINMCE_00599	gene
+IPIINMCE_00600	CDS	hypothetical protein
+IPIINMCE_00600	gene
+IPIINMCE_00601	CDS	polA	2.7.7.7	DNA polymerase I
+IPIINMCE_00601	gene	polA
+IPIINMCE_00602	CDS	hypothetical protein
+IPIINMCE_00602	gene
+IPIINMCE_00603	CDS	uvrB	UvrABC system protein B
+IPIINMCE_00603	gene	uvrB
+IPIINMCE_00604	CDS	hypothetical protein
+IPIINMCE_00604	gene
+IPIINMCE_00605	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+IPIINMCE_00605	gene	gatB
+IPIINMCE_00606	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+IPIINMCE_00606	gene	gatA
+IPIINMCE_00607	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+IPIINMCE_00607	gene	gatC
+IPIINMCE_00608	CDS	ligA	6.5.1.2	DNA ligase
+IPIINMCE_00608	gene	ligA
+IPIINMCE_00609	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+IPIINMCE_00609	gene	pcrA
+IPIINMCE_00610	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+IPIINMCE_00610	gene	ppaC
+IPIINMCE_00611	CDS	bepE	Efflux pump membrane transporter BepE
+IPIINMCE_00611	gene	bepE
+IPIINMCE_00612	CDS	bepF	Efflux pump periplasmic linker BepF
+IPIINMCE_00612	gene	bepF
+IPIINMCE_00613	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+IPIINMCE_00613	gene	tabA
+IPIINMCE_00614	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+IPIINMCE_00614	gene	ydjZ_2
+IPIINMCE_00615	CDS	thrC	4.2.3.1	Threonine synthase
+IPIINMCE_00615	gene	thrC
+IPIINMCE_00616	tRNA	tRNA-Lys(ctt)
+IPIINMCE_00616	gene
+IPIINMCE_00617	tRNA	tRNA-Arg(ccg)
+IPIINMCE_00617	gene
+IPIINMCE_00618	CDS	alr	5.1.1.1	Alanine racemase
+IPIINMCE_00618	gene	alr
+IPIINMCE_00619	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+IPIINMCE_00619	gene	hemN
+IPIINMCE_00620	CDS	lepA	3.6.5.-	Elongation factor 4
+IPIINMCE_00620	gene	lepA
+IPIINMCE_00621	CDS	yicL	putative inner membrane transporter YicL
+IPIINMCE_00621	gene	yicL
+IPIINMCE_00622	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+IPIINMCE_00622	gene	sufU
+IPIINMCE_00623	CDS	hypothetical protein
+IPIINMCE_00623	gene
+IPIINMCE_00624	CDS	hypothetical protein
+IPIINMCE_00624	gene
+IPIINMCE_00625	CDS	hypothetical protein
+IPIINMCE_00625	gene
+IPIINMCE_00626	CDS	hypothetical protein
+IPIINMCE_00626	gene
+IPIINMCE_00627	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+IPIINMCE_00627	gene	polC_1
+IPIINMCE_00628	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+IPIINMCE_00628	gene	glyQ
+IPIINMCE_00629	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+IPIINMCE_00629	gene	glyS
+IPIINMCE_00630	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+IPIINMCE_00630	gene	ynhG
+IPIINMCE_00631	CDS	hypothetical protein
+IPIINMCE_00631	gene
+IPIINMCE_00632	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+IPIINMCE_00632	gene	cobB
+IPIINMCE_00633	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+IPIINMCE_00633	gene	rluD_2
+IPIINMCE_00634	CDS	hypothetical protein
+IPIINMCE_00634	gene
+IPIINMCE_00635	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+IPIINMCE_00635	gene	cpdA_1
+IPIINMCE_00636	CDS	hypothetical protein
+IPIINMCE_00636	gene
+IPIINMCE_00637	CDS	fliY_2	L-cystine-binding protein FliY
+IPIINMCE_00637	gene	fliY_2
+IPIINMCE_00638	CDS	artQ	Arginine transport system permease protein ArtQ
+IPIINMCE_00638	gene	artQ
+IPIINMCE_00639	CDS	occP	Octopine permease ATP-binding protein P
+IPIINMCE_00639	gene	occP
+IPIINMCE_00640	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+IPIINMCE_00640	gene	loiP
+IPIINMCE_00641	CDS	hypothetical protein
+IPIINMCE_00641	gene
+IPIINMCE_00642	rRNA	16S ribosomal RNA
+IPIINMCE_00642	gene
+IPIINMCE_00643	tRNA	tRNA-Ile(gat)
+IPIINMCE_00643	gene
+IPIINMCE_00644	tRNA	tRNA-Ala(tgc)
+IPIINMCE_00644	gene
+IPIINMCE_00645	rRNA	23S ribosomal RNA
+IPIINMCE_00645	gene
+IPIINMCE_00646	rRNA	5S ribosomal RNA
+IPIINMCE_00646	gene
+IPIINMCE_00647	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+IPIINMCE_00647	gene	mkl
+IPIINMCE_00648	CDS	hypothetical protein
+IPIINMCE_00648	gene
+IPIINMCE_00649	CDS	tolC	Outer membrane protein TolC
+IPIINMCE_00649	gene	tolC
+IPIINMCE_00650	CDS	hypothetical protein
+IPIINMCE_00650	gene
+IPIINMCE_00651	CDS	fliA	RNA polymerase sigma factor FliA
+IPIINMCE_00651	gene	fliA
+IPIINMCE_00652	CDS	hypothetical protein
+IPIINMCE_00652	gene
+IPIINMCE_00653	CDS	bamA	Outer membrane protein assembly factor BamA
+IPIINMCE_00653	gene	bamA
+IPIINMCE_00654	CDS	hypothetical protein
+IPIINMCE_00654	gene
+IPIINMCE_00655	CDS	hypothetical protein
+IPIINMCE_00655	gene
+IPIINMCE_00656	CDS	hypothetical protein
+IPIINMCE_00656	gene
+IPIINMCE_00657	CDS	hypothetical protein
+IPIINMCE_00657	gene
+IPIINMCE_00658	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+IPIINMCE_00658	gene	lpxD
+IPIINMCE_00659	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+IPIINMCE_00659	gene
+IPIINMCE_00660	CDS	hypothetical protein
+IPIINMCE_00660	gene
+IPIINMCE_00661	CDS	hypothetical protein
+IPIINMCE_00661	gene
+IPIINMCE_00662	CDS	udk	2.7.1.48	Uridine kinase
+IPIINMCE_00662	gene	udk
+IPIINMCE_00663	CDS	ahpF	1.6.99.3	NADH dehydrogenase
+IPIINMCE_00663	gene	ahpF
+IPIINMCE_00664	CDS	nth	4.2.99.18	Endonuclease III
+IPIINMCE_00664	gene	nth
+IPIINMCE_00665	CDS	hypothetical protein
+IPIINMCE_00665	gene
+IPIINMCE_00666	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+IPIINMCE_00666	gene	pncA
+IPIINMCE_00667	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+IPIINMCE_00667	gene	thiL
+IPIINMCE_00668	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+IPIINMCE_00668	gene	gpmA
+IPIINMCE_00669	CDS	hypothetical protein
+IPIINMCE_00669	gene
+IPIINMCE_00670	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+IPIINMCE_00670	gene	tsaE
+IPIINMCE_00671	CDS	rpsE	30S ribosomal protein S5
+IPIINMCE_00671	gene	rpsE
+IPIINMCE_00672	CDS	rpmD	50S ribosomal protein L30
+IPIINMCE_00672	gene	rpmD
+IPIINMCE_00673	CDS	rplO	50S ribosomal protein L15
+IPIINMCE_00673	gene	rplO
+IPIINMCE_00674	CDS	secY	Protein translocase subunit SecY
+IPIINMCE_00674	gene	secY
+IPIINMCE_00675	CDS	adk	2.7.4.3	Adenylate kinase
+IPIINMCE_00675	gene	adk
+IPIINMCE_00676	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+IPIINMCE_00676	gene	map
+IPIINMCE_00677	CDS	infA	Translation initiation factor IF-1
+IPIINMCE_00677	gene	infA
+IPIINMCE_00678	CDS	rpsM	30S ribosomal protein S13
+IPIINMCE_00678	gene	rpsM
+IPIINMCE_00679	CDS	rpsK	30S ribosomal protein S11
+IPIINMCE_00679	gene	rpsK
+IPIINMCE_00680	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+IPIINMCE_00680	gene	rpoA
+IPIINMCE_00681	CDS	rplQ	50S ribosomal protein L17
+IPIINMCE_00681	gene	rplQ
+IPIINMCE_00682	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+IPIINMCE_00682	gene	polC_2
+IPIINMCE_00683	CDS	ribN	Riboflavin transporter
+IPIINMCE_00683	gene	ribN
+IPIINMCE_00684	CDS	hypothetical protein
+IPIINMCE_00684	gene
+IPIINMCE_00685	CDS	hypothetical protein
+IPIINMCE_00685	gene
+IPIINMCE_00686	tRNA	tRNA-Ser(tga)
+IPIINMCE_00686	gene
+IPIINMCE_00687	CDS	tig	5.2.1.8	Trigger factor
+IPIINMCE_00687	gene	tig
+IPIINMCE_00688	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+IPIINMCE_00688	gene	clpP
+IPIINMCE_00689	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+IPIINMCE_00689	gene	clpX
+IPIINMCE_00690	CDS	lon1	3.4.21.53	Lon protease 1
+IPIINMCE_00690	gene	lon1
+IPIINMCE_00691	CDS	engB	putative GTP-binding protein EngB
+IPIINMCE_00691	gene	engB
+IPIINMCE_00692	CDS	hypothetical protein
+IPIINMCE_00692	gene
+IPIINMCE_00693	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+IPIINMCE_00693	gene	mtnW
+IPIINMCE_00694	CDS	2.4.-.-	putative glycosyltransferase
+IPIINMCE_00694	gene
+IPIINMCE_00695	CDS	hypothetical protein
+IPIINMCE_00695	gene
+IPIINMCE_00696	CDS	hypothetical protein
+IPIINMCE_00696	gene
+IPIINMCE_00697	CDS	hypothetical protein
+IPIINMCE_00697	gene
+IPIINMCE_00698	CDS	hypothetical protein
+IPIINMCE_00698	gene
+IPIINMCE_00699	CDS	hypothetical protein
+IPIINMCE_00699	gene
+IPIINMCE_00700	CDS	hypothetical protein
+IPIINMCE_00700	gene
+IPIINMCE_00701	CDS	ugd	1.1.1.22	UDP-glucose 6-dehydrogenase
+IPIINMCE_00701	gene	ugd
+IPIINMCE_00702	CDS	hypothetical protein
+IPIINMCE_00702	gene
+IPIINMCE_00703	CDS	gumD	2.7.8.31	UDP-glucose:undecaprenyl-phosphate glucose-1-phosphate transferase
+IPIINMCE_00703	gene	gumD
+IPIINMCE_00704	CDS	glf	5.4.99.9	UDP-galactopyranose mutase
+IPIINMCE_00704	gene	glf
+IPIINMCE_00705	CDS	hypothetical protein
+IPIINMCE_00705	gene
+IPIINMCE_00706	CDS	hypothetical protein
+IPIINMCE_00706	gene
+IPIINMCE_00707	CDS	hypothetical protein
+IPIINMCE_00707	gene
+IPIINMCE_00708	CDS	hypothetical protein
+IPIINMCE_00708	gene
+IPIINMCE_00709	CDS	hypothetical protein
+IPIINMCE_00709	gene
+IPIINMCE_00710	CDS	hypothetical protein
+IPIINMCE_00710	gene
+IPIINMCE_00711	CDS	flr	Flavoredoxin
+IPIINMCE_00711	gene	flr
+IPIINMCE_00712	CDS	hypothetical protein
+IPIINMCE_00712	gene
+IPIINMCE_00713	CDS	hypothetical protein
+IPIINMCE_00713	gene
+IPIINMCE_00714	CDS	perR_1	Peroxide operon regulator
+IPIINMCE_00714	gene	perR_1
+IPIINMCE_00715	CDS	hypothetical protein
+IPIINMCE_00715	gene
+IPIINMCE_00716	CDS	hypothetical protein
+IPIINMCE_00716	gene
+IPIINMCE_00717	CDS	hypothetical protein
+IPIINMCE_00717	gene
+IPIINMCE_00718	CDS	hypothetical protein
+IPIINMCE_00718	gene
+IPIINMCE_00719	CDS	htpX_2	3.4.24.-	Protease HtpX
+IPIINMCE_00719	gene	htpX_2
+IPIINMCE_00720	CDS	trkH	Trk system potassium uptake protein TrkH
+IPIINMCE_00720	gene	trkH
+IPIINMCE_00721	CDS	trkA	Trk system potassium uptake protein TrkA
+IPIINMCE_00721	gene	trkA
+IPIINMCE_00722	CDS	hypothetical protein
+IPIINMCE_00722	gene
+IPIINMCE_00723	CDS	epsJ_1	2.4.-.-	putative glycosyltransferase EpsJ
+IPIINMCE_00723	gene	epsJ_1
+IPIINMCE_00724	CDS	epsH_1	2.4.-.-	Putative glycosyltransferase EpsH
+IPIINMCE_00724	gene	epsH_1
+IPIINMCE_00725	CDS	epsJ_2	2.4.-.-	putative glycosyltransferase EpsJ
+IPIINMCE_00725	gene	epsJ_2
+IPIINMCE_00726	CDS	epsJ_3	2.4.-.-	putative glycosyltransferase EpsJ
+IPIINMCE_00726	gene	epsJ_3
+IPIINMCE_00727	CDS	tagH	3.6.3.40	Teichoic acids export ATP-binding protein TagH
+IPIINMCE_00727	gene	tagH
+IPIINMCE_00728	CDS	kpsM	Polysialic acid transport protein KpsM
+IPIINMCE_00728	gene	kpsM
+IPIINMCE_00729	CDS	glfT2	2.4.1.288	Galactofuranosyltransferase GlfT2
+IPIINMCE_00729	gene	glfT2
+IPIINMCE_00730	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+IPIINMCE_00730	gene	pfkA
+IPIINMCE_00731	CDS	hypothetical protein
+IPIINMCE_00731	gene
+IPIINMCE_00732	CDS	aroL	2.7.1.71	Shikimate kinase 2
+IPIINMCE_00732	gene	aroL
+IPIINMCE_00733	CDS	hypothetical protein
+IPIINMCE_00733	gene
+IPIINMCE_00734	CDS	hypothetical protein
+IPIINMCE_00734	gene
+IPIINMCE_00735	CDS	hypothetical protein
+IPIINMCE_00735	gene
+IPIINMCE_00736	CDS	hypothetical protein
+IPIINMCE_00736	gene
+IPIINMCE_00737	CDS	hypothetical protein
+IPIINMCE_00737	gene
+IPIINMCE_00738	CDS	folA	1.5.1.3	Dihydrofolate reductase
+IPIINMCE_00738	gene	folA
+IPIINMCE_00739	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+IPIINMCE_00739	gene	thyA1
+IPIINMCE_00740	CDS	hypothetical protein
+IPIINMCE_00740	gene
+IPIINMCE_00741	CDS	lolD	3.6.3.-	Lipoprotein-releasing system ATP-binding protein LolD
+IPIINMCE_00741	gene	lolD
+IPIINMCE_00742	CDS	hypothetical protein
+IPIINMCE_00742	gene
+IPIINMCE_00743	CDS	hypothetical protein
+IPIINMCE_00743	gene
+IPIINMCE_00744	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+IPIINMCE_00744	gene	mnmE
+IPIINMCE_00745	CDS	hypothetical protein
+IPIINMCE_00745	gene
+IPIINMCE_00746	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+IPIINMCE_00746	gene	cadA
+IPIINMCE_00747	CDS	hypothetical protein
+IPIINMCE_00747	gene
+IPIINMCE_00748	CDS	hypothetical protein
+IPIINMCE_00748	gene
+IPIINMCE_00749	CDS	hypothetical protein
+IPIINMCE_00749	gene
+IPIINMCE_00750	CDS	hypothetical protein
+IPIINMCE_00750	gene
+IPIINMCE_00751	CDS	sdpR	Transcriptional repressor SdpR
+IPIINMCE_00751	gene	sdpR
+IPIINMCE_00752	CDS	hypothetical protein
+IPIINMCE_00752	gene
+IPIINMCE_00753	CDS	dinB	2.7.7.7	DNA polymerase IV
+IPIINMCE_00753	gene	dinB
+IPIINMCE_00754	CDS	pepT	3.4.11.4	Peptidase T
+IPIINMCE_00754	gene	pepT
+IPIINMCE_00755	CDS	hypothetical protein
+IPIINMCE_00755	gene
+IPIINMCE_00756	CDS	hypothetical protein
+IPIINMCE_00756	gene
+IPIINMCE_00757	CDS	hypothetical protein
+IPIINMCE_00757	gene
+IPIINMCE_00758	CDS	hypothetical protein
+IPIINMCE_00758	gene
+IPIINMCE_00759	CDS	hypothetical protein
+IPIINMCE_00759	gene
+IPIINMCE_00760	CDS	hypothetical protein
+IPIINMCE_00760	gene
+IPIINMCE_00761	CDS	hypothetical protein
+IPIINMCE_00761	gene
+IPIINMCE_00762	CDS	hypothetical protein
+IPIINMCE_00762	gene
+IPIINMCE_00763	CDS	hypothetical protein
+IPIINMCE_00763	gene
+IPIINMCE_00764	CDS	hypothetical protein
+IPIINMCE_00764	gene
+IPIINMCE_00765	CDS	hypothetical protein
+IPIINMCE_00765	gene
+IPIINMCE_00766	CDS	hypothetical protein
+IPIINMCE_00766	gene
+IPIINMCE_00767	CDS	hypothetical protein
+IPIINMCE_00767	gene
+IPIINMCE_00768	CDS	hypothetical protein
+IPIINMCE_00768	gene
+IPIINMCE_00769	CDS	hypothetical protein
+IPIINMCE_00769	gene
+IPIINMCE_00770	CDS	hypothetical protein
+IPIINMCE_00770	gene
+IPIINMCE_00771	CDS	hypothetical protein
+IPIINMCE_00771	gene
+IPIINMCE_00772	CDS	hypothetical protein
+IPIINMCE_00772	gene
+IPIINMCE_00773	CDS	hypothetical protein
+IPIINMCE_00773	gene
+IPIINMCE_00774	CDS	hypothetical protein
+IPIINMCE_00774	gene
+IPIINMCE_00775	CDS	hypothetical protein
+IPIINMCE_00775	gene
+IPIINMCE_00776	CDS	xerC	Tyrosine recombinase XerC
+IPIINMCE_00776	gene	xerC
+IPIINMCE_00777	CDS	yneA	Cell division suppressor protein YneA
+IPIINMCE_00777	gene	yneA
+IPIINMCE_00778	CDS	lexA	3.4.21.88	LexA repressor
+IPIINMCE_00778	gene	lexA
+IPIINMCE_00779	CDS	cvfB	Conserved virulence factor B
+IPIINMCE_00779	gene	cvfB
+IPIINMCE_00780	CDS	rsfS	Ribosomal silencing factor RsfS
+IPIINMCE_00780	gene	rsfS
+IPIINMCE_00781	CDS	yvhJ	Putative transcriptional regulator YvhJ
+IPIINMCE_00781	gene	yvhJ
+IPIINMCE_00782	CDS	hypothetical protein
+IPIINMCE_00782	gene
+IPIINMCE_00783	CDS	nadD	2.7.7.18	putative nicotinate-nucleotide adenylyltransferase
+IPIINMCE_00783	gene	nadD
+IPIINMCE_00784	CDS	proB	2.7.2.11	Glutamate 5-kinase
+IPIINMCE_00784	gene	proB
+IPIINMCE_00785	CDS	yhbY	RNA-binding protein YhbY
+IPIINMCE_00785	gene	yhbY
+IPIINMCE_00786	CDS	obg	3.6.5.-	GTPase Obg
+IPIINMCE_00786	gene	obg
+IPIINMCE_00787	CDS	ctpB	3.4.21.102	Carboxy-terminal processing protease CtpB
+IPIINMCE_00787	gene	ctpB
+IPIINMCE_00788	CDS	envC	Murein hydrolase activator EnvC
+IPIINMCE_00788	gene	envC
+IPIINMCE_00789	CDS	ftsX	Cell division protein FtsX
+IPIINMCE_00789	gene	ftsX
+IPIINMCE_00790	CDS	ftsE	Cell division ATP-binding protein FtsE
+IPIINMCE_00790	gene	ftsE
+IPIINMCE_00791	CDS	dxs	2.2.1.7	1-deoxy-D-xylulose-5-phosphate synthase
+IPIINMCE_00791	gene	dxs
+IPIINMCE_00792	CDS	tktA	2.2.1.1	Transketolase 1
+IPIINMCE_00792	gene	tktA
+IPIINMCE_00793	CDS	hypothetical protein
+IPIINMCE_00793	gene
+IPIINMCE_00794	CDS	hypothetical protein
+IPIINMCE_00794	gene
+IPIINMCE_00795	CDS	prfB	Peptide chain release factor 2
+IPIINMCE_00795	gene	prfB
+IPIINMCE_00796	CDS	secA	Protein translocase subunit SecA
+IPIINMCE_00796	gene	secA
+IPIINMCE_00797	CDS	hypothetical protein
+IPIINMCE_00797	gene
+IPIINMCE_00798	CDS	hypothetical protein
+IPIINMCE_00798	gene
+IPIINMCE_00799	CDS	hypothetical protein
+IPIINMCE_00799	gene
+IPIINMCE_00800	CDS	putative transporter
+IPIINMCE_00800	gene
+IPIINMCE_00801	CDS	hypothetical protein
+IPIINMCE_00801	gene
+IPIINMCE_00802	CDS	hypothetical protein
+IPIINMCE_00802	gene
+IPIINMCE_00803	CDS	Virulence protein
+IPIINMCE_00803	gene
+IPIINMCE_00804	CDS	hypothetical protein
+IPIINMCE_00804	gene
+IPIINMCE_00805	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+IPIINMCE_00805	gene	dnaC
+IPIINMCE_00806	CDS	lon2	3.4.21.53	Lon protease 2
+IPIINMCE_00806	gene	lon2
+IPIINMCE_00807	CDS	hypothetical protein
+IPIINMCE_00807	gene
+IPIINMCE_00808	CDS	hypothetical protein
+IPIINMCE_00808	gene
+IPIINMCE_00809	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+IPIINMCE_00809	gene	bioF
+IPIINMCE_00810	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+IPIINMCE_00810	gene	bioW
+IPIINMCE_00811	CDS	rplI	50S ribosomal protein L9
+IPIINMCE_00811	gene	rplI
+IPIINMCE_00812	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+IPIINMCE_00812	gene	gdpP
+IPIINMCE_00813	CDS	hypothetical protein
+IPIINMCE_00813	gene
+IPIINMCE_00814	CDS	rnjA	3.1.-.-	Ribonuclease J1
+IPIINMCE_00814	gene	rnjA
+IPIINMCE_00815	CDS	hypothetical protein
+IPIINMCE_00815	gene
+IPIINMCE_00816	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+IPIINMCE_00816	gene	ruvC
+IPIINMCE_00817	CDS	dat	2.6.1.21	D-alanine aminotransferase
+IPIINMCE_00817	gene	dat
+IPIINMCE_00818	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+IPIINMCE_00818	gene	carE
+IPIINMCE_00819	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+IPIINMCE_00819	gene	carD
+IPIINMCE_00820	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+IPIINMCE_00820	gene	dnaE
+IPIINMCE_00821	CDS	hypothetical protein
+IPIINMCE_00821	gene
+IPIINMCE_00822	CDS	hypothetical protein
+IPIINMCE_00822	gene
+IPIINMCE_00823	CDS	hypothetical protein
+IPIINMCE_00823	gene
+IPIINMCE_00824	CDS	hypothetical protein
+IPIINMCE_00824	gene
+IPIINMCE_00825	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+IPIINMCE_00825	gene	ftsW
+IPIINMCE_00826	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+IPIINMCE_00826	gene	trmB
+IPIINMCE_00827	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+IPIINMCE_00827	gene	eptC_1
+IPIINMCE_00828	CDS	hypothetical protein
+IPIINMCE_00828	gene
+IPIINMCE_00829	CDS	hypothetical protein
+IPIINMCE_00829	gene
+IPIINMCE_00830	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+IPIINMCE_00830	gene	exoA
+IPIINMCE_00831	CDS	srrA	Transcriptional regulatory protein SrrA
+IPIINMCE_00831	gene	srrA
+IPIINMCE_00832	CDS	5.1.3.2	UDP-glucose 4-epimerase
+IPIINMCE_00832	gene
+IPIINMCE_00833	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+IPIINMCE_00833	gene	yidA_1
+IPIINMCE_00834	CDS	yijE	putative cystine transporter YijE
+IPIINMCE_00834	gene	yijE
+IPIINMCE_00835	CDS	hypothetical protein
+IPIINMCE_00835	gene
+IPIINMCE_00836	CDS	putative membrane protein
+IPIINMCE_00836	gene
+IPIINMCE_00837	CDS	glnH_2	Glutamine-binding periplasmic protein
+IPIINMCE_00837	gene	glnH_2
+IPIINMCE_00838	CDS	hypothetical protein
+IPIINMCE_00838	gene
+IPIINMCE_00839	CDS	ywnA	Putative HTH-type transcriptional regulator YwnA
+IPIINMCE_00839	gene	ywnA
+IPIINMCE_00840	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+IPIINMCE_00840	gene	lysA
+IPIINMCE_00841	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+IPIINMCE_00841	gene	dapH
+IPIINMCE_00842	CDS	1.13.12.16	Nitronate monooxygenase
+IPIINMCE_00842	gene
+IPIINMCE_00843	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+IPIINMCE_00843	gene	gap1
+IPIINMCE_00844	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+IPIINMCE_00844	gene	pgk
+IPIINMCE_00845	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+IPIINMCE_00845	gene	tpiA
+IPIINMCE_00846	CDS	eno	4.2.1.11	Enolase
+IPIINMCE_00846	gene	eno
+IPIINMCE_00847	CDS	arlR	Response regulator ArlR
+IPIINMCE_00847	gene	arlR
+IPIINMCE_00848	CDS	rnmV	3.1.26.8	Ribonuclease M5
+IPIINMCE_00848	gene	rnmV
+IPIINMCE_00849	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+IPIINMCE_00849	gene	rsmA
+IPIINMCE_00850	CDS	serS	6.1.1.11	Serine--tRNA ligase
+IPIINMCE_00850	gene	serS
+IPIINMCE_00851	CDS	hypothetical protein
+IPIINMCE_00851	gene
+IPIINMCE_00852	CDS	hypothetical protein
+IPIINMCE_00852	gene
+IPIINMCE_00853	CDS	hypothetical protein
+IPIINMCE_00853	gene
+IPIINMCE_00854	CDS	hypothetical protein
+IPIINMCE_00854	gene
+IPIINMCE_00855	CDS	hypothetical protein
+IPIINMCE_00855	gene
+IPIINMCE_00856	CDS	hypothetical protein
+IPIINMCE_00856	gene
+IPIINMCE_00857	CDS	hypothetical protein
+IPIINMCE_00857	gene
+IPIINMCE_00858	tRNA	tRNA-Cys(gca)
+IPIINMCE_00858	gene
+IPIINMCE_00859	CDS	ansB	3.5.1.1	L-asparaginase 2
+IPIINMCE_00859	gene	ansB
+IPIINMCE_00860	CDS	Leu/Ile/Val-binding protein 
+IPIINMCE_00860	gene
+IPIINMCE_00861	CDS	hypothetical protein
+IPIINMCE_00861	gene
+IPIINMCE_00862	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+IPIINMCE_00862	gene	tag
+IPIINMCE_00863	CDS	hypothetical protein
+IPIINMCE_00863	gene
+IPIINMCE_00864	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+IPIINMCE_00864	gene	mnmA
+IPIINMCE_00865	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+IPIINMCE_00865	gene	fabM
+IPIINMCE_00866	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+IPIINMCE_00866	gene	dcuB
+IPIINMCE_00867	CDS	pbpF_1	Penicillin-binding protein 1F
+IPIINMCE_00867	gene	pbpF_1
+IPIINMCE_00868	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+IPIINMCE_00868	gene	gyrB
+IPIINMCE_00869	CDS	rpsJ	30S ribosomal protein S10
+IPIINMCE_00869	gene	rpsJ
+IPIINMCE_00870	CDS	rplC	50S ribosomal protein L3
+IPIINMCE_00870	gene	rplC
+IPIINMCE_00871	CDS	rplD	50S ribosomal protein L4
+IPIINMCE_00871	gene	rplD
+IPIINMCE_00872	CDS	rplW	50S ribosomal protein L23
+IPIINMCE_00872	gene	rplW
+IPIINMCE_00873	CDS	rplB	50S ribosomal protein L2
+IPIINMCE_00873	gene	rplB
+IPIINMCE_00874	CDS	rpsS	30S ribosomal protein S19
+IPIINMCE_00874	gene	rpsS
+IPIINMCE_00875	CDS	rplV	50S ribosomal protein L22
+IPIINMCE_00875	gene	rplV
+IPIINMCE_00876	CDS	rpsC	30S ribosomal protein S3
+IPIINMCE_00876	gene	rpsC
+IPIINMCE_00877	CDS	yvyD	Ribosome hibernation promotion factor
+IPIINMCE_00877	gene	yvyD
+IPIINMCE_00878	CDS	cspC	Cold shock protein CspC
+IPIINMCE_00878	gene	cspC
+IPIINMCE_00879	CDS	glnQ_3	Glutamine transport ATP-binding protein GlnQ
+IPIINMCE_00879	gene	glnQ_3
+IPIINMCE_00880	CDS	glnP_3	Glutamine transport system permease protein GlnP
+IPIINMCE_00880	gene	glnP_3
+IPIINMCE_00881	CDS	gltX_2	6.1.1.17	Glutamate--tRNA ligase
+IPIINMCE_00881	gene	gltX_2
+IPIINMCE_00882	CDS	ispDF	Bifunctional enzyme IspD/IspF
+IPIINMCE_00882	gene	ispDF
+IPIINMCE_00883	CDS	yacL	3.1.-.-	putative PIN and TRAM-domain containing protein YacL
+IPIINMCE_00883	gene	yacL
+IPIINMCE_00884	CDS	radA	3.6.4.-	DNA repair protein RadA
+IPIINMCE_00884	gene	radA
+IPIINMCE_00885	CDS	clpC	ATP-dependent Clp protease ATP-binding subunit ClpC
+IPIINMCE_00885	gene	clpC
+IPIINMCE_00886	CDS	mcsA	Protein-arginine kinase activator protein
+IPIINMCE_00886	gene	mcsA
+IPIINMCE_00887	CDS	ctsR	Transcriptional regulator CtsR
+IPIINMCE_00887	gene	ctsR
+IPIINMCE_00888	CDS	recX	Regulatory protein RecX
+IPIINMCE_00888	gene	recX
+IPIINMCE_00889	CDS	recA	Protein RecA
+IPIINMCE_00889	gene	recA
+IPIINMCE_00890	CDS	cinA	Putative competence-damage inducible protein
+IPIINMCE_00890	gene	cinA
+IPIINMCE_00891	CDS	rimO	2.8.4.4	Ribosomal protein S12 methylthiotransferase RimO
+IPIINMCE_00891	gene	rimO
+IPIINMCE_00892	CDS	hypothetical protein
+IPIINMCE_00892	gene
+IPIINMCE_00893	CDS	spoIIIE	DNA translocase SpoIIIE
+IPIINMCE_00893	gene	spoIIIE
+IPIINMCE_00894	CDS	dppB	Dipeptide transport system permease protein DppB
+IPIINMCE_00894	gene	dppB
+IPIINMCE_00895	CDS	appA	Oligopeptide-binding protein AppA
+IPIINMCE_00895	gene	appA
+IPIINMCE_00896	CDS	hypothetical protein
+IPIINMCE_00896	gene
+IPIINMCE_00897	CDS	hypothetical protein
+IPIINMCE_00897	gene
+IPIINMCE_00898	CDS	hypothetical protein
+IPIINMCE_00898	gene
+IPIINMCE_00899	CDS	hypothetical protein
+IPIINMCE_00899	gene
+IPIINMCE_00900	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+IPIINMCE_00900	gene	cpdA_2
+IPIINMCE_00901	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+IPIINMCE_00901	gene	mleN_1
+IPIINMCE_00902	CDS	hypothetical protein
+IPIINMCE_00902	gene
+IPIINMCE_00903	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+IPIINMCE_00903	gene	fprA1
+IPIINMCE_00904	CDS	mexA	Multidrug resistance protein MexA
+IPIINMCE_00904	gene	mexA
+IPIINMCE_00905	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+IPIINMCE_00905	gene
+IPIINMCE_00906	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+IPIINMCE_00906	gene	ogt
+IPIINMCE_00907	CDS	smc_2	Chromosome partition protein Smc
+IPIINMCE_00907	gene	smc_2
+IPIINMCE_00908	CDS	ftsY	Signal recognition particle receptor FtsY
+IPIINMCE_00908	gene	ftsY
+IPIINMCE_00909	CDS	hypothetical protein
+IPIINMCE_00909	gene
+IPIINMCE_00910	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+IPIINMCE_00910	gene	purL
+IPIINMCE_00911	CDS	hypothetical protein
+IPIINMCE_00911	gene
+IPIINMCE_00912	CDS	hypothetical protein
+IPIINMCE_00912	gene
+IPIINMCE_00913	CDS	mntP	putative manganese efflux pump MntP
+IPIINMCE_00913	gene	mntP
+IPIINMCE_00914	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+IPIINMCE_00914	gene	mleN_2
+IPIINMCE_00915	CDS	cirA_1	Colicin I receptor
+IPIINMCE_00915	gene	cirA_1
+IPIINMCE_00916	CDS	3.5.1.111	2-oxoglutaramate amidase
+IPIINMCE_00916	gene
+IPIINMCE_00917	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+IPIINMCE_00917	gene	addA
+IPIINMCE_00918	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+IPIINMCE_00918	gene	addB
+IPIINMCE_00919	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+IPIINMCE_00919	gene	draG
+IPIINMCE_00920	CDS	hypothetical protein
+IPIINMCE_00920	gene
+IPIINMCE_00921	CDS	hypothetical protein
+IPIINMCE_00921	gene
+IPIINMCE_00922	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+IPIINMCE_00922	gene	gyrA
+IPIINMCE_00923	CDS	hypothetical protein
+IPIINMCE_00923	gene
+IPIINMCE_00924	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+IPIINMCE_00924	gene	cpdA_3
+IPIINMCE_00925	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+IPIINMCE_00925	gene	mutY
+IPIINMCE_00926	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+IPIINMCE_00926	gene	mutX
+IPIINMCE_00927	CDS	hypothetical protein
+IPIINMCE_00927	gene
+IPIINMCE_00928	CDS	hypothetical protein
+IPIINMCE_00928	gene
+IPIINMCE_00929	CDS	hypothetical protein
+IPIINMCE_00929	gene
+IPIINMCE_00930	CDS	hypothetical protein
+IPIINMCE_00930	gene
+IPIINMCE_00931	CDS	hypothetical protein
+IPIINMCE_00931	gene
+IPIINMCE_00932	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+IPIINMCE_00932	gene	bcrC
+IPIINMCE_00933	CDS	hypothetical protein
+IPIINMCE_00933	gene
+IPIINMCE_00934	CDS	hypothetical protein
+IPIINMCE_00934	gene
+IPIINMCE_00935	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+IPIINMCE_00935	gene	oppF_2
+IPIINMCE_00936	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+IPIINMCE_00936	gene	oppD_3
+IPIINMCE_00937	CDS	nikA_2	Nickel-binding periplasmic protein
+IPIINMCE_00937	gene	nikA_2
+IPIINMCE_00938	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+IPIINMCE_00938	gene	dctM
+IPIINMCE_00939	CDS	hypothetical protein
+IPIINMCE_00939	gene
+IPIINMCE_00940	CDS	hypothetical protein
+IPIINMCE_00940	gene
+IPIINMCE_00941	CDS	dcd	3.5.4.13	dCTP deaminase
+IPIINMCE_00941	gene	dcd
+IPIINMCE_00942	CDS	hypothetical protein
+IPIINMCE_00942	gene
+IPIINMCE_00943	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+IPIINMCE_00943	gene	speE
+IPIINMCE_00944	CDS	prfC	Peptide chain release factor 3
+IPIINMCE_00944	gene	prfC
+IPIINMCE_00945	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+IPIINMCE_00945	gene	gndA
+IPIINMCE_00946	CDS	futA1_1	Iron uptake protein A1
+IPIINMCE_00946	gene	futA1_1
+IPIINMCE_00947	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+IPIINMCE_00947	gene	ugpC
+IPIINMCE_00948	CDS	modB_1	Molybdenum transport system permease protein ModB
+IPIINMCE_00948	gene	modB_1
+IPIINMCE_00949	CDS	hypothetical protein
+IPIINMCE_00949	gene
+IPIINMCE_00950	CDS	hypothetical protein
+IPIINMCE_00950	gene
+IPIINMCE_00951	CDS	adh	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+IPIINMCE_00951	gene	adh
+IPIINMCE_00952	CDS	hypothetical protein
+IPIINMCE_00952	gene
+IPIINMCE_00953	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+IPIINMCE_00953	gene	purE_2
+IPIINMCE_00954	CDS	hypothetical protein
+IPIINMCE_00954	gene
+IPIINMCE_00955	CDS	hypothetical protein
+IPIINMCE_00955	gene
+IPIINMCE_00956	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+IPIINMCE_00956	gene	deoD
+IPIINMCE_00957	CDS	hypothetical protein
+IPIINMCE_00957	gene
+IPIINMCE_00958	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+IPIINMCE_00958	gene	ileS
+IPIINMCE_00959	CDS	hypothetical protein
+IPIINMCE_00959	gene
+IPIINMCE_00960	CDS	18 kDa heat shock protein
+IPIINMCE_00960	gene
+IPIINMCE_00961	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+IPIINMCE_00961	gene	coaE_1
+IPIINMCE_00962	CDS	bioB	2.8.1.6	Biotin synthase
+IPIINMCE_00962	gene	bioB
+IPIINMCE_00963	CDS	fcuA_1	Ferrichrome receptor FcuA
+IPIINMCE_00963	gene	fcuA_1
+IPIINMCE_00964	CDS	gsiB	Glutathione-binding protein GsiB
+IPIINMCE_00964	gene	gsiB
+IPIINMCE_00965	CDS	nikB_2	Nickel transport system permease protein NikB
+IPIINMCE_00965	gene	nikB_2
+IPIINMCE_00966	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+IPIINMCE_00966	gene	gsiD_2
+IPIINMCE_00967	CDS	atpC	ATP synthase epsilon chain
+IPIINMCE_00967	gene	atpC
+IPIINMCE_00968	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+IPIINMCE_00968	gene	atpD
+IPIINMCE_00969	CDS	atpG	ATP synthase gamma chain
+IPIINMCE_00969	gene	atpG
+IPIINMCE_00970	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+IPIINMCE_00970	gene	atpA
+IPIINMCE_00971	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+IPIINMCE_00971	gene	atpH
+IPIINMCE_00972	CDS	atpF	ATP synthase subunit b
+IPIINMCE_00972	gene	atpF
+IPIINMCE_00973	CDS	atpE	ATP synthase subunit c
+IPIINMCE_00973	gene	atpE
+IPIINMCE_00974	CDS	atpB	ATP synthase subunit a
+IPIINMCE_00974	gene	atpB
+IPIINMCE_00975	CDS	hypothetical protein
+IPIINMCE_00975	gene
+IPIINMCE_00976	CDS	hypothetical protein
+IPIINMCE_00976	gene
+IPIINMCE_00977	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+IPIINMCE_00977	gene	mnaA
+IPIINMCE_00978	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+IPIINMCE_00978	gene	tagO
+IPIINMCE_00979	CDS	hypothetical protein
+IPIINMCE_00979	gene
+IPIINMCE_00980	CDS	yidC2	Membrane protein insertase YidC 2
+IPIINMCE_00980	gene	yidC2
+IPIINMCE_00981	CDS	yidD	Putative membrane protein insertion efficiency factor
+IPIINMCE_00981	gene	yidD
+IPIINMCE_00982	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+IPIINMCE_00982	gene	rnpA
+IPIINMCE_00983	CDS	rpmH	50S ribosomal protein L34
+IPIINMCE_00983	gene	rpmH
+IPIINMCE_00984	CDS	hypothetical protein
+IPIINMCE_00984	gene
+IPIINMCE_00985	CDS	hypothetical protein
+IPIINMCE_00985	gene
+IPIINMCE_00986	CDS	comEA	ComE operon protein 1
+IPIINMCE_00986	gene	comEA
+IPIINMCE_00987	CDS	hypothetical protein
+IPIINMCE_00987	gene
+IPIINMCE_00988	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+IPIINMCE_00988	gene	coaD
+IPIINMCE_00989	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+IPIINMCE_00989	gene	rsmD
+IPIINMCE_00990	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+IPIINMCE_00990	gene	gpsA
+IPIINMCE_00991	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+IPIINMCE_00991	gene	plsY
+IPIINMCE_00992	CDS	der	GTPase Der
+IPIINMCE_00992	gene	der
+IPIINMCE_00993	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+IPIINMCE_00993	gene	ftnA
+IPIINMCE_00994	CDS	hypothetical protein
+IPIINMCE_00994	gene
+IPIINMCE_00995	CDS	hypothetical protein
+IPIINMCE_00995	gene
+IPIINMCE_00996	CDS	hypothetical protein
+IPIINMCE_00996	gene
+IPIINMCE_00997	CDS	hypothetical protein
+IPIINMCE_00997	gene
+IPIINMCE_00998	CDS	yknY_2	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+IPIINMCE_00998	gene	yknY_2
+IPIINMCE_00999	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+IPIINMCE_00999	gene	macB_2
+IPIINMCE_01000	CDS	macB_3	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+IPIINMCE_01000	gene	macB_3
+IPIINMCE_01001	CDS	hypothetical protein
+IPIINMCE_01001	gene
+IPIINMCE_01002	CDS	tpd	34 kDa membrane antigen
+IPIINMCE_01002	gene	tpd
+IPIINMCE_01003	CDS	efeU	Ferrous iron permease EfeU
+IPIINMCE_01003	gene	efeU
+IPIINMCE_01004	CDS	hypothetical protein
+IPIINMCE_01004	gene
+IPIINMCE_01005	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+IPIINMCE_01005	gene	queA
+IPIINMCE_01006	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+IPIINMCE_01006	gene	tgt
+IPIINMCE_01007	CDS	hypothetical protein
+IPIINMCE_01007	gene
+IPIINMCE_01008	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+IPIINMCE_01008	gene	ygfA
+IPIINMCE_01009	CDS	hypothetical protein
+IPIINMCE_01009	gene
+IPIINMCE_01010	CDS	hypothetical protein
+IPIINMCE_01010	gene
+IPIINMCE_01011	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+IPIINMCE_01011	gene	nifH1
+IPIINMCE_01012	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+IPIINMCE_01012	gene	nifD_1
+IPIINMCE_01013	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+IPIINMCE_01013	gene	nifD_2
+IPIINMCE_01014	CDS	yfiY_2	putative siderophore-binding lipoprotein YfiY
+IPIINMCE_01014	gene	yfiY_2
+IPIINMCE_01015	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+IPIINMCE_01015	gene	cobN
+IPIINMCE_01016	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+IPIINMCE_01016	gene	mftC
+IPIINMCE_01017	CDS	hypothetical protein
+IPIINMCE_01017	gene
+IPIINMCE_01018	CDS	hypothetical protein
+IPIINMCE_01018	gene
+IPIINMCE_01019	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+IPIINMCE_01019	gene	sdhB
+IPIINMCE_01020	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+IPIINMCE_01020	gene	sdhA
+IPIINMCE_01021	tRNA	tRNA-Pro(cgg)
+IPIINMCE_01021	gene
+IPIINMCE_01022	tRNA	tRNA-Gly(tcc)
+IPIINMCE_01022	gene
+IPIINMCE_01023	CDS	hypothetical protein
+IPIINMCE_01023	gene
+IPIINMCE_01024	CDS	hypothetical protein
+IPIINMCE_01024	gene
+IPIINMCE_01025	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+IPIINMCE_01025	gene
+IPIINMCE_01026	CDS	hypothetical protein
+IPIINMCE_01026	gene
+IPIINMCE_01027	CDS	hypothetical protein
+IPIINMCE_01027	gene
+IPIINMCE_01028	CDS	lptD_2	LPS-assembly protein LptD
+IPIINMCE_01028	gene	lptD_2
+IPIINMCE_01029	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+IPIINMCE_01029	gene	pgi
+IPIINMCE_01030	CDS	hypothetical protein
+IPIINMCE_01030	gene
+IPIINMCE_01031	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+IPIINMCE_01031	gene	pilQ
+IPIINMCE_01032	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+IPIINMCE_01032	gene	yheS
+IPIINMCE_01033	CDS	hypothetical protein
+IPIINMCE_01033	gene
+IPIINMCE_01034	CDS	hypothetical protein
+IPIINMCE_01034	gene
+IPIINMCE_01035	CDS	hypothetical protein
+IPIINMCE_01035	gene
+IPIINMCE_01036	CDS	hypothetical protein
+IPIINMCE_01036	gene
+IPIINMCE_01037	CDS	epsH_2	2.4.-.-	Putative glycosyltransferase EpsH
+IPIINMCE_01037	gene	epsH_2
+IPIINMCE_01038	CDS	hypothetical protein
+IPIINMCE_01038	gene
+IPIINMCE_01039	CDS	spsI	Bifunctional IPC transferase and DIPP synthase
+IPIINMCE_01039	gene	spsI
+IPIINMCE_01040	CDS	hypothetical protein
+IPIINMCE_01040	gene
+IPIINMCE_01041	CDS	hypothetical protein
+IPIINMCE_01041	gene
+IPIINMCE_01042	CDS	hypothetical protein
+IPIINMCE_01042	gene
+IPIINMCE_01043	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+IPIINMCE_01043	gene	eptC_2
+IPIINMCE_01044	CDS	hypothetical protein
+IPIINMCE_01044	gene
+IPIINMCE_01045	CDS	icaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+IPIINMCE_01045	gene	icaB
+IPIINMCE_01046	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+IPIINMCE_01046	gene	bshA
+IPIINMCE_01047	CDS	yvgN	1.1.1.-	Glyoxal reductase
+IPIINMCE_01047	gene	yvgN
+IPIINMCE_01048	CDS	yjiG	Inner membrane protein YjiG
+IPIINMCE_01048	gene	yjiG
+IPIINMCE_01049	CDS	hypothetical protein
+IPIINMCE_01049	gene
+IPIINMCE_01050	tRNA	tRNA-Gly(ccc)
+IPIINMCE_01050	gene
+IPIINMCE_01051	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+IPIINMCE_01051	gene	purA
+IPIINMCE_01052	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+IPIINMCE_01052	gene	purB
+IPIINMCE_01053	CDS	1.18.1.2	Ferredoxin--NADP reductase
+IPIINMCE_01053	gene
+IPIINMCE_01054	CDS	5.3.2.-	putative tautomerase
+IPIINMCE_01054	gene
+IPIINMCE_01055	CDS	mepA	Multidrug export protein MepA
+IPIINMCE_01055	gene	mepA
+IPIINMCE_01056	CDS	hypothetical protein
+IPIINMCE_01056	gene
+IPIINMCE_01057	CDS	hypothetical protein
+IPIINMCE_01057	gene
+IPIINMCE_01058	CDS	hopD2	3.1.3.48	Effector protein hopD2
+IPIINMCE_01058	gene	hopD2
+IPIINMCE_01059	CDS	hypothetical protein
+IPIINMCE_01059	gene
+IPIINMCE_01060	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+IPIINMCE_01060	gene	gcdB_1
+IPIINMCE_01061	CDS	hypothetical protein
+IPIINMCE_01061	gene
+IPIINMCE_01062	CDS	hypothetical protein
+IPIINMCE_01062	gene
+IPIINMCE_01063	CDS	hypothetical protein
+IPIINMCE_01063	gene
+IPIINMCE_01064	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+IPIINMCE_01064	gene	csoR_2
+IPIINMCE_01065	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+IPIINMCE_01065	gene	copA
+IPIINMCE_01066	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+IPIINMCE_01066	gene	fic
+IPIINMCE_01067	CDS	mdtN	Multidrug resistance protein MdtN
+IPIINMCE_01067	gene	mdtN
+IPIINMCE_01068	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+IPIINMCE_01068	gene	ybhF
+IPIINMCE_01069	CDS	ybhS	Inner membrane transport permease YbhS
+IPIINMCE_01069	gene	ybhS
+IPIINMCE_01070	CDS	ybhR	Inner membrane transport permease YbhR
+IPIINMCE_01070	gene	ybhR
+IPIINMCE_01071	CDS	yttP	putative HTH-type transcriptional regulator YttP
+IPIINMCE_01071	gene	yttP
+IPIINMCE_01072	CDS	hypothetical protein
+IPIINMCE_01072	gene
+IPIINMCE_01073	CDS	hypothetical protein
+IPIINMCE_01073	gene
+IPIINMCE_01074	CDS	hypothetical protein
+IPIINMCE_01074	gene
+IPIINMCE_01075	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+IPIINMCE_01075	gene	tatD
+IPIINMCE_01076	CDS	dnaA	Chromosomal replication initiator protein DnaA
+IPIINMCE_01076	gene	dnaA
+IPIINMCE_01077	CDS	dnaN	2.7.7.7	DNA polymerase III subunit beta
+IPIINMCE_01077	gene	dnaN
+IPIINMCE_01078	CDS	hypothetical protein
+IPIINMCE_01078	gene
+IPIINMCE_01079	CDS	recF_3	DNA replication and repair protein RecF
+IPIINMCE_01079	gene	recF_3
+IPIINMCE_01080	CDS	hypothetical protein
+IPIINMCE_01080	gene
+IPIINMCE_01081	CDS	hypothetical protein
+IPIINMCE_01081	gene
+IPIINMCE_01082	CDS	hypothetical protein
+IPIINMCE_01082	gene
+IPIINMCE_01083	CDS	hypothetical protein
+IPIINMCE_01083	gene
+IPIINMCE_01084	CDS	arfA	Peptidoglycan-binding protein ArfA
+IPIINMCE_01084	gene	arfA
+IPIINMCE_01085	CDS	GTP cyclohydrolase 1 type 2 
+IPIINMCE_01085	gene
+IPIINMCE_01086	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+IPIINMCE_01086	gene	gph
+IPIINMCE_01087	CDS	sglT	Sodium/glucose cotransporter
+IPIINMCE_01087	gene	sglT
+IPIINMCE_01088	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+IPIINMCE_01088	gene	soj
+IPIINMCE_01089	CDS	parB	putative chromosome-partitioning protein ParB
+IPIINMCE_01089	gene	parB
+IPIINMCE_01090	CDS	hypothetical protein
+IPIINMCE_01090	gene
+IPIINMCE_01091	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+IPIINMCE_01091	gene	mepM
+IPIINMCE_01092	CDS	hypothetical protein
+IPIINMCE_01092	gene
+IPIINMCE_01093	CDS	hypothetical protein
+IPIINMCE_01093	gene
+IPIINMCE_01094	CDS	hypothetical protein
+IPIINMCE_01094	gene
+IPIINMCE_01095	CDS	hypothetical protein
+IPIINMCE_01095	gene
+IPIINMCE_01096	CDS	hypothetical protein
+IPIINMCE_01096	gene
+IPIINMCE_01097	CDS	hypothetical protein
+IPIINMCE_01097	gene
+IPIINMCE_01098	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+IPIINMCE_01098	gene	clcA
+IPIINMCE_01099	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+IPIINMCE_01099	gene	fchA
+IPIINMCE_01100	tRNA	tRNA-His(gtg)
+IPIINMCE_01100	gene
+IPIINMCE_01101	tRNA	tRNA-Gln(ttg)
+IPIINMCE_01101	gene
+IPIINMCE_01102	CDS	putative transporter
+IPIINMCE_01102	gene
+IPIINMCE_01103	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+IPIINMCE_01103	gene	ppsA
+IPIINMCE_01104	CDS	ccpN	Transcriptional repressor CcpN
+IPIINMCE_01104	gene	ccpN
+IPIINMCE_01105	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+IPIINMCE_01105	gene	yqfL
+IPIINMCE_01106	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+IPIINMCE_01106	gene	gcdC
+IPIINMCE_01107	CDS	hypothetical protein
+IPIINMCE_01107	gene
+IPIINMCE_01108	CDS	pccB	6.4.1.3	Propionyl-CoA carboxylase beta chain
+IPIINMCE_01108	gene	pccB
+IPIINMCE_01109	CDS	hypothetical protein
+IPIINMCE_01109	gene
+IPIINMCE_01110	CDS	3.6.-.-	putative GTPase
+IPIINMCE_01110	gene
+IPIINMCE_01111	CDS	scpA_1	5.4.99.2	Methylmalonyl-CoA mutase
+IPIINMCE_01111	gene	scpA_1
+IPIINMCE_01112	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+IPIINMCE_01112	gene	mutB_1
+IPIINMCE_01113	CDS	cat1	2.8.3.-	Succinyl-CoA:coenzyme A transferase
+IPIINMCE_01113	gene	cat1
+IPIINMCE_01114	CDS	hypothetical protein
+IPIINMCE_01114	gene
+IPIINMCE_01115	CDS	hypothetical protein
+IPIINMCE_01115	gene
+IPIINMCE_01116	CDS	hypothetical protein
+IPIINMCE_01116	gene
+IPIINMCE_01117	CDS	hypothetical protein
+IPIINMCE_01117	gene
+IPIINMCE_01118	CDS	cirA_2	Colicin I receptor
+IPIINMCE_01118	gene	cirA_2
+IPIINMCE_01119	CDS	hypothetical protein
+IPIINMCE_01119	gene
+IPIINMCE_01120	CDS	hypothetical protein
+IPIINMCE_01120	gene
+IPIINMCE_01121	CDS	gloC	3.1.2.6	Hydroxyacylglutathione hydrolase GloC
+IPIINMCE_01121	gene	gloC
+IPIINMCE_01122	CDS	dtd	3.1.1.96	D-aminoacyl-tRNA deacylase
+IPIINMCE_01122	gene	dtd
+IPIINMCE_01123	CDS	relA	2.7.6.5	GTP pyrophosphokinase
+IPIINMCE_01123	gene	relA
+IPIINMCE_01124	CDS	recJ	3.1.-.-	Single-stranded-DNA-specific exonuclease RecJ
+IPIINMCE_01124	gene	recJ
+IPIINMCE_01125	CDS	hypothetical protein
+IPIINMCE_01125	gene
+IPIINMCE_01126	CDS	tadA	3.5.4.33	tRNA-specific adenosine deaminase
+IPIINMCE_01126	gene	tadA
+IPIINMCE_01127	tRNA	tRNA-Ser(cga)
+IPIINMCE_01127	gene
+IPIINMCE_01128	CDS	hypothetical protein
+IPIINMCE_01128	gene
+IPIINMCE_01129	CDS	rpmA	50S ribosomal protein L27
+IPIINMCE_01129	gene	rpmA
+IPIINMCE_01130	CDS	hypothetical protein
+IPIINMCE_01130	gene
+IPIINMCE_01131	CDS	rplU	50S ribosomal protein L21
+IPIINMCE_01131	gene	rplU
+IPIINMCE_01132	CDS	speH	4.1.1.50	S-adenosylmethionine decarboxylase proenzyme
+IPIINMCE_01132	gene	speH
+IPIINMCE_01133	CDS	pheT	6.1.1.20	Phenylalanine--tRNA ligase beta subunit
+IPIINMCE_01133	gene	pheT
+IPIINMCE_01134	CDS	pheS	6.1.1.20	Phenylalanine--tRNA ligase alpha subunit
+IPIINMCE_01134	gene	pheS
+IPIINMCE_01135	CDS	yofA	HTH-type transcriptional regulator YofA
+IPIINMCE_01135	gene	yofA
+IPIINMCE_01136	CDS	hypothetical protein
+IPIINMCE_01136	gene
+IPIINMCE_01137	CDS	pspA_2	3.1.3.3	Phosphoserine phosphatase 1
+IPIINMCE_01137	gene	pspA_2
+IPIINMCE_01138	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+IPIINMCE_01138	gene	serA
+IPIINMCE_01139	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+IPIINMCE_01139	gene	serC
+IPIINMCE_01140	tRNA	tRNA-Val(tac)
+IPIINMCE_01140	gene
+IPIINMCE_01141	CDS	hypothetical protein
+IPIINMCE_01141	gene
+IPIINMCE_01142	CDS	hypothetical protein
+IPIINMCE_01142	gene
+IPIINMCE_01143	tRNA	tRNA-Asn(gtt)
+IPIINMCE_01143	gene
+IPIINMCE_01144	tRNA	tRNA-Glu(ttc)
+IPIINMCE_01144	gene
+IPIINMCE_01145	tRNA	tRNA-Val(tac)
+IPIINMCE_01145	gene
+IPIINMCE_01146	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+IPIINMCE_01146	gene	cshA
+IPIINMCE_01147	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+IPIINMCE_01147	gene	nadE
+IPIINMCE_01148	CDS	hypothetical protein
+IPIINMCE_01148	gene
+IPIINMCE_01149	CDS	PhoH-like protein
+IPIINMCE_01149	gene
+IPIINMCE_01150	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+IPIINMCE_01150	gene	ybeY
+IPIINMCE_01151	CDS	cdd	3.5.4.5	Cytidine deaminase
+IPIINMCE_01151	gene	cdd
+IPIINMCE_01152	CDS	era_1	GTPase Era
+IPIINMCE_01152	gene	era_1
+IPIINMCE_01153	CDS	por	1.2.7.1	Pyruvate synthase
+IPIINMCE_01153	gene	por
+IPIINMCE_01154	CDS	hypothetical protein
+IPIINMCE_01154	gene
+IPIINMCE_01155	CDS	cirA_3	Colicin I receptor
+IPIINMCE_01155	gene	cirA_3
+IPIINMCE_01156	CDS	rplL	50S ribosomal protein L7/L12
+IPIINMCE_01156	gene	rplL
+IPIINMCE_01157	CDS	rplJ	50S ribosomal protein L10
+IPIINMCE_01157	gene	rplJ
+IPIINMCE_01158	CDS	rplA	50S ribosomal protein L1
+IPIINMCE_01158	gene	rplA
+IPIINMCE_01159	CDS	rplK	50S ribosomal protein L11
+IPIINMCE_01159	gene	rplK
+IPIINMCE_01160	CDS	nusG	Transcription termination/antitermination protein NusG
+IPIINMCE_01160	gene	nusG
+IPIINMCE_01161	CDS	secE	Protein translocase subunit SecE
+IPIINMCE_01161	gene	secE
+IPIINMCE_01162	CDS	rpmG2	50S ribosomal protein L33 2
+IPIINMCE_01162	gene	rpmG2
+IPIINMCE_01163	CDS	26 kDa periplasmic immunogenic protein
+IPIINMCE_01163	gene
+IPIINMCE_01164	CDS	hypothetical protein
+IPIINMCE_01164	gene
+IPIINMCE_01165	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+IPIINMCE_01165	gene	braC
+IPIINMCE_01166	CDS	Leu/Ile/Val-binding protein 
+IPIINMCE_01166	gene
+IPIINMCE_01167	CDS	uvrC	UvrABC system protein C
+IPIINMCE_01167	gene	uvrC
+IPIINMCE_01168	CDS	rpmF	50S ribosomal protein L32
+IPIINMCE_01168	gene	rpmF
+IPIINMCE_01169	CDS	hypothetical protein
+IPIINMCE_01169	gene
+IPIINMCE_01170	CDS	hypothetical protein
+IPIINMCE_01170	gene
+IPIINMCE_01171	CDS	hypothetical protein
+IPIINMCE_01171	gene
+IPIINMCE_01172	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+IPIINMCE_01172	gene	yxdL
+IPIINMCE_01173	CDS	rpsO	30S ribosomal protein S15
+IPIINMCE_01173	gene	rpsO
+IPIINMCE_01174	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+IPIINMCE_01174	gene	pnp
+IPIINMCE_01175	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+IPIINMCE_01175	gene	dut
+IPIINMCE_01176	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+IPIINMCE_01176	gene	act
+IPIINMCE_01177	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+IPIINMCE_01177	gene	mtaB
+IPIINMCE_01178	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+IPIINMCE_01178	gene
+IPIINMCE_01179	CDS	rpsU	30S ribosomal protein S21
+IPIINMCE_01179	gene	rpsU
+IPIINMCE_01180	CDS	hypothetical protein
+IPIINMCE_01180	gene
+IPIINMCE_01181	CDS	glnA	6.3.1.2	Glutamine synthetase
+IPIINMCE_01181	gene	glnA
+IPIINMCE_01182	CDS	hypothetical protein
+IPIINMCE_01182	gene
+IPIINMCE_01183	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+IPIINMCE_01183	gene	rpfG
+IPIINMCE_01184	CDS	hypothetical protein
+IPIINMCE_01184	gene
+IPIINMCE_01185	CDS	hypothetical protein
+IPIINMCE_01185	gene
+IPIINMCE_01186	CDS	hypothetical protein
+IPIINMCE_01186	gene
+IPIINMCE_01187	CDS	rny	3.1.-.-	Ribonuclease Y
+IPIINMCE_01187	gene	rny
+IPIINMCE_01188	CDS	htrA	Putative serine protease HtrA
+IPIINMCE_01188	gene	htrA
+IPIINMCE_01189	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+IPIINMCE_01189	gene	rlmH
+IPIINMCE_01190	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+IPIINMCE_01190	gene	guaB_1
+IPIINMCE_01191	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+IPIINMCE_01191	gene	murAA
+IPIINMCE_01192	CDS	mreB_2	Rod shape-determining protein MreB
+IPIINMCE_01192	gene	mreB_2
+IPIINMCE_01193	CDS	hypothetical protein
+IPIINMCE_01193	gene
+IPIINMCE_01194	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+IPIINMCE_01194	gene	spoIVB
+IPIINMCE_01195	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+IPIINMCE_01195	gene	mlaE
+IPIINMCE_01196	CDS	gsiC	Glutathione transport system permease protein GsiC
+IPIINMCE_01196	gene	gsiC
+IPIINMCE_01197	CDS	hypothetical protein
+IPIINMCE_01197	gene
+IPIINMCE_01198	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+IPIINMCE_01198	gene	livF
+IPIINMCE_01199	CDS	opuBA	Choline transport ATP-binding protein OpuBA
+IPIINMCE_01199	gene	opuBA
+IPIINMCE_01200	CDS	hypothetical protein
+IPIINMCE_01200	gene
+IPIINMCE_01201	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+IPIINMCE_01201	gene	livH
+IPIINMCE_01202	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+IPIINMCE_01202	gene	guaB_2
+IPIINMCE_01203	CDS	slpA_2	S-layer protein SlpA
+IPIINMCE_01203	gene	slpA_2
+IPIINMCE_01204	CDS	hypothetical protein
+IPIINMCE_01204	gene
+IPIINMCE_01205	CDS	rbbA	Ribosome-associated ATPase
+IPIINMCE_01205	gene	rbbA
+IPIINMCE_01206	CDS	mdtA	Multidrug resistance protein MdtA
+IPIINMCE_01206	gene	mdtA
+IPIINMCE_01207	CDS	kstR2	HTH-type transcriptional repressor KstR2
+IPIINMCE_01207	gene	kstR2
+IPIINMCE_01208	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+IPIINMCE_01208	gene	madA
+IPIINMCE_01209	CDS	hypothetical protein
+IPIINMCE_01209	gene
+IPIINMCE_01210	CDS	yfmC	Fe(3+)-citrate-binding protein YfmC
+IPIINMCE_01210	gene	yfmC
+IPIINMCE_01211	CDS	fepC_2	Ferric enterobactin transport ATP-binding protein FepC
+IPIINMCE_01211	gene	fepC_2
+IPIINMCE_01212	CDS	hmuU_3	Hemin transport system permease protein HmuU
+IPIINMCE_01212	gene	hmuU_3
+IPIINMCE_01213	CDS	Barstar
+IPIINMCE_01213	gene
+IPIINMCE_01214	CDS	3.1.27.-	Ribonuclease
+IPIINMCE_01214	gene
+IPIINMCE_01215	CDS	gltC_2	HTH-type transcriptional regulator GltC
+IPIINMCE_01215	gene	gltC_2
+IPIINMCE_01216	CDS	tal	2.2.1.2	Transaldolase
+IPIINMCE_01216	gene	tal
+IPIINMCE_01217	CDS	hypothetical protein
+IPIINMCE_01217	gene
+IPIINMCE_01218	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+IPIINMCE_01218	gene	siaM
+IPIINMCE_01219	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+IPIINMCE_01219	gene	apeA
+IPIINMCE_01220	CDS	hypothetical protein
+IPIINMCE_01220	gene
+IPIINMCE_01221	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+IPIINMCE_01221	gene	gcdB_2
+IPIINMCE_01222	CDS	hypothetical protein
+IPIINMCE_01222	gene
+IPIINMCE_01223	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+IPIINMCE_01223	gene	msrAB_1
+IPIINMCE_01224	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+IPIINMCE_01224	gene	msrAB_2
+IPIINMCE_01225	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+IPIINMCE_01225	gene	dsbD
+IPIINMCE_01226	CDS	prn_1	Pertactin autotransporter
+IPIINMCE_01226	gene	prn_1
+IPIINMCE_01227	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+IPIINMCE_01227	gene	guaB_3
+IPIINMCE_01228	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+IPIINMCE_01228	gene	tagA
+IPIINMCE_01229	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+IPIINMCE_01229	gene	psd
+IPIINMCE_01230	CDS	hypothetical protein
+IPIINMCE_01230	gene
+IPIINMCE_01231	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+IPIINMCE_01231	gene
+IPIINMCE_01232	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+IPIINMCE_01232	gene	surE
+IPIINMCE_01233	tRNA	tRNA-Leu(caa)
+IPIINMCE_01233	gene
+IPIINMCE_01234	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+IPIINMCE_01234	gene	amaA
+IPIINMCE_01235	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+IPIINMCE_01235	gene	cshE
+IPIINMCE_01236	CDS	hypothetical protein
+IPIINMCE_01236	gene
+IPIINMCE_01237	CDS	panT	Pantothenic acid transporter PanT
+IPIINMCE_01237	gene	panT
+IPIINMCE_01238	CDS	hypothetical protein
+IPIINMCE_01238	gene
+IPIINMCE_01239	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+IPIINMCE_01239	gene	bepA
+IPIINMCE_01240	CDS	modB_2	Molybdenum transport system permease protein ModB
+IPIINMCE_01240	gene	modB_2
+IPIINMCE_01241	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+IPIINMCE_01241	gene	potA_2
+IPIINMCE_01242	CDS	futA1_2	Iron uptake protein A1
+IPIINMCE_01242	gene	futA1_2
+IPIINMCE_01243	CDS	hypothetical protein
+IPIINMCE_01243	gene
+IPIINMCE_01244	CDS	cirA_4	Colicin I receptor
+IPIINMCE_01244	gene	cirA_4
+IPIINMCE_01245	CDS	hypothetical protein
+IPIINMCE_01245	gene
+IPIINMCE_01246	CDS	hypothetical protein
+IPIINMCE_01246	gene
+IPIINMCE_01247	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+IPIINMCE_01247	gene	abgB
+IPIINMCE_01248	CDS	xanP	Xanthine permease XanP
+IPIINMCE_01248	gene	xanP
+IPIINMCE_01249	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+IPIINMCE_01249	gene	xpt
+IPIINMCE_01250	CDS	hypothetical protein
+IPIINMCE_01250	gene
+IPIINMCE_01251	CDS	hypothetical protein
+IPIINMCE_01251	gene
+IPIINMCE_01252	CDS	sigA_3	RNA polymerase sigma factor SigA
+IPIINMCE_01252	gene	sigA_3
+IPIINMCE_01253	CDS	hypothetical protein
+IPIINMCE_01253	gene
+IPIINMCE_01254	CDS	hypothetical protein
+IPIINMCE_01254	gene
+IPIINMCE_01255	CDS	hypothetical protein
+IPIINMCE_01255	gene
+IPIINMCE_01256	CDS	hypothetical protein
+IPIINMCE_01256	gene
+IPIINMCE_01257	CDS	hypothetical protein
+IPIINMCE_01257	gene
+IPIINMCE_01258	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+IPIINMCE_01258	gene	yddA
+IPIINMCE_01259	CDS	trxA_3	Thioredoxin
+IPIINMCE_01259	gene	trxA_3
+IPIINMCE_01260	CDS	hypothetical protein
+IPIINMCE_01260	gene
+IPIINMCE_01261	CDS	hypothetical protein
+IPIINMCE_01261	gene
+IPIINMCE_01262	CDS	hypothetical protein
+IPIINMCE_01262	gene
+IPIINMCE_01263	CDS	hypothetical protein
+IPIINMCE_01263	gene
+IPIINMCE_01264	CDS	yohK	Inner membrane protein YohK
+IPIINMCE_01264	gene	yohK
+IPIINMCE_01265	CDS	lrgA	Antiholin-like protein LrgA
+IPIINMCE_01265	gene	lrgA
+IPIINMCE_01266	CDS	cmk_1	2.7.4.25	Cytidylate kinase
+IPIINMCE_01266	gene	cmk_1
+IPIINMCE_01267	CDS	hypothetical protein
+IPIINMCE_01267	gene
+IPIINMCE_01268	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+IPIINMCE_01268	gene	polC_3
+IPIINMCE_01269	CDS	hypothetical protein
+IPIINMCE_01269	gene
+IPIINMCE_01270	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+IPIINMCE_01270	gene	ybiH
+IPIINMCE_01271	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+IPIINMCE_01271	gene	hadI
+IPIINMCE_01272	CDS	hypothetical protein
+IPIINMCE_01272	gene
+IPIINMCE_01273	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+IPIINMCE_01273	gene	fas6
+IPIINMCE_01274	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+IPIINMCE_01274	gene	rplGB
+IPIINMCE_01275	CDS	rpsL	30S ribosomal protein S12
+IPIINMCE_01275	gene	rpsL
+IPIINMCE_01276	CDS	rpsG	30S ribosomal protein S7
+IPIINMCE_01276	gene	rpsG
+IPIINMCE_01277	CDS	fusA	Elongation factor G
+IPIINMCE_01277	gene	fusA
+IPIINMCE_01278	CDS	fcuA_2	Ferrichrome receptor FcuA
+IPIINMCE_01278	gene	fcuA_2
+IPIINMCE_01279	CDS	yhfQ	Putative ABC transporter substrate-binding lipoprotein YhfQ
+IPIINMCE_01279	gene	yhfQ
+IPIINMCE_01280	CDS	hmuU_4	Hemin transport system permease protein HmuU
+IPIINMCE_01280	gene	hmuU_4
+IPIINMCE_01281	CDS	fecE	Fe(3+) dicitrate transport ATP-binding protein FecE
+IPIINMCE_01281	gene	fecE
+IPIINMCE_01282	CDS	hmuU_5	Hemin transport system permease protein HmuU
+IPIINMCE_01282	gene	hmuU_5
+IPIINMCE_01283	CDS	fcuA_3	Ferrichrome receptor FcuA
+IPIINMCE_01283	gene	fcuA_3
+IPIINMCE_01284	CDS	fcuA_4	Ferrichrome receptor FcuA
+IPIINMCE_01284	gene	fcuA_4
+IPIINMCE_01285	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+IPIINMCE_01285	gene	oppF_3
+IPIINMCE_01286	CDS	ddpD	putative D,D-dipeptide transport ATP-binding protein DdpD
+IPIINMCE_01286	gene	ddpD
+IPIINMCE_01287	CDS	hypothetical protein
+IPIINMCE_01287	gene
+IPIINMCE_01288	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+IPIINMCE_01288	gene	lysS
+IPIINMCE_01289	CDS	greA	Transcription elongation factor GreA
+IPIINMCE_01289	gene	greA
+IPIINMCE_01290	CDS	hypothetical protein
+IPIINMCE_01290	gene
+IPIINMCE_01291	CDS	potE_2	Putrescine transporter PotE
+IPIINMCE_01291	gene	potE_2
+IPIINMCE_01292	CDS	hypothetical protein
+IPIINMCE_01292	gene
+IPIINMCE_01293	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+IPIINMCE_01293	gene	upp
+IPIINMCE_01294	CDS	hypothetical protein
+IPIINMCE_01294	gene
+IPIINMCE_01295	CDS	typA	GTP-binding protein TypA/BipA
+IPIINMCE_01295	gene	typA
+IPIINMCE_01296	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+IPIINMCE_01296	gene	teaD
+IPIINMCE_01297	CDS	Putative universal stress protein
+IPIINMCE_01297	gene
+IPIINMCE_01298	CDS	Putative universal stress protein
+IPIINMCE_01298	gene
+IPIINMCE_01299	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+IPIINMCE_01299	gene	coaE_2
+IPIINMCE_01300	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+IPIINMCE_01300	gene	slt
+IPIINMCE_01301	CDS	hypothetical protein
+IPIINMCE_01301	gene
+IPIINMCE_01302	CDS	rimP	Ribosome maturation factor RimP
+IPIINMCE_01302	gene	rimP
+IPIINMCE_01303	CDS	nusA	Transcription termination/antitermination protein NusA
+IPIINMCE_01303	gene	nusA
+IPIINMCE_01304	CDS	hypothetical protein
+IPIINMCE_01304	gene
+IPIINMCE_01305	CDS	rplGA	putative ribosomal protein YlxQ
+IPIINMCE_01305	gene	rplGA
+IPIINMCE_01306	CDS	infB	Translation initiation factor IF-2
+IPIINMCE_01306	gene	infB
+IPIINMCE_01307	CDS	rbfA	Ribosome-binding factor A
+IPIINMCE_01307	gene	rbfA
+IPIINMCE_01308	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+IPIINMCE_01308	gene	nrnA
+IPIINMCE_01309	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+IPIINMCE_01309	gene	truB
+IPIINMCE_01310	CDS	ribF	Riboflavin biosynthesis protein RibF
+IPIINMCE_01310	gene	ribF
+IPIINMCE_01311	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+IPIINMCE_01311	gene	lysN
+IPIINMCE_01312	CDS	ghrA	1.1.1.79	Glyoxylate/hydroxypyruvate reductase A
+IPIINMCE_01312	gene	ghrA
+IPIINMCE_01313	CDS	hypothetical protein
+IPIINMCE_01313	gene
+IPIINMCE_01314	CDS	hypothetical protein
+IPIINMCE_01314	gene
+IPIINMCE_01315	CDS	hypothetical protein
+IPIINMCE_01315	gene
+IPIINMCE_01316	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+IPIINMCE_01316	gene	rsmG
+IPIINMCE_01317	CDS	hypothetical protein
+IPIINMCE_01317	gene
+IPIINMCE_01318	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+IPIINMCE_01318	gene	proA
+IPIINMCE_01319	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+IPIINMCE_01319	gene	brnQ
+IPIINMCE_01320	CDS	corA	Cobalt/magnesium transport protein CorA
+IPIINMCE_01320	gene	corA
+IPIINMCE_01321	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+IPIINMCE_01321	gene	recQ
+IPIINMCE_01322	CDS	hypothetical protein
+IPIINMCE_01322	gene
+IPIINMCE_01323	CDS	S-adenosyl-L-methionine-binding protein
+IPIINMCE_01323	gene
+IPIINMCE_01324	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+IPIINMCE_01324	gene	apeB
+IPIINMCE_01325	CDS	hypothetical protein
+IPIINMCE_01325	gene
+IPIINMCE_01326	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+IPIINMCE_01326	gene	truA_1
+IPIINMCE_01327	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+IPIINMCE_01327	gene	yidA_2
+IPIINMCE_01328	CDS	yvcJ	Nucleotide-binding protein YvcJ
+IPIINMCE_01328	gene	yvcJ
+IPIINMCE_01329	CDS	Gluconeogenesis factor
+IPIINMCE_01329	gene
+IPIINMCE_01330	CDS	whiA	Putative sporulation transcription regulator WhiA
+IPIINMCE_01330	gene	whiA
+IPIINMCE_01331	CDS	hypothetical protein
+IPIINMCE_01331	gene
+IPIINMCE_01332	CDS	hypothetical protein
+IPIINMCE_01332	gene
+IPIINMCE_01333	tRNA	tRNA-Thr(tgt)
+IPIINMCE_01333	gene
+IPIINMCE_01334	tRNA	tRNA-Tyr(gta)
+IPIINMCE_01334	gene
+IPIINMCE_01335	tRNA	tRNA-Met(cat)
+IPIINMCE_01335	gene
+IPIINMCE_01336	tRNA	tRNA-Thr(ggt)
+IPIINMCE_01336	gene
+IPIINMCE_01337	tRNA	tRNA-Met(cat)
+IPIINMCE_01337	gene
+IPIINMCE_01338	CDS	hypothetical protein
+IPIINMCE_01338	gene
+IPIINMCE_01339	CDS	hypothetical protein
+IPIINMCE_01339	gene
+IPIINMCE_01340	CDS	hypothetical protein
+IPIINMCE_01340	gene
+IPIINMCE_01341	CDS	hypothetical protein
+IPIINMCE_01341	gene
+IPIINMCE_01342	CDS	hypothetical protein
+IPIINMCE_01342	gene
+IPIINMCE_01343	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+IPIINMCE_01343	gene	yabJ
+IPIINMCE_01344	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+IPIINMCE_01344	gene	nfrA1
+IPIINMCE_01345	CDS	hypothetical protein
+IPIINMCE_01345	gene
+IPIINMCE_01346	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+IPIINMCE_01346	gene	glmM
+IPIINMCE_01347	CDS	cdaR	CdaA regulatory protein CdaR
+IPIINMCE_01347	gene	cdaR
+IPIINMCE_01348	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+IPIINMCE_01348	gene	cdaA
+IPIINMCE_01349	CDS	hypothetical protein
+IPIINMCE_01349	gene
+IPIINMCE_01350	CDS	gltC_3	HTH-type transcriptional regulator GltC
+IPIINMCE_01350	gene	gltC_3
+IPIINMCE_01351	CDS	hypothetical protein
+IPIINMCE_01351	gene
+IPIINMCE_01352	CDS	pfeA_1	Ferric enterobactin receptor
+IPIINMCE_01352	gene	pfeA_1
+IPIINMCE_01353	CDS	btuB_2	Vitamin B12 transporter BtuB
+IPIINMCE_01353	gene	btuB_2
+IPIINMCE_01354	CDS	hypothetical protein
+IPIINMCE_01354	gene
+IPIINMCE_01355	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+IPIINMCE_01355	gene	rluC
+IPIINMCE_01356	CDS	hypothetical protein
+IPIINMCE_01356	gene
+IPIINMCE_01357	CDS	hypothetical protein
+IPIINMCE_01357	gene
+IPIINMCE_01358	CDS	hypothetical protein
+IPIINMCE_01358	gene
+IPIINMCE_01359	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+IPIINMCE_01359	gene	gluD
+IPIINMCE_01360	CDS	hypothetical protein
+IPIINMCE_01360	gene
+IPIINMCE_01361	CDS	hypothetical protein
+IPIINMCE_01361	gene
+IPIINMCE_01362	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+IPIINMCE_01362	gene	sdcS_1
+IPIINMCE_01363	CDS	hypothetical protein
+IPIINMCE_01363	gene
+IPIINMCE_01364	CDS	hypothetical protein
+IPIINMCE_01364	gene
+IPIINMCE_01365	CDS	cynR	HTH-type transcriptional regulator CynR
+IPIINMCE_01365	gene	cynR
+IPIINMCE_01366	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+IPIINMCE_01366	gene	dgt
+IPIINMCE_01367	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+IPIINMCE_01367	gene	menH
+IPIINMCE_01368	CDS	tetA	Tetracycline resistance protein, class B
+IPIINMCE_01368	gene	tetA
+IPIINMCE_01369	CDS	hypothetical protein
+IPIINMCE_01369	gene
+IPIINMCE_01370	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+IPIINMCE_01370	gene	aldA
+IPIINMCE_01371	CDS	hypothetical protein
+IPIINMCE_01371	gene
+IPIINMCE_01372	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+IPIINMCE_01372	gene	tsaB
+IPIINMCE_01373	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+IPIINMCE_01373	gene	rimI
+IPIINMCE_01374	CDS	tsaD_2	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+IPIINMCE_01374	gene	tsaD_2
+IPIINMCE_01375	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+IPIINMCE_01375	gene	pdtaS
+IPIINMCE_01376	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+IPIINMCE_01376	gene	pdtaR
+IPIINMCE_01377	CDS	hypothetical protein
+IPIINMCE_01377	gene
+IPIINMCE_01378	CDS	hrcA	Heat-inducible transcription repressor HrcA
+IPIINMCE_01378	gene	hrcA
+IPIINMCE_01379	CDS	grpE	Protein GrpE
+IPIINMCE_01379	gene	grpE
+IPIINMCE_01380	CDS	dnaK	Chaperone protein DnaK
+IPIINMCE_01380	gene	dnaK
+IPIINMCE_01381	CDS	dnaJ_2	Chaperone protein DnaJ
+IPIINMCE_01381	gene	dnaJ_2
+IPIINMCE_01382	CDS	2.7.1.176	Toxin zeta
+IPIINMCE_01382	gene
+IPIINMCE_01383	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+IPIINMCE_01383	gene	queG
+IPIINMCE_01384	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+IPIINMCE_01384	gene	polC_4
+IPIINMCE_01385	CDS	vanW	Vancomycin B-type resistance protein VanW
+IPIINMCE_01385	gene	vanW
+IPIINMCE_01386	CDS	hypothetical protein
+IPIINMCE_01386	gene
+IPIINMCE_01387	CDS	comEC_2	ComE operon protein 3
+IPIINMCE_01387	gene	comEC_2
+IPIINMCE_01388	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+IPIINMCE_01388	gene	korA
+IPIINMCE_01389	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+IPIINMCE_01389	gene	korB
+IPIINMCE_01390	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+IPIINMCE_01390	gene	esiB_2
+IPIINMCE_01391	CDS	yigZ	IMPACT family member YigZ
+IPIINMCE_01391	gene	yigZ
+IPIINMCE_01392	CDS	alsT_2	Amino-acid carrier protein AlsT
+IPIINMCE_01392	gene	alsT_2
+IPIINMCE_01393	CDS	orr	5.1.1.12	Ornithine racemase
+IPIINMCE_01393	gene	orr
+IPIINMCE_01394	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+IPIINMCE_01394	gene	frp
+IPIINMCE_01395	CDS	hypothetical protein
+IPIINMCE_01395	gene
+IPIINMCE_01396	CDS	hypothetical protein
+IPIINMCE_01396	gene
+IPIINMCE_01397	CDS	gltP	Proton/glutamate-aspartate symporter
+IPIINMCE_01397	gene	gltP
+IPIINMCE_01398	CDS	hypothetical protein
+IPIINMCE_01398	gene
+IPIINMCE_01399	CDS	hypothetical protein
+IPIINMCE_01399	gene
+IPIINMCE_01400	CDS	mrgA	Metalloregulation DNA-binding stress protein
+IPIINMCE_01400	gene	mrgA
+IPIINMCE_01401	CDS	hypothetical protein
+IPIINMCE_01401	gene
+IPIINMCE_01402	CDS	hypothetical protein
+IPIINMCE_01402	gene
+IPIINMCE_01403	CDS	cstA	Carbon starvation protein A
+IPIINMCE_01403	gene	cstA
+IPIINMCE_01404	CDS	hypothetical protein
+IPIINMCE_01404	gene
+IPIINMCE_01405	CDS	bcr	Bicyclomycin resistance protein
+IPIINMCE_01405	gene	bcr
+IPIINMCE_01406	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+IPIINMCE_01406	gene	bcp
+IPIINMCE_01407	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+IPIINMCE_01407	gene	potA_3
+IPIINMCE_01408	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+IPIINMCE_01408	gene	ydcU
+IPIINMCE_01409	CDS	futA1_3	Iron uptake protein A1
+IPIINMCE_01409	gene	futA1_3
+IPIINMCE_01410	CDS	pbpF_2	Penicillin-binding protein 1F
+IPIINMCE_01410	gene	pbpF_2
+IPIINMCE_01411	CDS	hypothetical protein
+IPIINMCE_01411	gene
+IPIINMCE_01412	CDS	hypothetical protein
+IPIINMCE_01412	gene
+IPIINMCE_01413	CDS	comM	Competence protein ComM
+IPIINMCE_01413	gene	comM
+IPIINMCE_01414	CDS	dprA	DNA processing protein DprA
+IPIINMCE_01414	gene	dprA
+IPIINMCE_01415	CDS	topA	5.99.1.2	DNA topoisomerase 1
+IPIINMCE_01415	gene	topA
+IPIINMCE_01416	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+IPIINMCE_01416	gene	trmFO
+IPIINMCE_01417	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+IPIINMCE_01417	gene	hslV
+IPIINMCE_01418	CDS	ygaZ	Inner membrane protein YgaZ
+IPIINMCE_01418	gene	ygaZ
+IPIINMCE_01419	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+IPIINMCE_01419	gene	rclA
+IPIINMCE_01420	CDS	hypothetical protein
+IPIINMCE_01420	gene
+IPIINMCE_01421	CDS	hypothetical protein
+IPIINMCE_01421	gene
+IPIINMCE_01422	CDS	hypothetical protein
+IPIINMCE_01422	gene
+IPIINMCE_01423	CDS	hypothetical protein
+IPIINMCE_01423	gene
+IPIINMCE_01424	CDS	hypothetical protein
+IPIINMCE_01424	gene
+IPIINMCE_01425	CDS	hypothetical protein
+IPIINMCE_01425	gene
+IPIINMCE_01426	CDS	hypothetical protein
+IPIINMCE_01426	gene
+IPIINMCE_01427	CDS	hypothetical protein
+IPIINMCE_01427	gene
+IPIINMCE_01428	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+IPIINMCE_01428	gene	yxeP
+IPIINMCE_01429	CDS	hypothetical protein
+IPIINMCE_01429	gene
+IPIINMCE_01430	CDS	hypothetical protein
+IPIINMCE_01430	gene
+IPIINMCE_01431	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+IPIINMCE_01431	gene	apbE_1
+IPIINMCE_01432	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+IPIINMCE_01432	gene	frdB
+IPIINMCE_01433	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+IPIINMCE_01433	gene	frdA
+IPIINMCE_01434	CDS	hypothetical protein
+IPIINMCE_01434	gene
+IPIINMCE_01435	CDS	hypothetical protein
+IPIINMCE_01435	gene
+IPIINMCE_01436	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+IPIINMCE_01436	gene	apbE_2
+IPIINMCE_01437	CDS	exbB_2	Biopolymer transport protein ExbB
+IPIINMCE_01437	gene	exbB_2
+IPIINMCE_01438	CDS	exbD_2	Biopolymer transport protein ExbD
+IPIINMCE_01438	gene	exbD_2
+IPIINMCE_01439	CDS	hypothetical protein
+IPIINMCE_01439	gene
+IPIINMCE_01440	CDS	trxB	1.8.1.9	Thioredoxin reductase
+IPIINMCE_01440	gene	trxB
+IPIINMCE_01441	CDS	hypothetical protein
+IPIINMCE_01441	gene
+IPIINMCE_01442	CDS	putative ABC transporter ATP-binding protein
+IPIINMCE_01442	gene
+IPIINMCE_01443	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+IPIINMCE_01443	gene	mnhA1
+IPIINMCE_01444	CDS	hycD	Formate hydrogenlyase subunit 4
+IPIINMCE_01444	gene	hycD
+IPIINMCE_01445	CDS	hycG	Formate hydrogenlyase subunit 7
+IPIINMCE_01445	gene	hycG
+IPIINMCE_01446	CDS	hypothetical protein
+IPIINMCE_01446	gene
+IPIINMCE_01447	CDS	hycE	Formate hydrogenlyase subunit 5
+IPIINMCE_01447	gene	hycE
+IPIINMCE_01448	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+IPIINMCE_01448	gene	mutB_2
+IPIINMCE_01449	CDS	scpA_2	5.4.99.2	Methylmalonyl-CoA mutase
+IPIINMCE_01449	gene	scpA_2
+IPIINMCE_01450	CDS	mutB_3	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+IPIINMCE_01450	gene	mutB_3
+IPIINMCE_01451	CDS	argK	3.6.5.-	GTPase ArgK
+IPIINMCE_01451	gene	argK
+IPIINMCE_01452	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+IPIINMCE_01452	gene	msrA
+IPIINMCE_01453	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+IPIINMCE_01453	gene	ispE
+IPIINMCE_01454	CDS	hypothetical protein
+IPIINMCE_01454	gene
+IPIINMCE_01455	CDS	hypothetical protein
+IPIINMCE_01455	gene
+IPIINMCE_01456	CDS	hypothetical protein
+IPIINMCE_01456	gene
+IPIINMCE_01457	CDS	hypothetical protein
+IPIINMCE_01457	gene
+IPIINMCE_01458	CDS	hypothetical protein
+IPIINMCE_01458	gene
+IPIINMCE_01459	CDS	hypothetical protein
+IPIINMCE_01459	gene
+IPIINMCE_01460	CDS	patA_2	2.3.1.-	Peptidoglycan O-acetyltransferase
+IPIINMCE_01460	gene	patA_2
+IPIINMCE_01461	CDS	hypothetical protein
+IPIINMCE_01461	gene
+IPIINMCE_01462	CDS	hypothetical protein
+IPIINMCE_01462	gene
+IPIINMCE_01463	CDS	sepF_1	Cell division protein SepF
+IPIINMCE_01463	gene	sepF_1
+IPIINMCE_01464	CDS	sepF_2	Cell division protein SepF
+IPIINMCE_01464	gene	sepF_2
+IPIINMCE_01465	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+IPIINMCE_01465	gene	proC
+IPIINMCE_01466	CDS	hypothetical protein
+IPIINMCE_01466	gene
+IPIINMCE_01467	CDS	divIVA	Septum site-determining protein DivIVA
+IPIINMCE_01467	gene	divIVA
+IPIINMCE_01468	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+IPIINMCE_01468	gene	rebM
+IPIINMCE_01469	CDS	argG	6.3.4.5	Argininosuccinate synthase
+IPIINMCE_01469	gene	argG
+IPIINMCE_01470	CDS	ndhI	1.6.5.-	NAD(P)H-quinone oxidoreductase subunit I
+IPIINMCE_01470	gene	ndhI
+IPIINMCE_01471	CDS	hypA	hydrogenase nickel incorporation protein HypA
+IPIINMCE_01471	gene	hypA
+IPIINMCE_01472	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+IPIINMCE_01472	gene	hypB
+IPIINMCE_01473	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+IPIINMCE_01473	gene	hypF
+IPIINMCE_01474	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+IPIINMCE_01474	gene	hypC
+IPIINMCE_01475	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+IPIINMCE_01475	gene	hypD
+IPIINMCE_01476	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+IPIINMCE_01476	gene	hypE
+IPIINMCE_01477	CDS	artP_2	Arginine-binding extracellular protein ArtP
+IPIINMCE_01477	gene	artP_2
+IPIINMCE_01478	CDS	era_2	GTPase Era
+IPIINMCE_01478	gene	era_2
+IPIINMCE_01479	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+IPIINMCE_01479	gene	corC_2
+IPIINMCE_01480	CDS	recO	DNA repair protein RecO
+IPIINMCE_01480	gene	recO
+IPIINMCE_01481	CDS	sstT	Serine/threonine transporter SstT
+IPIINMCE_01481	gene	sstT
+IPIINMCE_01482	CDS	hypothetical protein
+IPIINMCE_01482	gene
+IPIINMCE_01483	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+IPIINMCE_01483	gene	lpxB
+IPIINMCE_01484	CDS	bioY_2	Biotin transporter BioY
+IPIINMCE_01484	gene	bioY_2
+IPIINMCE_01485	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+IPIINMCE_01485	gene	ispH
+IPIINMCE_01486	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+IPIINMCE_01486	gene	plsC
+IPIINMCE_01487	CDS	cmk_2	2.7.4.25	Cytidylate kinase
+IPIINMCE_01487	gene	cmk_2
+IPIINMCE_01488	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+IPIINMCE_01488	gene	mnmC
+IPIINMCE_01489	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+IPIINMCE_01489	gene	rluB
+IPIINMCE_01490	CDS	scpB	Segregation and condensation protein B
+IPIINMCE_01490	gene	scpB
+IPIINMCE_01491	CDS	scpA_3	Segregation and condensation protein A
+IPIINMCE_01491	gene	scpA_3
+IPIINMCE_01492	CDS	prn_2	Pertactin autotransporter
+IPIINMCE_01492	gene	prn_2
+IPIINMCE_01493	CDS	hypothetical protein
+IPIINMCE_01493	gene
+IPIINMCE_01494	CDS	hypothetical protein
+IPIINMCE_01494	gene
+IPIINMCE_01495	CDS	hypothetical protein
+IPIINMCE_01495	gene
+IPIINMCE_01496	CDS	hypothetical protein
+IPIINMCE_01496	gene
+IPIINMCE_01497	CDS	prn_3	Pertactin autotransporter
+IPIINMCE_01497	gene	prn_3
+IPIINMCE_01498	CDS	hypothetical protein
+IPIINMCE_01498	gene
+IPIINMCE_01499	CDS	hypothetical protein
+IPIINMCE_01499	gene
+IPIINMCE_01500	CDS	hypothetical protein
+IPIINMCE_01500	gene
+IPIINMCE_01501	CDS	hypothetical protein
+IPIINMCE_01501	gene
+IPIINMCE_01502	CDS	hypothetical protein
+IPIINMCE_01502	gene
+IPIINMCE_01503	CDS	trpA	4.2.1.20	Tryptophan synthase alpha chain
+IPIINMCE_01503	gene	trpA
+IPIINMCE_01504	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+IPIINMCE_01504	gene	trpB
+IPIINMCE_01505	CDS	xcpT	Type II secretion system protein G
+IPIINMCE_01505	gene	xcpT
+IPIINMCE_01506	CDS	hypothetical protein
+IPIINMCE_01506	gene
+IPIINMCE_01507	CDS	hypothetical protein
+IPIINMCE_01507	gene
+IPIINMCE_01508	CDS	hypothetical protein
+IPIINMCE_01508	gene
+IPIINMCE_01509	CDS	hypothetical protein
+IPIINMCE_01509	gene
+IPIINMCE_01510	CDS	3.5.1.111	2-oxoglutaramate amidase
+IPIINMCE_01510	gene
+IPIINMCE_01511	CDS	argH	4.3.2.1	Argininosuccinate lyase
+IPIINMCE_01511	gene	argH
+IPIINMCE_01512	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+IPIINMCE_01512	gene	ddpA_1
+IPIINMCE_01513	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+IPIINMCE_01513	gene	tyrS
+IPIINMCE_01514	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+IPIINMCE_01514	gene	gloA
+IPIINMCE_01515	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+IPIINMCE_01515	gene	tcdA
+IPIINMCE_01516	CDS	hypothetical protein
+IPIINMCE_01516	gene
+IPIINMCE_01517	CDS	hypothetical protein
+IPIINMCE_01517	gene
+IPIINMCE_01518	CDS	hypothetical protein
+IPIINMCE_01518	gene
+IPIINMCE_01519	CDS	hypothetical protein
+IPIINMCE_01519	gene
+IPIINMCE_01520	CDS	hypothetical protein
+IPIINMCE_01520	gene
+IPIINMCE_01521	CDS	hypothetical protein
+IPIINMCE_01521	gene
+IPIINMCE_01522	CDS	hypothetical protein
+IPIINMCE_01522	gene
+IPIINMCE_01523	CDS	btuB_3	Vitamin B12 transporter BtuB
+IPIINMCE_01523	gene	btuB_3
+IPIINMCE_01524	CDS	hypothetical protein
+IPIINMCE_01524	gene
+IPIINMCE_01525	CDS	ttgD	Toluene efflux pump periplasmic linker protein TtgD
+IPIINMCE_01525	gene	ttgD
+IPIINMCE_01526	CDS	hypothetical protein
+IPIINMCE_01526	gene
+IPIINMCE_01527	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+IPIINMCE_01527	gene	truA_2
+IPIINMCE_01528	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+IPIINMCE_01528	gene	ecfT_2
+IPIINMCE_01529	CDS	cas6f	3.1.-.-	CRISPR-associated endonuclease Cas6/Csy4
+IPIINMCE_01529	gene	cas6f
+IPIINMCE_01530	CDS	csy3	CRISPR-associated protein Csy3
+IPIINMCE_01530	gene	csy3
+IPIINMCE_01531	CDS	csy2	CRISPR-associated protein Csy2
+IPIINMCE_01531	gene	csy2
+IPIINMCE_01532	CDS	csy1	CRISPR-associated protein Csy1
+IPIINMCE_01532	gene	csy1
+IPIINMCE_01533	CDS	cas3	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+IPIINMCE_01533	gene	cas3
+IPIINMCE_01534	CDS	fur	Ferric uptake regulation protein
+IPIINMCE_01534	gene	fur
+IPIINMCE_01535	CDS	hisS	6.1.1.21	Histidine--tRNA ligase
+IPIINMCE_01535	gene	hisS
+IPIINMCE_01536	CDS	aspS	6.1.1.12	Aspartate--tRNA ligase
+IPIINMCE_01536	gene	aspS
+IPIINMCE_01537	CDS	putative AAA domain-containing protein
+IPIINMCE_01537	gene
+IPIINMCE_01538	CDS	hypothetical protein
+IPIINMCE_01538	gene
+IPIINMCE_01539	CDS	hypothetical protein
+IPIINMCE_01539	gene
+IPIINMCE_01540	CDS	hypothetical protein
+IPIINMCE_01540	gene
+IPIINMCE_01541	CDS	tfdR	HTH-type transcriptional regulator TdfR
+IPIINMCE_01541	gene	tfdR
+IPIINMCE_01542	CDS	eptC_3	2.7.-.-	Phosphoethanolamine transferase EptC
+IPIINMCE_01542	gene	eptC_3
+IPIINMCE_01543	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+IPIINMCE_01543	gene
+IPIINMCE_01544	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+IPIINMCE_01544	gene	ecfA1_2
+IPIINMCE_01545	CDS	omp-alpha_1	Outer membrane protein alpha
+IPIINMCE_01545	gene	omp-alpha_1
+IPIINMCE_01546	CDS	hypothetical protein
+IPIINMCE_01546	gene
+IPIINMCE_01547	CDS	hypothetical protein
+IPIINMCE_01547	gene
+IPIINMCE_01548	CDS	hypothetical protein
+IPIINMCE_01548	gene
+IPIINMCE_01549	CDS	hypothetical protein
+IPIINMCE_01549	gene
+IPIINMCE_01550	CDS	hypothetical protein
+IPIINMCE_01550	gene
+IPIINMCE_01551	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+IPIINMCE_01551	gene	rlmCD
+IPIINMCE_01552	CDS	cirA_5	Colicin I receptor
+IPIINMCE_01552	gene	cirA_5
+IPIINMCE_01553	CDS	hypothetical protein
+IPIINMCE_01553	gene
+IPIINMCE_01554	CDS	cirA_6	Colicin I receptor
+IPIINMCE_01554	gene	cirA_6
+IPIINMCE_01555	CDS	hypothetical protein
+IPIINMCE_01555	gene
+IPIINMCE_01556	CDS	alsT_3	Amino-acid carrier protein AlsT
+IPIINMCE_01556	gene	alsT_3
+IPIINMCE_01557	CDS	alsT_4	Amino-acid carrier protein AlsT
+IPIINMCE_01557	gene	alsT_4
+IPIINMCE_01558	CDS	hypothetical protein
+IPIINMCE_01558	gene
+IPIINMCE_01559	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+IPIINMCE_01559	gene	dagK
+IPIINMCE_01560	CDS	hypothetical protein
+IPIINMCE_01560	gene
+IPIINMCE_01561	CDS	hypothetical protein
+IPIINMCE_01561	gene
+IPIINMCE_01562	tRNA	tRNA-Ser(gga)
+IPIINMCE_01562	gene
+IPIINMCE_01563	CDS	hypothetical protein
+IPIINMCE_01563	gene
+IPIINMCE_01564	CDS	rimM	Ribosome maturation factor RimM
+IPIINMCE_01564	gene	rimM
+IPIINMCE_01565	CDS	hypothetical protein
+IPIINMCE_01565	gene
+IPIINMCE_01566	CDS	hypothetical protein
+IPIINMCE_01566	gene
+IPIINMCE_01567	CDS	rpsP	30S ribosomal protein S16
+IPIINMCE_01567	gene	rpsP
+IPIINMCE_01568	CDS	ffh	Signal recognition particle protein
+IPIINMCE_01568	gene	ffh
+IPIINMCE_01569	CDS	hypothetical protein
+IPIINMCE_01569	gene
+IPIINMCE_01570	CDS	hypothetical protein
+IPIINMCE_01570	gene
+IPIINMCE_01571	CDS	hypothetical protein
+IPIINMCE_01571	gene
+IPIINMCE_01572	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+IPIINMCE_01572	gene	znuB
+IPIINMCE_01573	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+IPIINMCE_01573	gene	znuC_2
+IPIINMCE_01574	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+IPIINMCE_01574	gene	znuA
+IPIINMCE_01575	CDS	hypothetical protein
+IPIINMCE_01575	gene
+IPIINMCE_01576	CDS	perR_2	Transcriptional regulator PerR
+IPIINMCE_01576	gene	perR_2
+IPIINMCE_01577	CDS	rsmI	2.1.1.198	Ribosomal RNA small subunit methyltransferase I
+IPIINMCE_01577	gene	rsmI
+IPIINMCE_01578	CDS	metG	6.1.1.10	Methionine--tRNA ligase
+IPIINMCE_01578	gene	metG
+IPIINMCE_01579	CDS	dtd3	3.1.1.96	D-aminoacyl-tRNA deacylase
+IPIINMCE_01579	gene	dtd3
+IPIINMCE_01580	CDS	hypothetical protein
+IPIINMCE_01580	gene
+IPIINMCE_01581	CDS	slpA_3	S-layer protein SlpA
+IPIINMCE_01581	gene	slpA_3
+IPIINMCE_01582	CDS	hypothetical protein
+IPIINMCE_01582	gene
+IPIINMCE_01583	CDS	ziaR	Transcriptional repressor SmtB 
+IPIINMCE_01583	gene	ziaR
+IPIINMCE_01584	CDS	hypothetical protein
+IPIINMCE_01584	gene
+IPIINMCE_01585	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+IPIINMCE_01585	gene	phoR_1
+IPIINMCE_01586	CDS	hypothetical protein
+IPIINMCE_01586	gene
+IPIINMCE_01587	CDS	tuf1	Elongation factor Tu
+IPIINMCE_01587	gene	tuf1
+IPIINMCE_01588	CDS	hypothetical protein
+IPIINMCE_01588	gene
+IPIINMCE_01589	CDS	hmuU_6	Hemin transport system permease protein HmuU
+IPIINMCE_01589	gene	hmuU_6
+IPIINMCE_01590	CDS	fepC_3	Ferric enterobactin transport ATP-binding protein FepC
+IPIINMCE_01590	gene	fepC_3
+IPIINMCE_01591	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+IPIINMCE_01591	gene	nrdD
+IPIINMCE_01592	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+IPIINMCE_01592	gene	nrdG
+IPIINMCE_01593	CDS	hypothetical protein
+IPIINMCE_01593	gene
+IPIINMCE_01594	CDS	pfeA_2	Ferric enterobactin receptor
+IPIINMCE_01594	gene	pfeA_2
+IPIINMCE_01595	CDS	hypothetical protein
+IPIINMCE_01595	gene
+IPIINMCE_01596	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+IPIINMCE_01596	gene	bioA
+IPIINMCE_01597	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+IPIINMCE_01597	gene	bioD1
+IPIINMCE_01598	CDS	bioY_3	Biotin transporter BioY
+IPIINMCE_01598	gene	bioY_3
+IPIINMCE_01599	CDS	hypothetical protein
+IPIINMCE_01599	gene
+IPIINMCE_01600	CDS	hypothetical protein
+IPIINMCE_01600	gene
+IPIINMCE_01601	CDS	hypothetical protein
+IPIINMCE_01601	gene
+IPIINMCE_01602	CDS	hypothetical protein
+IPIINMCE_01602	gene
+IPIINMCE_01603	CDS	hypothetical protein
+IPIINMCE_01603	gene
+IPIINMCE_01604	CDS	hypothetical protein
+IPIINMCE_01604	gene
+IPIINMCE_01605	CDS	omp-alpha_2	Outer membrane protein alpha
+IPIINMCE_01605	gene	omp-alpha_2
+IPIINMCE_01606	CDS	hypothetical protein
+IPIINMCE_01606	gene
+IPIINMCE_01607	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+IPIINMCE_01607	gene	pbuO
+IPIINMCE_01608	CDS	hypothetical protein
+IPIINMCE_01608	gene
+IPIINMCE_01609	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+IPIINMCE_01609	gene	trmD
+IPIINMCE_01610	CDS	hypothetical protein
+IPIINMCE_01610	gene
+IPIINMCE_01611	CDS	pmpR	Transcriptional regulatory protein PmpR
+IPIINMCE_01611	gene	pmpR
+IPIINMCE_01612	CDS	hypothetical protein
+IPIINMCE_01612	gene
+IPIINMCE_01613	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+IPIINMCE_01613	gene	ldhB_2
+IPIINMCE_01614	CDS	sufC	Vegetative protein 296
+IPIINMCE_01614	gene	sufC
+IPIINMCE_01615	CDS	sufB	FeS cluster assembly protein SufB
+IPIINMCE_01615	gene	sufB
+IPIINMCE_01616	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+IPIINMCE_01616	gene	bacC
+IPIINMCE_01617	CDS	hypothetical protein
+IPIINMCE_01617	gene
+IPIINMCE_01618	CDS	hypothetical protein
+IPIINMCE_01618	gene
+IPIINMCE_01619	CDS	nfo	3.1.21.2	putative endonuclease 4
+IPIINMCE_01619	gene	nfo
+IPIINMCE_01620	CDS	hypothetical protein
+IPIINMCE_01620	gene
+IPIINMCE_01621	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+IPIINMCE_01621	gene	lpxC
+IPIINMCE_01622	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+IPIINMCE_01622	gene	fabZ
+IPIINMCE_01623	CDS	hypothetical protein
+IPIINMCE_01623	gene
+IPIINMCE_01624	CDS	hypothetical protein
+IPIINMCE_01624	gene
+IPIINMCE_01625	CDS	rpsD	30S ribosomal protein S4
+IPIINMCE_01625	gene	rpsD
+IPIINMCE_01626	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+IPIINMCE_01626	gene	speF_3
+IPIINMCE_01627	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+IPIINMCE_01627	gene	ddpC
+IPIINMCE_01628	CDS	nikB_3	Nickel transport system permease protein NikB
+IPIINMCE_01628	gene	nikB_3
+IPIINMCE_01629	CDS	hypothetical protein
+IPIINMCE_01629	gene
+IPIINMCE_01630	CDS	oppF_4	Oligopeptide transport ATP-binding protein OppF
+IPIINMCE_01630	gene	oppF_4
+IPIINMCE_01631	rRNA	5S ribosomal RNA
+IPIINMCE_01631	gene
+IPIINMCE_01632	CDS	hypothetical protein
+IPIINMCE_01632	gene
+IPIINMCE_01633	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+IPIINMCE_01633	gene	ddpA_2
+IPIINMCE_01634	CDS	oppD_4	Oligopeptide transport ATP-binding protein OppD
+IPIINMCE_01634	gene	oppD_4
+IPIINMCE_01635	CDS	gcdB_3	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+IPIINMCE_01635	gene	gcdB_3
+IPIINMCE_01636	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+IPIINMCE_01636	gene	sdcS_2
+IPIINMCE_01637	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+IPIINMCE_01637	gene	ruvB
+IPIINMCE_01638	CDS	hypothetical protein
+IPIINMCE_01638	gene
+IPIINMCE_01639	CDS	udp	2.4.2.3	Uridine phosphorylase
+IPIINMCE_01639	gene	udp
+IPIINMCE_01640	CDS	yfkN	Trifunctional nucleotide phosphoesterase protein YfkN
+IPIINMCE_01640	gene	yfkN
+IPIINMCE_01641	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+IPIINMCE_01641	gene
+IPIINMCE_01642	CDS	hypothetical protein
+IPIINMCE_01642	gene
+IPIINMCE_01643	CDS	hypothetical protein
+IPIINMCE_01643	gene
+IPIINMCE_01644	CDS	hypothetical protein
+IPIINMCE_01644	gene
+IPIINMCE_01645	CDS	gcdB_4	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+IPIINMCE_01645	gene	gcdB_4
+IPIINMCE_01646	CDS	aspC	2.6.1.1	Aspartate aminotransferase
+IPIINMCE_01646	gene	aspC
+IPIINMCE_01647	CDS	hypothetical protein
+IPIINMCE_01647	gene
+IPIINMCE_01648	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+IPIINMCE_01648	gene	gabR
+IPIINMCE_01649	CDS	hypothetical protein
+IPIINMCE_01649	gene
+IPIINMCE_01650	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+IPIINMCE_01650	gene	phoR_2
+IPIINMCE_01651	CDS	hmuV	3.6.3.-	Hemin import ATP-binding protein HmuV
+IPIINMCE_01651	gene	hmuV
+IPIINMCE_01652	CDS	hypothetical protein
+IPIINMCE_01652	gene
+IPIINMCE_01653	CDS	hypothetical protein
+IPIINMCE_01653	gene
+IPIINMCE_01654	CDS	yhjX	putative MFS-type transporter YhjX
+IPIINMCE_01654	gene	yhjX
+IPIINMCE_01655	CDS	hypothetical protein
+IPIINMCE_01655	gene
+IPIINMCE_01656	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+IPIINMCE_01656	gene	birA
+IPIINMCE_01657	CDS	hslU	ATP-dependent protease ATPase subunit HslU
+IPIINMCE_01657	gene	hslU
+IPIINMCE_01658	CDS	sufD	FeS cluster assembly protein SufD
+IPIINMCE_01658	gene	sufD
+IPIINMCE_01659	CDS	hypothetical protein
+IPIINMCE_01659	gene

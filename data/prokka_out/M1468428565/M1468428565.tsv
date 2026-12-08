@@ -1,0 +1,2583 @@
+locus_tag	ftype	gene	EC_number	product
+FJGEFOKJ_00001	CDS	hypothetical protein
+FJGEFOKJ_00001	gene
+FJGEFOKJ_00002	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+FJGEFOKJ_00002	gene	cpdA_1
+FJGEFOKJ_00003	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+FJGEFOKJ_00003	gene	mleN_1
+FJGEFOKJ_00004	CDS	hypothetical protein
+FJGEFOKJ_00004	gene
+FJGEFOKJ_00005	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+FJGEFOKJ_00005	gene	fprA1
+FJGEFOKJ_00006	CDS	mexA	Multidrug resistance protein MexA
+FJGEFOKJ_00006	gene	mexA
+FJGEFOKJ_00007	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+FJGEFOKJ_00007	gene
+FJGEFOKJ_00008	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+FJGEFOKJ_00008	gene	ogt
+FJGEFOKJ_00009	CDS	smc_1	Chromosome partition protein Smc
+FJGEFOKJ_00009	gene	smc_1
+FJGEFOKJ_00010	CDS	ftsY	Signal recognition particle receptor FtsY
+FJGEFOKJ_00010	gene	ftsY
+FJGEFOKJ_00011	CDS	hypothetical protein
+FJGEFOKJ_00011	gene
+FJGEFOKJ_00012	CDS	yofA	HTH-type transcriptional regulator YofA
+FJGEFOKJ_00012	gene	yofA
+FJGEFOKJ_00013	CDS	hypothetical protein
+FJGEFOKJ_00013	gene
+FJGEFOKJ_00014	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+FJGEFOKJ_00014	gene	pspA
+FJGEFOKJ_00015	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+FJGEFOKJ_00015	gene	serA
+FJGEFOKJ_00016	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+FJGEFOKJ_00016	gene	serC
+FJGEFOKJ_00017	tRNA	tRNA-Val(tac)
+FJGEFOKJ_00017	gene
+FJGEFOKJ_00018	CDS	hypothetical protein
+FJGEFOKJ_00018	gene
+FJGEFOKJ_00019	CDS	hypothetical protein
+FJGEFOKJ_00019	gene
+FJGEFOKJ_00020	tRNA	tRNA-Asn(gtt)
+FJGEFOKJ_00020	gene
+FJGEFOKJ_00021	tRNA	tRNA-Glu(ttc)
+FJGEFOKJ_00021	gene
+FJGEFOKJ_00022	tRNA	tRNA-Val(tac)
+FJGEFOKJ_00022	gene
+FJGEFOKJ_00023	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+FJGEFOKJ_00023	gene	cshA
+FJGEFOKJ_00024	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+FJGEFOKJ_00024	gene	nadE
+FJGEFOKJ_00025	CDS	hypothetical protein
+FJGEFOKJ_00025	gene
+FJGEFOKJ_00026	CDS	PhoH-like protein
+FJGEFOKJ_00026	gene
+FJGEFOKJ_00027	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+FJGEFOKJ_00027	gene	ybeY
+FJGEFOKJ_00028	CDS	cdd	3.5.4.5	Cytidine deaminase
+FJGEFOKJ_00028	gene	cdd
+FJGEFOKJ_00029	CDS	era	GTPase Era
+FJGEFOKJ_00029	gene	era
+FJGEFOKJ_00030	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+FJGEFOKJ_00030	gene	corC_1
+FJGEFOKJ_00031	CDS	recO	DNA repair protein RecO
+FJGEFOKJ_00031	gene	recO
+FJGEFOKJ_00032	CDS	sstT	Serine/threonine transporter SstT
+FJGEFOKJ_00032	gene	sstT
+FJGEFOKJ_00033	CDS	hypothetical protein
+FJGEFOKJ_00033	gene
+FJGEFOKJ_00034	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+FJGEFOKJ_00034	gene	lpxB
+FJGEFOKJ_00035	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+FJGEFOKJ_00035	gene
+FJGEFOKJ_00036	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+FJGEFOKJ_00036	gene	waaA
+FJGEFOKJ_00037	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+FJGEFOKJ_00037	gene	lpxK
+FJGEFOKJ_00038	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+FJGEFOKJ_00038	gene	kdsB
+FJGEFOKJ_00039	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+FJGEFOKJ_00039	gene	kdsA
+FJGEFOKJ_00040	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+FJGEFOKJ_00040	gene	kdsD
+FJGEFOKJ_00041	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+FJGEFOKJ_00041	gene	kdsC
+FJGEFOKJ_00042	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+FJGEFOKJ_00042	gene
+FJGEFOKJ_00043	CDS	hypothetical protein
+FJGEFOKJ_00043	gene
+FJGEFOKJ_00044	CDS	lptD_1	LPS-assembly protein LptD
+FJGEFOKJ_00044	gene	lptD_1
+FJGEFOKJ_00045	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+FJGEFOKJ_00045	gene	lptB
+FJGEFOKJ_00046	CDS	hypothetical protein
+FJGEFOKJ_00046	gene
+FJGEFOKJ_00047	CDS	smc_2	Chromosome partition protein Smc
+FJGEFOKJ_00047	gene	smc_2
+FJGEFOKJ_00048	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+FJGEFOKJ_00048	gene	yqgF
+FJGEFOKJ_00049	tRNA	tRNA-Pro(tgg)
+FJGEFOKJ_00049	gene
+FJGEFOKJ_00050	tRNA	tRNA-Arg(tct)
+FJGEFOKJ_00050	gene
+FJGEFOKJ_00051	CDS	sigA	RNA polymerase sigma factor SigA
+FJGEFOKJ_00051	gene	sigA
+FJGEFOKJ_00052	CDS	rplS	50S ribosomal protein L19
+FJGEFOKJ_00052	gene	rplS
+FJGEFOKJ_00053	CDS	hypothetical protein
+FJGEFOKJ_00053	gene
+FJGEFOKJ_00054	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+FJGEFOKJ_00054	gene	trmL
+FJGEFOKJ_00055	CDS	hypothetical protein
+FJGEFOKJ_00055	gene
+FJGEFOKJ_00056	CDS	murB	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+FJGEFOKJ_00056	gene	murB
+FJGEFOKJ_00057	CDS	groS	10 kDa chaperonin
+FJGEFOKJ_00057	gene	groS
+FJGEFOKJ_00058	CDS	groL	60 kDa chaperonin
+FJGEFOKJ_00058	gene	groL
+FJGEFOKJ_00059	CDS	hypothetical protein
+FJGEFOKJ_00059	gene
+FJGEFOKJ_00060	CDS	hypothetical protein
+FJGEFOKJ_00060	gene
+FJGEFOKJ_00061	CDS	hypothetical protein
+FJGEFOKJ_00061	gene
+FJGEFOKJ_00062	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+FJGEFOKJ_00062	gene	cobT_1
+FJGEFOKJ_00063	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+FJGEFOKJ_00063	gene	cobT_2
+FJGEFOKJ_00064	CDS	hypothetical protein
+FJGEFOKJ_00064	gene
+FJGEFOKJ_00065	tRNA	tRNA-Gly(gcc)
+FJGEFOKJ_00065	gene
+FJGEFOKJ_00066	tRNA	tRNA-Asn(gtt)
+FJGEFOKJ_00066	gene
+FJGEFOKJ_00067	tRNA	tRNA-Gln(ctg)
+FJGEFOKJ_00067	gene
+FJGEFOKJ_00068	tRNA	tRNA-Lys(ttt)
+FJGEFOKJ_00068	gene
+FJGEFOKJ_00069	tRNA	tRNA-Glu(ttc)
+FJGEFOKJ_00069	gene
+FJGEFOKJ_00070	tRNA	tRNA-Val(tac)
+FJGEFOKJ_00070	gene
+FJGEFOKJ_00071	tRNA	tRNA-Asp(gtc)
+FJGEFOKJ_00071	gene
+FJGEFOKJ_00072	tRNA	tRNA-Phe(gaa)
+FJGEFOKJ_00072	gene
+FJGEFOKJ_00073	tRNA	tRNA-Leu(gag)
+FJGEFOKJ_00073	gene
+FJGEFOKJ_00074	tRNA	tRNA-Leu(cag)
+FJGEFOKJ_00074	gene
+FJGEFOKJ_00075	CDS	ktrB	Ktr system potassium uptake protein B
+FJGEFOKJ_00075	gene	ktrB
+FJGEFOKJ_00076	CDS	ktrA	Ktr system potassium uptake protein A
+FJGEFOKJ_00076	gene	ktrA
+FJGEFOKJ_00077	CDS	3.1.-.-	Putative esterase
+FJGEFOKJ_00077	gene
+FJGEFOKJ_00078	CDS	murI	5.1.1.3	Glutamate racemase
+FJGEFOKJ_00078	gene	murI
+FJGEFOKJ_00079	CDS	hypothetical protein
+FJGEFOKJ_00079	gene
+FJGEFOKJ_00080	CDS	hypothetical protein
+FJGEFOKJ_00080	gene
+FJGEFOKJ_00081	CDS	rpmB	50S ribosomal protein L28
+FJGEFOKJ_00081	gene	rpmB
+FJGEFOKJ_00082	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+FJGEFOKJ_00082	gene	recG
+FJGEFOKJ_00083	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+FJGEFOKJ_00083	gene	guaB_1
+FJGEFOKJ_00084	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+FJGEFOKJ_00084	gene	tagA
+FJGEFOKJ_00085	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+FJGEFOKJ_00085	gene	psd
+FJGEFOKJ_00086	CDS	hypothetical protein
+FJGEFOKJ_00086	gene
+FJGEFOKJ_00087	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+FJGEFOKJ_00087	gene
+FJGEFOKJ_00088	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+FJGEFOKJ_00088	gene	surE
+FJGEFOKJ_00089	tRNA	tRNA-Leu(caa)
+FJGEFOKJ_00089	gene
+FJGEFOKJ_00090	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+FJGEFOKJ_00090	gene	amaA
+FJGEFOKJ_00091	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+FJGEFOKJ_00091	gene	cshE
+FJGEFOKJ_00092	CDS	hypothetical protein
+FJGEFOKJ_00092	gene
+FJGEFOKJ_00093	CDS	panT	Pantothenic acid transporter PanT
+FJGEFOKJ_00093	gene	panT
+FJGEFOKJ_00094	CDS	hypothetical protein
+FJGEFOKJ_00094	gene
+FJGEFOKJ_00095	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+FJGEFOKJ_00095	gene	bepA
+FJGEFOKJ_00096	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+FJGEFOKJ_00096	gene	dacB
+FJGEFOKJ_00097	CDS	ftsL	Cell division protein FtsL
+FJGEFOKJ_00097	gene	ftsL
+FJGEFOKJ_00098	CDS	yugI	General stress protein 13
+FJGEFOKJ_00098	gene	yugI
+FJGEFOKJ_00099	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+FJGEFOKJ_00099	gene	ppx_1
+FJGEFOKJ_00100	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+FJGEFOKJ_00100	gene	tilS
+FJGEFOKJ_00101	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+FJGEFOKJ_00101	gene	hpt
+FJGEFOKJ_00102	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+FJGEFOKJ_00102	gene	ftsH
+FJGEFOKJ_00103	CDS	rplM	50S ribosomal protein L13
+FJGEFOKJ_00103	gene	rplM
+FJGEFOKJ_00104	CDS	rpsI	30S ribosomal protein S9
+FJGEFOKJ_00104	gene	rpsI
+FJGEFOKJ_00105	CDS	hypothetical protein
+FJGEFOKJ_00105	gene
+FJGEFOKJ_00106	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+FJGEFOKJ_00106	gene
+FJGEFOKJ_00107	CDS	1.1.1.38	NAD-dependent malic enzyme
+FJGEFOKJ_00107	gene
+FJGEFOKJ_00108	CDS	cca	2.7.7.72	CCA-adding enzyme
+FJGEFOKJ_00108	gene	cca
+FJGEFOKJ_00109	CDS	spoVD	Stage V sporulation protein D
+FJGEFOKJ_00109	gene	spoVD
+FJGEFOKJ_00110	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+FJGEFOKJ_00110	gene	fhs
+FJGEFOKJ_00111	CDS	folD	Bifunctional protein FolD protein
+FJGEFOKJ_00111	gene	folD
+FJGEFOKJ_00112	CDS	mscS	Small-conductance mechanosensitive channel
+FJGEFOKJ_00112	gene	mscS
+FJGEFOKJ_00113	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+FJGEFOKJ_00113	gene	ecfA1_1
+FJGEFOKJ_00114	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+FJGEFOKJ_00114	gene	ecfA2_1
+FJGEFOKJ_00115	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+FJGEFOKJ_00115	gene	ecfT_1
+FJGEFOKJ_00116	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+FJGEFOKJ_00116	gene	queF
+FJGEFOKJ_00117	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+FJGEFOKJ_00117	gene	ppx_2
+FJGEFOKJ_00118	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+FJGEFOKJ_00118	gene	gppA
+FJGEFOKJ_00119	CDS	ppk	2.7.4.1	Polyphosphate kinase
+FJGEFOKJ_00119	gene	ppk
+FJGEFOKJ_00120	CDS	yocH_1	Cell wall-binding protein YocH
+FJGEFOKJ_00120	gene	yocH_1
+FJGEFOKJ_00121	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+FJGEFOKJ_00121	gene	lspA
+FJGEFOKJ_00122	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+FJGEFOKJ_00122	gene	rluD_1
+FJGEFOKJ_00123	CDS	3.4.11.-	putative aminopeptidase
+FJGEFOKJ_00123	gene
+FJGEFOKJ_00124	tmRNA	ssrA	transfer-messenger RNA, SsrA
+FJGEFOKJ_00124	gene	ssrA
+FJGEFOKJ_00125	CDS	trxA_1	Thioredoxin
+FJGEFOKJ_00125	gene	trxA_1
+FJGEFOKJ_00126	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+FJGEFOKJ_00126	gene	pdtaR
+FJGEFOKJ_00127	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+FJGEFOKJ_00127	gene	pdtaS
+FJGEFOKJ_00128	CDS	tsaD	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+FJGEFOKJ_00128	gene	tsaD
+FJGEFOKJ_00129	CDS	rimI_1	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+FJGEFOKJ_00129	gene	rimI_1
+FJGEFOKJ_00130	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+FJGEFOKJ_00130	gene	tsaB
+FJGEFOKJ_00131	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+FJGEFOKJ_00131	gene	tsaE
+FJGEFOKJ_00132	CDS	hypothetical protein
+FJGEFOKJ_00132	gene
+FJGEFOKJ_00133	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+FJGEFOKJ_00133	gene	gpmA
+FJGEFOKJ_00134	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+FJGEFOKJ_00134	gene	thiL
+FJGEFOKJ_00135	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+FJGEFOKJ_00135	gene	pncA
+FJGEFOKJ_00136	CDS	hypothetical protein
+FJGEFOKJ_00136	gene
+FJGEFOKJ_00137	CDS	nth	4.2.99.18	Endonuclease III
+FJGEFOKJ_00137	gene	nth
+FJGEFOKJ_00138	CDS	ahpF	1.6.99.3	NADH dehydrogenase
+FJGEFOKJ_00138	gene	ahpF
+FJGEFOKJ_00139	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+FJGEFOKJ_00139	gene	thrZ
+FJGEFOKJ_00140	CDS	hypothetical protein
+FJGEFOKJ_00140	gene
+FJGEFOKJ_00141	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+FJGEFOKJ_00141	gene
+FJGEFOKJ_00142	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+FJGEFOKJ_00142	gene	lpxD
+FJGEFOKJ_00143	CDS	hypothetical protein
+FJGEFOKJ_00143	gene
+FJGEFOKJ_00144	CDS	hypothetical protein
+FJGEFOKJ_00144	gene
+FJGEFOKJ_00145	CDS	hypothetical protein
+FJGEFOKJ_00145	gene
+FJGEFOKJ_00146	CDS	hypothetical protein
+FJGEFOKJ_00146	gene
+FJGEFOKJ_00147	CDS	bamA	Outer membrane protein assembly factor BamA
+FJGEFOKJ_00147	gene	bamA
+FJGEFOKJ_00148	CDS	hypothetical protein
+FJGEFOKJ_00148	gene
+FJGEFOKJ_00149	CDS	fliA	RNA polymerase sigma factor FliA
+FJGEFOKJ_00149	gene	fliA
+FJGEFOKJ_00150	CDS	hypothetical protein
+FJGEFOKJ_00150	gene
+FJGEFOKJ_00151	CDS	tolC	Outer membrane protein TolC
+FJGEFOKJ_00151	gene	tolC
+FJGEFOKJ_00152	CDS	hypothetical protein
+FJGEFOKJ_00152	gene
+FJGEFOKJ_00153	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+FJGEFOKJ_00153	gene	mkl
+FJGEFOKJ_00154	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+FJGEFOKJ_00154	gene	mlaE
+FJGEFOKJ_00155	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+FJGEFOKJ_00155	gene	spoIVB
+FJGEFOKJ_00156	CDS	hypothetical protein
+FJGEFOKJ_00156	gene
+FJGEFOKJ_00157	CDS	mreB	Rod shape-determining protein MreB
+FJGEFOKJ_00157	gene	mreB
+FJGEFOKJ_00158	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+FJGEFOKJ_00158	gene	murAA
+FJGEFOKJ_00159	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+FJGEFOKJ_00159	gene	guaB_2
+FJGEFOKJ_00160	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+FJGEFOKJ_00160	gene	rlmH
+FJGEFOKJ_00161	CDS	htrA	Putative serine protease HtrA
+FJGEFOKJ_00161	gene	htrA
+FJGEFOKJ_00162	CDS	rny	3.1.-.-	Ribonuclease Y
+FJGEFOKJ_00162	gene	rny
+FJGEFOKJ_00163	CDS	hypothetical protein
+FJGEFOKJ_00163	gene
+FJGEFOKJ_00164	CDS	hypothetical protein
+FJGEFOKJ_00164	gene
+FJGEFOKJ_00165	CDS	hypothetical protein
+FJGEFOKJ_00165	gene
+FJGEFOKJ_00166	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+FJGEFOKJ_00166	gene	rpfG
+FJGEFOKJ_00167	CDS	hypothetical protein
+FJGEFOKJ_00167	gene
+FJGEFOKJ_00168	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+FJGEFOKJ_00168	gene	bacC
+FJGEFOKJ_00169	CDS	hypothetical protein
+FJGEFOKJ_00169	gene
+FJGEFOKJ_00170	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+FJGEFOKJ_00170	gene	ghrB
+FJGEFOKJ_00171	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+FJGEFOKJ_00171	gene	lysN
+FJGEFOKJ_00172	CDS	ribF	Riboflavin biosynthesis protein RibF
+FJGEFOKJ_00172	gene	ribF
+FJGEFOKJ_00173	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+FJGEFOKJ_00173	gene	truB
+FJGEFOKJ_00174	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+FJGEFOKJ_00174	gene	nrnA
+FJGEFOKJ_00175	CDS	rbfA	Ribosome-binding factor A
+FJGEFOKJ_00175	gene	rbfA
+FJGEFOKJ_00176	CDS	infB	Translation initiation factor IF-2
+FJGEFOKJ_00176	gene	infB
+FJGEFOKJ_00177	CDS	rplGA	putative ribosomal protein YlxQ
+FJGEFOKJ_00177	gene	rplGA
+FJGEFOKJ_00178	CDS	hypothetical protein
+FJGEFOKJ_00178	gene
+FJGEFOKJ_00179	CDS	nusA	Transcription termination/antitermination protein NusA
+FJGEFOKJ_00179	gene	nusA
+FJGEFOKJ_00180	CDS	rimP	Ribosome maturation factor RimP
+FJGEFOKJ_00180	gene	rimP
+FJGEFOKJ_00181	CDS	hypothetical protein
+FJGEFOKJ_00181	gene
+FJGEFOKJ_00182	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+FJGEFOKJ_00182	gene	slt
+FJGEFOKJ_00183	CDS	coaE	2.7.1.24	Dephospho-CoA kinase
+FJGEFOKJ_00183	gene	coaE
+FJGEFOKJ_00184	CDS	polA	2.7.7.7	DNA polymerase I
+FJGEFOKJ_00184	gene	polA
+FJGEFOKJ_00185	CDS	hypothetical protein
+FJGEFOKJ_00185	gene
+FJGEFOKJ_00186	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+FJGEFOKJ_00186	gene	phoR_1
+FJGEFOKJ_00187	CDS	hypothetical protein
+FJGEFOKJ_00187	gene
+FJGEFOKJ_00188	CDS	hypothetical protein
+FJGEFOKJ_00188	gene
+FJGEFOKJ_00189	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+FJGEFOKJ_00189	gene	yheS
+FJGEFOKJ_00190	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+FJGEFOKJ_00190	gene	pilQ
+FJGEFOKJ_00191	CDS	hypothetical protein
+FJGEFOKJ_00191	gene
+FJGEFOKJ_00192	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+FJGEFOKJ_00192	gene	pgi
+FJGEFOKJ_00193	CDS	lptD_2	LPS-assembly protein LptD
+FJGEFOKJ_00193	gene	lptD_2
+FJGEFOKJ_00194	CDS	hypothetical protein
+FJGEFOKJ_00194	gene
+FJGEFOKJ_00195	CDS	hypothetical protein
+FJGEFOKJ_00195	gene
+FJGEFOKJ_00196	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+FJGEFOKJ_00196	gene
+FJGEFOKJ_00197	CDS	hypothetical protein
+FJGEFOKJ_00197	gene
+FJGEFOKJ_00198	CDS	hypothetical protein
+FJGEFOKJ_00198	gene
+FJGEFOKJ_00199	tRNA	tRNA-Gly(tcc)
+FJGEFOKJ_00199	gene
+FJGEFOKJ_00200	tRNA	tRNA-Pro(cgg)
+FJGEFOKJ_00200	gene
+FJGEFOKJ_00201	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+FJGEFOKJ_00201	gene	sdhA
+FJGEFOKJ_00202	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+FJGEFOKJ_00202	gene	sdhB
+FJGEFOKJ_00203	CDS	hypothetical protein
+FJGEFOKJ_00203	gene
+FJGEFOKJ_00204	CDS	hypothetical protein
+FJGEFOKJ_00204	gene
+FJGEFOKJ_00205	CDS	2.7.1.176	Toxin zeta
+FJGEFOKJ_00205	gene
+FJGEFOKJ_00206	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+FJGEFOKJ_00206	gene	queG
+FJGEFOKJ_00207	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+FJGEFOKJ_00207	gene	polC_1
+FJGEFOKJ_00208	CDS	vanW	Vancomycin B-type resistance protein VanW
+FJGEFOKJ_00208	gene	vanW
+FJGEFOKJ_00209	CDS	hypothetical protein
+FJGEFOKJ_00209	gene
+FJGEFOKJ_00210	CDS	comEC_1	ComE operon protein 3
+FJGEFOKJ_00210	gene	comEC_1
+FJGEFOKJ_00211	CDS	comEA	ComE operon protein 1
+FJGEFOKJ_00211	gene	comEA
+FJGEFOKJ_00212	CDS	hypothetical protein
+FJGEFOKJ_00212	gene
+FJGEFOKJ_00213	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+FJGEFOKJ_00213	gene	coaD
+FJGEFOKJ_00214	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+FJGEFOKJ_00214	gene	rsmD
+FJGEFOKJ_00215	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+FJGEFOKJ_00215	gene	gpsA
+FJGEFOKJ_00216	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+FJGEFOKJ_00216	gene	plsY
+FJGEFOKJ_00217	CDS	der	GTPase Der
+FJGEFOKJ_00217	gene	der
+FJGEFOKJ_00218	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+FJGEFOKJ_00218	gene	ftnA
+FJGEFOKJ_00219	CDS	hypothetical protein
+FJGEFOKJ_00219	gene
+FJGEFOKJ_00220	CDS	hypothetical protein
+FJGEFOKJ_00220	gene
+FJGEFOKJ_00221	CDS	hypothetical protein
+FJGEFOKJ_00221	gene
+FJGEFOKJ_00222	CDS	hypothetical protein
+FJGEFOKJ_00222	gene
+FJGEFOKJ_00223	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+FJGEFOKJ_00223	gene	yknY
+FJGEFOKJ_00224	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+FJGEFOKJ_00224	gene	macB_1
+FJGEFOKJ_00225	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+FJGEFOKJ_00225	gene	macB_2
+FJGEFOKJ_00226	CDS	hypothetical protein
+FJGEFOKJ_00226	gene
+FJGEFOKJ_00227	CDS	tpd	34 kDa membrane antigen
+FJGEFOKJ_00227	gene	tpd
+FJGEFOKJ_00228	CDS	efeU	Ferrous iron permease EfeU
+FJGEFOKJ_00228	gene	efeU
+FJGEFOKJ_00229	CDS	hypothetical protein
+FJGEFOKJ_00229	gene
+FJGEFOKJ_00230	CDS	exbD	Biopolymer transport protein ExbD
+FJGEFOKJ_00230	gene	exbD
+FJGEFOKJ_00231	CDS	exbB	Biopolymer transport protein ExbB
+FJGEFOKJ_00231	gene	exbB
+FJGEFOKJ_00232	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+FJGEFOKJ_00232	gene	apbE_1
+FJGEFOKJ_00233	CDS	hypothetical protein
+FJGEFOKJ_00233	gene
+FJGEFOKJ_00234	CDS	hypothetical protein
+FJGEFOKJ_00234	gene
+FJGEFOKJ_00235	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+FJGEFOKJ_00235	gene	frdA
+FJGEFOKJ_00236	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+FJGEFOKJ_00236	gene	frdB
+FJGEFOKJ_00237	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+FJGEFOKJ_00237	gene	apbE_2
+FJGEFOKJ_00238	CDS	hypothetical protein
+FJGEFOKJ_00238	gene
+FJGEFOKJ_00239	CDS	hypothetical protein
+FJGEFOKJ_00239	gene
+FJGEFOKJ_00240	CDS	hypothetical protein
+FJGEFOKJ_00240	gene
+FJGEFOKJ_00241	CDS	cdiA_1	3.1.-.-	16S rRNA endonuclease CdiA
+FJGEFOKJ_00241	gene	cdiA_1
+FJGEFOKJ_00242	CDS	cdiA_2	Toxin CdiA
+FJGEFOKJ_00242	gene	cdiA_2
+FJGEFOKJ_00243	CDS	hypothetical protein
+FJGEFOKJ_00243	gene
+FJGEFOKJ_00244	CDS	hypothetical protein
+FJGEFOKJ_00244	gene
+FJGEFOKJ_00245	CDS	hypothetical protein
+FJGEFOKJ_00245	gene
+FJGEFOKJ_00246	CDS	hypothetical protein
+FJGEFOKJ_00246	gene
+FJGEFOKJ_00247	CDS	hypothetical protein
+FJGEFOKJ_00247	gene
+FJGEFOKJ_00248	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+FJGEFOKJ_00248	gene	pyrE_1
+FJGEFOKJ_00249	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+FJGEFOKJ_00249	gene	guaA
+FJGEFOKJ_00250	CDS	hypothetical protein
+FJGEFOKJ_00250	gene
+FJGEFOKJ_00251	CDS	hsdM	2.1.1.72	Type I restriction enzyme EcoKI M protein
+FJGEFOKJ_00251	gene	hsdM
+FJGEFOKJ_00252	CDS	hypothetical protein
+FJGEFOKJ_00252	gene
+FJGEFOKJ_00253	CDS	hsdR	3.1.21.3	Type-1 restriction enzyme R protein
+FJGEFOKJ_00253	gene	hsdR
+FJGEFOKJ_00254	CDS	hypothetical protein
+FJGEFOKJ_00254	gene
+FJGEFOKJ_00255	CDS	hypothetical protein
+FJGEFOKJ_00255	gene
+FJGEFOKJ_00256	CDS	hypothetical protein
+FJGEFOKJ_00256	gene
+FJGEFOKJ_00257	CDS	hypothetical protein
+FJGEFOKJ_00257	gene
+FJGEFOKJ_00258	CDS	hypothetical protein
+FJGEFOKJ_00258	gene
+FJGEFOKJ_00259	CDS	hypothetical protein
+FJGEFOKJ_00259	gene
+FJGEFOKJ_00260	CDS	hypothetical protein
+FJGEFOKJ_00260	gene
+FJGEFOKJ_00261	CDS	hypothetical protein
+FJGEFOKJ_00261	gene
+FJGEFOKJ_00262	CDS	hypothetical protein
+FJGEFOKJ_00262	gene
+FJGEFOKJ_00263	CDS	hypothetical protein
+FJGEFOKJ_00263	gene
+FJGEFOKJ_00264	CDS	hypothetical protein
+FJGEFOKJ_00264	gene
+FJGEFOKJ_00265	CDS	hypothetical protein
+FJGEFOKJ_00265	gene
+FJGEFOKJ_00266	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+FJGEFOKJ_00266	gene	cysS
+FJGEFOKJ_00267	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+FJGEFOKJ_00267	gene	mrnC
+FJGEFOKJ_00268	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+FJGEFOKJ_00268	gene
+FJGEFOKJ_00269	CDS	hypothetical protein
+FJGEFOKJ_00269	gene
+FJGEFOKJ_00270	CDS	secG	putative protein-export membrane protein SecG
+FJGEFOKJ_00270	gene	secG
+FJGEFOKJ_00271	CDS	rnr	3.1.13.1	Ribonuclease R
+FJGEFOKJ_00271	gene	rnr
+FJGEFOKJ_00272	CDS	smpB	SsrA-binding protein
+FJGEFOKJ_00272	gene	smpB
+FJGEFOKJ_00273	CDS	hypothetical protein
+FJGEFOKJ_00273	gene
+FJGEFOKJ_00274	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+FJGEFOKJ_00274	gene	cwlC
+FJGEFOKJ_00275	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+FJGEFOKJ_00275	gene	pgaB
+FJGEFOKJ_00276	CDS	hypothetical protein
+FJGEFOKJ_00276	gene
+FJGEFOKJ_00277	CDS	hypothetical protein
+FJGEFOKJ_00277	gene
+FJGEFOKJ_00278	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+FJGEFOKJ_00278	gene	pyrF
+FJGEFOKJ_00279	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+FJGEFOKJ_00279	gene	pyrE_2
+FJGEFOKJ_00280	CDS	hypothetical protein
+FJGEFOKJ_00280	gene
+FJGEFOKJ_00281	CDS	fapR	Transcription factor FapR
+FJGEFOKJ_00281	gene	fapR
+FJGEFOKJ_00282	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+FJGEFOKJ_00282	gene	plsX
+FJGEFOKJ_00283	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+FJGEFOKJ_00283	gene	fabH
+FJGEFOKJ_00284	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+FJGEFOKJ_00284	gene	fabD
+FJGEFOKJ_00285	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+FJGEFOKJ_00285	gene	fabG
+FJGEFOKJ_00286	CDS	acpP	Acyl carrier protein
+FJGEFOKJ_00286	gene	acpP
+FJGEFOKJ_00287	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+FJGEFOKJ_00287	gene	fabF
+FJGEFOKJ_00288	CDS	rnc	3.1.26.3	Ribonuclease 3
+FJGEFOKJ_00288	gene	rnc
+FJGEFOKJ_00289	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+FJGEFOKJ_00289	gene	menI
+FJGEFOKJ_00290	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+FJGEFOKJ_00290	gene	btuR
+FJGEFOKJ_00291	CDS	ydjZ	TVP38/TMEM64 family inner membrane protein YdjZ
+FJGEFOKJ_00291	gene	ydjZ
+FJGEFOKJ_00292	CDS	valS	6.1.1.9	Valine--tRNA ligase
+FJGEFOKJ_00292	gene	valS
+FJGEFOKJ_00293	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+FJGEFOKJ_00293	gene	fpgS
+FJGEFOKJ_00294	CDS	rbr	Rubrerythrin
+FJGEFOKJ_00294	gene	rbr
+FJGEFOKJ_00295	CDS	hypothetical protein
+FJGEFOKJ_00295	gene
+FJGEFOKJ_00296	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+FJGEFOKJ_00296	gene	pitA
+FJGEFOKJ_00297	CDS	rbgA	Ribosome biogenesis GTPase A
+FJGEFOKJ_00297	gene	rbgA
+FJGEFOKJ_00298	CDS	rnhB	3.1.26.4	Ribonuclease HII
+FJGEFOKJ_00298	gene	rnhB
+FJGEFOKJ_00299	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+FJGEFOKJ_00299	gene	csoR_1
+FJGEFOKJ_00300	CDS	cysG	Siroheme synthase
+FJGEFOKJ_00300	gene	cysG
+FJGEFOKJ_00301	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+FJGEFOKJ_00301	gene	hemA
+FJGEFOKJ_00302	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+FJGEFOKJ_00302	gene	hemC
+FJGEFOKJ_00303	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+FJGEFOKJ_00303	gene	nasF
+FJGEFOKJ_00304	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+FJGEFOKJ_00304	gene	hemB
+FJGEFOKJ_00305	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+FJGEFOKJ_00305	gene	hemL
+FJGEFOKJ_00306	CDS	srpC	putative chromate transport protein
+FJGEFOKJ_00306	gene	srpC
+FJGEFOKJ_00307	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+FJGEFOKJ_00307	gene	citC
+FJGEFOKJ_00308	CDS	rpsF	30S ribosomal protein S6
+FJGEFOKJ_00308	gene	rpsF
+FJGEFOKJ_00309	CDS	ssb	Single-stranded DNA-binding protein
+FJGEFOKJ_00309	gene	ssb
+FJGEFOKJ_00310	CDS	rpsR	30S ribosomal protein S18
+FJGEFOKJ_00310	gene	rpsR
+FJGEFOKJ_00311	CDS	hypothetical protein
+FJGEFOKJ_00311	gene
+FJGEFOKJ_00312	CDS	hypothetical protein
+FJGEFOKJ_00312	gene
+FJGEFOKJ_00313	CDS	hypothetical protein
+FJGEFOKJ_00313	gene
+FJGEFOKJ_00314	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+FJGEFOKJ_00314	gene	arnT_1
+FJGEFOKJ_00315	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+FJGEFOKJ_00315	gene	arnT_2
+FJGEFOKJ_00316	CDS	putative membrane protein
+FJGEFOKJ_00316	gene
+FJGEFOKJ_00317	CDS	glnH_1	Glutamine-binding periplasmic protein
+FJGEFOKJ_00317	gene	glnH_1
+FJGEFOKJ_00318	CDS	hypothetical protein
+FJGEFOKJ_00318	gene
+FJGEFOKJ_00319	CDS	ywnA	Putative HTH-type transcriptional regulator YwnA
+FJGEFOKJ_00319	gene	ywnA
+FJGEFOKJ_00320	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+FJGEFOKJ_00320	gene	lysA
+FJGEFOKJ_00321	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+FJGEFOKJ_00321	gene	dapH
+FJGEFOKJ_00322	CDS	1.13.12.16	Nitronate monooxygenase
+FJGEFOKJ_00322	gene
+FJGEFOKJ_00323	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+FJGEFOKJ_00323	gene	gap1
+FJGEFOKJ_00324	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+FJGEFOKJ_00324	gene	pgk
+FJGEFOKJ_00325	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+FJGEFOKJ_00325	gene	tpiA
+FJGEFOKJ_00326	CDS	eno	4.2.1.11	Enolase
+FJGEFOKJ_00326	gene	eno
+FJGEFOKJ_00327	CDS	arlR	Response regulator ArlR
+FJGEFOKJ_00327	gene	arlR
+FJGEFOKJ_00328	CDS	rnmV	3.1.26.8	Ribonuclease M5
+FJGEFOKJ_00328	gene	rnmV
+FJGEFOKJ_00329	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+FJGEFOKJ_00329	gene	rsmA
+FJGEFOKJ_00330	CDS	serS	6.1.1.11	Serine--tRNA ligase
+FJGEFOKJ_00330	gene	serS
+FJGEFOKJ_00331	CDS	hypothetical protein
+FJGEFOKJ_00331	gene
+FJGEFOKJ_00332	CDS	hypothetical protein
+FJGEFOKJ_00332	gene
+FJGEFOKJ_00333	CDS	hypothetical protein
+FJGEFOKJ_00333	gene
+FJGEFOKJ_00334	CDS	hypothetical protein
+FJGEFOKJ_00334	gene
+FJGEFOKJ_00335	CDS	hypothetical protein
+FJGEFOKJ_00335	gene
+FJGEFOKJ_00336	CDS	fieF	Ferrous-iron efflux pump FieF
+FJGEFOKJ_00336	gene	fieF
+FJGEFOKJ_00337	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+FJGEFOKJ_00337	gene	pgdS
+FJGEFOKJ_00338	CDS	3.5.1.111	2-oxoglutaramate amidase
+FJGEFOKJ_00338	gene
+FJGEFOKJ_00339	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+FJGEFOKJ_00339	gene	alaS
+FJGEFOKJ_00340	CDS	hypothetical protein
+FJGEFOKJ_00340	gene
+FJGEFOKJ_00341	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+FJGEFOKJ_00341	gene	yrrK
+FJGEFOKJ_00342	CDS	hypothetical protein
+FJGEFOKJ_00342	gene
+FJGEFOKJ_00343	CDS	yhaO	putative metallophosphoesterase YhaO
+FJGEFOKJ_00343	gene	yhaO
+FJGEFOKJ_00344	CDS	recF_1	DNA replication and repair protein RecF
+FJGEFOKJ_00344	gene	recF_1
+FJGEFOKJ_00345	CDS	hypothetical protein
+FJGEFOKJ_00345	gene
+FJGEFOKJ_00346	CDS	rpsB	30S ribosomal protein S2
+FJGEFOKJ_00346	gene	rpsB
+FJGEFOKJ_00347	CDS	tsf	Elongation factor Ts
+FJGEFOKJ_00347	gene	tsf
+FJGEFOKJ_00348	CDS	pyrH	2.7.4.22	Uridylate kinase
+FJGEFOKJ_00348	gene	pyrH
+FJGEFOKJ_00349	CDS	frr	Ribosome-recycling factor
+FJGEFOKJ_00349	gene	frr
+FJGEFOKJ_00350	CDS	hypothetical protein
+FJGEFOKJ_00350	gene
+FJGEFOKJ_00351	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+FJGEFOKJ_00351	gene	uppS
+FJGEFOKJ_00352	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+FJGEFOKJ_00352	gene	cdsA
+FJGEFOKJ_00353	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+FJGEFOKJ_00353	gene	dxr
+FJGEFOKJ_00354	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+FJGEFOKJ_00354	gene	rasP
+FJGEFOKJ_00355	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+FJGEFOKJ_00355	gene	ispG
+FJGEFOKJ_00356	CDS	proS	6.1.1.15	Proline--tRNA ligase
+FJGEFOKJ_00356	gene	proS
+FJGEFOKJ_00357	CDS	hypothetical protein
+FJGEFOKJ_00357	gene
+FJGEFOKJ_00358	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+FJGEFOKJ_00358	gene	recD2
+FJGEFOKJ_00359	CDS	hypothetical protein
+FJGEFOKJ_00359	gene
+FJGEFOKJ_00360	CDS	hypothetical protein
+FJGEFOKJ_00360	gene
+FJGEFOKJ_00361	CDS	cirA_1	Colicin I receptor
+FJGEFOKJ_00361	gene	cirA_1
+FJGEFOKJ_00362	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+FJGEFOKJ_00362	gene	mleN_2
+FJGEFOKJ_00363	CDS	mntP	putative manganese efflux pump MntP
+FJGEFOKJ_00363	gene	mntP
+FJGEFOKJ_00364	CDS	hypothetical protein
+FJGEFOKJ_00364	gene
+FJGEFOKJ_00365	CDS	hypothetical protein
+FJGEFOKJ_00365	gene
+FJGEFOKJ_00366	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+FJGEFOKJ_00366	gene	purL
+FJGEFOKJ_00367	CDS	hypothetical protein
+FJGEFOKJ_00367	gene
+FJGEFOKJ_00368	CDS	hypothetical protein
+FJGEFOKJ_00368	gene
+FJGEFOKJ_00369	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+FJGEFOKJ_00369	gene	gluD
+FJGEFOKJ_00370	CDS	hypothetical protein
+FJGEFOKJ_00370	gene
+FJGEFOKJ_00371	CDS	hypothetical protein
+FJGEFOKJ_00371	gene
+FJGEFOKJ_00372	CDS	hypothetical protein
+FJGEFOKJ_00372	gene
+FJGEFOKJ_00373	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+FJGEFOKJ_00373	gene	rluC
+FJGEFOKJ_00374	CDS	hypothetical protein
+FJGEFOKJ_00374	gene
+FJGEFOKJ_00375	CDS	hypothetical protein
+FJGEFOKJ_00375	gene
+FJGEFOKJ_00376	CDS	hypothetical protein
+FJGEFOKJ_00376	gene
+FJGEFOKJ_00377	CDS	hypothetical protein
+FJGEFOKJ_00377	gene
+FJGEFOKJ_00378	CDS	hypothetical protein
+FJGEFOKJ_00378	gene
+FJGEFOKJ_00379	CDS	hypothetical protein
+FJGEFOKJ_00379	gene
+FJGEFOKJ_00380	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+FJGEFOKJ_00380	gene	tcdA
+FJGEFOKJ_00381	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+FJGEFOKJ_00381	gene	gloA
+FJGEFOKJ_00382	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+FJGEFOKJ_00382	gene	tyrS
+FJGEFOKJ_00383	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+FJGEFOKJ_00383	gene	ddpA_1
+FJGEFOKJ_00384	CDS	slmA	Nucleoid occlusion factor SlmA
+FJGEFOKJ_00384	gene	slmA
+FJGEFOKJ_00385	CDS	sbcC	Nuclease SbcCD subunit C
+FJGEFOKJ_00385	gene	sbcC
+FJGEFOKJ_00386	CDS	sbcD	Nuclease SbcCD subunit D
+FJGEFOKJ_00386	gene	sbcD
+FJGEFOKJ_00387	CDS	hypothetical protein
+FJGEFOKJ_00387	gene
+FJGEFOKJ_00388	CDS	nfo	3.1.21.2	putative endonuclease 4
+FJGEFOKJ_00388	gene	nfo
+FJGEFOKJ_00389	CDS	hypothetical protein
+FJGEFOKJ_00389	gene
+FJGEFOKJ_00390	CDS	hypothetical protein
+FJGEFOKJ_00390	gene
+FJGEFOKJ_00391	CDS	tal	2.2.1.2	Transaldolase
+FJGEFOKJ_00391	gene	tal
+FJGEFOKJ_00392	CDS	gltC_1	HTH-type transcriptional regulator GltC
+FJGEFOKJ_00392	gene	gltC_1
+FJGEFOKJ_00393	CDS	3.1.27.-	Ribonuclease
+FJGEFOKJ_00393	gene
+FJGEFOKJ_00394	CDS	Barstar
+FJGEFOKJ_00394	gene
+FJGEFOKJ_00395	CDS	hmuU_1	Hemin transport system permease protein HmuU
+FJGEFOKJ_00395	gene	hmuU_1
+FJGEFOKJ_00396	CDS	fepC_1	Ferric enterobactin transport ATP-binding protein FepC
+FJGEFOKJ_00396	gene	fepC_1
+FJGEFOKJ_00397	CDS	yfmC	Fe(3+)-citrate-binding protein YfmC
+FJGEFOKJ_00397	gene	yfmC
+FJGEFOKJ_00398	CDS	hypothetical protein
+FJGEFOKJ_00398	gene
+FJGEFOKJ_00399	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+FJGEFOKJ_00399	gene	madA
+FJGEFOKJ_00400	CDS	hypothetical protein
+FJGEFOKJ_00400	gene
+FJGEFOKJ_00401	CDS	hypothetical protein
+FJGEFOKJ_00401	gene
+FJGEFOKJ_00402	CDS	ypdA	2.7.13.3	Sensor histidine kinase YpdA
+FJGEFOKJ_00402	gene	ypdA
+FJGEFOKJ_00403	CDS	ypdB	Transcriptional regulatory protein YpdB
+FJGEFOKJ_00403	gene	ypdB
+FJGEFOKJ_00404	CDS	yafQ	3.1.-.-	mRNA interferase YafQ
+FJGEFOKJ_00404	gene	yafQ
+FJGEFOKJ_00405	CDS	hypothetical protein
+FJGEFOKJ_00405	gene
+FJGEFOKJ_00406	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+FJGEFOKJ_00406	gene	gcdB_1
+FJGEFOKJ_00407	CDS	hypothetical protein
+FJGEFOKJ_00407	gene
+FJGEFOKJ_00408	CDS	flK_1	3.1.2.29	Fluoroacetyl-CoA thioesterase
+FJGEFOKJ_00408	gene	flK_1
+FJGEFOKJ_00409	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+FJGEFOKJ_00409	gene	bioA
+FJGEFOKJ_00410	CDS	hypothetical protein
+FJGEFOKJ_00410	gene
+FJGEFOKJ_00411	CDS	trkA	Trk system potassium uptake protein TrkA
+FJGEFOKJ_00411	gene	trkA
+FJGEFOKJ_00412	CDS	trkH	Trk system potassium uptake protein TrkH
+FJGEFOKJ_00412	gene	trkH
+FJGEFOKJ_00413	CDS	htpX	3.4.24.-	Protease HtpX
+FJGEFOKJ_00413	gene	htpX
+FJGEFOKJ_00414	CDS	hypothetical protein
+FJGEFOKJ_00414	gene
+FJGEFOKJ_00415	CDS	hypothetical protein
+FJGEFOKJ_00415	gene
+FJGEFOKJ_00416	CDS	hypothetical protein
+FJGEFOKJ_00416	gene
+FJGEFOKJ_00417	CDS	perR_1	Peroxide operon regulator
+FJGEFOKJ_00417	gene	perR_1
+FJGEFOKJ_00418	CDS	hypothetical protein
+FJGEFOKJ_00418	gene
+FJGEFOKJ_00419	CDS	hypothetical protein
+FJGEFOKJ_00419	gene
+FJGEFOKJ_00420	CDS	flr	Flavoredoxin
+FJGEFOKJ_00420	gene	flr
+FJGEFOKJ_00421	CDS	hypothetical protein
+FJGEFOKJ_00421	gene
+FJGEFOKJ_00422	CDS	hypothetical protein
+FJGEFOKJ_00422	gene
+FJGEFOKJ_00423	CDS	hypothetical protein
+FJGEFOKJ_00423	gene
+FJGEFOKJ_00424	CDS	hypothetical protein
+FJGEFOKJ_00424	gene
+FJGEFOKJ_00425	CDS	hypothetical protein
+FJGEFOKJ_00425	gene
+FJGEFOKJ_00426	CDS	epsJ_1	2.4.-.-	putative glycosyltransferase EpsJ
+FJGEFOKJ_00426	gene	epsJ_1
+FJGEFOKJ_00427	CDS	tarD	2.7.7.39	Glycerol-3-phosphate cytidylyltransferase
+FJGEFOKJ_00427	gene	tarD
+FJGEFOKJ_00428	CDS	hisC	2.6.1.9	Histidinol-phosphate aminotransferase
+FJGEFOKJ_00428	gene	hisC
+FJGEFOKJ_00429	CDS	hypothetical protein
+FJGEFOKJ_00429	gene
+FJGEFOKJ_00430	CDS	hypothetical protein
+FJGEFOKJ_00430	gene
+FJGEFOKJ_00431	CDS	glf	5.4.99.9	UDP-galactopyranose mutase
+FJGEFOKJ_00431	gene	glf
+FJGEFOKJ_00432	CDS	gumD	2.7.8.31	UDP-glucose:undecaprenyl-phosphate glucose-1-phosphate transferase
+FJGEFOKJ_00432	gene	gumD
+FJGEFOKJ_00433	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+FJGEFOKJ_00433	gene	pfkA
+FJGEFOKJ_00434	CDS	hypothetical protein
+FJGEFOKJ_00434	gene
+FJGEFOKJ_00435	CDS	aroL	2.7.1.71	Shikimate kinase 2
+FJGEFOKJ_00435	gene	aroL
+FJGEFOKJ_00436	CDS	hypothetical protein
+FJGEFOKJ_00436	gene
+FJGEFOKJ_00437	CDS	hypothetical protein
+FJGEFOKJ_00437	gene
+FJGEFOKJ_00438	CDS	hypothetical protein
+FJGEFOKJ_00438	gene
+FJGEFOKJ_00439	CDS	hypothetical protein
+FJGEFOKJ_00439	gene
+FJGEFOKJ_00440	CDS	hypothetical protein
+FJGEFOKJ_00440	gene
+FJGEFOKJ_00441	CDS	folA	1.5.1.3	Dihydrofolate reductase
+FJGEFOKJ_00441	gene	folA
+FJGEFOKJ_00442	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+FJGEFOKJ_00442	gene	thyA1
+FJGEFOKJ_00443	CDS	hypothetical protein
+FJGEFOKJ_00443	gene
+FJGEFOKJ_00444	CDS	lolD	3.6.3.-	Lipoprotein-releasing system ATP-binding protein LolD
+FJGEFOKJ_00444	gene	lolD
+FJGEFOKJ_00445	CDS	hypothetical protein
+FJGEFOKJ_00445	gene
+FJGEFOKJ_00446	CDS	hypothetical protein
+FJGEFOKJ_00446	gene
+FJGEFOKJ_00447	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+FJGEFOKJ_00447	gene	mnmE
+FJGEFOKJ_00448	CDS	hypothetical protein
+FJGEFOKJ_00448	gene
+FJGEFOKJ_00449	CDS	potE_1	Putrescine transporter PotE
+FJGEFOKJ_00449	gene	potE_1
+FJGEFOKJ_00450	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+FJGEFOKJ_00450	gene	speF_1
+FJGEFOKJ_00451	CDS	hup	DNA-binding protein HU
+FJGEFOKJ_00451	gene	hup
+FJGEFOKJ_00452	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+FJGEFOKJ_00452	gene	mazG
+FJGEFOKJ_00453	CDS	spoVB	Stage V sporulation protein B
+FJGEFOKJ_00453	gene	spoVB
+FJGEFOKJ_00454	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+FJGEFOKJ_00454	gene	mfd
+FJGEFOKJ_00455	CDS	sulD	Bifunctional folate synthesis protein
+FJGEFOKJ_00455	gene	sulD
+FJGEFOKJ_00456	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+FJGEFOKJ_00456	gene	folB
+FJGEFOKJ_00457	CDS	folP	2.5.1.15	Dihydropteroate synthase
+FJGEFOKJ_00457	gene	folP
+FJGEFOKJ_00458	CDS	hypothetical protein
+FJGEFOKJ_00458	gene
+FJGEFOKJ_00459	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+FJGEFOKJ_00459	gene	ribH
+FJGEFOKJ_00460	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+FJGEFOKJ_00460	gene	ribBA
+FJGEFOKJ_00461	CDS	ribE	2.5.1.9	Riboflavin synthase
+FJGEFOKJ_00461	gene	ribE
+FJGEFOKJ_00462	CDS	ribD	Riboflavin biosynthesis protein RibD
+FJGEFOKJ_00462	gene	ribD
+FJGEFOKJ_00463	CDS	tmk	2.7.4.9	Thymidylate kinase
+FJGEFOKJ_00463	gene	tmk
+FJGEFOKJ_00464	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+FJGEFOKJ_00464	gene	pth
+FJGEFOKJ_00465	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+FJGEFOKJ_00465	gene	prs
+FJGEFOKJ_00466	CDS	glmU	Bifunctional protein GlmU
+FJGEFOKJ_00466	gene	glmU
+FJGEFOKJ_00467	CDS	yocH_2	Cell wall-binding protein YocH
+FJGEFOKJ_00467	gene	yocH_2
+FJGEFOKJ_00468	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+FJGEFOKJ_00468	gene	trpS
+FJGEFOKJ_00469	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+FJGEFOKJ_00469	gene	glmS
+FJGEFOKJ_00470	CDS	hypothetical protein
+FJGEFOKJ_00470	gene
+FJGEFOKJ_00471	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+FJGEFOKJ_00471	gene	sppA
+FJGEFOKJ_00472	tRNA	tRNA-Glu(ctc)
+FJGEFOKJ_00472	gene
+FJGEFOKJ_00473	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+FJGEFOKJ_00473	gene	coaX
+FJGEFOKJ_00474	CDS	bioY_1	Biotin transporter BioY
+FJGEFOKJ_00474	gene	bioY_1
+FJGEFOKJ_00475	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+FJGEFOKJ_00475	gene	birA
+FJGEFOKJ_00476	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+FJGEFOKJ_00476	gene	clpY
+FJGEFOKJ_00477	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+FJGEFOKJ_00477	gene	hslV
+FJGEFOKJ_00478	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+FJGEFOKJ_00478	gene	trmFO
+FJGEFOKJ_00479	CDS	topA	5.99.1.2	DNA topoisomerase 1
+FJGEFOKJ_00479	gene	topA
+FJGEFOKJ_00480	CDS	dprA	DNA processing protein DprA
+FJGEFOKJ_00480	gene	dprA
+FJGEFOKJ_00481	CDS	comM	Competence protein ComM
+FJGEFOKJ_00481	gene	comM
+FJGEFOKJ_00482	CDS	hypothetical protein
+FJGEFOKJ_00482	gene
+FJGEFOKJ_00483	CDS	hypothetical protein
+FJGEFOKJ_00483	gene
+FJGEFOKJ_00484	CDS	hypothetical protein
+FJGEFOKJ_00484	gene
+FJGEFOKJ_00485	CDS	cas2_1	3.1.-.-	CRISPR-associated endoribonuclease Cas2
+FJGEFOKJ_00485	gene	cas2_1
+FJGEFOKJ_00486	CDS	cas1_1	3.1.-.-	CRISPR-associated endonuclease Cas1
+FJGEFOKJ_00486	gene	cas1_1
+FJGEFOKJ_00487	CDS	hypothetical protein
+FJGEFOKJ_00487	gene
+FJGEFOKJ_00488	CDS	hypothetical protein
+FJGEFOKJ_00488	gene
+FJGEFOKJ_00489	CDS	hypothetical protein
+FJGEFOKJ_00489	gene
+FJGEFOKJ_00490	CDS	hypothetical protein
+FJGEFOKJ_00490	gene
+FJGEFOKJ_00491	CDS	hypothetical protein
+FJGEFOKJ_00491	gene
+FJGEFOKJ_00492	CDS	hypothetical protein
+FJGEFOKJ_00492	gene
+FJGEFOKJ_00493	CDS	hypothetical protein
+FJGEFOKJ_00493	gene
+FJGEFOKJ_00494	CDS	fhaC	Filamentous hemagglutinin transporter protein FhaC
+FJGEFOKJ_00494	gene	fhaC
+FJGEFOKJ_00495	tRNA	tRNA-Ser(gga)
+FJGEFOKJ_00495	gene
+FJGEFOKJ_00496	tRNA	tRNA-Ser(tga)
+FJGEFOKJ_00496	gene
+FJGEFOKJ_00497	CDS	hypothetical protein
+FJGEFOKJ_00497	gene
+FJGEFOKJ_00498	CDS	hypothetical protein
+FJGEFOKJ_00498	gene
+FJGEFOKJ_00499	CDS	ribN	Riboflavin transporter
+FJGEFOKJ_00499	gene	ribN
+FJGEFOKJ_00500	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+FJGEFOKJ_00500	gene	polC_2
+FJGEFOKJ_00501	CDS	rplQ	50S ribosomal protein L17
+FJGEFOKJ_00501	gene	rplQ
+FJGEFOKJ_00502	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+FJGEFOKJ_00502	gene	rpoA
+FJGEFOKJ_00503	CDS	rpsK	30S ribosomal protein S11
+FJGEFOKJ_00503	gene	rpsK
+FJGEFOKJ_00504	CDS	rpsM	30S ribosomal protein S13
+FJGEFOKJ_00504	gene	rpsM
+FJGEFOKJ_00505	CDS	rpmJ	50S ribosomal protein L36
+FJGEFOKJ_00505	gene	rpmJ
+FJGEFOKJ_00506	CDS	infA	Translation initiation factor IF-1
+FJGEFOKJ_00506	gene	infA
+FJGEFOKJ_00507	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+FJGEFOKJ_00507	gene	map
+FJGEFOKJ_00508	CDS	adk	2.7.4.3	Adenylate kinase
+FJGEFOKJ_00508	gene	adk
+FJGEFOKJ_00509	CDS	secY	Protein translocase subunit SecY
+FJGEFOKJ_00509	gene	secY
+FJGEFOKJ_00510	CDS	rplO	50S ribosomal protein L15
+FJGEFOKJ_00510	gene	rplO
+FJGEFOKJ_00511	CDS	rpmD	50S ribosomal protein L30
+FJGEFOKJ_00511	gene	rpmD
+FJGEFOKJ_00512	CDS	rpsE	30S ribosomal protein S5
+FJGEFOKJ_00512	gene	rpsE
+FJGEFOKJ_00513	CDS	rplR	50S ribosomal protein L18
+FJGEFOKJ_00513	gene	rplR
+FJGEFOKJ_00514	CDS	rplF	50S ribosomal protein L6
+FJGEFOKJ_00514	gene	rplF
+FJGEFOKJ_00515	CDS	rpsH	30S ribosomal protein S8
+FJGEFOKJ_00515	gene	rpsH
+FJGEFOKJ_00516	CDS	rpsN2	Alternate 30S ribosomal protein S14
+FJGEFOKJ_00516	gene	rpsN2
+FJGEFOKJ_00517	CDS	rplE	50S ribosomal protein L5
+FJGEFOKJ_00517	gene	rplE
+FJGEFOKJ_00518	CDS	rplX	50S ribosomal protein L24
+FJGEFOKJ_00518	gene	rplX
+FJGEFOKJ_00519	CDS	rplN	50S ribosomal protein L14
+FJGEFOKJ_00519	gene	rplN
+FJGEFOKJ_00520	CDS	rpsQ	30S ribosomal protein S17
+FJGEFOKJ_00520	gene	rpsQ
+FJGEFOKJ_00521	CDS	rpmC	50S ribosomal protein L29
+FJGEFOKJ_00521	gene	rpmC
+FJGEFOKJ_00522	CDS	rplP	50S ribosomal protein L16
+FJGEFOKJ_00522	gene	rplP
+FJGEFOKJ_00523	CDS	rpsC	30S ribosomal protein S3
+FJGEFOKJ_00523	gene	rpsC
+FJGEFOKJ_00524	CDS	rplV	50S ribosomal protein L22
+FJGEFOKJ_00524	gene	rplV
+FJGEFOKJ_00525	CDS	rpsS	30S ribosomal protein S19
+FJGEFOKJ_00525	gene	rpsS
+FJGEFOKJ_00526	CDS	rplB	50S ribosomal protein L2
+FJGEFOKJ_00526	gene	rplB
+FJGEFOKJ_00527	CDS	rplW	50S ribosomal protein L23
+FJGEFOKJ_00527	gene	rplW
+FJGEFOKJ_00528	CDS	rplD	50S ribosomal protein L4
+FJGEFOKJ_00528	gene	rplD
+FJGEFOKJ_00529	CDS	rplC	50S ribosomal protein L3
+FJGEFOKJ_00529	gene	rplC
+FJGEFOKJ_00530	CDS	rpsJ	30S ribosomal protein S10
+FJGEFOKJ_00530	gene	rpsJ
+FJGEFOKJ_00531	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+FJGEFOKJ_00531	gene	gyrB
+FJGEFOKJ_00532	CDS	pbpF_1	Penicillin-binding protein 1F
+FJGEFOKJ_00532	gene	pbpF_1
+FJGEFOKJ_00533	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+FJGEFOKJ_00533	gene	dcuB
+FJGEFOKJ_00534	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+FJGEFOKJ_00534	gene	fabM
+FJGEFOKJ_00535	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+FJGEFOKJ_00535	gene	mnmA
+FJGEFOKJ_00536	CDS	hypothetical protein
+FJGEFOKJ_00536	gene
+FJGEFOKJ_00537	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+FJGEFOKJ_00537	gene	tag
+FJGEFOKJ_00538	CDS	hypothetical protein
+FJGEFOKJ_00538	gene
+FJGEFOKJ_00539	CDS	Leu/Ile/Val-binding protein 
+FJGEFOKJ_00539	gene
+FJGEFOKJ_00540	CDS	ansB	3.5.1.1	L-asparaginase 2
+FJGEFOKJ_00540	gene	ansB
+FJGEFOKJ_00541	tRNA	tRNA-Cys(gca)
+FJGEFOKJ_00541	gene
+FJGEFOKJ_00542	CDS	tuf_1	Elongation factor Tu
+FJGEFOKJ_00542	gene	tuf_1
+FJGEFOKJ_00543	CDS	hypothetical protein
+FJGEFOKJ_00543	gene
+FJGEFOKJ_00544	CDS	arfA	Peptidoglycan-binding protein ArfA
+FJGEFOKJ_00544	gene	arfA
+FJGEFOKJ_00545	CDS	hypothetical protein
+FJGEFOKJ_00545	gene
+FJGEFOKJ_00546	CDS	hypothetical protein
+FJGEFOKJ_00546	gene
+FJGEFOKJ_00547	CDS	hypothetical protein
+FJGEFOKJ_00547	gene
+FJGEFOKJ_00548	CDS	hypothetical protein
+FJGEFOKJ_00548	gene
+FJGEFOKJ_00549	CDS	recF_2	DNA replication and repair protein RecF
+FJGEFOKJ_00549	gene	recF_2
+FJGEFOKJ_00550	CDS	hypothetical protein
+FJGEFOKJ_00550	gene
+FJGEFOKJ_00551	CDS	dnaN	2.7.7.7	DNA polymerase III subunit beta
+FJGEFOKJ_00551	gene	dnaN
+FJGEFOKJ_00552	CDS	dnaA	Chromosomal replication initiator protein DnaA
+FJGEFOKJ_00552	gene	dnaA
+FJGEFOKJ_00553	tRNA	tRNA-Trp(cca)
+FJGEFOKJ_00553	gene
+FJGEFOKJ_00554	tRNA	tRNA-Arg(acg)
+FJGEFOKJ_00554	gene
+FJGEFOKJ_00555	CDS	hypothetical protein
+FJGEFOKJ_00555	gene
+FJGEFOKJ_00556	CDS	yeeO	putative FMN/FAD exporter YeeO
+FJGEFOKJ_00556	gene	yeeO
+FJGEFOKJ_00557	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+FJGEFOKJ_00557	gene	yfkO
+FJGEFOKJ_00558	CDS	hypothetical protein
+FJGEFOKJ_00558	gene
+FJGEFOKJ_00559	CDS	Oxalate-binding protein
+FJGEFOKJ_00559	gene
+FJGEFOKJ_00560	CDS	fbiB_1	6.3.2.31	Coenzyme F420:L-glutamate ligase
+FJGEFOKJ_00560	gene	fbiB_1
+FJGEFOKJ_00561	CDS	fbiB_2	6.3.2.31	Coenzyme F420:L-glutamate ligase
+FJGEFOKJ_00561	gene	fbiB_2
+FJGEFOKJ_00562	CDS	2.3.1.-	Acetyltransferase
+FJGEFOKJ_00562	gene
+FJGEFOKJ_00563	CDS	hypothetical protein
+FJGEFOKJ_00563	gene
+FJGEFOKJ_00564	CDS	hypothetical protein
+FJGEFOKJ_00564	gene
+FJGEFOKJ_00565	CDS	yhaI	Inner membrane protein YhaI
+FJGEFOKJ_00565	gene	yhaI
+FJGEFOKJ_00566	CDS	dnaJ	Chaperone protein DnaJ
+FJGEFOKJ_00566	gene	dnaJ
+FJGEFOKJ_00567	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+FJGEFOKJ_00567	gene	tcyL_1
+FJGEFOKJ_00568	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+FJGEFOKJ_00568	gene	tcyL_2
+FJGEFOKJ_00569	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+FJGEFOKJ_00569	gene	tcyC
+FJGEFOKJ_00570	CDS	hypothetical protein
+FJGEFOKJ_00570	gene
+FJGEFOKJ_00571	CDS	odh	1.5.1.28	Opine dehydrogenase
+FJGEFOKJ_00571	gene	odh
+FJGEFOKJ_00572	CDS	hypothetical protein
+FJGEFOKJ_00572	gene
+FJGEFOKJ_00573	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+FJGEFOKJ_00573	gene	deoC
+FJGEFOKJ_00574	CDS	mntB_1	Manganese transport system membrane protein MntB
+FJGEFOKJ_00574	gene	mntB_1
+FJGEFOKJ_00575	CDS	mntB_2	Manganese transport system membrane protein MntB
+FJGEFOKJ_00575	gene	mntB_2
+FJGEFOKJ_00576	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+FJGEFOKJ_00576	gene	znuC_1
+FJGEFOKJ_00577	CDS	troA	Periplasmic zinc-binding protein TroA
+FJGEFOKJ_00577	gene	troA
+FJGEFOKJ_00578	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+FJGEFOKJ_00578	gene	lcfB
+FJGEFOKJ_00579	CDS	hypothetical protein
+FJGEFOKJ_00579	gene
+FJGEFOKJ_00580	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+FJGEFOKJ_00580	gene	mnmG
+FJGEFOKJ_00581	CDS	hypothetical protein
+FJGEFOKJ_00581	gene
+FJGEFOKJ_00582	CDS	hypothetical protein
+FJGEFOKJ_00582	gene
+FJGEFOKJ_00583	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+FJGEFOKJ_00583	gene	tyrA
+FJGEFOKJ_00584	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+FJGEFOKJ_00584	gene	aroB
+FJGEFOKJ_00585	tRNA	tRNA-Arg(cct)
+FJGEFOKJ_00585	gene
+FJGEFOKJ_00586	CDS	hypothetical protein
+FJGEFOKJ_00586	gene
+FJGEFOKJ_00587	CDS	hypothetical protein
+FJGEFOKJ_00587	gene
+FJGEFOKJ_00588	CDS	hypothetical protein
+FJGEFOKJ_00588	gene
+FJGEFOKJ_00589	CDS	Putative universal stress protein
+FJGEFOKJ_00589	gene
+FJGEFOKJ_00590	CDS	rnj	3.1.-.-	Ribonuclease J
+FJGEFOKJ_00590	gene	rnj
+FJGEFOKJ_00591	CDS	hypothetical protein
+FJGEFOKJ_00591	gene
+FJGEFOKJ_00592	CDS	hypothetical protein
+FJGEFOKJ_00592	gene
+FJGEFOKJ_00593	CDS	hypothetical protein
+FJGEFOKJ_00593	gene
+FJGEFOKJ_00594	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+FJGEFOKJ_00594	gene	folE
+FJGEFOKJ_00595	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+FJGEFOKJ_00595	gene	queE
+FJGEFOKJ_00596	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+FJGEFOKJ_00596	gene	queD
+FJGEFOKJ_00597	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+FJGEFOKJ_00597	gene	queC
+FJGEFOKJ_00598	CDS	hypothetical protein
+FJGEFOKJ_00598	gene
+FJGEFOKJ_00599	tRNA	tRNA-Ala(cgc)
+FJGEFOKJ_00599	gene
+FJGEFOKJ_00600	CDS	hypothetical protein
+FJGEFOKJ_00600	gene
+FJGEFOKJ_00601	CDS	fhuA	Ferrichrome-iron receptor
+FJGEFOKJ_00601	gene	fhuA
+FJGEFOKJ_00602	CDS	bacA	Vitamin B12 transport ATP-binding protein BacA
+FJGEFOKJ_00602	gene	bacA
+FJGEFOKJ_00603	CDS	hypothetical protein
+FJGEFOKJ_00603	gene
+FJGEFOKJ_00604	CDS	metQ	D-methionine-binding lipoprotein MetQ
+FJGEFOKJ_00604	gene	metQ
+FJGEFOKJ_00605	CDS	pheA	P-protein
+FJGEFOKJ_00605	gene	pheA
+FJGEFOKJ_00606	CDS	hypothetical protein
+FJGEFOKJ_00606	gene
+FJGEFOKJ_00607	CDS	gspF	Putative type II secretion system protein F
+FJGEFOKJ_00607	gene	gspF
+FJGEFOKJ_00608	CDS	pilT	Twitching mobility protein
+FJGEFOKJ_00608	gene	pilT
+FJGEFOKJ_00609	CDS	gspE	Putative type II secretion system protein E
+FJGEFOKJ_00609	gene	gspE
+FJGEFOKJ_00610	CDS	hypothetical protein
+FJGEFOKJ_00610	gene
+FJGEFOKJ_00611	CDS	hypothetical protein
+FJGEFOKJ_00611	gene
+FJGEFOKJ_00612	CDS	hypothetical protein
+FJGEFOKJ_00612	gene
+FJGEFOKJ_00613	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+FJGEFOKJ_00613	gene	yfkJ
+FJGEFOKJ_00614	CDS	fliU	Flagellar biosynthetic protein FliU
+FJGEFOKJ_00614	gene	fliU
+FJGEFOKJ_00615	CDS	hypothetical protein
+FJGEFOKJ_00615	gene
+FJGEFOKJ_00616	CDS	hypothetical protein
+FJGEFOKJ_00616	gene
+FJGEFOKJ_00617	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+FJGEFOKJ_00617	gene	pncB2
+FJGEFOKJ_00618	CDS	hypothetical protein
+FJGEFOKJ_00618	gene
+FJGEFOKJ_00619	CDS	hypothetical protein
+FJGEFOKJ_00619	gene
+FJGEFOKJ_00620	CDS	ydcP	3.4.-.-	putative protease YdcP
+FJGEFOKJ_00620	gene	ydcP
+FJGEFOKJ_00621	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+FJGEFOKJ_00621	gene	yfiC
+FJGEFOKJ_00622	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+FJGEFOKJ_00622	gene	mltG
+FJGEFOKJ_00623	CDS	flK_2	3.1.2.29	Fluoroacetyl-CoA thioesterase
+FJGEFOKJ_00623	gene	flK_2
+FJGEFOKJ_00624	CDS	hypothetical protein
+FJGEFOKJ_00624	gene
+FJGEFOKJ_00625	CDS	hypothetical protein
+FJGEFOKJ_00625	gene
+FJGEFOKJ_00626	CDS	hypothetical protein
+FJGEFOKJ_00626	gene
+FJGEFOKJ_00627	CDS	hypothetical protein
+FJGEFOKJ_00627	gene
+FJGEFOKJ_00628	CDS	hypothetical protein
+FJGEFOKJ_00628	gene
+FJGEFOKJ_00629	CDS	hypothetical protein
+FJGEFOKJ_00629	gene
+FJGEFOKJ_00630	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+FJGEFOKJ_00630	gene	sdcS_1
+FJGEFOKJ_00631	CDS	hypothetical protein
+FJGEFOKJ_00631	gene
+FJGEFOKJ_00632	CDS	hypothetical protein
+FJGEFOKJ_00632	gene
+FJGEFOKJ_00633	CDS	cynR	HTH-type transcriptional regulator CynR
+FJGEFOKJ_00633	gene	cynR
+FJGEFOKJ_00634	CDS	galE1	5.1.3.2	UDP-glucose 4-epimerase
+FJGEFOKJ_00634	gene	galE1
+FJGEFOKJ_00635	CDS	arnT_3	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+FJGEFOKJ_00635	gene	arnT_3
+FJGEFOKJ_00636	CDS	baeS	2.7.13.3	Signal transduction histidine-protein kinase BaeS
+FJGEFOKJ_00636	gene	baeS
+FJGEFOKJ_00637	CDS	regX3_1	Sensory transduction protein regX3
+FJGEFOKJ_00637	gene	regX3_1
+FJGEFOKJ_00638	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+FJGEFOKJ_00638	gene	dgt
+FJGEFOKJ_00639	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+FJGEFOKJ_00639	gene	menH
+FJGEFOKJ_00640	CDS	tetA	Tetracycline resistance protein, class B
+FJGEFOKJ_00640	gene	tetA
+FJGEFOKJ_00641	CDS	hypothetical protein
+FJGEFOKJ_00641	gene
+FJGEFOKJ_00642	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+FJGEFOKJ_00642	gene	aldA
+FJGEFOKJ_00643	CDS	3.4.21.-	putative peptidase
+FJGEFOKJ_00643	gene
+FJGEFOKJ_00644	CDS	hypothetical protein
+FJGEFOKJ_00644	gene
+FJGEFOKJ_00645	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+FJGEFOKJ_00645	gene	tatD
+FJGEFOKJ_00646	CDS	hypothetical protein
+FJGEFOKJ_00646	gene
+FJGEFOKJ_00647	CDS	yttP	putative HTH-type transcriptional regulator YttP
+FJGEFOKJ_00647	gene	yttP
+FJGEFOKJ_00648	CDS	ybhR	Inner membrane transport permease YbhR
+FJGEFOKJ_00648	gene	ybhR
+FJGEFOKJ_00649	CDS	ybhS	Inner membrane transport permease YbhS
+FJGEFOKJ_00649	gene	ybhS
+FJGEFOKJ_00650	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+FJGEFOKJ_00650	gene	ybhF
+FJGEFOKJ_00651	CDS	hypothetical protein
+FJGEFOKJ_00651	gene
+FJGEFOKJ_00652	tRNA	tRNA-Ser(gct)
+FJGEFOKJ_00652	gene
+FJGEFOKJ_00653	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+FJGEFOKJ_00653	gene	ddh
+FJGEFOKJ_00654	CDS	hypothetical protein
+FJGEFOKJ_00654	gene
+FJGEFOKJ_00655	CDS	comEC_2	ComE operon protein 3
+FJGEFOKJ_00655	gene	comEC_2
+FJGEFOKJ_00656	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+FJGEFOKJ_00656	gene	nnr
+FJGEFOKJ_00657	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+FJGEFOKJ_00657	gene	acpS
+FJGEFOKJ_00658	CDS	rpsT	30S ribosomal protein S20
+FJGEFOKJ_00658	gene	rpsT
+FJGEFOKJ_00659	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+FJGEFOKJ_00659	gene	purD
+FJGEFOKJ_00660	CDS	purH	Bifunctional purine biosynthesis protein PurH
+FJGEFOKJ_00660	gene	purH
+FJGEFOKJ_00661	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+FJGEFOKJ_00661	gene	purN
+FJGEFOKJ_00662	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+FJGEFOKJ_00662	gene	purM
+FJGEFOKJ_00663	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+FJGEFOKJ_00663	gene	purF_1
+FJGEFOKJ_00664	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+FJGEFOKJ_00664	gene	purC
+FJGEFOKJ_00665	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+FJGEFOKJ_00665	gene	purE_1
+FJGEFOKJ_00666	CDS	hypothetical protein
+FJGEFOKJ_00666	gene
+FJGEFOKJ_00667	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+FJGEFOKJ_00667	gene	dus
+FJGEFOKJ_00668	CDS	tcyJ	L-cystine-binding protein TcyJ
+FJGEFOKJ_00668	gene	tcyJ
+FJGEFOKJ_00669	CDS	nfrA2_1	1.5.1.39	FMN reductase [NAD(P)H]
+FJGEFOKJ_00669	gene	nfrA2_1
+FJGEFOKJ_00670	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+FJGEFOKJ_00670	gene	glnM
+FJGEFOKJ_00671	CDS	glnP_1	Glutamine transport system permease protein GlnP
+FJGEFOKJ_00671	gene	glnP_1
+FJGEFOKJ_00672	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+FJGEFOKJ_00672	gene	glnQ_1
+FJGEFOKJ_00673	CDS	glnH_2	ABC transporter glutamine-binding protein GlnH
+FJGEFOKJ_00673	gene	glnH_2
+FJGEFOKJ_00674	CDS	hypothetical protein
+FJGEFOKJ_00674	gene
+FJGEFOKJ_00675	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+FJGEFOKJ_00675	gene	patB
+FJGEFOKJ_00676	CDS	yrrB	TPR repeat-containing protein YrrB
+FJGEFOKJ_00676	gene	yrrB
+FJGEFOKJ_00677	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+FJGEFOKJ_00677	gene	ydfG
+FJGEFOKJ_00678	tRNA	tRNA-Thr(cgt)
+FJGEFOKJ_00678	gene
+FJGEFOKJ_00679	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+FJGEFOKJ_00679	gene	sodA
+FJGEFOKJ_00680	CDS	bioY_2	Biotin transporter BioY
+FJGEFOKJ_00680	gene	bioY_2
+FJGEFOKJ_00681	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+FJGEFOKJ_00681	gene	ispH
+FJGEFOKJ_00682	CDS	hypothetical protein
+FJGEFOKJ_00682	gene
+FJGEFOKJ_00683	CDS	hypothetical protein
+FJGEFOKJ_00683	gene
+FJGEFOKJ_00684	CDS	hypothetical protein
+FJGEFOKJ_00684	gene
+FJGEFOKJ_00685	CDS	hypothetical protein
+FJGEFOKJ_00685	gene
+FJGEFOKJ_00686	CDS	hypothetical protein
+FJGEFOKJ_00686	gene
+FJGEFOKJ_00687	CDS	eatA	3.4.21.-	Serine protease EatA
+FJGEFOKJ_00687	gene	eatA
+FJGEFOKJ_00688	CDS	cirA_2	Colicin I receptor
+FJGEFOKJ_00688	gene	cirA_2
+FJGEFOKJ_00689	CDS	hypothetical protein
+FJGEFOKJ_00689	gene
+FJGEFOKJ_00690	CDS	hypothetical protein
+FJGEFOKJ_00690	gene
+FJGEFOKJ_00691	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+FJGEFOKJ_00691	gene	siaM
+FJGEFOKJ_00692	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+FJGEFOKJ_00692	gene	apeA
+FJGEFOKJ_00693	CDS	hypothetical protein
+FJGEFOKJ_00693	gene
+FJGEFOKJ_00694	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+FJGEFOKJ_00694	gene	gcdB_2
+FJGEFOKJ_00695	CDS	hypothetical protein
+FJGEFOKJ_00695	gene
+FJGEFOKJ_00696	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+FJGEFOKJ_00696	gene	msrAB_1
+FJGEFOKJ_00697	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+FJGEFOKJ_00697	gene	msrAB_2
+FJGEFOKJ_00698	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+FJGEFOKJ_00698	gene	dsbD
+FJGEFOKJ_00699	CDS	gcdB_3	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+FJGEFOKJ_00699	gene	gcdB_3
+FJGEFOKJ_00700	CDS	hypothetical protein
+FJGEFOKJ_00700	gene
+FJGEFOKJ_00701	CDS	hypothetical protein
+FJGEFOKJ_00701	gene
+FJGEFOKJ_00702	CDS	appA	Oligopeptide-binding protein AppA
+FJGEFOKJ_00702	gene	appA
+FJGEFOKJ_00703	CDS	dppB	Dipeptide transport system permease protein DppB
+FJGEFOKJ_00703	gene	dppB
+FJGEFOKJ_00704	CDS	oppC	Oligopeptide transport system permease protein OppC
+FJGEFOKJ_00704	gene	oppC
+FJGEFOKJ_00705	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+FJGEFOKJ_00705	gene	oppD_1
+FJGEFOKJ_00706	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+FJGEFOKJ_00706	gene	nikE
+FJGEFOKJ_00707	CDS	regX3_2	Sensory transduction protein regX3
+FJGEFOKJ_00707	gene	regX3_2
+FJGEFOKJ_00708	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+FJGEFOKJ_00708	gene	rsuA
+FJGEFOKJ_00709	CDS	artP	Arginine-binding extracellular protein ArtP
+FJGEFOKJ_00709	gene	artP
+FJGEFOKJ_00710	CDS	fliY_1	L-cystine-binding protein FliY
+FJGEFOKJ_00710	gene	fliY_1
+FJGEFOKJ_00711	CDS	glnP_2	Glutamine transport system permease protein GlnP
+FJGEFOKJ_00711	gene	glnP_2
+FJGEFOKJ_00712	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+FJGEFOKJ_00712	gene	glnQ_2
+FJGEFOKJ_00713	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+FJGEFOKJ_00713	gene	pgcA
+FJGEFOKJ_00714	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+FJGEFOKJ_00714	gene	galE
+FJGEFOKJ_00715	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+FJGEFOKJ_00715	gene	gtaB
+FJGEFOKJ_00716	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+FJGEFOKJ_00716	gene	ugtP
+FJGEFOKJ_00717	CDS	hypothetical protein
+FJGEFOKJ_00717	gene
+FJGEFOKJ_00718	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+FJGEFOKJ_00718	gene	purF_2
+FJGEFOKJ_00719	CDS	hypothetical protein
+FJGEFOKJ_00719	gene
+FJGEFOKJ_00720	CDS	hypothetical protein
+FJGEFOKJ_00720	gene
+FJGEFOKJ_00721	CDS	hypothetical protein
+FJGEFOKJ_00721	gene
+FJGEFOKJ_00722	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+FJGEFOKJ_00722	gene	livH
+FJGEFOKJ_00723	CDS	hypothetical protein
+FJGEFOKJ_00723	gene
+FJGEFOKJ_00724	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+FJGEFOKJ_00724	gene	opuBA_1
+FJGEFOKJ_00725	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+FJGEFOKJ_00725	gene	livF
+FJGEFOKJ_00726	CDS	hypothetical protein
+FJGEFOKJ_00726	gene
+FJGEFOKJ_00727	CDS	gsiC	Glutathione transport system permease protein GsiC
+FJGEFOKJ_00727	gene	gsiC
+FJGEFOKJ_00728	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+FJGEFOKJ_00728	gene	gsiD_1
+FJGEFOKJ_00729	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+FJGEFOKJ_00729	gene	ddpA_2
+FJGEFOKJ_00730	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+FJGEFOKJ_00730	gene	oppD_2
+FJGEFOKJ_00731	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+FJGEFOKJ_00731	gene	oppF_1
+FJGEFOKJ_00732	CDS	hypothetical protein
+FJGEFOKJ_00732	gene
+FJGEFOKJ_00733	CDS	btuB_1	Vitamin B12 transporter BtuB
+FJGEFOKJ_00733	gene	btuB_1
+FJGEFOKJ_00734	CDS	cirA_3	Colicin I receptor
+FJGEFOKJ_00734	gene	cirA_3
+FJGEFOKJ_00735	CDS	hypothetical protein
+FJGEFOKJ_00735	gene
+FJGEFOKJ_00736	CDS	cirA_4	Colicin I receptor
+FJGEFOKJ_00736	gene	cirA_4
+FJGEFOKJ_00737	CDS	hypothetical protein
+FJGEFOKJ_00737	gene
+FJGEFOKJ_00738	CDS	hypothetical protein
+FJGEFOKJ_00738	gene
+FJGEFOKJ_00739	CDS	hypothetical protein
+FJGEFOKJ_00739	gene
+FJGEFOKJ_00740	CDS	hypothetical protein
+FJGEFOKJ_00740	gene
+FJGEFOKJ_00741	CDS	rlmCD_1	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+FJGEFOKJ_00741	gene	rlmCD_1
+FJGEFOKJ_00742	CDS	hypothetical protein
+FJGEFOKJ_00742	gene
+FJGEFOKJ_00743	CDS	hypothetical protein
+FJGEFOKJ_00743	gene
+FJGEFOKJ_00744	CDS	hypothetical protein
+FJGEFOKJ_00744	gene
+FJGEFOKJ_00745	CDS	hopD2	3.1.3.48	Effector protein hopD2
+FJGEFOKJ_00745	gene	hopD2
+FJGEFOKJ_00746	CDS	hypothetical protein
+FJGEFOKJ_00746	gene
+FJGEFOKJ_00747	CDS	hypothetical protein
+FJGEFOKJ_00747	gene
+FJGEFOKJ_00748	CDS	hypothetical protein
+FJGEFOKJ_00748	gene
+FJGEFOKJ_00749	CDS	mepA	Multidrug export protein MepA
+FJGEFOKJ_00749	gene	mepA
+FJGEFOKJ_00750	CDS	5.3.2.-	putative tautomerase
+FJGEFOKJ_00750	gene
+FJGEFOKJ_00751	CDS	1.18.1.2	Ferredoxin--NADP reductase
+FJGEFOKJ_00751	gene
+FJGEFOKJ_00752	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+FJGEFOKJ_00752	gene	purB
+FJGEFOKJ_00753	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+FJGEFOKJ_00753	gene	purA
+FJGEFOKJ_00754	tRNA	tRNA-Gly(ccc)
+FJGEFOKJ_00754	gene
+FJGEFOKJ_00755	CDS	hypothetical protein
+FJGEFOKJ_00755	gene
+FJGEFOKJ_00756	CDS	yjiG	Inner membrane protein YjiG
+FJGEFOKJ_00756	gene	yjiG
+FJGEFOKJ_00757	CDS	futA1_1	Iron uptake protein A1
+FJGEFOKJ_00757	gene	futA1_1
+FJGEFOKJ_00758	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+FJGEFOKJ_00758	gene	potA_1
+FJGEFOKJ_00759	CDS	modB_1	Molybdenum transport system permease protein ModB
+FJGEFOKJ_00759	gene	modB_1
+FJGEFOKJ_00760	CDS	radD	3.6.4.12	Putative DNA repair helicase RadD
+FJGEFOKJ_00760	gene	radD
+FJGEFOKJ_00761	CDS	hypothetical protein
+FJGEFOKJ_00761	gene
+FJGEFOKJ_00762	CDS	hypothetical protein
+FJGEFOKJ_00762	gene
+FJGEFOKJ_00763	CDS	hypothetical protein
+FJGEFOKJ_00763	gene
+FJGEFOKJ_00764	CDS	hypothetical protein
+FJGEFOKJ_00764	gene
+FJGEFOKJ_00765	CDS	hypothetical protein
+FJGEFOKJ_00765	gene
+FJGEFOKJ_00766	CDS	hypothetical protein
+FJGEFOKJ_00766	gene
+FJGEFOKJ_00767	CDS	hypothetical protein
+FJGEFOKJ_00767	gene
+FJGEFOKJ_00768	CDS	hypothetical protein
+FJGEFOKJ_00768	gene
+FJGEFOKJ_00769	CDS	mleA	4.1.1.101	Malolactic enzyme
+FJGEFOKJ_00769	gene	mleA
+FJGEFOKJ_00770	CDS	hypothetical protein
+FJGEFOKJ_00770	gene
+FJGEFOKJ_00771	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+FJGEFOKJ_00771	gene	znuB
+FJGEFOKJ_00772	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+FJGEFOKJ_00772	gene	znuC_2
+FJGEFOKJ_00773	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+FJGEFOKJ_00773	gene	znuA
+FJGEFOKJ_00774	CDS	hypothetical protein
+FJGEFOKJ_00774	gene
+FJGEFOKJ_00775	CDS	perR_2	Transcriptional regulator PerR
+FJGEFOKJ_00775	gene	perR_2
+FJGEFOKJ_00776	CDS	hypothetical protein
+FJGEFOKJ_00776	gene
+FJGEFOKJ_00777	CDS	hypothetical protein
+FJGEFOKJ_00777	gene
+FJGEFOKJ_00778	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+FJGEFOKJ_00778	gene	thiD
+FJGEFOKJ_00779	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+FJGEFOKJ_00779	gene	yfbR
+FJGEFOKJ_00780	CDS	hypothetical protein
+FJGEFOKJ_00780	gene
+FJGEFOKJ_00781	CDS	mta	HTH-type transcriptional activator mta
+FJGEFOKJ_00781	gene	mta
+FJGEFOKJ_00782	CDS	hypothetical protein
+FJGEFOKJ_00782	gene
+FJGEFOKJ_00783	CDS	fcuA_1	Ferrichrome receptor FcuA
+FJGEFOKJ_00783	gene	fcuA_1
+FJGEFOKJ_00784	CDS	hadI_1	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+FJGEFOKJ_00784	gene	hadI_1
+FJGEFOKJ_00785	CDS	rimI_2	2.3.1.255	N-alpha-acetyltransferase RimI
+FJGEFOKJ_00785	gene	rimI_2
+FJGEFOKJ_00786	CDS	hypothetical protein
+FJGEFOKJ_00786	gene
+FJGEFOKJ_00787	CDS	rlmCD_2	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+FJGEFOKJ_00787	gene	rlmCD_2
+FJGEFOKJ_00788	CDS	hypothetical protein
+FJGEFOKJ_00788	gene
+FJGEFOKJ_00789	CDS	hypothetical protein
+FJGEFOKJ_00789	gene
+FJGEFOKJ_00790	CDS	hypothetical protein
+FJGEFOKJ_00790	gene
+FJGEFOKJ_00791	CDS	hypothetical protein
+FJGEFOKJ_00791	gene
+FJGEFOKJ_00792	CDS	hypothetical protein
+FJGEFOKJ_00792	gene
+FJGEFOKJ_00793	CDS	hypothetical protein
+FJGEFOKJ_00793	gene
+FJGEFOKJ_00794	CDS	hypothetical protein
+FJGEFOKJ_00794	gene
+FJGEFOKJ_00795	CDS	hypothetical protein
+FJGEFOKJ_00795	gene
+FJGEFOKJ_00796	CDS	hypothetical protein
+FJGEFOKJ_00796	gene
+FJGEFOKJ_00797	CDS	hypothetical protein
+FJGEFOKJ_00797	gene
+FJGEFOKJ_00798	CDS	hypothetical protein
+FJGEFOKJ_00798	gene
+FJGEFOKJ_00799	CDS	hypothetical protein
+FJGEFOKJ_00799	gene
+FJGEFOKJ_00800	CDS	hypothetical protein
+FJGEFOKJ_00800	gene
+FJGEFOKJ_00801	CDS	hypothetical protein
+FJGEFOKJ_00801	gene
+FJGEFOKJ_00802	CDS	sdpR	Transcriptional repressor SdpR
+FJGEFOKJ_00802	gene	sdpR
+FJGEFOKJ_00803	CDS	hypothetical protein
+FJGEFOKJ_00803	gene
+FJGEFOKJ_00804	CDS	dinB	2.7.7.7	DNA polymerase IV
+FJGEFOKJ_00804	gene	dinB
+FJGEFOKJ_00805	CDS	pepT	3.4.11.4	Peptidase T
+FJGEFOKJ_00805	gene	pepT
+FJGEFOKJ_00806	CDS	hypothetical protein
+FJGEFOKJ_00806	gene
+FJGEFOKJ_00807	CDS	hypothetical protein
+FJGEFOKJ_00807	gene
+FJGEFOKJ_00808	CDS	hypothetical protein
+FJGEFOKJ_00808	gene
+FJGEFOKJ_00809	CDS	hypothetical protein
+FJGEFOKJ_00809	gene
+FJGEFOKJ_00810	CDS	hypothetical protein
+FJGEFOKJ_00810	gene
+FJGEFOKJ_00811	CDS	hypothetical protein
+FJGEFOKJ_00811	gene
+FJGEFOKJ_00812	CDS	hypothetical protein
+FJGEFOKJ_00812	gene
+FJGEFOKJ_00813	CDS	hypothetical protein
+FJGEFOKJ_00813	gene
+FJGEFOKJ_00814	CDS	hypothetical protein
+FJGEFOKJ_00814	gene
+FJGEFOKJ_00815	CDS	hypothetical protein
+FJGEFOKJ_00815	gene
+FJGEFOKJ_00816	CDS	hypothetical protein
+FJGEFOKJ_00816	gene
+FJGEFOKJ_00817	CDS	hypothetical protein
+FJGEFOKJ_00817	gene
+FJGEFOKJ_00818	CDS	hypothetical protein
+FJGEFOKJ_00818	gene
+FJGEFOKJ_00819	CDS	hypothetical protein
+FJGEFOKJ_00819	gene
+FJGEFOKJ_00820	CDS	omp-alpha_1	Outer membrane protein alpha
+FJGEFOKJ_00820	gene	omp-alpha_1
+FJGEFOKJ_00821	CDS	yvgN	1.1.1.-	Glyoxal reductase
+FJGEFOKJ_00821	gene	yvgN
+FJGEFOKJ_00822	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+FJGEFOKJ_00822	gene	bshA
+FJGEFOKJ_00823	CDS	icaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+FJGEFOKJ_00823	gene	icaB
+FJGEFOKJ_00824	CDS	hypothetical protein
+FJGEFOKJ_00824	gene
+FJGEFOKJ_00825	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+FJGEFOKJ_00825	gene	eptC_1
+FJGEFOKJ_00826	CDS	hypothetical protein
+FJGEFOKJ_00826	gene
+FJGEFOKJ_00827	CDS	epsJ_2	2.4.-.-	putative glycosyltransferase EpsJ
+FJGEFOKJ_00827	gene	epsJ_2
+FJGEFOKJ_00828	CDS	hypothetical protein
+FJGEFOKJ_00828	gene
+FJGEFOKJ_00829	CDS	hypothetical protein
+FJGEFOKJ_00829	gene
+FJGEFOKJ_00830	CDS	hypothetical protein
+FJGEFOKJ_00830	gene
+FJGEFOKJ_00831	CDS	hypothetical protein
+FJGEFOKJ_00831	gene
+FJGEFOKJ_00832	CDS	hypothetical protein
+FJGEFOKJ_00832	gene
+FJGEFOKJ_00833	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+FJGEFOKJ_00833	gene	yabJ
+FJGEFOKJ_00834	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+FJGEFOKJ_00834	gene	nfrA1
+FJGEFOKJ_00835	CDS	hypothetical protein
+FJGEFOKJ_00835	gene
+FJGEFOKJ_00836	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+FJGEFOKJ_00836	gene	glmM
+FJGEFOKJ_00837	CDS	cdaR	CdaA regulatory protein CdaR
+FJGEFOKJ_00837	gene	cdaR
+FJGEFOKJ_00838	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+FJGEFOKJ_00838	gene	cdaA
+FJGEFOKJ_00839	CDS	hypothetical protein
+FJGEFOKJ_00839	gene
+FJGEFOKJ_00840	CDS	gltC_2	HTH-type transcriptional regulator GltC
+FJGEFOKJ_00840	gene	gltC_2
+FJGEFOKJ_00841	CDS	por	1.2.7.1	Pyruvate synthase
+FJGEFOKJ_00841	gene	por
+FJGEFOKJ_00842	CDS	relG	3.1.-.-	Toxin RelG
+FJGEFOKJ_00842	gene	relG
+FJGEFOKJ_00843	CDS	hypothetical protein
+FJGEFOKJ_00843	gene
+FJGEFOKJ_00844	CDS	hypothetical protein
+FJGEFOKJ_00844	gene
+FJGEFOKJ_00845	CDS	cirA_5	Colicin I receptor
+FJGEFOKJ_00845	gene	cirA_5
+FJGEFOKJ_00846	CDS	hypothetical protein
+FJGEFOKJ_00846	gene
+FJGEFOKJ_00847	CDS	hypothetical protein
+FJGEFOKJ_00847	gene
+FJGEFOKJ_00848	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+FJGEFOKJ_00848	gene	argS
+FJGEFOKJ_00849	CDS	pyrG	6.3.4.2	CTP synthase
+FJGEFOKJ_00849	gene	pyrG
+FJGEFOKJ_00850	CDS	fepC_2	Ferric enterobactin transport ATP-binding protein FepC
+FJGEFOKJ_00850	gene	fepC_2
+FJGEFOKJ_00851	CDS	hmuU_2	Hemin transport system permease protein HmuU
+FJGEFOKJ_00851	gene	hmuU_2
+FJGEFOKJ_00852	CDS	btuF	Vitamin B12-binding protein
+FJGEFOKJ_00852	gene	btuF
+FJGEFOKJ_00853	CDS	fcuA_2	Ferrichrome receptor FcuA
+FJGEFOKJ_00853	gene	fcuA_2
+FJGEFOKJ_00854	CDS	hypothetical protein
+FJGEFOKJ_00854	gene
+FJGEFOKJ_00855	CDS	hypothetical protein
+FJGEFOKJ_00855	gene
+FJGEFOKJ_00856	CDS	hypothetical protein
+FJGEFOKJ_00856	gene
+FJGEFOKJ_00857	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+FJGEFOKJ_00857	gene	ispE
+FJGEFOKJ_00858	CDS	hypothetical protein
+FJGEFOKJ_00858	gene
+FJGEFOKJ_00859	CDS	slpA	S-layer protein SlpA
+FJGEFOKJ_00859	gene	slpA
+FJGEFOKJ_00860	CDS	adh_1	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+FJGEFOKJ_00860	gene	adh_1
+FJGEFOKJ_00861	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+FJGEFOKJ_00861	gene	nrdZ
+FJGEFOKJ_00862	CDS	ldhB	1.1.1.27	L-lactate dehydrogenase 2
+FJGEFOKJ_00862	gene	ldhB
+FJGEFOKJ_00863	CDS	hypothetical protein
+FJGEFOKJ_00863	gene
+FJGEFOKJ_00864	CDS	putative transcriptional regulatory protein/MSMEI_2866
+FJGEFOKJ_00864	gene
+FJGEFOKJ_00865	CDS	hypothetical protein
+FJGEFOKJ_00865	gene
+FJGEFOKJ_00866	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+FJGEFOKJ_00866	gene	trmD
+FJGEFOKJ_00867	CDS	rimM	Ribosome maturation factor RimM
+FJGEFOKJ_00867	gene	rimM
+FJGEFOKJ_00868	CDS	hypothetical protein
+FJGEFOKJ_00868	gene
+FJGEFOKJ_00869	CDS	hypothetical protein
+FJGEFOKJ_00869	gene
+FJGEFOKJ_00870	CDS	rpsP	30S ribosomal protein S16
+FJGEFOKJ_00870	gene	rpsP
+FJGEFOKJ_00871	CDS	ffh	Signal recognition particle protein
+FJGEFOKJ_00871	gene	ffh
+FJGEFOKJ_00872	CDS	hypothetical protein
+FJGEFOKJ_00872	gene
+FJGEFOKJ_00873	CDS	hypothetical protein
+FJGEFOKJ_00873	gene
+FJGEFOKJ_00874	CDS	hypothetical protein
+FJGEFOKJ_00874	gene
+FJGEFOKJ_00875	CDS	argH	4.3.2.1	Argininosuccinate lyase
+FJGEFOKJ_00875	gene	argH
+FJGEFOKJ_00876	CDS	hypothetical protein
+FJGEFOKJ_00876	gene
+FJGEFOKJ_00877	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+FJGEFOKJ_00877	gene	clcA
+FJGEFOKJ_00878	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+FJGEFOKJ_00878	gene	fchA
+FJGEFOKJ_00879	CDS	cas9	3.1.-.-	CRISPR-associated endonuclease Cas9
+FJGEFOKJ_00879	gene	cas9
+FJGEFOKJ_00880	CDS	cas1_2	3.1.-.-	CRISPR-associated endonuclease Cas1
+FJGEFOKJ_00880	gene	cas1_2
+FJGEFOKJ_00881	CDS	cas2_2	3.1.-.-	CRISPR-associated endoribonuclease Cas2
+FJGEFOKJ_00881	gene	cas2_2
+FJGEFOKJ_00882	tRNA	tRNA-His(gtg)
+FJGEFOKJ_00882	gene
+FJGEFOKJ_00883	tRNA	tRNA-Gln(ttg)
+FJGEFOKJ_00883	gene
+FJGEFOKJ_00884	CDS	putative transporter
+FJGEFOKJ_00884	gene
+FJGEFOKJ_00885	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+FJGEFOKJ_00885	gene	ppsA
+FJGEFOKJ_00886	CDS	ccpN	Transcriptional repressor CcpN
+FJGEFOKJ_00886	gene	ccpN
+FJGEFOKJ_00887	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+FJGEFOKJ_00887	gene	yqfL
+FJGEFOKJ_00888	CDS	omp-alpha_2	Outer membrane protein alpha
+FJGEFOKJ_00888	gene	omp-alpha_2
+FJGEFOKJ_00889	CDS	hypothetical protein
+FJGEFOKJ_00889	gene
+FJGEFOKJ_00890	CDS	rpmH	50S ribosomal protein L34
+FJGEFOKJ_00890	gene	rpmH
+FJGEFOKJ_00891	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+FJGEFOKJ_00891	gene	rnpA
+FJGEFOKJ_00892	CDS	yidD	Putative membrane protein insertion efficiency factor
+FJGEFOKJ_00892	gene	yidD
+FJGEFOKJ_00893	CDS	yidC2	Membrane protein insertase YidC 2
+FJGEFOKJ_00893	gene	yidC2
+FJGEFOKJ_00894	CDS	hypothetical protein
+FJGEFOKJ_00894	gene
+FJGEFOKJ_00895	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+FJGEFOKJ_00895	gene	tagO
+FJGEFOKJ_00896	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+FJGEFOKJ_00896	gene	mnaA
+FJGEFOKJ_00897	CDS	hypothetical protein
+FJGEFOKJ_00897	gene
+FJGEFOKJ_00898	CDS	hypothetical protein
+FJGEFOKJ_00898	gene
+FJGEFOKJ_00899	CDS	atpB	ATP synthase subunit a
+FJGEFOKJ_00899	gene	atpB
+FJGEFOKJ_00900	CDS	atpE	ATP synthase subunit c
+FJGEFOKJ_00900	gene	atpE
+FJGEFOKJ_00901	CDS	atpF	ATP synthase subunit b
+FJGEFOKJ_00901	gene	atpF
+FJGEFOKJ_00902	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+FJGEFOKJ_00902	gene	atpH
+FJGEFOKJ_00903	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+FJGEFOKJ_00903	gene	atpA
+FJGEFOKJ_00904	CDS	atpG	ATP synthase gamma chain
+FJGEFOKJ_00904	gene	atpG
+FJGEFOKJ_00905	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+FJGEFOKJ_00905	gene	atpD
+FJGEFOKJ_00906	CDS	atpC	ATP synthase epsilon chain
+FJGEFOKJ_00906	gene	atpC
+FJGEFOKJ_00907	CDS	hypothetical protein
+FJGEFOKJ_00907	gene
+FJGEFOKJ_00908	CDS	corA	Cobalt/magnesium transport protein CorA
+FJGEFOKJ_00908	gene	corA
+FJGEFOKJ_00909	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+FJGEFOKJ_00909	gene	brnQ
+FJGEFOKJ_00910	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+FJGEFOKJ_00910	gene	proA
+FJGEFOKJ_00911	CDS	hypothetical protein
+FJGEFOKJ_00911	gene
+FJGEFOKJ_00912	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+FJGEFOKJ_00912	gene	rsmG
+FJGEFOKJ_00913	CDS	hypothetical protein
+FJGEFOKJ_00913	gene
+FJGEFOKJ_00914	CDS	hypothetical protein
+FJGEFOKJ_00914	gene
+FJGEFOKJ_00915	CDS	hypothetical protein
+FJGEFOKJ_00915	gene
+FJGEFOKJ_00916	CDS	hypothetical protein
+FJGEFOKJ_00916	gene
+FJGEFOKJ_00917	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+FJGEFOKJ_00917	gene
+FJGEFOKJ_00918	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+FJGEFOKJ_00918	gene	mggB
+FJGEFOKJ_00919	CDS	hypothetical protein
+FJGEFOKJ_00919	gene
+FJGEFOKJ_00920	CDS	inhA	4.2.1.103	Isonitrile hydratase
+FJGEFOKJ_00920	gene	inhA
+FJGEFOKJ_00921	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+FJGEFOKJ_00921	gene	potD
+FJGEFOKJ_00922	CDS	hypothetical protein
+FJGEFOKJ_00922	gene
+FJGEFOKJ_00923	CDS	hypothetical protein
+FJGEFOKJ_00923	gene
+FJGEFOKJ_00924	CDS	btuB_2	Vitamin B12 transporter BtuB
+FJGEFOKJ_00924	gene	btuB_2
+FJGEFOKJ_00925	CDS	hypothetical protein
+FJGEFOKJ_00925	gene
+FJGEFOKJ_00926	CDS	uraA	Uracil permease
+FJGEFOKJ_00926	gene	uraA
+FJGEFOKJ_00927	CDS	hypothetical protein
+FJGEFOKJ_00927	gene
+FJGEFOKJ_00928	CDS	hypothetical protein
+FJGEFOKJ_00928	gene
+FJGEFOKJ_00929	CDS	hypothetical protein
+FJGEFOKJ_00929	gene
+FJGEFOKJ_00930	CDS	hindIIIM	2.1.1.72	Modification methylase HindIII
+FJGEFOKJ_00930	gene	hindIIIM
+FJGEFOKJ_00931	CDS	hypothetical protein
+FJGEFOKJ_00931	gene
+FJGEFOKJ_00932	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+FJGEFOKJ_00932	gene	oppD_3
+FJGEFOKJ_00933	CDS	hypothetical protein
+FJGEFOKJ_00933	gene
+FJGEFOKJ_00934	CDS	hypothetical protein
+FJGEFOKJ_00934	gene
+FJGEFOKJ_00935	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+FJGEFOKJ_00935	gene	bcrC
+FJGEFOKJ_00936	CDS	hypothetical protein
+FJGEFOKJ_00936	gene
+FJGEFOKJ_00937	CDS	hypothetical protein
+FJGEFOKJ_00937	gene
+FJGEFOKJ_00938	CDS	hypothetical protein
+FJGEFOKJ_00938	gene
+FJGEFOKJ_00939	CDS	hypothetical protein
+FJGEFOKJ_00939	gene
+FJGEFOKJ_00940	CDS	hypothetical protein
+FJGEFOKJ_00940	gene
+FJGEFOKJ_00941	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+FJGEFOKJ_00941	gene	mutX
+FJGEFOKJ_00942	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+FJGEFOKJ_00942	gene	mutY
+FJGEFOKJ_00943	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+FJGEFOKJ_00943	gene	cpdA_2
+FJGEFOKJ_00944	CDS	hypothetical protein
+FJGEFOKJ_00944	gene
+FJGEFOKJ_00945	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+FJGEFOKJ_00945	gene	gyrA
+FJGEFOKJ_00946	CDS	hypothetical protein
+FJGEFOKJ_00946	gene
+FJGEFOKJ_00947	CDS	hypothetical protein
+FJGEFOKJ_00947	gene
+FJGEFOKJ_00948	CDS	rnjA	3.1.-.-	Ribonuclease J1
+FJGEFOKJ_00948	gene	rnjA
+FJGEFOKJ_00949	CDS	hypothetical protein
+FJGEFOKJ_00949	gene
+FJGEFOKJ_00950	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+FJGEFOKJ_00950	gene	gdpP
+FJGEFOKJ_00951	CDS	rplI	50S ribosomal protein L9
+FJGEFOKJ_00951	gene	rplI
+FJGEFOKJ_00952	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+FJGEFOKJ_00952	gene	bioW
+FJGEFOKJ_00953	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+FJGEFOKJ_00953	gene	bioF
+FJGEFOKJ_00954	CDS	hypothetical protein
+FJGEFOKJ_00954	gene
+FJGEFOKJ_00955	CDS	hypothetical protein
+FJGEFOKJ_00955	gene
+FJGEFOKJ_00956	CDS	lon2	3.4.21.53	Lon protease 2
+FJGEFOKJ_00956	gene	lon2
+FJGEFOKJ_00957	CDS	hypothetical protein
+FJGEFOKJ_00957	gene
+FJGEFOKJ_00958	CDS	csm2	CRISPR type III-associated protein Csm2
+FJGEFOKJ_00958	gene	csm2
+FJGEFOKJ_00959	CDS	CRISPR-associated protein Cas10/Csm1
+FJGEFOKJ_00959	gene
+FJGEFOKJ_00960	CDS	cas6f	3.1.-.-	CRISPR-associated endonuclease Cas6/Csy4
+FJGEFOKJ_00960	gene	cas6f
+FJGEFOKJ_00961	CDS	csy3	CRISPR-associated protein Csy3
+FJGEFOKJ_00961	gene	csy3
+FJGEFOKJ_00962	CDS	csy2	CRISPR-associated protein Csy2
+FJGEFOKJ_00962	gene	csy2
+FJGEFOKJ_00963	CDS	csy1	CRISPR-associated protein Csy1
+FJGEFOKJ_00963	gene	csy1
+FJGEFOKJ_00964	CDS	cas3	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+FJGEFOKJ_00964	gene	cas3
+FJGEFOKJ_00965	CDS	cas1_3	3.1.-.-	CRISPR-associated endonuclease Cas1
+FJGEFOKJ_00965	gene	cas1_3
+FJGEFOKJ_00966	CDS	trxB	1.8.1.9	Thioredoxin reductase
+FJGEFOKJ_00966	gene	trxB
+FJGEFOKJ_00967	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+FJGEFOKJ_00967	gene	ahpC
+FJGEFOKJ_00968	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+FJGEFOKJ_00968	gene	addB
+FJGEFOKJ_00969	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+FJGEFOKJ_00969	gene	addA
+FJGEFOKJ_00970	CDS	3.5.1.111	2-oxoglutaramate amidase
+FJGEFOKJ_00970	gene
+FJGEFOKJ_00971	CDS	cirA_6	Colicin I receptor
+FJGEFOKJ_00971	gene	cirA_6
+FJGEFOKJ_00972	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+FJGEFOKJ_00972	gene	speE
+FJGEFOKJ_00973	CDS	prfC	Peptide chain release factor 3
+FJGEFOKJ_00973	gene	prfC
+FJGEFOKJ_00974	CDS	hypothetical protein
+FJGEFOKJ_00974	gene
+FJGEFOKJ_00975	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+FJGEFOKJ_00975	gene	opuBA_2
+FJGEFOKJ_00976	CDS	opuCB	Carnitine transport permease protein OpuCB
+FJGEFOKJ_00976	gene	opuCB
+FJGEFOKJ_00977	CDS	adh_2	1.1.1.1	Alcohol dehydrogenase
+FJGEFOKJ_00977	gene	adh_2
+FJGEFOKJ_00978	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+FJGEFOKJ_00978	gene	gndA
+FJGEFOKJ_00979	CDS	futA1_2	Iron uptake protein A1
+FJGEFOKJ_00979	gene	futA1_2
+FJGEFOKJ_00980	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+FJGEFOKJ_00980	gene	ugpC
+FJGEFOKJ_00981	CDS	modB_2	Molybdenum transport system permease protein ModB
+FJGEFOKJ_00981	gene	modB_2
+FJGEFOKJ_00982	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+FJGEFOKJ_00982	gene	potA_2
+FJGEFOKJ_00983	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+FJGEFOKJ_00983	gene	ydcU
+FJGEFOKJ_00984	CDS	futA1_3	Iron uptake protein A1
+FJGEFOKJ_00984	gene	futA1_3
+FJGEFOKJ_00985	CDS	pbpF_2	Penicillin-binding protein 1F
+FJGEFOKJ_00985	gene	pbpF_2
+FJGEFOKJ_00986	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+FJGEFOKJ_00986	gene	nrdD
+FJGEFOKJ_00987	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+FJGEFOKJ_00987	gene	nrdG
+FJGEFOKJ_00988	CDS	hypothetical protein
+FJGEFOKJ_00988	gene
+FJGEFOKJ_00989	CDS	cirA_7	Colicin I receptor
+FJGEFOKJ_00989	gene	cirA_7
+FJGEFOKJ_00990	CDS	hypothetical protein
+FJGEFOKJ_00990	gene
+FJGEFOKJ_00991	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+FJGEFOKJ_00991	gene	clpX
+FJGEFOKJ_00992	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+FJGEFOKJ_00992	gene	clpP
+FJGEFOKJ_00993	CDS	tig	5.2.1.8	Trigger factor
+FJGEFOKJ_00993	gene	tig
+FJGEFOKJ_00994	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+FJGEFOKJ_00994	gene	dagK
+FJGEFOKJ_00995	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+FJGEFOKJ_00995	gene	dctM
+FJGEFOKJ_00996	CDS	hypothetical protein
+FJGEFOKJ_00996	gene
+FJGEFOKJ_00997	CDS	hypothetical protein
+FJGEFOKJ_00997	gene
+FJGEFOKJ_00998	CDS	dcd	3.5.4.13	dCTP deaminase
+FJGEFOKJ_00998	gene	dcd
+FJGEFOKJ_00999	CDS	hypothetical protein
+FJGEFOKJ_00999	gene
+FJGEFOKJ_01000	CDS	hypothetical protein
+FJGEFOKJ_01000	gene
+FJGEFOKJ_01001	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+FJGEFOKJ_01001	gene	msrA
+FJGEFOKJ_01002	CDS	argK	3.6.5.-	GTPase ArgK
+FJGEFOKJ_01002	gene	argK
+FJGEFOKJ_01003	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+FJGEFOKJ_01003	gene	mutB_1
+FJGEFOKJ_01004	CDS	scpA_1	5.4.99.2	Methylmalonyl-CoA mutase
+FJGEFOKJ_01004	gene	scpA_1
+FJGEFOKJ_01005	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+FJGEFOKJ_01005	gene	mutB_2
+FJGEFOKJ_01006	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+FJGEFOKJ_01006	gene	gcdC
+FJGEFOKJ_01007	CDS	hypothetical protein
+FJGEFOKJ_01007	gene
+FJGEFOKJ_01008	CDS	2.1.3.1	Methylmalonyl-CoA carboxyltransferase 12S subunit
+FJGEFOKJ_01008	gene
+FJGEFOKJ_01009	CDS	hypothetical protein
+FJGEFOKJ_01009	gene
+FJGEFOKJ_01010	CDS	hypothetical protein
+FJGEFOKJ_01010	gene
+FJGEFOKJ_01011	CDS	Leu/Ile/Val-binding protein 
+FJGEFOKJ_01011	gene
+FJGEFOKJ_01012	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+FJGEFOKJ_01012	gene	braC
+FJGEFOKJ_01013	CDS	hypothetical protein
+FJGEFOKJ_01013	gene
+FJGEFOKJ_01014	CDS	26 kDa periplasmic immunogenic protein
+FJGEFOKJ_01014	gene
+FJGEFOKJ_01015	CDS	rpmG2	50S ribosomal protein L33 2
+FJGEFOKJ_01015	gene	rpmG2
+FJGEFOKJ_01016	CDS	secE	Protein translocase subunit SecE
+FJGEFOKJ_01016	gene	secE
+FJGEFOKJ_01017	CDS	nusG	Transcription termination/antitermination protein NusG
+FJGEFOKJ_01017	gene	nusG
+FJGEFOKJ_01018	CDS	rplK	50S ribosomal protein L11
+FJGEFOKJ_01018	gene	rplK
+FJGEFOKJ_01019	CDS	rplA	50S ribosomal protein L1
+FJGEFOKJ_01019	gene	rplA
+FJGEFOKJ_01020	CDS	rplJ	50S ribosomal protein L10
+FJGEFOKJ_01020	gene	rplJ
+FJGEFOKJ_01021	CDS	rplL	50S ribosomal protein L7/L12
+FJGEFOKJ_01021	gene	rplL
+FJGEFOKJ_01022	CDS	Putative prophage phiRv2 integrase
+FJGEFOKJ_01022	gene
+FJGEFOKJ_01023	CDS	hypothetical protein
+FJGEFOKJ_01023	gene
+FJGEFOKJ_01024	CDS	omp-alpha_3	Outer membrane protein alpha
+FJGEFOKJ_01024	gene	omp-alpha_3
+FJGEFOKJ_01025	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+FJGEFOKJ_01025	gene	korA
+FJGEFOKJ_01026	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+FJGEFOKJ_01026	gene	korB
+FJGEFOKJ_01027	CDS	esiB	Secretory immunoglobulin A-binding protein EsiB
+FJGEFOKJ_01027	gene	esiB
+FJGEFOKJ_01028	CDS	yigZ	IMPACT family member YigZ
+FJGEFOKJ_01028	gene	yigZ
+FJGEFOKJ_01029	CDS	alsT_1	Amino-acid carrier protein AlsT
+FJGEFOKJ_01029	gene	alsT_1
+FJGEFOKJ_01030	CDS	orr	5.1.1.12	Ornithine racemase
+FJGEFOKJ_01030	gene	orr
+FJGEFOKJ_01031	CDS	nfrA2_2	1.5.1.39	FMN reductase [NAD(P)H]
+FJGEFOKJ_01031	gene	nfrA2_2
+FJGEFOKJ_01032	CDS	hypothetical protein
+FJGEFOKJ_01032	gene
+FJGEFOKJ_01033	CDS	hypothetical protein
+FJGEFOKJ_01033	gene
+FJGEFOKJ_01034	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+FJGEFOKJ_01034	gene	mnhA1
+FJGEFOKJ_01035	CDS	hycD	Formate hydrogenlyase subunit 4
+FJGEFOKJ_01035	gene	hycD
+FJGEFOKJ_01036	CDS	hycG	Formate hydrogenlyase subunit 7
+FJGEFOKJ_01036	gene	hycG
+FJGEFOKJ_01037	CDS	hypothetical protein
+FJGEFOKJ_01037	gene
+FJGEFOKJ_01038	CDS	hycE	Formate hydrogenlyase subunit 5
+FJGEFOKJ_01038	gene	hycE
+FJGEFOKJ_01039	CDS	nuoI	1.6.5.11	NADH-quinone oxidoreductase subunit I
+FJGEFOKJ_01039	gene	nuoI
+FJGEFOKJ_01040	CDS	hypA	hydrogenase nickel incorporation protein HypA
+FJGEFOKJ_01040	gene	hypA
+FJGEFOKJ_01041	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+FJGEFOKJ_01041	gene	hypB
+FJGEFOKJ_01042	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+FJGEFOKJ_01042	gene	hypF
+FJGEFOKJ_01043	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+FJGEFOKJ_01043	gene	hypC
+FJGEFOKJ_01044	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+FJGEFOKJ_01044	gene	hypD
+FJGEFOKJ_01045	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+FJGEFOKJ_01045	gene	hypE
+FJGEFOKJ_01046	CDS	prn_1	Pertactin autotransporter
+FJGEFOKJ_01046	gene	prn_1
+FJGEFOKJ_01047	CDS	hypothetical protein
+FJGEFOKJ_01047	gene
+FJGEFOKJ_01048	CDS	hypothetical protein
+FJGEFOKJ_01048	gene
+FJGEFOKJ_01049	CDS	hypothetical protein
+FJGEFOKJ_01049	gene
+FJGEFOKJ_01050	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+FJGEFOKJ_01050	gene	pspE
+FJGEFOKJ_01051	CDS	hypothetical protein
+FJGEFOKJ_01051	gene
+FJGEFOKJ_01052	CDS	3.1.3.5	5'-nucleotidase
+FJGEFOKJ_01052	gene
+FJGEFOKJ_01053	CDS	norM	Multidrug resistance protein NorM
+FJGEFOKJ_01053	gene	norM
+FJGEFOKJ_01054	CDS	hypothetical protein
+FJGEFOKJ_01054	gene
+FJGEFOKJ_01055	CDS	gltC_3	HTH-type transcriptional regulator GltC
+FJGEFOKJ_01055	gene	gltC_3
+FJGEFOKJ_01056	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+FJGEFOKJ_01056	gene	speF_2
+FJGEFOKJ_01057	CDS	hypothetical protein
+FJGEFOKJ_01057	gene
+FJGEFOKJ_01058	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+FJGEFOKJ_01058	gene	loiP
+FJGEFOKJ_01059	CDS	occP	Octopine permease ATP-binding protein P
+FJGEFOKJ_01059	gene	occP
+FJGEFOKJ_01060	CDS	yecS	L-cystine transport system permease protein YecS
+FJGEFOKJ_01060	gene	yecS
+FJGEFOKJ_01061	CDS	fliY_2	L-cystine-binding protein FliY
+FJGEFOKJ_01061	gene	fliY_2
+FJGEFOKJ_01062	CDS	hypothetical protein
+FJGEFOKJ_01062	gene
+FJGEFOKJ_01063	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+FJGEFOKJ_01063	gene	cpdA_3
+FJGEFOKJ_01064	CDS	hypothetical protein
+FJGEFOKJ_01064	gene
+FJGEFOKJ_01065	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+FJGEFOKJ_01065	gene	rluD_2
+FJGEFOKJ_01066	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+FJGEFOKJ_01066	gene	cobB
+FJGEFOKJ_01067	CDS	hypothetical protein
+FJGEFOKJ_01067	gene
+FJGEFOKJ_01068	CDS	erfK	2.-.-.-	putative L,D-transpeptidase ErfK/SrfK
+FJGEFOKJ_01068	gene	erfK
+FJGEFOKJ_01069	CDS	hypothetical protein
+FJGEFOKJ_01069	gene
+FJGEFOKJ_01070	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+FJGEFOKJ_01070	gene	pbuO
+FJGEFOKJ_01071	CDS	hypothetical protein
+FJGEFOKJ_01071	gene
+FJGEFOKJ_01072	CDS	hypothetical protein
+FJGEFOKJ_01072	gene
+FJGEFOKJ_01073	CDS	hypothetical protein
+FJGEFOKJ_01073	gene
+FJGEFOKJ_01074	CDS	hypothetical protein
+FJGEFOKJ_01074	gene
+FJGEFOKJ_01075	CDS	hypothetical protein
+FJGEFOKJ_01075	gene
+FJGEFOKJ_01076	tRNA	tRNA-Leu(tag)
+FJGEFOKJ_01076	gene
+FJGEFOKJ_01077	CDS	mscL	Large-conductance mechanosensitive channel
+FJGEFOKJ_01077	gene	mscL
+FJGEFOKJ_01078	CDS	hypothetical protein
+FJGEFOKJ_01078	gene
+FJGEFOKJ_01079	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+FJGEFOKJ_01079	gene	ulaF
+FJGEFOKJ_01080	CDS	hypothetical protein
+FJGEFOKJ_01080	gene
+FJGEFOKJ_01081	CDS	fcuA_3	Ferrichrome receptor FcuA
+FJGEFOKJ_01081	gene	fcuA_3
+FJGEFOKJ_01082	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+FJGEFOKJ_01082	gene	oppF_2
+FJGEFOKJ_01083	CDS	ddpD	putative D,D-dipeptide transport ATP-binding protein DdpD
+FJGEFOKJ_01083	gene	ddpD
+FJGEFOKJ_01084	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+FJGEFOKJ_01084	gene	gsiD_2
+FJGEFOKJ_01085	CDS	nikB_1	Nickel transport system permease protein NikB
+FJGEFOKJ_01085	gene	nikB_1
+FJGEFOKJ_01086	CDS	gsiB	Glutathione-binding protein GsiB
+FJGEFOKJ_01086	gene	gsiB
+FJGEFOKJ_01087	CDS	fcuA_4	Ferrichrome receptor FcuA
+FJGEFOKJ_01087	gene	fcuA_4
+FJGEFOKJ_01088	CDS	bioB	2.8.1.6	Biotin synthase
+FJGEFOKJ_01088	gene	bioB
+FJGEFOKJ_01089	CDS	hypothetical protein
+FJGEFOKJ_01089	gene
+FJGEFOKJ_01090	CDS	hypothetical protein
+FJGEFOKJ_01090	gene
+FJGEFOKJ_01091	CDS	greA	Transcription elongation factor GreA
+FJGEFOKJ_01091	gene	greA
+FJGEFOKJ_01092	CDS	potE_2	Putrescine transporter PotE
+FJGEFOKJ_01092	gene	potE_2
+FJGEFOKJ_01093	CDS	hypothetical protein
+FJGEFOKJ_01093	gene
+FJGEFOKJ_01094	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+FJGEFOKJ_01094	gene	upp
+FJGEFOKJ_01095	CDS	hypothetical protein
+FJGEFOKJ_01095	gene
+FJGEFOKJ_01096	CDS	typA	GTP-binding protein TypA/BipA
+FJGEFOKJ_01096	gene	typA
+FJGEFOKJ_01097	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+FJGEFOKJ_01097	gene	teaD
+FJGEFOKJ_01098	CDS	Putative universal stress protein
+FJGEFOKJ_01098	gene
+FJGEFOKJ_01099	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+FJGEFOKJ_01099	gene	ybiH
+FJGEFOKJ_01100	CDS	hadI_2	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+FJGEFOKJ_01100	gene	hadI_2
+FJGEFOKJ_01101	CDS	hypothetical protein
+FJGEFOKJ_01101	gene
+FJGEFOKJ_01102	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+FJGEFOKJ_01102	gene	fas6
+FJGEFOKJ_01103	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+FJGEFOKJ_01103	gene	rplGB
+FJGEFOKJ_01104	CDS	rpsL	30S ribosomal protein S12
+FJGEFOKJ_01104	gene	rpsL
+FJGEFOKJ_01105	CDS	rpsG	30S ribosomal protein S7
+FJGEFOKJ_01105	gene	rpsG
+FJGEFOKJ_01106	CDS	fusA	Elongation factor G
+FJGEFOKJ_01106	gene	fusA
+FJGEFOKJ_01107	CDS	tyrB	2.6.1.57	Aromatic-amino-acid aminotransferase
+FJGEFOKJ_01107	gene	tyrB
+FJGEFOKJ_01108	CDS	alsT_2	Amino-acid carrier protein AlsT
+FJGEFOKJ_01108	gene	alsT_2
+FJGEFOKJ_01109	CDS	rpsD	30S ribosomal protein S4
+FJGEFOKJ_01109	gene	rpsD
+FJGEFOKJ_01110	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+FJGEFOKJ_01110	gene	speF_3
+FJGEFOKJ_01111	CDS	scpA_2	Segregation and condensation protein A
+FJGEFOKJ_01111	gene	scpA_2
+FJGEFOKJ_01112	CDS	scpB	Segregation and condensation protein B
+FJGEFOKJ_01112	gene	scpB
+FJGEFOKJ_01113	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+FJGEFOKJ_01113	gene	rluB
+FJGEFOKJ_01114	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+FJGEFOKJ_01114	gene	mnmC
+FJGEFOKJ_01115	CDS	cmk	2.7.4.25	Cytidylate kinase
+FJGEFOKJ_01115	gene	cmk
+FJGEFOKJ_01116	CDS	hypothetical protein
+FJGEFOKJ_01116	gene
+FJGEFOKJ_01117	CDS	hypothetical protein
+FJGEFOKJ_01117	gene
+FJGEFOKJ_01118	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+FJGEFOKJ_01118	gene	purE_2
+FJGEFOKJ_01119	CDS	hypothetical protein
+FJGEFOKJ_01119	gene
+FJGEFOKJ_01120	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+FJGEFOKJ_01120	gene	lpxC
+FJGEFOKJ_01121	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+FJGEFOKJ_01121	gene	fabZ
+FJGEFOKJ_01122	CDS	hypothetical protein
+FJGEFOKJ_01122	gene
+FJGEFOKJ_01123	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+FJGEFOKJ_01123	gene	lpxA
+FJGEFOKJ_01124	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+FJGEFOKJ_01124	gene	gabR
+FJGEFOKJ_01125	CDS	hypothetical protein
+FJGEFOKJ_01125	gene
+FJGEFOKJ_01126	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+FJGEFOKJ_01126	gene	draG
+FJGEFOKJ_01127	CDS	hypothetical protein
+FJGEFOKJ_01127	gene
+FJGEFOKJ_01128	CDS	hypothetical protein
+FJGEFOKJ_01128	gene
+FJGEFOKJ_01129	CDS	hypothetical protein
+FJGEFOKJ_01129	gene
+FJGEFOKJ_01130	CDS	hypothetical protein
+FJGEFOKJ_01130	gene
+FJGEFOKJ_01131	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+FJGEFOKJ_01131	gene	rpoC
+FJGEFOKJ_01132	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+FJGEFOKJ_01132	gene	rpoB
+FJGEFOKJ_01133	CDS	glnH_3	Glutamine-binding periplasmic protein
+FJGEFOKJ_01133	gene	glnH_3
+FJGEFOKJ_01134	CDS	sufC	Vegetative protein 296
+FJGEFOKJ_01134	gene	sufC
+FJGEFOKJ_01135	CDS	sufB	FeS cluster assembly protein SufB
+FJGEFOKJ_01135	gene	sufB
+FJGEFOKJ_01136	CDS	sufD	FeS cluster assembly protein SufD
+FJGEFOKJ_01136	gene	sufD
+FJGEFOKJ_01137	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+FJGEFOKJ_01137	gene	sufS
+FJGEFOKJ_01138	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+FJGEFOKJ_01138	gene	sufU
+FJGEFOKJ_01139	CDS	hypothetical protein
+FJGEFOKJ_01139	gene
+FJGEFOKJ_01140	CDS	gcdB_4	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+FJGEFOKJ_01140	gene	gcdB_4
+FJGEFOKJ_01141	CDS	hypothetical protein
+FJGEFOKJ_01141	gene
+FJGEFOKJ_01142	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+FJGEFOKJ_01142	gene	sdcS_2
+FJGEFOKJ_01143	CDS	hypothetical protein
+FJGEFOKJ_01143	gene
+FJGEFOKJ_01144	CDS	hypothetical protein
+FJGEFOKJ_01144	gene
+FJGEFOKJ_01145	CDS	hypothetical protein
+FJGEFOKJ_01145	gene
+FJGEFOKJ_01146	CDS	hypothetical protein
+FJGEFOKJ_01146	gene
+FJGEFOKJ_01147	CDS	hypothetical protein
+FJGEFOKJ_01147	gene
+FJGEFOKJ_01148	CDS	hypothetical protein
+FJGEFOKJ_01148	gene
+FJGEFOKJ_01149	CDS	hypothetical protein
+FJGEFOKJ_01149	gene
+FJGEFOKJ_01150	CDS	btuB_3	Vitamin B12 transporter BtuB
+FJGEFOKJ_01150	gene	btuB_3
+FJGEFOKJ_01151	CDS	hypothetical protein
+FJGEFOKJ_01151	gene
+FJGEFOKJ_01152	CDS	hypothetical protein
+FJGEFOKJ_01152	gene
+FJGEFOKJ_01153	CDS	rarA	Replication-associated recombination protein A
+FJGEFOKJ_01153	gene	rarA
+FJGEFOKJ_01154	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+FJGEFOKJ_01154	gene	gph
+FJGEFOKJ_01155	CDS	sglT	Sodium/glucose cotransporter
+FJGEFOKJ_01155	gene	sglT
+FJGEFOKJ_01156	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+FJGEFOKJ_01156	gene	soj
+FJGEFOKJ_01157	CDS	parB	putative chromosome-partitioning protein ParB
+FJGEFOKJ_01157	gene	parB
+FJGEFOKJ_01158	CDS	hypothetical protein
+FJGEFOKJ_01158	gene
+FJGEFOKJ_01159	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+FJGEFOKJ_01159	gene	mepM
+FJGEFOKJ_01160	CDS	hypothetical protein
+FJGEFOKJ_01160	gene
+FJGEFOKJ_01161	CDS	mdtN	Multidrug resistance protein MdtN
+FJGEFOKJ_01161	gene	mdtN
+FJGEFOKJ_01162	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+FJGEFOKJ_01162	gene	fic
+FJGEFOKJ_01163	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+FJGEFOKJ_01163	gene	copA
+FJGEFOKJ_01164	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+FJGEFOKJ_01164	gene	csoR_2
+FJGEFOKJ_01165	CDS	hypothetical protein
+FJGEFOKJ_01165	gene
+FJGEFOKJ_01166	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+FJGEFOKJ_01166	gene	bcp
+FJGEFOKJ_01167	CDS	hypothetical protein
+FJGEFOKJ_01167	gene
+FJGEFOKJ_01168	CDS	hypothetical protein
+FJGEFOKJ_01168	gene
+FJGEFOKJ_01169	CDS	hypothetical protein
+FJGEFOKJ_01169	gene
+FJGEFOKJ_01170	CDS	hypothetical protein
+FJGEFOKJ_01170	gene
+FJGEFOKJ_01171	CDS	trxA_2	Thioredoxin
+FJGEFOKJ_01171	gene	trxA_2
+FJGEFOKJ_01172	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+FJGEFOKJ_01172	gene	yddA
+FJGEFOKJ_01173	CDS	hypothetical protein
+FJGEFOKJ_01173	gene
+FJGEFOKJ_01174	CDS	hypothetical protein
+FJGEFOKJ_01174	gene
+FJGEFOKJ_01175	CDS	hypothetical protein
+FJGEFOKJ_01175	gene
+FJGEFOKJ_01176	CDS	hypothetical protein
+FJGEFOKJ_01176	gene
+FJGEFOKJ_01177	CDS	yfiY	putative siderophore-binding lipoprotein YfiY
+FJGEFOKJ_01177	gene	yfiY
+FJGEFOKJ_01178	CDS	hypothetical protein
+FJGEFOKJ_01178	gene
+FJGEFOKJ_01179	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+FJGEFOKJ_01179	gene	corC_2
+FJGEFOKJ_01180	CDS	acrR	HTH-type transcriptional regulator AcrR
+FJGEFOKJ_01180	gene	acrR
+FJGEFOKJ_01181	CDS	hypothetical protein
+FJGEFOKJ_01181	gene
+FJGEFOKJ_01182	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+FJGEFOKJ_01182	gene	glyS
+FJGEFOKJ_01183	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+FJGEFOKJ_01183	gene	glyQ
+FJGEFOKJ_01184	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+FJGEFOKJ_01184	gene	polC_3
+FJGEFOKJ_01185	CDS	yvcJ	Nucleotide-binding protein YvcJ
+FJGEFOKJ_01185	gene	yvcJ
+FJGEFOKJ_01186	CDS	Gluconeogenesis factor
+FJGEFOKJ_01186	gene
+FJGEFOKJ_01187	CDS	whiA	Putative sporulation transcription regulator WhiA
+FJGEFOKJ_01187	gene	whiA
+FJGEFOKJ_01188	CDS	hypothetical protein
+FJGEFOKJ_01188	gene
+FJGEFOKJ_01189	CDS	hypothetical protein
+FJGEFOKJ_01189	gene
+FJGEFOKJ_01190	tRNA	tRNA-Thr(tgt)
+FJGEFOKJ_01190	gene
+FJGEFOKJ_01191	tRNA	tRNA-Tyr(gta)
+FJGEFOKJ_01191	gene
+FJGEFOKJ_01192	tRNA	tRNA-Met(cat)
+FJGEFOKJ_01192	gene
+FJGEFOKJ_01193	tRNA	tRNA-Thr(ggt)
+FJGEFOKJ_01193	gene
+FJGEFOKJ_01194	tRNA	tRNA-Met(cat)
+FJGEFOKJ_01194	gene
+FJGEFOKJ_01195	CDS	ttgD	Toluene efflux pump periplasmic linker protein TtgD
+FJGEFOKJ_01195	gene	ttgD
+FJGEFOKJ_01196	CDS	hypothetical protein
+FJGEFOKJ_01196	gene
+FJGEFOKJ_01197	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+FJGEFOKJ_01197	gene	truA_1
+FJGEFOKJ_01198	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+FJGEFOKJ_01198	gene	mtnW
+FJGEFOKJ_01199	CDS	2.4.-.-	putative glycosyltransferase
+FJGEFOKJ_01199	gene
+FJGEFOKJ_01200	CDS	hypothetical protein
+FJGEFOKJ_01200	gene
+FJGEFOKJ_01201	CDS	hypothetical protein
+FJGEFOKJ_01201	gene
+FJGEFOKJ_01202	CDS	hypothetical protein
+FJGEFOKJ_01202	gene
+FJGEFOKJ_01203	CDS	hypothetical protein
+FJGEFOKJ_01203	gene
+FJGEFOKJ_01204	CDS	hypothetical protein
+FJGEFOKJ_01204	gene
+FJGEFOKJ_01205	CDS	hypothetical protein
+FJGEFOKJ_01205	gene
+FJGEFOKJ_01206	CDS	hypothetical protein
+FJGEFOKJ_01206	gene
+FJGEFOKJ_01207	CDS	hypothetical protein
+FJGEFOKJ_01207	gene
+FJGEFOKJ_01208	CDS	sepF_1	Cell division protein SepF
+FJGEFOKJ_01208	gene	sepF_1
+FJGEFOKJ_01209	CDS	sepF_2	Cell division protein SepF
+FJGEFOKJ_01209	gene	sepF_2
+FJGEFOKJ_01210	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+FJGEFOKJ_01210	gene	proC
+FJGEFOKJ_01211	CDS	hypothetical protein
+FJGEFOKJ_01211	gene
+FJGEFOKJ_01212	CDS	divIVA	Septum site-determining protein DivIVA
+FJGEFOKJ_01212	gene	divIVA
+FJGEFOKJ_01213	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+FJGEFOKJ_01213	gene	rebM
+FJGEFOKJ_01214	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+FJGEFOKJ_01214	gene	oppF_3
+FJGEFOKJ_01215	CDS	oppD_4	Oligopeptide transport ATP-binding protein OppD
+FJGEFOKJ_01215	gene	oppD_4
+FJGEFOKJ_01216	CDS	nikA	Nickel-binding periplasmic protein
+FJGEFOKJ_01216	gene	nikA
+FJGEFOKJ_01217	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+FJGEFOKJ_01217	gene	ddpC
+FJGEFOKJ_01218	CDS	nikB_2	Nickel transport system permease protein NikB
+FJGEFOKJ_01218	gene	nikB_2
+FJGEFOKJ_01219	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+FJGEFOKJ_01219	gene	ileS
+FJGEFOKJ_01220	CDS	hypothetical protein
+FJGEFOKJ_01220	gene
+FJGEFOKJ_01221	CDS	18 kDa heat shock protein
+FJGEFOKJ_01221	gene
+FJGEFOKJ_01222	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+FJGEFOKJ_01222	gene	cadA
+FJGEFOKJ_01223	CDS	hypothetical protein
+FJGEFOKJ_01223	gene
+FJGEFOKJ_01224	CDS	ziaR	Transcriptional repressor SmtB 
+FJGEFOKJ_01224	gene	ziaR
+FJGEFOKJ_01225	CDS	hypothetical protein
+FJGEFOKJ_01225	gene
+FJGEFOKJ_01226	CDS	hypothetical protein
+FJGEFOKJ_01226	gene
+FJGEFOKJ_01227	CDS	alsT_3	Amino-acid carrier protein AlsT
+FJGEFOKJ_01227	gene	alsT_3
+FJGEFOKJ_01228	CDS	ideR	Iron-dependent repressor IdeR
+FJGEFOKJ_01228	gene	ideR
+FJGEFOKJ_01229	CDS	hypothetical protein
+FJGEFOKJ_01229	gene
+FJGEFOKJ_01230	CDS	hypothetical protein
+FJGEFOKJ_01230	gene
+FJGEFOKJ_01231	CDS	hypothetical protein
+FJGEFOKJ_01231	gene
+FJGEFOKJ_01232	CDS	bioY_3	Biotin transporter BioY
+FJGEFOKJ_01232	gene	bioY_3
+FJGEFOKJ_01233	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+FJGEFOKJ_01233	gene	bioD1
+FJGEFOKJ_01234	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+FJGEFOKJ_01234	gene	phoR_2
+FJGEFOKJ_01235	CDS	tcrA	Transcriptional regulatory protein TcrA
+FJGEFOKJ_01235	gene	tcrA
+FJGEFOKJ_01236	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+FJGEFOKJ_01236	gene	ywaC
+FJGEFOKJ_01237	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+FJGEFOKJ_01237	gene	ydcV
+FJGEFOKJ_01238	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+FJGEFOKJ_01238	gene	potB
+FJGEFOKJ_01239	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+FJGEFOKJ_01239	gene	potA_3
+FJGEFOKJ_01240	CDS	hypothetical protein
+FJGEFOKJ_01240	gene
+FJGEFOKJ_01241	CDS	lon1	3.4.21.53	Lon protease 1
+FJGEFOKJ_01241	gene	lon1
+FJGEFOKJ_01242	CDS	engB	putative GTP-binding protein EngB
+FJGEFOKJ_01242	gene	engB
+FJGEFOKJ_01243	CDS	hypothetical protein
+FJGEFOKJ_01243	gene
+FJGEFOKJ_01244	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+FJGEFOKJ_01244	gene	ecfA1_2
+FJGEFOKJ_01245	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+FJGEFOKJ_01245	gene	ecfA2_2
+FJGEFOKJ_01246	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+FJGEFOKJ_01246	gene	ecfT_2
+FJGEFOKJ_01247	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+FJGEFOKJ_01247	gene	truA_2
+FJGEFOKJ_01248	CDS	hypothetical protein
+FJGEFOKJ_01248	gene
+FJGEFOKJ_01249	CDS	gltP	Proton/glutamate-aspartate symporter
+FJGEFOKJ_01249	gene	gltP
+FJGEFOKJ_01250	CDS	melR	Melibiose operon regulatory protein
+FJGEFOKJ_01250	gene	melR
+FJGEFOKJ_01251	CDS	tfdR	HTH-type transcriptional regulator TdfR
+FJGEFOKJ_01251	gene	tfdR
+FJGEFOKJ_01252	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+FJGEFOKJ_01252	gene	eptC_2
+FJGEFOKJ_01253	CDS	hypothetical protein
+FJGEFOKJ_01253	gene
+FJGEFOKJ_01254	CDS	sdcS_3	Sodium-dependent dicarboxylate transporter SdcS
+FJGEFOKJ_01254	gene	sdcS_3
+FJGEFOKJ_01255	CDS	gcdB_5	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+FJGEFOKJ_01255	gene	gcdB_5
+FJGEFOKJ_01256	CDS	hypothetical protein
+FJGEFOKJ_01256	gene
+FJGEFOKJ_01257	CDS	hypothetical protein
+FJGEFOKJ_01257	gene
+FJGEFOKJ_01258	CDS	truA_3	5.4.99.12	tRNA pseudouridine synthase A
+FJGEFOKJ_01258	gene	truA_3
+FJGEFOKJ_01259	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+FJGEFOKJ_01259	gene	yidA_1
+FJGEFOKJ_01260	CDS	hypothetical protein
+FJGEFOKJ_01260	gene
+FJGEFOKJ_01261	CDS	hypothetical protein
+FJGEFOKJ_01261	gene
+FJGEFOKJ_01262	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+FJGEFOKJ_01262	gene	abgB
+FJGEFOKJ_01263	CDS	tuf_2	Elongation factor Tu
+FJGEFOKJ_01263	gene	tuf_2
+FJGEFOKJ_01264	CDS	hypothetical protein
+FJGEFOKJ_01264	gene
+FJGEFOKJ_01265	CDS	hmuU_3	Hemin transport system permease protein HmuU
+FJGEFOKJ_01265	gene	hmuU_3
+FJGEFOKJ_01266	CDS	hypothetical protein
+FJGEFOKJ_01266	gene
+FJGEFOKJ_01267	CDS	hypothetical protein
+FJGEFOKJ_01267	gene
+FJGEFOKJ_01268	CDS	hypothetical protein
+FJGEFOKJ_01268	gene
+FJGEFOKJ_01269	CDS	rnd	3.1.13.5	Ribonuclease D
+FJGEFOKJ_01269	gene	rnd
+FJGEFOKJ_01270	CDS	hypothetical protein
+FJGEFOKJ_01270	gene
+FJGEFOKJ_01271	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+FJGEFOKJ_01271	gene	polC_4
+FJGEFOKJ_01272	CDS	hypothetical protein
+FJGEFOKJ_01272	gene
+FJGEFOKJ_01273	CDS	cas6	3.1.-.-	CRISPR-associated endoribonuclease Cas6
+FJGEFOKJ_01273	gene	cas6
+FJGEFOKJ_01274	CDS	hypothetical protein
+FJGEFOKJ_01274	gene
+FJGEFOKJ_01275	CDS	hypothetical protein
+FJGEFOKJ_01275	gene
+FJGEFOKJ_01276	CDS	hypothetical protein
+FJGEFOKJ_01276	gene
+FJGEFOKJ_01277	CDS	hypothetical protein
+FJGEFOKJ_01277	gene
+FJGEFOKJ_01278	CDS	hypothetical protein
+FJGEFOKJ_01278	gene
+FJGEFOKJ_01279	CDS	hypothetical protein
+FJGEFOKJ_01279	gene
+FJGEFOKJ_01280	CDS	hypothetical protein
+FJGEFOKJ_01280	gene
+FJGEFOKJ_01281	CDS	alsT_4	Amino-acid carrier protein AlsT
+FJGEFOKJ_01281	gene	alsT_4
+FJGEFOKJ_01282	CDS	csm4	CRISPR type III-associated RAMP protein Csm4
+FJGEFOKJ_01282	gene	csm4
+FJGEFOKJ_01283	CDS	csm3	CRISPR type III-associated RAMP protein Csm3
+FJGEFOKJ_01283	gene	csm3
+FJGEFOKJ_01284	CDS	Virulence protein
+FJGEFOKJ_01284	gene
+FJGEFOKJ_01285	CDS	hypothetical protein
+FJGEFOKJ_01285	gene
+FJGEFOKJ_01286	CDS	hypothetical protein
+FJGEFOKJ_01286	gene
+FJGEFOKJ_01287	CDS	putative transporter
+FJGEFOKJ_01287	gene
+FJGEFOKJ_01288	CDS	truA_4	5.4.99.12	tRNA pseudouridine synthase A
+FJGEFOKJ_01288	gene	truA_4
+FJGEFOKJ_01289	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+FJGEFOKJ_01289	gene	yidA_2
+FJGEFOKJ_01290	CDS	hypothetical protein
+FJGEFOKJ_01290	gene
+FJGEFOKJ_01291	CDS	prn_2	Pertactin autotransporter
+FJGEFOKJ_01291	gene	prn_2

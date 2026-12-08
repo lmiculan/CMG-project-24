@@ -13,7 +13,7 @@ for file in mags/*.fna
 do
     # Running prokka on each file
     prokka --compliant \
-        --outdir prokka_out/$(basename $file .fna) \
+        --outdir ../data/prokka_out/$(basename $file .fna) \
         --prefix $(basename $file .fna) $file
 done
 

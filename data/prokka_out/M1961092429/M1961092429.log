@@ -1,0 +1,221 @@
+[11:07:46] This is prokka 1.12
+[11:07:46] Written by Torsten Seemann <torsten.seemann@gmail.com>
+[11:07:46] Homepage is https://github.com/tseemann/prokka
+[11:07:46] Local time is Tue Apr  1 11:07:46 2025
+[11:07:46] You are miculanl
+[11:07:46] Operating system is linux
+[11:07:46] You have BioPerl 1.006924
+[11:07:46] System has 8 cores.
+[11:07:46] Will use maximum of 8 cores.
+[11:07:46] Annotating as >>> Bacteria <<<
+[11:07:46] Generating locus_tag from 'mags/M1961092429.fna' contents.
+[11:07:46] Setting --locustag HBCMKBDN from MD5 1bc64bd7abdcdc56c7b3bc4e65dbbb40
+[11:07:46] Enabling options to ensure Genbank/ENA/DDJB submission compliance.
+[11:07:46] Creating new output folder: prokka_out/M1961092429
+[11:07:46] Running: mkdir -p prokka_out\/M1961092429
+[11:07:46] Using filename prefix: M1961092429.XXX
+[11:07:46] Setting HMMER_NCPU=1
+[11:07:46] Writing log to: prokka_out/M1961092429/M1961092429.log
+[11:07:46] Command: /home/miculanl/miniconda3/envs/prokka/bin/prokka --compliant --outdir prokka_out/M1961092429 --prefix M1961092429 mags/M1961092429.fna
+[11:07:46] Appending to PATH: /home/miculanl/miniconda3/envs/prokka/bin
+[11:07:46] Looking for 'aragorn' - found /home/miculanl/miniconda3/envs/prokka/bin/aragorn
+[11:07:46] Determined aragorn version is 1.2
+[11:07:46] Looking for 'barrnap' - found /home/miculanl/miniconda3/envs/prokka/bin/barrnap
+[11:07:46] Determined barrnap version is 0.9
+[11:07:46] Looking for 'blastp' - found /home/miculanl/miniconda3/envs/prokka/bin/blastp
+[11:07:46] Determined blastp version is 2.2
+[11:07:46] Looking for 'cmpress' - found /home/miculanl/miniconda3/envs/prokka/bin/cmpress
+[11:07:46] Determined cmpress version is 1.1
+[11:07:46] Looking for 'cmscan' - found /home/miculanl/miniconda3/envs/prokka/bin/cmscan
+[11:07:46] Determined cmscan version is 1.1
+[11:07:46] Looking for 'egrep' - found /usr/bin/egrep
+[11:07:46] Looking for 'find' - found /usr/bin/find
+[11:07:46] Looking for 'grep' - found /usr/bin/grep
+[11:07:46] Looking for 'hmmpress' - found /home/miculanl/miniconda3/envs/prokka/bin/hmmpress
+[11:07:46] Determined hmmpress version is 3.4
+[11:07:46] Looking for 'hmmscan' - found /home/miculanl/miniconda3/envs/prokka/bin/hmmscan
+[11:07:46] Determined hmmscan version is 3.4
+[11:07:46] Looking for 'java' - found /home/miculanl/miniconda3/envs/prokka/bin/java
+[11:07:46] Looking for 'less' - found /usr/bin/less
+[11:07:46] Looking for 'makeblastdb' - found /home/miculanl/miniconda3/envs/prokka/bin/makeblastdb
+[11:07:46] Determined makeblastdb version is 2.2
+[11:07:46] Looking for 'minced' - found /home/miculanl/miniconda3/envs/prokka/bin/minced
+[11:07:46] Determined minced version is 4.2
+[11:07:46] Looking for 'parallel' - found /home/miculanl/miniconda3/envs/prokka/bin/parallel
+[11:07:46] Determined parallel version is 20250222
+[11:07:46] Looking for 'prodigal' - found /home/miculanl/miniconda3/envs/prokka/bin/prodigal
+[11:07:46] Determined prodigal version is 2.6
+[11:07:46] Looking for 'prokka-genbank_to_fasta_db' - found /home/miculanl/miniconda3/envs/prokka/bin/prokka-genbank_to_fasta_db
+[11:07:46] Looking for 'sed' - found /usr/bin/sed
+[11:07:46] Looking for 'tbl2asn' - found /home/miculanl/miniconda3/envs/prokka/bin/tbl2asn
+[11:07:46] Determined tbl2asn version is 25.8
+[11:07:46] Using genetic code table 11.
+[11:07:46] Loading and checking input file: mags/M1961092429.fna
+[11:07:46] Wrote 299 contigs totalling 959860 bp.
+[11:07:46] Predicting tRNAs and tmRNAs
+[11:07:46] Running: aragorn -l -gc11  -w prokka_out\/M1961092429\/M1961092429\.fna
+[11:07:46] 1 tRNA-Arg [2483,2559] 35 (cct)
+[11:07:46] 1 tRNA-Leu c[4561,4646] 34 (caa)
+[11:07:46] 1 tRNA-Thr [3884,3959] 34 (tgt)
+[11:07:46] 2 tRNA-Tyr [3963,4047] 35 (gta)
+[11:07:46] 3 tRNA-Met [4052,4127] 34 (cat)
+[11:07:46] 4 tRNA-Thr [4155,4230] 34 (ggt)
+[11:07:46] 5 tRNA-Met [4232,4308] 35 (cat)
+[11:07:46] 1 tRNA-Ala [2984,3059] 34 (cgc)
+[11:07:46] 1 tRNA-Thr c[1789,1864] 34 (cgt)
+[11:07:46] 1 tRNA-Asn [1025,1100] 34 (gtt)
+[11:07:46] 2 tRNA-Glu [1103,1177] 34 (ttc)
+[11:07:46] 3 tRNA-Val [1184,1259] 34 (tac)
+[11:07:46] 1 tRNA-Val c[362,438] 35 (gac)
+[11:07:47] 1 tRNA-Ala c[310,385] 34 (ggc)
+[11:07:47] 1 tRNA-Ser [1872,1961] 35 (gct)
+[11:07:47] 1 tRNA-Cys c[2440,2514] 33 (gca)
+[11:07:47] 1 tRNA-Glu [1698,1773] 34 (ctc)
+[11:07:47] 1 tRNA-Gln c[1964,2037] 33 (ttg)
+[11:07:47] 2 tRNA-His c[2091,2166] 34 (gtg)
+[11:07:47] 1 tRNA-Arg [30,106] 35 (tct)
+[11:07:47] 1 tRNA-Leu c[994,1077] 35 (tag)
+[11:07:47] Found 21 tRNAs
+[11:07:47] Predicting Ribosomal RNAs
+[11:07:47] Running Barrnap with 8 threads
+[11:07:47] 1 gnl|Prokka|HBCMKBDN_202 2 5S ribosomal RNA (partial)
+[11:07:47] Found 1 rRNAs
+[11:07:47] Skipping ncRNA search, enable with --rfam if desired.
+[11:07:47] Total of 22 tRNA + rRNA features
+[11:07:47] Searching for CRISPR repeats
+[11:07:47] Found 0 CRISPRs
+[11:07:47] Predicting coding sequences
+[11:07:47] Contigs total 959860 bp, so using single mode
+[11:07:47] Running: prodigal -i prokka_out\/M1961092429\/M1961092429\.fna -c -m -g 11 -p single -f sco -q
+[11:07:48] Excluding CDS which overlaps existing RNA (tRNA) at gnl|Prokka|HBCMKBDN_98:228..347 on + strand
+[11:07:49] Found 919 CDS
+[11:07:49] Connecting features back to sequences
+[11:07:49] Not using genus-specific database. Try --usegenus to enable it.
+[11:07:49] Annotating CDS, please be patient.
+[11:07:49] Will use 8 CPUs for similarity searching.
+[11:07:49] There are still 919 unannotated CDS left (started with 919)
+[11:07:49] Will use blast to search against /home/miculanl/miniconda3/envs/prokka/bin/../db/kingdom/Bacteria/sprot with 8 CPUs
+[11:07:49] Running: cat prokka_out\/M1961092429\/sprot\.faa | parallel --gnu --plain -j 8 --block 14917 --recstart '>' --pipe blastp -query - -db /home/miculanl/miniconda3/envs/prokka/bin/../db/kingdom/Bacteria/sprot -evalue 1e-06 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > prokka_out\/M1961092429\/sprot\.blast 2> /dev/null
+[11:08:04] Modify product: Probable ribosomal protein YlxQ => putative ribosomal protein YlxQ
+[11:08:04] Modify product: Uncharacterized transporter Rv2685 => putative transporter
+[11:08:04] Modify product: Virulence protein STM3117 => Virulence protein
+[11:08:04] Modify product: Uncharacterized glycosyltransferase sll0501 => putative glycosyltransferase
+[11:08:04] Modify product: Probable D,D-dipeptide transport system permease protein DdpC => putative D,D-dipeptide transport system permease protein DdpC
+[11:08:04] Modify product: Probable tautomerase HP_0924 => putative tautomerase
+[11:08:04] Modify product: Putative universal stress protein SA1532 => Putative universal stress protein
+[11:08:04] Modify product: Putative universal stress protein SA1532 => Putative universal stress protein
+[11:08:04] Modify product: Probable siderophore-binding lipoprotein YfiY => putative siderophore-binding lipoprotein YfiY
+[11:08:04] Modify product: Uncharacterized ABC transporter ATP-binding protein YknY => putative ABC transporter ATP-binding protein YknY
+[11:08:04] Modify product: Probable endonuclease 4 => putative endonuclease 4
+[11:08:04] Modify product: Probable GTPase Rv1496 => putative GTPase
+[11:08:04] Modify product: Probable transcriptional regulatory protein pdtaR => putative transcriptional regulatory protein pdtaR
+[11:08:04] Modify product: Probable sensor histidine kinase pdtaS => putative sensor histidine kinase pdtaS
+[11:08:04] Modify product: Probable undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase => putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+[11:08:04] Modify product: Probable L,D-transpeptidase YnhG => putative L,D-transpeptidase YnhG
+[11:08:04] Modify product: Probable siderophore-binding lipoprotein YfiY => putative siderophore-binding lipoprotein YfiY
+[11:08:04] Modify product: Probable methylmalonyl-CoA mutase small subunit => putative methylmalonyl-CoA mutase small subunit
+[11:08:05] Modify product: Ribosome-associated protein L7Ae-like => Ribosome-associated protein L7Ae-like protein
+[11:08:05] Modify product: Probable HTH-type transcriptional regulator YttP => putative HTH-type transcriptional regulator YttP
+[11:08:05] Modify product: Probable chromosome-partitioning protein ParB => putative chromosome-partitioning protein ParB
+[11:08:05] Modify product: Bifunctional protein FolD => Bifunctional protein FolD protein
+[11:08:05] Modify product: Probable L-asparaginase => putative L-asparaginase
+[11:08:05] Modify product: Probable transcriptional regulatory protein MSMEG_2940/MSMEI_2866 => putative transcriptional regulatory protein/MSMEI_2866
+[11:08:05] Modify product: Probable chromate transport protein => putative chromate transport protein
+[11:08:05] Modify product: Probable phospholipid ABC transporter permease protein MlaE => putative phospholipid ABC transporter permease protein MlaE
+[11:08:05] Modify product: Probable ribonucleotide transport ATP-binding protein mkl => putative ribonucleotide transport ATP-binding protein mkl
+[11:08:05] Modify product: Uncharacterized hydrolase YxeP => putative hydrolase YxeP
+[11:08:05] Modify product: Probable FMN/FAD exporter YeeO => putative FMN/FAD exporter YeeO
+[11:08:05] Modify product: Uncharacterized transporter Rv2685 => putative transporter
+[11:08:05] Modify product: Uncharacterized zinc-type alcohol dehydrogenase-like protein YjmD => putative zinc-type alcohol dehydrogenase-like protein YjmD
+[11:08:05] Modify product: Oxygen-independent coproporphyrinogen-III oxidase-like protein LL1139 => Oxygen-independent coproporphyrinogen-III oxidase-like protein
+[11:08:05] Modify product: Probable pyridine nucleotide-disulfide oxidoreductase RclA => putative pyridine nucleotide-disulfide oxidoreductase RclA
+[11:08:05] Modify product: Probable cystine transporter YijE => putative cystine transporter YijE
+[11:08:05] Modify product: Putative esterase aq_1494 => Putative esterase
+[11:08:05] Modify product: Uncharacterized MFS-type transporter YhjX => putative MFS-type transporter YhjX
+[11:08:05] Modify product: Probable M18 family aminopeptidase 2 => putative M18 family aminopeptidase 2
+[11:08:05] Modify product: Uncharacterized metallophosphoesterase YhaO => putative metallophosphoesterase YhaO
+[11:08:05] Modify product: Putative universal stress protein SA1532 => Putative universal stress protein
+[11:08:05] Modify product: GTP cyclohydrolase 1 type 2 homolog => GTP cyclohydrolase 1 type 2 
+[11:08:05] Cleaned 40 /product names
+[11:08:05] Deleting unwanted file: prokka_out/M1961092429/sprot.faa
+[11:08:05] Deleting unwanted file: prokka_out/M1961092429/sprot.blast
+[11:08:05] There are still 399 unannotated CDS left (started with 919)
+[11:08:05] Will use hmmer3 to search against /home/miculanl/miniconda3/envs/prokka/bin/../db/hmm/HAMAP.hmm with 8 CPUs
+[11:08:05] Running: cat prokka_out\/M1961092429\/HAMAP\.hmm\.faa | parallel --gnu --plain -j 8 --block 5065 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-06 --cpu 1 /home/miculanl/miniconda3/envs/prokka/bin/../db/hmm/HAMAP.hmm /dev/stdin > prokka_out\/M1961092429\/HAMAP\.hmm\.hmmer3 2> /dev/null
+[11:08:10] Deleting unwanted file: prokka_out/M1961092429/HAMAP.hmm.faa
+[11:08:10] Deleting unwanted file: prokka_out/M1961092429/HAMAP.hmm.hmmer3
+[11:08:10] Labelling remaining 377 proteins as 'hypothetical protein'
+[11:08:10] Possible /pseudo 'Putative universal stress protein' at gnl|Prokka|HBCMKBDN_12 position 5709
+[11:08:10] Possible /pseudo 'Macrolide export ATP-binding/permease protein MacB' at gnl|Prokka|HBCMKBDN_22 position 2776
+[11:08:10] Possible /pseudo 'Magnesium-chelatase 38 kDa subunit' at gnl|Prokka|HBCMKBDN_30 position 926
+[11:08:10] Possible /pseudo 'Coenzyme F420:L-glutamate ligase' at gnl|Prokka|HBCMKBDN_68 position 811
+[11:08:10] Possible /pseudo 'Cell division protein SepF' at gnl|Prokka|HBCMKBDN_219 position 1760
+[11:08:10] Possible /pseudo 'Peptide methionine sulfoxide reductase MsrA/MsrB' at gnl|Prokka|HBCMKBDN_256 position 1249
+[11:08:10] Found 474 unique /gene codes.
+[11:08:10] Fixed 2 duplicate /gene - bchI_1 bchI_2
+[11:08:10] Fixed 2 duplicate /gene - tilS_1 tilS_2
+[11:08:10] Fixed 2 duplicate /gene - sepF_1 sepF_2
+[11:08:10] Fixed 2 duplicate /gene - esiB_1 esiB_2
+[11:08:10] Fixed 3 duplicate /gene - pyrE_1 pyrE_2 pyrE_3
+[11:08:10] Fixed 2 duplicate /gene - fbiB_1 fbiB_2
+[11:08:10] Fixed 2 duplicate /gene - apbE_1 apbE_2
+[11:08:10] Fixed 2 duplicate /gene - artP_1 artP_2
+[11:08:10] Fixed 2 duplicate /gene - csoR_1 csoR_2
+[11:08:10] Fixed 2 duplicate /gene - fliY_1 fliY_2
+[11:08:10] Fixed 2 duplicate /gene - modB_1 modB_2
+[11:08:10] Fixed 2 duplicate /gene - mutB_1 mutB_2
+[11:08:10] Fixed 2 duplicate /gene - gcdB_1 gcdB_2
+[11:08:10] Fixed 2 duplicate /gene - macB_1 macB_2
+[11:08:10] Fixed 2 duplicate /gene - oppF_1 oppF_2
+[11:08:10] Fixed 2 duplicate /gene - yfiY_1 yfiY_2
+[11:08:10] Fixed 3 duplicate /gene - speF_1 speF_2 speF_3
+[11:08:10] Fixed 3 duplicate /gene - cpdA_1 cpdA_2 cpdA_3
+[11:08:10] Fixed 2 duplicate /gene - cirA_1 cirA_2
+[11:08:10] Fixed 4 duplicate /gene - polC_1 polC_2 polC_3 polC_4
+[11:08:10] Fixed 2 duplicate /gene - mleN_1 mleN_2
+[11:08:10] Fixed 2 duplicate /gene - scpA_1 scpA_2
+[11:08:10] Fixed 2 duplicate /gene - purE_1 purE_2
+[11:08:10] Fixed 2 duplicate /gene - ecfA1_1 ecfA1_2
+[11:08:10] Fixed 2 duplicate /gene - msrAB_1 msrAB_2
+[11:08:10] Fixed 2 duplicate /gene - znuC_1 znuC_2
+[11:08:10] Fixed 2 duplicate /gene - sdcS_1 sdcS_2
+[11:08:10] Fixed 3 duplicate /gene - potA_1 potA_2 potA_3
+[11:08:10] Fixed 2 duplicate /gene - comEC_1 comEC_2
+[11:08:10] Fixed 2 duplicate /gene - oppD_1 oppD_2
+[11:08:10] Fixed 2 duplicate /gene - nikB_1 nikB_2
+[11:08:10] Fixed 3 duplicate /gene - bioY_1 bioY_2 bioY_3
+[11:08:10] Fixed 2 duplicate /gene - ecfA2_1 ecfA2_2
+[11:08:10] Fixed 33 colliding /gene names.
+[11:08:10] Adding /locus_tag identifiers
+[11:08:10] Assigned 941 locus_tags to CDS and RNA features.
+[11:08:10] Writing outputs to prokka_out/M1961092429/
+[11:08:11] Generating annotation statistics file
+[11:08:11] Generating Genbank and Sequin files
+[11:08:11] Running: tbl2asn -V b -a r10k -l paired-ends -M n -N 1 -y 'Annotated using prokka 1.12 from https://github.com/tseemann/prokka' -Z prokka_out\/M1961092429\/M1961092429\.err -i prokka_out\/M1961092429\/M1961092429\.fsa 2> /dev/null
+[11:08:13] Deleting unwanted file: prokka_out/M1961092429/errorsummary.val
+[11:08:13] Deleting unwanted file: prokka_out/M1961092429/M1961092429.dr
+[11:08:13] Deleting unwanted file: prokka_out/M1961092429/M1961092429.fixedproducts
+[11:08:13] Deleting unwanted file: prokka_out/M1961092429/M1961092429.ecn
+[11:08:13] Deleting unwanted file: prokka_out/M1961092429/M1961092429.val
+[11:08:13] Repairing broken .GBK output that tbl2asn produces...
+[11:08:13] Running: sed 's/COORDINATES: profile/COORDINATES:profile/' < prokka_out\/M1961092429\/M1961092429\.gbf > prokka_out\/M1961092429\/M1961092429\.gbk
+[11:08:13] Deleting unwanted file: prokka_out/M1961092429/M1961092429.gbf
+[11:08:13] Output files:
+[11:08:13] prokka_out/M1961092429/M1961092429.tsv
+[11:08:13] prokka_out/M1961092429/M1961092429.err
+[11:08:13] prokka_out/M1961092429/M1961092429.log
+[11:08:13] prokka_out/M1961092429/M1961092429.fsa
+[11:08:13] prokka_out/M1961092429/M1961092429.ffn
+[11:08:13] prokka_out/M1961092429/M1961092429.sqn
+[11:08:13] prokka_out/M1961092429/M1961092429.tbl
+[11:08:13] prokka_out/M1961092429/M1961092429.gbk
+[11:08:13] prokka_out/M1961092429/M1961092429.gff
+[11:08:13] prokka_out/M1961092429/M1961092429.txt
+[11:08:13] prokka_out/M1961092429/M1961092429.faa
+[11:08:13] prokka_out/M1961092429/M1961092429.fna
+[11:08:13] Annotation finished successfully.
+[11:08:13] Walltime used: 0.45 minutes
+[11:08:13] If you use this result please cite the Prokka paper:
+[11:08:13] Seemann T (2014) Prokka: rapid prokaryotic genome annotation. Bioinformatics. 30(14):2068-9.
+[11:08:13] Type 'prokka --citation' for more details.
+[11:08:13] Share and enjoy!

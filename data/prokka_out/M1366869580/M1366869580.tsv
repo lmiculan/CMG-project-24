@@ -1,0 +1,1805 @@
+locus_tag	ftype	gene	EC_number	product
+BMLHBMDK_00001	CDS	ybaK	4.2.-.-	Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+BMLHBMDK_00001	gene	ybaK
+BMLHBMDK_00002	tRNA	tRNA-Leu(taa)
+BMLHBMDK_00002	gene
+BMLHBMDK_00003	tRNA	tRNA-Cys(gca)
+BMLHBMDK_00003	gene
+BMLHBMDK_00004	tRNA	tRNA-Gly(gcc)
+BMLHBMDK_00004	gene
+BMLHBMDK_00005	tRNA	tRNA-Asp(gtc)
+BMLHBMDK_00005	gene
+BMLHBMDK_00006	tRNA	tRNA-Val(gac)
+BMLHBMDK_00006	gene
+BMLHBMDK_00007	CDS	hypothetical protein
+BMLHBMDK_00007	gene
+BMLHBMDK_00008	CDS	hfq	RNA-binding protein Hfq
+BMLHBMDK_00008	gene	hfq
+BMLHBMDK_00009	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+BMLHBMDK_00009	gene	miaA
+BMLHBMDK_00010	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+BMLHBMDK_00010	gene	rsmJ
+BMLHBMDK_00011	CDS	mutL	DNA mismatch repair protein MutL
+BMLHBMDK_00011	gene	mutL
+BMLHBMDK_00012	CDS	mutS	DNA mismatch repair protein MutS
+BMLHBMDK_00012	gene	mutS
+BMLHBMDK_00013	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+BMLHBMDK_00013	gene	miaB
+BMLHBMDK_00014	CDS	hypothetical protein
+BMLHBMDK_00014	gene
+BMLHBMDK_00015	CDS	murB	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+BMLHBMDK_00015	gene	murB
+BMLHBMDK_00016	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+BMLHBMDK_00016	gene	fumC
+BMLHBMDK_00017	CDS	polA	2.7.7.7	DNA polymerase I
+BMLHBMDK_00017	gene	polA
+BMLHBMDK_00018	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+BMLHBMDK_00018	gene	coaE_1
+BMLHBMDK_00019	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+BMLHBMDK_00019	gene	slt
+BMLHBMDK_00020	CDS	hypothetical protein
+BMLHBMDK_00020	gene
+BMLHBMDK_00021	CDS	rimP	Ribosome maturation factor RimP
+BMLHBMDK_00021	gene	rimP
+BMLHBMDK_00022	CDS	nusA	Transcription termination/antitermination protein NusA
+BMLHBMDK_00022	gene	nusA
+BMLHBMDK_00023	CDS	hypothetical protein
+BMLHBMDK_00023	gene
+BMLHBMDK_00024	CDS	rplGA	putative ribosomal protein YlxQ
+BMLHBMDK_00024	gene	rplGA
+BMLHBMDK_00025	CDS	infB	Translation initiation factor IF-2
+BMLHBMDK_00025	gene	infB
+BMLHBMDK_00026	CDS	rbfA	Ribosome-binding factor A
+BMLHBMDK_00026	gene	rbfA
+BMLHBMDK_00027	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+BMLHBMDK_00027	gene	nrnA
+BMLHBMDK_00028	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+BMLHBMDK_00028	gene	truB
+BMLHBMDK_00029	CDS	ribF	Riboflavin biosynthesis protein RibF
+BMLHBMDK_00029	gene	ribF
+BMLHBMDK_00030	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+BMLHBMDK_00030	gene	lysN
+BMLHBMDK_00031	CDS	ghrA	1.1.1.79	Glyoxylate/hydroxypyruvate reductase A
+BMLHBMDK_00031	gene	ghrA
+BMLHBMDK_00032	CDS	hypothetical protein
+BMLHBMDK_00032	gene
+BMLHBMDK_00033	CDS	hypothetical protein
+BMLHBMDK_00033	gene
+BMLHBMDK_00034	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+BMLHBMDK_00034	gene	ftnA
+BMLHBMDK_00035	CDS	der	GTPase Der
+BMLHBMDK_00035	gene	der
+BMLHBMDK_00036	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+BMLHBMDK_00036	gene	plsY
+BMLHBMDK_00037	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+BMLHBMDK_00037	gene	gpsA
+BMLHBMDK_00038	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+BMLHBMDK_00038	gene	rsmD
+BMLHBMDK_00039	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+BMLHBMDK_00039	gene	coaD
+BMLHBMDK_00040	CDS	hypothetical protein
+BMLHBMDK_00040	gene
+BMLHBMDK_00041	CDS	comEA	ComE operon protein 1
+BMLHBMDK_00041	gene	comEA
+BMLHBMDK_00042	CDS	comEC_1	ComE operon protein 3
+BMLHBMDK_00042	gene	comEC_1
+BMLHBMDK_00043	CDS	hypothetical protein
+BMLHBMDK_00043	gene
+BMLHBMDK_00044	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+BMLHBMDK_00044	gene	apbE_1
+BMLHBMDK_00045	CDS	exbB	Biopolymer transport protein ExbB
+BMLHBMDK_00045	gene	exbB
+BMLHBMDK_00046	CDS	exbD	Biopolymer transport protein ExbD
+BMLHBMDK_00046	gene	exbD
+BMLHBMDK_00047	CDS	hypothetical protein
+BMLHBMDK_00047	gene
+BMLHBMDK_00048	CDS	efeU	Ferrous iron permease EfeU
+BMLHBMDK_00048	gene	efeU
+BMLHBMDK_00049	CDS	tpd	34 kDa membrane antigen
+BMLHBMDK_00049	gene	tpd
+BMLHBMDK_00050	CDS	hypothetical protein
+BMLHBMDK_00050	gene
+BMLHBMDK_00051	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+BMLHBMDK_00051	gene	macB_1
+BMLHBMDK_00052	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+BMLHBMDK_00052	gene	macB_2
+BMLHBMDK_00053	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+BMLHBMDK_00053	gene	yknY
+BMLHBMDK_00054	CDS	hypothetical protein
+BMLHBMDK_00054	gene
+BMLHBMDK_00055	CDS	hypothetical protein
+BMLHBMDK_00055	gene
+BMLHBMDK_00056	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+BMLHBMDK_00056	gene	gyrB
+BMLHBMDK_00057	CDS	rpsJ	30S ribosomal protein S10
+BMLHBMDK_00057	gene	rpsJ
+BMLHBMDK_00058	CDS	rplC	50S ribosomal protein L3
+BMLHBMDK_00058	gene	rplC
+BMLHBMDK_00059	CDS	rplD	50S ribosomal protein L4
+BMLHBMDK_00059	gene	rplD
+BMLHBMDK_00060	CDS	rplW	50S ribosomal protein L23
+BMLHBMDK_00060	gene	rplW
+BMLHBMDK_00061	CDS	rplB	50S ribosomal protein L2
+BMLHBMDK_00061	gene	rplB
+BMLHBMDK_00062	CDS	rpsS	30S ribosomal protein S19
+BMLHBMDK_00062	gene	rpsS
+BMLHBMDK_00063	CDS	rplV	50S ribosomal protein L22
+BMLHBMDK_00063	gene	rplV
+BMLHBMDK_00064	CDS	rpsC	30S ribosomal protein S3
+BMLHBMDK_00064	gene	rpsC
+BMLHBMDK_00065	CDS	rplP	50S ribosomal protein L16
+BMLHBMDK_00065	gene	rplP
+BMLHBMDK_00066	CDS	rpmC	50S ribosomal protein L29
+BMLHBMDK_00066	gene	rpmC
+BMLHBMDK_00067	CDS	rpsQ	30S ribosomal protein S17
+BMLHBMDK_00067	gene	rpsQ
+BMLHBMDK_00068	CDS	rplN	50S ribosomal protein L14
+BMLHBMDK_00068	gene	rplN
+BMLHBMDK_00069	CDS	rplX	50S ribosomal protein L24
+BMLHBMDK_00069	gene	rplX
+BMLHBMDK_00070	CDS	rplE	50S ribosomal protein L5
+BMLHBMDK_00070	gene	rplE
+BMLHBMDK_00071	CDS	rpsN2	Alternate 30S ribosomal protein S14
+BMLHBMDK_00071	gene	rpsN2
+BMLHBMDK_00072	CDS	rpsH	30S ribosomal protein S8
+BMLHBMDK_00072	gene	rpsH
+BMLHBMDK_00073	CDS	hypothetical protein
+BMLHBMDK_00073	gene
+BMLHBMDK_00074	CDS	pyrE	2.4.2.10	Orotate phosphoribosyltransferase
+BMLHBMDK_00074	gene	pyrE
+BMLHBMDK_00075	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+BMLHBMDK_00075	gene	pyrF
+BMLHBMDK_00076	CDS	hypothetical protein
+BMLHBMDK_00076	gene
+BMLHBMDK_00077	CDS	hypothetical protein
+BMLHBMDK_00077	gene
+BMLHBMDK_00078	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+BMLHBMDK_00078	gene	pgaB
+BMLHBMDK_00079	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+BMLHBMDK_00079	gene	cwlC
+BMLHBMDK_00080	CDS	hypothetical protein
+BMLHBMDK_00080	gene
+BMLHBMDK_00081	CDS	smpB	SsrA-binding protein
+BMLHBMDK_00081	gene	smpB
+BMLHBMDK_00082	CDS	rnr	3.1.13.1	Ribonuclease R
+BMLHBMDK_00082	gene	rnr
+BMLHBMDK_00083	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+BMLHBMDK_00083	gene	hemA
+BMLHBMDK_00084	CDS	cysG	Siroheme synthase
+BMLHBMDK_00084	gene	cysG
+BMLHBMDK_00085	CDS	csoR	Copper-sensing transcriptional repressor CsoR
+BMLHBMDK_00085	gene	csoR
+BMLHBMDK_00086	CDS	rnhB	3.1.26.4	Ribonuclease HII
+BMLHBMDK_00086	gene	rnhB
+BMLHBMDK_00087	CDS	rbgA	Ribosome biogenesis GTPase A
+BMLHBMDK_00087	gene	rbgA
+BMLHBMDK_00088	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+BMLHBMDK_00088	gene	pitA
+BMLHBMDK_00089	CDS	hypothetical protein
+BMLHBMDK_00089	gene
+BMLHBMDK_00090	CDS	rbr	Rubrerythrin
+BMLHBMDK_00090	gene	rbr
+BMLHBMDK_00091	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+BMLHBMDK_00091	gene	fpgS
+BMLHBMDK_00092	CDS	valS	6.1.1.9	Valine--tRNA ligase
+BMLHBMDK_00092	gene	valS
+BMLHBMDK_00093	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+BMLHBMDK_00093	gene	pcrA
+BMLHBMDK_00094	CDS	ligA	6.5.1.2	DNA ligase
+BMLHBMDK_00094	gene	ligA
+BMLHBMDK_00095	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+BMLHBMDK_00095	gene	gatC
+BMLHBMDK_00096	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+BMLHBMDK_00096	gene	gatA
+BMLHBMDK_00097	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+BMLHBMDK_00097	gene	gatB
+BMLHBMDK_00098	CDS	hypothetical protein
+BMLHBMDK_00098	gene
+BMLHBMDK_00099	CDS	hypothetical protein
+BMLHBMDK_00099	gene
+BMLHBMDK_00100	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+BMLHBMDK_00100	gene
+BMLHBMDK_00101	CDS	hypothetical protein
+BMLHBMDK_00101	gene
+BMLHBMDK_00102	CDS	hypothetical protein
+BMLHBMDK_00102	gene
+BMLHBMDK_00103	tRNA	tRNA-Gly(tcc)
+BMLHBMDK_00103	gene
+BMLHBMDK_00104	tRNA	tRNA-Pro(cgg)
+BMLHBMDK_00104	gene
+BMLHBMDK_00105	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+BMLHBMDK_00105	gene	sdhA
+BMLHBMDK_00106	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+BMLHBMDK_00106	gene	sdhB
+BMLHBMDK_00107	CDS	hypothetical protein
+BMLHBMDK_00107	gene
+BMLHBMDK_00108	CDS	hypothetical protein
+BMLHBMDK_00108	gene
+BMLHBMDK_00109	CDS	2.7.1.176	Toxin zeta
+BMLHBMDK_00109	gene
+BMLHBMDK_00110	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+BMLHBMDK_00110	gene	bepA
+BMLHBMDK_00111	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+BMLHBMDK_00111	gene	dacB
+BMLHBMDK_00112	CDS	ftsL	Cell division protein FtsL
+BMLHBMDK_00112	gene	ftsL
+BMLHBMDK_00113	CDS	yugI	General stress protein 13
+BMLHBMDK_00113	gene	yugI
+BMLHBMDK_00114	CDS	ppx	3.6.1.11	Exopolyphosphatase
+BMLHBMDK_00114	gene	ppx
+BMLHBMDK_00115	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+BMLHBMDK_00115	gene	tilS
+BMLHBMDK_00116	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+BMLHBMDK_00116	gene	hpt
+BMLHBMDK_00117	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+BMLHBMDK_00117	gene	ftsH
+BMLHBMDK_00118	CDS	rplM	50S ribosomal protein L13
+BMLHBMDK_00118	gene	rplM
+BMLHBMDK_00119	CDS	rpsI	30S ribosomal protein S9
+BMLHBMDK_00119	gene	rpsI
+BMLHBMDK_00120	CDS	nuoI	1.6.5.11	NADH-quinone oxidoreductase subunit I
+BMLHBMDK_00120	gene	nuoI
+BMLHBMDK_00121	CDS	hypA	hydrogenase nickel incorporation protein HypA
+BMLHBMDK_00121	gene	hypA
+BMLHBMDK_00122	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+BMLHBMDK_00122	gene	hypB
+BMLHBMDK_00123	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+BMLHBMDK_00123	gene	hypF
+BMLHBMDK_00124	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+BMLHBMDK_00124	gene	hypC
+BMLHBMDK_00125	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+BMLHBMDK_00125	gene	hypD
+BMLHBMDK_00126	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+BMLHBMDK_00126	gene	hypE
+BMLHBMDK_00127	CDS	artP	Arginine-binding extracellular protein ArtP
+BMLHBMDK_00127	gene	artP
+BMLHBMDK_00128	CDS	sufC	Vegetative protein 296
+BMLHBMDK_00128	gene	sufC
+BMLHBMDK_00129	CDS	rplR	50S ribosomal protein L18
+BMLHBMDK_00129	gene	rplR
+BMLHBMDK_00130	CDS	rpsE	30S ribosomal protein S5
+BMLHBMDK_00130	gene	rpsE
+BMLHBMDK_00131	CDS	rpmD	50S ribosomal protein L30
+BMLHBMDK_00131	gene	rpmD
+BMLHBMDK_00132	CDS	rplO	50S ribosomal protein L15
+BMLHBMDK_00132	gene	rplO
+BMLHBMDK_00133	CDS	secY	Protein translocase subunit SecY
+BMLHBMDK_00133	gene	secY
+BMLHBMDK_00134	CDS	adk	2.7.4.3	Adenylate kinase
+BMLHBMDK_00134	gene	adk
+BMLHBMDK_00135	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+BMLHBMDK_00135	gene	map
+BMLHBMDK_00136	CDS	infA	Translation initiation factor IF-1
+BMLHBMDK_00136	gene	infA
+BMLHBMDK_00137	CDS	rpsM	30S ribosomal protein S13
+BMLHBMDK_00137	gene	rpsM
+BMLHBMDK_00138	CDS	rpsK	30S ribosomal protein S11
+BMLHBMDK_00138	gene	rpsK
+BMLHBMDK_00139	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+BMLHBMDK_00139	gene	rpoA
+BMLHBMDK_00140	CDS	rplQ	50S ribosomal protein L17
+BMLHBMDK_00140	gene	rplQ
+BMLHBMDK_00141	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+BMLHBMDK_00141	gene	polC_1
+BMLHBMDK_00142	CDS	hypothetical protein
+BMLHBMDK_00142	gene
+BMLHBMDK_00143	CDS	hypothetical protein
+BMLHBMDK_00143	gene
+BMLHBMDK_00144	CDS	gltC_1	HTH-type transcriptional regulator GltC
+BMLHBMDK_00144	gene	gltC_1
+BMLHBMDK_00145	CDS	hypothetical protein
+BMLHBMDK_00145	gene
+BMLHBMDK_00146	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+BMLHBMDK_00146	gene	cdaA
+BMLHBMDK_00147	CDS	cdaR	CdaA regulatory protein CdaR
+BMLHBMDK_00147	gene	cdaR
+BMLHBMDK_00148	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+BMLHBMDK_00148	gene	glmM
+BMLHBMDK_00149	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+BMLHBMDK_00149	gene	guaB_1
+BMLHBMDK_00150	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+BMLHBMDK_00150	gene	tagA
+BMLHBMDK_00151	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+BMLHBMDK_00151	gene	psd
+BMLHBMDK_00152	CDS	hypothetical protein
+BMLHBMDK_00152	gene
+BMLHBMDK_00153	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+BMLHBMDK_00153	gene
+BMLHBMDK_00154	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+BMLHBMDK_00154	gene	surE
+BMLHBMDK_00155	tRNA	tRNA-Leu(caa)
+BMLHBMDK_00155	gene
+BMLHBMDK_00156	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+BMLHBMDK_00156	gene	amaA
+BMLHBMDK_00157	CDS	hypothetical protein
+BMLHBMDK_00157	gene
+BMLHBMDK_00158	CDS	hypothetical protein
+BMLHBMDK_00158	gene
+BMLHBMDK_00159	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+BMLHBMDK_00159	gene	nrdZ
+BMLHBMDK_00160	CDS	ldhB	1.1.1.27	L-lactate dehydrogenase 2
+BMLHBMDK_00160	gene	ldhB
+BMLHBMDK_00161	CDS	hypothetical protein
+BMLHBMDK_00161	gene
+BMLHBMDK_00162	CDS	hypothetical protein
+BMLHBMDK_00162	gene
+BMLHBMDK_00163	CDS	pmpR	Transcriptional regulatory protein PmpR
+BMLHBMDK_00163	gene	pmpR
+BMLHBMDK_00164	CDS	hypothetical protein
+BMLHBMDK_00164	gene
+BMLHBMDK_00165	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+BMLHBMDK_00165	gene	trmD
+BMLHBMDK_00166	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+BMLHBMDK_00166	gene	thyA1
+BMLHBMDK_00167	CDS	folA	1.5.1.3	Dihydrofolate reductase
+BMLHBMDK_00167	gene	folA
+BMLHBMDK_00168	CDS	hypothetical protein
+BMLHBMDK_00168	gene
+BMLHBMDK_00169	CDS	hypothetical protein
+BMLHBMDK_00169	gene
+BMLHBMDK_00170	CDS	hypothetical protein
+BMLHBMDK_00170	gene
+BMLHBMDK_00171	CDS	hypothetical protein
+BMLHBMDK_00171	gene
+BMLHBMDK_00172	CDS	hypothetical protein
+BMLHBMDK_00172	gene
+BMLHBMDK_00173	CDS	aroL	2.7.1.71	Shikimate kinase 2
+BMLHBMDK_00173	gene	aroL
+BMLHBMDK_00174	CDS	hypothetical protein
+BMLHBMDK_00174	gene
+BMLHBMDK_00175	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+BMLHBMDK_00175	gene	pfkA
+BMLHBMDK_00176	CDS	hypothetical protein
+BMLHBMDK_00176	gene
+BMLHBMDK_00177	CDS	yttP	putative HTH-type transcriptional regulator YttP
+BMLHBMDK_00177	gene	yttP
+BMLHBMDK_00178	CDS	ybhR	Inner membrane transport permease YbhR
+BMLHBMDK_00178	gene	ybhR
+BMLHBMDK_00179	CDS	ybhS	Inner membrane transport permease YbhS
+BMLHBMDK_00179	gene	ybhS
+BMLHBMDK_00180	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+BMLHBMDK_00180	gene	ybhF
+BMLHBMDK_00181	CDS	mdtN	Multidrug resistance protein MdtN
+BMLHBMDK_00181	gene	mdtN
+BMLHBMDK_00182	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+BMLHBMDK_00182	gene	addB
+BMLHBMDK_00183	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+BMLHBMDK_00183	gene	ahpC
+BMLHBMDK_00184	CDS	trxB	1.8.1.9	Thioredoxin reductase
+BMLHBMDK_00184	gene	trxB
+BMLHBMDK_00185	CDS	hypothetical protein
+BMLHBMDK_00185	gene
+BMLHBMDK_00186	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+BMLHBMDK_00186	gene	dnaC
+BMLHBMDK_00187	CDS	hypothetical protein
+BMLHBMDK_00187	gene
+BMLHBMDK_00188	CDS	Virulence protein
+BMLHBMDK_00188	gene
+BMLHBMDK_00189	CDS	hypothetical protein
+BMLHBMDK_00189	gene
+BMLHBMDK_00190	CDS	hypothetical protein
+BMLHBMDK_00190	gene
+BMLHBMDK_00191	CDS	putative transporter
+BMLHBMDK_00191	gene
+BMLHBMDK_00192	CDS	hypothetical protein
+BMLHBMDK_00192	gene
+BMLHBMDK_00193	CDS	hypothetical protein
+BMLHBMDK_00193	gene
+BMLHBMDK_00194	CDS	hypothetical protein
+BMLHBMDK_00194	gene
+BMLHBMDK_00195	CDS	ribN	Riboflavin transporter
+BMLHBMDK_00195	gene	ribN
+BMLHBMDK_00196	CDS	hypothetical protein
+BMLHBMDK_00196	gene
+BMLHBMDK_00197	CDS	hypothetical protein
+BMLHBMDK_00197	gene
+BMLHBMDK_00198	tRNA	tRNA-Ser(tga)
+BMLHBMDK_00198	gene
+BMLHBMDK_00199	CDS	hypothetical protein
+BMLHBMDK_00199	gene
+BMLHBMDK_00200	CDS	tig	5.2.1.8	Trigger factor
+BMLHBMDK_00200	gene	tig
+BMLHBMDK_00201	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+BMLHBMDK_00201	gene	clpP
+BMLHBMDK_00202	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+BMLHBMDK_00202	gene	pspE
+BMLHBMDK_00203	CDS	hypothetical protein
+BMLHBMDK_00203	gene
+BMLHBMDK_00204	CDS	3.1.3.5	5'-nucleotidase
+BMLHBMDK_00204	gene
+BMLHBMDK_00205	CDS	norM	Multidrug resistance protein NorM
+BMLHBMDK_00205	gene	norM
+BMLHBMDK_00206	CDS	hypothetical protein
+BMLHBMDK_00206	gene
+BMLHBMDK_00207	CDS	hypothetical protein
+BMLHBMDK_00207	gene
+BMLHBMDK_00208	CDS	hypothetical protein
+BMLHBMDK_00208	gene
+BMLHBMDK_00209	CDS	uraA	Uracil permease
+BMLHBMDK_00209	gene	uraA
+BMLHBMDK_00210	CDS	hypothetical protein
+BMLHBMDK_00210	gene
+BMLHBMDK_00211	CDS	btuB	Vitamin B12 transporter BtuB
+BMLHBMDK_00211	gene	btuB
+BMLHBMDK_00212	CDS	hypothetical protein
+BMLHBMDK_00212	gene
+BMLHBMDK_00213	CDS	hypothetical protein
+BMLHBMDK_00213	gene
+BMLHBMDK_00214	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+BMLHBMDK_00214	gene	hemL
+BMLHBMDK_00215	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+BMLHBMDK_00215	gene	hemB
+BMLHBMDK_00216	CDS	hypothetical protein
+BMLHBMDK_00216	gene
+BMLHBMDK_00217	CDS	hypothetical protein
+BMLHBMDK_00217	gene
+BMLHBMDK_00218	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+BMLHBMDK_00218	gene	ugtP
+BMLHBMDK_00219	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+BMLHBMDK_00219	gene	gtaB
+BMLHBMDK_00220	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+BMLHBMDK_00220	gene	galE
+BMLHBMDK_00221	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+BMLHBMDK_00221	gene	pgcA
+BMLHBMDK_00222	CDS	glnQ	Glutamine transport ATP-binding protein GlnQ
+BMLHBMDK_00222	gene	glnQ
+BMLHBMDK_00223	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+BMLHBMDK_00223	gene	oppD_1
+BMLHBMDK_00224	CDS	ddpA	putative D,D-dipeptide-binding periplasmic protein DdpA
+BMLHBMDK_00224	gene	ddpA
+BMLHBMDK_00225	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+BMLHBMDK_00225	gene	gsiD_1
+BMLHBMDK_00226	CDS	gsiC	Glutathione transport system permease protein GsiC
+BMLHBMDK_00226	gene	gsiC
+BMLHBMDK_00227	CDS	hypothetical protein
+BMLHBMDK_00227	gene
+BMLHBMDK_00228	tRNA	tRNA-Met(cat)
+BMLHBMDK_00228	gene
+BMLHBMDK_00229	tRNA	tRNA-Thr(ggt)
+BMLHBMDK_00229	gene
+BMLHBMDK_00230	tRNA	tRNA-Met(cat)
+BMLHBMDK_00230	gene
+BMLHBMDK_00231	tRNA	tRNA-Tyr(gta)
+BMLHBMDK_00231	gene
+BMLHBMDK_00232	tRNA	tRNA-Thr(tgt)
+BMLHBMDK_00232	gene
+BMLHBMDK_00233	CDS	hypothetical protein
+BMLHBMDK_00233	gene
+BMLHBMDK_00234	CDS	hypothetical protein
+BMLHBMDK_00234	gene
+BMLHBMDK_00235	CDS	whiA	Putative sporulation transcription regulator WhiA
+BMLHBMDK_00235	gene	whiA
+BMLHBMDK_00236	CDS	Gluconeogenesis factor
+BMLHBMDK_00236	gene
+BMLHBMDK_00237	CDS	yvcJ	Nucleotide-binding protein YvcJ
+BMLHBMDK_00237	gene	yvcJ
+BMLHBMDK_00238	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+BMLHBMDK_00238	gene	yidA_1
+BMLHBMDK_00239	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+BMLHBMDK_00239	gene	truA_1
+BMLHBMDK_00240	CDS	spoVD	Stage V sporulation protein D
+BMLHBMDK_00240	gene	spoVD
+BMLHBMDK_00241	CDS	cca	2.7.7.72	CCA-adding enzyme
+BMLHBMDK_00241	gene	cca
+BMLHBMDK_00242	CDS	1.1.1.38	NAD-dependent malic enzyme
+BMLHBMDK_00242	gene
+BMLHBMDK_00243	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+BMLHBMDK_00243	gene
+BMLHBMDK_00244	CDS	hypothetical protein
+BMLHBMDK_00244	gene
+BMLHBMDK_00245	CDS	hypothetical protein
+BMLHBMDK_00245	gene
+BMLHBMDK_00246	CDS	butA	1.1.1.304	Diacetyl reductase [(S)-acetoin forming]
+BMLHBMDK_00246	gene	butA
+BMLHBMDK_00247	CDS	hypothetical protein
+BMLHBMDK_00247	gene
+BMLHBMDK_00248	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+BMLHBMDK_00248	gene	rpfG
+BMLHBMDK_00249	CDS	hypothetical protein
+BMLHBMDK_00249	gene
+BMLHBMDK_00250	CDS	hypothetical protein
+BMLHBMDK_00250	gene
+BMLHBMDK_00251	CDS	hypothetical protein
+BMLHBMDK_00251	gene
+BMLHBMDK_00252	CDS	sstT	Serine/threonine transporter SstT
+BMLHBMDK_00252	gene	sstT
+BMLHBMDK_00253	CDS	hypothetical protein
+BMLHBMDK_00253	gene
+BMLHBMDK_00254	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+BMLHBMDK_00254	gene	lpxB
+BMLHBMDK_00255	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+BMLHBMDK_00255	gene
+BMLHBMDK_00256	CDS	hypothetical protein
+BMLHBMDK_00256	gene
+BMLHBMDK_00257	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+BMLHBMDK_00257	gene	ispG
+BMLHBMDK_00258	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+BMLHBMDK_00258	gene	rasP
+BMLHBMDK_00259	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+BMLHBMDK_00259	gene	dxr
+BMLHBMDK_00260	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+BMLHBMDK_00260	gene	cdsA
+BMLHBMDK_00261	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+BMLHBMDK_00261	gene	uppS
+BMLHBMDK_00262	CDS	hypothetical protein
+BMLHBMDK_00262	gene
+BMLHBMDK_00263	CDS	frr	Ribosome-recycling factor
+BMLHBMDK_00263	gene	frr
+BMLHBMDK_00264	CDS	pyrH	2.7.4.22	Uridylate kinase
+BMLHBMDK_00264	gene	pyrH
+BMLHBMDK_00265	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+BMLHBMDK_00265	gene	speF_1
+BMLHBMDK_00266	CDS	potE_1	Putrescine transporter PotE
+BMLHBMDK_00266	gene	potE_1
+BMLHBMDK_00267	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+BMLHBMDK_00267	gene	speF_2
+BMLHBMDK_00268	CDS	hypothetical protein
+BMLHBMDK_00268	gene
+BMLHBMDK_00269	CDS	hypothetical protein
+BMLHBMDK_00269	gene
+BMLHBMDK_00270	CDS	hypothetical protein
+BMLHBMDK_00270	gene
+BMLHBMDK_00271	CDS	hypothetical protein
+BMLHBMDK_00271	gene
+BMLHBMDK_00272	CDS	alsT_1	Amino-acid carrier protein AlsT
+BMLHBMDK_00272	gene	alsT_1
+BMLHBMDK_00273	CDS	hypothetical protein
+BMLHBMDK_00273	gene
+BMLHBMDK_00274	CDS	hypothetical protein
+BMLHBMDK_00274	gene
+BMLHBMDK_00275	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+BMLHBMDK_00275	gene	recQ
+BMLHBMDK_00276	CDS	corA	Cobalt/magnesium transport protein CorA
+BMLHBMDK_00276	gene	corA
+BMLHBMDK_00277	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+BMLHBMDK_00277	gene	brnQ
+BMLHBMDK_00278	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+BMLHBMDK_00278	gene	proA
+BMLHBMDK_00279	CDS	hypothetical protein
+BMLHBMDK_00279	gene
+BMLHBMDK_00280	CDS	hypothetical protein
+BMLHBMDK_00280	gene
+BMLHBMDK_00281	CDS	ydjZ	TVP38/TMEM64 family inner membrane protein YdjZ
+BMLHBMDK_00281	gene	ydjZ
+BMLHBMDK_00282	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+BMLHBMDK_00282	gene	btuR
+BMLHBMDK_00283	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+BMLHBMDK_00283	gene	menI
+BMLHBMDK_00284	CDS	rnc	3.1.26.3	Ribonuclease 3
+BMLHBMDK_00284	gene	rnc
+BMLHBMDK_00285	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+BMLHBMDK_00285	gene	fabF
+BMLHBMDK_00286	CDS	acpP	Acyl carrier protein
+BMLHBMDK_00286	gene	acpP
+BMLHBMDK_00287	CDS	hypothetical protein
+BMLHBMDK_00287	gene
+BMLHBMDK_00288	CDS	hypothetical protein
+BMLHBMDK_00288	gene
+BMLHBMDK_00289	CDS	hypothetical protein
+BMLHBMDK_00289	gene
+BMLHBMDK_00290	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+BMLHBMDK_00290	gene	rluC
+BMLHBMDK_00291	CDS	hypothetical protein
+BMLHBMDK_00291	gene
+BMLHBMDK_00292	CDS	hypothetical protein
+BMLHBMDK_00292	gene
+BMLHBMDK_00293	CDS	hypothetical protein
+BMLHBMDK_00293	gene
+BMLHBMDK_00294	CDS	hypothetical protein
+BMLHBMDK_00294	gene
+BMLHBMDK_00295	CDS	tal	2.2.1.2	Transaldolase
+BMLHBMDK_00295	gene	tal
+BMLHBMDK_00296	CDS	gltC_2	HTH-type transcriptional regulator GltC
+BMLHBMDK_00296	gene	gltC_2
+BMLHBMDK_00297	CDS	3.1.27.-	Ribonuclease
+BMLHBMDK_00297	gene
+BMLHBMDK_00298	CDS	Barstar
+BMLHBMDK_00298	gene
+BMLHBMDK_00299	CDS	hypothetical protein
+BMLHBMDK_00299	gene
+BMLHBMDK_00300	CDS	rpsO	30S ribosomal protein S15
+BMLHBMDK_00300	gene	rpsO
+BMLHBMDK_00301	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+BMLHBMDK_00301	gene	pnp
+BMLHBMDK_00302	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+BMLHBMDK_00302	gene	dut
+BMLHBMDK_00303	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+BMLHBMDK_00303	gene	act
+BMLHBMDK_00304	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+BMLHBMDK_00304	gene	mtaB
+BMLHBMDK_00305	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+BMLHBMDK_00305	gene
+BMLHBMDK_00306	CDS	yhaO	putative metallophosphoesterase YhaO
+BMLHBMDK_00306	gene	yhaO
+BMLHBMDK_00307	CDS	hypothetical protein
+BMLHBMDK_00307	gene
+BMLHBMDK_00308	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+BMLHBMDK_00308	gene	yrrK
+BMLHBMDK_00309	CDS	hypothetical protein
+BMLHBMDK_00309	gene
+BMLHBMDK_00310	CDS	hypothetical protein
+BMLHBMDK_00310	gene
+BMLHBMDK_00311	CDS	glmU	Bifunctional protein GlmU
+BMLHBMDK_00311	gene	glmU
+BMLHBMDK_00312	CDS	yocH	Cell wall-binding protein YocH
+BMLHBMDK_00312	gene	yocH
+BMLHBMDK_00313	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+BMLHBMDK_00313	gene	trpS
+BMLHBMDK_00314	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+BMLHBMDK_00314	gene	glmS
+BMLHBMDK_00315	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+BMLHBMDK_00315	gene	rebM
+BMLHBMDK_00316	CDS	divIVA	Septum site-determining protein DivIVA
+BMLHBMDK_00316	gene	divIVA
+BMLHBMDK_00317	CDS	hypothetical protein
+BMLHBMDK_00317	gene
+BMLHBMDK_00318	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+BMLHBMDK_00318	gene	proC
+BMLHBMDK_00319	CDS	sepF_1	Cell division protein SepF
+BMLHBMDK_00319	gene	sepF_1
+BMLHBMDK_00320	CDS	sepF_2	Cell division protein SepF
+BMLHBMDK_00320	gene	sepF_2
+BMLHBMDK_00321	CDS	hypothetical protein
+BMLHBMDK_00321	gene
+BMLHBMDK_00322	CDS	hypothetical protein
+BMLHBMDK_00322	gene
+BMLHBMDK_00323	CDS	hypothetical protein
+BMLHBMDK_00323	gene
+BMLHBMDK_00324	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+BMLHBMDK_00324	gene	truA_2
+BMLHBMDK_00325	CDS	ecfT	Energy-coupling factor transporter transmembrane protein EcfT
+BMLHBMDK_00325	gene	ecfT
+BMLHBMDK_00326	CDS	ecfA2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+BMLHBMDK_00326	gene	ecfA2
+BMLHBMDK_00327	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+BMLHBMDK_00327	gene	ecfA1_1
+BMLHBMDK_00328	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+BMLHBMDK_00328	gene
+BMLHBMDK_00329	CDS	hypothetical protein
+BMLHBMDK_00329	gene
+BMLHBMDK_00330	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+BMLHBMDK_00330	gene	dus
+BMLHBMDK_00331	CDS	hypothetical protein
+BMLHBMDK_00331	gene
+BMLHBMDK_00332	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+BMLHBMDK_00332	gene	purE_1
+BMLHBMDK_00333	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+BMLHBMDK_00333	gene	purC
+BMLHBMDK_00334	CDS	purF	2.4.2.14	Amidophosphoribosyltransferase
+BMLHBMDK_00334	gene	purF
+BMLHBMDK_00335	CDS	mleN	Malate-2H(+)/Na(+)-lactate antiporter
+BMLHBMDK_00335	gene	mleN
+BMLHBMDK_00336	CDS	hypothetical protein
+BMLHBMDK_00336	gene
+BMLHBMDK_00337	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+BMLHBMDK_00337	gene	fprA1
+BMLHBMDK_00338	CDS	mexA	Multidrug resistance protein MexA
+BMLHBMDK_00338	gene	mexA
+BMLHBMDK_00339	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+BMLHBMDK_00339	gene
+BMLHBMDK_00340	CDS	hypothetical protein
+BMLHBMDK_00340	gene
+BMLHBMDK_00341	CDS	typA	GTP-binding protein TypA/BipA
+BMLHBMDK_00341	gene	typA
+BMLHBMDK_00342	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+BMLHBMDK_00342	gene	teaD
+BMLHBMDK_00343	CDS	Putative universal stress protein
+BMLHBMDK_00343	gene
+BMLHBMDK_00344	CDS	Putative universal stress protein
+BMLHBMDK_00344	gene
+BMLHBMDK_00345	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+BMLHBMDK_00345	gene	cnrA
+BMLHBMDK_00346	CDS	hypothetical protein
+BMLHBMDK_00346	gene
+BMLHBMDK_00347	CDS	scpA_1	5.4.99.2	Methylmalonyl-CoA mutase
+BMLHBMDK_00347	gene	scpA_1
+BMLHBMDK_00348	CDS	mutB_1	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+BMLHBMDK_00348	gene	mutB_1
+BMLHBMDK_00349	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+BMLHBMDK_00349	gene	znuC_1
+BMLHBMDK_00350	CDS	troA	Periplasmic zinc-binding protein TroA
+BMLHBMDK_00350	gene	troA
+BMLHBMDK_00351	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+BMLHBMDK_00351	gene	lcfB
+BMLHBMDK_00352	CDS	hypothetical protein
+BMLHBMDK_00352	gene
+BMLHBMDK_00353	CDS	hypothetical protein
+BMLHBMDK_00353	gene
+BMLHBMDK_00354	CDS	hypothetical protein
+BMLHBMDK_00354	gene
+BMLHBMDK_00355	CDS	rnjA	3.1.-.-	Ribonuclease J1
+BMLHBMDK_00355	gene	rnjA
+BMLHBMDK_00356	CDS	hypothetical protein
+BMLHBMDK_00356	gene
+BMLHBMDK_00357	CDS	Oxalate-binding protein
+BMLHBMDK_00357	gene
+BMLHBMDK_00358	CDS	hypothetical protein
+BMLHBMDK_00358	gene
+BMLHBMDK_00359	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+BMLHBMDK_00359	gene	yfkO
+BMLHBMDK_00360	CDS	yeeO	putative FMN/FAD exporter YeeO
+BMLHBMDK_00360	gene	yeeO
+BMLHBMDK_00361	CDS	hypothetical protein
+BMLHBMDK_00361	gene
+BMLHBMDK_00362	CDS	udp	2.4.2.3	Uridine phosphorylase
+BMLHBMDK_00362	gene	udp
+BMLHBMDK_00363	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+BMLHBMDK_00363	gene	mnmE
+BMLHBMDK_00364	CDS	hypothetical protein
+BMLHBMDK_00364	gene
+BMLHBMDK_00365	CDS	hypothetical protein
+BMLHBMDK_00365	gene
+BMLHBMDK_00366	CDS	hypothetical protein
+BMLHBMDK_00366	gene
+BMLHBMDK_00367	CDS	lptD	LPS-assembly protein LptD
+BMLHBMDK_00367	gene	lptD
+BMLHBMDK_00368	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+BMLHBMDK_00368	gene	pgi
+BMLHBMDK_00369	CDS	hypothetical protein
+BMLHBMDK_00369	gene
+BMLHBMDK_00370	CDS	hypothetical protein
+BMLHBMDK_00370	gene
+BMLHBMDK_00371	CDS	hypothetical protein
+BMLHBMDK_00371	gene
+BMLHBMDK_00372	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+BMLHBMDK_00372	gene	znuB
+BMLHBMDK_00373	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+BMLHBMDK_00373	gene	znuC_2
+BMLHBMDK_00374	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+BMLHBMDK_00374	gene	znuA
+BMLHBMDK_00375	CDS	hypothetical protein
+BMLHBMDK_00375	gene
+BMLHBMDK_00376	CDS	perR_1	Transcriptional regulator PerR
+BMLHBMDK_00376	gene	perR_1
+BMLHBMDK_00377	CDS	hypothetical protein
+BMLHBMDK_00377	gene
+BMLHBMDK_00378	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+BMLHBMDK_00378	gene	siaM
+BMLHBMDK_00379	CDS	ycf3	Photosystem I assembly protein Ycf3
+BMLHBMDK_00379	gene	ycf3
+BMLHBMDK_00380	CDS	hypothetical protein
+BMLHBMDK_00380	gene
+BMLHBMDK_00381	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+BMLHBMDK_00381	gene	cobT_1
+BMLHBMDK_00382	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+BMLHBMDK_00382	gene	cobT_2
+BMLHBMDK_00383	CDS	hypothetical protein
+BMLHBMDK_00383	gene
+BMLHBMDK_00384	CDS	hypothetical protein
+BMLHBMDK_00384	gene
+BMLHBMDK_00385	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+BMLHBMDK_00385	gene	fas6
+BMLHBMDK_00386	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+BMLHBMDK_00386	gene	rplGB
+BMLHBMDK_00387	CDS	rpsL	30S ribosomal protein S12
+BMLHBMDK_00387	gene	rpsL
+BMLHBMDK_00388	CDS	rpsG	30S ribosomal protein S7
+BMLHBMDK_00388	gene	rpsG
+BMLHBMDK_00389	CDS	hypothetical protein
+BMLHBMDK_00389	gene
+BMLHBMDK_00390	CDS	hypothetical protein
+BMLHBMDK_00390	gene
+BMLHBMDK_00391	CDS	phoR	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+BMLHBMDK_00391	gene	phoR
+BMLHBMDK_00392	CDS	hypothetical protein
+BMLHBMDK_00392	gene
+BMLHBMDK_00393	CDS	hypothetical protein
+BMLHBMDK_00393	gene
+BMLHBMDK_00394	CDS	hypothetical protein
+BMLHBMDK_00394	gene
+BMLHBMDK_00395	CDS	tmk	2.7.4.9	Thymidylate kinase
+BMLHBMDK_00395	gene	tmk
+BMLHBMDK_00396	CDS	ribD	Riboflavin biosynthesis protein RibD
+BMLHBMDK_00396	gene	ribD
+BMLHBMDK_00397	CDS	ribE	2.5.1.9	Riboflavin synthase
+BMLHBMDK_00397	gene	ribE
+BMLHBMDK_00398	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+BMLHBMDK_00398	gene	ribBA
+BMLHBMDK_00399	CDS	hypothetical protein
+BMLHBMDK_00399	gene
+BMLHBMDK_00400	CDS	alsT_2	Amino-acid carrier protein AlsT
+BMLHBMDK_00400	gene	alsT_2
+BMLHBMDK_00401	CDS	orr	5.1.1.12	Ornithine racemase
+BMLHBMDK_00401	gene	orr
+BMLHBMDK_00402	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+BMLHBMDK_00402	gene	frp
+BMLHBMDK_00403	CDS	hypothetical protein
+BMLHBMDK_00403	gene
+BMLHBMDK_00404	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+BMLHBMDK_00404	gene	ppsA
+BMLHBMDK_00405	CDS	ccpN	Transcriptional repressor CcpN
+BMLHBMDK_00405	gene	ccpN
+BMLHBMDK_00406	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+BMLHBMDK_00406	gene	yqfL
+BMLHBMDK_00407	CDS	modB	Molybdenum transport system permease protein ModB
+BMLHBMDK_00407	gene	modB
+BMLHBMDK_00408	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+BMLHBMDK_00408	gene	potA_1
+BMLHBMDK_00409	CDS	futA1_1	Iron uptake protein A1
+BMLHBMDK_00409	gene	futA1_1
+BMLHBMDK_00410	CDS	hypothetical protein
+BMLHBMDK_00410	gene
+BMLHBMDK_00411	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+BMLHBMDK_00411	gene	korA
+BMLHBMDK_00412	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+BMLHBMDK_00412	gene	korB
+BMLHBMDK_00413	CDS	esiB	Secretory immunoglobulin A-binding protein EsiB
+BMLHBMDK_00413	gene	esiB
+BMLHBMDK_00414	CDS	hypothetical protein
+BMLHBMDK_00414	gene
+BMLHBMDK_00415	CDS	hypothetical protein
+BMLHBMDK_00415	gene
+BMLHBMDK_00416	CDS	hypothetical protein
+BMLHBMDK_00416	gene
+BMLHBMDK_00417	CDS	cynR	HTH-type transcriptional regulator CynR
+BMLHBMDK_00417	gene	cynR
+BMLHBMDK_00418	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+BMLHBMDK_00418	gene	dgt
+BMLHBMDK_00419	CDS	hypothetical protein
+BMLHBMDK_00419	gene
+BMLHBMDK_00420	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+BMLHBMDK_00420	gene	ynhG
+BMLHBMDK_00421	CDS	glyS_1	6.1.1.14	Glycine--tRNA ligase beta subunit
+BMLHBMDK_00421	gene	glyS_1
+BMLHBMDK_00422	CDS	glyS_2	6.1.1.14	Glycine--tRNA ligase beta subunit
+BMLHBMDK_00422	gene	glyS_2
+BMLHBMDK_00423	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+BMLHBMDK_00423	gene	serA
+BMLHBMDK_00424	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+BMLHBMDK_00424	gene	pspA
+BMLHBMDK_00425	CDS	hypothetical protein
+BMLHBMDK_00425	gene
+BMLHBMDK_00426	CDS	yofA	HTH-type transcriptional regulator YofA
+BMLHBMDK_00426	gene	yofA
+BMLHBMDK_00427	CDS	hypothetical protein
+BMLHBMDK_00427	gene
+BMLHBMDK_00428	CDS	hypothetical protein
+BMLHBMDK_00428	gene
+BMLHBMDK_00429	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+BMLHBMDK_00429	gene	recD2
+BMLHBMDK_00430	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+BMLHBMDK_00430	gene	livH
+BMLHBMDK_00431	CDS	hypothetical protein
+BMLHBMDK_00431	gene
+BMLHBMDK_00432	CDS	opuBA	Choline transport ATP-binding protein OpuBA
+BMLHBMDK_00432	gene	opuBA
+BMLHBMDK_00433	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+BMLHBMDK_00433	gene	livF
+BMLHBMDK_00434	CDS	hypothetical protein
+BMLHBMDK_00434	gene
+BMLHBMDK_00435	CDS	cmk_1	2.7.4.25	Cytidylate kinase
+BMLHBMDK_00435	gene	cmk_1
+BMLHBMDK_00436	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+BMLHBMDK_00436	gene	mnmC
+BMLHBMDK_00437	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+BMLHBMDK_00437	gene	rluB
+BMLHBMDK_00438	CDS	scpB	Segregation and condensation protein B
+BMLHBMDK_00438	gene	scpB
+BMLHBMDK_00439	CDS	scpA_2	Segregation and condensation protein A
+BMLHBMDK_00439	gene	scpA_2
+BMLHBMDK_00440	CDS	lon1	3.4.21.53	Lon protease 1
+BMLHBMDK_00440	gene	lon1
+BMLHBMDK_00441	CDS	engB	putative GTP-binding protein EngB
+BMLHBMDK_00441	gene	engB
+BMLHBMDK_00442	CDS	hypothetical protein
+BMLHBMDK_00442	gene
+BMLHBMDK_00443	tRNA	tRNA-Gly(ccc)
+BMLHBMDK_00443	gene
+BMLHBMDK_00444	CDS	hypothetical protein
+BMLHBMDK_00444	gene
+BMLHBMDK_00445	CDS	yjiG	Inner membrane protein YjiG
+BMLHBMDK_00445	gene	yjiG
+BMLHBMDK_00446	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+BMLHBMDK_00446	gene	yxeP
+BMLHBMDK_00447	CDS	hypothetical protein
+BMLHBMDK_00447	gene
+BMLHBMDK_00448	CDS	gspF	Putative type II secretion system protein F
+BMLHBMDK_00448	gene	gspF
+BMLHBMDK_00449	CDS	pilT	Twitching mobility protein
+BMLHBMDK_00449	gene	pilT
+BMLHBMDK_00450	CDS	gspE	Putative type II secretion system protein E
+BMLHBMDK_00450	gene	gspE
+BMLHBMDK_00451	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+BMLHBMDK_00451	gene	lysA
+BMLHBMDK_00452	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+BMLHBMDK_00452	gene	dapH
+BMLHBMDK_00453	CDS	1.13.12.16	Nitronate monooxygenase
+BMLHBMDK_00453	gene
+BMLHBMDK_00454	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+BMLHBMDK_00454	gene	gap1
+BMLHBMDK_00455	tRNA	tRNA-Glu(ctc)
+BMLHBMDK_00455	gene
+BMLHBMDK_00456	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+BMLHBMDK_00456	gene	coaX
+BMLHBMDK_00457	CDS	bioY_1	Biotin transporter BioY
+BMLHBMDK_00457	gene	bioY_1
+BMLHBMDK_00458	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+BMLHBMDK_00458	gene	birA
+BMLHBMDK_00459	CDS	hslU	ATP-dependent protease ATPase subunit HslU
+BMLHBMDK_00459	gene	hslU
+BMLHBMDK_00460	CDS	hypothetical protein
+BMLHBMDK_00460	gene
+BMLHBMDK_00461	CDS	pheA	P-protein
+BMLHBMDK_00461	gene	pheA
+BMLHBMDK_00462	CDS	metQ	D-methionine-binding lipoprotein MetQ
+BMLHBMDK_00462	gene	metQ
+BMLHBMDK_00463	tRNA	tRNA-Ala(cgc)
+BMLHBMDK_00463	gene
+BMLHBMDK_00464	CDS	hypothetical protein
+BMLHBMDK_00464	gene
+BMLHBMDK_00465	CDS	argH	4.3.2.1	Argininosuccinate lyase
+BMLHBMDK_00465	gene	argH
+BMLHBMDK_00466	CDS	hypothetical protein
+BMLHBMDK_00466	gene
+BMLHBMDK_00467	CDS	hypothetical protein
+BMLHBMDK_00467	gene
+BMLHBMDK_00468	CDS	hypothetical protein
+BMLHBMDK_00468	gene
+BMLHBMDK_00469	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+BMLHBMDK_00469	gene	dfx
+BMLHBMDK_00470	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+BMLHBMDK_00470	gene	cfiB
+BMLHBMDK_00471	CDS	hypothetical protein
+BMLHBMDK_00471	gene
+BMLHBMDK_00472	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+BMLHBMDK_00472	gene	tagO
+BMLHBMDK_00473	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+BMLHBMDK_00473	gene	mnaA
+BMLHBMDK_00474	CDS	hypothetical protein
+BMLHBMDK_00474	gene
+BMLHBMDK_00475	CDS	hypothetical protein
+BMLHBMDK_00475	gene
+BMLHBMDK_00476	CDS	fusA	Elongation factor G
+BMLHBMDK_00476	gene	fusA
+BMLHBMDK_00477	CDS	tufA	Elongation factor Tu-A
+BMLHBMDK_00477	gene	tufA
+BMLHBMDK_00478	tRNA	tRNA-Cys(gca)
+BMLHBMDK_00478	gene
+BMLHBMDK_00479	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+BMLHBMDK_00479	gene	frdB
+BMLHBMDK_00480	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+BMLHBMDK_00480	gene	frdA
+BMLHBMDK_00481	CDS	hypothetical protein
+BMLHBMDK_00481	gene
+BMLHBMDK_00482	CDS	hypothetical protein
+BMLHBMDK_00482	gene
+BMLHBMDK_00483	CDS	hypothetical protein
+BMLHBMDK_00483	gene
+BMLHBMDK_00484	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+BMLHBMDK_00484	gene	corC_1
+BMLHBMDK_00485	CDS	hypothetical protein
+BMLHBMDK_00485	gene
+BMLHBMDK_00486	CDS	yfiY	putative siderophore-binding lipoprotein YfiY
+BMLHBMDK_00486	gene	yfiY
+BMLHBMDK_00487	CDS	hypothetical protein
+BMLHBMDK_00487	gene
+BMLHBMDK_00488	CDS	hypothetical protein
+BMLHBMDK_00488	gene
+BMLHBMDK_00489	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+BMLHBMDK_00489	gene	gloA
+BMLHBMDK_00490	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+BMLHBMDK_00490	gene	tcdA
+BMLHBMDK_00491	CDS	hypothetical protein
+BMLHBMDK_00491	gene
+BMLHBMDK_00492	CDS	hypothetical protein
+BMLHBMDK_00492	gene
+BMLHBMDK_00493	CDS	hypothetical protein
+BMLHBMDK_00493	gene
+BMLHBMDK_00494	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+BMLHBMDK_00494	gene	bcrC
+BMLHBMDK_00495	CDS	hypothetical protein
+BMLHBMDK_00495	gene
+BMLHBMDK_00496	CDS	hypothetical protein
+BMLHBMDK_00496	gene
+BMLHBMDK_00497	CDS	oppF	Oligopeptide transport ATP-binding protein OppF
+BMLHBMDK_00497	gene	oppF
+BMLHBMDK_00498	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+BMLHBMDK_00498	gene	oppD_2
+BMLHBMDK_00499	CDS	hypothetical protein
+BMLHBMDK_00499	gene
+BMLHBMDK_00500	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+BMLHBMDK_00500	gene	clcA
+BMLHBMDK_00501	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+BMLHBMDK_00501	gene	fchA
+BMLHBMDK_00502	tRNA	tRNA-His(gtg)
+BMLHBMDK_00502	gene
+BMLHBMDK_00503	tRNA	tRNA-Gln(ttg)
+BMLHBMDK_00503	gene
+BMLHBMDK_00504	CDS	hypothetical protein
+BMLHBMDK_00504	gene
+BMLHBMDK_00505	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+BMLHBMDK_00505	gene	gluD
+BMLHBMDK_00506	CDS	hypothetical protein
+BMLHBMDK_00506	gene
+BMLHBMDK_00507	CDS	rhaS	HTH-type transcriptional activator RhaS
+BMLHBMDK_00507	gene	rhaS
+BMLHBMDK_00508	CDS	gltP	Proton/glutamate-aspartate symporter
+BMLHBMDK_00508	gene	gltP
+BMLHBMDK_00509	CDS	hypothetical protein
+BMLHBMDK_00509	gene
+BMLHBMDK_00510	CDS	hypothetical protein
+BMLHBMDK_00510	gene
+BMLHBMDK_00511	CDS	hypothetical protein
+BMLHBMDK_00511	gene
+BMLHBMDK_00512	CDS	hypothetical protein
+BMLHBMDK_00512	gene
+BMLHBMDK_00513	CDS	hypothetical protein
+BMLHBMDK_00513	gene
+BMLHBMDK_00514	CDS	hypothetical protein
+BMLHBMDK_00514	gene
+BMLHBMDK_00515	CDS	hypothetical protein
+BMLHBMDK_00515	gene
+BMLHBMDK_00516	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+BMLHBMDK_00516	gene	abgB
+BMLHBMDK_00517	CDS	pucK	Uric acid permease PucK
+BMLHBMDK_00517	gene	pucK
+BMLHBMDK_00518	CDS	cirA_1	Colicin I receptor
+BMLHBMDK_00518	gene	cirA_1
+BMLHBMDK_00519	CDS	rplL	50S ribosomal protein L7/L12
+BMLHBMDK_00519	gene	rplL
+BMLHBMDK_00520	CDS	rplJ	50S ribosomal protein L10
+BMLHBMDK_00520	gene	rplJ
+BMLHBMDK_00521	CDS	hypothetical protein
+BMLHBMDK_00521	gene
+BMLHBMDK_00522	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+BMLHBMDK_00522	gene	mepM
+BMLHBMDK_00523	CDS	hypothetical protein
+BMLHBMDK_00523	gene
+BMLHBMDK_00524	CDS	noc	Nucleoid occlusion protein
+BMLHBMDK_00524	gene	noc
+BMLHBMDK_00525	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+BMLHBMDK_00525	gene	pgdS
+BMLHBMDK_00526	CDS	3.5.1.111	2-oxoglutaramate amidase
+BMLHBMDK_00526	gene
+BMLHBMDK_00527	CDS	hypothetical protein
+BMLHBMDK_00527	gene
+BMLHBMDK_00528	CDS	hypothetical protein
+BMLHBMDK_00528	gene
+BMLHBMDK_00529	CDS	hypothetical protein
+BMLHBMDK_00529	gene
+BMLHBMDK_00530	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+BMLHBMDK_00530	gene	pbuO
+BMLHBMDK_00531	CDS	hypothetical protein
+BMLHBMDK_00531	gene
+BMLHBMDK_00532	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+BMLHBMDK_00532	gene	yfiC
+BMLHBMDK_00533	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+BMLHBMDK_00533	gene	mltG
+BMLHBMDK_00534	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+BMLHBMDK_00534	gene	flK
+BMLHBMDK_00535	CDS	hypothetical protein
+BMLHBMDK_00535	gene
+BMLHBMDK_00536	CDS	hypothetical protein
+BMLHBMDK_00536	gene
+BMLHBMDK_00537	CDS	hypothetical protein
+BMLHBMDK_00537	gene
+BMLHBMDK_00538	CDS	arfA	Peptidoglycan-binding protein ArfA
+BMLHBMDK_00538	gene	arfA
+BMLHBMDK_00539	CDS	GTP cyclohydrolase 1 type 2 
+BMLHBMDK_00539	gene
+BMLHBMDK_00540	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+BMLHBMDK_00540	gene	gph
+BMLHBMDK_00541	CDS	actP	Cation/acetate symporter ActP
+BMLHBMDK_00541	gene	actP
+BMLHBMDK_00542	CDS	sbcC	Nuclease SbcCD subunit C
+BMLHBMDK_00542	gene	sbcC
+BMLHBMDK_00543	CDS	hypothetical protein
+BMLHBMDK_00543	gene
+BMLHBMDK_00544	CDS	hypothetical protein
+BMLHBMDK_00544	gene
+BMLHBMDK_00545	CDS	sulD	Bifunctional folate synthesis protein
+BMLHBMDK_00545	gene	sulD
+BMLHBMDK_00546	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+BMLHBMDK_00546	gene	folB
+BMLHBMDK_00547	CDS	folP	2.5.1.15	Dihydropteroate synthase
+BMLHBMDK_00547	gene	folP
+BMLHBMDK_00548	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+BMLHBMDK_00548	gene	rpoC
+BMLHBMDK_00549	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+BMLHBMDK_00549	gene	bioA
+BMLHBMDK_00550	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+BMLHBMDK_00550	gene	bioD1
+BMLHBMDK_00551	CDS	bioY_2	Biotin transporter BioY
+BMLHBMDK_00551	gene	bioY_2
+BMLHBMDK_00552	CDS	3.5.1.111	2-oxoglutaramate amidase
+BMLHBMDK_00552	gene
+BMLHBMDK_00553	CDS	cirA_2	Colicin I receptor
+BMLHBMDK_00553	gene	cirA_2
+BMLHBMDK_00554	CDS	hypothetical protein
+BMLHBMDK_00554	gene
+BMLHBMDK_00555	CDS	Leu/Ile/Val-binding protein 
+BMLHBMDK_00555	gene
+BMLHBMDK_00556	CDS	ansB	3.5.1.1	L-asparaginase 2
+BMLHBMDK_00556	gene	ansB
+BMLHBMDK_00557	CDS	lepA	3.6.5.-	Elongation factor 4
+BMLHBMDK_00557	gene	lepA
+BMLHBMDK_00558	CDS	yicL	putative inner membrane transporter YicL
+BMLHBMDK_00558	gene	yicL
+BMLHBMDK_00559	CDS	recO	DNA repair protein RecO
+BMLHBMDK_00559	gene	recO
+BMLHBMDK_00560	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+BMLHBMDK_00560	gene	corC_2
+BMLHBMDK_00561	CDS	era	GTPase Era
+BMLHBMDK_00561	gene	era
+BMLHBMDK_00562	CDS	hypothetical protein
+BMLHBMDK_00562	gene
+BMLHBMDK_00563	CDS	oppC	Oligopeptide transport system permease protein OppC
+BMLHBMDK_00563	gene	oppC
+BMLHBMDK_00564	CDS	dppB	Dipeptide transport system permease protein DppB
+BMLHBMDK_00564	gene	dppB
+BMLHBMDK_00565	CDS	appA	Oligopeptide-binding protein AppA
+BMLHBMDK_00565	gene	appA
+BMLHBMDK_00566	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+BMLHBMDK_00566	gene	potA_2
+BMLHBMDK_00567	CDS	hypothetical protein
+BMLHBMDK_00567	gene
+BMLHBMDK_00568	CDS	hypothetical protein
+BMLHBMDK_00568	gene
+BMLHBMDK_00569	CDS	hypothetical protein
+BMLHBMDK_00569	gene
+BMLHBMDK_00570	CDS	hypothetical protein
+BMLHBMDK_00570	gene
+BMLHBMDK_00571	CDS	rnj	3.1.-.-	Ribonuclease J
+BMLHBMDK_00571	gene	rnj
+BMLHBMDK_00572	CDS	hypothetical protein
+BMLHBMDK_00572	gene
+BMLHBMDK_00573	CDS	hypothetical protein
+BMLHBMDK_00573	gene
+BMLHBMDK_00574	CDS	hypothetical protein
+BMLHBMDK_00574	gene
+BMLHBMDK_00575	CDS	trkA	Trk system potassium uptake protein TrkA
+BMLHBMDK_00575	gene	trkA
+BMLHBMDK_00576	CDS	hypothetical protein
+BMLHBMDK_00576	gene
+BMLHBMDK_00577	CDS	hypothetical protein
+BMLHBMDK_00577	gene
+BMLHBMDK_00578	CDS	hypothetical protein
+BMLHBMDK_00578	gene
+BMLHBMDK_00579	CDS	hypothetical protein
+BMLHBMDK_00579	gene
+BMLHBMDK_00580	CDS	hycD	Formate hydrogenlyase subunit 4
+BMLHBMDK_00580	gene	hycD
+BMLHBMDK_00581	CDS	hycG	Formate hydrogenlyase subunit 7
+BMLHBMDK_00581	gene	hycG
+BMLHBMDK_00582	CDS	hypothetical protein
+BMLHBMDK_00582	gene
+BMLHBMDK_00583	CDS	hycE	Formate hydrogenlyase subunit 5
+BMLHBMDK_00583	gene	hycE
+BMLHBMDK_00584	CDS	26 kDa periplasmic immunogenic protein
+BMLHBMDK_00584	gene
+BMLHBMDK_00585	CDS	hypothetical protein
+BMLHBMDK_00585	gene
+BMLHBMDK_00586	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+BMLHBMDK_00586	gene	braC
+BMLHBMDK_00587	CDS	bioY_3	Biotin transporter BioY
+BMLHBMDK_00587	gene	bioY_3
+BMLHBMDK_00588	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+BMLHBMDK_00588	gene	ispH
+BMLHBMDK_00589	CDS	hypothetical protein
+BMLHBMDK_00589	gene
+BMLHBMDK_00590	CDS	hypothetical protein
+BMLHBMDK_00590	gene
+BMLHBMDK_00591	CDS	hypothetical protein
+BMLHBMDK_00591	gene
+BMLHBMDK_00592	CDS	hypothetical protein
+BMLHBMDK_00592	gene
+BMLHBMDK_00593	CDS	hypothetical protein
+BMLHBMDK_00593	gene
+BMLHBMDK_00594	CDS	hypothetical protein
+BMLHBMDK_00594	gene
+BMLHBMDK_00595	CDS	hypothetical protein
+BMLHBMDK_00595	gene
+BMLHBMDK_00596	CDS	hypothetical protein
+BMLHBMDK_00596	gene
+BMLHBMDK_00597	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+BMLHBMDK_00597	gene	gabR
+BMLHBMDK_00598	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+BMLHBMDK_00598	gene	lpxA
+BMLHBMDK_00599	CDS	hypothetical protein
+BMLHBMDK_00599	gene
+BMLHBMDK_00600	CDS	hypothetical protein
+BMLHBMDK_00600	gene
+BMLHBMDK_00601	CDS	spoVB	Stage V sporulation protein B
+BMLHBMDK_00601	gene	spoVB
+BMLHBMDK_00602	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+BMLHBMDK_00602	gene	mfd
+BMLHBMDK_00603	CDS	ideR	Iron-dependent repressor IdeR
+BMLHBMDK_00603	gene	ideR
+BMLHBMDK_00604	CDS	alsT_3	Amino-acid carrier protein AlsT
+BMLHBMDK_00604	gene	alsT_3
+BMLHBMDK_00605	CDS	hypothetical protein
+BMLHBMDK_00605	gene
+BMLHBMDK_00606	CDS	hypothetical protein
+BMLHBMDK_00606	gene
+BMLHBMDK_00607	CDS	hypothetical protein
+BMLHBMDK_00607	gene
+BMLHBMDK_00608	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+BMLHBMDK_00608	gene	tcyC
+BMLHBMDK_00609	CDS	hypothetical protein
+BMLHBMDK_00609	gene
+BMLHBMDK_00610	CDS	odh	1.5.1.28	Opine dehydrogenase
+BMLHBMDK_00610	gene	odh
+BMLHBMDK_00611	CDS	pbpF	Penicillin-binding protein 1F
+BMLHBMDK_00611	gene	pbpF
+BMLHBMDK_00612	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+BMLHBMDK_00612	gene	dcuB
+BMLHBMDK_00613	CDS	hypothetical protein
+BMLHBMDK_00613	gene
+BMLHBMDK_00614	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+BMLHBMDK_00614	gene	bioW
+BMLHBMDK_00615	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+BMLHBMDK_00615	gene	bioF
+BMLHBMDK_00616	CDS	hypothetical protein
+BMLHBMDK_00616	gene
+BMLHBMDK_00617	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+BMLHBMDK_00617	gene	fabH
+BMLHBMDK_00618	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+BMLHBMDK_00618	gene	plsX
+BMLHBMDK_00619	CDS	fapR	Transcription factor FapR
+BMLHBMDK_00619	gene	fapR
+BMLHBMDK_00620	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+BMLHBMDK_00620	gene	speF_3
+BMLHBMDK_00621	CDS	rpsD	30S ribosomal protein S4
+BMLHBMDK_00621	gene	rpsD
+BMLHBMDK_00622	CDS	alsT_4	Amino-acid carrier protein AlsT
+BMLHBMDK_00622	gene	alsT_4
+BMLHBMDK_00623	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+BMLHBMDK_00623	gene	gyrA
+BMLHBMDK_00624	CDS	hypothetical protein
+BMLHBMDK_00624	gene
+BMLHBMDK_00625	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+BMLHBMDK_00625	gene	upp
+BMLHBMDK_00626	CDS	hypothetical protein
+BMLHBMDK_00626	gene
+BMLHBMDK_00627	CDS	potE_2	Putrescine transporter PotE
+BMLHBMDK_00627	gene	potE_2
+BMLHBMDK_00628	CDS	hypothetical protein
+BMLHBMDK_00628	gene
+BMLHBMDK_00629	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+BMLHBMDK_00629	gene
+BMLHBMDK_00630	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+BMLHBMDK_00630	gene	mggB
+BMLHBMDK_00631	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+BMLHBMDK_00631	gene	carA
+BMLHBMDK_00632	CDS	pyrC	3.5.2.3	Dihydroorotase
+BMLHBMDK_00632	gene	pyrC
+BMLHBMDK_00633	CDS	cmk_2	2.7.4.25	Cytidylate kinase
+BMLHBMDK_00633	gene	cmk_2
+BMLHBMDK_00634	CDS	lrgA	Antiholin-like protein LrgA
+BMLHBMDK_00634	gene	lrgA
+BMLHBMDK_00635	CDS	yohK	Inner membrane protein YohK
+BMLHBMDK_00635	gene	yohK
+BMLHBMDK_00636	CDS	hypothetical protein
+BMLHBMDK_00636	gene
+BMLHBMDK_00637	CDS	hypothetical protein
+BMLHBMDK_00637	gene
+BMLHBMDK_00638	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+BMLHBMDK_00638	gene	bcp
+BMLHBMDK_00639	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+BMLHBMDK_00639	gene	potA_3
+BMLHBMDK_00640	CDS	cysW	Sulfate transport system permease protein CysW
+BMLHBMDK_00640	gene	cysW
+BMLHBMDK_00641	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+BMLHBMDK_00641	gene	sufS
+BMLHBMDK_00642	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+BMLHBMDK_00642	gene	sufU
+BMLHBMDK_00643	CDS	hypothetical protein
+BMLHBMDK_00643	gene
+BMLHBMDK_00644	CDS	hypothetical protein
+BMLHBMDK_00644	gene
+BMLHBMDK_00645	CDS	hypothetical protein
+BMLHBMDK_00645	gene
+BMLHBMDK_00646	CDS	hypothetical protein
+BMLHBMDK_00646	gene
+BMLHBMDK_00647	CDS	2.4.-.-	putative glycosyltransferase
+BMLHBMDK_00647	gene
+BMLHBMDK_00648	CDS	hypothetical protein
+BMLHBMDK_00648	gene
+BMLHBMDK_00649	CDS	hypothetical protein
+BMLHBMDK_00649	gene
+BMLHBMDK_00650	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+BMLHBMDK_00650	gene	copA
+BMLHBMDK_00651	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+BMLHBMDK_00651	gene	citC
+BMLHBMDK_00652	CDS	srpC	putative chromate transport protein
+BMLHBMDK_00652	gene	srpC
+BMLHBMDK_00653	CDS	chrA1	Chromate transport protein
+BMLHBMDK_00653	gene	chrA1
+BMLHBMDK_00654	CDS	hypothetical protein
+BMLHBMDK_00654	gene
+BMLHBMDK_00655	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+BMLHBMDK_00655	gene	patB
+BMLHBMDK_00656	CDS	hypothetical protein
+BMLHBMDK_00656	gene
+BMLHBMDK_00657	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+BMLHBMDK_00657	gene	ydfG
+BMLHBMDK_00658	tRNA	tRNA-Thr(cgt)
+BMLHBMDK_00658	gene
+BMLHBMDK_00659	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+BMLHBMDK_00659	gene	sodA
+BMLHBMDK_00660	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+BMLHBMDK_00660	gene	nifD_1
+BMLHBMDK_00661	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+BMLHBMDK_00661	gene	nifD_2
+BMLHBMDK_00662	CDS	rpmH	50S ribosomal protein L34
+BMLHBMDK_00662	gene	rpmH
+BMLHBMDK_00663	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+BMLHBMDK_00663	gene	rnpA
+BMLHBMDK_00664	CDS	yidD	Putative membrane protein insertion efficiency factor
+BMLHBMDK_00664	gene	yidD
+BMLHBMDK_00665	CDS	yidC2	Membrane protein insertase YidC 2
+BMLHBMDK_00665	gene	yidC2
+BMLHBMDK_00666	CDS	hypothetical protein
+BMLHBMDK_00666	gene
+BMLHBMDK_00667	CDS	yfdC	Inner membrane protein YfdC
+BMLHBMDK_00667	gene	yfdC
+BMLHBMDK_00668	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+BMLHBMDK_00668	gene	deoC
+BMLHBMDK_00669	CDS	mntB_1	Manganese transport system membrane protein MntB
+BMLHBMDK_00669	gene	mntB_1
+BMLHBMDK_00670	CDS	mntB_2	Manganese transport system membrane protein MntB
+BMLHBMDK_00670	gene	mntB_2
+BMLHBMDK_00671	CDS	hypothetical protein
+BMLHBMDK_00671	gene
+BMLHBMDK_00672	CDS	gcdB	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+BMLHBMDK_00672	gene	gcdB
+BMLHBMDK_00673	CDS	hypothetical protein
+BMLHBMDK_00673	gene
+BMLHBMDK_00674	CDS	hypothetical protein
+BMLHBMDK_00674	gene
+BMLHBMDK_00675	CDS	hypothetical protein
+BMLHBMDK_00675	gene
+BMLHBMDK_00676	CDS	hypothetical protein
+BMLHBMDK_00676	gene
+BMLHBMDK_00677	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+BMLHBMDK_00677	gene	nadE
+BMLHBMDK_00678	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+BMLHBMDK_00678	gene	cshA
+BMLHBMDK_00679	CDS	hypothetical protein
+BMLHBMDK_00679	gene
+BMLHBMDK_00680	CDS	hypothetical protein
+BMLHBMDK_00680	gene
+BMLHBMDK_00681	CDS	hypothetical protein
+BMLHBMDK_00681	gene
+BMLHBMDK_00682	tRNA	tRNA-Ala(ggc)
+BMLHBMDK_00682	gene
+BMLHBMDK_00683	CDS	hypothetical protein
+BMLHBMDK_00683	gene
+BMLHBMDK_00684	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+BMLHBMDK_00684	gene	cpdA_1
+BMLHBMDK_00685	CDS	hypothetical protein
+BMLHBMDK_00685	gene
+BMLHBMDK_00686	CDS	yfiH	Laccase domain protein YfiH
+BMLHBMDK_00686	gene	yfiH
+BMLHBMDK_00687	CDS	lon2	3.4.21.53	Lon protease 2
+BMLHBMDK_00687	gene	lon2
+BMLHBMDK_00688	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+BMLHBMDK_00688	gene	guaB_2
+BMLHBMDK_00689	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+BMLHBMDK_00689	gene	carE
+BMLHBMDK_00690	CDS	dat	2.6.1.21	D-alanine aminotransferase
+BMLHBMDK_00690	gene	dat
+BMLHBMDK_00691	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+BMLHBMDK_00691	gene	ruvC
+BMLHBMDK_00692	CDS	hypothetical protein
+BMLHBMDK_00692	gene
+BMLHBMDK_00693	CDS	dinB	2.7.7.7	DNA polymerase IV
+BMLHBMDK_00693	gene	dinB
+BMLHBMDK_00694	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+BMLHBMDK_00694	gene	fhs
+BMLHBMDK_00695	CDS	folD	Bifunctional protein FolD protein
+BMLHBMDK_00695	gene	folD
+BMLHBMDK_00696	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+BMLHBMDK_00696	gene	rsmG
+BMLHBMDK_00697	CDS	hypothetical protein
+BMLHBMDK_00697	gene
+BMLHBMDK_00698	CDS	hypothetical protein
+BMLHBMDK_00698	gene
+BMLHBMDK_00699	CDS	hypothetical protein
+BMLHBMDK_00699	gene
+BMLHBMDK_00700	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+BMLHBMDK_00700	gene	ybiH
+BMLHBMDK_00701	CDS	hypothetical protein
+BMLHBMDK_00701	gene
+BMLHBMDK_00702	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+BMLHBMDK_00702	gene	potB
+BMLHBMDK_00703	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+BMLHBMDK_00703	gene	ydcV
+BMLHBMDK_00704	CDS	inhA	4.2.1.103	Isonitrile hydratase
+BMLHBMDK_00704	gene	inhA
+BMLHBMDK_00705	CDS	S-adenosyl-L-methionine-binding protein
+BMLHBMDK_00705	gene
+BMLHBMDK_00706	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+BMLHBMDK_00706	gene	apeB
+BMLHBMDK_00707	CDS	hypothetical protein
+BMLHBMDK_00707	gene
+BMLHBMDK_00708	CDS	mutB_2	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+BMLHBMDK_00708	gene	mutB_2
+BMLHBMDK_00709	CDS	scpA_3	5.4.99.2	Methylmalonyl-CoA mutase
+BMLHBMDK_00709	gene	scpA_3
+BMLHBMDK_00710	CDS	3.6.-.-	putative GTPase
+BMLHBMDK_00710	gene
+BMLHBMDK_00711	CDS	hypothetical protein
+BMLHBMDK_00711	gene
+BMLHBMDK_00712	CDS	hypothetical protein
+BMLHBMDK_00712	gene
+BMLHBMDK_00713	CDS	hypothetical protein
+BMLHBMDK_00713	gene
+BMLHBMDK_00714	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+BMLHBMDK_00714	gene	yfkJ
+BMLHBMDK_00715	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+BMLHBMDK_00715	gene	trpB
+BMLHBMDK_00716	CDS	xcpT	Type II secretion system protein G
+BMLHBMDK_00716	gene	xcpT
+BMLHBMDK_00717	CDS	hypothetical protein
+BMLHBMDK_00717	gene
+BMLHBMDK_00718	CDS	hypothetical protein
+BMLHBMDK_00718	gene
+BMLHBMDK_00719	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+BMLHBMDK_00719	gene	purE_2
+BMLHBMDK_00720	CDS	hypothetical protein
+BMLHBMDK_00720	gene
+BMLHBMDK_00721	CDS	eptC	2.7.-.-	Phosphoethanolamine transferase EptC
+BMLHBMDK_00721	gene	eptC
+BMLHBMDK_00722	CDS	hypothetical protein
+BMLHBMDK_00722	gene
+BMLHBMDK_00723	CDS	bepE	Efflux pump membrane transporter BepE
+BMLHBMDK_00723	gene	bepE
+BMLHBMDK_00724	CDS	1.18.1.2	Ferredoxin--NADP reductase
+BMLHBMDK_00724	gene
+BMLHBMDK_00725	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+BMLHBMDK_00725	gene	glyQ
+BMLHBMDK_00726	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+BMLHBMDK_00726	gene	polC_2
+BMLHBMDK_00727	CDS	proS	6.1.1.15	Proline--tRNA ligase
+BMLHBMDK_00727	gene	proS
+BMLHBMDK_00728	CDS	hypothetical protein
+BMLHBMDK_00728	gene
+BMLHBMDK_00729	CDS	topA	5.99.1.2	DNA topoisomerase 1
+BMLHBMDK_00729	gene	topA
+BMLHBMDK_00730	CDS	hypothetical protein
+BMLHBMDK_00730	gene
+BMLHBMDK_00731	CDS	hypothetical protein
+BMLHBMDK_00731	gene
+BMLHBMDK_00732	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+BMLHBMDK_00732	gene	deoD
+BMLHBMDK_00733	CDS	hypothetical protein
+BMLHBMDK_00733	gene
+BMLHBMDK_00734	CDS	hypothetical protein
+BMLHBMDK_00734	gene
+BMLHBMDK_00735	CDS	hypothetical protein
+BMLHBMDK_00735	gene
+BMLHBMDK_00736	CDS	gsiA	3.6.3.-	Glutathione import ATP-binding protein GsiA
+BMLHBMDK_00736	gene	gsiA
+BMLHBMDK_00737	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+BMLHBMDK_00737	gene	nikE
+BMLHBMDK_00738	CDS	regX3	Sensory transduction protein regX3
+BMLHBMDK_00738	gene	regX3
+BMLHBMDK_00739	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+BMLHBMDK_00739	gene	rsuA
+BMLHBMDK_00740	CDS	epsD	Type II secretion system protein D
+BMLHBMDK_00740	gene	epsD
+BMLHBMDK_00741	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+BMLHBMDK_00741	gene	yheS
+BMLHBMDK_00742	CDS	hypothetical protein
+BMLHBMDK_00742	gene
+BMLHBMDK_00743	CDS	hypothetical protein
+BMLHBMDK_00743	gene
+BMLHBMDK_00744	CDS	rpsP	30S ribosomal protein S16
+BMLHBMDK_00744	gene	rpsP
+BMLHBMDK_00745	CDS	ffh	Signal recognition particle protein
+BMLHBMDK_00745	gene	ffh
+BMLHBMDK_00746	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+BMLHBMDK_00746	gene	nnr
+BMLHBMDK_00747	CDS	comEC_2	ComE operon protein 3
+BMLHBMDK_00747	gene	comEC_2
+BMLHBMDK_00748	CDS	hypothetical protein
+BMLHBMDK_00748	gene
+BMLHBMDK_00749	CDS	hypothetical protein
+BMLHBMDK_00749	gene
+BMLHBMDK_00750	CDS	hypothetical protein
+BMLHBMDK_00750	gene
+BMLHBMDK_00751	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+BMLHBMDK_00751	gene	kdsB
+BMLHBMDK_00752	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+BMLHBMDK_00752	gene	lpxK
+BMLHBMDK_00753	CDS	hypothetical protein
+BMLHBMDK_00753	gene
+BMLHBMDK_00754	CDS	hypothetical protein
+BMLHBMDK_00754	gene
+BMLHBMDK_00755	CDS	greA	Transcription elongation factor GreA
+BMLHBMDK_00755	gene	greA
+BMLHBMDK_00756	CDS	hypothetical protein
+BMLHBMDK_00756	gene
+BMLHBMDK_00757	CDS	hypothetical protein
+BMLHBMDK_00757	gene
+BMLHBMDK_00758	CDS	nikB	Nickel transport system permease protein NikB
+BMLHBMDK_00758	gene	nikB
+BMLHBMDK_00759	CDS	gsiB	Glutathione-binding protein GsiB
+BMLHBMDK_00759	gene	gsiB
+BMLHBMDK_00760	CDS	hypothetical protein
+BMLHBMDK_00760	gene
+BMLHBMDK_00761	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+BMLHBMDK_00761	gene	gndA
+BMLHBMDK_00762	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+BMLHBMDK_00762	gene	pncA
+BMLHBMDK_00763	CDS	dnaK	Chaperone protein DnaK
+BMLHBMDK_00763	gene	dnaK
+BMLHBMDK_00764	CDS	5.1.3.2	UDP-glucose 4-epimerase
+BMLHBMDK_00764	gene
+BMLHBMDK_00765	CDS	srrA	Transcriptional regulatory protein SrrA
+BMLHBMDK_00765	gene	srrA
+BMLHBMDK_00766	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+BMLHBMDK_00766	gene	exoA
+BMLHBMDK_00767	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+BMLHBMDK_00767	gene	pncB2
+BMLHBMDK_00768	tRNA	tRNA-Ser(gga)
+BMLHBMDK_00768	gene
+BMLHBMDK_00769	CDS	hypothetical protein
+BMLHBMDK_00769	gene
+BMLHBMDK_00770	CDS	hypothetical protein
+BMLHBMDK_00770	gene
+BMLHBMDK_00771	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+BMLHBMDK_00771	gene	apbE_2
+BMLHBMDK_00772	CDS	hypothetical protein
+BMLHBMDK_00772	gene
+BMLHBMDK_00773	CDS	putative transporter
+BMLHBMDK_00773	gene
+BMLHBMDK_00774	CDS	csy2	CRISPR-associated protein Csy2
+BMLHBMDK_00774	gene	csy2
+BMLHBMDK_00775	CDS	hypothetical protein
+BMLHBMDK_00775	gene
+BMLHBMDK_00776	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+BMLHBMDK_00776	gene	trmFO
+BMLHBMDK_00777	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+BMLHBMDK_00777	gene	hslV
+BMLHBMDK_00778	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+BMLHBMDK_00778	gene	clpY
+BMLHBMDK_00779	CDS	hypothetical protein
+BMLHBMDK_00779	gene
+BMLHBMDK_00780	CDS	3.4.21.-	putative peptidase
+BMLHBMDK_00780	gene
+BMLHBMDK_00781	CDS	hypothetical protein
+BMLHBMDK_00781	gene
+BMLHBMDK_00782	CDS	hypothetical protein
+BMLHBMDK_00782	gene
+BMLHBMDK_00783	CDS	mntP	putative manganese efflux pump MntP
+BMLHBMDK_00783	gene	mntP
+BMLHBMDK_00784	CDS	hypothetical protein
+BMLHBMDK_00784	gene
+BMLHBMDK_00785	CDS	futA1_2	Iron uptake protein A1
+BMLHBMDK_00785	gene	futA1_2
+BMLHBMDK_00786	CDS	hypothetical protein
+BMLHBMDK_00786	gene
+BMLHBMDK_00787	CDS	hypothetical protein
+BMLHBMDK_00787	gene
+BMLHBMDK_00788	CDS	hypothetical protein
+BMLHBMDK_00788	gene
+BMLHBMDK_00789	CDS	hypothetical protein
+BMLHBMDK_00789	gene
+BMLHBMDK_00790	CDS	yijE	putative cystine transporter YijE
+BMLHBMDK_00790	gene	yijE
+BMLHBMDK_00791	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+BMLHBMDK_00791	gene	yidA_2
+BMLHBMDK_00792	CDS	perR_2	Peroxide operon regulator
+BMLHBMDK_00792	gene	perR_2
+BMLHBMDK_00793	CDS	hypothetical protein
+BMLHBMDK_00793	gene
+BMLHBMDK_00794	CDS	hypothetical protein
+BMLHBMDK_00794	gene
+BMLHBMDK_00795	CDS	hypothetical protein
+BMLHBMDK_00795	gene
+BMLHBMDK_00796	CDS	hypothetical protein
+BMLHBMDK_00796	gene
+BMLHBMDK_00797	CDS	hypothetical protein
+BMLHBMDK_00797	gene
+BMLHBMDK_00798	CDS	hypothetical protein
+BMLHBMDK_00798	gene
+BMLHBMDK_00799	CDS	glnP	Glutamine transport system permease protein GlnP
+BMLHBMDK_00799	gene	glnP
+BMLHBMDK_00800	CDS	fliY	L-cystine-binding protein FliY
+BMLHBMDK_00800	gene	fliY
+BMLHBMDK_00801	CDS	slpA	S-layer protein SlpA
+BMLHBMDK_00801	gene	slpA
+BMLHBMDK_00802	CDS	nfo	3.1.21.2	putative endonuclease 4
+BMLHBMDK_00802	gene	nfo
+BMLHBMDK_00803	CDS	hypothetical protein
+BMLHBMDK_00803	gene
+BMLHBMDK_00804	CDS	hypothetical protein
+BMLHBMDK_00804	gene
+BMLHBMDK_00805	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+BMLHBMDK_00805	gene	nrdG
+BMLHBMDK_00806	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+BMLHBMDK_00806	gene	nrdD
+BMLHBMDK_00807	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+BMLHBMDK_00807	gene	ddpC
+BMLHBMDK_00808	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+BMLHBMDK_00808	gene	madA
+BMLHBMDK_00809	CDS	hypothetical protein
+BMLHBMDK_00809	gene
+BMLHBMDK_00810	CDS	hypothetical protein
+BMLHBMDK_00810	gene
+BMLHBMDK_00811	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+BMLHBMDK_00811	gene	ogt
+BMLHBMDK_00812	CDS	smc	Chromosome partition protein Smc
+BMLHBMDK_00812	gene	smc
+BMLHBMDK_00813	CDS	hypothetical protein
+BMLHBMDK_00813	gene
+BMLHBMDK_00814	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+BMLHBMDK_00814	gene	cpdA_2
+BMLHBMDK_00815	CDS	hypothetical protein
+BMLHBMDK_00815	gene
+BMLHBMDK_00816	CDS	sufB	FeS cluster assembly protein SufB
+BMLHBMDK_00816	gene	sufB
+BMLHBMDK_00817	CDS	adh	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+BMLHBMDK_00817	gene	adh
+BMLHBMDK_00818	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+BMLHBMDK_00818	gene	coaE_2
+BMLHBMDK_00819	CDS	18 kDa heat shock protein
+BMLHBMDK_00819	gene
+BMLHBMDK_00820	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+BMLHBMDK_00820	gene	lpxC
+BMLHBMDK_00821	CDS	hypothetical protein
+BMLHBMDK_00821	gene
+BMLHBMDK_00822	CDS	mepA	Multidrug export protein MepA
+BMLHBMDK_00822	gene	mepA
+BMLHBMDK_00823	CDS	hypothetical protein
+BMLHBMDK_00823	gene
+BMLHBMDK_00824	CDS	hypothetical protein
+BMLHBMDK_00824	gene
+BMLHBMDK_00825	CDS	pyrG	6.3.4.2	CTP synthase
+BMLHBMDK_00825	gene	pyrG
+BMLHBMDK_00826	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+BMLHBMDK_00826	gene	rlmCD
+BMLHBMDK_00827	CDS	yhbU	3.4.-.-	putative protease YhbU
+BMLHBMDK_00827	gene	yhbU
+BMLHBMDK_00828	CDS	hypothetical protein
+BMLHBMDK_00828	gene
+BMLHBMDK_00829	CDS	hypothetical protein
+BMLHBMDK_00829	gene
+BMLHBMDK_00830	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+BMLHBMDK_00830	gene	hemC
+BMLHBMDK_00831	CDS	hypothetical protein
+BMLHBMDK_00831	gene
+BMLHBMDK_00832	CDS	opuCB	Carnitine transport permease protein OpuCB
+BMLHBMDK_00832	gene	opuCB
+BMLHBMDK_00833	CDS	opuCA	3.6.3.32	Carnitine transport ATP-binding protein OpuCA
+BMLHBMDK_00833	gene	opuCA
+BMLHBMDK_00834	CDS	hypothetical protein
+BMLHBMDK_00834	gene
+BMLHBMDK_00835	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+BMLHBMDK_00835	gene	guaA
+BMLHBMDK_00836	CDS	htrA	Putative serine protease HtrA
+BMLHBMDK_00836	gene	htrA
+BMLHBMDK_00837	CDS	rny	3.1.-.-	Ribonuclease Y
+BMLHBMDK_00837	gene	rny
+BMLHBMDK_00838	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+BMLHBMDK_00838	gene	gsiD_2
+BMLHBMDK_00839	CDS	ddpD	putative D,D-dipeptide transport ATP-binding protein DdpD
+BMLHBMDK_00839	gene	ddpD
+BMLHBMDK_00840	CDS	hypothetical protein
+BMLHBMDK_00840	gene
+BMLHBMDK_00841	CDS	hypothetical protein
+BMLHBMDK_00841	gene
+BMLHBMDK_00842	CDS	hypothetical protein
+BMLHBMDK_00842	gene
+BMLHBMDK_00843	CDS	hypothetical protein
+BMLHBMDK_00843	gene
+BMLHBMDK_00844	CDS	hypothetical protein
+BMLHBMDK_00844	gene
+BMLHBMDK_00845	CDS	hypothetical protein
+BMLHBMDK_00845	gene
+BMLHBMDK_00846	CDS	PhoH-like protein
+BMLHBMDK_00846	gene
+BMLHBMDK_00847	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+BMLHBMDK_00847	gene	ybeY
+BMLHBMDK_00848	CDS	ktrB	Ktr system potassium uptake protein B
+BMLHBMDK_00848	gene	ktrB
+BMLHBMDK_00849	tRNA	tRNA-Leu(cag)
+BMLHBMDK_00849	gene
+BMLHBMDK_00850	tRNA	tRNA-Leu(gag)
+BMLHBMDK_00850	gene
+BMLHBMDK_00851	tRNA	tRNA-Phe(gaa)
+BMLHBMDK_00851	gene
+BMLHBMDK_00852	tRNA	tRNA-Asp(gtc)
+BMLHBMDK_00852	gene
+BMLHBMDK_00853	CDS	secG	putative protein-export membrane protein SecG
+BMLHBMDK_00853	gene	secG
+BMLHBMDK_00854	CDS	hypothetical protein
+BMLHBMDK_00854	gene
+BMLHBMDK_00855	CDS	rlmB	2.1.1.185	23S rRNA (guanosine-2'-O-)-methyltransferase RlmB
+BMLHBMDK_00855	gene	rlmB
+BMLHBMDK_00856	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+BMLHBMDK_00856	gene	cadA
+BMLHBMDK_00857	CDS	arnT	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+BMLHBMDK_00857	gene	arnT
+BMLHBMDK_00858	CDS	hypothetical protein
+BMLHBMDK_00858	gene
+BMLHBMDK_00859	CDS	hypothetical protein
+BMLHBMDK_00859	gene
+BMLHBMDK_00860	CDS	hypothetical protein
+BMLHBMDK_00860	gene
+BMLHBMDK_00861	CDS	hypothetical protein
+BMLHBMDK_00861	gene
+BMLHBMDK_00862	CDS	hypothetical protein
+BMLHBMDK_00862	gene
+BMLHBMDK_00863	CDS	hypothetical protein
+BMLHBMDK_00863	gene
+BMLHBMDK_00864	CDS	hypothetical protein
+BMLHBMDK_00864	gene
+BMLHBMDK_00865	CDS	hypothetical protein
+BMLHBMDK_00865	gene
+BMLHBMDK_00866	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+BMLHBMDK_00866	gene	ecfA1_2
+BMLHBMDK_00867	CDS	fcuA	Ferrichrome receptor FcuA
+BMLHBMDK_00867	gene	fcuA
+BMLHBMDK_00868	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+BMLHBMDK_00868	gene	ulaF
+BMLHBMDK_00869	CDS	hypothetical protein
+BMLHBMDK_00869	gene
+BMLHBMDK_00870	CDS	hypothetical protein
+BMLHBMDK_00870	gene
+BMLHBMDK_00871	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+BMLHBMDK_00871	gene	menH
+BMLHBMDK_00872	CDS	hypothetical protein
+BMLHBMDK_00872	gene
+BMLHBMDK_00873	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+BMLHBMDK_00873	gene	glnM
+BMLHBMDK_00874	CDS	hypothetical protein
+BMLHBMDK_00874	gene
+BMLHBMDK_00875	CDS	serS	6.1.1.11	Serine--tRNA ligase
+BMLHBMDK_00875	gene	serS
+BMLHBMDK_00876	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+BMLHBMDK_00876	gene	folE
+BMLHBMDK_00877	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+BMLHBMDK_00877	gene	queE
+BMLHBMDK_00878	CDS	hypothetical protein
+BMLHBMDK_00878	gene
+BMLHBMDK_00879	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+BMLHBMDK_00879	gene	argS
+BMLHBMDK_00880	CDS	hypothetical protein
+BMLHBMDK_00880	gene
+BMLHBMDK_00881	CDS	hypothetical protein
+BMLHBMDK_00881	gene
+BMLHBMDK_00882	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+BMLHBMDK_00882	gene	yabJ
+BMLHBMDK_00883	CDS	hypothetical protein
+BMLHBMDK_00883	gene
+BMLHBMDK_00884	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+BMLHBMDK_00884	gene	speE
+BMLHBMDK_00885	CDS	hypothetical protein
+BMLHBMDK_00885	gene
+BMLHBMDK_00886	CDS	hypothetical protein
+BMLHBMDK_00886	gene
+BMLHBMDK_00887	CDS	prfC	Peptide chain release factor 3
+BMLHBMDK_00887	gene	prfC
+BMLHBMDK_00888	CDS	cirA_3	Colicin I receptor
+BMLHBMDK_00888	gene	cirA_3
+BMLHBMDK_00889	CDS	hypothetical protein
+BMLHBMDK_00889	gene
+BMLHBMDK_00890	CDS	hypothetical protein
+BMLHBMDK_00890	gene
+BMLHBMDK_00891	CDS	hypothetical protein
+BMLHBMDK_00891	gene
+BMLHBMDK_00892	CDS	ygaZ	Inner membrane protein YgaZ
+BMLHBMDK_00892	gene	ygaZ
+BMLHBMDK_00893	CDS	yhjX	putative MFS-type transporter YhjX
+BMLHBMDK_00893	gene	yhjX
+BMLHBMDK_00894	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+BMLHBMDK_00894	gene	rclA
+BMLHBMDK_00895	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+BMLHBMDK_00895	gene	aroB
+BMLHBMDK_00896	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+BMLHBMDK_00896	gene	tyrA
+BMLHBMDK_00897	CDS	hypothetical protein
+BMLHBMDK_00897	gene
+BMLHBMDK_00898	CDS	hypothetical protein
+BMLHBMDK_00898	gene
+BMLHBMDK_00899	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+BMLHBMDK_00899	gene	ddh
+BMLHBMDK_00900	tRNA	tRNA-Ser(gct)
+BMLHBMDK_00900	gene
+BMLHBMDK_00901	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+BMLHBMDK_00901	gene	yfbR
+BMLHBMDK_00902	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+BMLHBMDK_00902	gene	thiD

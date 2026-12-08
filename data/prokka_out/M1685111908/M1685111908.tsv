@@ -1,0 +1,3075 @@
+locus_tag	ftype	gene	EC_number	product
+AFJEBGAG_00001	CDS	hypothetical protein
+AFJEBGAG_00001	gene
+AFJEBGAG_00002	CDS	rimO	2.8.4.4	Ribosomal protein S12 methylthiotransferase RimO
+AFJEBGAG_00002	gene	rimO
+AFJEBGAG_00003	CDS	cinA	Putative competence-damage inducible protein
+AFJEBGAG_00003	gene	cinA
+AFJEBGAG_00004	CDS	recA	Protein RecA
+AFJEBGAG_00004	gene	recA
+AFJEBGAG_00005	CDS	recX	Regulatory protein RecX
+AFJEBGAG_00005	gene	recX
+AFJEBGAG_00006	CDS	ctsR	Transcriptional regulator CtsR
+AFJEBGAG_00006	gene	ctsR
+AFJEBGAG_00007	CDS	mcsA	Protein-arginine kinase activator protein
+AFJEBGAG_00007	gene	mcsA
+AFJEBGAG_00008	CDS	clpC	ATP-dependent Clp protease ATP-binding subunit ClpC
+AFJEBGAG_00008	gene	clpC
+AFJEBGAG_00009	CDS	radA	3.6.4.-	DNA repair protein RadA
+AFJEBGAG_00009	gene	radA
+AFJEBGAG_00010	CDS	yacL	3.1.-.-	putative PIN and TRAM-domain containing protein YacL
+AFJEBGAG_00010	gene	yacL
+AFJEBGAG_00011	CDS	ispDF	Bifunctional enzyme IspD/IspF
+AFJEBGAG_00011	gene	ispDF
+AFJEBGAG_00012	CDS	gltX_1	6.1.1.17	Glutamate--tRNA ligase
+AFJEBGAG_00012	gene	gltX_1
+AFJEBGAG_00013	CDS	glnP_1	Glutamine transport system permease protein GlnP
+AFJEBGAG_00013	gene	glnP_1
+AFJEBGAG_00014	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+AFJEBGAG_00014	gene	glnQ_1
+AFJEBGAG_00015	CDS	cspC	Cold shock protein CspC
+AFJEBGAG_00015	gene	cspC
+AFJEBGAG_00016	CDS	yvyD	Ribosome hibernation promotion factor
+AFJEBGAG_00016	gene	yvyD
+AFJEBGAG_00017	CDS	secA	Protein translocase subunit SecA
+AFJEBGAG_00017	gene	secA
+AFJEBGAG_00018	CDS	prfB	Peptide chain release factor 2
+AFJEBGAG_00018	gene	prfB
+AFJEBGAG_00019	CDS	hypothetical protein
+AFJEBGAG_00019	gene
+AFJEBGAG_00020	CDS	hypothetical protein
+AFJEBGAG_00020	gene
+AFJEBGAG_00021	CDS	tktA	2.2.1.1	Transketolase 1
+AFJEBGAG_00021	gene	tktA
+AFJEBGAG_00022	CDS	dxs	2.2.1.7	1-deoxy-D-xylulose-5-phosphate synthase
+AFJEBGAG_00022	gene	dxs
+AFJEBGAG_00023	CDS	ftsE	Cell division ATP-binding protein FtsE
+AFJEBGAG_00023	gene	ftsE
+AFJEBGAG_00024	CDS	ftsX	Cell division protein FtsX
+AFJEBGAG_00024	gene	ftsX
+AFJEBGAG_00025	CDS	envC	Murein hydrolase activator EnvC
+AFJEBGAG_00025	gene	envC
+AFJEBGAG_00026	CDS	ctpB	3.4.21.102	Carboxy-terminal processing protease CtpB
+AFJEBGAG_00026	gene	ctpB
+AFJEBGAG_00027	CDS	obg	3.6.5.-	GTPase Obg
+AFJEBGAG_00027	gene	obg
+AFJEBGAG_00028	CDS	yhbY	RNA-binding protein YhbY
+AFJEBGAG_00028	gene	yhbY
+AFJEBGAG_00029	CDS	proB	2.7.2.11	Glutamate 5-kinase
+AFJEBGAG_00029	gene	proB
+AFJEBGAG_00030	CDS	nadD	2.7.7.18	putative nicotinate-nucleotide adenylyltransferase
+AFJEBGAG_00030	gene	nadD
+AFJEBGAG_00031	CDS	folP	2.5.1.15	Dihydropteroate synthase
+AFJEBGAG_00031	gene	folP
+AFJEBGAG_00032	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+AFJEBGAG_00032	gene	folB
+AFJEBGAG_00033	CDS	sulD	Bifunctional folate synthesis protein
+AFJEBGAG_00033	gene	sulD
+AFJEBGAG_00034	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+AFJEBGAG_00034	gene	mfd
+AFJEBGAG_00035	CDS	spoVB	Stage V sporulation protein B
+AFJEBGAG_00035	gene	spoVB
+AFJEBGAG_00036	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+AFJEBGAG_00036	gene	mazG
+AFJEBGAG_00037	CDS	hup	DNA-binding protein HU
+AFJEBGAG_00037	gene	hup
+AFJEBGAG_00038	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+AFJEBGAG_00038	gene	speF_1
+AFJEBGAG_00039	CDS	potE_1	Putrescine transporter PotE
+AFJEBGAG_00039	gene	potE_1
+AFJEBGAG_00040	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+AFJEBGAG_00040	gene	speF_2
+AFJEBGAG_00041	CDS	gltC_1	HTH-type transcriptional regulator GltC
+AFJEBGAG_00041	gene	gltC_1
+AFJEBGAG_00042	CDS	hypothetical protein
+AFJEBGAG_00042	gene
+AFJEBGAG_00043	CDS	norM	Multidrug resistance protein NorM
+AFJEBGAG_00043	gene	norM
+AFJEBGAG_00044	CDS	3.1.3.5	5'-nucleotidase
+AFJEBGAG_00044	gene
+AFJEBGAG_00045	CDS	hypothetical protein
+AFJEBGAG_00045	gene
+AFJEBGAG_00046	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+AFJEBGAG_00046	gene	pspE
+AFJEBGAG_00047	CDS	hypothetical protein
+AFJEBGAG_00047	gene
+AFJEBGAG_00048	CDS	hypothetical protein
+AFJEBGAG_00048	gene
+AFJEBGAG_00049	CDS	ldhB	1.1.1.27	L-lactate dehydrogenase 2
+AFJEBGAG_00049	gene	ldhB
+AFJEBGAG_00050	CDS	hypothetical protein
+AFJEBGAG_00050	gene
+AFJEBGAG_00051	CDS	hypothetical protein
+AFJEBGAG_00051	gene
+AFJEBGAG_00052	CDS	nikE_1	3.6.3.24	Nickel import ATP-binding protein NikE
+AFJEBGAG_00052	gene	nikE_1
+AFJEBGAG_00053	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+AFJEBGAG_00053	gene	oppD_1
+AFJEBGAG_00054	CDS	gsiD	Glutathione transport system permease protein GsiD
+AFJEBGAG_00054	gene	gsiD
+AFJEBGAG_00055	CDS	nikB_1	Nickel transport system permease protein NikB
+AFJEBGAG_00055	gene	nikB_1
+AFJEBGAG_00056	CDS	cmoM	2.1.1.-	tRNA 5-carboxymethoxyuridine methyltransferase
+AFJEBGAG_00056	gene	cmoM
+AFJEBGAG_00057	CDS	nikA_1	Nickel-binding periplasmic protein
+AFJEBGAG_00057	gene	nikA_1
+AFJEBGAG_00058	CDS	fyuA	Pesticin receptor
+AFJEBGAG_00058	gene	fyuA
+AFJEBGAG_00059	CDS	hypothetical protein
+AFJEBGAG_00059	gene
+AFJEBGAG_00060	CDS	hypothetical protein
+AFJEBGAG_00060	gene
+AFJEBGAG_00061	CDS	ygaZ_1	Inner membrane protein YgaZ
+AFJEBGAG_00061	gene	ygaZ_1
+AFJEBGAG_00062	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+AFJEBGAG_00062	gene	rclA
+AFJEBGAG_00063	CDS	2.3.1.-	Acetyltransferase
+AFJEBGAG_00063	gene
+AFJEBGAG_00064	CDS	hypothetical protein
+AFJEBGAG_00064	gene
+AFJEBGAG_00065	CDS	yhaI	Inner membrane protein YhaI
+AFJEBGAG_00065	gene	yhaI
+AFJEBGAG_00066	CDS	dnaJ_1	Chaperone protein DnaJ
+AFJEBGAG_00066	gene	dnaJ_1
+AFJEBGAG_00067	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+AFJEBGAG_00067	gene	tcyL_1
+AFJEBGAG_00068	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+AFJEBGAG_00068	gene	tcyL_2
+AFJEBGAG_00069	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+AFJEBGAG_00069	gene	tcyC
+AFJEBGAG_00070	CDS	hypothetical protein
+AFJEBGAG_00070	gene
+AFJEBGAG_00071	CDS	odh	1.5.1.28	Opine dehydrogenase
+AFJEBGAG_00071	gene	odh
+AFJEBGAG_00072	CDS	hypothetical protein
+AFJEBGAG_00072	gene
+AFJEBGAG_00073	CDS	yfdC	Inner membrane protein YfdC
+AFJEBGAG_00073	gene	yfdC
+AFJEBGAG_00074	CDS	deoC_1	4.1.2.4	Deoxyribose-phosphate aldolase
+AFJEBGAG_00074	gene	deoC_1
+AFJEBGAG_00075	CDS	mntB_1	Manganese transport system membrane protein MntB
+AFJEBGAG_00075	gene	mntB_1
+AFJEBGAG_00076	CDS	mntB_2	Manganese transport system membrane protein MntB
+AFJEBGAG_00076	gene	mntB_2
+AFJEBGAG_00077	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+AFJEBGAG_00077	gene	znuC_1
+AFJEBGAG_00078	CDS	troA	Periplasmic zinc-binding protein TroA
+AFJEBGAG_00078	gene	troA
+AFJEBGAG_00079	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+AFJEBGAG_00079	gene	lcfB
+AFJEBGAG_00080	CDS	hypothetical protein
+AFJEBGAG_00080	gene
+AFJEBGAG_00081	CDS	hypothetical protein
+AFJEBGAG_00081	gene
+AFJEBGAG_00082	CDS	hypothetical protein
+AFJEBGAG_00082	gene
+AFJEBGAG_00083	CDS	yeeO	putative FMN/FAD exporter YeeO
+AFJEBGAG_00083	gene	yeeO
+AFJEBGAG_00084	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+AFJEBGAG_00084	gene	yfkO
+AFJEBGAG_00085	CDS	czcD	Cadmium, cobalt and zinc/H(+)-K(+) antiporter
+AFJEBGAG_00085	gene	czcD
+AFJEBGAG_00086	CDS	ywqN	1.-.-.-	Putative NAD(P)H-dependent FMN-containing oxidoreductase YwqN
+AFJEBGAG_00086	gene	ywqN
+AFJEBGAG_00087	CDS	pnbA	3.1.1.-	Para-nitrobenzyl esterase
+AFJEBGAG_00087	gene	pnbA
+AFJEBGAG_00088	CDS	hypothetical protein
+AFJEBGAG_00088	gene
+AFJEBGAG_00089	CDS	cynR_1	HTH-type transcriptional regulator CynR
+AFJEBGAG_00089	gene	cynR_1
+AFJEBGAG_00090	CDS	yvgN	1.1.1.-	Glyoxal reductase
+AFJEBGAG_00090	gene	yvgN
+AFJEBGAG_00091	CDS	hypothetical protein
+AFJEBGAG_00091	gene
+AFJEBGAG_00092	CDS	Oxalate-binding protein
+AFJEBGAG_00092	gene
+AFJEBGAG_00093	CDS	fbiB	6.3.2.31	Coenzyme F420:L-glutamate ligase
+AFJEBGAG_00093	gene	fbiB
+AFJEBGAG_00094	CDS	hypothetical protein
+AFJEBGAG_00094	gene
+AFJEBGAG_00095	CDS	hypothetical protein
+AFJEBGAG_00095	gene
+AFJEBGAG_00096	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+AFJEBGAG_00096	gene	thiD
+AFJEBGAG_00097	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+AFJEBGAG_00097	gene	yfbR
+AFJEBGAG_00098	CDS	hypothetical protein
+AFJEBGAG_00098	gene
+AFJEBGAG_00099	CDS	mta	HTH-type transcriptional activator mta
+AFJEBGAG_00099	gene	mta
+AFJEBGAG_00100	CDS	hypothetical protein
+AFJEBGAG_00100	gene
+AFJEBGAG_00101	CDS	fcuA_1	Ferrichrome receptor FcuA
+AFJEBGAG_00101	gene	fcuA_1
+AFJEBGAG_00102	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+AFJEBGAG_00102	gene	hadI
+AFJEBGAG_00103	CDS	hypothetical protein
+AFJEBGAG_00103	gene
+AFJEBGAG_00104	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+AFJEBGAG_00104	gene	rlmCD
+AFJEBGAG_00105	CDS	hypothetical protein
+AFJEBGAG_00105	gene
+AFJEBGAG_00106	CDS	hypothetical protein
+AFJEBGAG_00106	gene
+AFJEBGAG_00107	CDS	lon2	3.4.21.53	Lon protease 2
+AFJEBGAG_00107	gene	lon2
+AFJEBGAG_00108	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+AFJEBGAG_00108	gene	dnaC
+AFJEBGAG_00109	CDS	hypothetical protein
+AFJEBGAG_00109	gene
+AFJEBGAG_00110	CDS	Virulence protein
+AFJEBGAG_00110	gene
+AFJEBGAG_00111	CDS	hypothetical protein
+AFJEBGAG_00111	gene
+AFJEBGAG_00112	CDS	hypothetical protein
+AFJEBGAG_00112	gene
+AFJEBGAG_00113	CDS	putative transporter
+AFJEBGAG_00113	gene
+AFJEBGAG_00114	CDS	hypothetical protein
+AFJEBGAG_00114	gene
+AFJEBGAG_00115	CDS	hypothetical protein
+AFJEBGAG_00115	gene
+AFJEBGAG_00116	CDS	hypothetical protein
+AFJEBGAG_00116	gene
+AFJEBGAG_00117	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+AFJEBGAG_00117	gene	sdcS_1
+AFJEBGAG_00118	CDS	hypothetical protein
+AFJEBGAG_00118	gene
+AFJEBGAG_00119	CDS	rpmB	50S ribosomal protein L28
+AFJEBGAG_00119	gene	rpmB
+AFJEBGAG_00120	CDS	hypothetical protein
+AFJEBGAG_00120	gene
+AFJEBGAG_00121	CDS	hypothetical protein
+AFJEBGAG_00121	gene
+AFJEBGAG_00122	CDS	murI	5.1.1.3	Glutamate racemase
+AFJEBGAG_00122	gene	murI
+AFJEBGAG_00123	CDS	3.1.-.-	Putative esterase
+AFJEBGAG_00123	gene
+AFJEBGAG_00124	CDS	ktrA	Ktr system potassium uptake protein A
+AFJEBGAG_00124	gene	ktrA
+AFJEBGAG_00125	CDS	ktrB	Ktr system potassium uptake protein B
+AFJEBGAG_00125	gene	ktrB
+AFJEBGAG_00126	tRNA	tRNA-Leu(cag)
+AFJEBGAG_00126	gene
+AFJEBGAG_00127	tRNA	tRNA-Leu(gag)
+AFJEBGAG_00127	gene
+AFJEBGAG_00128	tRNA	tRNA-Phe(gaa)
+AFJEBGAG_00128	gene
+AFJEBGAG_00129	tRNA	tRNA-Asp(gtc)
+AFJEBGAG_00129	gene
+AFJEBGAG_00130	tRNA	tRNA-Val(tac)
+AFJEBGAG_00130	gene
+AFJEBGAG_00131	tRNA	tRNA-Glu(ttc)
+AFJEBGAG_00131	gene
+AFJEBGAG_00132	tRNA	tRNA-Lys(ttt)
+AFJEBGAG_00132	gene
+AFJEBGAG_00133	tRNA	tRNA-Gln(ctg)
+AFJEBGAG_00133	gene
+AFJEBGAG_00134	tRNA	tRNA-Asn(gtt)
+AFJEBGAG_00134	gene
+AFJEBGAG_00135	tRNA	tRNA-Gly(gcc)
+AFJEBGAG_00135	gene
+AFJEBGAG_00136	CDS	hypothetical protein
+AFJEBGAG_00136	gene
+AFJEBGAG_00137	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+AFJEBGAG_00137	gene	cobT_1
+AFJEBGAG_00138	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+AFJEBGAG_00138	gene	cobT_2
+AFJEBGAG_00139	CDS	hypothetical protein
+AFJEBGAG_00139	gene
+AFJEBGAG_00140	CDS	hypothetical protein
+AFJEBGAG_00140	gene
+AFJEBGAG_00141	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+AFJEBGAG_00141	gene	apbE_1
+AFJEBGAG_00142	CDS	exbB_1	Biopolymer transport protein ExbB
+AFJEBGAG_00142	gene	exbB_1
+AFJEBGAG_00143	CDS	exbD_1	Biopolymer transport protein ExbD
+AFJEBGAG_00143	gene	exbD_1
+AFJEBGAG_00144	CDS	hypothetical protein
+AFJEBGAG_00144	gene
+AFJEBGAG_00145	CDS	efeU	Ferrous iron permease EfeU
+AFJEBGAG_00145	gene	efeU
+AFJEBGAG_00146	CDS	tpd	34 kDa membrane antigen
+AFJEBGAG_00146	gene	tpd
+AFJEBGAG_00147	CDS	hypothetical protein
+AFJEBGAG_00147	gene
+AFJEBGAG_00148	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+AFJEBGAG_00148	gene	macB_1
+AFJEBGAG_00149	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+AFJEBGAG_00149	gene	macB_2
+AFJEBGAG_00150	CDS	yknY_1	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+AFJEBGAG_00150	gene	yknY_1
+AFJEBGAG_00151	CDS	hypothetical protein
+AFJEBGAG_00151	gene
+AFJEBGAG_00152	CDS	hypothetical protein
+AFJEBGAG_00152	gene
+AFJEBGAG_00153	CDS	cbiG	3.7.1.12	Cobalt-precorrin-5A hydrolase
+AFJEBGAG_00153	gene	cbiG
+AFJEBGAG_00154	CDS	cbiF	2.1.1.271	Cobalt-precorrin-4 C(11)-methyltransferase
+AFJEBGAG_00154	gene	cbiF
+AFJEBGAG_00155	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+AFJEBGAG_00155	gene	cbiT
+AFJEBGAG_00156	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+AFJEBGAG_00156	gene	cbiE
+AFJEBGAG_00157	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+AFJEBGAG_00157	gene	cbiD
+AFJEBGAG_00158	CDS	hypothetical protein
+AFJEBGAG_00158	gene
+AFJEBGAG_00159	CDS	fba	4.1.2.13	Fructose-bisphosphate aldolase
+AFJEBGAG_00159	gene	fba
+AFJEBGAG_00160	CDS	rplT	50S ribosomal protein L20
+AFJEBGAG_00160	gene	rplT
+AFJEBGAG_00161	CDS	rpmI	50S ribosomal protein L35
+AFJEBGAG_00161	gene	rpmI
+AFJEBGAG_00162	CDS	infC	Translation initiation factor IF-3
+AFJEBGAG_00162	gene	infC
+AFJEBGAG_00163	CDS	hypothetical protein
+AFJEBGAG_00163	gene
+AFJEBGAG_00164	CDS	thrZ_1	6.1.1.3	Threonine--tRNA ligase 2
+AFJEBGAG_00164	gene	thrZ_1
+AFJEBGAG_00165	CDS	hypothetical protein
+AFJEBGAG_00165	gene
+AFJEBGAG_00166	CDS	glmM_1	5.4.2.10	Phosphoglucosamine mutase
+AFJEBGAG_00166	gene	glmM_1
+AFJEBGAG_00167	CDS	hypothetical protein
+AFJEBGAG_00167	gene
+AFJEBGAG_00168	CDS	3.4.21.-	putative peptidase
+AFJEBGAG_00168	gene
+AFJEBGAG_00169	CDS	hypothetical protein
+AFJEBGAG_00169	gene
+AFJEBGAG_00170	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+AFJEBGAG_00170	gene	tatD
+AFJEBGAG_00171	CDS	hypothetical protein
+AFJEBGAG_00171	gene
+AFJEBGAG_00172	CDS	hypothetical protein
+AFJEBGAG_00172	gene
+AFJEBGAG_00173	CDS	yttP	putative HTH-type transcriptional regulator YttP
+AFJEBGAG_00173	gene	yttP
+AFJEBGAG_00174	CDS	ybhR	Inner membrane transport permease YbhR
+AFJEBGAG_00174	gene	ybhR
+AFJEBGAG_00175	CDS	ybhS	Inner membrane transport permease YbhS
+AFJEBGAG_00175	gene	ybhS
+AFJEBGAG_00176	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+AFJEBGAG_00176	gene	ybhF
+AFJEBGAG_00177	CDS	mdtN	Multidrug resistance protein MdtN
+AFJEBGAG_00177	gene	mdtN
+AFJEBGAG_00178	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+AFJEBGAG_00178	gene	dacB
+AFJEBGAG_00179	CDS	ftsL_1	Cell division protein FtsL
+AFJEBGAG_00179	gene	ftsL_1
+AFJEBGAG_00180	CDS	yugI	General stress protein 13
+AFJEBGAG_00180	gene	yugI
+AFJEBGAG_00181	CDS	ppx	3.6.1.11	Exopolyphosphatase
+AFJEBGAG_00181	gene	ppx
+AFJEBGAG_00182	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+AFJEBGAG_00182	gene	tilS
+AFJEBGAG_00183	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+AFJEBGAG_00183	gene	hpt
+AFJEBGAG_00184	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+AFJEBGAG_00184	gene	ftsH
+AFJEBGAG_00185	CDS	rplM	50S ribosomal protein L13
+AFJEBGAG_00185	gene	rplM
+AFJEBGAG_00186	CDS	rpsI	30S ribosomal protein S9
+AFJEBGAG_00186	gene	rpsI
+AFJEBGAG_00187	CDS	hypothetical protein
+AFJEBGAG_00187	gene
+AFJEBGAG_00188	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+AFJEBGAG_00188	gene
+AFJEBGAG_00189	CDS	hypothetical protein
+AFJEBGAG_00189	gene
+AFJEBGAG_00190	CDS	acrR	HTH-type transcriptional regulator AcrR
+AFJEBGAG_00190	gene	acrR
+AFJEBGAG_00191	CDS	corC	Magnesium and cobalt efflux protein CorC
+AFJEBGAG_00191	gene	corC
+AFJEBGAG_00192	CDS	hypothetical protein
+AFJEBGAG_00192	gene
+AFJEBGAG_00193	CDS	yfiY_1	putative siderophore-binding lipoprotein YfiY
+AFJEBGAG_00193	gene	yfiY_1
+AFJEBGAG_00194	CDS	hypothetical protein
+AFJEBGAG_00194	gene
+AFJEBGAG_00195	CDS	hypothetical protein
+AFJEBGAG_00195	gene
+AFJEBGAG_00196	CDS	hypothetical protein
+AFJEBGAG_00196	gene
+AFJEBGAG_00197	CDS	hypothetical protein
+AFJEBGAG_00197	gene
+AFJEBGAG_00198	CDS	uraA	Uracil permease
+AFJEBGAG_00198	gene	uraA
+AFJEBGAG_00199	CDS	hypothetical protein
+AFJEBGAG_00199	gene
+AFJEBGAG_00200	CDS	btuB_1	Vitamin B12 transporter BtuB
+AFJEBGAG_00200	gene	btuB_1
+AFJEBGAG_00201	CDS	glnS	6.1.1.18	Glutamine--tRNA ligase
+AFJEBGAG_00201	gene	glnS
+AFJEBGAG_00202	CDS	hypothetical protein
+AFJEBGAG_00202	gene
+AFJEBGAG_00203	CDS	Flavodoxin
+AFJEBGAG_00203	gene
+AFJEBGAG_00204	CDS	Flavodoxin
+AFJEBGAG_00204	gene
+AFJEBGAG_00205	CDS	patA	2.6.1.-	Putative N-acetyl-LL-diaminopimelate aminotransferase
+AFJEBGAG_00205	gene	patA
+AFJEBGAG_00206	CDS	hypothetical protein
+AFJEBGAG_00206	gene
+AFJEBGAG_00207	CDS	uppP	3.6.1.27	Undecaprenyl-diphosphatase
+AFJEBGAG_00207	gene	uppP
+AFJEBGAG_00208	CDS	hypothetical protein
+AFJEBGAG_00208	gene
+AFJEBGAG_00209	CDS	dnaG	2.7.7.-	DNA primase
+AFJEBGAG_00209	gene	dnaG
+AFJEBGAG_00210	CDS	sigA_1	RNA polymerase sigma factor SigA
+AFJEBGAG_00210	gene	sigA_1
+AFJEBGAG_00211	tRNA	tRNA-Met(cat)
+AFJEBGAG_00211	gene
+AFJEBGAG_00212	CDS	hypothetical protein
+AFJEBGAG_00212	gene
+AFJEBGAG_00213	CDS	3.5.1.-	Carbohydrate deacetylase
+AFJEBGAG_00213	gene
+AFJEBGAG_00214	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+AFJEBGAG_00214	gene
+AFJEBGAG_00215	CDS	rfaC	2.-.-.-	Lipopolysaccharide heptosyltransferase 1
+AFJEBGAG_00215	gene	rfaC
+AFJEBGAG_00216	CDS	gmhB	3.1.3.82	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+AFJEBGAG_00216	gene	gmhB
+AFJEBGAG_00217	CDS	gmhA	5.3.1.28	Phosphoheptose isomerase
+AFJEBGAG_00217	gene	gmhA
+AFJEBGAG_00218	CDS	nrdR	Transcriptional repressor NrdR
+AFJEBGAG_00218	gene	nrdR
+AFJEBGAG_00219	CDS	ftsZ	Cell division protein FtsZ
+AFJEBGAG_00219	gene	ftsZ
+AFJEBGAG_00220	CDS	divIB	Cell division protein DivIB
+AFJEBGAG_00220	gene	divIB
+AFJEBGAG_00221	CDS	ddlB	6.3.2.4	D-alanine--D-alanine ligase B
+AFJEBGAG_00221	gene	ddlB
+AFJEBGAG_00222	CDS	murC	6.3.2.8	UDP-N-acetylmuramate--L-alanine ligase
+AFJEBGAG_00222	gene	murC
+AFJEBGAG_00223	CDS	mepA	Multidrug export protein MepA
+AFJEBGAG_00223	gene	mepA
+AFJEBGAG_00224	CDS	5.3.2.-	putative tautomerase
+AFJEBGAG_00224	gene
+AFJEBGAG_00225	CDS	1.18.1.2	Ferredoxin--NADP reductase
+AFJEBGAG_00225	gene
+AFJEBGAG_00226	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+AFJEBGAG_00226	gene	purB
+AFJEBGAG_00227	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+AFJEBGAG_00227	gene	purA
+AFJEBGAG_00228	tRNA	tRNA-Gly(ccc)
+AFJEBGAG_00228	gene
+AFJEBGAG_00229	CDS	hypothetical protein
+AFJEBGAG_00229	gene
+AFJEBGAG_00230	CDS	yjiG	Inner membrane protein YjiG
+AFJEBGAG_00230	gene	yjiG
+AFJEBGAG_00231	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+AFJEBGAG_00231	gene	yxeP
+AFJEBGAG_00232	CDS	hypothetical protein
+AFJEBGAG_00232	gene
+AFJEBGAG_00233	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+AFJEBGAG_00233	gene	ppsA
+AFJEBGAG_00234	CDS	ccpN	Transcriptional repressor CcpN
+AFJEBGAG_00234	gene	ccpN
+AFJEBGAG_00235	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+AFJEBGAG_00235	gene	yqfL
+AFJEBGAG_00236	CDS	nikB_2	Nickel transport system permease protein NikB
+AFJEBGAG_00236	gene	nikB_2
+AFJEBGAG_00237	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+AFJEBGAG_00237	gene	ddpC
+AFJEBGAG_00238	CDS	nikA_2	Nickel-binding periplasmic protein
+AFJEBGAG_00238	gene	nikA_2
+AFJEBGAG_00239	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+AFJEBGAG_00239	gene	oppD_2
+AFJEBGAG_00240	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+AFJEBGAG_00240	gene	oppF_1
+AFJEBGAG_00241	CDS	hypothetical protein
+AFJEBGAG_00241	gene
+AFJEBGAG_00242	CDS	hypothetical protein
+AFJEBGAG_00242	gene
+AFJEBGAG_00243	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+AFJEBGAG_00243	gene	bcrC
+AFJEBGAG_00244	CDS	hypothetical protein
+AFJEBGAG_00244	gene
+AFJEBGAG_00245	CDS	hypothetical protein
+AFJEBGAG_00245	gene
+AFJEBGAG_00246	CDS	hypothetical protein
+AFJEBGAG_00246	gene
+AFJEBGAG_00247	CDS	dcd	3.5.4.13	dCTP deaminase
+AFJEBGAG_00247	gene	dcd
+AFJEBGAG_00248	CDS	hypothetical protein
+AFJEBGAG_00248	gene
+AFJEBGAG_00249	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+AFJEBGAG_00249	gene	speE
+AFJEBGAG_00250	CDS	prfC	Peptide chain release factor 3
+AFJEBGAG_00250	gene	prfC
+AFJEBGAG_00251	CDS	hypothetical protein
+AFJEBGAG_00251	gene
+AFJEBGAG_00252	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+AFJEBGAG_00252	gene	opuBA_1
+AFJEBGAG_00253	CDS	pheS	6.1.1.20	Phenylalanine--tRNA ligase alpha subunit
+AFJEBGAG_00253	gene	pheS
+AFJEBGAG_00254	CDS	1.3.99.-	putative acyl-CoA dehydrogenase fadE25
+AFJEBGAG_00254	gene
+AFJEBGAG_00255	CDS	macB_3	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+AFJEBGAG_00255	gene	macB_3
+AFJEBGAG_00256	CDS	yknY_2	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+AFJEBGAG_00256	gene	yknY_2
+AFJEBGAG_00257	CDS	macA	Macrolide export protein MacA
+AFJEBGAG_00257	gene	macA
+AFJEBGAG_00258	CDS	glyA_1	2.1.2.1	Serine hydroxymethyltransferase
+AFJEBGAG_00258	gene	glyA_1
+AFJEBGAG_00259	CDS	hypothetical protein
+AFJEBGAG_00259	gene
+AFJEBGAG_00260	CDS	ywlF	5.3.1.-	Putative sugar phosphate isomerase YwlF
+AFJEBGAG_00260	gene	ywlF
+AFJEBGAG_00261	CDS	ywlC	2.7.7.87	Threonylcarbamoyl-AMP synthase
+AFJEBGAG_00261	gene	ywlC
+AFJEBGAG_00262	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+AFJEBGAG_00262	gene	lpxB
+AFJEBGAG_00263	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+AFJEBGAG_00263	gene
+AFJEBGAG_00264	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+AFJEBGAG_00264	gene	waaA
+AFJEBGAG_00265	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+AFJEBGAG_00265	gene	lpxK
+AFJEBGAG_00266	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+AFJEBGAG_00266	gene	kdsB
+AFJEBGAG_00267	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+AFJEBGAG_00267	gene	kdsA
+AFJEBGAG_00268	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+AFJEBGAG_00268	gene	kdsD
+AFJEBGAG_00269	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+AFJEBGAG_00269	gene	kdsC
+AFJEBGAG_00270	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+AFJEBGAG_00270	gene
+AFJEBGAG_00271	CDS	priA	3.6.4.-	Primosomal protein N'
+AFJEBGAG_00271	gene	priA
+AFJEBGAG_00272	CDS	def	3.5.1.88	Peptide deformylase
+AFJEBGAG_00272	gene	def
+AFJEBGAG_00273	CDS	fmt	2.1.2.9	Methionyl-tRNA formyltransferase
+AFJEBGAG_00273	gene	fmt
+AFJEBGAG_00274	CDS	rsmB	2.1.1.176	Ribosomal RNA small subunit methyltransferase B
+AFJEBGAG_00274	gene	rsmB
+AFJEBGAG_00275	CDS	rlmN	2.1.1.192	putative dual-specificity RNA methyltransferase RlmN
+AFJEBGAG_00275	gene	rlmN
+AFJEBGAG_00276	CDS	stp	3.1.3.16	Serine/threonine phosphatase stp
+AFJEBGAG_00276	gene	stp
+AFJEBGAG_00277	CDS	prkC	2.7.11.1	Serine/threonine-protein kinase PrkC
+AFJEBGAG_00277	gene	prkC
+AFJEBGAG_00278	CDS	rsgA	3.6.1.-	Small ribosomal subunit biogenesis GTPase RsgA
+AFJEBGAG_00278	gene	rsgA
+AFJEBGAG_00279	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+AFJEBGAG_00279	gene	nfrA1
+AFJEBGAG_00280	CDS	hypothetical protein
+AFJEBGAG_00280	gene
+AFJEBGAG_00281	CDS	glmM_2	5.4.2.10	Phosphoglucosamine mutase
+AFJEBGAG_00281	gene	glmM_2
+AFJEBGAG_00282	CDS	cdaR	CdaA regulatory protein CdaR
+AFJEBGAG_00282	gene	cdaR
+AFJEBGAG_00283	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+AFJEBGAG_00283	gene	cdaA
+AFJEBGAG_00284	CDS	hypothetical protein
+AFJEBGAG_00284	gene
+AFJEBGAG_00285	CDS	gltC_2	HTH-type transcriptional regulator GltC
+AFJEBGAG_00285	gene	gltC_2
+AFJEBGAG_00286	CDS	hypothetical protein
+AFJEBGAG_00286	gene
+AFJEBGAG_00287	CDS	hypothetical protein
+AFJEBGAG_00287	gene
+AFJEBGAG_00288	CDS	prmC	2.1.1.297	Release factor glutamine methyltransferase
+AFJEBGAG_00288	gene	prmC
+AFJEBGAG_00289	CDS	prfA	Peptide chain release factor 1
+AFJEBGAG_00289	gene	prfA
+AFJEBGAG_00290	CDS	rpmE2	50S ribosomal protein L31 type B
+AFJEBGAG_00290	gene	rpmE2
+AFJEBGAG_00291	CDS	trxA_1	Thioredoxin
+AFJEBGAG_00291	gene	trxA_1
+AFJEBGAG_00292	CDS	rng	3.1.26.-	Ribonuclease G
+AFJEBGAG_00292	gene	rng
+AFJEBGAG_00293	CDS	hypothetical protein
+AFJEBGAG_00293	gene
+AFJEBGAG_00294	CDS	hypothetical protein
+AFJEBGAG_00294	gene
+AFJEBGAG_00295	CDS	mrdB	2.4.1.129	Peptidoglycan glycosyltransferase MrdB
+AFJEBGAG_00295	gene	mrdB
+AFJEBGAG_00296	CDS	hypothetical protein
+AFJEBGAG_00296	gene
+AFJEBGAG_00297	CDS	hypothetical protein
+AFJEBGAG_00297	gene
+AFJEBGAG_00298	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+AFJEBGAG_00298	gene	addB
+AFJEBGAG_00299	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+AFJEBGAG_00299	gene	ahpC
+AFJEBGAG_00300	CDS	trxB	1.8.1.9	Thioredoxin reductase
+AFJEBGAG_00300	gene	trxB
+AFJEBGAG_00301	CDS	yfiY_2	putative siderophore-binding lipoprotein YfiY
+AFJEBGAG_00301	gene	yfiY_2
+AFJEBGAG_00302	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+AFJEBGAG_00302	gene	nifD_1
+AFJEBGAG_00303	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+AFJEBGAG_00303	gene	nifD_2
+AFJEBGAG_00304	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+AFJEBGAG_00304	gene	nifH1
+AFJEBGAG_00305	CDS	hypothetical protein
+AFJEBGAG_00305	gene
+AFJEBGAG_00306	CDS	hypothetical protein
+AFJEBGAG_00306	gene
+AFJEBGAG_00307	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+AFJEBGAG_00307	gene	ygfA
+AFJEBGAG_00308	CDS	hypothetical protein
+AFJEBGAG_00308	gene
+AFJEBGAG_00309	CDS	hypothetical protein
+AFJEBGAG_00309	gene
+AFJEBGAG_00310	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+AFJEBGAG_00310	gene	miaB
+AFJEBGAG_00311	CDS	mutS	DNA mismatch repair protein MutS
+AFJEBGAG_00311	gene	mutS
+AFJEBGAG_00312	CDS	mutL	DNA mismatch repair protein MutL
+AFJEBGAG_00312	gene	mutL
+AFJEBGAG_00313	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+AFJEBGAG_00313	gene	rsmJ
+AFJEBGAG_00314	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+AFJEBGAG_00314	gene	miaA
+AFJEBGAG_00315	CDS	hfq	RNA-binding protein Hfq
+AFJEBGAG_00315	gene	hfq
+AFJEBGAG_00316	CDS	cirA_1	Colicin I receptor
+AFJEBGAG_00316	gene	cirA_1
+AFJEBGAG_00317	CDS	fecB	Fe(3+) dicitrate-binding periplasmic protein
+AFJEBGAG_00317	gene	fecB
+AFJEBGAG_00318	CDS	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+AFJEBGAG_00318	gene
+AFJEBGAG_00319	CDS	hypothetical protein
+AFJEBGAG_00319	gene
+AFJEBGAG_00320	CDS	yicL	putative inner membrane transporter YicL
+AFJEBGAG_00320	gene	yicL
+AFJEBGAG_00321	CDS	lepA	3.6.5.-	Elongation factor 4
+AFJEBGAG_00321	gene	lepA
+AFJEBGAG_00322	CDS	hypothetical protein
+AFJEBGAG_00322	gene
+AFJEBGAG_00323	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+AFJEBGAG_00323	gene	fic
+AFJEBGAG_00324	CDS	ltrA	Group II intron-encoded protein LtrA
+AFJEBGAG_00324	gene	ltrA
+AFJEBGAG_00325	CDS	adaA_1	2.1.1.-	Bifunctional transcriptional activator/DNA repair enzyme AdaA
+AFJEBGAG_00325	gene	adaA_1
+AFJEBGAG_00326	CDS	hypothetical protein
+AFJEBGAG_00326	gene
+AFJEBGAG_00327	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+AFJEBGAG_00327	gene	lysN
+AFJEBGAG_00328	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+AFJEBGAG_00328	gene	ghrB
+AFJEBGAG_00329	CDS	hypothetical protein
+AFJEBGAG_00329	gene
+AFJEBGAG_00330	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+AFJEBGAG_00330	gene	bacC
+AFJEBGAG_00331	CDS	hypothetical protein
+AFJEBGAG_00331	gene
+AFJEBGAG_00332	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+AFJEBGAG_00332	gene	rpfG
+AFJEBGAG_00333	CDS	hypothetical protein
+AFJEBGAG_00333	gene
+AFJEBGAG_00334	CDS	hypothetical protein
+AFJEBGAG_00334	gene
+AFJEBGAG_00335	CDS	hypothetical protein
+AFJEBGAG_00335	gene
+AFJEBGAG_00336	CDS	hypothetical protein
+AFJEBGAG_00336	gene
+AFJEBGAG_00337	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+AFJEBGAG_00337	gene	csoR_1
+AFJEBGAG_00338	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+AFJEBGAG_00338	gene	bcp
+AFJEBGAG_00339	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+AFJEBGAG_00339	gene	potA_1
+AFJEBGAG_00340	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+AFJEBGAG_00340	gene	ydcU
+AFJEBGAG_00341	CDS	futA1_1	Iron uptake protein A1
+AFJEBGAG_00341	gene	futA1_1
+AFJEBGAG_00342	CDS	mrcA	Penicillin-binding protein 1A
+AFJEBGAG_00342	gene	mrcA
+AFJEBGAG_00343	CDS	radD	3.6.4.12	Putative DNA repair helicase RadD
+AFJEBGAG_00343	gene	radD
+AFJEBGAG_00344	CDS	hypothetical protein
+AFJEBGAG_00344	gene
+AFJEBGAG_00345	CDS	hypothetical protein
+AFJEBGAG_00345	gene
+AFJEBGAG_00346	CDS	hypothetical protein
+AFJEBGAG_00346	gene
+AFJEBGAG_00347	CDS	hypothetical protein
+AFJEBGAG_00347	gene
+AFJEBGAG_00348	CDS	hypothetical protein
+AFJEBGAG_00348	gene
+AFJEBGAG_00349	CDS	mleA	4.1.1.101	Malolactic enzyme
+AFJEBGAG_00349	gene	mleA
+AFJEBGAG_00350	CDS	hypothetical protein
+AFJEBGAG_00350	gene
+AFJEBGAG_00351	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+AFJEBGAG_00351	gene	znuB
+AFJEBGAG_00352	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+AFJEBGAG_00352	gene	fabH
+AFJEBGAG_00353	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+AFJEBGAG_00353	gene	plsX
+AFJEBGAG_00354	CDS	fapR	Transcription factor FapR
+AFJEBGAG_00354	gene	fapR
+AFJEBGAG_00355	CDS	hypothetical protein
+AFJEBGAG_00355	gene
+AFJEBGAG_00356	CDS	pyrE	2.4.2.10	Orotate phosphoribosyltransferase
+AFJEBGAG_00356	gene	pyrE
+AFJEBGAG_00357	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+AFJEBGAG_00357	gene	pyrF
+AFJEBGAG_00358	CDS	hypothetical protein
+AFJEBGAG_00358	gene
+AFJEBGAG_00359	CDS	hypothetical protein
+AFJEBGAG_00359	gene
+AFJEBGAG_00360	CDS	hypothetical protein
+AFJEBGAG_00360	gene
+AFJEBGAG_00361	CDS	hypothetical protein
+AFJEBGAG_00361	gene
+AFJEBGAG_00362	CDS	cobU	2.7.1.156	Bifunctional adenosylcobalamin biosynthesis protein CobU
+AFJEBGAG_00362	gene	cobU
+AFJEBGAG_00363	CDS	cobQ	Cobyric acid synthase
+AFJEBGAG_00363	gene	cobQ
+AFJEBGAG_00364	CDS	cobD_1	Cobalamin biosynthesis protein CobD
+AFJEBGAG_00364	gene	cobD_1
+AFJEBGAG_00365	CDS	cobS	2.7.8.26	Adenosylcobinamide-GDP ribazoletransferase
+AFJEBGAG_00365	gene	cobS
+AFJEBGAG_00366	CDS	pduX	2.7.1.177	L-threonine kinase
+AFJEBGAG_00366	gene	pduX
+AFJEBGAG_00367	CDS	cobD_2	4.1.1.81	Threonine-phosphate decarboxylase
+AFJEBGAG_00367	gene	cobD_2
+AFJEBGAG_00368	CDS	bepE	Efflux pump membrane transporter BepE
+AFJEBGAG_00368	gene	bepE
+AFJEBGAG_00369	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+AFJEBGAG_00369	gene	ppaC
+AFJEBGAG_00370	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+AFJEBGAG_00370	gene	pcrA
+AFJEBGAG_00371	CDS	nusA	Transcription termination/antitermination protein NusA
+AFJEBGAG_00371	gene	nusA
+AFJEBGAG_00372	CDS	hypothetical protein
+AFJEBGAG_00372	gene
+AFJEBGAG_00373	CDS	rplGA	putative ribosomal protein YlxQ
+AFJEBGAG_00373	gene	rplGA
+AFJEBGAG_00374	CDS	infB	Translation initiation factor IF-2
+AFJEBGAG_00374	gene	infB
+AFJEBGAG_00375	CDS	rbfA	Ribosome-binding factor A
+AFJEBGAG_00375	gene	rbfA
+AFJEBGAG_00376	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+AFJEBGAG_00376	gene	nrnA
+AFJEBGAG_00377	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+AFJEBGAG_00377	gene	truB
+AFJEBGAG_00378	CDS	ribF	Riboflavin biosynthesis protein RibF
+AFJEBGAG_00378	gene	ribF
+AFJEBGAG_00379	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+AFJEBGAG_00379	gene	rluD_1
+AFJEBGAG_00380	CDS	hypothetical protein
+AFJEBGAG_00380	gene
+AFJEBGAG_00381	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+AFJEBGAG_00381	gene	cpdA_1
+AFJEBGAG_00382	CDS	hypothetical protein
+AFJEBGAG_00382	gene
+AFJEBGAG_00383	CDS	fliY_1	L-cystine-binding protein FliY
+AFJEBGAG_00383	gene	fliY_1
+AFJEBGAG_00384	CDS	artQ	Arginine transport system permease protein ArtQ
+AFJEBGAG_00384	gene	artQ
+AFJEBGAG_00385	CDS	occP	Octopine permease ATP-binding protein P
+AFJEBGAG_00385	gene	occP
+AFJEBGAG_00386	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+AFJEBGAG_00386	gene	loiP
+AFJEBGAG_00387	CDS	hypothetical protein
+AFJEBGAG_00387	gene
+AFJEBGAG_00388	CDS	hypothetical protein
+AFJEBGAG_00388	gene
+AFJEBGAG_00389	CDS	hypothetical protein
+AFJEBGAG_00389	gene
+AFJEBGAG_00390	CDS	hypothetical protein
+AFJEBGAG_00390	gene
+AFJEBGAG_00391	CDS	hypothetical protein
+AFJEBGAG_00391	gene
+AFJEBGAG_00392	CDS	hypothetical protein
+AFJEBGAG_00392	gene
+AFJEBGAG_00393	CDS	hypothetical protein
+AFJEBGAG_00393	gene
+AFJEBGAG_00394	CDS	hypothetical protein
+AFJEBGAG_00394	gene
+AFJEBGAG_00395	CDS	2.4.-.-	putative glycosyltransferase
+AFJEBGAG_00395	gene
+AFJEBGAG_00396	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+AFJEBGAG_00396	gene	mtnW
+AFJEBGAG_00397	CDS	hypothetical protein
+AFJEBGAG_00397	gene
+AFJEBGAG_00398	CDS	alsT_1	Amino-acid carrier protein AlsT
+AFJEBGAG_00398	gene	alsT_1
+AFJEBGAG_00399	CDS	hypothetical protein
+AFJEBGAG_00399	gene
+AFJEBGAG_00400	CDS	rpsD	30S ribosomal protein S4
+AFJEBGAG_00400	gene	rpsD
+AFJEBGAG_00401	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+AFJEBGAG_00401	gene	speF_3
+AFJEBGAG_00402	CDS	scpA	Segregation and condensation protein A
+AFJEBGAG_00402	gene	scpA
+AFJEBGAG_00403	CDS	scpB	Segregation and condensation protein B
+AFJEBGAG_00403	gene	scpB
+AFJEBGAG_00404	CDS	hypothetical protein
+AFJEBGAG_00404	gene
+AFJEBGAG_00405	CDS	putative transporter
+AFJEBGAG_00405	gene
+AFJEBGAG_00406	tRNA	tRNA-Gln(ttg)
+AFJEBGAG_00406	gene
+AFJEBGAG_00407	tRNA	tRNA-His(gtg)
+AFJEBGAG_00407	gene
+AFJEBGAG_00408	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+AFJEBGAG_00408	gene	fchA
+AFJEBGAG_00409	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+AFJEBGAG_00409	gene	clcA
+AFJEBGAG_00410	CDS	hypothetical protein
+AFJEBGAG_00410	gene
+AFJEBGAG_00411	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+AFJEBGAG_00411	gene	pitA
+AFJEBGAG_00412	CDS	hypothetical protein
+AFJEBGAG_00412	gene
+AFJEBGAG_00413	CDS	rbr	Rubrerythrin
+AFJEBGAG_00413	gene	rbr
+AFJEBGAG_00414	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+AFJEBGAG_00414	gene	fpgS
+AFJEBGAG_00415	CDS	valS	6.1.1.9	Valine--tRNA ligase
+AFJEBGAG_00415	gene	valS
+AFJEBGAG_00416	CDS	hypothetical protein
+AFJEBGAG_00416	gene
+AFJEBGAG_00417	CDS	hypothetical protein
+AFJEBGAG_00417	gene
+AFJEBGAG_00418	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+AFJEBGAG_00418	gene	cysS
+AFJEBGAG_00419	CDS	hypothetical protein
+AFJEBGAG_00419	gene
+AFJEBGAG_00420	CDS	hypothetical protein
+AFJEBGAG_00420	gene
+AFJEBGAG_00421	CDS	hypothetical protein
+AFJEBGAG_00421	gene
+AFJEBGAG_00422	CDS	hypothetical protein
+AFJEBGAG_00422	gene
+AFJEBGAG_00423	CDS	hypothetical protein
+AFJEBGAG_00423	gene
+AFJEBGAG_00424	CDS	hypothetical protein
+AFJEBGAG_00424	gene
+AFJEBGAG_00425	CDS	hypothetical protein
+AFJEBGAG_00425	gene
+AFJEBGAG_00426	CDS	hypothetical protein
+AFJEBGAG_00426	gene
+AFJEBGAG_00427	CDS	hypothetical protein
+AFJEBGAG_00427	gene
+AFJEBGAG_00428	CDS	hypothetical protein
+AFJEBGAG_00428	gene
+AFJEBGAG_00429	CDS	hypothetical protein
+AFJEBGAG_00429	gene
+AFJEBGAG_00430	CDS	hypothetical protein
+AFJEBGAG_00430	gene
+AFJEBGAG_00431	CDS	hypothetical protein
+AFJEBGAG_00431	gene
+AFJEBGAG_00432	CDS	hypothetical protein
+AFJEBGAG_00432	gene
+AFJEBGAG_00433	CDS	hypothetical protein
+AFJEBGAG_00433	gene
+AFJEBGAG_00434	CDS	hypothetical protein
+AFJEBGAG_00434	gene
+AFJEBGAG_00435	CDS	hypothetical protein
+AFJEBGAG_00435	gene
+AFJEBGAG_00436	CDS	hypothetical protein
+AFJEBGAG_00436	gene
+AFJEBGAG_00437	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+AFJEBGAG_00437	gene	arnT_1
+AFJEBGAG_00438	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+AFJEBGAG_00438	gene	arnT_2
+AFJEBGAG_00439	CDS	putative membrane protein
+AFJEBGAG_00439	gene
+AFJEBGAG_00440	CDS	glnH_1	Glutamine-binding periplasmic protein
+AFJEBGAG_00440	gene	glnH_1
+AFJEBGAG_00441	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+AFJEBGAG_00441	gene	lysA
+AFJEBGAG_00442	tRNA	tRNA-Val(tac)
+AFJEBGAG_00442	gene
+AFJEBGAG_00443	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+AFJEBGAG_00443	gene	serC
+AFJEBGAG_00444	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+AFJEBGAG_00444	gene	serA
+AFJEBGAG_00445	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+AFJEBGAG_00445	gene	pspA
+AFJEBGAG_00446	CDS	hypothetical protein
+AFJEBGAG_00446	gene
+AFJEBGAG_00447	CDS	yofA	HTH-type transcriptional regulator YofA
+AFJEBGAG_00447	gene	yofA
+AFJEBGAG_00448	CDS	hypothetical protein
+AFJEBGAG_00448	gene
+AFJEBGAG_00449	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+AFJEBGAG_00449	gene	purE_1
+AFJEBGAG_00450	CDS	hypothetical protein
+AFJEBGAG_00450	gene
+AFJEBGAG_00451	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+AFJEBGAG_00451	gene	lpxC
+AFJEBGAG_00452	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+AFJEBGAG_00452	gene	fabZ
+AFJEBGAG_00453	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+AFJEBGAG_00453	gene	lpxA
+AFJEBGAG_00454	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+AFJEBGAG_00454	gene	gabR
+AFJEBGAG_00455	CDS	hypothetical protein
+AFJEBGAG_00455	gene
+AFJEBGAG_00456	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+AFJEBGAG_00456	gene	draG
+AFJEBGAG_00457	CDS	DegV domain-containing protein
+AFJEBGAG_00457	gene
+AFJEBGAG_00458	CDS	hypothetical protein
+AFJEBGAG_00458	gene
+AFJEBGAG_00459	CDS	mutS2	3.1.-.-	Endonuclease MutS2
+AFJEBGAG_00459	gene	mutS2
+AFJEBGAG_00460	CDS	yvqK	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+AFJEBGAG_00460	gene	yvqK
+AFJEBGAG_00461	CDS	ndkA	2.7.4.6	Nucleoside diphosphate kinase
+AFJEBGAG_00461	gene	ndkA
+AFJEBGAG_00462	CDS	htpX_1	3.4.24.-	Protease HtpX 
+AFJEBGAG_00462	gene	htpX_1
+AFJEBGAG_00463	tRNA	tRNA-Pro(ggg)
+AFJEBGAG_00463	gene
+AFJEBGAG_00464	CDS	thrB	2.7.1.39	Homoserine kinase
+AFJEBGAG_00464	gene	thrB
+AFJEBGAG_00465	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+AFJEBGAG_00465	gene	cdsA
+AFJEBGAG_00466	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+AFJEBGAG_00466	gene	dxr
+AFJEBGAG_00467	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+AFJEBGAG_00467	gene	rasP
+AFJEBGAG_00468	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+AFJEBGAG_00468	gene	ispG
+AFJEBGAG_00469	CDS	proS_1	6.1.1.15	Proline--tRNA ligase
+AFJEBGAG_00469	gene	proS_1
+AFJEBGAG_00470	CDS	hypothetical protein
+AFJEBGAG_00470	gene
+AFJEBGAG_00471	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+AFJEBGAG_00471	gene	trpS
+AFJEBGAG_00472	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+AFJEBGAG_00472	gene	glmS
+AFJEBGAG_00473	CDS	hypothetical protein
+AFJEBGAG_00473	gene
+AFJEBGAG_00474	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+AFJEBGAG_00474	gene	sppA
+AFJEBGAG_00475	tRNA	tRNA-Glu(ctc)
+AFJEBGAG_00475	gene
+AFJEBGAG_00476	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+AFJEBGAG_00476	gene	coaX
+AFJEBGAG_00477	CDS	bioY_1	Biotin transporter BioY
+AFJEBGAG_00477	gene	bioY_1
+AFJEBGAG_00478	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+AFJEBGAG_00478	gene	truA_1
+AFJEBGAG_00479	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+AFJEBGAG_00479	gene	ecfT_1
+AFJEBGAG_00480	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+AFJEBGAG_00480	gene	ecfA2_1
+AFJEBGAG_00481	CDS	ecfA1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+AFJEBGAG_00481	gene	ecfA1
+AFJEBGAG_00482	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+AFJEBGAG_00482	gene
+AFJEBGAG_00483	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+AFJEBGAG_00483	gene	eptC_1
+AFJEBGAG_00484	CDS	sbcC	Nuclease SbcCD subunit C
+AFJEBGAG_00484	gene	sbcC
+AFJEBGAG_00485	CDS	slmA	Nucleoid occlusion factor SlmA
+AFJEBGAG_00485	gene	slmA
+AFJEBGAG_00486	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+AFJEBGAG_00486	gene	ddpA_1
+AFJEBGAG_00487	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+AFJEBGAG_00487	gene	tyrS
+AFJEBGAG_00488	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+AFJEBGAG_00488	gene	gloA
+AFJEBGAG_00489	CDS	fliY_2	L-cystine-binding protein FliY
+AFJEBGAG_00489	gene	fliY_2
+AFJEBGAG_00490	CDS	glnP_2	Glutamine transport system permease protein GlnP
+AFJEBGAG_00490	gene	glnP_2
+AFJEBGAG_00491	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+AFJEBGAG_00491	gene	glnQ_2
+AFJEBGAG_00492	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+AFJEBGAG_00492	gene	pgcA
+AFJEBGAG_00493	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+AFJEBGAG_00493	gene	galE
+AFJEBGAG_00494	CDS	gtaB_1	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+AFJEBGAG_00494	gene	gtaB_1
+AFJEBGAG_00495	CDS	rplF	50S ribosomal protein L6
+AFJEBGAG_00495	gene	rplF
+AFJEBGAG_00496	CDS	rplR	50S ribosomal protein L18
+AFJEBGAG_00496	gene	rplR
+AFJEBGAG_00497	CDS	rpsE	30S ribosomal protein S5
+AFJEBGAG_00497	gene	rpsE
+AFJEBGAG_00498	CDS	rpmD	50S ribosomal protein L30
+AFJEBGAG_00498	gene	rpmD
+AFJEBGAG_00499	CDS	rplO	50S ribosomal protein L15
+AFJEBGAG_00499	gene	rplO
+AFJEBGAG_00500	CDS	secY	Protein translocase subunit SecY
+AFJEBGAG_00500	gene	secY
+AFJEBGAG_00501	CDS	adk	2.7.4.3	Adenylate kinase
+AFJEBGAG_00501	gene	adk
+AFJEBGAG_00502	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+AFJEBGAG_00502	gene	map
+AFJEBGAG_00503	CDS	infA	Translation initiation factor IF-1
+AFJEBGAG_00503	gene	infA
+AFJEBGAG_00504	CDS	rpsM	30S ribosomal protein S13
+AFJEBGAG_00504	gene	rpsM
+AFJEBGAG_00505	CDS	rpsK	30S ribosomal protein S11
+AFJEBGAG_00505	gene	rpsK
+AFJEBGAG_00506	CDS	hypothetical protein
+AFJEBGAG_00506	gene
+AFJEBGAG_00507	CDS	Nucleoid-associated protein
+AFJEBGAG_00507	gene
+AFJEBGAG_00508	CDS	recR	Recombination protein RecR
+AFJEBGAG_00508	gene	recR
+AFJEBGAG_00509	CDS	hypothetical protein
+AFJEBGAG_00509	gene
+AFJEBGAG_00510	CDS	dnaJ_2	Chaperone protein DnaJ
+AFJEBGAG_00510	gene	dnaJ_2
+AFJEBGAG_00511	CDS	dnaK	Chaperone protein DnaK
+AFJEBGAG_00511	gene	dnaK
+AFJEBGAG_00512	CDS	grpE	Protein GrpE
+AFJEBGAG_00512	gene	grpE
+AFJEBGAG_00513	CDS	hrcA	Heat-inducible transcription repressor HrcA
+AFJEBGAG_00513	gene	hrcA
+AFJEBGAG_00514	CDS	hypothetical protein
+AFJEBGAG_00514	gene
+AFJEBGAG_00515	CDS	5.1.3.2	UDP-glucose 4-epimerase
+AFJEBGAG_00515	gene
+AFJEBGAG_00516	CDS	cynR_2	HTH-type transcriptional regulator CynR
+AFJEBGAG_00516	gene	cynR_2
+AFJEBGAG_00517	CDS	hypothetical protein
+AFJEBGAG_00517	gene
+AFJEBGAG_00518	CDS	hypothetical protein
+AFJEBGAG_00518	gene
+AFJEBGAG_00519	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+AFJEBGAG_00519	gene	sdcS_2
+AFJEBGAG_00520	CDS	tlyA	Hemolysin A
+AFJEBGAG_00520	gene	tlyA
+AFJEBGAG_00521	CDS	2.5.1.10	Farnesyl diphosphate synthase
+AFJEBGAG_00521	gene
+AFJEBGAG_00522	CDS	xseB	3.1.11.6	Exodeoxyribonuclease 7 small subunit
+AFJEBGAG_00522	gene	xseB
+AFJEBGAG_00523	CDS	xseA	3.1.11.6	Exodeoxyribonuclease 7 large subunit
+AFJEBGAG_00523	gene	xseA
+AFJEBGAG_00524	CDS	tsaD_1	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+AFJEBGAG_00524	gene	tsaD_1
+AFJEBGAG_00525	CDS	nusB	N utilization substance protein B 
+AFJEBGAG_00525	gene	nusB
+AFJEBGAG_00526	CDS	hypothetical protein
+AFJEBGAG_00526	gene
+AFJEBGAG_00527	CDS	Alkaline shock protein 23
+AFJEBGAG_00527	gene
+AFJEBGAG_00528	CDS	efp	Elongation factor P
+AFJEBGAG_00528	gene	efp
+AFJEBGAG_00529	CDS	groL	60 kDa chaperonin
+AFJEBGAG_00529	gene	groL
+AFJEBGAG_00530	CDS	groS	10 kDa chaperonin
+AFJEBGAG_00530	gene	groS
+AFJEBGAG_00531	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+AFJEBGAG_00531	gene	murB_1
+AFJEBGAG_00532	CDS	hypothetical protein
+AFJEBGAG_00532	gene
+AFJEBGAG_00533	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+AFJEBGAG_00533	gene	trmL
+AFJEBGAG_00534	CDS	hypothetical protein
+AFJEBGAG_00534	gene
+AFJEBGAG_00535	CDS	rplS	50S ribosomal protein L19
+AFJEBGAG_00535	gene	rplS
+AFJEBGAG_00536	CDS	sigA_2	RNA polymerase sigma factor SigA
+AFJEBGAG_00536	gene	sigA_2
+AFJEBGAG_00537	CDS	rpsC	30S ribosomal protein S3
+AFJEBGAG_00537	gene	rpsC
+AFJEBGAG_00538	CDS	rplV	50S ribosomal protein L22
+AFJEBGAG_00538	gene	rplV
+AFJEBGAG_00539	CDS	rpsS	30S ribosomal protein S19
+AFJEBGAG_00539	gene	rpsS
+AFJEBGAG_00540	CDS	rplB	50S ribosomal protein L2
+AFJEBGAG_00540	gene	rplB
+AFJEBGAG_00541	CDS	rplW	50S ribosomal protein L23
+AFJEBGAG_00541	gene	rplW
+AFJEBGAG_00542	CDS	rplD	50S ribosomal protein L4
+AFJEBGAG_00542	gene	rplD
+AFJEBGAG_00543	CDS	rplC	50S ribosomal protein L3
+AFJEBGAG_00543	gene	rplC
+AFJEBGAG_00544	CDS	rpsJ	30S ribosomal protein S10
+AFJEBGAG_00544	gene	rpsJ
+AFJEBGAG_00545	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+AFJEBGAG_00545	gene	gyrB
+AFJEBGAG_00546	CDS	hypothetical protein
+AFJEBGAG_00546	gene
+AFJEBGAG_00547	CDS	mleN	Malate-2H(+)/Na(+)-lactate antiporter
+AFJEBGAG_00547	gene	mleN
+AFJEBGAG_00548	CDS	mntP	putative manganese efflux pump MntP
+AFJEBGAG_00548	gene	mntP
+AFJEBGAG_00549	CDS	hypothetical protein
+AFJEBGAG_00549	gene
+AFJEBGAG_00550	CDS	hypothetical protein
+AFJEBGAG_00550	gene
+AFJEBGAG_00551	CDS	purQ	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurQ
+AFJEBGAG_00551	gene	purQ
+AFJEBGAG_00552	CDS	asd	1.2.1.11	Aspartate-semialdehyde dehydrogenase
+AFJEBGAG_00552	gene	asd
+AFJEBGAG_00553	CDS	dapA	4.3.3.7	4-hydroxy-tetrahydrodipicolinate synthase
+AFJEBGAG_00553	gene	dapA
+AFJEBGAG_00554	CDS	hypothetical protein
+AFJEBGAG_00554	gene
+AFJEBGAG_00555	CDS	dapF	5.1.1.7	Diaminopimelate epimerase
+AFJEBGAG_00555	gene	dapF
+AFJEBGAG_00556	CDS	hypothetical protein
+AFJEBGAG_00556	gene
+AFJEBGAG_00557	CDS	hypothetical protein
+AFJEBGAG_00557	gene
+AFJEBGAG_00558	CDS	GTP cyclohydrolase 1 type 2 
+AFJEBGAG_00558	gene
+AFJEBGAG_00559	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+AFJEBGAG_00559	gene	gph
+AFJEBGAG_00560	CDS	sglT	Sodium/glucose cotransporter
+AFJEBGAG_00560	gene	sglT
+AFJEBGAG_00561	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+AFJEBGAG_00561	gene	soj
+AFJEBGAG_00562	CDS	parB	putative chromosome-partitioning protein ParB
+AFJEBGAG_00562	gene	parB
+AFJEBGAG_00563	CDS	hypothetical protein
+AFJEBGAG_00563	gene
+AFJEBGAG_00564	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+AFJEBGAG_00564	gene	mepM
+AFJEBGAG_00565	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+AFJEBGAG_00565	gene	thiE
+AFJEBGAG_00566	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+AFJEBGAG_00566	gene	thiM
+AFJEBGAG_00567	CDS	trxA_2	Thioredoxin
+AFJEBGAG_00567	gene	trxA_2
+AFJEBGAG_00568	tmRNA	ssrA	transfer-messenger RNA, SsrA
+AFJEBGAG_00568	gene	ssrA
+AFJEBGAG_00569	CDS	3.4.11.-	putative aminopeptidase
+AFJEBGAG_00569	gene
+AFJEBGAG_00570	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+AFJEBGAG_00570	gene	rluD_2
+AFJEBGAG_00571	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+AFJEBGAG_00571	gene	lspA
+AFJEBGAG_00572	CDS	yocH_1	Cell wall-binding protein YocH
+AFJEBGAG_00572	gene	yocH_1
+AFJEBGAG_00573	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+AFJEBGAG_00573	gene	nnr
+AFJEBGAG_00574	CDS	comEC_1	ComE operon protein 3
+AFJEBGAG_00574	gene	comEC_1
+AFJEBGAG_00575	CDS	hypothetical protein
+AFJEBGAG_00575	gene
+AFJEBGAG_00576	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+AFJEBGAG_00576	gene	ddh
+AFJEBGAG_00577	tRNA	tRNA-Ser(gct)
+AFJEBGAG_00577	gene
+AFJEBGAG_00578	CDS	hypothetical protein
+AFJEBGAG_00578	gene
+AFJEBGAG_00579	CDS	hypothetical protein
+AFJEBGAG_00579	gene
+AFJEBGAG_00580	CDS	hypothetical protein
+AFJEBGAG_00580	gene
+AFJEBGAG_00581	CDS	fliA	RNA polymerase sigma factor FliA
+AFJEBGAG_00581	gene	fliA
+AFJEBGAG_00582	CDS	hypothetical protein
+AFJEBGAG_00582	gene
+AFJEBGAG_00583	CDS	bamA	Outer membrane protein assembly factor BamA
+AFJEBGAG_00583	gene	bamA
+AFJEBGAG_00584	CDS	hypothetical protein
+AFJEBGAG_00584	gene
+AFJEBGAG_00585	CDS	bioB	2.8.1.6	Biotin synthase
+AFJEBGAG_00585	gene	bioB
+AFJEBGAG_00586	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+AFJEBGAG_00586	gene	coaE_1
+AFJEBGAG_00587	CDS	18 kDa heat shock protein
+AFJEBGAG_00587	gene
+AFJEBGAG_00588	CDS	hypothetical protein
+AFJEBGAG_00588	gene
+AFJEBGAG_00589	CDS	hypothetical protein
+AFJEBGAG_00589	gene
+AFJEBGAG_00590	CDS	msbA	3.6.3.-	Lipid A export ATP-binding/permease protein MsbA
+AFJEBGAG_00590	gene	msbA
+AFJEBGAG_00591	CDS	putative ABC transporter ATP-binding protein
+AFJEBGAG_00591	gene
+AFJEBGAG_00592	CDS	hypothetical protein
+AFJEBGAG_00592	gene
+AFJEBGAG_00593	tRNA	tRNA-Arg(cct)
+AFJEBGAG_00593	gene
+AFJEBGAG_00594	CDS	hypothetical protein
+AFJEBGAG_00594	gene
+AFJEBGAG_00595	CDS	hypothetical protein
+AFJEBGAG_00595	gene
+AFJEBGAG_00596	CDS	sepF_1	Cell division protein SepF
+AFJEBGAG_00596	gene	sepF_1
+AFJEBGAG_00597	CDS	sepF_2	Cell division protein SepF
+AFJEBGAG_00597	gene	sepF_2
+AFJEBGAG_00598	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+AFJEBGAG_00598	gene	proC
+AFJEBGAG_00599	CDS	hypothetical protein
+AFJEBGAG_00599	gene
+AFJEBGAG_00600	CDS	divIVA	Septum site-determining protein DivIVA
+AFJEBGAG_00600	gene	divIVA
+AFJEBGAG_00601	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+AFJEBGAG_00601	gene	rebM
+AFJEBGAG_00602	CDS	rplL	50S ribosomal protein L7/L12
+AFJEBGAG_00602	gene	rplL
+AFJEBGAG_00603	CDS	rplJ	50S ribosomal protein L10
+AFJEBGAG_00603	gene	rplJ
+AFJEBGAG_00604	CDS	rplA	50S ribosomal protein L1
+AFJEBGAG_00604	gene	rplA
+AFJEBGAG_00605	CDS	rplK	50S ribosomal protein L11
+AFJEBGAG_00605	gene	rplK
+AFJEBGAG_00606	CDS	nusG	Transcription termination/antitermination protein NusG
+AFJEBGAG_00606	gene	nusG
+AFJEBGAG_00607	CDS	secE	Protein translocase subunit SecE
+AFJEBGAG_00607	gene	secE
+AFJEBGAG_00608	CDS	rpmG2	50S ribosomal protein L33 2
+AFJEBGAG_00608	gene	rpmG2
+AFJEBGAG_00609	CDS	26 kDa periplasmic immunogenic protein
+AFJEBGAG_00609	gene
+AFJEBGAG_00610	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+AFJEBGAG_00610	gene	rpoA
+AFJEBGAG_00611	CDS	rplQ	50S ribosomal protein L17
+AFJEBGAG_00611	gene	rplQ
+AFJEBGAG_00612	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+AFJEBGAG_00612	gene	polC_1
+AFJEBGAG_00613	CDS	ribN	Riboflavin transporter
+AFJEBGAG_00613	gene	ribN
+AFJEBGAG_00614	CDS	hypothetical protein
+AFJEBGAG_00614	gene
+AFJEBGAG_00615	CDS	hypothetical protein
+AFJEBGAG_00615	gene
+AFJEBGAG_00616	tRNA	tRNA-Ser(tga)
+AFJEBGAG_00616	gene
+AFJEBGAG_00617	CDS	hypothetical protein
+AFJEBGAG_00617	gene
+AFJEBGAG_00618	CDS	hypothetical protein
+AFJEBGAG_00618	gene
+AFJEBGAG_00619	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+AFJEBGAG_00619	gene	eptC_2
+AFJEBGAG_00620	CDS	hypothetical protein
+AFJEBGAG_00620	gene
+AFJEBGAG_00621	CDS	epsJ	2.4.-.-	putative glycosyltransferase EpsJ
+AFJEBGAG_00621	gene	epsJ
+AFJEBGAG_00622	CDS	hypothetical protein
+AFJEBGAG_00622	gene
+AFJEBGAG_00623	CDS	hypothetical protein
+AFJEBGAG_00623	gene
+AFJEBGAG_00624	CDS	hypothetical protein
+AFJEBGAG_00624	gene
+AFJEBGAG_00625	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+AFJEBGAG_00625	gene	frdA
+AFJEBGAG_00626	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+AFJEBGAG_00626	gene	frdB
+AFJEBGAG_00627	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+AFJEBGAG_00627	gene	apbE_2
+AFJEBGAG_00628	CDS	hypothetical protein
+AFJEBGAG_00628	gene
+AFJEBGAG_00629	CDS	hypothetical protein
+AFJEBGAG_00629	gene
+AFJEBGAG_00630	CDS	tadA	3.5.4.33	tRNA-specific adenosine deaminase
+AFJEBGAG_00630	gene	tadA
+AFJEBGAG_00631	tRNA	tRNA-Ser(cga)
+AFJEBGAG_00631	gene
+AFJEBGAG_00632	CDS	hypothetical protein
+AFJEBGAG_00632	gene
+AFJEBGAG_00633	CDS	rpmA	50S ribosomal protein L27
+AFJEBGAG_00633	gene	rpmA
+AFJEBGAG_00634	CDS	hypothetical protein
+AFJEBGAG_00634	gene
+AFJEBGAG_00635	CDS	rplU	50S ribosomal protein L21
+AFJEBGAG_00635	gene	rplU
+AFJEBGAG_00636	CDS	speH	4.1.1.50	S-adenosylmethionine decarboxylase proenzyme
+AFJEBGAG_00636	gene	speH
+AFJEBGAG_00637	CDS	pheT	6.1.1.20	Phenylalanine--tRNA ligase beta subunit
+AFJEBGAG_00637	gene	pheT
+AFJEBGAG_00638	CDS	hypothetical protein
+AFJEBGAG_00638	gene
+AFJEBGAG_00639	CDS	recF	DNA replication and repair protein RecF
+AFJEBGAG_00639	gene	recF
+AFJEBGAG_00640	CDS	yhaO	putative metallophosphoesterase YhaO
+AFJEBGAG_00640	gene	yhaO
+AFJEBGAG_00641	CDS	hycE	Formate hydrogenlyase subunit 5
+AFJEBGAG_00641	gene	hycE
+AFJEBGAG_00642	CDS	hypothetical protein
+AFJEBGAG_00642	gene
+AFJEBGAG_00643	CDS	hycG	Formate hydrogenlyase subunit 7
+AFJEBGAG_00643	gene	hycG
+AFJEBGAG_00644	CDS	hycD	Formate hydrogenlyase subunit 4
+AFJEBGAG_00644	gene	hycD
+AFJEBGAG_00645	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+AFJEBGAG_00645	gene	mnhA1
+AFJEBGAG_00646	CDS	hypothetical protein
+AFJEBGAG_00646	gene
+AFJEBGAG_00647	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+AFJEBGAG_00647	gene	fprA1
+AFJEBGAG_00648	CDS	mexA	Multidrug resistance protein MexA
+AFJEBGAG_00648	gene	mexA
+AFJEBGAG_00649	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+AFJEBGAG_00649	gene
+AFJEBGAG_00650	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+AFJEBGAG_00650	gene	ogt
+AFJEBGAG_00651	CDS	hypothetical protein
+AFJEBGAG_00651	gene
+AFJEBGAG_00652	CDS	hypothetical protein
+AFJEBGAG_00652	gene
+AFJEBGAG_00653	CDS	3.4.24.76	Flavastacin
+AFJEBGAG_00653	gene
+AFJEBGAG_00654	CDS	xerC_1	Tyrosine recombinase XerC
+AFJEBGAG_00654	gene	xerC_1
+AFJEBGAG_00655	CDS	xerC_2	Tyrosine recombinase XerC
+AFJEBGAG_00655	gene	xerC_2
+AFJEBGAG_00656	CDS	atpC	ATP synthase epsilon chain
+AFJEBGAG_00656	gene	atpC
+AFJEBGAG_00657	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+AFJEBGAG_00657	gene	atpD
+AFJEBGAG_00658	CDS	atpG	ATP synthase gamma chain
+AFJEBGAG_00658	gene	atpG
+AFJEBGAG_00659	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+AFJEBGAG_00659	gene	atpA
+AFJEBGAG_00660	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+AFJEBGAG_00660	gene	atpH
+AFJEBGAG_00661	CDS	hypothetical protein
+AFJEBGAG_00661	gene
+AFJEBGAG_00662	CDS	slpA	S-layer protein SlpA
+AFJEBGAG_00662	gene	slpA
+AFJEBGAG_00663	CDS	hypothetical protein
+AFJEBGAG_00663	gene
+AFJEBGAG_00664	CDS	hypothetical protein
+AFJEBGAG_00664	gene
+AFJEBGAG_00665	CDS	era	GTPase Era
+AFJEBGAG_00665	gene	era
+AFJEBGAG_00666	CDS	cdd	3.5.4.5	Cytidine deaminase
+AFJEBGAG_00666	gene	cdd
+AFJEBGAG_00667	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+AFJEBGAG_00667	gene	ybeY
+AFJEBGAG_00668	CDS	PhoH-like protein
+AFJEBGAG_00668	gene
+AFJEBGAG_00669	CDS	hypothetical protein
+AFJEBGAG_00669	gene
+AFJEBGAG_00670	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+AFJEBGAG_00670	gene	cnrA
+AFJEBGAG_00671	CDS	Putative universal stress protein
+AFJEBGAG_00671	gene
+AFJEBGAG_00672	CDS	Putative universal stress protein
+AFJEBGAG_00672	gene
+AFJEBGAG_00673	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+AFJEBGAG_00673	gene	teaD
+AFJEBGAG_00674	CDS	typA	GTP-binding protein TypA/BipA
+AFJEBGAG_00674	gene	typA
+AFJEBGAG_00675	CDS	ldh	1.1.1.27	L-lactate dehydrogenase
+AFJEBGAG_00675	gene	ldh
+AFJEBGAG_00676	CDS	hypothetical protein
+AFJEBGAG_00676	gene
+AFJEBGAG_00677	CDS	putative transcriptional regulatory protein/MSMEI_2866
+AFJEBGAG_00677	gene
+AFJEBGAG_00678	CDS	hypothetical protein
+AFJEBGAG_00678	gene
+AFJEBGAG_00679	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+AFJEBGAG_00679	gene	trmD
+AFJEBGAG_00680	CDS	rimM	Ribosome maturation factor RimM
+AFJEBGAG_00680	gene	rimM
+AFJEBGAG_00681	CDS	hypothetical protein
+AFJEBGAG_00681	gene
+AFJEBGAG_00682	CDS	hypothetical protein
+AFJEBGAG_00682	gene
+AFJEBGAG_00683	CDS	rpsP	30S ribosomal protein S16
+AFJEBGAG_00683	gene	rpsP
+AFJEBGAG_00684	CDS	ffh	Signal recognition particle protein
+AFJEBGAG_00684	gene	ffh
+AFJEBGAG_00685	CDS	hypothetical protein
+AFJEBGAG_00685	gene
+AFJEBGAG_00686	CDS	hypothetical protein
+AFJEBGAG_00686	gene
+AFJEBGAG_00687	CDS	hypothetical protein
+AFJEBGAG_00687	gene
+AFJEBGAG_00688	CDS	hypothetical protein
+AFJEBGAG_00688	gene
+AFJEBGAG_00689	CDS	hypothetical protein
+AFJEBGAG_00689	gene
+AFJEBGAG_00690	CDS	hypothetical protein
+AFJEBGAG_00690	gene
+AFJEBGAG_00691	CDS	hypothetical protein
+AFJEBGAG_00691	gene
+AFJEBGAG_00692	CDS	hypothetical protein
+AFJEBGAG_00692	gene
+AFJEBGAG_00693	CDS	hypothetical protein
+AFJEBGAG_00693	gene
+AFJEBGAG_00694	CDS	hypothetical protein
+AFJEBGAG_00694	gene
+AFJEBGAG_00695	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+AFJEBGAG_00695	gene	phoR_1
+AFJEBGAG_00696	CDS	tcrA	Transcriptional regulatory protein TcrA
+AFJEBGAG_00696	gene	tcrA
+AFJEBGAG_00697	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+AFJEBGAG_00697	gene	ywaC
+AFJEBGAG_00698	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+AFJEBGAG_00698	gene	upp
+AFJEBGAG_00699	CDS	hypothetical protein
+AFJEBGAG_00699	gene
+AFJEBGAG_00700	CDS	potE_2	Putrescine transporter PotE
+AFJEBGAG_00700	gene	potE_2
+AFJEBGAG_00701	CDS	hypothetical protein
+AFJEBGAG_00701	gene
+AFJEBGAG_00702	CDS	greA	Transcription elongation factor GreA
+AFJEBGAG_00702	gene	greA
+AFJEBGAG_00703	CDS	hypothetical protein
+AFJEBGAG_00703	gene
+AFJEBGAG_00704	CDS	hypothetical protein
+AFJEBGAG_00704	gene
+AFJEBGAG_00705	CDS	nfo	3.1.21.2	putative endonuclease 4
+AFJEBGAG_00705	gene	nfo
+AFJEBGAG_00706	CDS	hypothetical protein
+AFJEBGAG_00706	gene
+AFJEBGAG_00707	CDS	hypothetical protein
+AFJEBGAG_00707	gene
+AFJEBGAG_00708	CDS	tal	2.2.1.2	Transaldolase
+AFJEBGAG_00708	gene	tal
+AFJEBGAG_00709	CDS	hypothetical protein
+AFJEBGAG_00709	gene
+AFJEBGAG_00710	CDS	uvrB	UvrABC system protein B
+AFJEBGAG_00710	gene	uvrB
+AFJEBGAG_00711	CDS	hypothetical protein
+AFJEBGAG_00711	gene
+AFJEBGAG_00712	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+AFJEBGAG_00712	gene	gatB
+AFJEBGAG_00713	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+AFJEBGAG_00713	gene	gatA
+AFJEBGAG_00714	CDS	uidB	Glucuronide carrier protein 
+AFJEBGAG_00714	gene	uidB
+AFJEBGAG_00715	CDS	hypothetical protein
+AFJEBGAG_00715	gene
+AFJEBGAG_00716	CDS	yjmB	putative symporter YjmB
+AFJEBGAG_00716	gene	yjmB
+AFJEBGAG_00717	CDS	4.3.2.3	Ureidoglycolate lyase
+AFJEBGAG_00717	gene
+AFJEBGAG_00718	CDS	leuS	6.1.1.4	Leucine--tRNA ligase
+AFJEBGAG_00718	gene	leuS
+AFJEBGAG_00719	CDS	ydhD	3.2.-.-	Putative sporulation-specific glycosylase YdhD
+AFJEBGAG_00719	gene	ydhD
+AFJEBGAG_00720	CDS	hypothetical protein
+AFJEBGAG_00720	gene
+AFJEBGAG_00721	CDS	hypothetical protein
+AFJEBGAG_00721	gene
+AFJEBGAG_00722	CDS	gppA_1	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+AFJEBGAG_00722	gene	gppA_1
+AFJEBGAG_00723	CDS	ppk	2.7.4.1	Polyphosphate kinase
+AFJEBGAG_00723	gene	ppk
+AFJEBGAG_00724	CDS	hypothetical protein
+AFJEBGAG_00724	gene
+AFJEBGAG_00725	CDS	hypothetical protein
+AFJEBGAG_00725	gene
+AFJEBGAG_00726	CDS	hypothetical protein
+AFJEBGAG_00726	gene
+AFJEBGAG_00727	CDS	mrgA	Metalloregulation DNA-binding stress protein
+AFJEBGAG_00727	gene	mrgA
+AFJEBGAG_00728	CDS	rhaS	HTH-type transcriptional activator RhaS
+AFJEBGAG_00728	gene	rhaS
+AFJEBGAG_00729	CDS	gltP	Proton/glutamate-aspartate symporter
+AFJEBGAG_00729	gene	gltP
+AFJEBGAG_00730	CDS	hypothetical protein
+AFJEBGAG_00730	gene
+AFJEBGAG_00731	CDS	perR_1	Peroxide operon regulator
+AFJEBGAG_00731	gene	perR_1
+AFJEBGAG_00732	CDS	hypothetical protein
+AFJEBGAG_00732	gene
+AFJEBGAG_00733	CDS	hypothetical protein
+AFJEBGAG_00733	gene
+AFJEBGAG_00734	CDS	hypothetical protein
+AFJEBGAG_00734	gene
+AFJEBGAG_00735	CDS	hypothetical protein
+AFJEBGAG_00735	gene
+AFJEBGAG_00736	CDS	hypothetical protein
+AFJEBGAG_00736	gene
+AFJEBGAG_00737	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+AFJEBGAG_00737	gene	ftnA
+AFJEBGAG_00738	CDS	der	GTPase Der
+AFJEBGAG_00738	gene	der
+AFJEBGAG_00739	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+AFJEBGAG_00739	gene	plsY
+AFJEBGAG_00740	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+AFJEBGAG_00740	gene	gpsA
+AFJEBGAG_00741	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+AFJEBGAG_00741	gene	rsmD
+AFJEBGAG_00742	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+AFJEBGAG_00742	gene	nrdZ
+AFJEBGAG_00743	CDS	adh_1	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+AFJEBGAG_00743	gene	adh_1
+AFJEBGAG_00744	CDS	modB_1	Molybdenum transport system permease protein ModB
+AFJEBGAG_00744	gene	modB_1
+AFJEBGAG_00745	CDS	hypothetical protein
+AFJEBGAG_00745	gene
+AFJEBGAG_00746	CDS	hypothetical protein
+AFJEBGAG_00746	gene
+AFJEBGAG_00747	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+AFJEBGAG_00747	gene	gcdB_1
+AFJEBGAG_00748	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+AFJEBGAG_00748	gene	dsbD
+AFJEBGAG_00749	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+AFJEBGAG_00749	gene	msrAB_1
+AFJEBGAG_00750	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+AFJEBGAG_00750	gene	msrAB_2
+AFJEBGAG_00751	CDS	hypothetical protein
+AFJEBGAG_00751	gene
+AFJEBGAG_00752	CDS	hypothetical protein
+AFJEBGAG_00752	gene
+AFJEBGAG_00753	CDS	mshD	2.3.1.189	Mycothiol acetyltransferase
+AFJEBGAG_00753	gene	mshD
+AFJEBGAG_00754	CDS	tetM	Tetracycline resistance protein TetM from transposon TnFO1
+AFJEBGAG_00754	gene	tetM
+AFJEBGAG_00755	CDS	dnaE2	2.7.7.7	Error-prone DNA polymerase
+AFJEBGAG_00755	gene	dnaE2
+AFJEBGAG_00756	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+AFJEBGAG_00756	gene	carD
+AFJEBGAG_00757	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+AFJEBGAG_00757	gene	carE
+AFJEBGAG_00758	CDS	dat	2.6.1.21	D-alanine aminotransferase
+AFJEBGAG_00758	gene	dat
+AFJEBGAG_00759	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+AFJEBGAG_00759	gene	ruvC
+AFJEBGAG_00760	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+AFJEBGAG_00760	gene	ruvA
+AFJEBGAG_00761	CDS	hypothetical protein
+AFJEBGAG_00761	gene
+AFJEBGAG_00762	CDS	pbpF	Penicillin-binding protein 1F
+AFJEBGAG_00762	gene	pbpF
+AFJEBGAG_00763	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+AFJEBGAG_00763	gene	dcuB
+AFJEBGAG_00764	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+AFJEBGAG_00764	gene	fabM
+AFJEBGAG_00765	CDS	hypothetical protein
+AFJEBGAG_00765	gene
+AFJEBGAG_00766	CDS	hypothetical protein
+AFJEBGAG_00766	gene
+AFJEBGAG_00767	CDS	hypothetical protein
+AFJEBGAG_00767	gene
+AFJEBGAG_00768	CDS	hypothetical protein
+AFJEBGAG_00768	gene
+AFJEBGAG_00769	CDS	hypothetical protein
+AFJEBGAG_00769	gene
+AFJEBGAG_00770	CDS	hypothetical protein
+AFJEBGAG_00770	gene
+AFJEBGAG_00771	CDS	hypothetical protein
+AFJEBGAG_00771	gene
+AFJEBGAG_00772	CDS	hypothetical protein
+AFJEBGAG_00772	gene
+AFJEBGAG_00773	CDS	hypothetical protein
+AFJEBGAG_00773	gene
+AFJEBGAG_00774	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+AFJEBGAG_00774	gene	lpxD
+AFJEBGAG_00775	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+AFJEBGAG_00775	gene
+AFJEBGAG_00776	CDS	hypothetical protein
+AFJEBGAG_00776	gene
+AFJEBGAG_00777	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+AFJEBGAG_00777	gene	coaD
+AFJEBGAG_00778	CDS	hypothetical protein
+AFJEBGAG_00778	gene
+AFJEBGAG_00779	CDS	comEA	ComE operon protein 1
+AFJEBGAG_00779	gene	comEA
+AFJEBGAG_00780	CDS	comEC_2	ComE operon protein 3
+AFJEBGAG_00780	gene	comEC_2
+AFJEBGAG_00781	CDS	hypothetical protein
+AFJEBGAG_00781	gene
+AFJEBGAG_00782	CDS	hypothetical protein
+AFJEBGAG_00782	gene
+AFJEBGAG_00783	CDS	hypothetical protein
+AFJEBGAG_00783	gene
+AFJEBGAG_00784	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+AFJEBGAG_00784	gene	oppF_2
+AFJEBGAG_00785	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+AFJEBGAG_00785	gene	oppD_3
+AFJEBGAG_00786	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+AFJEBGAG_00786	gene	ddpA_2
+AFJEBGAG_00787	CDS	hypothetical protein
+AFJEBGAG_00787	gene
+AFJEBGAG_00788	CDS	pepT	3.4.11.4	Peptidase T
+AFJEBGAG_00788	gene	pepT
+AFJEBGAG_00789	CDS	dinB	2.7.7.7	DNA polymerase IV
+AFJEBGAG_00789	gene	dinB
+AFJEBGAG_00790	CDS	hypothetical protein
+AFJEBGAG_00790	gene
+AFJEBGAG_00791	CDS	sdpR	Transcriptional repressor SdpR
+AFJEBGAG_00791	gene	sdpR
+AFJEBGAG_00792	CDS	hypothetical protein
+AFJEBGAG_00792	gene
+AFJEBGAG_00793	tRNA	tRNA-Leu(caa)
+AFJEBGAG_00793	gene
+AFJEBGAG_00794	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+AFJEBGAG_00794	gene	amaA
+AFJEBGAG_00795	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+AFJEBGAG_00795	gene	cshE
+AFJEBGAG_00796	CDS	hypothetical protein
+AFJEBGAG_00796	gene
+AFJEBGAG_00797	CDS	hrtA	3.6.3.-	Putative hemin import ATP-binding protein HrtA
+AFJEBGAG_00797	gene	hrtA
+AFJEBGAG_00798	CDS	rpsO	30S ribosomal protein S15
+AFJEBGAG_00798	gene	rpsO
+AFJEBGAG_00799	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+AFJEBGAG_00799	gene	pnp
+AFJEBGAG_00800	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+AFJEBGAG_00800	gene	dut
+AFJEBGAG_00801	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+AFJEBGAG_00801	gene	act
+AFJEBGAG_00802	CDS	hypothetical protein
+AFJEBGAG_00802	gene
+AFJEBGAG_00803	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+AFJEBGAG_00803	gene	ykoC
+AFJEBGAG_00804	CDS	ecfA3	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA3
+AFJEBGAG_00804	gene	ecfA3
+AFJEBGAG_00805	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+AFJEBGAG_00805	gene	mftC
+AFJEBGAG_00806	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+AFJEBGAG_00806	gene	cobN
+AFJEBGAG_00807	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+AFJEBGAG_00807	gene	fumC
+AFJEBGAG_00808	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+AFJEBGAG_00808	gene	murB_2
+AFJEBGAG_00809	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+AFJEBGAG_00809	gene	ruvB
+AFJEBGAG_00810	CDS	hypothetical protein
+AFJEBGAG_00810	gene
+AFJEBGAG_00811	CDS	lytB	Amidase enhancer
+AFJEBGAG_00811	gene	lytB
+AFJEBGAG_00812	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+AFJEBGAG_00812	gene	queA
+AFJEBGAG_00813	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+AFJEBGAG_00813	gene	tgt
+AFJEBGAG_00814	CDS	gltX_2	6.1.1.17	Glutamate--tRNA ligase
+AFJEBGAG_00814	gene	gltX_2
+AFJEBGAG_00815	CDS	mraZ	Transcriptional regulator MraZ
+AFJEBGAG_00815	gene	mraZ
+AFJEBGAG_00816	CDS	rsmH	2.1.1.199	Ribosomal RNA small subunit methyltransferase H
+AFJEBGAG_00816	gene	rsmH
+AFJEBGAG_00817	CDS	ftsL_2	Cell division protein FtsL
+AFJEBGAG_00817	gene	ftsL_2
+AFJEBGAG_00818	CDS	hypothetical protein
+AFJEBGAG_00818	gene
+AFJEBGAG_00819	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+AFJEBGAG_00819	gene	brnQ
+AFJEBGAG_00820	CDS	corA	Cobalt/magnesium transport protein CorA
+AFJEBGAG_00820	gene	corA
+AFJEBGAG_00821	CDS	hypothetical protein
+AFJEBGAG_00821	gene
+AFJEBGAG_00822	CDS	hypothetical protein
+AFJEBGAG_00822	gene
+AFJEBGAG_00823	CDS	hypothetical protein
+AFJEBGAG_00823	gene
+AFJEBGAG_00824	CDS	hypothetical protein
+AFJEBGAG_00824	gene
+AFJEBGAG_00825	CDS	hypothetical protein
+AFJEBGAG_00825	gene
+AFJEBGAG_00826	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+AFJEBGAG_00826	gene	polC_2
+AFJEBGAG_00827	CDS	hypothetical protein
+AFJEBGAG_00827	gene
+AFJEBGAG_00828	CDS	ndhI	1.6.5.-	NAD(P)H-quinone oxidoreductase subunit I
+AFJEBGAG_00828	gene	ndhI
+AFJEBGAG_00829	CDS	hypA	hydrogenase nickel incorporation protein HypA
+AFJEBGAG_00829	gene	hypA
+AFJEBGAG_00830	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+AFJEBGAG_00830	gene	hypB
+AFJEBGAG_00831	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+AFJEBGAG_00831	gene	hypF
+AFJEBGAG_00832	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+AFJEBGAG_00832	gene	hypC
+AFJEBGAG_00833	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+AFJEBGAG_00833	gene	ftsW
+AFJEBGAG_00834	CDS	hypothetical protein
+AFJEBGAG_00834	gene
+AFJEBGAG_00835	CDS	hypothetical protein
+AFJEBGAG_00835	gene
+AFJEBGAG_00836	CDS	hypothetical protein
+AFJEBGAG_00836	gene
+AFJEBGAG_00837	CDS	hypothetical protein
+AFJEBGAG_00837	gene
+AFJEBGAG_00838	CDS	argH	4.3.2.1	Argininosuccinate lyase
+AFJEBGAG_00838	gene	argH
+AFJEBGAG_00839	CDS	hypothetical protein
+AFJEBGAG_00839	gene
+AFJEBGAG_00840	CDS	hypothetical protein
+AFJEBGAG_00840	gene
+AFJEBGAG_00841	CDS	hypothetical protein
+AFJEBGAG_00841	gene
+AFJEBGAG_00842	CDS	hypothetical protein
+AFJEBGAG_00842	gene
+AFJEBGAG_00843	CDS	gspF	Putative type II secretion system protein F
+AFJEBGAG_00843	gene	gspF
+AFJEBGAG_00844	CDS	pilT	Twitching mobility protein
+AFJEBGAG_00844	gene	pilT
+AFJEBGAG_00845	CDS	gspE	Putative type II secretion system protein E
+AFJEBGAG_00845	gene	gspE
+AFJEBGAG_00846	CDS	mshA_1	2.4.1.250	D-inositol 3-phosphate glycosyltransferase
+AFJEBGAG_00846	gene	mshA_1
+AFJEBGAG_00847	CDS	2.3.1.-	Putative acetyltransferase
+AFJEBGAG_00847	gene
+AFJEBGAG_00848	CDS	mshA_2	2.4.1.250	D-inositol 3-phosphate glycosyltransferase
+AFJEBGAG_00848	gene	mshA_2
+AFJEBGAG_00849	CDS	wbbL	2.4.1.289	N-acetylglucosaminyl-diphospho-decaprenol L-rhamnosyltransferase
+AFJEBGAG_00849	gene	wbbL
+AFJEBGAG_00850	CDS	hypothetical protein
+AFJEBGAG_00850	gene
+AFJEBGAG_00851	CDS	regX3	Sensory transduction protein regX3
+AFJEBGAG_00851	gene	regX3
+AFJEBGAG_00852	CDS	nikE_2	3.6.3.24	Nickel import ATP-binding protein NikE
+AFJEBGAG_00852	gene	nikE_2
+AFJEBGAG_00853	CDS	oppD_4	Oligopeptide transport ATP-binding protein OppD
+AFJEBGAG_00853	gene	oppD_4
+AFJEBGAG_00854	CDS	oppC	Oligopeptide transport system permease protein OppC
+AFJEBGAG_00854	gene	oppC
+AFJEBGAG_00855	CDS	dppB	Dipeptide transport system permease protein DppB
+AFJEBGAG_00855	gene	dppB
+AFJEBGAG_00856	CDS	hypothetical protein
+AFJEBGAG_00856	gene
+AFJEBGAG_00857	CDS	ykoD_1	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+AFJEBGAG_00857	gene	ykoD_1
+AFJEBGAG_00858	CDS	virF	Virulence regulon transcriptional activator VirF
+AFJEBGAG_00858	gene	virF
+AFJEBGAG_00859	CDS	cydD	ATP-binding/permease protein CydD
+AFJEBGAG_00859	gene	cydD
+AFJEBGAG_00860	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+AFJEBGAG_00860	gene
+AFJEBGAG_00861	CDS	hypothetical protein
+AFJEBGAG_00861	gene
+AFJEBGAG_00862	CDS	hmuU_1	Hemin transport system permease protein HmuU
+AFJEBGAG_00862	gene	hmuU_1
+AFJEBGAG_00863	CDS	yhfQ	Putative ABC transporter substrate-binding lipoprotein YhfQ
+AFJEBGAG_00863	gene	yhfQ
+AFJEBGAG_00864	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+AFJEBGAG_00864	gene	esiB_1
+AFJEBGAG_00865	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+AFJEBGAG_00865	gene	korB
+AFJEBGAG_00866	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+AFJEBGAG_00866	gene	korA
+AFJEBGAG_00867	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+AFJEBGAG_00867	gene	rlmH
+AFJEBGAG_00868	CDS	guaB	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+AFJEBGAG_00868	gene	guaB
+AFJEBGAG_00869	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+AFJEBGAG_00869	gene	murAA
+AFJEBGAG_00870	CDS	mreB_1	Rod shape-determining protein MreB
+AFJEBGAG_00870	gene	mreB_1
+AFJEBGAG_00871	CDS	hypothetical protein
+AFJEBGAG_00871	gene
+AFJEBGAG_00872	CDS	hypothetical protein
+AFJEBGAG_00872	gene
+AFJEBGAG_00873	CDS	tetO_1	Tetracycline resistance protein TetO
+AFJEBGAG_00873	gene	tetO_1
+AFJEBGAG_00874	CDS	immR	HTH-type transcriptional regulator ImmR
+AFJEBGAG_00874	gene	immR
+AFJEBGAG_00875	CDS	hypothetical protein
+AFJEBGAG_00875	gene
+AFJEBGAG_00876	CDS	hypothetical protein
+AFJEBGAG_00876	gene
+AFJEBGAG_00877	CDS	2.7.1.176	Toxin zeta
+AFJEBGAG_00877	gene
+AFJEBGAG_00878	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+AFJEBGAG_00878	gene	queG
+AFJEBGAG_00879	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+AFJEBGAG_00879	gene	polC_3
+AFJEBGAG_00880	CDS	hypothetical protein
+AFJEBGAG_00880	gene
+AFJEBGAG_00881	CDS	hypothetical protein
+AFJEBGAG_00881	gene
+AFJEBGAG_00882	CDS	hypothetical protein
+AFJEBGAG_00882	gene
+AFJEBGAG_00883	CDS	hypothetical protein
+AFJEBGAG_00883	gene
+AFJEBGAG_00884	CDS	hypothetical protein
+AFJEBGAG_00884	gene
+AFJEBGAG_00885	CDS	cas3	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+AFJEBGAG_00885	gene	cas3
+AFJEBGAG_00886	CDS	csy1	CRISPR-associated protein Csy1
+AFJEBGAG_00886	gene	csy1
+AFJEBGAG_00887	CDS	Leu/Ile/Val-binding protein 
+AFJEBGAG_00887	gene
+AFJEBGAG_00888	CDS	ansB	3.5.1.1	L-asparaginase 2
+AFJEBGAG_00888	gene	ansB
+AFJEBGAG_00889	tRNA	tRNA-Cys(gca)
+AFJEBGAG_00889	gene
+AFJEBGAG_00890	CDS	tuf_1	Elongation factor Tu
+AFJEBGAG_00890	gene	tuf_1
+AFJEBGAG_00891	CDS	hypothetical protein
+AFJEBGAG_00891	gene
+AFJEBGAG_00892	CDS	bglB	3.2.1.21	Thermostable beta-glucosidase B
+AFJEBGAG_00892	gene	bglB
+AFJEBGAG_00893	CDS	hypothetical protein
+AFJEBGAG_00893	gene
+AFJEBGAG_00894	CDS	urdA	1.3.99.33	Urocanate reductase
+AFJEBGAG_00894	gene	urdA
+AFJEBGAG_00895	CDS	hypothetical protein
+AFJEBGAG_00895	gene
+AFJEBGAG_00896	CDS	yccM	Putative electron transport protein YccM
+AFJEBGAG_00896	gene	yccM
+AFJEBGAG_00897	CDS	hypothetical protein
+AFJEBGAG_00897	gene
+AFJEBGAG_00898	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+AFJEBGAG_00898	gene	hemC
+AFJEBGAG_00899	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+AFJEBGAG_00899	gene	nasF
+AFJEBGAG_00900	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+AFJEBGAG_00900	gene	hemB
+AFJEBGAG_00901	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+AFJEBGAG_00901	gene	hemL
+AFJEBGAG_00902	CDS	hypothetical protein
+AFJEBGAG_00902	gene
+AFJEBGAG_00903	CDS	hypothetical protein
+AFJEBGAG_00903	gene
+AFJEBGAG_00904	CDS	hypothetical protein
+AFJEBGAG_00904	gene
+AFJEBGAG_00905	CDS	hypothetical protein
+AFJEBGAG_00905	gene
+AFJEBGAG_00906	CDS	ytrB	ABC transporter ATP-binding protein YtrB
+AFJEBGAG_00906	gene	ytrB
+AFJEBGAG_00907	CDS	hypothetical protein
+AFJEBGAG_00907	gene
+AFJEBGAG_00908	CDS	hypothetical protein
+AFJEBGAG_00908	gene
+AFJEBGAG_00909	CDS	hypothetical protein
+AFJEBGAG_00909	gene
+AFJEBGAG_00910	CDS	hypothetical protein
+AFJEBGAG_00910	gene
+AFJEBGAG_00911	CDS	rnj	3.1.-.-	Ribonuclease J
+AFJEBGAG_00911	gene	rnj
+AFJEBGAG_00912	CDS	Putative universal stress protein
+AFJEBGAG_00912	gene
+AFJEBGAG_00913	CDS	rlmB	2.1.1.185	23S rRNA (guanosine-2'-O-)-methyltransferase RlmB
+AFJEBGAG_00913	gene	rlmB
+AFJEBGAG_00914	CDS	hypothetical protein
+AFJEBGAG_00914	gene
+AFJEBGAG_00915	CDS	secG	putative protein-export membrane protein SecG
+AFJEBGAG_00915	gene	secG
+AFJEBGAG_00916	CDS	rnr	3.1.13.1	Ribonuclease R
+AFJEBGAG_00916	gene	rnr
+AFJEBGAG_00917	CDS	smpB	SsrA-binding protein
+AFJEBGAG_00917	gene	smpB
+AFJEBGAG_00918	CDS	hypothetical protein
+AFJEBGAG_00918	gene
+AFJEBGAG_00919	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+AFJEBGAG_00919	gene	opuBA_2
+AFJEBGAG_00920	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+AFJEBGAG_00920	gene	livF
+AFJEBGAG_00921	CDS	hypothetical protein
+AFJEBGAG_00921	gene
+AFJEBGAG_00922	CDS	rpmH	50S ribosomal protein L34
+AFJEBGAG_00922	gene	rpmH
+AFJEBGAG_00923	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+AFJEBGAG_00923	gene	rnpA
+AFJEBGAG_00924	CDS	yidD	Putative membrane protein insertion efficiency factor
+AFJEBGAG_00924	gene	yidD
+AFJEBGAG_00925	CDS	hypothetical protein
+AFJEBGAG_00925	gene
+AFJEBGAG_00926	CDS	hypothetical protein
+AFJEBGAG_00926	gene
+AFJEBGAG_00927	CDS	polA	2.7.7.7	DNA polymerase I
+AFJEBGAG_00927	gene	polA
+AFJEBGAG_00928	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+AFJEBGAG_00928	gene	coaE_2
+AFJEBGAG_00929	CDS	hypothetical protein
+AFJEBGAG_00929	gene
+AFJEBGAG_00930	CDS	hypothetical protein
+AFJEBGAG_00930	gene
+AFJEBGAG_00931	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+AFJEBGAG_00931	gene	deoD
+AFJEBGAG_00932	CDS	hypothetical protein
+AFJEBGAG_00932	gene
+AFJEBGAG_00933	CDS	Gluconeogenesis factor
+AFJEBGAG_00933	gene
+AFJEBGAG_00934	CDS	yvcJ	Nucleotide-binding protein YvcJ
+AFJEBGAG_00934	gene	yvcJ
+AFJEBGAG_00935	CDS	yidA	3.1.3.23	Sugar phosphatase YidA
+AFJEBGAG_00935	gene	yidA
+AFJEBGAG_00936	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+AFJEBGAG_00936	gene	truA_2
+AFJEBGAG_00937	CDS	hypothetical protein
+AFJEBGAG_00937	gene
+AFJEBGAG_00938	CDS	rd	1.-.-.-	Rubredoxin
+AFJEBGAG_00938	gene	rd
+AFJEBGAG_00939	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+AFJEBGAG_00939	gene	dfx
+AFJEBGAG_00940	CDS	cfiA	6.4.1.7	2-oxoglutarate carboxylase large subunit
+AFJEBGAG_00940	gene	cfiA
+AFJEBGAG_00941	CDS	hypothetical protein
+AFJEBGAG_00941	gene
+AFJEBGAG_00942	CDS	hypothetical protein
+AFJEBGAG_00942	gene
+AFJEBGAG_00943	CDS	hypothetical protein
+AFJEBGAG_00943	gene
+AFJEBGAG_00944	CDS	hypothetical protein
+AFJEBGAG_00944	gene
+AFJEBGAG_00945	CDS	hypothetical protein
+AFJEBGAG_00945	gene
+AFJEBGAG_00946	CDS	hypothetical protein
+AFJEBGAG_00946	gene
+AFJEBGAG_00947	CDS	hypothetical protein
+AFJEBGAG_00947	gene
+AFJEBGAG_00948	CDS	hypothetical protein
+AFJEBGAG_00948	gene
+AFJEBGAG_00949	CDS	hypothetical protein
+AFJEBGAG_00949	gene
+AFJEBGAG_00950	CDS	tetO_2	Tetracycline resistance protein TetO
+AFJEBGAG_00950	gene	tetO_2
+AFJEBGAG_00951	CDS	dapL	2.6.1.83	LL-diaminopimelate aminotransferase
+AFJEBGAG_00951	gene	dapL
+AFJEBGAG_00952	CDS	ychF	Ribosome-binding ATPase YchF
+AFJEBGAG_00952	gene	ychF
+AFJEBGAG_00953	CDS	sfsA	Sugar fermentation stimulation protein A
+AFJEBGAG_00953	gene	sfsA
+AFJEBGAG_00954	CDS	lgt	2.4.99.-	Prolipoprotein diacylglyceryl transferase
+AFJEBGAG_00954	gene	lgt
+AFJEBGAG_00955	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+AFJEBGAG_00955	gene	cadA
+AFJEBGAG_00956	CDS	hypothetical protein
+AFJEBGAG_00956	gene
+AFJEBGAG_00957	CDS	ziaR	Transcriptional repressor SmtB 
+AFJEBGAG_00957	gene	ziaR
+AFJEBGAG_00958	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+AFJEBGAG_00958	gene	mltG
+AFJEBGAG_00959	CDS	yfiC_1	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+AFJEBGAG_00959	gene	yfiC_1
+AFJEBGAG_00960	CDS	ydcP	3.4.-.-	putative protease YdcP
+AFJEBGAG_00960	gene	ydcP
+AFJEBGAG_00961	CDS	hypothetical protein
+AFJEBGAG_00961	gene
+AFJEBGAG_00962	CDS	hypothetical protein
+AFJEBGAG_00962	gene
+AFJEBGAG_00963	CDS	hypothetical protein
+AFJEBGAG_00963	gene
+AFJEBGAG_00964	CDS	hypothetical protein
+AFJEBGAG_00964	gene
+AFJEBGAG_00965	CDS	1.-.-.-	putative oxidoreductase/MSMEI_2346
+AFJEBGAG_00965	gene
+AFJEBGAG_00966	CDS	1.-.-.-	putative oxidoreductase/MSMEI_2347
+AFJEBGAG_00966	gene
+AFJEBGAG_00967	CDS	cynR_3	HTH-type transcriptional regulator CynR
+AFJEBGAG_00967	gene	cynR_3
+AFJEBGAG_00968	CDS	rnjA	3.1.-.-	Ribonuclease J1
+AFJEBGAG_00968	gene	rnjA
+AFJEBGAG_00969	CDS	hypothetical protein
+AFJEBGAG_00969	gene
+AFJEBGAG_00970	CDS	cirA_2	Colicin I receptor
+AFJEBGAG_00970	gene	cirA_2
+AFJEBGAG_00971	CDS	hypothetical protein
+AFJEBGAG_00971	gene
+AFJEBGAG_00972	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+AFJEBGAG_00972	gene	nrdG
+AFJEBGAG_00973	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+AFJEBGAG_00973	gene	nrdD
+AFJEBGAG_00974	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+AFJEBGAG_00974	gene	pgk
+AFJEBGAG_00975	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+AFJEBGAG_00975	gene	tpiA
+AFJEBGAG_00976	CDS	eno	4.2.1.11	Enolase
+AFJEBGAG_00976	gene	eno
+AFJEBGAG_00977	CDS	arlR	Response regulator ArlR
+AFJEBGAG_00977	gene	arlR
+AFJEBGAG_00978	CDS	hypothetical protein
+AFJEBGAG_00978	gene
+AFJEBGAG_00979	CDS	hypothetical protein
+AFJEBGAG_00979	gene
+AFJEBGAG_00980	CDS	hypothetical protein
+AFJEBGAG_00980	gene
+AFJEBGAG_00981	CDS	hypothetical protein
+AFJEBGAG_00981	gene
+AFJEBGAG_00982	tRNA	tRNA-Arg(ccg)
+AFJEBGAG_00982	gene
+AFJEBGAG_00983	tRNA	tRNA-Lys(ctt)
+AFJEBGAG_00983	gene
+AFJEBGAG_00984	CDS	thrC	4.2.3.1	Threonine synthase
+AFJEBGAG_00984	gene	thrC
+AFJEBGAG_00985	CDS	ydjZ	TVP38/TMEM64 family inner membrane protein YdjZ
+AFJEBGAG_00985	gene	ydjZ
+AFJEBGAG_00986	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+AFJEBGAG_00986	gene	potD
+AFJEBGAG_00987	CDS	hypothetical protein
+AFJEBGAG_00987	gene
+AFJEBGAG_00988	CDS	hypothetical protein
+AFJEBGAG_00988	gene
+AFJEBGAG_00989	CDS	hypothetical protein
+AFJEBGAG_00989	gene
+AFJEBGAG_00990	CDS	hypothetical protein
+AFJEBGAG_00990	gene
+AFJEBGAG_00991	CDS	hypothetical protein
+AFJEBGAG_00991	gene
+AFJEBGAG_00992	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+AFJEBGAG_00992	gene	cpdA_2
+AFJEBGAG_00993	CDS	hypothetical protein
+AFJEBGAG_00993	gene
+AFJEBGAG_00994	CDS	hypothetical protein
+AFJEBGAG_00994	gene
+AFJEBGAG_00995	CDS	hypothetical protein
+AFJEBGAG_00995	gene
+AFJEBGAG_00996	CDS	hypothetical protein
+AFJEBGAG_00996	gene
+AFJEBGAG_00997	CDS	hypothetical protein
+AFJEBGAG_00997	gene
+AFJEBGAG_00998	CDS	hypothetical protein
+AFJEBGAG_00998	gene
+AFJEBGAG_00999	CDS	hypothetical protein
+AFJEBGAG_00999	gene
+AFJEBGAG_01000	CDS	ykoD_2	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+AFJEBGAG_01000	gene	ykoD_2
+AFJEBGAG_01001	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+AFJEBGAG_01001	gene	ecfT_2
+AFJEBGAG_01002	CDS	hypothetical protein
+AFJEBGAG_01002	gene
+AFJEBGAG_01003	CDS	hypothetical protein
+AFJEBGAG_01003	gene
+AFJEBGAG_01004	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+AFJEBGAG_01004	gene	pncB2
+AFJEBGAG_01005	CDS	hypothetical protein
+AFJEBGAG_01005	gene
+AFJEBGAG_01006	tRNA	tRNA-Val(gac)
+AFJEBGAG_01006	gene
+AFJEBGAG_01007	tRNA	tRNA-Asp(gtc)
+AFJEBGAG_01007	gene
+AFJEBGAG_01008	tRNA	tRNA-Gly(gcc)
+AFJEBGAG_01008	gene
+AFJEBGAG_01009	tRNA	tRNA-Cys(gca)
+AFJEBGAG_01009	gene
+AFJEBGAG_01010	tRNA	tRNA-Leu(taa)
+AFJEBGAG_01010	gene
+AFJEBGAG_01011	CDS	ybaK	4.2.-.-	Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+AFJEBGAG_01011	gene	ybaK
+AFJEBGAG_01012	CDS	hypothetical protein
+AFJEBGAG_01012	gene
+AFJEBGAG_01013	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+AFJEBGAG_01013	gene	siaM
+AFJEBGAG_01014	CDS	prn	Pertactin autotransporter
+AFJEBGAG_01014	gene	prn
+AFJEBGAG_01015	CDS	hypothetical protein
+AFJEBGAG_01015	gene
+AFJEBGAG_01016	CDS	hypothetical protein
+AFJEBGAG_01016	gene
+AFJEBGAG_01017	CDS	hypothetical protein
+AFJEBGAG_01017	gene
+AFJEBGAG_01018	CDS	hypothetical protein
+AFJEBGAG_01018	gene
+AFJEBGAG_01019	CDS	hypothetical protein
+AFJEBGAG_01019	gene
+AFJEBGAG_01020	CDS	hypothetical protein
+AFJEBGAG_01020	gene
+AFJEBGAG_01021	CDS	opuCC	Glycine betaine/carnitine/choline-binding protein OpuCC
+AFJEBGAG_01021	gene	opuCC
+AFJEBGAG_01022	CDS	adh_2	1.1.1.1	Alcohol dehydrogenase
+AFJEBGAG_01022	gene	adh_2
+AFJEBGAG_01023	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+AFJEBGAG_01023	gene	gndA
+AFJEBGAG_01024	CDS	hypothetical protein
+AFJEBGAG_01024	gene
+AFJEBGAG_01025	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+AFJEBGAG_01025	gene	gpmA
+AFJEBGAG_01026	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+AFJEBGAG_01026	gene	thiL
+AFJEBGAG_01027	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+AFJEBGAG_01027	gene	pncA
+AFJEBGAG_01028	CDS	putative AAA domain-containing protein
+AFJEBGAG_01028	gene
+AFJEBGAG_01029	CDS	spoIIIE	DNA translocase SpoIIIE
+AFJEBGAG_01029	gene	spoIIIE
+AFJEBGAG_01030	CDS	sufC	Vegetative protein 296
+AFJEBGAG_01030	gene	sufC
+AFJEBGAG_01031	CDS	glnH_2	Glutamine-binding periplasmic protein
+AFJEBGAG_01031	gene	glnH_2
+AFJEBGAG_01032	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+AFJEBGAG_01032	gene	hypE
+AFJEBGAG_01033	CDS	uvrA	UvrABC system protein A
+AFJEBGAG_01033	gene	uvrA
+AFJEBGAG_01034	CDS	hypothetical protein
+AFJEBGAG_01034	gene
+AFJEBGAG_01035	CDS	hypothetical protein
+AFJEBGAG_01035	gene
+AFJEBGAG_01036	CDS	hypothetical protein
+AFJEBGAG_01036	gene
+AFJEBGAG_01037	CDS	hypothetical protein
+AFJEBGAG_01037	gene
+AFJEBGAG_01038	CDS	hypothetical protein
+AFJEBGAG_01038	gene
+AFJEBGAG_01039	CDS	cidB	Holin-like protein CidB
+AFJEBGAG_01039	gene	cidB
+AFJEBGAG_01040	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+AFJEBGAG_01040	gene	nfrA2
+AFJEBGAG_01041	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+AFJEBGAG_01041	gene	glnM
+AFJEBGAG_01042	CDS	glnP_3	Glutamine transport system permease protein GlnP
+AFJEBGAG_01042	gene	glnP_3
+AFJEBGAG_01043	CDS	glnQ_3	Glutamine transport ATP-binding protein GlnQ
+AFJEBGAG_01043	gene	glnQ_3
+AFJEBGAG_01044	CDS	fepC_1	Ferric enterobactin transport ATP-binding protein FepC
+AFJEBGAG_01044	gene	fepC_1
+AFJEBGAG_01045	CDS	hmuU_2	Hemin transport system permease protein HmuU
+AFJEBGAG_01045	gene	hmuU_2
+AFJEBGAG_01046	CDS	hypothetical protein
+AFJEBGAG_01046	gene
+AFJEBGAG_01047	CDS	tuf_2	Elongation factor Tu
+AFJEBGAG_01047	gene	tuf_2
+AFJEBGAG_01048	tRNA	tRNA-Leu(caa)
+AFJEBGAG_01048	gene
+AFJEBGAG_01049	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+AFJEBGAG_01049	gene	surE
+AFJEBGAG_01050	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+AFJEBGAG_01050	gene
+AFJEBGAG_01051	CDS	hypothetical protein
+AFJEBGAG_01051	gene
+AFJEBGAG_01052	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+AFJEBGAG_01052	gene	psd
+AFJEBGAG_01053	CDS	alsT_2	Amino-acid carrier protein AlsT
+AFJEBGAG_01053	gene	alsT_2
+AFJEBGAG_01054	CDS	orr	5.1.1.12	Ornithine racemase
+AFJEBGAG_01054	gene	orr
+AFJEBGAG_01055	CDS	hypothetical protein
+AFJEBGAG_01055	gene
+AFJEBGAG_01056	CDS	bchD	6.6.1.1	Magnesium-chelatase 60 kDa subunit
+AFJEBGAG_01056	gene	bchD
+AFJEBGAG_01057	CDS	hypothetical protein
+AFJEBGAG_01057	gene
+AFJEBGAG_01058	CDS	tsaD_2	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+AFJEBGAG_01058	gene	tsaD_2
+AFJEBGAG_01059	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+AFJEBGAG_01059	gene	rimI
+AFJEBGAG_01060	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+AFJEBGAG_01060	gene	tsaB
+AFJEBGAG_01061	CDS	hypothetical protein
+AFJEBGAG_01061	gene
+AFJEBGAG_01062	CDS	metN	3.6.3.-	Methionine import ATP-binding protein MetN
+AFJEBGAG_01062	gene	metN
+AFJEBGAG_01063	CDS	metI	D-methionine transport system permease protein MetI
+AFJEBGAG_01063	gene	metI
+AFJEBGAG_01064	CDS	hypothetical protein
+AFJEBGAG_01064	gene
+AFJEBGAG_01065	CDS	frr	Ribosome-recycling factor
+AFJEBGAG_01065	gene	frr
+AFJEBGAG_01066	CDS	pyrH	2.7.4.22	Uridylate kinase
+AFJEBGAG_01066	gene	pyrH
+AFJEBGAG_01067	CDS	tsf	Elongation factor Ts
+AFJEBGAG_01067	gene	tsf
+AFJEBGAG_01068	CDS	rpsB	30S ribosomal protein S2
+AFJEBGAG_01068	gene	rpsB
+AFJEBGAG_01069	CDS	hypothetical protein
+AFJEBGAG_01069	gene
+AFJEBGAG_01070	CDS	hypothetical protein
+AFJEBGAG_01070	gene
+AFJEBGAG_01071	CDS	rsmI	2.1.1.198	Ribosomal RNA small subunit methyltransferase I
+AFJEBGAG_01071	gene	rsmI
+AFJEBGAG_01072	CDS	yfiC_2	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+AFJEBGAG_01072	gene	yfiC_2
+AFJEBGAG_01073	CDS	hypothetical protein
+AFJEBGAG_01073	gene
+AFJEBGAG_01074	CDS	argR	Arginine repressor
+AFJEBGAG_01074	gene	argR
+AFJEBGAG_01075	CDS	recN	DNA repair protein RecN
+AFJEBGAG_01075	gene	recN
+AFJEBGAG_01076	CDS	hypothetical protein
+AFJEBGAG_01076	gene
+AFJEBGAG_01077	CDS	tig	5.2.1.8	Trigger factor
+AFJEBGAG_01077	gene	tig
+AFJEBGAG_01078	CDS	hypothetical protein
+AFJEBGAG_01078	gene
+AFJEBGAG_01079	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+AFJEBGAG_01079	gene	folE
+AFJEBGAG_01080	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+AFJEBGAG_01080	gene	queE
+AFJEBGAG_01081	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+AFJEBGAG_01081	gene	queD
+AFJEBGAG_01082	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+AFJEBGAG_01082	gene	queC
+AFJEBGAG_01083	CDS	hypothetical protein
+AFJEBGAG_01083	gene
+AFJEBGAG_01084	tRNA	tRNA-Ala(cgc)
+AFJEBGAG_01084	gene
+AFJEBGAG_01085	CDS	hypothetical protein
+AFJEBGAG_01085	gene
+AFJEBGAG_01086	CDS	hypothetical protein
+AFJEBGAG_01086	gene
+AFJEBGAG_01087	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+AFJEBGAG_01087	gene	bioW
+AFJEBGAG_01088	CDS	rplI	50S ribosomal protein L9
+AFJEBGAG_01088	gene	rplI
+AFJEBGAG_01089	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+AFJEBGAG_01089	gene	gdpP
+AFJEBGAG_01090	CDS	alkA	3.2.2.21	DNA-3-methyladenine glycosylase
+AFJEBGAG_01090	gene	alkA
+AFJEBGAG_01091	CDS	hypothetical protein
+AFJEBGAG_01091	gene
+AFJEBGAG_01092	CDS	engB	putative GTP-binding protein EngB
+AFJEBGAG_01092	gene	engB
+AFJEBGAG_01093	CDS	lon1	3.4.21.53	Lon protease 1
+AFJEBGAG_01093	gene	lon1
+AFJEBGAG_01094	CDS	3.5.1.111	2-oxoglutaramate amidase
+AFJEBGAG_01094	gene
+AFJEBGAG_01095	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+AFJEBGAG_01095	gene	alaS
+AFJEBGAG_01096	CDS	hypothetical protein
+AFJEBGAG_01096	gene
+AFJEBGAG_01097	CDS	hypothetical protein
+AFJEBGAG_01097	gene
+AFJEBGAG_01098	CDS	hypothetical protein
+AFJEBGAG_01098	gene
+AFJEBGAG_01099	CDS	hypothetical protein
+AFJEBGAG_01099	gene
+AFJEBGAG_01100	CDS	eptC_3	2.7.-.-	Phosphoethanolamine transferase EptC
+AFJEBGAG_01100	gene	eptC_3
+AFJEBGAG_01101	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+AFJEBGAG_01101	gene	trmB
+AFJEBGAG_01102	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+AFJEBGAG_01102	gene	rpoC
+AFJEBGAG_01103	CDS	hypothetical protein
+AFJEBGAG_01103	gene
+AFJEBGAG_01104	CDS	hypothetical protein
+AFJEBGAG_01104	gene
+AFJEBGAG_01105	CDS	hypothetical protein
+AFJEBGAG_01105	gene
+AFJEBGAG_01106	CDS	hypothetical protein
+AFJEBGAG_01106	gene
+AFJEBGAG_01107	CDS	vanW	Vancomycin B-type resistance protein VanW
+AFJEBGAG_01107	gene	vanW
+AFJEBGAG_01108	CDS	hypothetical protein
+AFJEBGAG_01108	gene
+AFJEBGAG_01109	CDS	mreB_2	Rod shape-determining protein MreB
+AFJEBGAG_01109	gene	mreB_2
+AFJEBGAG_01110	CDS	cbiK	4.99.1.3	Sirohydrochlorin cobaltochelatase
+AFJEBGAG_01110	gene	cbiK
+AFJEBGAG_01111	CDS	hypothetical protein
+AFJEBGAG_01111	gene
+AFJEBGAG_01112	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+AFJEBGAG_01112	gene	msrA
+AFJEBGAG_01113	CDS	hypothetical protein
+AFJEBGAG_01113	gene
+AFJEBGAG_01114	CDS	hypothetical protein
+AFJEBGAG_01114	gene
+AFJEBGAG_01115	CDS	hypothetical protein
+AFJEBGAG_01115	gene
+AFJEBGAG_01116	CDS	tfdR	HTH-type transcriptional regulator TdfR
+AFJEBGAG_01116	gene	tfdR
+AFJEBGAG_01117	CDS	ahpF	1.8.1.-	Alkyl hydroperoxide reductase subunit F
+AFJEBGAG_01117	gene	ahpF
+AFJEBGAG_01118	CDS	thrZ_2	6.1.1.3	Threonine--tRNA ligase 2
+AFJEBGAG_01118	gene	thrZ_2
+AFJEBGAG_01119	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+AFJEBGAG_01119	gene	trmFO
+AFJEBGAG_01120	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+AFJEBGAG_01120	gene	hslV
+AFJEBGAG_01121	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+AFJEBGAG_01121	gene	clpY
+AFJEBGAG_01122	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+AFJEBGAG_01122	gene	yfkJ
+AFJEBGAG_01123	CDS	fliU	Flagellar biosynthetic protein FliU
+AFJEBGAG_01123	gene	fliU
+AFJEBGAG_01124	CDS	hypothetical protein
+AFJEBGAG_01124	gene
+AFJEBGAG_01125	CDS	hypothetical protein
+AFJEBGAG_01125	gene
+AFJEBGAG_01126	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+AFJEBGAG_01126	gene	flK
+AFJEBGAG_01127	CDS	hypothetical protein
+AFJEBGAG_01127	gene
+AFJEBGAG_01128	CDS	hypothetical protein
+AFJEBGAG_01128	gene
+AFJEBGAG_01129	CDS	hypothetical protein
+AFJEBGAG_01129	gene
+AFJEBGAG_01130	CDS	cirA_3	Colicin I receptor
+AFJEBGAG_01130	gene	cirA_3
+AFJEBGAG_01131	CDS	hypothetical protein
+AFJEBGAG_01131	gene
+AFJEBGAG_01132	CDS	hypothetical protein
+AFJEBGAG_01132	gene
+AFJEBGAG_01133	CDS	hypothetical protein
+AFJEBGAG_01133	gene
+AFJEBGAG_01134	CDS	rbgA	Ribosome biogenesis GTPase A
+AFJEBGAG_01134	gene	rbgA
+AFJEBGAG_01135	CDS	rnhB	3.1.26.4	Ribonuclease HII
+AFJEBGAG_01135	gene	rnhB
+AFJEBGAG_01136	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+AFJEBGAG_01136	gene	csoR_2
+AFJEBGAG_01137	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+AFJEBGAG_01137	gene	pyrK
+AFJEBGAG_01138	CDS	pyrD	1.3.1.14	Dihydroorotate dehydrogenase B (NAD(+)), catalytic subunit
+AFJEBGAG_01138	gene	pyrD
+AFJEBGAG_01139	CDS	dnaX	2.7.7.7	DNA polymerase III subunit gamma/tau
+AFJEBGAG_01139	gene	dnaX
+AFJEBGAG_01140	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+AFJEBGAG_01140	gene	pilQ
+AFJEBGAG_01141	CDS	hypothetical protein
+AFJEBGAG_01141	gene
+AFJEBGAG_01142	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+AFJEBGAG_01142	gene	mkl
+AFJEBGAG_01143	CDS	hypothetical protein
+AFJEBGAG_01143	gene
+AFJEBGAG_01144	CDS	exbD_2	Biopolymer transport protein ExbD
+AFJEBGAG_01144	gene	exbD_2
+AFJEBGAG_01145	CDS	exbB_2	Biopolymer transport protein ExbB
+AFJEBGAG_01145	gene	exbB_2
+AFJEBGAG_01146	CDS	hypothetical protein
+AFJEBGAG_01146	gene
+AFJEBGAG_01147	CDS	hypothetical protein
+AFJEBGAG_01147	gene
+AFJEBGAG_01148	CDS	hypothetical protein
+AFJEBGAG_01148	gene
+AFJEBGAG_01149	CDS	hypothetical protein
+AFJEBGAG_01149	gene
+AFJEBGAG_01150	CDS	5.1.3.30	D-psicose 3-epimerase
+AFJEBGAG_01150	gene
+AFJEBGAG_01151	CDS	deoC_2	4.1.2.4	Deoxyribose-phosphate aldolase
+AFJEBGAG_01151	gene	deoC_2
+AFJEBGAG_01152	CDS	hypothetical protein
+AFJEBGAG_01152	gene
+AFJEBGAG_01153	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+AFJEBGAG_01153	gene	argS
+AFJEBGAG_01154	CDS	hypothetical protein
+AFJEBGAG_01154	gene
+AFJEBGAG_01155	CDS	gppA_2	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+AFJEBGAG_01155	gene	gppA_2
+AFJEBGAG_01156	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+AFJEBGAG_01156	gene	queF
+AFJEBGAG_01157	CDS	ecfT_3	Energy-coupling factor transporter transmembrane protein EcfT
+AFJEBGAG_01157	gene	ecfT_3
+AFJEBGAG_01158	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+AFJEBGAG_01158	gene	ecfA2_2
+AFJEBGAG_01159	CDS	ecfA2_3	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+AFJEBGAG_01159	gene	ecfA2_3
+AFJEBGAG_01160	CDS	cdiA	3.1.-.-	DNase CdiA
+AFJEBGAG_01160	gene	cdiA
+AFJEBGAG_01161	CDS	hypothetical protein
+AFJEBGAG_01161	gene
+AFJEBGAG_01162	CDS	hypothetical protein
+AFJEBGAG_01162	gene
+AFJEBGAG_01163	CDS	hypothetical protein
+AFJEBGAG_01163	gene
+AFJEBGAG_01164	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+AFJEBGAG_01164	gene	bepA
+AFJEBGAG_01165	CDS	hypothetical protein
+AFJEBGAG_01165	gene
+AFJEBGAG_01166	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+AFJEBGAG_01166	gene	phoR_2
+AFJEBGAG_01167	CDS	rpsF	30S ribosomal protein S6
+AFJEBGAG_01167	gene	rpsF
+AFJEBGAG_01168	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+AFJEBGAG_01168	gene	citC
+AFJEBGAG_01169	CDS	srpC	putative chromate transport protein
+AFJEBGAG_01169	gene	srpC
+AFJEBGAG_01170	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+AFJEBGAG_01170	gene	znuC_2
+AFJEBGAG_01171	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+AFJEBGAG_01171	gene	znuA
+AFJEBGAG_01172	CDS	hypothetical protein
+AFJEBGAG_01172	gene
+AFJEBGAG_01173	CDS	perR_2	Transcriptional regulator PerR
+AFJEBGAG_01173	gene	perR_2
+AFJEBGAG_01174	CDS	mraY	2.7.8.13	Phospho-N-acetylmuramoyl-pentapeptide-transferase
+AFJEBGAG_01174	gene	mraY
+AFJEBGAG_01175	CDS	murD	6.3.2.9	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+AFJEBGAG_01175	gene	murD
+AFJEBGAG_01176	CDS	murG	2.4.1.227	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+AFJEBGAG_01176	gene	murG
+AFJEBGAG_01177	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+AFJEBGAG_01177	gene	metQ_1
+AFJEBGAG_01178	CDS	hypothetical protein
+AFJEBGAG_01178	gene
+AFJEBGAG_01179	CDS	hypothetical protein
+AFJEBGAG_01179	gene
+AFJEBGAG_01180	CDS	hypothetical protein
+AFJEBGAG_01180	gene
+AFJEBGAG_01181	CDS	hypothetical protein
+AFJEBGAG_01181	gene
+AFJEBGAG_01182	CDS	hypothetical protein
+AFJEBGAG_01182	gene
+AFJEBGAG_01183	CDS	hypothetical protein
+AFJEBGAG_01183	gene
+AFJEBGAG_01184	CDS	tmk	2.7.4.9	Thymidylate kinase
+AFJEBGAG_01184	gene	tmk
+AFJEBGAG_01185	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+AFJEBGAG_01185	gene	pth
+AFJEBGAG_01186	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+AFJEBGAG_01186	gene	prs
+AFJEBGAG_01187	CDS	glmU	Bifunctional protein GlmU
+AFJEBGAG_01187	gene	glmU
+AFJEBGAG_01188	CDS	hypothetical protein
+AFJEBGAG_01188	gene
+AFJEBGAG_01189	CDS	hypothetical protein
+AFJEBGAG_01189	gene
+AFJEBGAG_01190	CDS	hypothetical protein
+AFJEBGAG_01190	gene
+AFJEBGAG_01191	CDS	hypothetical protein
+AFJEBGAG_01191	gene
+AFJEBGAG_01192	tRNA	tRNA-Gly(tcc)
+AFJEBGAG_01192	gene
+AFJEBGAG_01193	tRNA	tRNA-Pro(cgg)
+AFJEBGAG_01193	gene
+AFJEBGAG_01194	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+AFJEBGAG_01194	gene	sdhA
+AFJEBGAG_01195	CDS	fieF	Ferrous-iron efflux pump FieF
+AFJEBGAG_01195	gene	fieF
+AFJEBGAG_01196	CDS	hypothetical protein
+AFJEBGAG_01196	gene
+AFJEBGAG_01197	CDS	hypothetical protein
+AFJEBGAG_01197	gene
+AFJEBGAG_01198	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+AFJEBGAG_01198	gene	clpX
+AFJEBGAG_01199	CDS	hypothetical protein
+AFJEBGAG_01199	gene
+AFJEBGAG_01200	CDS	aspS	6.1.1.12	Aspartate--tRNA ligase
+AFJEBGAG_01200	gene	aspS
+AFJEBGAG_01201	CDS	msrAB_3	Peptide methionine sulfoxide reductase MsrA/MsrB
+AFJEBGAG_01201	gene	msrAB_3
+AFJEBGAG_01202	CDS	Oxalate-binding protein
+AFJEBGAG_01202	gene
+AFJEBGAG_01203	CDS	hypothetical protein
+AFJEBGAG_01203	gene
+AFJEBGAG_01204	CDS	hypothetical protein
+AFJEBGAG_01204	gene
+AFJEBGAG_01205	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+AFJEBGAG_01205	gene	aroB
+AFJEBGAG_01206	tRNA	tRNA-Arg(cct)
+AFJEBGAG_01206	gene
+AFJEBGAG_01207	CDS	bioY_2	Biotin transporter BioY
+AFJEBGAG_01207	gene	bioY_2
+AFJEBGAG_01208	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+AFJEBGAG_01208	gene	ispH
+AFJEBGAG_01209	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+AFJEBGAG_01209	gene	rpoB
+AFJEBGAG_01210	CDS	hypothetical protein
+AFJEBGAG_01210	gene
+AFJEBGAG_01211	CDS	hypothetical protein
+AFJEBGAG_01211	gene
+AFJEBGAG_01212	CDS	hypothetical protein
+AFJEBGAG_01212	gene
+AFJEBGAG_01213	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+AFJEBGAG_01213	gene	gyrA
+AFJEBGAG_01214	CDS	hypothetical protein
+AFJEBGAG_01214	gene
+AFJEBGAG_01215	CDS	hypothetical protein
+AFJEBGAG_01215	gene
+AFJEBGAG_01216	CDS	serS	6.1.1.11	Serine--tRNA ligase
+AFJEBGAG_01216	gene	serS
+AFJEBGAG_01217	CDS	hypothetical protein
+AFJEBGAG_01217	gene
+AFJEBGAG_01218	CDS	hypothetical protein
+AFJEBGAG_01218	gene
+AFJEBGAG_01219	CDS	hypothetical protein
+AFJEBGAG_01219	gene
+AFJEBGAG_01220	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+AFJEBGAG_01220	gene	mnmE
+AFJEBGAG_01221	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+AFJEBGAG_01221	gene	gap1
+AFJEBGAG_01222	CDS	ribE	2.5.1.9	Riboflavin synthase
+AFJEBGAG_01222	gene	ribE
+AFJEBGAG_01223	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+AFJEBGAG_01223	gene	ribBA
+AFJEBGAG_01224	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+AFJEBGAG_01224	gene	ribH
+AFJEBGAG_01225	CDS	hypothetical protein
+AFJEBGAG_01225	gene
+AFJEBGAG_01226	CDS	hypothetical protein
+AFJEBGAG_01226	gene
+AFJEBGAG_01227	CDS	rnhA	3.1.26.4	Ribonuclease H
+AFJEBGAG_01227	gene	rnhA
+AFJEBGAG_01228	CDS	hypothetical protein
+AFJEBGAG_01228	gene
+AFJEBGAG_01229	CDS	hypothetical protein
+AFJEBGAG_01229	gene
+AFJEBGAG_01230	CDS	hypothetical protein
+AFJEBGAG_01230	gene
+AFJEBGAG_01231	CDS	hmuU_3	Hemin transport system permease protein HmuU
+AFJEBGAG_01231	gene	hmuU_3
+AFJEBGAG_01232	CDS	cbiC	5.4.99.60	Cobalt-precorrin-8 methylmutase
+AFJEBGAG_01232	gene	cbiC
+AFJEBGAG_01233	CDS	hypothetical protein
+AFJEBGAG_01233	gene
+AFJEBGAG_01234	CDS	pacS	3.6.3.54	putative copper-transporting ATPase PacS
+AFJEBGAG_01234	gene	pacS
+AFJEBGAG_01235	CDS	hypothetical protein
+AFJEBGAG_01235	gene
+AFJEBGAG_01236	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+AFJEBGAG_01236	gene	glyQ
+AFJEBGAG_01237	CDS	hypothetical protein
+AFJEBGAG_01237	gene
+AFJEBGAG_01238	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+AFJEBGAG_01238	gene	guaA
+AFJEBGAG_01239	CDS	hypothetical protein
+AFJEBGAG_01239	gene
+AFJEBGAG_01240	CDS	hypothetical protein
+AFJEBGAG_01240	gene
+AFJEBGAG_01241	CDS	hypothetical protein
+AFJEBGAG_01241	gene
+AFJEBGAG_01242	CDS	hypothetical protein
+AFJEBGAG_01242	gene
+AFJEBGAG_01243	CDS	hypothetical protein
+AFJEBGAG_01243	gene
+AFJEBGAG_01244	CDS	hypothetical protein
+AFJEBGAG_01244	gene
+AFJEBGAG_01245	CDS	hypothetical protein
+AFJEBGAG_01245	gene
+AFJEBGAG_01246	CDS	hypothetical protein
+AFJEBGAG_01246	gene
+AFJEBGAG_01247	CDS	cirA_4	Colicin I receptor
+AFJEBGAG_01247	gene	cirA_4
+AFJEBGAG_01248	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+AFJEBGAG_01248	gene	mggB
+AFJEBGAG_01249	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+AFJEBGAG_01249	gene
+AFJEBGAG_01250	CDS	hypothetical protein
+AFJEBGAG_01250	gene
+AFJEBGAG_01251	CDS	hypothetical protein
+AFJEBGAG_01251	gene
+AFJEBGAG_01252	CDS	alsT_3	Amino-acid carrier protein AlsT
+AFJEBGAG_01252	gene	alsT_3
+AFJEBGAG_01253	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+AFJEBGAG_01253	gene
+AFJEBGAG_01254	CDS	fusA	Elongation factor G
+AFJEBGAG_01254	gene	fusA
+AFJEBGAG_01255	CDS	rpsG	30S ribosomal protein S7
+AFJEBGAG_01255	gene	rpsG
+AFJEBGAG_01256	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+AFJEBGAG_01256	gene	mutX
+AFJEBGAG_01257	CDS	hypothetical protein
+AFJEBGAG_01257	gene
+AFJEBGAG_01258	CDS	hypothetical protein
+AFJEBGAG_01258	gene
+AFJEBGAG_01259	CDS	hypothetical protein
+AFJEBGAG_01259	gene
+AFJEBGAG_01260	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+AFJEBGAG_01260	gene	potA_2
+AFJEBGAG_01261	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+AFJEBGAG_01261	gene	potB
+AFJEBGAG_01262	CDS	hypothetical protein
+AFJEBGAG_01262	gene
+AFJEBGAG_01263	CDS	cbiA	6.3.5.11	Cobyrinate a,c-diamide synthase
+AFJEBGAG_01263	gene	cbiA
+AFJEBGAG_01264	CDS	cbiL	2.1.1.151	Cobalt-precorrin-2 C(20)-methyltransferase
+AFJEBGAG_01264	gene	cbiL
+AFJEBGAG_01265	CDS	rplP	50S ribosomal protein L16
+AFJEBGAG_01265	gene	rplP
+AFJEBGAG_01266	CDS	rpmC	50S ribosomal protein L29
+AFJEBGAG_01266	gene	rpmC
+AFJEBGAG_01267	CDS	rpsQ	30S ribosomal protein S17
+AFJEBGAG_01267	gene	rpsQ
+AFJEBGAG_01268	CDS	rplN	50S ribosomal protein L14
+AFJEBGAG_01268	gene	rplN
+AFJEBGAG_01269	CDS	rplX	50S ribosomal protein L24
+AFJEBGAG_01269	gene	rplX
+AFJEBGAG_01270	CDS	rplE	50S ribosomal protein L5
+AFJEBGAG_01270	gene	rplE
+AFJEBGAG_01271	CDS	rpsN2	Alternate 30S ribosomal protein S14
+AFJEBGAG_01271	gene	rpsN2
+AFJEBGAG_01272	CDS	hypothetical protein
+AFJEBGAG_01272	gene
+AFJEBGAG_01273	CDS	hypothetical protein
+AFJEBGAG_01273	gene
+AFJEBGAG_01274	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+AFJEBGAG_01274	gene	gluD
+AFJEBGAG_01275	CDS	hypothetical protein
+AFJEBGAG_01275	gene
+AFJEBGAG_01276	CDS	hypothetical protein
+AFJEBGAG_01276	gene
+AFJEBGAG_01277	CDS	hypothetical protein
+AFJEBGAG_01277	gene
+AFJEBGAG_01278	CDS	mrdA	3.4.16.4	Peptidoglycan D,D-transpeptidase MrdA
+AFJEBGAG_01278	gene	mrdA
+AFJEBGAG_01279	CDS	topA	5.99.1.2	DNA topoisomerase 1
+AFJEBGAG_01279	gene	topA
+AFJEBGAG_01280	CDS	hypothetical protein
+AFJEBGAG_01280	gene
+AFJEBGAG_01281	CDS	hypothetical protein
+AFJEBGAG_01281	gene
+AFJEBGAG_01282	CDS	hypothetical protein
+AFJEBGAG_01282	gene
+AFJEBGAG_01283	CDS	hypothetical protein
+AFJEBGAG_01283	gene
+AFJEBGAG_01284	CDS	pyrG	6.3.4.2	CTP synthase
+AFJEBGAG_01284	gene	pyrG
+AFJEBGAG_01285	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+AFJEBGAG_01285	gene	tcdA
+AFJEBGAG_01286	CDS	hypothetical protein
+AFJEBGAG_01286	gene
+AFJEBGAG_01287	CDS	hypothetical protein
+AFJEBGAG_01287	gene
+AFJEBGAG_01288	CDS	hypothetical protein
+AFJEBGAG_01288	gene
+AFJEBGAG_01289	CDS	comM	Competence protein ComM
+AFJEBGAG_01289	gene	comM
+AFJEBGAG_01290	CDS	ecfT_4	Energy-coupling factor transporter transmembrane protein EcfT
+AFJEBGAG_01290	gene	ecfT_4
+AFJEBGAG_01291	CDS	hypothetical protein
+AFJEBGAG_01291	gene
+AFJEBGAG_01292	CDS	hypothetical protein
+AFJEBGAG_01292	gene
+AFJEBGAG_01293	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+AFJEBGAG_01293	gene	esiB_2
+AFJEBGAG_01294	CDS	yfmC	Fe(3+)-citrate-binding protein YfmC
+AFJEBGAG_01294	gene	yfmC
+AFJEBGAG_01295	CDS	fepC_2	Ferric enterobactin transport ATP-binding protein FepC
+AFJEBGAG_01295	gene	fepC_2
+AFJEBGAG_01296	CDS	hypothetical protein
+AFJEBGAG_01296	gene
+AFJEBGAG_01297	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+AFJEBGAG_01297	gene	rsmG
+AFJEBGAG_01298	CDS	hypothetical protein
+AFJEBGAG_01298	gene
+AFJEBGAG_01299	CDS	btuB_2	Vitamin B12 transporter BtuB
+AFJEBGAG_01299	gene	btuB_2
+AFJEBGAG_01300	CDS	3.5.1.111	2-oxoglutaramate amidase
+AFJEBGAG_01300	gene
+AFJEBGAG_01301	CDS	hypothetical protein
+AFJEBGAG_01301	gene
+AFJEBGAG_01302	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+AFJEBGAG_01302	gene	addA
+AFJEBGAG_01303	CDS	hypothetical protein
+AFJEBGAG_01303	gene
+AFJEBGAG_01304	CDS	hypothetical protein
+AFJEBGAG_01304	gene
+AFJEBGAG_01305	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+AFJEBGAG_01305	gene	mnaA
+AFJEBGAG_01306	CDS	purH	Bifunctional purine biosynthesis protein PurH
+AFJEBGAG_01306	gene	purH
+AFJEBGAG_01307	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+AFJEBGAG_01307	gene	purN
+AFJEBGAG_01308	CDS	pyrC	3.5.2.3	Dihydroorotase
+AFJEBGAG_01308	gene	pyrC
+AFJEBGAG_01309	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+AFJEBGAG_01309	gene	carA
+AFJEBGAG_01310	CDS	hypothetical protein
+AFJEBGAG_01310	gene
+AFJEBGAG_01311	CDS	spoVD	Stage V sporulation protein D
+AFJEBGAG_01311	gene	spoVD
+AFJEBGAG_01312	CDS	cca	2.7.7.72	CCA-adding enzyme
+AFJEBGAG_01312	gene	cca
+AFJEBGAG_01313	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+AFJEBGAG_01313	gene	mlaE
+AFJEBGAG_01314	CDS	hypothetical protein
+AFJEBGAG_01314	gene
+AFJEBGAG_01315	CDS	cysG	Siroheme synthase
+AFJEBGAG_01315	gene	cysG
+AFJEBGAG_01316	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+AFJEBGAG_01316	gene	hemA
+AFJEBGAG_01317	CDS	bioY_3	Biotin transporter BioY
+AFJEBGAG_01317	gene	bioY_3
+AFJEBGAG_01318	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+AFJEBGAG_01318	gene	bioD1
+AFJEBGAG_01319	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+AFJEBGAG_01319	gene	apeB
+AFJEBGAG_01320	CDS	hypothetical protein
+AFJEBGAG_01320	gene
+AFJEBGAG_01321	CDS	hypothetical protein
+AFJEBGAG_01321	gene
+AFJEBGAG_01322	CDS	cmk	2.7.4.25	Cytidylate kinase
+AFJEBGAG_01322	gene	cmk
+AFJEBGAG_01323	CDS	hypothetical protein
+AFJEBGAG_01323	gene
+AFJEBGAG_01324	CDS	hypothetical protein
+AFJEBGAG_01324	gene
+AFJEBGAG_01325	CDS	pchF	1.17.99.1	4-cresol dehydrogenase [hydroxylating] flavoprotein subunit
+AFJEBGAG_01325	gene	pchF
+AFJEBGAG_01326	CDS	hypothetical protein
+AFJEBGAG_01326	gene
+AFJEBGAG_01327	CDS	hypothetical protein
+AFJEBGAG_01327	gene
+AFJEBGAG_01328	CDS	hypothetical protein
+AFJEBGAG_01328	gene
+AFJEBGAG_01329	CDS	hypothetical protein
+AFJEBGAG_01329	gene
+AFJEBGAG_01330	CDS	hypothetical protein
+AFJEBGAG_01330	gene
+AFJEBGAG_01331	CDS	hypothetical protein
+AFJEBGAG_01331	gene
+AFJEBGAG_01332	CDS	trxA_3	Thioredoxin
+AFJEBGAG_01332	gene	trxA_3
+AFJEBGAG_01333	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+AFJEBGAG_01333	gene	sufU
+AFJEBGAG_01334	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+AFJEBGAG_01334	gene	sufS
+AFJEBGAG_01335	CDS	sufD	FeS cluster assembly protein SufD
+AFJEBGAG_01335	gene	sufD
+AFJEBGAG_01336	CDS	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+AFJEBGAG_01336	gene
+AFJEBGAG_01337	CDS	hypothetical protein
+AFJEBGAG_01337	gene
+AFJEBGAG_01338	CDS	hypothetical protein
+AFJEBGAG_01338	gene
+AFJEBGAG_01339	CDS	hypothetical protein
+AFJEBGAG_01339	gene
+AFJEBGAG_01340	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+AFJEBGAG_01340	gene	cpdA_3
+AFJEBGAG_01341	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+AFJEBGAG_01341	gene	mutY
+AFJEBGAG_01342	CDS	hypothetical protein
+AFJEBGAG_01342	gene
+AFJEBGAG_01343	CDS	mdtE	Multidrug resistance protein MdtE
+AFJEBGAG_01343	gene	mdtE
+AFJEBGAG_01344	CDS	hypothetical protein
+AFJEBGAG_01344	gene
+AFJEBGAG_01345	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+AFJEBGAG_01345	gene	thyA1
+AFJEBGAG_01346	CDS	hypothetical protein
+AFJEBGAG_01346	gene
+AFJEBGAG_01347	CDS	hypothetical protein
+AFJEBGAG_01347	gene
+AFJEBGAG_01348	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+AFJEBGAG_01348	gene
+AFJEBGAG_01349	CDS	hldE	Bifunctional protein HldE
+AFJEBGAG_01349	gene	hldE
+AFJEBGAG_01350	CDS	hypothetical protein
+AFJEBGAG_01350	gene
+AFJEBGAG_01351	CDS	lytR	Sensory transduction protein LytR
+AFJEBGAG_01351	gene	lytR
+AFJEBGAG_01352	CDS	yehU	2.7.13.3	Sensor histidine kinase YehU
+AFJEBGAG_01352	gene	yehU
+AFJEBGAG_01353	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+AFJEBGAG_01353	gene	fabD
+AFJEBGAG_01354	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+AFJEBGAG_01354	gene	fabG
+AFJEBGAG_01355	CDS	acpP	Acyl carrier protein
+AFJEBGAG_01355	gene	acpP
+AFJEBGAG_01356	CDS	hypothetical protein
+AFJEBGAG_01356	gene
+AFJEBGAG_01357	CDS	hypothetical protein
+AFJEBGAG_01357	gene
+AFJEBGAG_01358	CDS	hypothetical protein
+AFJEBGAG_01358	gene
+AFJEBGAG_01359	CDS	hypothetical protein
+AFJEBGAG_01359	gene
+AFJEBGAG_01360	CDS	hypothetical protein
+AFJEBGAG_01360	gene
+AFJEBGAG_01361	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+AFJEBGAG_01361	gene	nadE
+AFJEBGAG_01362	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+AFJEBGAG_01362	gene	cshA
+AFJEBGAG_01363	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+AFJEBGAG_01363	gene	gcdB_2
+AFJEBGAG_01364	CDS	hypothetical protein
+AFJEBGAG_01364	gene
+AFJEBGAG_01365	CDS	hypothetical protein
+AFJEBGAG_01365	gene
+AFJEBGAG_01366	CDS	hypothetical protein
+AFJEBGAG_01366	gene
+AFJEBGAG_01367	CDS	hypothetical protein
+AFJEBGAG_01367	gene
+AFJEBGAG_01368	CDS	proS_2	6.1.1.15	Proline--tRNA ligase
+AFJEBGAG_01368	gene	proS_2
+AFJEBGAG_01369	CDS	gltD	1.4.1.13	Glutamate synthase [NADPH] small chain
+AFJEBGAG_01369	gene	gltD
+AFJEBGAG_01370	CDS	yhjX	putative MFS-type transporter YhjX
+AFJEBGAG_01370	gene	yhjX
+AFJEBGAG_01371	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+AFJEBGAG_01371	gene	mtaB
+AFJEBGAG_01372	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+AFJEBGAG_01372	gene
+AFJEBGAG_01373	CDS	rpsU	30S ribosomal protein S21
+AFJEBGAG_01373	gene	rpsU
+AFJEBGAG_01374	CDS	hypothetical protein
+AFJEBGAG_01374	gene
+AFJEBGAG_01375	CDS	btuB_3	Vitamin B12 transporter BtuB
+AFJEBGAG_01375	gene	btuB_3
+AFJEBGAG_01376	CDS	hypothetical protein
+AFJEBGAG_01376	gene
+AFJEBGAG_01377	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+AFJEBGAG_01377	gene	purF_1
+AFJEBGAG_01378	CDS	hypothetical protein
+AFJEBGAG_01378	gene
+AFJEBGAG_01379	CDS	hypothetical protein
+AFJEBGAG_01379	gene
+AFJEBGAG_01380	CDS	hypothetical protein
+AFJEBGAG_01380	gene
+AFJEBGAG_01381	CDS	hypothetical protein
+AFJEBGAG_01381	gene
+AFJEBGAG_01382	CDS	gcdB_3	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+AFJEBGAG_01382	gene	gcdB_3
+AFJEBGAG_01383	CDS	hypothetical protein
+AFJEBGAG_01383	gene
+AFJEBGAG_01384	CDS	hypothetical protein
+AFJEBGAG_01384	gene
+AFJEBGAG_01385	CDS	hypothetical protein
+AFJEBGAG_01385	gene
+AFJEBGAG_01386	CDS	hypothetical protein
+AFJEBGAG_01386	gene
+AFJEBGAG_01387	CDS	hypothetical protein
+AFJEBGAG_01387	gene
+AFJEBGAG_01388	CDS	hypothetical protein
+AFJEBGAG_01388	gene
+AFJEBGAG_01389	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+AFJEBGAG_01389	gene	purE_2
+AFJEBGAG_01390	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+AFJEBGAG_01390	gene	purC
+AFJEBGAG_01391	CDS	hypothetical protein
+AFJEBGAG_01391	gene
+AFJEBGAG_01392	CDS	Barstar
+AFJEBGAG_01392	gene
+AFJEBGAG_01393	CDS	3.1.27.-	Ribonuclease
+AFJEBGAG_01393	gene
+AFJEBGAG_01394	CDS	gltC_3	HTH-type transcriptional regulator GltC
+AFJEBGAG_01394	gene	gltC_3
+AFJEBGAG_01395	CDS	hypothetical protein
+AFJEBGAG_01395	gene
+AFJEBGAG_01396	CDS	hypothetical protein
+AFJEBGAG_01396	gene
+AFJEBGAG_01397	CDS	hypothetical protein
+AFJEBGAG_01397	gene
+AFJEBGAG_01398	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+AFJEBGAG_01398	gene	fas6
+AFJEBGAG_01399	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+AFJEBGAG_01399	gene	rplGB
+AFJEBGAG_01400	CDS	rpsL	30S ribosomal protein S12
+AFJEBGAG_01400	gene	rpsL
+AFJEBGAG_01401	CDS	htpX_2	3.4.24.-	Protease HtpX
+AFJEBGAG_01401	gene	htpX_2
+AFJEBGAG_01402	CDS	trkH	Trk system potassium uptake protein TrkH
+AFJEBGAG_01402	gene	trkH
+AFJEBGAG_01403	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+AFJEBGAG_01403	gene	glyS
+AFJEBGAG_01404	CDS	hypothetical protein
+AFJEBGAG_01404	gene
+AFJEBGAG_01405	CDS	hypothetical protein
+AFJEBGAG_01405	gene
+AFJEBGAG_01406	CDS	ygaZ_2	Inner membrane protein YgaZ
+AFJEBGAG_01406	gene	ygaZ_2
+AFJEBGAG_01407	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+AFJEBGAG_01407	gene	tag
+AFJEBGAG_01408	CDS	hypothetical protein
+AFJEBGAG_01408	gene
+AFJEBGAG_01409	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+AFJEBGAG_01409	gene	ulaF
+AFJEBGAG_01410	CDS	hypothetical protein
+AFJEBGAG_01410	gene
+AFJEBGAG_01411	CDS	hypothetical protein
+AFJEBGAG_01411	gene
+AFJEBGAG_01412	CDS	hypothetical protein
+AFJEBGAG_01412	gene
+AFJEBGAG_01413	CDS	msmE	Multiple sugar-binding protein
+AFJEBGAG_01413	gene	msmE
+AFJEBGAG_01414	CDS	hypothetical protein
+AFJEBGAG_01414	gene
+AFJEBGAG_01415	CDS	hypothetical protein
+AFJEBGAG_01415	gene
+AFJEBGAG_01416	CDS	hypothetical protein
+AFJEBGAG_01416	gene
+AFJEBGAG_01417	CDS	acp	Sodium/proton-dependent alanine carrier protein
+AFJEBGAG_01417	gene	acp
+AFJEBGAG_01418	CDS	futA1_2	Iron uptake protein A1
+AFJEBGAG_01418	gene	futA1_2
+AFJEBGAG_01419	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+AFJEBGAG_01419	gene	potA_3
+AFJEBGAG_01420	CDS	hypothetical protein
+AFJEBGAG_01420	gene
+AFJEBGAG_01421	CDS	hypothetical protein
+AFJEBGAG_01421	gene
+AFJEBGAG_01422	CDS	hypothetical protein
+AFJEBGAG_01422	gene
+AFJEBGAG_01423	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+AFJEBGAG_01423	gene	pdtaR
+AFJEBGAG_01424	CDS	hypothetical protein
+AFJEBGAG_01424	gene
+AFJEBGAG_01425	CDS	hypothetical protein
+AFJEBGAG_01425	gene
+AFJEBGAG_01426	CDS	trkA	Trk system potassium uptake protein TrkA
+AFJEBGAG_01426	gene	trkA
+AFJEBGAG_01427	CDS	hypothetical protein
+AFJEBGAG_01427	gene
+AFJEBGAG_01428	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+AFJEBGAG_01428	gene	ybiH
+AFJEBGAG_01429	CDS	hypothetical protein
+AFJEBGAG_01429	gene
+AFJEBGAG_01430	CDS	hypothetical protein
+AFJEBGAG_01430	gene
+AFJEBGAG_01431	CDS	hypothetical protein
+AFJEBGAG_01431	gene
+AFJEBGAG_01432	CDS	hypothetical protein
+AFJEBGAG_01432	gene
+AFJEBGAG_01433	CDS	hypothetical protein
+AFJEBGAG_01433	gene
+AFJEBGAG_01434	CDS	glnH_3	ABC transporter glutamine-binding protein GlnH
+AFJEBGAG_01434	gene	glnH_3
+AFJEBGAG_01435	CDS	hypothetical protein
+AFJEBGAG_01435	gene
+AFJEBGAG_01436	CDS	hypothetical protein
+AFJEBGAG_01436	gene
+AFJEBGAG_01437	CDS	banIM	2.1.1.37	Modification methylase BanI
+AFJEBGAG_01437	gene	banIM
+AFJEBGAG_01438	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+AFJEBGAG_01438	gene	purF_2
+AFJEBGAG_01439	CDS	murF	6.3.2.10	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+AFJEBGAG_01439	gene	murF
+AFJEBGAG_01440	CDS	sufB	FeS cluster assembly protein SufB
+AFJEBGAG_01440	gene	sufB
+AFJEBGAG_01441	CDS	hypothetical protein
+AFJEBGAG_01441	gene
+AFJEBGAG_01442	CDS	hypothetical protein
+AFJEBGAG_01442	gene
+AFJEBGAG_01443	CDS	hypothetical protein
+AFJEBGAG_01443	gene
+AFJEBGAG_01444	CDS	ndoA	3.1.27.-	Endoribonuclease EndoA
+AFJEBGAG_01444	gene	ndoA
+AFJEBGAG_01445	CDS	ideR	Iron-dependent repressor IdeR
+AFJEBGAG_01445	gene	ideR
+AFJEBGAG_01446	CDS	metG	6.1.1.10	Methionine--tRNA ligase
+AFJEBGAG_01446	gene	metG
+AFJEBGAG_01447	CDS	dtd3	3.1.1.96	D-aminoacyl-tRNA deacylase
+AFJEBGAG_01447	gene	dtd3
+AFJEBGAG_01448	CDS	hypothetical protein
+AFJEBGAG_01448	gene
+AFJEBGAG_01449	CDS	hypothetical protein
+AFJEBGAG_01449	gene
+AFJEBGAG_01450	CDS	hypothetical protein
+AFJEBGAG_01450	gene
+AFJEBGAG_01451	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+AFJEBGAG_01451	gene	lptB
+AFJEBGAG_01452	CDS	hypothetical protein
+AFJEBGAG_01452	gene
+AFJEBGAG_01453	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+AFJEBGAG_01453	gene	bshA
+AFJEBGAG_01454	CDS	pdaA	3.5.1.-	Peptidoglycan-N-acetylmuramic acid deacetylase PdaA
+AFJEBGAG_01454	gene	pdaA
+AFJEBGAG_01455	CDS	hypothetical protein
+AFJEBGAG_01455	gene
+AFJEBGAG_01456	CDS	yocH_2	Cell wall-binding protein YocH
+AFJEBGAG_01456	gene	yocH_2
+AFJEBGAG_01457	CDS	hypothetical protein
+AFJEBGAG_01457	gene
+AFJEBGAG_01458	CDS	xylB	2.7.1.17	Xylulose kinase
+AFJEBGAG_01458	gene	xylB
+AFJEBGAG_01459	CDS	glyA_2	2.1.2.1	Serine hydroxymethyltransferase
+AFJEBGAG_01459	gene	glyA_2
+AFJEBGAG_01460	CDS	putative ABC transporter ATP-binding protein
+AFJEBGAG_01460	gene
+AFJEBGAG_01461	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+AFJEBGAG_01461	gene	ispE
+AFJEBGAG_01462	CDS	hypothetical protein
+AFJEBGAG_01462	gene
+AFJEBGAG_01463	CDS	modB_2	Molybdenum transport system permease protein ModB
+AFJEBGAG_01463	gene	modB_2
+AFJEBGAG_01464	CDS	phnV	Putative 2-aminoethylphosphonate transport system permease protein PhnV
+AFJEBGAG_01464	gene	phnV
+AFJEBGAG_01465	CDS	hypothetical protein
+AFJEBGAG_01465	gene
+AFJEBGAG_01466	CDS	hypothetical protein
+AFJEBGAG_01466	gene
+AFJEBGAG_01467	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+AFJEBGAG_01467	gene	menH
+AFJEBGAG_01468	CDS	hypothetical protein
+AFJEBGAG_01468	gene
+AFJEBGAG_01469	CDS	hypothetical protein
+AFJEBGAG_01469	gene
+AFJEBGAG_01470	CDS	xerC_3	Tyrosine recombinase XerC
+AFJEBGAG_01470	gene	xerC_3
+AFJEBGAG_01471	CDS	hypothetical protein
+AFJEBGAG_01471	gene
+AFJEBGAG_01472	CDS	hypothetical protein
+AFJEBGAG_01472	gene
+AFJEBGAG_01473	CDS	hypothetical protein
+AFJEBGAG_01473	gene
+AFJEBGAG_01474	CDS	hypothetical protein
+AFJEBGAG_01474	gene
+AFJEBGAG_01475	CDS	rbsA	3.6.3.17	Ribose import ATP-binding protein RbsA
+AFJEBGAG_01475	gene	rbsA
+AFJEBGAG_01476	CDS	hypothetical protein
+AFJEBGAG_01476	gene
+AFJEBGAG_01477	CDS	hypothetical protein
+AFJEBGAG_01477	gene
+AFJEBGAG_01478	CDS	hypothetical protein
+AFJEBGAG_01478	gene
+AFJEBGAG_01479	CDS	hypothetical protein
+AFJEBGAG_01479	gene
+AFJEBGAG_01480	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+AFJEBGAG_01480	gene	livH
+AFJEBGAG_01481	CDS	hypothetical protein
+AFJEBGAG_01481	gene
+AFJEBGAG_01482	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+AFJEBGAG_01482	gene	pyrB
+AFJEBGAG_01483	CDS	hypothetical protein
+AFJEBGAG_01483	gene
+AFJEBGAG_01484	CDS	fcuA_2	Ferrichrome receptor FcuA
+AFJEBGAG_01484	gene	fcuA_2
+AFJEBGAG_01485	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+AFJEBGAG_01485	gene	pgdS
+AFJEBGAG_01486	CDS	hypothetical protein
+AFJEBGAG_01486	gene
+AFJEBGAG_01487	CDS	hypothetical protein
+AFJEBGAG_01487	gene
+AFJEBGAG_01488	CDS	hypothetical protein
+AFJEBGAG_01488	gene
+AFJEBGAG_01489	CDS	hypothetical protein
+AFJEBGAG_01489	gene
+AFJEBGAG_01490	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+AFJEBGAG_01490	gene	oppF_3
+AFJEBGAG_01491	CDS	hypothetical protein
+AFJEBGAG_01491	gene
+AFJEBGAG_01492	CDS	hypothetical protein
+AFJEBGAG_01492	gene
+AFJEBGAG_01493	CDS	hypothetical protein
+AFJEBGAG_01493	gene
+AFJEBGAG_01494	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+AFJEBGAG_01494	gene	cwlC
+AFJEBGAG_01495	CDS	hypothetical protein
+AFJEBGAG_01495	gene
+AFJEBGAG_01496	CDS	hypothetical protein
+AFJEBGAG_01496	gene
+AFJEBGAG_01497	CDS	alsT_4	Amino-acid carrier protein AlsT
+AFJEBGAG_01497	gene	alsT_4
+AFJEBGAG_01498	CDS	hypothetical protein
+AFJEBGAG_01498	gene
+AFJEBGAG_01499	CDS	hypothetical protein
+AFJEBGAG_01499	gene
+AFJEBGAG_01500	CDS	hypothetical protein
+AFJEBGAG_01500	gene
+AFJEBGAG_01501	CDS	hypothetical protein
+AFJEBGAG_01501	gene
+AFJEBGAG_01502	CDS	yidC	Membrane protein insertase YidC
+AFJEBGAG_01502	gene	yidC
+AFJEBGAG_01503	CDS	hypothetical protein
+AFJEBGAG_01503	gene
+AFJEBGAG_01504	CDS	adaA_2	2.1.1.-	Bifunctional transcriptional activator/DNA repair enzyme AdaA
+AFJEBGAG_01504	gene	adaA_2
+AFJEBGAG_01505	CDS	hypothetical protein
+AFJEBGAG_01505	gene
+AFJEBGAG_01506	CDS	hypothetical protein
+AFJEBGAG_01506	gene
+AFJEBGAG_01507	CDS	hypothetical protein
+AFJEBGAG_01507	gene
+AFJEBGAG_01508	CDS	gtaB_2	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+AFJEBGAG_01508	gene	gtaB_2
+AFJEBGAG_01509	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+AFJEBGAG_01509	gene	ugtP
+AFJEBGAG_01510	CDS	uacT	Uric acid transporter UacT
+AFJEBGAG_01510	gene	uacT
+AFJEBGAG_01511	CDS	hypothetical protein
+AFJEBGAG_01511	gene
+AFJEBGAG_01512	CDS	hypothetical protein
+AFJEBGAG_01512	gene
+AFJEBGAG_01513	CDS	aroK	2.7.1.71	Shikimate kinase
+AFJEBGAG_01513	gene	aroK
+AFJEBGAG_01514	CDS	hypothetical protein
+AFJEBGAG_01514	gene
+AFJEBGAG_01515	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+AFJEBGAG_01515	gene	ydcV
+AFJEBGAG_01516	CDS	inhA	4.2.1.103	Isonitrile hydratase
+AFJEBGAG_01516	gene	inhA
+AFJEBGAG_01517	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+AFJEBGAG_01517	gene	metQ_2
+AFJEBGAG_01518	CDS	pheA	P-protein
+AFJEBGAG_01518	gene	pheA
+AFJEBGAG_01519	CDS	hypothetical protein
+AFJEBGAG_01519	gene
+AFJEBGAG_01520	CDS	hypothetical protein
+AFJEBGAG_01520	gene
+AFJEBGAG_01521	CDS	hypothetical protein
+AFJEBGAG_01521	gene
+AFJEBGAG_01522	CDS	xerD	Tyrosine recombinase XerD
+AFJEBGAG_01522	gene	xerD
+AFJEBGAG_01523	CDS	hypothetical protein
+AFJEBGAG_01523	gene
+AFJEBGAG_01524	CDS	glpX	3.1.3.11	Fructose-1,6-bisphosphatase class 2
+AFJEBGAG_01524	gene	glpX
+AFJEBGAG_01525	CDS	hypothetical protein
+AFJEBGAG_01525	gene
+AFJEBGAG_01526	CDS	hypothetical protein
+AFJEBGAG_01526	gene
+AFJEBGAG_01527	CDS	rny	3.1.-.-	Ribonuclease Y
+AFJEBGAG_01527	gene	rny
+AFJEBGAG_01528	CDS	hypothetical protein
+AFJEBGAG_01528	gene
+AFJEBGAG_01529	CDS	hypothetical protein
+AFJEBGAG_01529	gene
+AFJEBGAG_01530	CDS	hypothetical protein
+AFJEBGAG_01530	gene
+AFJEBGAG_01531	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+AFJEBGAG_01531	gene	sodA
+AFJEBGAG_01532	tRNA	tRNA-Thr(cgt)
+AFJEBGAG_01532	gene
+AFJEBGAG_01533	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+AFJEBGAG_01533	gene	ydfG
+AFJEBGAG_01534	CDS	hypothetical protein
+AFJEBGAG_01534	gene
+AFJEBGAG_01535	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+AFJEBGAG_01535	gene	patB
+AFJEBGAG_01536	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+AFJEBGAG_01536	gene	proA
+AFJEBGAG_01537	CDS	hypothetical protein
+AFJEBGAG_01537	gene

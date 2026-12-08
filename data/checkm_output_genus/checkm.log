@@ -1,0 +1,64 @@
+[2025-04-03 10:12:59] INFO: CheckM v1.2.3
+[2025-04-03 10:12:59] INFO: checkm taxonomy_wf species Dialister_invisus mags checkm_output_new -t 4
+[2025-04-03 10:12:59] INFO: CheckM data: /home/marte/anaconda3/envs/checkm/checkm_data
+[2025-04-03 10:12:59] INFO: [CheckM - taxon_set] Generate taxonomic-specific marker set.
+[2025-04-03 10:13:03] ERROR: Unrecognized taxon: Dialister_invisus (in rank species): 
+[2025-04-03 10:13:04] INFO: { Current stage: 0:00:04.259 || Total: 0:00:04.259 }
+[2025-04-03 10:13:04] INFO: [CheckM - analyze] Identifying marker genes in bins.
+[2025-04-03 10:13:04] INFO: Identifying marker genes in 30 bins with 4 threads:
+[2025-04-03 10:18:15] INFO: CheckM v1.2.3
+[2025-04-03 10:18:15] INFO: checkm taxonomy_wf species Dialister_invisus mags checkm_output_new -t 4
+[2025-04-03 10:18:15] INFO: CheckM data: /home/marte/anaconda3/envs/checkm/checkm_data
+[2025-04-03 10:18:15] INFO: [CheckM - taxon_set] Generate taxonomic-specific marker set.
+[2025-04-03 10:18:20] ERROR: Unrecognized taxon: Dialister_invisus (in rank species): 
+[2025-04-03 10:18:20] INFO: { Current stage: 0:00:04.547 || Total: 0:00:04.547 }
+[2025-04-03 10:18:20] INFO: [CheckM - analyze] Identifying marker genes in bins.
+[2025-04-03 10:18:20] INFO: Identifying marker genes in 30 bins with 4 threads:
+[2025-04-03 10:19:15] INFO: CheckM v1.2.3
+[2025-04-03 10:19:15] INFO: checkm taxonomy_wf species dialister_invisus mags checkm_output_new -t 4
+[2025-04-03 10:19:15] INFO: CheckM data: /home/marte/anaconda3/envs/checkm/checkm_data
+[2025-04-03 10:19:15] INFO: [CheckM - taxon_set] Generate taxonomic-specific marker set.
+[2025-04-03 10:19:22] ERROR: Unrecognized taxon: dialister_invisus (in rank species): 
+[2025-04-03 10:19:22] INFO: { Current stage: 0:00:07.592 || Total: 0:00:07.592 }
+[2025-04-03 10:19:22] INFO: [CheckM - analyze] Identifying marker genes in bins.
+[2025-04-03 10:19:23] INFO: Identifying marker genes in 30 bins with 4 threads:
+[2025-04-03 10:20:59] INFO: CheckM v1.2.3
+[2025-04-03 10:20:59] INFO: checkm taxonomy_wf species dialister invisus mags checkm_output_new -t 4
+[2025-04-03 10:20:59] INFO: CheckM data: /home/marte/anaconda3/envs/checkm/checkm_data
+[2025-04-03 10:20:59] INFO: [CheckM - taxon_set] Generate taxonomic-specific marker set.
+[2025-04-03 10:21:07] ERROR: Unrecognized taxon: dialister invisus (in rank species): 
+[2025-04-03 10:21:07] INFO: { Current stage: 0:00:08.194 || Total: 0:00:08.194 }
+[2025-04-03 10:21:07] INFO: [CheckM - analyze] Identifying marker genes in bins.
+[2025-04-03 10:21:08] INFO: Identifying marker genes in 30 bins with 4 threads:
+[2025-04-03 10:23:45] INFO: CheckM v1.2.3
+[2025-04-03 10:23:45] INFO: checkm taxonomy_wf genus Dialister mags checkm_output_new -t 4
+[2025-04-03 10:23:45] INFO: CheckM data: /home/marte/anaconda3/envs/checkm/checkm_data
+[2025-04-03 10:23:45] INFO: [CheckM - taxon_set] Generate taxonomic-specific marker set.
+[2025-04-03 10:23:54] INFO: Marker set for Dialister contains 695 marker genes arranged in 210 sets.
+[2025-04-03 10:23:54] INFO: Marker set inferred from 4 reference genomes.
+[2025-04-03 10:23:54] INFO: Marker set for Veillonellaceae contains 345 marker genes arranged in 171 sets.
+[2025-04-03 10:23:54] INFO: Marker set inferred from 57 reference genomes.
+[2025-04-03 10:23:54] INFO: Marker set for Selenomonadales contains 334 marker genes arranged in 167 sets.
+[2025-04-03 10:23:54] INFO: Marker set inferred from 64 reference genomes.
+[2025-04-03 10:23:54] INFO: Marker set for Negativicutes contains 334 marker genes arranged in 167 sets.
+[2025-04-03 10:23:54] INFO: Marker set inferred from 64 reference genomes.
+[2025-04-03 10:23:54] INFO: Marker set for Firmicutes contains 172 marker genes arranged in 99 sets.
+[2025-04-03 10:23:54] INFO: Marker set inferred from 1349 reference genomes.
+[2025-04-03 10:23:54] INFO: Marker set for Bacteria contains 104 marker genes arranged in 58 sets.
+[2025-04-03 10:23:54] INFO: Marker set inferred from 5449 reference genomes.
+[2025-04-03 10:23:54] INFO: Marker set written to: checkm_output_new/Dialister.ms
+[2025-04-03 10:23:54] INFO: { Current stage: 0:00:08.392 || Total: 0:00:08.392 }
+[2025-04-03 10:23:54] INFO: [CheckM - analyze] Identifying marker genes in bins.
+[2025-04-03 10:23:54] INFO: Identifying marker genes in 30 bins with 4 threads:
+[2025-04-03 10:36:19] INFO: Saving HMM info to file.
+[2025-04-03 10:36:21] INFO: { Current stage: 0:12:26.841 || Total: 0:12:35.233 }
+[2025-04-03 10:36:21] INFO: Parsing HMM hits to marker genes:
+[2025-04-03 10:36:24] INFO: Aligning marker genes with multiple hits in a single bin:
+[2025-04-03 10:36:27] INFO: { Current stage: 0:00:06.801 || Total: 0:12:42.035 }
+[2025-04-03 10:36:27] INFO: Calculating genome statistics for 30 bins with 4 threads:
+[2025-04-03 10:36:28] INFO: { Current stage: 0:00:00.539 || Total: 0:12:42.575 }
+[2025-04-03 10:36:28] INFO: [CheckM - qa] Tabulating genome statistics.
+[2025-04-03 10:36:28] INFO: Calculating AAI between multi-copy marker genes.
+[2025-04-03 10:36:28] INFO: Reading HMM info from file.
+[2025-04-03 10:36:29] INFO: Parsing HMM hits to marker genes:
+[2025-04-03 10:36:32] INFO: { Current stage: 0:00:04.480 || Total: 0:12:47.055 }

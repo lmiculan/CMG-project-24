@@ -1,0 +1,1210 @@
+ID   Genome standard; DNA; PRO; 1234 BP.
+XX
+FH   Key             Location/Qualifiers
+FH
+FT   feature         1..234
+FT                   /label=acpP
+FT                   /locus_tag=acpP
+FT   feature         235..888
+FT                   /label=adk
+FT                   /locus_tag=adk
+FT   feature         889..3495
+FT                   /label=alaS
+FT                   /locus_tag=alaS
+FT   feature         3496..4326
+FT                   /label=alkA
+FT                   /locus_tag=alkA
+FT   feature         4327..5856
+FT                   /label=alsT_1
+FT                   /locus_tag=alsT_1
+FT   feature         5857..7224
+FT                   /label=alsT_2
+FT                   /locus_tag=alsT_2
+FT   feature         7225..8475
+FT                   /label=amaA
+FT                   /locus_tag=amaA
+FT   feature         8476..9471
+FT                   /label=apbE_1
+FT                   /locus_tag=apbE_1
+FT   feature         9472..11139
+FT                   /label=arnT_1
+FT                   /locus_tag=arnT_1
+FT   feature         11140..11994
+FT                   /label=artP
+FT                   /locus_tag=artP
+FT   feature         11995..12726
+FT                   /label=bacC
+FT                   /locus_tag=bacC
+FT   feature         12727..13350
+FT                   /label=bcrC
+FT                   /locus_tag=bcrC
+FT   feature         13351..14121
+FT                   /label=bioW
+FT                   /locus_tag=bioW
+FT   feature         14122..14685
+FT                   /label=bioY_1
+FT                   /locus_tag=bioY_1
+FT   feature         14686..15216
+FT                   /label=bioY_2
+FT                   /locus_tag=bioY_2
+FT   feature         15217..16206
+FT                   /label=birA
+FT                   /locus_tag=birA
+FT   feature         16207..17532
+FT                   /label=brnQ
+FT                   /locus_tag=brnQ
+FT   feature         17533..18357
+FT                   /label=cdaA
+FT                   /locus_tag=cdaA
+FT   feature         18358..19278
+FT                   /label=cdaR
+FT                   /locus_tag=cdaR
+FT   feature         19279..19695
+FT                   /label=cdd
+FT                   /locus_tag=cdd
+FT   feature         19696..20514
+FT                   /label=cdsA
+FT                   /locus_tag=cdsA
+FT   feature         20515..21603
+FT                   /label=citC
+FT                   /locus_tag=citC
+FT   feature         21604..23241
+FT                   /label=clcA
+FT                   /locus_tag=clcA
+FT   feature         23242..23925
+FT                   /label=cmk
+FT                   /locus_tag=cmk
+FT   feature         23926..24417
+FT                   /label=coaD
+FT                   /locus_tag=coaD
+FT   feature         24418..25038
+FT                   /label=coaE_1
+FT                   /locus_tag=coaE_1
+FT   feature         25039..25827
+FT                   /label=coaX
+FT                   /locus_tag=coaX
+FT   feature         25828..26877
+FT                   /label=cobT_2
+FT                   /locus_tag=cobT_2
+FT   feature         26878..27435
+FT                   /label=comEA
+FT                   /locus_tag=comEA
+FT   feature         27436..28158
+FT                   /label=cpdA_2
+FT                   /locus_tag=cpdA_2
+FT   feature         28159..29691
+FT                   /label=cshA
+FT                   /locus_tag=cshA
+FT   feature         29692..29967
+FT                   /label=csoR_1
+FT                   /locus_tag=csoR_1
+FT   feature         29968..31128
+FT                   /label=cwlC
+FT                   /locus_tag=cwlC
+FT   feature         31129..33087
+FT                   /label=dctM
+FT                   /locus_tag=dctM
+FT   feature         33088..34428
+FT                   /label=dcuB
+FT                   /locus_tag=dcuB
+FT   feature         34429..35415
+FT                   /label=ddh
+FT                   /locus_tag=ddh
+FT   feature         35416..36780
+FT                   /label=der
+FT                   /locus_tag=der
+FT   feature         36781..38010
+FT                   /label=dinB
+FT                   /locus_tag=dinB
+FT   feature         38011..38631
+FT                   /label=divIVA
+FT                   /locus_tag=divIVA
+FT   feature         38632..40059
+FT                   /label=dnaC
+FT                   /locus_tag=dnaC
+FT   feature         40060..41223
+FT                   /label=dxr
+FT                   /locus_tag=dxr
+FT   feature         41224..42084
+FT                   /label=ecfA2_2
+FT                   /locus_tag=ecfA2_2
+FT   feature         42085..43287
+FT                   /label=efeU
+FT                   /locus_tag=efeU
+FT   feature         43288..44586
+FT                   /label=eno
+FT                   /locus_tag=eno
+FT   feature         44587..45489
+FT                   /label=era
+FT                   /locus_tag=era
+FT   feature         45490..46548
+FT                   /label=esiB_1
+FT                   /locus_tag=esiB_1
+FT   feature         46549..47157
+FT                   /label=exbB_1
+FT                   /locus_tag=exbB_1
+FT   feature         47158..48399
+FT                   /label=fabF
+FT                   /locus_tag=fabF
+FT   feature         48400..49143
+FT                   /label=fabG
+FT                   /locus_tag=fabG
+FT   feature         49144..50136
+FT                   /label=fabH
+FT                   /locus_tag=fabH
+FT   feature         50137..50703
+FT                   /label=fapR
+FT                   /locus_tag=fapR
+FT   feature         50704..51258
+FT                   /label=fas6
+FT                   /locus_tag=fas6
+FT   feature         51259..52632
+FT                   /label=ffh
+FT                   /locus_tag=ffh
+FT   feature         52633..54300
+FT                   /label=fhs
+FT                   /locus_tag=fhs
+FT   feature         54301..55521
+FT                   /label=fieF
+FT                   /locus_tag=fieF
+FT   feature         55522..56361
+FT                   /label=fliY_1
+FT                   /locus_tag=fliY_1
+FT   feature         56362..56721
+FT                   /label=folB
+FT                   /locus_tag=folB
+FT   feature         56722..57285
+FT                   /label=folE
+FT                   /locus_tag=folE
+FT   feature         57286..58608
+FT                   /label=fpgS
+FT                   /locus_tag=fpgS
+FT   feature         58609..59823
+FT                   /label=fprA1
+FT                   /locus_tag=fprA1
+FT   feature         59824..60534
+FT                   /label=frdB
+FT                   /locus_tag=frdB
+FT   feature         60535..61077
+FT                   /label=frp
+FT                   /locus_tag=frp
+FT   feature         61078..62964
+FT                   /label=ftsH
+FT                   /locus_tag=ftsH
+FT   feature         62965..64014
+FT                   /label=futA1_1
+FT                   /locus_tag=futA1_1
+FT   feature         64015..65106
+FT                   /label=gabR
+FT                   /locus_tag=gabR
+FT   feature         65107..66130
+FT                   /label=galE
+FT                   /locus_tag=galE
+FT   feature         66131..67135
+FT                   /label=gap1
+FT                   /locus_tag=gap1
+FT   feature         67136..68287
+FT                   /label=gcdB_2
+FT                   /locus_tag=gcdB_2
+FT   feature         68288..69232
+FT                   /label=ghrB
+FT                   /locus_tag=ghrB
+FT   feature         69233..71059
+FT                   /label=glmS
+FT                   /locus_tag=glmS
+FT   feature         71060..72439
+FT                   /label=glmU
+FT                   /locus_tag=glmU
+FT   feature         72440..73132
+FT                   /label=glnP_2
+FT                   /locus_tag=glnP_2
+FT   feature         73133..73891
+FT                   /label=glnQ_2
+FT                   /locus_tag=glnQ_2
+FT   feature         73892..74260
+FT                   /label=gloA
+FT                   /locus_tag=gloA
+FT   feature         74261..75181
+FT                   /label=gltC_2
+FT                   /locus_tag=gltC_2
+FT   feature         75182..76402
+FT                   /label=gltP
+FT                   /locus_tag=gltP
+FT   feature         76403..77659
+FT                   /label=gluD
+FT                   /locus_tag=gluD
+FT   feature         77660..78544
+FT                   /label=glyQ
+FT                   /locus_tag=glyQ
+FT   feature         78545..79558
+FT                   /label=gpsA
+FT                   /locus_tag=gpsA
+FT   feature         79559..80041
+FT                   /label=greA
+FT                   /locus_tag=greA
+FT   feature         80042..80323
+FT                   /label=groS
+FT                   /locus_tag=groS
+FT   misc_feature    80324..81148
+FT                   /label=group_1037
+FT                   /locus_tag=group_1037
+FT   misc_feature    81149..82120
+FT                   /label=group_1051
+FT                   /locus_tag=group_1051
+FT   misc_feature    82121..83081
+FT                   /label=group_1063
+FT                   /locus_tag=group_1063
+FT   misc_feature    83082..83351
+FT                   /label=group_108
+FT                   /locus_tag=group_108
+FT   misc_feature    83352..83939
+FT                   /label=group_109
+FT                   /locus_tag=group_109
+FT   misc_feature    83940..84257
+FT                   /label=group_1109
+FT                   /locus_tag=group_1109
+FT   misc_feature    84258..85553
+FT                   /label=group_1112
+FT                   /locus_tag=group_1112
+FT   misc_feature    85554..86063
+FT                   /label=group_1129
+FT                   /locus_tag=group_1129
+FT   misc_feature    86064..86387
+FT                   /label=group_1165
+FT                   /locus_tag=group_1165
+FT   misc_feature    86388..86819
+FT                   /label=group_1170
+FT                   /locus_tag=group_1170
+FT   misc_feature    86820..87335
+FT                   /label=group_1183
+FT                   /locus_tag=group_1183
+FT   misc_feature    87336..88310
+FT                   /label=group_1316
+FT                   /locus_tag=group_1316
+FT   misc_feature    88311..89288
+FT                   /label=group_1357
+FT                   /locus_tag=group_1357
+FT   misc_feature    89289..89867
+FT                   /label=group_1360
+FT                   /locus_tag=group_1360
+FT   misc_feature    89868..90845
+FT                   /label=group_1406
+FT                   /locus_tag=group_1406
+FT   misc_feature    90846..92456
+FT                   /label=group_1428
+FT                   /locus_tag=group_1428
+FT   misc_feature    92457..93812
+FT                   /label=group_1429
+FT                   /locus_tag=group_1429
+FT   misc_feature    93813..94604
+FT                   /label=group_1452
+FT                   /locus_tag=group_1452
+FT   misc_feature    94605..95801
+FT                   /label=group_1468
+FT                   /locus_tag=group_1468
+FT   misc_feature    95802..96275
+FT                   /label=group_1471
+FT                   /locus_tag=group_1471
+FT   misc_feature    96276..96935
+FT                   /label=group_1477
+FT                   /locus_tag=group_1477
+FT   misc_feature    96936..97166
+FT                   /label=group_1480
+FT                   /locus_tag=group_1480
+FT   misc_feature    97167..97622
+FT                   /label=group_1489
+FT                   /locus_tag=group_1489
+FT   misc_feature    97623..98159
+FT                   /label=group_1495
+FT                   /locus_tag=group_1495
+FT   misc_feature    98160..98675
+FT                   /label=group_1506
+FT                   /locus_tag=group_1506
+FT   misc_feature    98676..99623
+FT                   /label=group_1512
+FT                   /locus_tag=group_1512
+FT   misc_feature    99624..100169
+FT                   /label=group_1517
+FT                   /locus_tag=group_1517
+FT   misc_feature    100170..100763
+FT                   /label=group_1700
+FT                   /locus_tag=group_1700
+FT   misc_feature    100764..101732
+FT                   /label=group_1727
+FT                   /locus_tag=group_1727
+FT   misc_feature    101733..102248
+FT                   /label=group_1732
+FT                   /locus_tag=group_1732
+FT   misc_feature    102249..102512
+FT                   /label=group_1774
+FT                   /locus_tag=group_1774
+FT   misc_feature    102513..103100
+FT                   /label=group_1781
+FT                   /locus_tag=group_1781
+FT   misc_feature    103101..103367
+FT                   /label=group_1784
+FT                   /locus_tag=group_1784
+FT   misc_feature    103368..104423
+FT                   /label=group_1798
+FT                   /locus_tag=group_1798
+FT   misc_feature    104424..105065
+FT                   /label=group_1818
+FT                   /locus_tag=group_1818
+FT   misc_feature    105066..106448
+FT                   /label=group_1828
+FT                   /locus_tag=group_1828
+FT   misc_feature    106449..107075
+FT                   /label=group_1835
+FT                   /locus_tag=group_1835
+FT   misc_feature    107076..107330
+FT                   /label=group_1844
+FT                   /locus_tag=group_1844
+FT   misc_feature    107331..108581
+FT                   /label=group_1850
+FT                   /locus_tag=group_1850
+FT   misc_feature    108582..108938
+FT                   /label=group_1851
+FT                   /locus_tag=group_1851
+FT   misc_feature    108939..109238
+FT                   /label=group_1857
+FT                   /locus_tag=group_1857
+FT   misc_feature    109239..110249
+FT                   /label=group_1881
+FT                   /locus_tag=group_1881
+FT   misc_feature    110250..110780
+FT                   /label=group_1906
+FT                   /locus_tag=group_1906
+FT   misc_feature    110781..111092
+FT                   /label=group_1909
+FT                   /locus_tag=group_1909
+FT   misc_feature    111093..111347
+FT                   /label=group_1916
+FT                   /locus_tag=group_1916
+FT   misc_feature    111348..112700
+FT                   /label=group_1923
+FT                   /locus_tag=group_1923
+FT   misc_feature    112701..112787
+FT                   /label=group_1941
+FT                   /locus_tag=group_1941
+FT   misc_feature    112788..112865
+FT                   /label=group_1942
+FT                   /locus_tag=group_1942
+FT   misc_feature    112866..112943
+FT                   /label=group_1943
+FT                   /locus_tag=group_1943
+FT   misc_feature    112944..113528
+FT                   /label=group_1950
+FT                   /locus_tag=group_1950
+FT   misc_feature    113529..114026
+FT                   /label=group_1956
+FT                   /locus_tag=group_1956
+FT   misc_feature    114027..115622
+FT                   /label=group_229
+FT                   /locus_tag=group_229
+FT   misc_feature    115623..116435
+FT                   /label=group_234
+FT                   /locus_tag=group_234
+FT   misc_feature    116436..116702
+FT                   /label=group_2385
+FT                   /locus_tag=group_2385
+FT   misc_feature    116703..117008
+FT                   /label=group_2389
+FT                   /locus_tag=group_2389
+FT   misc_feature    117009..117362
+FT                   /label=group_2413
+FT                   /locus_tag=group_2413
+FT   misc_feature    117363..117752
+FT                   /label=group_2427
+FT                   /locus_tag=group_2427
+FT   misc_feature    117753..118193
+FT                   /label=group_2428
+FT                   /locus_tag=group_2428
+FT   misc_feature    118194..118271
+FT                   /label=group_2449
+FT                   /locus_tag=group_2449
+FT   misc_feature    118272..119057
+FT                   /label=group_2451
+FT                   /locus_tag=group_2451
+FT   misc_feature    119058..119141
+FT                   /label=group_2474
+FT                   /locus_tag=group_2474
+FT   misc_feature    119142..119378
+FT                   /label=group_2480
+FT                   /locus_tag=group_2480
+FT   misc_feature    119379..120089
+FT                   /label=group_2481
+FT                   /locus_tag=group_2481
+FT   misc_feature    120090..120788
+FT                   /label=group_2484
+FT                   /locus_tag=group_2484
+FT   misc_feature    120789..121235
+FT                   /label=group_2511
+FT                   /locus_tag=group_2511
+FT   misc_feature    121236..121643
+FT                   /label=group_2533
+FT                   /locus_tag=group_2533
+FT   misc_feature    121644..121883
+FT                   /label=group_2534
+FT                   /locus_tag=group_2534
+FT   misc_feature    121884..122837
+FT                   /label=group_2550
+FT                   /locus_tag=group_2550
+FT   misc_feature    122838..123077
+FT                   /label=group_2552
+FT                   /locus_tag=group_2552
+FT   misc_feature    123078..123155
+FT                   /label=group_2553
+FT                   /locus_tag=group_2553
+FT   misc_feature    123156..123233
+FT                   /label=group_2554
+FT                   /locus_tag=group_2554
+FT   misc_feature    123234..123323
+FT                   /label=group_2648
+FT                   /locus_tag=group_2648
+FT   misc_feature    123324..124334
+FT                   /label=group_265
+FT                   /locus_tag=group_265
+FT   misc_feature    124335..124967
+FT                   /label=group_275
+FT                   /locus_tag=group_275
+FT   misc_feature    124968..125243
+FT                   /label=group_280
+FT                   /locus_tag=group_280
+FT   misc_feature    125244..125810
+FT                   /label=group_345
+FT                   /locus_tag=group_345
+FT   misc_feature    125811..126815
+FT                   /label=group_391
+FT                   /locus_tag=group_391
+FT   misc_feature    126816..126956
+FT                   /label=group_408
+FT                   /locus_tag=group_408
+FT   misc_feature    126957..128219
+FT                   /label=group_410
+FT                   /locus_tag=group_410
+FT   misc_feature    128220..129422
+FT                   /label=group_434
+FT                   /locus_tag=group_434
+FT   misc_feature    129423..129500
+FT                   /label=group_4689
+FT                   /locus_tag=group_4689
+FT   misc_feature    129501..130763
+FT                   /label=group_4691
+FT                   /locus_tag=group_4691
+FT   misc_feature    130764..131237
+FT                   /label=group_4700
+FT                   /locus_tag=group_4700
+FT   misc_feature    131238..131678
+FT                   /label=group_486
+FT                   /locus_tag=group_486
+FT   misc_feature    131679..132530
+FT                   /label=group_491
+FT                   /locus_tag=group_491
+FT   misc_feature    132531..132818
+FT                   /label=group_497
+FT                   /locus_tag=group_497
+FT   misc_feature    132819..133583
+FT                   /label=group_513
+FT                   /locus_tag=group_513
+FT   misc_feature    133584..133949
+FT                   /label=group_531
+FT                   /locus_tag=group_531
+FT   misc_feature    133950..134522
+FT                   /label=group_532
+FT                   /locus_tag=group_532
+FT   misc_feature    134523..135014
+FT                   /label=group_621
+FT                   /locus_tag=group_621
+FT   misc_feature    135015..135500
+FT                   /label=group_628
+FT                   /locus_tag=group_628
+FT   misc_feature    135501..136067
+FT                   /label=group_647
+FT                   /locus_tag=group_647
+FT   misc_feature    136068..137417
+FT                   /label=group_682
+FT                   /locus_tag=group_682
+FT   misc_feature    137418..137969
+FT                   /label=group_684
+FT                   /locus_tag=group_684
+FT   misc_feature    137970..138728
+FT                   /label=group_706
+FT                   /locus_tag=group_706
+FT   misc_feature    138729..140129
+FT                   /label=group_711
+FT                   /locus_tag=group_711
+FT   misc_feature    140130..140864
+FT                   /label=group_734
+FT                   /locus_tag=group_734
+FT   misc_feature    140865..141776
+FT                   /label=group_745
+FT                   /locus_tag=group_745
+FT   misc_feature    141777..142904
+FT                   /label=group_818
+FT                   /locus_tag=group_818
+FT   misc_feature    142905..143639
+FT                   /label=group_819
+FT                   /locus_tag=group_819
+FT   misc_feature    143640..144101
+FT                   /label=group_827
+FT                   /locus_tag=group_827
+FT   misc_feature    144102..144848
+FT                   /label=group_828
+FT                   /locus_tag=group_828
+FT   misc_feature    144849..145721
+FT                   /label=group_831
+FT                   /locus_tag=group_831
+FT   misc_feature    145722..146645
+FT                   /label=group_848
+FT                   /locus_tag=group_848
+FT   misc_feature    146646..147689
+FT                   /label=group_849
+FT                   /locus_tag=group_849
+FT   misc_feature    147690..148437
+FT                   /label=group_857
+FT                   /locus_tag=group_857
+FT   misc_feature    148438..148689
+FT                   /label=group_861
+FT                   /locus_tag=group_861
+FT   misc_feature    148690..149313
+FT                   /label=group_865
+FT                   /locus_tag=group_865
+FT   misc_feature    149314..150792
+FT                   /label=group_88
+FT                   /locus_tag=group_88
+FT   misc_feature    150793..151245
+FT                   /label=group_884
+FT                   /locus_tag=group_884
+FT   misc_feature    151246..151854
+FT                   /label=group_887
+FT                   /locus_tag=group_887
+FT   misc_feature    151855..153291
+FT                   /label=group_896
+FT                   /locus_tag=group_896
+FT   misc_feature    153292..153528
+FT                   /label=group_916
+FT                   /locus_tag=group_916
+FT   misc_feature    153529..154572
+FT                   /label=group_944
+FT                   /locus_tag=group_944
+FT   misc_feature    154573..155122
+FT                   /label=group_97
+FT                   /locus_tag=group_97
+FT   feature         155123..156295
+FT                   /label=gspF
+FT                   /locus_tag=gspF
+FT   feature         156296..157171
+FT                   /label=gtaB
+FT                   /locus_tag=gtaB
+FT   feature         157172..159619
+FT                   /label=gyrA
+FT                   /locus_tag=gyrA
+FT   feature         159620..161569
+FT                   /label=gyrB
+FT                   /locus_tag=gyrB
+FT   feature         161570..165865
+FT                   /label=hadI
+FT                   /locus_tag=hadI
+FT   feature         165866..167150
+FT                   /label=hemA
+FT                   /locus_tag=hemA
+FT   feature         167151..168137
+FT                   /label=hemB
+FT                   /locus_tag=hemB
+FT   feature         168138..169082
+FT                   /label=hemC
+FT                   /locus_tag=hemC
+FT   feature         169083..170033
+FT                   /label=hemN
+FT                   /locus_tag=hemN
+FT   feature         170034..170585
+FT                   /label=hpt
+FT                   /locus_tag=hpt
+FT   feature         170586..171119
+FT                   /label=hslV
+FT                   /locus_tag=hslV
+FT   feature         171120..171995
+FT                   /label=hycD
+FT                   /locus_tag=hycD
+FT   feature         171996..172466
+FT                   /label=hycG
+FT                   /locus_tag=hycG
+FT   feature         172467..172694
+FT                   /label=hypC
+FT                   /locus_tag=hypC
+FT   feature         172695..175004
+FT                   /label=hypF
+FT                   /locus_tag=hypF
+FT   feature         175005..175649
+FT                   /label=ideR
+FT                   /locus_tag=ideR
+FT   feature         175650..175871
+FT                   /label=infA
+FT                   /locus_tag=infA
+FT   feature         175872..176927
+FT                   /label=ispG
+FT                   /locus_tag=ispG
+FT   feature         176928..178910
+FT                   /label=ispH
+FT                   /locus_tag=ispH
+FT   feature         178911..180749
+FT                   /label=korA
+FT                   /locus_tag=korA
+FT   feature         180750..181616
+FT                   /label=korB
+FT                   /locus_tag=korB
+FT   feature         181617..183056
+FT                   /label=lcfB
+FT                   /locus_tag=lcfB
+FT   feature         183057..184010
+FT                   /label=ldhB_2
+FT                   /locus_tag=ldhB_2
+FT   feature         184011..184730
+FT                   /label=livF
+FT                   /locus_tag=livF
+FT   feature         184731..187070
+FT                   /label=lon1
+FT                   /locus_tag=lon1
+FT   feature         187071..188987
+FT                   /label=lon2
+FT                   /locus_tag=lon2
+FT   feature         188988..189809
+FT                   /label=lpxA
+FT                   /locus_tag=lpxA
+FT   feature         189810..190946
+FT                   /label=lpxB
+FT                   /locus_tag=lpxB
+FT   feature         190947..191786
+FT                   /label=lpxC
+FT                   /locus_tag=lpxC
+FT   feature         191787..193061
+FT                   /label=lysA
+FT                   /locus_tag=lysA
+FT   feature         193062..194267
+FT                   /label=lysN
+FT                   /locus_tag=lysN
+FT   feature         194268..195548
+FT                   /label=macB_1
+FT                   /locus_tag=macB_1
+FT   feature         195549..196694
+FT                   /label=macB_2
+FT                   /locus_tag=macB_2
+FT   feature         196695..197447
+FT                   /label=map
+FT                   /locus_tag=map
+FT   feature         197448..198512
+FT                   /label=mdtE
+FT                   /locus_tag=mdtE
+FT   feature         198513..198992
+FT                   /label=menI
+FT                   /locus_tag=menI
+FT   feature         198993..199823
+FT                   /label=metQ
+FT                   /locus_tag=metQ
+FT   feature         199824..200891
+FT                   /label=mexA
+FT                   /locus_tag=mexA
+FT   feature         200892..204299
+FT                   /label=mfd
+FT                   /locus_tag=mfd
+FT   feature         204300..205805
+FT                   /label=mleN_1
+FT                   /locus_tag=mleN_1
+FT   feature         205806..206948
+FT                   /label=mnaA
+FT                   /locus_tag=mnaA
+FT   feature         206949..208853
+FT                   /label=mnhA1
+FT                   /locus_tag=mnhA1
+FT   feature         208854..210734
+FT                   /label=mnmG
+FT                   /locus_tag=mnmG
+FT   feature         210735..211175
+FT                   /label=mscL
+FT                   /locus_tag=mscL
+FT   feature         211176..211748
+FT                   /label=msrA
+FT                   /locus_tag=msrA
+FT   feature         211749..212675
+FT                   /label=murB_1
+FT                   /locus_tag=murB_1
+FT   feature         212676..213143
+FT                   /label=mutX
+FT                   /locus_tag=mutX
+FT   feature         213144..215024
+FT                   /label=nadE
+FT                   /locus_tag=nadE
+FT   feature         215025..215543
+FT                   /label=nfrA2
+FT                   /locus_tag=nfrA2
+FT   feature         215544..217064
+FT                   /label=nikA
+FT                   /locus_tag=nikA
+FT   feature         217065..218636
+FT                   /label=norM
+FT                   /locus_tag=norM
+FT   feature         218637..220844
+FT                   /label=nrdD
+FT                   /locus_tag=nrdD
+FT   feature         220845..221810
+FT                   /label=nrnA
+FT                   /locus_tag=nrnA
+FT   feature         221811..222401
+FT                   /label=ogt
+FT                   /locus_tag=ogt
+FT   feature         222402..223136
+FT                   /label=opuBA_1
+FT                   /locus_tag=opuBA_1
+FT   feature         223137..224648
+FT                   /label=opuCB
+FT                   /locus_tag=opuCB
+FT   feature         224649..225503
+FT                   /label=parB
+FT                   /locus_tag=parB
+FT   feature         225504..226430
+FT                   /label=pbpF_1
+FT                   /locus_tag=pbpF_1
+FT   feature         226431..228500
+FT                   /label=pbpF_2
+FT                   /locus_tag=pbpF_2
+FT   feature         228501..229403
+FT                   /label=pgaB
+FT                   /locus_tag=pgaB
+FT   feature         229404..231056
+FT                   /label=pgcA
+FT                   /locus_tag=pgcA
+FT   feature         231057..231797
+FT                   /label=pgdS
+FT                   /locus_tag=pgdS
+FT   feature         231798..233282
+FT                   /label=pgi
+FT                   /locus_tag=pgi
+FT   feature         233283..234470
+FT                   /label=pgk
+FT                   /locus_tag=pgk
+FT   feature         234471..235322
+FT                   /label=pheA
+FT                   /locus_tag=pheA
+FT   feature         235323..237317
+FT                   /label=phoR
+FT                   /locus_tag=phoR
+FT   feature         237318..238742
+FT                   /label=pilQ
+FT                   /locus_tag=pilQ
+FT   feature         238743..239762
+FT                   /label=pilT
+FT                   /locus_tag=pilT
+FT   feature         239763..240800
+FT                   /label=plsX
+FT                   /locus_tag=plsX
+FT   feature         240801..241397
+FT                   /label=plsY
+FT                   /locus_tag=plsY
+FT   feature         241398..242132
+FT                   /label=pmpR
+FT                   /locus_tag=pmpR
+FT   feature         242133..244709
+FT                   /label=polA
+FT                   /locus_tag=polA
+FT   feature         244710..245351
+FT                   /label=polC_1
+FT                   /locus_tag=polC_1
+FT   feature         245352..245975
+FT                   /label=polC_3
+FT                   /locus_tag=polC_3
+FT   feature         245976..246833
+FT                   /label=potB
+FT                   /locus_tag=potB
+FT   feature         246834..248165
+FT                   /label=potE_1
+FT                   /locus_tag=potE_1
+FT   feature         248166..248861
+FT                   /label=ppaX
+FT                   /locus_tag=ppaX
+FT   feature         248862..249773
+FT                   /label=ppx
+FT                   /locus_tag=ppx
+FT   feature         249774..251381
+FT                   /label=prfC
+FT                   /locus_tag=prfC
+FT   feature         251382..252176
+FT                   /label=proC
+FT                   /locus_tag=proC
+FT   feature         252177..253901
+FT                   /label=proS
+FT                   /locus_tag=proS
+FT   feature         253902..254555
+FT                   /label=psd
+FT                   /locus_tag=psd
+FT   feature         254556..254945
+FT                   /label=pspE
+FT                   /locus_tag=pspE
+FT   feature         254946..255809
+FT                   /label=purC
+FT                   /locus_tag=purC
+FT   feature         255810..256298
+FT                   /label=purE_1
+FT                   /locus_tag=purE_1
+FT   feature         256299..257714
+FT                   /label=purF_1
+FT                   /locus_tag=purF_1
+FT   feature         257715..261482
+FT                   /label=purL
+FT                   /locus_tag=purL
+FT   feature         261483..262070
+FT                   /label=pyrE_1
+FT                   /locus_tag=pyrE_1
+FT   feature         262071..262721
+FT                   /label=pyrE_3
+FT                   /locus_tag=pyrE_3
+FT   feature         262722..263453
+FT                   /label=pyrF
+FT                   /locus_tag=pyrF
+FT   feature         263454..264182
+FT                   /label=pyrH
+FT                   /locus_tag=pyrH
+FT   feature         264183..264884
+FT                   /label=queC
+FT                   /locus_tag=queC
+FT   feature         264885..265214
+FT                   /label=queD
+FT                   /locus_tag=queD
+FT   feature         265215..265874
+FT                   /label=queE
+FT                   /locus_tag=queE
+FT   feature         265875..266897
+FT                   /label=rasP
+FT                   /locus_tag=rasP
+FT   feature         266898..267257
+FT                   /label=rbfA
+FT                   /locus_tag=rbfA
+FT   feature         267258..268115
+FT                   /label=rbgA
+FT                   /locus_tag=rbgA
+FT   feature         268116..268688
+FT                   /label=rbr
+FT                   /locus_tag=rbr
+FT   feature         268689..269444
+FT                   /label=rebM
+FT                   /locus_tag=rebM
+FT   feature         269445..271574
+FT                   /label=recD2
+FT                   /locus_tag=recD2
+FT   feature         271575..272879
+FT                   /label=ribD
+FT                   /locus_tag=ribD
+FT   feature         272880..273530
+FT                   /label=ribE
+FT                   /locus_tag=ribE
+FT   feature         273531..274517
+FT                   /label=ribF
+FT                   /locus_tag=ribF
+FT   feature         274518..275546
+FT                   /label=ribN
+FT                   /locus_tag=ribN
+FT   feature         275547..276017
+FT                   /label=rimP
+FT                   /locus_tag=rimP
+FT   feature         276018..276737
+FT                   /label=rluB
+FT                   /locus_tag=rluB
+FT   feature         276738..278474
+FT                   /label=rluD_2
+FT                   /locus_tag=rluD_2
+FT   feature         278475..279548
+FT                   /label=rnj
+FT                   /locus_tag=rnj
+FT   feature         279549..279929
+FT                   /label=rnpA
+FT                   /locus_tag=rnpA
+FT   feature         279930..280757
+FT                   /label=rplB
+FT                   /locus_tag=rplB
+FT   feature         280758..281399
+FT                   /label=rplC
+FT                   /locus_tag=rplC
+FT   feature         281400..282026
+FT                   /label=rplD
+FT                   /locus_tag=rplD
+FT   feature         282027..282566
+FT                   /label=rplE
+FT                   /locus_tag=rplE
+FT   feature         282567..282818
+FT                   /label=rplGB
+FT                   /locus_tag=rplGB
+FT   feature         282819..283265
+FT                   /label=rplI
+FT                   /locus_tag=rplI
+FT   feature         283266..283814
+FT                   /label=rplJ
+FT                   /locus_tag=rplJ
+FT   feature         283815..284255
+FT                   /label=rplM
+FT                   /locus_tag=rplM
+FT   feature         284256..284624
+FT                   /label=rplN
+FT                   /locus_tag=rplN
+FT   feature         284625..285065
+FT                   /label=rplO
+FT                   /locus_tag=rplO
+FT   feature         285066..285491
+FT                   /label=rplP
+FT                   /locus_tag=rplP
+FT   feature         285492..285833
+FT                   /label=rplQ
+FT                   /locus_tag=rplQ
+FT   feature         285834..286199
+FT                   /label=rplR
+FT                   /locus_tag=rplR
+FT   feature         286200..286535
+FT                   /label=rplV
+FT                   /locus_tag=rplV
+FT   feature         286536..286817
+FT                   /label=rplW
+FT                   /locus_tag=rplW
+FT   feature         286818..287150
+FT                   /label=rplX
+FT                   /locus_tag=rplX
+FT   feature         287151..287357
+FT                   /label=rpmC
+FT                   /locus_tag=rpmC
+FT   feature         287358..287537
+FT                   /label=rpmD
+FT                   /locus_tag=rpmD
+FT   feature         287538..287687
+FT                   /label=rpmG2
+FT                   /locus_tag=rpmG2
+FT   feature         287688..288668
+FT                   /label=rpoA
+FT                   /locus_tag=rpoA
+FT   feature         288669..292460
+FT                   /label=rpoB
+FT                   /locus_tag=rpoB
+FT   feature         292461..296468
+FT                   /label=rpoC
+FT                   /locus_tag=rpoC
+FT   feature         296469..297242
+FT                   /label=rpsC
+FT                   /locus_tag=rpsC
+FT   feature         297243..297836
+FT                   /label=rpsD
+FT                   /locus_tag=rpsD
+FT   feature         297837..298337
+FT                   /label=rpsE
+FT                   /locus_tag=rpsE
+FT   feature         298338..298736
+FT                   /label=rpsH
+FT                   /locus_tag=rpsH
+FT   feature         298737..299135
+FT                   /label=rpsI
+FT                   /locus_tag=rpsI
+FT   feature         299136..299447
+FT                   /label=rpsJ
+FT                   /locus_tag=rpsJ
+FT   feature         299448..299837
+FT                   /label=rpsK
+FT                   /locus_tag=rpsK
+FT   feature         299838..300215
+FT                   /label=rpsM
+FT                   /locus_tag=rpsM
+FT   feature         300216..300485
+FT                   /label=rpsN2
+FT                   /locus_tag=rpsN2
+FT   feature         300486..300749
+FT                   /label=rpsP
+FT                   /locus_tag=rpsP
+FT   feature         300750..301010
+FT                   /label=rpsQ
+FT                   /locus_tag=rpsQ
+FT   feature         301011..301277
+FT                   /label=rpsS
+FT                   /locus_tag=rpsS
+FT   feature         301278..302138
+FT                   /label=rsmA
+FT                   /locus_tag=rsmA
+FT   feature         302139..302711
+FT                   /label=rsmD
+FT                   /locus_tag=rsmD
+FT   feature         302712..303425
+FT                   /label=rsmG
+FT                   /locus_tag=rsmG
+FT   feature         303426..303959
+FT                   /label=scpB
+FT                   /locus_tag=scpB
+FT   feature         303960..304847
+FT                   /label=sdhA
+FT                   /locus_tag=sdhA
+FT   feature         304848..305510
+FT                   /label=sdhB
+FT                   /locus_tag=sdhB
+FT   feature         305511..305750
+FT                   /label=secE
+FT                   /locus_tag=secE
+FT   feature         305751..307013
+FT                   /label=secY
+FT                   /locus_tag=secY
+FT   feature         307014..307469
+FT                   /label=sepF_1
+FT                   /locus_tag=sepF_1
+FT   feature         307470..307904
+FT                   /label=sepF_2
+FT                   /locus_tag=sepF_2
+FT   feature         307905..309644
+FT                   /label=serA
+FT                   /locus_tag=serA
+FT   feature         309645..310949
+FT                   /label=serS
+FT                   /locus_tag=serS
+FT   feature         310950..312317
+FT                   /label=sglT
+FT                   /locus_tag=sglT
+FT   feature         312318..312914
+FT                   /label=slt
+FT                   /locus_tag=slt
+FT   feature         312915..313673
+FT                   /label=soj
+FT                   /locus_tag=soj
+FT   feature         313674..315851
+FT                   /label=speF_1
+FT                   /locus_tag=speF_1
+FT   feature         315852..318053
+FT                   /label=speF_2
+FT                   /locus_tag=speF_2
+FT   feature         318054..319658
+FT                   /label=spoVB
+FT                   /locus_tag=spoVB
+FT   feature         319659..321647
+FT                   /label=spoVD
+FT                   /locus_tag=spoVD
+FT   feature         321648..322196
+FT                   /label=srpC
+FT                   /locus_tag=srpC
+FT   feature         322197..322709
+FT                   /label=sulD
+FT                   /locus_tag=sulD
+FT   feature         322710..323354
+FT                   /label=tal
+FT                   /locus_tag=tal
+FT   feature         323355..324062
+FT                   /label=tcdA
+FT                   /locus_tag=tcdA
+FT   feature         324063..324515
+FT                   /label=teaD
+FT                   /locus_tag=teaD
+FT   feature         324516..325731
+FT                   /label=tetA
+FT                   /locus_tag=tetA
+FT   feature         325732..326202
+FT                   /label=tfdR
+FT                   /locus_tag=tfdR
+FT   feature         326203..326997
+FT                   /label=thyA1
+FT                   /locus_tag=thyA1
+FT   feature         326998..328473
+FT                   /label=tig
+FT                   /locus_tag=tig
+FT   feature         328474..329895
+FT                   /label=tilS
+FT                   /locus_tag=tilS
+FT   feature         329896..330564
+FT                   /label=tmk
+FT                   /locus_tag=tmk
+FT   feature         330565..332964
+FT                   /label=topA
+FT                   /locus_tag=topA
+FT   feature         332965..333516
+FT                   /label=tpd
+FT                   /locus_tag=tpd
+FT   feature         333517..334272
+FT                   /label=tpiA
+FT                   /locus_tag=tpiA
+FT   feature         334273..335625
+FT                   /label=trkA
+FT                   /locus_tag=trkA
+FT   feature         335626..336372
+FT                   /label=trmD
+FT                   /locus_tag=trmD
+FT   feature         336373..337368
+FT                   /label=trpS
+FT                   /locus_tag=trpS
+FT   feature         337369..338220
+FT                   /label=truB
+FT                   /locus_tag=truB
+FT   feature         338221..339096
+FT                   /label=tsf
+FT                   /locus_tag=tsf
+FT   feature         339097..340923
+FT                   /label=typA
+FT                   /locus_tag=typA
+FT   feature         340924..341780
+FT                   /label=tyrA
+FT                   /locus_tag=tyrA
+FT   feature         341781..342920
+FT                   /label=ugtP
+FT                   /locus_tag=ugtP
+FT   feature         342921..343619
+FT                   /label=ulaF
+FT                   /locus_tag=ulaF
+FT   feature         343620..344243
+FT                   /label=upp
+FT                   /locus_tag=upp
+FT   feature         344244..345512
+FT                   /label=uraA
+FT                   /locus_tag=uraA
+FT   feature         345513..346985
+FT                   /label=vanW
+FT                   /locus_tag=vanW
+FT   feature         346986..347921
+FT                   /label=whiA
+FT                   /locus_tag=whiA
+FT   feature         347922..348413
+FT                   /label=ybeY
+FT                   /locus_tag=ybeY
+FT   feature         348414..349532
+FT                   /label=ybhR
+FT                   /locus_tag=ybhR
+FT   feature         349533..350189
+FT                   /label=ybiH
+FT                   /locus_tag=ybiH
+FT   feature         350190..351323
+FT                   /label=yfiY
+FT                   /locus_tag=yfiY
+FT   feature         351324..352589
+FT                   /label=yhaO
+FT                   /locus_tag=yhaO
+FT   feature         352590..354347
+FT                   /label=yheH
+FT                   /locus_tag=yheH
+FT   feature         354348..355280
+FT                   /label=yidC
+FT                   /locus_tag=yidC
+FT   feature         355281..355493
+FT                   /label=yidD
+FT                   /locus_tag=yidD
+FT   feature         355494..356237
+FT                   /label=yknY
+FT                   /locus_tag=yknY
+FT   feature         356238..357530
+FT                   /label=yocH_1
+FT                   /locus_tag=yocH_1
+FT   feature         357531..357959
+FT                   /label=yrrK
+FT                   /locus_tag=yrrK
+FT   feature         357960..358514
+FT                   /label=yugI
+FT                   /locus_tag=yugI
+FT   feature         358515..359408
+FT                   /label=yvcJ
+FT                   /locus_tag=yvcJ
+FT   feature         359409..360503
+FT                   /label=znuA
+FT                   /locus_tag=znuA
+FT   feature         360504..361232
+FT                   /label=znuC_1
+FT                   /locus_tag=znuC_1
+FT   feature         361233..361940
+FT                   /label=znuC_2
+FT                   /locus_tag=znuC_2
+XX
+SQ   Sequence 1234 BP; 789 A; 1717 C; 1693 G; 691 T; 0 other;
+//

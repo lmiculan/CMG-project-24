@@ -1,0 +1,3173 @@
+locus_tag	ftype	gene	EC_number	product
+IKLEBLHF_00001	CDS	ahcY	3.3.1.1	Adenosylhomocysteinase
+IKLEBLHF_00001	gene	ahcY
+IKLEBLHF_00002	CDS	mtaD	3.5.4.28	5-methylthioadenosine/S-adenosylhomocysteine deaminase
+IKLEBLHF_00002	gene	mtaD
+IKLEBLHF_00003	CDS	xerD	Tyrosine recombinase XerD
+IKLEBLHF_00003	gene	xerD
+IKLEBLHF_00004	CDS	yneA	Cell division suppressor protein YneA
+IKLEBLHF_00004	gene	yneA
+IKLEBLHF_00005	CDS	lexA	3.4.21.88	LexA repressor
+IKLEBLHF_00005	gene	lexA
+IKLEBLHF_00006	CDS	cvfB	Conserved virulence factor B
+IKLEBLHF_00006	gene	cvfB
+IKLEBLHF_00007	CDS	rsfS	Ribosomal silencing factor RsfS
+IKLEBLHF_00007	gene	rsfS
+IKLEBLHF_00008	CDS	yvhJ	Putative transcriptional regulator YvhJ
+IKLEBLHF_00008	gene	yvhJ
+IKLEBLHF_00009	CDS	hypothetical protein
+IKLEBLHF_00009	gene
+IKLEBLHF_00010	CDS	nadD	2.7.7.18	putative nicotinate-nucleotide adenylyltransferase
+IKLEBLHF_00010	gene	nadD
+IKLEBLHF_00011	CDS	proB	2.7.2.11	Glutamate 5-kinase
+IKLEBLHF_00011	gene	proB
+IKLEBLHF_00012	CDS	yhbY	RNA-binding protein YhbY
+IKLEBLHF_00012	gene	yhbY
+IKLEBLHF_00013	CDS	obg	3.6.5.-	GTPase Obg
+IKLEBLHF_00013	gene	obg
+IKLEBLHF_00014	CDS	ctpB	3.4.21.102	Carboxy-terminal processing protease CtpB
+IKLEBLHF_00014	gene	ctpB
+IKLEBLHF_00015	CDS	envC	Murein hydrolase activator EnvC
+IKLEBLHF_00015	gene	envC
+IKLEBLHF_00016	CDS	ftsX	Cell division protein FtsX
+IKLEBLHF_00016	gene	ftsX
+IKLEBLHF_00017	CDS	ftsE	Cell division ATP-binding protein FtsE
+IKLEBLHF_00017	gene	ftsE
+IKLEBLHF_00018	CDS	dxs	2.2.1.7	1-deoxy-D-xylulose-5-phosphate synthase
+IKLEBLHF_00018	gene	dxs
+IKLEBLHF_00019	CDS	tktA	2.2.1.1	Transketolase 1
+IKLEBLHF_00019	gene	tktA
+IKLEBLHF_00020	CDS	hypothetical protein
+IKLEBLHF_00020	gene
+IKLEBLHF_00021	CDS	hypothetical protein
+IKLEBLHF_00021	gene
+IKLEBLHF_00022	CDS	prfB	Peptide chain release factor 2
+IKLEBLHF_00022	gene	prfB
+IKLEBLHF_00023	CDS	secA	Protein translocase subunit SecA
+IKLEBLHF_00023	gene	secA
+IKLEBLHF_00024	CDS	yvyD	Ribosome hibernation promotion factor
+IKLEBLHF_00024	gene	yvyD
+IKLEBLHF_00025	CDS	cspC	Cold shock protein CspC
+IKLEBLHF_00025	gene	cspC
+IKLEBLHF_00026	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+IKLEBLHF_00026	gene	glnQ_1
+IKLEBLHF_00027	CDS	glnP_1	Glutamine transport system permease protein GlnP
+IKLEBLHF_00027	gene	glnP_1
+IKLEBLHF_00028	CDS	gltX_1	6.1.1.17	Glutamate--tRNA ligase
+IKLEBLHF_00028	gene	gltX_1
+IKLEBLHF_00029	CDS	ispDF	Bifunctional enzyme IspD/IspF
+IKLEBLHF_00029	gene	ispDF
+IKLEBLHF_00030	CDS	yacL	3.1.-.-	putative PIN and TRAM-domain containing protein YacL
+IKLEBLHF_00030	gene	yacL
+IKLEBLHF_00031	CDS	radA	3.6.4.-	DNA repair protein RadA
+IKLEBLHF_00031	gene	radA
+IKLEBLHF_00032	CDS	clpC	ATP-dependent Clp protease ATP-binding subunit ClpC
+IKLEBLHF_00032	gene	clpC
+IKLEBLHF_00033	CDS	mcsA	Protein-arginine kinase activator protein
+IKLEBLHF_00033	gene	mcsA
+IKLEBLHF_00034	CDS	ctsR	Transcriptional regulator CtsR
+IKLEBLHF_00034	gene	ctsR
+IKLEBLHF_00035	CDS	recX	Regulatory protein RecX
+IKLEBLHF_00035	gene	recX
+IKLEBLHF_00036	CDS	recA	Protein RecA
+IKLEBLHF_00036	gene	recA
+IKLEBLHF_00037	CDS	cinA	Putative competence-damage inducible protein
+IKLEBLHF_00037	gene	cinA
+IKLEBLHF_00038	CDS	rimO	2.8.4.4	Ribosomal protein S12 methylthiotransferase RimO
+IKLEBLHF_00038	gene	rimO
+IKLEBLHF_00039	CDS	hypothetical protein
+IKLEBLHF_00039	gene
+IKLEBLHF_00040	CDS	spoIIIE	DNA translocase SpoIIIE
+IKLEBLHF_00040	gene	spoIIIE
+IKLEBLHF_00041	CDS	putative AAA domain-containing protein
+IKLEBLHF_00041	gene
+IKLEBLHF_00042	CDS	aspS	6.1.1.12	Aspartate--tRNA ligase
+IKLEBLHF_00042	gene	aspS
+IKLEBLHF_00043	CDS	hisS	6.1.1.21	Histidine--tRNA ligase
+IKLEBLHF_00043	gene	hisS
+IKLEBLHF_00044	CDS	fur	Ferric uptake regulation protein
+IKLEBLHF_00044	gene	fur
+IKLEBLHF_00045	CDS	hypothetical protein
+IKLEBLHF_00045	gene
+IKLEBLHF_00046	CDS	3.-.-.-	putative metallo-hydrolase
+IKLEBLHF_00046	gene
+IKLEBLHF_00047	CDS	dtd	3.1.1.96	D-aminoacyl-tRNA deacylase
+IKLEBLHF_00047	gene	dtd
+IKLEBLHF_00048	CDS	relA	2.7.6.5	GTP pyrophosphokinase
+IKLEBLHF_00048	gene	relA
+IKLEBLHF_00049	CDS	recJ	3.1.-.-	Single-stranded-DNA-specific exonuclease RecJ
+IKLEBLHF_00049	gene	recJ
+IKLEBLHF_00050	CDS	hypothetical protein
+IKLEBLHF_00050	gene
+IKLEBLHF_00051	CDS	tadA	3.5.4.33	tRNA-specific adenosine deaminase
+IKLEBLHF_00051	gene	tadA
+IKLEBLHF_00052	tRNA	tRNA-Ser(cga)
+IKLEBLHF_00052	gene
+IKLEBLHF_00053	CDS	hypothetical protein
+IKLEBLHF_00053	gene
+IKLEBLHF_00054	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+IKLEBLHF_00054	gene	thiE
+IKLEBLHF_00055	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+IKLEBLHF_00055	gene	thiM
+IKLEBLHF_00056	CDS	trxA_1	Thioredoxin
+IKLEBLHF_00056	gene	trxA_1
+IKLEBLHF_00057	tmRNA	ssrA	transfer-messenger RNA, SsrA
+IKLEBLHF_00057	gene	ssrA
+IKLEBLHF_00058	CDS	3.4.11.-	putative aminopeptidase
+IKLEBLHF_00058	gene
+IKLEBLHF_00059	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+IKLEBLHF_00059	gene	rluD_1
+IKLEBLHF_00060	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+IKLEBLHF_00060	gene	lspA
+IKLEBLHF_00061	CDS	yocH_1	Cell wall-binding protein YocH
+IKLEBLHF_00061	gene	yocH_1
+IKLEBLHF_00062	CDS	ppk	2.7.4.1	Polyphosphate kinase
+IKLEBLHF_00062	gene	ppk
+IKLEBLHF_00063	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+IKLEBLHF_00063	gene	gppA
+IKLEBLHF_00064	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+IKLEBLHF_00064	gene	ppx_1
+IKLEBLHF_00065	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+IKLEBLHF_00065	gene	queF
+IKLEBLHF_00066	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+IKLEBLHF_00066	gene	ecfT_1
+IKLEBLHF_00067	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+IKLEBLHF_00067	gene	ecfA2_1
+IKLEBLHF_00068	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+IKLEBLHF_00068	gene	ecfA1_1
+IKLEBLHF_00069	CDS	mscS	Small-conductance mechanosensitive channel
+IKLEBLHF_00069	gene	mscS
+IKLEBLHF_00070	CDS	folD	Bifunctional protein FolD protein
+IKLEBLHF_00070	gene	folD
+IKLEBLHF_00071	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+IKLEBLHF_00071	gene	fhs
+IKLEBLHF_00072	CDS	spoVD	Stage V sporulation protein D
+IKLEBLHF_00072	gene	spoVD
+IKLEBLHF_00073	CDS	cca	2.7.7.72	CCA-adding enzyme
+IKLEBLHF_00073	gene	cca
+IKLEBLHF_00074	CDS	1.1.1.38	NAD-dependent malic enzyme
+IKLEBLHF_00074	gene
+IKLEBLHF_00075	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+IKLEBLHF_00075	gene
+IKLEBLHF_00076	CDS	hypothetical protein
+IKLEBLHF_00076	gene
+IKLEBLHF_00077	CDS	rpsI	30S ribosomal protein S9
+IKLEBLHF_00077	gene	rpsI
+IKLEBLHF_00078	CDS	rplM	50S ribosomal protein L13
+IKLEBLHF_00078	gene	rplM
+IKLEBLHF_00079	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+IKLEBLHF_00079	gene	ftsH
+IKLEBLHF_00080	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+IKLEBLHF_00080	gene	hpt
+IKLEBLHF_00081	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+IKLEBLHF_00081	gene	tilS
+IKLEBLHF_00082	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+IKLEBLHF_00082	gene	ppx_2
+IKLEBLHF_00083	CDS	yugI	General stress protein 13
+IKLEBLHF_00083	gene	yugI
+IKLEBLHF_00084	CDS	ftsL_1	Cell division protein FtsL
+IKLEBLHF_00084	gene	ftsL_1
+IKLEBLHF_00085	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+IKLEBLHF_00085	gene	dacB
+IKLEBLHF_00086	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+IKLEBLHF_00086	gene	bepA
+IKLEBLHF_00087	CDS	hypothetical protein
+IKLEBLHF_00087	gene
+IKLEBLHF_00088	CDS	panT	Pantothenic acid transporter PanT
+IKLEBLHF_00088	gene	panT
+IKLEBLHF_00089	CDS	hypothetical protein
+IKLEBLHF_00089	gene
+IKLEBLHF_00090	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+IKLEBLHF_00090	gene	cshE
+IKLEBLHF_00091	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+IKLEBLHF_00091	gene	amaA
+IKLEBLHF_00092	tRNA	tRNA-Leu(caa)
+IKLEBLHF_00092	gene
+IKLEBLHF_00093	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+IKLEBLHF_00093	gene	surE
+IKLEBLHF_00094	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+IKLEBLHF_00094	gene
+IKLEBLHF_00095	CDS	hypothetical protein
+IKLEBLHF_00095	gene
+IKLEBLHF_00096	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+IKLEBLHF_00096	gene	psd
+IKLEBLHF_00097	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+IKLEBLHF_00097	gene	tagA
+IKLEBLHF_00098	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+IKLEBLHF_00098	gene	guaB_1
+IKLEBLHF_00099	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+IKLEBLHF_00099	gene	recG
+IKLEBLHF_00100	CDS	hypothetical protein
+IKLEBLHF_00100	gene
+IKLEBLHF_00101	CDS	cobD_1	4.1.1.81	Threonine-phosphate decarboxylase
+IKLEBLHF_00101	gene	cobD_1
+IKLEBLHF_00102	CDS	pspA_1	3.1.3.3	Phosphoserine phosphatase 1
+IKLEBLHF_00102	gene	pspA_1
+IKLEBLHF_00103	CDS	ypdF	3.4.11.-	Aminopeptidase YpdF
+IKLEBLHF_00103	gene	ypdF
+IKLEBLHF_00104	CDS	efp	Elongation factor P
+IKLEBLHF_00104	gene	efp
+IKLEBLHF_00105	CDS	Alkaline shock protein 23
+IKLEBLHF_00105	gene
+IKLEBLHF_00106	CDS	hypothetical protein
+IKLEBLHF_00106	gene
+IKLEBLHF_00107	CDS	nusB	N utilization substance protein B 
+IKLEBLHF_00107	gene	nusB
+IKLEBLHF_00108	CDS	tsaD_1	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+IKLEBLHF_00108	gene	tsaD_1
+IKLEBLHF_00109	CDS	xseA	3.1.11.6	Exodeoxyribonuclease 7 large subunit
+IKLEBLHF_00109	gene	xseA
+IKLEBLHF_00110	CDS	xseB	3.1.11.6	Exodeoxyribonuclease 7 small subunit
+IKLEBLHF_00110	gene	xseB
+IKLEBLHF_00111	CDS	2.5.1.10	Farnesyl diphosphate synthase
+IKLEBLHF_00111	gene
+IKLEBLHF_00112	CDS	tlyA	Hemolysin A
+IKLEBLHF_00112	gene	tlyA
+IKLEBLHF_00113	CDS	nadK	2.7.1.23	NAD kinase
+IKLEBLHF_00113	gene	nadK
+IKLEBLHF_00114	CDS	argR	Arginine repressor
+IKLEBLHF_00114	gene	argR
+IKLEBLHF_00115	CDS	recN	DNA repair protein RecN
+IKLEBLHF_00115	gene	recN
+IKLEBLHF_00116	CDS	dapB	1.17.1.8	4-hydroxy-tetrahydrodipicolinate reductase
+IKLEBLHF_00116	gene	dapB
+IKLEBLHF_00117	CDS	asd	1.2.1.11	Aspartate-semialdehyde dehydrogenase
+IKLEBLHF_00117	gene	asd
+IKLEBLHF_00118	CDS	dapA	4.3.3.7	4-hydroxy-tetrahydrodipicolinate synthase
+IKLEBLHF_00118	gene	dapA
+IKLEBLHF_00119	CDS	hypothetical protein
+IKLEBLHF_00119	gene
+IKLEBLHF_00120	CDS	dapF	5.1.1.7	Diaminopimelate epimerase
+IKLEBLHF_00120	gene	dapF
+IKLEBLHF_00121	CDS	hypothetical protein
+IKLEBLHF_00121	gene
+IKLEBLHF_00122	CDS	hypothetical protein
+IKLEBLHF_00122	gene
+IKLEBLHF_00123	CDS	gmk	2.7.4.8	Guanylate kinase
+IKLEBLHF_00123	gene	gmk
+IKLEBLHF_00124	CDS	rpoZ	2.7.7.6	DNA-directed RNA polymerase subunit omega
+IKLEBLHF_00124	gene	rpoZ
+IKLEBLHF_00125	CDS	coaBC	Coenzyme A biosynthesis bifunctional protein CoaBC
+IKLEBLHF_00125	gene	coaBC
+IKLEBLHF_00126	CDS	metK	2.5.1.6	S-adenosylmethionine synthase
+IKLEBLHF_00126	gene	metK
+IKLEBLHF_00127	CDS	priA	3.6.4.-	Primosomal protein N'
+IKLEBLHF_00127	gene	priA
+IKLEBLHF_00128	CDS	def	3.5.1.88	Peptide deformylase
+IKLEBLHF_00128	gene	def
+IKLEBLHF_00129	CDS	fmt	2.1.2.9	Methionyl-tRNA formyltransferase
+IKLEBLHF_00129	gene	fmt
+IKLEBLHF_00130	CDS	rsmB	2.1.1.176	Ribosomal RNA small subunit methyltransferase B
+IKLEBLHF_00130	gene	rsmB
+IKLEBLHF_00131	CDS	rlmN	2.1.1.192	putative dual-specificity RNA methyltransferase RlmN
+IKLEBLHF_00131	gene	rlmN
+IKLEBLHF_00132	CDS	stp	3.1.3.16	Serine/threonine phosphatase stp
+IKLEBLHF_00132	gene	stp
+IKLEBLHF_00133	CDS	prkC	2.7.11.1	Serine/threonine-protein kinase PrkC
+IKLEBLHF_00133	gene	prkC
+IKLEBLHF_00134	CDS	rsgA	3.6.1.-	Small ribosomal subunit biogenesis GTPase RsgA
+IKLEBLHF_00134	gene	rsgA
+IKLEBLHF_00135	CDS	rpe	5.1.3.1	Ribulose-phosphate 3-epimerase
+IKLEBLHF_00135	gene	rpe
+IKLEBLHF_00136	CDS	hslO	33 kDa chaperonin
+IKLEBLHF_00136	gene	hslO
+IKLEBLHF_00137	CDS	hypothetical protein
+IKLEBLHF_00137	gene
+IKLEBLHF_00138	CDS	hypothetical protein
+IKLEBLHF_00138	gene
+IKLEBLHF_00139	CDS	hypothetical protein
+IKLEBLHF_00139	gene
+IKLEBLHF_00140	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+IKLEBLHF_00140	gene	tag
+IKLEBLHF_00141	CDS	hypothetical protein
+IKLEBLHF_00141	gene
+IKLEBLHF_00142	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+IKLEBLHF_00142	gene	mnmA
+IKLEBLHF_00143	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+IKLEBLHF_00143	gene	fabM
+IKLEBLHF_00144	CDS	hypothetical protein
+IKLEBLHF_00144	gene
+IKLEBLHF_00145	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+IKLEBLHF_00145	gene	dcuB
+IKLEBLHF_00146	CDS	pbpF_1	Penicillin-binding protein 1F
+IKLEBLHF_00146	gene	pbpF_1
+IKLEBLHF_00147	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+IKLEBLHF_00147	gene	gyrB
+IKLEBLHF_00148	CDS	rpsJ	30S ribosomal protein S10
+IKLEBLHF_00148	gene	rpsJ
+IKLEBLHF_00149	CDS	rplC	50S ribosomal protein L3
+IKLEBLHF_00149	gene	rplC
+IKLEBLHF_00150	CDS	rplD	50S ribosomal protein L4
+IKLEBLHF_00150	gene	rplD
+IKLEBLHF_00151	CDS	rplW	50S ribosomal protein L23
+IKLEBLHF_00151	gene	rplW
+IKLEBLHF_00152	CDS	rplB	50S ribosomal protein L2
+IKLEBLHF_00152	gene	rplB
+IKLEBLHF_00153	CDS	rpsS	30S ribosomal protein S19
+IKLEBLHF_00153	gene	rpsS
+IKLEBLHF_00154	CDS	rplV	50S ribosomal protein L22
+IKLEBLHF_00154	gene	rplV
+IKLEBLHF_00155	CDS	rpsC	30S ribosomal protein S3
+IKLEBLHF_00155	gene	rpsC
+IKLEBLHF_00156	CDS	rplP	50S ribosomal protein L16
+IKLEBLHF_00156	gene	rplP
+IKLEBLHF_00157	CDS	rpmC	50S ribosomal protein L29
+IKLEBLHF_00157	gene	rpmC
+IKLEBLHF_00158	CDS	rpsQ	30S ribosomal protein S17
+IKLEBLHF_00158	gene	rpsQ
+IKLEBLHF_00159	CDS	rplN	50S ribosomal protein L14
+IKLEBLHF_00159	gene	rplN
+IKLEBLHF_00160	CDS	rplX	50S ribosomal protein L24
+IKLEBLHF_00160	gene	rplX
+IKLEBLHF_00161	CDS	rplE	50S ribosomal protein L5
+IKLEBLHF_00161	gene	rplE
+IKLEBLHF_00162	CDS	rpsN2	Alternate 30S ribosomal protein S14
+IKLEBLHF_00162	gene	rpsN2
+IKLEBLHF_00163	CDS	rpsH	30S ribosomal protein S8
+IKLEBLHF_00163	gene	rpsH
+IKLEBLHF_00164	CDS	rplF	50S ribosomal protein L6
+IKLEBLHF_00164	gene	rplF
+IKLEBLHF_00165	CDS	rplR	50S ribosomal protein L18
+IKLEBLHF_00165	gene	rplR
+IKLEBLHF_00166	CDS	rpsE	30S ribosomal protein S5
+IKLEBLHF_00166	gene	rpsE
+IKLEBLHF_00167	CDS	rpmD	50S ribosomal protein L30
+IKLEBLHF_00167	gene	rpmD
+IKLEBLHF_00168	CDS	rplO	50S ribosomal protein L15
+IKLEBLHF_00168	gene	rplO
+IKLEBLHF_00169	CDS	secY	Protein translocase subunit SecY
+IKLEBLHF_00169	gene	secY
+IKLEBLHF_00170	CDS	adk	2.7.4.3	Adenylate kinase
+IKLEBLHF_00170	gene	adk
+IKLEBLHF_00171	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+IKLEBLHF_00171	gene	map
+IKLEBLHF_00172	CDS	infA	Translation initiation factor IF-1
+IKLEBLHF_00172	gene	infA
+IKLEBLHF_00173	CDS	rpsM	30S ribosomal protein S13
+IKLEBLHF_00173	gene	rpsM
+IKLEBLHF_00174	CDS	rpsK	30S ribosomal protein S11
+IKLEBLHF_00174	gene	rpsK
+IKLEBLHF_00175	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+IKLEBLHF_00175	gene	rpoA
+IKLEBLHF_00176	CDS	rplQ	50S ribosomal protein L17
+IKLEBLHF_00176	gene	rplQ
+IKLEBLHF_00177	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+IKLEBLHF_00177	gene	polC_1
+IKLEBLHF_00178	CDS	ribN	Riboflavin transporter
+IKLEBLHF_00178	gene	ribN
+IKLEBLHF_00179	CDS	hypothetical protein
+IKLEBLHF_00179	gene
+IKLEBLHF_00180	CDS	hypothetical protein
+IKLEBLHF_00180	gene
+IKLEBLHF_00181	tRNA	tRNA-Ser(tga)
+IKLEBLHF_00181	gene
+IKLEBLHF_00182	CDS	hypothetical protein
+IKLEBLHF_00182	gene
+IKLEBLHF_00183	CDS	hypothetical protein
+IKLEBLHF_00183	gene
+IKLEBLHF_00184	CDS	vanW	Vancomycin B-type resistance protein VanW
+IKLEBLHF_00184	gene	vanW
+IKLEBLHF_00185	CDS	hypothetical protein
+IKLEBLHF_00185	gene
+IKLEBLHF_00186	CDS	comEC_1	ComE operon protein 3
+IKLEBLHF_00186	gene	comEC_1
+IKLEBLHF_00187	CDS	comEA	ComE operon protein 1
+IKLEBLHF_00187	gene	comEA
+IKLEBLHF_00188	CDS	hypothetical protein
+IKLEBLHF_00188	gene
+IKLEBLHF_00189	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+IKLEBLHF_00189	gene	coaD
+IKLEBLHF_00190	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+IKLEBLHF_00190	gene	rsmD
+IKLEBLHF_00191	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+IKLEBLHF_00191	gene	gpsA
+IKLEBLHF_00192	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+IKLEBLHF_00192	gene	plsY
+IKLEBLHF_00193	CDS	der	GTPase Der
+IKLEBLHF_00193	gene	der
+IKLEBLHF_00194	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+IKLEBLHF_00194	gene	ftnA
+IKLEBLHF_00195	CDS	hypothetical protein
+IKLEBLHF_00195	gene
+IKLEBLHF_00196	CDS	hypothetical protein
+IKLEBLHF_00196	gene
+IKLEBLHF_00197	CDS	hypothetical protein
+IKLEBLHF_00197	gene
+IKLEBLHF_00198	CDS	hypothetical protein
+IKLEBLHF_00198	gene
+IKLEBLHF_00199	CDS	yknY_1	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+IKLEBLHF_00199	gene	yknY_1
+IKLEBLHF_00200	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+IKLEBLHF_00200	gene	macB_1
+IKLEBLHF_00201	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+IKLEBLHF_00201	gene	macB_2
+IKLEBLHF_00202	CDS	hypothetical protein
+IKLEBLHF_00202	gene
+IKLEBLHF_00203	CDS	tpd	34 kDa membrane antigen
+IKLEBLHF_00203	gene	tpd
+IKLEBLHF_00204	CDS	efeU	Ferrous iron permease EfeU
+IKLEBLHF_00204	gene	efeU
+IKLEBLHF_00205	CDS	hypothetical protein
+IKLEBLHF_00205	gene
+IKLEBLHF_00206	CDS	exbD	Biopolymer transport protein ExbD
+IKLEBLHF_00206	gene	exbD
+IKLEBLHF_00207	CDS	exbB	Biopolymer transport protein ExbB
+IKLEBLHF_00207	gene	exbB
+IKLEBLHF_00208	CDS	apbE	2.7.1.180	FAD:protein FMN transferase
+IKLEBLHF_00208	gene	apbE
+IKLEBLHF_00209	CDS	hypothetical protein
+IKLEBLHF_00209	gene
+IKLEBLHF_00210	CDS	hypothetical protein
+IKLEBLHF_00210	gene
+IKLEBLHF_00211	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+IKLEBLHF_00211	gene	frdA
+IKLEBLHF_00212	CDS	ydhD	3.2.-.-	Putative sporulation-specific glycosylase YdhD
+IKLEBLHF_00212	gene	ydhD
+IKLEBLHF_00213	CDS	leuS	6.1.1.4	Leucine--tRNA ligase
+IKLEBLHF_00213	gene	leuS
+IKLEBLHF_00214	CDS	4.3.2.3	Ureidoglycolate lyase
+IKLEBLHF_00214	gene
+IKLEBLHF_00215	CDS	glnS	6.1.1.18	Glutamine--tRNA ligase
+IKLEBLHF_00215	gene	glnS
+IKLEBLHF_00216	CDS	hypothetical protein
+IKLEBLHF_00216	gene
+IKLEBLHF_00217	CDS	Flavodoxin
+IKLEBLHF_00217	gene
+IKLEBLHF_00218	CDS	Flavodoxin
+IKLEBLHF_00218	gene
+IKLEBLHF_00219	CDS	patA	2.6.1.-	Putative N-acetyl-LL-diaminopimelate aminotransferase
+IKLEBLHF_00219	gene	patA
+IKLEBLHF_00220	CDS	hypothetical protein
+IKLEBLHF_00220	gene
+IKLEBLHF_00221	CDS	uppP	3.6.1.27	Undecaprenyl-diphosphatase
+IKLEBLHF_00221	gene	uppP
+IKLEBLHF_00222	CDS	hypothetical protein
+IKLEBLHF_00222	gene
+IKLEBLHF_00223	CDS	dnaG	2.7.7.-	DNA primase
+IKLEBLHF_00223	gene	dnaG
+IKLEBLHF_00224	CDS	sigA_1	RNA polymerase sigma factor SigA
+IKLEBLHF_00224	gene	sigA_1
+IKLEBLHF_00225	tRNA	tRNA-Met(cat)
+IKLEBLHF_00225	gene
+IKLEBLHF_00226	CDS	trmK	2.1.1.217	tRNA (adenine(22)-N(1))-methyltransferase
+IKLEBLHF_00226	gene	trmK
+IKLEBLHF_00227	CDS	GTP cyclohydrolase 1 type 2 
+IKLEBLHF_00227	gene
+IKLEBLHF_00228	CDS	putP	Sodium/proline symporter
+IKLEBLHF_00228	gene	putP
+IKLEBLHF_00229	CDS	hypothetical protein
+IKLEBLHF_00229	gene
+IKLEBLHF_00230	CDS	hypothetical protein
+IKLEBLHF_00230	gene
+IKLEBLHF_00231	CDS	hypothetical protein
+IKLEBLHF_00231	gene
+IKLEBLHF_00232	CDS	hypothetical protein
+IKLEBLHF_00232	gene
+IKLEBLHF_00233	CDS	hypothetical protein
+IKLEBLHF_00233	gene
+IKLEBLHF_00234	CDS	thrZ_1	6.1.1.3	Threonine--tRNA ligase 2
+IKLEBLHF_00234	gene	thrZ_1
+IKLEBLHF_00235	CDS	ahpF	1.8.1.-	Alkyl hydroperoxide reductase subunit F
+IKLEBLHF_00235	gene	ahpF
+IKLEBLHF_00236	CDS	nth	4.2.99.18	Endonuclease III
+IKLEBLHF_00236	gene	nth
+IKLEBLHF_00237	CDS	hypothetical protein
+IKLEBLHF_00237	gene
+IKLEBLHF_00238	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+IKLEBLHF_00238	gene	pncA
+IKLEBLHF_00239	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+IKLEBLHF_00239	gene	thiL
+IKLEBLHF_00240	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+IKLEBLHF_00240	gene	gpmA
+IKLEBLHF_00241	CDS	hypothetical protein
+IKLEBLHF_00241	gene
+IKLEBLHF_00242	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+IKLEBLHF_00242	gene	tsaE
+IKLEBLHF_00243	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+IKLEBLHF_00243	gene	tsaB
+IKLEBLHF_00244	CDS	rimI_1	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+IKLEBLHF_00244	gene	rimI_1
+IKLEBLHF_00245	CDS	tsaD_2	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+IKLEBLHF_00245	gene	tsaD_2
+IKLEBLHF_00246	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+IKLEBLHF_00246	gene	pdtaS
+IKLEBLHF_00247	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+IKLEBLHF_00247	gene	pdtaR
+IKLEBLHF_00248	CDS	hypothetical protein
+IKLEBLHF_00248	gene
+IKLEBLHF_00249	CDS	hrcA	Heat-inducible transcription repressor HrcA
+IKLEBLHF_00249	gene	hrcA
+IKLEBLHF_00250	CDS	grpE	Protein GrpE
+IKLEBLHF_00250	gene	grpE
+IKLEBLHF_00251	CDS	dnaK	Chaperone protein DnaK
+IKLEBLHF_00251	gene	dnaK
+IKLEBLHF_00252	CDS	dnaJ	Chaperone protein DnaJ
+IKLEBLHF_00252	gene	dnaJ
+IKLEBLHF_00253	CDS	hypothetical protein
+IKLEBLHF_00253	gene
+IKLEBLHF_00254	CDS	recR	Recombination protein RecR
+IKLEBLHF_00254	gene	recR
+IKLEBLHF_00255	CDS	Nucleoid-associated protein
+IKLEBLHF_00255	gene
+IKLEBLHF_00256	CDS	dnaX_1	2.7.7.7	DNA polymerase III subunit tau
+IKLEBLHF_00256	gene	dnaX_1
+IKLEBLHF_00257	CDS	hldE	Bifunctional protein HldE
+IKLEBLHF_00257	gene	hldE
+IKLEBLHF_00258	CDS	hypothetical protein
+IKLEBLHF_00258	gene
+IKLEBLHF_00259	CDS	rnhA	3.1.26.4	Ribonuclease H
+IKLEBLHF_00259	gene	rnhA
+IKLEBLHF_00260	CDS	metI	D-methionine transport system permease protein MetI
+IKLEBLHF_00260	gene	metI
+IKLEBLHF_00261	CDS	metN	3.6.3.-	Methionine import ATP-binding protein MetN
+IKLEBLHF_00261	gene	metN
+IKLEBLHF_00262	CDS	hypothetical protein
+IKLEBLHF_00262	gene
+IKLEBLHF_00263	CDS	algC	5.4.2.2	Phosphomannomutase/phosphoglucomutase
+IKLEBLHF_00263	gene	algC
+IKLEBLHF_00264	CDS	hypothetical protein
+IKLEBLHF_00264	gene
+IKLEBLHF_00265	CDS	thrZ_2	6.1.1.3	Threonine--tRNA ligase 2
+IKLEBLHF_00265	gene	thrZ_2
+IKLEBLHF_00266	CDS	hypothetical protein
+IKLEBLHF_00266	gene
+IKLEBLHF_00267	CDS	infC	Translation initiation factor IF-3
+IKLEBLHF_00267	gene	infC
+IKLEBLHF_00268	CDS	rpmI	50S ribosomal protein L35
+IKLEBLHF_00268	gene	rpmI
+IKLEBLHF_00269	CDS	rplT	50S ribosomal protein L20
+IKLEBLHF_00269	gene	rplT
+IKLEBLHF_00270	CDS	fba	4.1.2.13	Fructose-bisphosphate aldolase
+IKLEBLHF_00270	gene	fba
+IKLEBLHF_00271	CDS	hypothetical protein
+IKLEBLHF_00271	gene
+IKLEBLHF_00272	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+IKLEBLHF_00272	gene	cbiD
+IKLEBLHF_00273	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+IKLEBLHF_00273	gene	cbiE
+IKLEBLHF_00274	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+IKLEBLHF_00274	gene	cbiT
+IKLEBLHF_00275	CDS	cbiF	2.1.1.271	Cobalt-precorrin-4 C(11)-methyltransferase
+IKLEBLHF_00275	gene	cbiF
+IKLEBLHF_00276	CDS	cbiG	3.7.1.12	Cobalt-precorrin-5A hydrolase
+IKLEBLHF_00276	gene	cbiG
+IKLEBLHF_00277	CDS	cbiH	2.1.1.-	putative cobalt-factor III C(17)-methyltransferase
+IKLEBLHF_00277	gene	cbiH
+IKLEBLHF_00278	CDS	cbiJ	1.3.1.106	Cobalt-precorrin-6A reductase
+IKLEBLHF_00278	gene	cbiJ
+IKLEBLHF_00279	CDS	cbiC	5.4.99.60	Cobalt-precorrin-8 methylmutase
+IKLEBLHF_00279	gene	cbiC
+IKLEBLHF_00280	CDS	hmuU_1	Hemin transport system permease protein HmuU
+IKLEBLHF_00280	gene	hmuU_1
+IKLEBLHF_00281	CDS	yusV	putative siderophore transport system ATP-binding protein YusV
+IKLEBLHF_00281	gene	yusV
+IKLEBLHF_00282	CDS	isdE	High-affinity heme uptake system protein IsdE
+IKLEBLHF_00282	gene	isdE
+IKLEBLHF_00283	CDS	uvrA	UvrABC system protein A
+IKLEBLHF_00283	gene	uvrA
+IKLEBLHF_00284	CDS	uvrC	UvrABC system protein C
+IKLEBLHF_00284	gene	uvrC
+IKLEBLHF_00285	CDS	hypothetical protein
+IKLEBLHF_00285	gene
+IKLEBLHF_00286	CDS	hypothetical protein
+IKLEBLHF_00286	gene
+IKLEBLHF_00287	CDS	hypothetical protein
+IKLEBLHF_00287	gene
+IKLEBLHF_00288	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+IKLEBLHF_00288	gene	yxdL
+IKLEBLHF_00289	CDS	rpsO	30S ribosomal protein S15
+IKLEBLHF_00289	gene	rpsO
+IKLEBLHF_00290	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+IKLEBLHF_00290	gene	pnp
+IKLEBLHF_00291	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+IKLEBLHF_00291	gene	dut
+IKLEBLHF_00292	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+IKLEBLHF_00292	gene	act
+IKLEBLHF_00293	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+IKLEBLHF_00293	gene	mtaB
+IKLEBLHF_00294	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+IKLEBLHF_00294	gene
+IKLEBLHF_00295	CDS	rpsU	30S ribosomal protein S21
+IKLEBLHF_00295	gene	rpsU
+IKLEBLHF_00296	CDS	hypothetical protein
+IKLEBLHF_00296	gene
+IKLEBLHF_00297	CDS	glnA	6.3.1.2	Glutamine synthetase
+IKLEBLHF_00297	gene	glnA
+IKLEBLHF_00298	CDS	hypothetical protein
+IKLEBLHF_00298	gene
+IKLEBLHF_00299	CDS	hypothetical protein
+IKLEBLHF_00299	gene
+IKLEBLHF_00300	CDS	xcpT	Type II secretion system protein G
+IKLEBLHF_00300	gene	xcpT
+IKLEBLHF_00301	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+IKLEBLHF_00301	gene	trpB
+IKLEBLHF_00302	CDS	trpA	4.2.1.20	Tryptophan synthase alpha chain
+IKLEBLHF_00302	gene	trpA
+IKLEBLHF_00303	CDS	rpmA	50S ribosomal protein L27
+IKLEBLHF_00303	gene	rpmA
+IKLEBLHF_00304	CDS	hypothetical protein
+IKLEBLHF_00304	gene
+IKLEBLHF_00305	CDS	rplU	50S ribosomal protein L21
+IKLEBLHF_00305	gene	rplU
+IKLEBLHF_00306	CDS	speH	4.1.1.50	S-adenosylmethionine decarboxylase proenzyme
+IKLEBLHF_00306	gene	speH
+IKLEBLHF_00307	CDS	pheT	6.1.1.20	Phenylalanine--tRNA ligase beta subunit
+IKLEBLHF_00307	gene	pheT
+IKLEBLHF_00308	CDS	pheS	6.1.1.20	Phenylalanine--tRNA ligase alpha subunit
+IKLEBLHF_00308	gene	pheS
+IKLEBLHF_00309	CDS	acdA	1.3.99.-	Acyl-CoA dehydrogenase
+IKLEBLHF_00309	gene	acdA
+IKLEBLHF_00310	CDS	macB_3	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+IKLEBLHF_00310	gene	macB_3
+IKLEBLHF_00311	CDS	yknY_2	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+IKLEBLHF_00311	gene	yknY_2
+IKLEBLHF_00312	CDS	macA	Macrolide export protein MacA
+IKLEBLHF_00312	gene	macA
+IKLEBLHF_00313	CDS	glyA	2.1.2.1	Serine hydroxymethyltransferase
+IKLEBLHF_00313	gene	glyA
+IKLEBLHF_00314	CDS	hypothetical protein
+IKLEBLHF_00314	gene
+IKLEBLHF_00315	CDS	ywlF	5.3.1.-	Putative sugar phosphate isomerase YwlF
+IKLEBLHF_00315	gene	ywlF
+IKLEBLHF_00316	CDS	ywlC	2.7.7.87	Threonylcarbamoyl-AMP synthase
+IKLEBLHF_00316	gene	ywlC
+IKLEBLHF_00317	CDS	prmC	2.1.1.297	Release factor glutamine methyltransferase
+IKLEBLHF_00317	gene	prmC
+IKLEBLHF_00318	CDS	prfA	Peptide chain release factor 1
+IKLEBLHF_00318	gene	prfA
+IKLEBLHF_00319	CDS	rpmE2	50S ribosomal protein L31 type B
+IKLEBLHF_00319	gene	rpmE2
+IKLEBLHF_00320	CDS	trxA_2	Thioredoxin
+IKLEBLHF_00320	gene	trxA_2
+IKLEBLHF_00321	CDS	rng	3.1.26.-	Ribonuclease G
+IKLEBLHF_00321	gene	rng
+IKLEBLHF_00322	CDS	hypothetical protein
+IKLEBLHF_00322	gene
+IKLEBLHF_00323	CDS	sigA_2	RNA polymerase sigma factor SigA
+IKLEBLHF_00323	gene	sigA_2
+IKLEBLHF_00324	tRNA	tRNA-Arg(tct)
+IKLEBLHF_00324	gene
+IKLEBLHF_00325	tRNA	tRNA-Pro(tgg)
+IKLEBLHF_00325	gene
+IKLEBLHF_00326	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+IKLEBLHF_00326	gene	yqgF
+IKLEBLHF_00327	CDS	smc_1	Chromosome partition protein Smc
+IKLEBLHF_00327	gene	smc_1
+IKLEBLHF_00328	CDS	hypothetical protein
+IKLEBLHF_00328	gene
+IKLEBLHF_00329	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+IKLEBLHF_00329	gene	lptB
+IKLEBLHF_00330	CDS	lptD	LPS-assembly protein LptD
+IKLEBLHF_00330	gene	lptD
+IKLEBLHF_00331	CDS	hypothetical protein
+IKLEBLHF_00331	gene
+IKLEBLHF_00332	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+IKLEBLHF_00332	gene
+IKLEBLHF_00333	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+IKLEBLHF_00333	gene	kdsC
+IKLEBLHF_00334	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+IKLEBLHF_00334	gene	kdsD
+IKLEBLHF_00335	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+IKLEBLHF_00335	gene	kdsA
+IKLEBLHF_00336	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+IKLEBLHF_00336	gene	kdsB
+IKLEBLHF_00337	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+IKLEBLHF_00337	gene	lpxK
+IKLEBLHF_00338	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+IKLEBLHF_00338	gene	waaA
+IKLEBLHF_00339	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+IKLEBLHF_00339	gene
+IKLEBLHF_00340	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+IKLEBLHF_00340	gene	lpxB
+IKLEBLHF_00341	CDS	hypothetical protein
+IKLEBLHF_00341	gene
+IKLEBLHF_00342	CDS	sstT	Serine/threonine transporter SstT
+IKLEBLHF_00342	gene	sstT
+IKLEBLHF_00343	CDS	eno	4.2.1.11	Enolase
+IKLEBLHF_00343	gene	eno
+IKLEBLHF_00344	CDS	arlR	Response regulator ArlR
+IKLEBLHF_00344	gene	arlR
+IKLEBLHF_00345	CDS	rnmV	3.1.26.8	Ribonuclease M5
+IKLEBLHF_00345	gene	rnmV
+IKLEBLHF_00346	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+IKLEBLHF_00346	gene	rsmA
+IKLEBLHF_00347	CDS	serS	6.1.1.11	Serine--tRNA ligase
+IKLEBLHF_00347	gene	serS
+IKLEBLHF_00348	CDS	hypothetical protein
+IKLEBLHF_00348	gene
+IKLEBLHF_00349	CDS	hypothetical protein
+IKLEBLHF_00349	gene
+IKLEBLHF_00350	CDS	hypothetical protein
+IKLEBLHF_00350	gene
+IKLEBLHF_00351	CDS	hypothetical protein
+IKLEBLHF_00351	gene
+IKLEBLHF_00352	CDS	hypothetical protein
+IKLEBLHF_00352	gene
+IKLEBLHF_00353	CDS	fieF	Ferrous-iron efflux pump FieF
+IKLEBLHF_00353	gene	fieF
+IKLEBLHF_00354	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+IKLEBLHF_00354	gene	pgdS
+IKLEBLHF_00355	CDS	3.5.1.111	2-oxoglutaramate amidase
+IKLEBLHF_00355	gene
+IKLEBLHF_00356	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+IKLEBLHF_00356	gene	alaS
+IKLEBLHF_00357	CDS	hypothetical protein
+IKLEBLHF_00357	gene
+IKLEBLHF_00358	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+IKLEBLHF_00358	gene	yrrK
+IKLEBLHF_00359	CDS	hypothetical protein
+IKLEBLHF_00359	gene
+IKLEBLHF_00360	CDS	yhaO	putative metallophosphoesterase YhaO
+IKLEBLHF_00360	gene	yhaO
+IKLEBLHF_00361	CDS	ribD	Riboflavin biosynthesis protein RibD
+IKLEBLHF_00361	gene	ribD
+IKLEBLHF_00362	CDS	tmk	2.7.4.9	Thymidylate kinase
+IKLEBLHF_00362	gene	tmk
+IKLEBLHF_00363	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+IKLEBLHF_00363	gene	pth
+IKLEBLHF_00364	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+IKLEBLHF_00364	gene	prs
+IKLEBLHF_00365	CDS	glmU	Bifunctional protein GlmU
+IKLEBLHF_00365	gene	glmU
+IKLEBLHF_00366	CDS	yocH_2	Cell wall-binding protein YocH
+IKLEBLHF_00366	gene	yocH_2
+IKLEBLHF_00367	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+IKLEBLHF_00367	gene	trpS
+IKLEBLHF_00368	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+IKLEBLHF_00368	gene	glmS
+IKLEBLHF_00369	CDS	hypothetical protein
+IKLEBLHF_00369	gene
+IKLEBLHF_00370	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+IKLEBLHF_00370	gene	sppA
+IKLEBLHF_00371	tRNA	tRNA-Glu(ctc)
+IKLEBLHF_00371	gene
+IKLEBLHF_00372	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+IKLEBLHF_00372	gene	coaX
+IKLEBLHF_00373	CDS	bioY_1	Biotin transporter BioY
+IKLEBLHF_00373	gene	bioY_1
+IKLEBLHF_00374	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+IKLEBLHF_00374	gene	birA
+IKLEBLHF_00375	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+IKLEBLHF_00375	gene	clpY
+IKLEBLHF_00376	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+IKLEBLHF_00376	gene	hslV
+IKLEBLHF_00377	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+IKLEBLHF_00377	gene	trmFO
+IKLEBLHF_00378	CDS	hypothetical protein
+IKLEBLHF_00378	gene
+IKLEBLHF_00379	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+IKLEBLHF_00379	gene	ghrB
+IKLEBLHF_00380	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+IKLEBLHF_00380	gene	lysN
+IKLEBLHF_00381	CDS	ribF	Riboflavin biosynthesis protein RibF
+IKLEBLHF_00381	gene	ribF
+IKLEBLHF_00382	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+IKLEBLHF_00382	gene	truB
+IKLEBLHF_00383	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+IKLEBLHF_00383	gene	nrnA
+IKLEBLHF_00384	CDS	rbfA	Ribosome-binding factor A
+IKLEBLHF_00384	gene	rbfA
+IKLEBLHF_00385	CDS	infB	Translation initiation factor IF-2
+IKLEBLHF_00385	gene	infB
+IKLEBLHF_00386	CDS	rplGA	putative ribosomal protein YlxQ
+IKLEBLHF_00386	gene	rplGA
+IKLEBLHF_00387	CDS	hypothetical protein
+IKLEBLHF_00387	gene
+IKLEBLHF_00388	CDS	nusA	Transcription termination/antitermination protein NusA
+IKLEBLHF_00388	gene	nusA
+IKLEBLHF_00389	CDS	rimP	Ribosome maturation factor RimP
+IKLEBLHF_00389	gene	rimP
+IKLEBLHF_00390	CDS	hypothetical protein
+IKLEBLHF_00390	gene
+IKLEBLHF_00391	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+IKLEBLHF_00391	gene	slt
+IKLEBLHF_00392	CDS	coaE	2.7.1.24	Dephospho-CoA kinase
+IKLEBLHF_00392	gene	coaE
+IKLEBLHF_00393	CDS	polA	2.7.7.7	DNA polymerase I, thermostable
+IKLEBLHF_00393	gene	polA
+IKLEBLHF_00394	CDS	hypothetical protein
+IKLEBLHF_00394	gene
+IKLEBLHF_00395	CDS	hypothetical protein
+IKLEBLHF_00395	gene
+IKLEBLHF_00396	CDS	hypothetical protein
+IKLEBLHF_00396	gene
+IKLEBLHF_00397	CDS	hypothetical protein
+IKLEBLHF_00397	gene
+IKLEBLHF_00398	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+IKLEBLHF_00398	gene	cpdA_1
+IKLEBLHF_00399	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+IKLEBLHF_00399	gene	mleN_1
+IKLEBLHF_00400	CDS	hypothetical protein
+IKLEBLHF_00400	gene
+IKLEBLHF_00401	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+IKLEBLHF_00401	gene	fprA1
+IKLEBLHF_00402	CDS	mexA	Multidrug resistance protein MexA
+IKLEBLHF_00402	gene	mexA
+IKLEBLHF_00403	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+IKLEBLHF_00403	gene
+IKLEBLHF_00404	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+IKLEBLHF_00404	gene	ogt
+IKLEBLHF_00405	CDS	smc_2	Chromosome partition protein Smc
+IKLEBLHF_00405	gene	smc_2
+IKLEBLHF_00406	CDS	ftsY	Signal recognition particle receptor FtsY
+IKLEBLHF_00406	gene	ftsY
+IKLEBLHF_00407	CDS	hypothetical protein
+IKLEBLHF_00407	gene
+IKLEBLHF_00408	CDS	hypothetical protein
+IKLEBLHF_00408	gene
+IKLEBLHF_00409	CDS	hypothetical protein
+IKLEBLHF_00409	gene
+IKLEBLHF_00410	CDS	hypothetical protein
+IKLEBLHF_00410	gene
+IKLEBLHF_00411	CDS	hypothetical protein
+IKLEBLHF_00411	gene
+IKLEBLHF_00412	CDS	hypothetical protein
+IKLEBLHF_00412	gene
+IKLEBLHF_00413	CDS	2.4.-.-	putative glycosyltransferase
+IKLEBLHF_00413	gene
+IKLEBLHF_00414	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+IKLEBLHF_00414	gene	mtnW
+IKLEBLHF_00415	CDS	hypothetical protein
+IKLEBLHF_00415	gene
+IKLEBLHF_00416	CDS	engB	putative GTP-binding protein EngB
+IKLEBLHF_00416	gene	engB
+IKLEBLHF_00417	CDS	lon1	3.4.21.53	Lon protease 1
+IKLEBLHF_00417	gene	lon1
+IKLEBLHF_00418	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+IKLEBLHF_00418	gene	clpX
+IKLEBLHF_00419	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+IKLEBLHF_00419	gene	clpP
+IKLEBLHF_00420	CDS	tig	5.2.1.8	Trigger factor
+IKLEBLHF_00420	gene	tig
+IKLEBLHF_00421	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+IKLEBLHF_00421	gene	fumC
+IKLEBLHF_00422	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+IKLEBLHF_00422	gene	murB_1
+IKLEBLHF_00423	CDS	hypothetical protein
+IKLEBLHF_00423	gene
+IKLEBLHF_00424	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+IKLEBLHF_00424	gene	miaB
+IKLEBLHF_00425	CDS	mutS	DNA mismatch repair protein MutS
+IKLEBLHF_00425	gene	mutS
+IKLEBLHF_00426	CDS	mutL	DNA mismatch repair protein MutL
+IKLEBLHF_00426	gene	mutL
+IKLEBLHF_00427	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+IKLEBLHF_00427	gene	rsmJ
+IKLEBLHF_00428	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+IKLEBLHF_00428	gene	miaA
+IKLEBLHF_00429	CDS	hfq	RNA-binding protein Hfq
+IKLEBLHF_00429	gene	hfq
+IKLEBLHF_00430	CDS	hypothetical protein
+IKLEBLHF_00430	gene
+IKLEBLHF_00431	tRNA	tRNA-Val(gac)
+IKLEBLHF_00431	gene
+IKLEBLHF_00432	tRNA	tRNA-Asp(gtc)
+IKLEBLHF_00432	gene
+IKLEBLHF_00433	tRNA	tRNA-Gly(gcc)
+IKLEBLHF_00433	gene
+IKLEBLHF_00434	tRNA	tRNA-Cys(gca)
+IKLEBLHF_00434	gene
+IKLEBLHF_00435	tRNA	tRNA-Leu(taa)
+IKLEBLHF_00435	gene
+IKLEBLHF_00436	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+IKLEBLHF_00436	gene	patB
+IKLEBLHF_00437	CDS	yrrB_1	TPR repeat-containing protein YrrB
+IKLEBLHF_00437	gene	yrrB_1
+IKLEBLHF_00438	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+IKLEBLHF_00438	gene	ydfG
+IKLEBLHF_00439	tRNA	tRNA-Thr(cgt)
+IKLEBLHF_00439	gene
+IKLEBLHF_00440	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+IKLEBLHF_00440	gene	sodA
+IKLEBLHF_00441	CDS	bioY_2	Biotin transporter BioY
+IKLEBLHF_00441	gene	bioY_2
+IKLEBLHF_00442	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+IKLEBLHF_00442	gene	ispH
+IKLEBLHF_00443	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+IKLEBLHF_00443	gene	plsC
+IKLEBLHF_00444	CDS	cmk_1	2.7.4.25	Cytidylate kinase
+IKLEBLHF_00444	gene	cmk_1
+IKLEBLHF_00445	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+IKLEBLHF_00445	gene	mnmC
+IKLEBLHF_00446	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+IKLEBLHF_00446	gene	rluB
+IKLEBLHF_00447	CDS	scpB	Segregation and condensation protein B
+IKLEBLHF_00447	gene	scpB
+IKLEBLHF_00448	CDS	scpA	Segregation and condensation protein A
+IKLEBLHF_00448	gene	scpA
+IKLEBLHF_00449	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+IKLEBLHF_00449	gene	speF_1
+IKLEBLHF_00450	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+IKLEBLHF_00450	gene	speF_2
+IKLEBLHF_00451	CDS	rpsD	30S ribosomal protein S4
+IKLEBLHF_00451	gene	rpsD
+IKLEBLHF_00452	CDS	alsT_1	Amino-acid carrier protein AlsT
+IKLEBLHF_00452	gene	alsT_1
+IKLEBLHF_00453	CDS	bepE	Efflux pump membrane transporter BepE
+IKLEBLHF_00453	gene	bepE
+IKLEBLHF_00454	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+IKLEBLHF_00454	gene	ppaC
+IKLEBLHF_00455	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+IKLEBLHF_00455	gene	pcrA
+IKLEBLHF_00456	CDS	ligA	6.5.1.2	DNA ligase
+IKLEBLHF_00456	gene	ligA
+IKLEBLHF_00457	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+IKLEBLHF_00457	gene	gatC
+IKLEBLHF_00458	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+IKLEBLHF_00458	gene	gatA
+IKLEBLHF_00459	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+IKLEBLHF_00459	gene	gatB
+IKLEBLHF_00460	CDS	hypothetical protein
+IKLEBLHF_00460	gene
+IKLEBLHF_00461	CDS	uvrB	UvrABC system protein B
+IKLEBLHF_00461	gene	uvrB
+IKLEBLHF_00462	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+IKLEBLHF_00462	gene	queA
+IKLEBLHF_00463	CDS	lytB	Amidase enhancer
+IKLEBLHF_00463	gene	lytB
+IKLEBLHF_00464	CDS	hypothetical protein
+IKLEBLHF_00464	gene
+IKLEBLHF_00465	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+IKLEBLHF_00465	gene	ruvB
+IKLEBLHF_00466	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+IKLEBLHF_00466	gene	ruvA
+IKLEBLHF_00467	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+IKLEBLHF_00467	gene	ruvC
+IKLEBLHF_00468	CDS	dat	2.6.1.21	D-alanine aminotransferase
+IKLEBLHF_00468	gene	dat
+IKLEBLHF_00469	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+IKLEBLHF_00469	gene	carE
+IKLEBLHF_00470	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+IKLEBLHF_00470	gene	carD
+IKLEBLHF_00471	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+IKLEBLHF_00471	gene	dnaE
+IKLEBLHF_00472	CDS	hypothetical protein
+IKLEBLHF_00472	gene
+IKLEBLHF_00473	CDS	hypothetical protein
+IKLEBLHF_00473	gene
+IKLEBLHF_00474	CDS	cbiL	2.1.1.151	Cobalt-precorrin-2 C(20)-methyltransferase
+IKLEBLHF_00474	gene	cbiL
+IKLEBLHF_00475	CDS	cbiA	6.3.5.11	Cobyrinate a,c-diamide synthase
+IKLEBLHF_00475	gene	cbiA
+IKLEBLHF_00476	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+IKLEBLHF_00476	gene	cobO
+IKLEBLHF_00477	CDS	lysC	2.7.2.4	Aspartokinase
+IKLEBLHF_00477	gene	lysC
+IKLEBLHF_00478	CDS	hypothetical protein
+IKLEBLHF_00478	gene
+IKLEBLHF_00479	CDS	gltX_2	6.1.1.17	Glutamate--tRNA ligase
+IKLEBLHF_00479	gene	gltX_2
+IKLEBLHF_00480	CDS	mraZ	Transcriptional regulator MraZ
+IKLEBLHF_00480	gene	mraZ
+IKLEBLHF_00481	CDS	rsmH	2.1.1.199	Ribosomal RNA small subunit methyltransferase H
+IKLEBLHF_00481	gene	rsmH
+IKLEBLHF_00482	CDS	ftsL_2	Cell division protein FtsL
+IKLEBLHF_00482	gene	ftsL_2
+IKLEBLHF_00483	CDS	murE	6.3.2.13	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase
+IKLEBLHF_00483	gene	murE
+IKLEBLHF_00484	CDS	recO	DNA repair protein RecO
+IKLEBLHF_00484	gene	recO
+IKLEBLHF_00485	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+IKLEBLHF_00485	gene	corC_1
+IKLEBLHF_00486	CDS	era	GTPase Era
+IKLEBLHF_00486	gene	era
+IKLEBLHF_00487	CDS	cdd	3.5.4.5	Cytidine deaminase
+IKLEBLHF_00487	gene	cdd
+IKLEBLHF_00488	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+IKLEBLHF_00488	gene	ybeY
+IKLEBLHF_00489	CDS	PhoH-like protein
+IKLEBLHF_00489	gene
+IKLEBLHF_00490	CDS	hypothetical protein
+IKLEBLHF_00490	gene
+IKLEBLHF_00491	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+IKLEBLHF_00491	gene	nadE
+IKLEBLHF_00492	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+IKLEBLHF_00492	gene	cshA
+IKLEBLHF_00493	tRNA	tRNA-Val(tac)
+IKLEBLHF_00493	gene
+IKLEBLHF_00494	tRNA	tRNA-Glu(ttc)
+IKLEBLHF_00494	gene
+IKLEBLHF_00495	tRNA	tRNA-Asn(gtt)
+IKLEBLHF_00495	gene
+IKLEBLHF_00496	CDS	hypothetical protein
+IKLEBLHF_00496	gene
+IKLEBLHF_00497	CDS	hypothetical protein
+IKLEBLHF_00497	gene
+IKLEBLHF_00498	tRNA	tRNA-Val(tac)
+IKLEBLHF_00498	gene
+IKLEBLHF_00499	CDS	hypothetical protein
+IKLEBLHF_00499	gene
+IKLEBLHF_00500	CDS	hypothetical protein
+IKLEBLHF_00500	gene
+IKLEBLHF_00501	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+IKLEBLHF_00501	gene	frp
+IKLEBLHF_00502	CDS	orr	5.1.1.12	Ornithine racemase
+IKLEBLHF_00502	gene	orr
+IKLEBLHF_00503	CDS	alsT_2	Amino-acid carrier protein AlsT
+IKLEBLHF_00503	gene	alsT_2
+IKLEBLHF_00504	CDS	yigZ	IMPACT family member YigZ
+IKLEBLHF_00504	gene	yigZ
+IKLEBLHF_00505	CDS	esiB	Secretory immunoglobulin A-binding protein EsiB
+IKLEBLHF_00505	gene	esiB
+IKLEBLHF_00506	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+IKLEBLHF_00506	gene	korB
+IKLEBLHF_00507	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+IKLEBLHF_00507	gene	korA
+IKLEBLHF_00508	CDS	hypothetical protein
+IKLEBLHF_00508	gene
+IKLEBLHF_00509	CDS	hypothetical protein
+IKLEBLHF_00509	gene
+IKLEBLHF_00510	CDS	Virulence protein
+IKLEBLHF_00510	gene
+IKLEBLHF_00511	CDS	hypothetical protein
+IKLEBLHF_00511	gene
+IKLEBLHF_00512	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+IKLEBLHF_00512	gene	dnaC
+IKLEBLHF_00513	CDS	lon2	3.4.21.53	Lon protease 2
+IKLEBLHF_00513	gene	lon2
+IKLEBLHF_00514	CDS	hypothetical protein
+IKLEBLHF_00514	gene
+IKLEBLHF_00515	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+IKLEBLHF_00515	gene	bioF
+IKLEBLHF_00516	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+IKLEBLHF_00516	gene	bioW
+IKLEBLHF_00517	CDS	rplI	50S ribosomal protein L9
+IKLEBLHF_00517	gene	rplI
+IKLEBLHF_00518	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+IKLEBLHF_00518	gene	gdpP
+IKLEBLHF_00519	CDS	hypothetical protein
+IKLEBLHF_00519	gene
+IKLEBLHF_00520	CDS	rplS	50S ribosomal protein L19
+IKLEBLHF_00520	gene	rplS
+IKLEBLHF_00521	CDS	hypothetical protein
+IKLEBLHF_00521	gene
+IKLEBLHF_00522	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+IKLEBLHF_00522	gene	trmL
+IKLEBLHF_00523	CDS	hypothetical protein
+IKLEBLHF_00523	gene
+IKLEBLHF_00524	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+IKLEBLHF_00524	gene	murB_2
+IKLEBLHF_00525	CDS	groS	10 kDa chaperonin
+IKLEBLHF_00525	gene	groS
+IKLEBLHF_00526	CDS	groL	60 kDa chaperonin
+IKLEBLHF_00526	gene	groL
+IKLEBLHF_00527	CDS	hypothetical protein
+IKLEBLHF_00527	gene
+IKLEBLHF_00528	CDS	hypothetical protein
+IKLEBLHF_00528	gene
+IKLEBLHF_00529	CDS	hypothetical protein
+IKLEBLHF_00529	gene
+IKLEBLHF_00530	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+IKLEBLHF_00530	gene	cobT_1
+IKLEBLHF_00531	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+IKLEBLHF_00531	gene	cobT_2
+IKLEBLHF_00532	CDS	hypothetical protein
+IKLEBLHF_00532	gene
+IKLEBLHF_00533	tRNA	tRNA-Gly(gcc)
+IKLEBLHF_00533	gene
+IKLEBLHF_00534	tRNA	tRNA-Asn(gtt)
+IKLEBLHF_00534	gene
+IKLEBLHF_00535	tRNA	tRNA-Gln(ctg)
+IKLEBLHF_00535	gene
+IKLEBLHF_00536	tRNA	tRNA-Lys(ttt)
+IKLEBLHF_00536	gene
+IKLEBLHF_00537	tRNA	tRNA-Glu(ttc)
+IKLEBLHF_00537	gene
+IKLEBLHF_00538	tRNA	tRNA-Val(aac)
+IKLEBLHF_00538	gene
+IKLEBLHF_00539	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+IKLEBLHF_00539	gene	pyrF
+IKLEBLHF_00540	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+IKLEBLHF_00540	gene	pyrE_1
+IKLEBLHF_00541	CDS	hypothetical protein
+IKLEBLHF_00541	gene
+IKLEBLHF_00542	CDS	fapR	Transcription factor FapR
+IKLEBLHF_00542	gene	fapR
+IKLEBLHF_00543	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+IKLEBLHF_00543	gene	plsX
+IKLEBLHF_00544	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+IKLEBLHF_00544	gene	fabH
+IKLEBLHF_00545	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+IKLEBLHF_00545	gene	fabD
+IKLEBLHF_00546	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+IKLEBLHF_00546	gene	fabG
+IKLEBLHF_00547	CDS	acpP	Acyl carrier protein
+IKLEBLHF_00547	gene	acpP
+IKLEBLHF_00548	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+IKLEBLHF_00548	gene	fabF
+IKLEBLHF_00549	CDS	rnc	3.1.26.3	Ribonuclease 3
+IKLEBLHF_00549	gene	rnc
+IKLEBLHF_00550	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+IKLEBLHF_00550	gene	menI
+IKLEBLHF_00551	CDS	btuR_1	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+IKLEBLHF_00551	gene	btuR_1
+IKLEBLHF_00552	CDS	tolC	Outer membrane protein TolC
+IKLEBLHF_00552	gene	tolC
+IKLEBLHF_00553	CDS	hypothetical protein
+IKLEBLHF_00553	gene
+IKLEBLHF_00554	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+IKLEBLHF_00554	gene	mkl
+IKLEBLHF_00555	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+IKLEBLHF_00555	gene	mlaE
+IKLEBLHF_00556	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+IKLEBLHF_00556	gene	spoIVB
+IKLEBLHF_00557	CDS	hypothetical protein
+IKLEBLHF_00557	gene
+IKLEBLHF_00558	CDS	mreB_1	Rod shape-determining protein MreB
+IKLEBLHF_00558	gene	mreB_1
+IKLEBLHF_00559	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+IKLEBLHF_00559	gene	murAA
+IKLEBLHF_00560	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+IKLEBLHF_00560	gene	guaB_2
+IKLEBLHF_00561	CDS	recF	DNA replication and repair protein RecF
+IKLEBLHF_00561	gene	recF
+IKLEBLHF_00562	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+IKLEBLHF_00562	gene	pyrB
+IKLEBLHF_00563	CDS	pyrC	3.5.2.3	Dihydroorotase
+IKLEBLHF_00563	gene	pyrC
+IKLEBLHF_00564	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+IKLEBLHF_00564	gene	carA
+IKLEBLHF_00565	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+IKLEBLHF_00565	gene	carB
+IKLEBLHF_00566	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+IKLEBLHF_00566	gene	pyrK
+IKLEBLHF_00567	CDS	pyrDB	1.3.1.14	Dihydroorotate dehydrogenase B (NAD(+)), catalytic subunit
+IKLEBLHF_00567	gene	pyrDB
+IKLEBLHF_00568	CDS	mazG_1	3.6.1.1	Nucleoside triphosphate pyrophosphohydrolase/pyrophosphatase MazG
+IKLEBLHF_00568	gene	mazG_1
+IKLEBLHF_00569	CDS	spoVB	Stage V sporulation protein B
+IKLEBLHF_00569	gene	spoVB
+IKLEBLHF_00570	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+IKLEBLHF_00570	gene	mfd
+IKLEBLHF_00571	CDS	sulD	Bifunctional folate synthesis protein
+IKLEBLHF_00571	gene	sulD
+IKLEBLHF_00572	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+IKLEBLHF_00572	gene	folB
+IKLEBLHF_00573	CDS	folP	2.5.1.15	Dihydropteroate synthase
+IKLEBLHF_00573	gene	folP
+IKLEBLHF_00574	CDS	hypothetical protein
+IKLEBLHF_00574	gene
+IKLEBLHF_00575	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+IKLEBLHF_00575	gene	ribH
+IKLEBLHF_00576	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+IKLEBLHF_00576	gene	ribBA
+IKLEBLHF_00577	CDS	hypothetical protein
+IKLEBLHF_00577	gene
+IKLEBLHF_00578	CDS	hypothetical protein
+IKLEBLHF_00578	gene
+IKLEBLHF_00579	CDS	hypothetical protein
+IKLEBLHF_00579	gene
+IKLEBLHF_00580	CDS	arfA	Peptidoglycan-binding protein ArfA
+IKLEBLHF_00580	gene	arfA
+IKLEBLHF_00581	CDS	GTP cyclohydrolase 1 type 2 
+IKLEBLHF_00581	gene
+IKLEBLHF_00582	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+IKLEBLHF_00582	gene	gph
+IKLEBLHF_00583	CDS	sglT	Sodium/glucose cotransporter
+IKLEBLHF_00583	gene	sglT
+IKLEBLHF_00584	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+IKLEBLHF_00584	gene	soj
+IKLEBLHF_00585	CDS	parB	putative chromosome-partitioning protein ParB
+IKLEBLHF_00585	gene	parB
+IKLEBLHF_00586	CDS	hypothetical protein
+IKLEBLHF_00586	gene
+IKLEBLHF_00587	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+IKLEBLHF_00587	gene	mepM
+IKLEBLHF_00588	CDS	hypothetical protein
+IKLEBLHF_00588	gene
+IKLEBLHF_00589	CDS	hypothetical protein
+IKLEBLHF_00589	gene
+IKLEBLHF_00590	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+IKLEBLHF_00590	gene	hemL
+IKLEBLHF_00591	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+IKLEBLHF_00591	gene	hemB
+IKLEBLHF_00592	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+IKLEBLHF_00592	gene	nasF
+IKLEBLHF_00593	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+IKLEBLHF_00593	gene	hemC
+IKLEBLHF_00594	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+IKLEBLHF_00594	gene	hemA
+IKLEBLHF_00595	CDS	sirC	1.3.1.76	Precorrin-2 dehydrogenase
+IKLEBLHF_00595	gene	sirC
+IKLEBLHF_00596	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+IKLEBLHF_00596	gene	csoR_1
+IKLEBLHF_00597	CDS	rnhB	3.1.26.4	Ribonuclease HII
+IKLEBLHF_00597	gene	rnhB
+IKLEBLHF_00598	CDS	rbgA	Ribosome biogenesis GTPase A
+IKLEBLHF_00598	gene	rbgA
+IKLEBLHF_00599	CDS	udp	2.4.2.3	Uridine phosphorylase
+IKLEBLHF_00599	gene	udp
+IKLEBLHF_00600	CDS	perR_1	Transcriptional regulator PerR
+IKLEBLHF_00600	gene	perR_1
+IKLEBLHF_00601	CDS	hypothetical protein
+IKLEBLHF_00601	gene
+IKLEBLHF_00602	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+IKLEBLHF_00602	gene	znuA
+IKLEBLHF_00603	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+IKLEBLHF_00603	gene	znuC_1
+IKLEBLHF_00604	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+IKLEBLHF_00604	gene	znuB
+IKLEBLHF_00605	CDS	hypothetical protein
+IKLEBLHF_00605	gene
+IKLEBLHF_00606	CDS	mleA	4.1.1.101	Malolactic enzyme
+IKLEBLHF_00606	gene	mleA
+IKLEBLHF_00607	CDS	hypothetical protein
+IKLEBLHF_00607	gene
+IKLEBLHF_00608	CDS	hypothetical protein
+IKLEBLHF_00608	gene
+IKLEBLHF_00609	CDS	hypothetical protein
+IKLEBLHF_00609	gene
+IKLEBLHF_00610	CDS	hypothetical protein
+IKLEBLHF_00610	gene
+IKLEBLHF_00611	CDS	3.5.1.-	Carbohydrate deacetylase
+IKLEBLHF_00611	gene
+IKLEBLHF_00612	CDS	hypothetical protein
+IKLEBLHF_00612	gene
+IKLEBLHF_00613	CDS	hom	1.1.1.3	Homoserine dehydrogenase
+IKLEBLHF_00613	gene	hom
+IKLEBLHF_00614	CDS	thrB	2.7.1.39	Homoserine kinase
+IKLEBLHF_00614	gene	thrB
+IKLEBLHF_00615	tRNA	tRNA-Pro(ggg)
+IKLEBLHF_00615	gene
+IKLEBLHF_00616	CDS	htpX_1	3.4.24.-	Protease HtpX 
+IKLEBLHF_00616	gene	htpX_1
+IKLEBLHF_00617	CDS	ndkA	2.7.4.6	Nucleoside diphosphate kinase
+IKLEBLHF_00617	gene	ndkA
+IKLEBLHF_00618	CDS	yvqK	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+IKLEBLHF_00618	gene	yvqK
+IKLEBLHF_00619	CDS	mutS2	3.1.-.-	Endonuclease MutS2
+IKLEBLHF_00619	gene	mutS2
+IKLEBLHF_00620	CDS	hypothetical protein
+IKLEBLHF_00620	gene
+IKLEBLHF_00621	CDS	DegV domain-containing protein
+IKLEBLHF_00621	gene
+IKLEBLHF_00622	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+IKLEBLHF_00622	gene	cnrA
+IKLEBLHF_00623	CDS	Putative universal stress protein
+IKLEBLHF_00623	gene
+IKLEBLHF_00624	CDS	Putative universal stress protein
+IKLEBLHF_00624	gene
+IKLEBLHF_00625	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+IKLEBLHF_00625	gene	teaD
+IKLEBLHF_00626	CDS	typA	GTP-binding protein TypA/BipA
+IKLEBLHF_00626	gene	typA
+IKLEBLHF_00627	CDS	hypothetical protein
+IKLEBLHF_00627	gene
+IKLEBLHF_00628	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+IKLEBLHF_00628	gene	upp
+IKLEBLHF_00629	CDS	hypothetical protein
+IKLEBLHF_00629	gene
+IKLEBLHF_00630	CDS	potE_1	Putrescine transporter PotE
+IKLEBLHF_00630	gene	potE_1
+IKLEBLHF_00631	CDS	hypothetical protein
+IKLEBLHF_00631	gene
+IKLEBLHF_00632	CDS	greA	Transcription elongation factor GreA
+IKLEBLHF_00632	gene	greA
+IKLEBLHF_00633	CDS	ndhI	1.6.5.-	NAD(P)H-quinone oxidoreductase subunit I
+IKLEBLHF_00633	gene	ndhI
+IKLEBLHF_00634	CDS	hypA	hydrogenase nickel incorporation protein HypA
+IKLEBLHF_00634	gene	hypA
+IKLEBLHF_00635	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+IKLEBLHF_00635	gene	hypB
+IKLEBLHF_00636	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+IKLEBLHF_00636	gene	hypF
+IKLEBLHF_00637	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+IKLEBLHF_00637	gene	hypC
+IKLEBLHF_00638	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+IKLEBLHF_00638	gene	hypD
+IKLEBLHF_00639	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+IKLEBLHF_00639	gene	hypE
+IKLEBLHF_00640	CDS	artP_1	Arginine-binding extracellular protein ArtP
+IKLEBLHF_00640	gene	artP_1
+IKLEBLHF_00641	CDS	sufC	Vegetative protein 296
+IKLEBLHF_00641	gene	sufC
+IKLEBLHF_00642	CDS	hypothetical protein
+IKLEBLHF_00642	gene
+IKLEBLHF_00643	CDS	hypothetical protein
+IKLEBLHF_00643	gene
+IKLEBLHF_00644	CDS	hypothetical protein
+IKLEBLHF_00644	gene
+IKLEBLHF_00645	CDS	hypothetical protein
+IKLEBLHF_00645	gene
+IKLEBLHF_00646	CDS	hypothetical protein
+IKLEBLHF_00646	gene
+IKLEBLHF_00647	CDS	hypothetical protein
+IKLEBLHF_00647	gene
+IKLEBLHF_00648	CDS	hypothetical protein
+IKLEBLHF_00648	gene
+IKLEBLHF_00649	CDS	hypothetical protein
+IKLEBLHF_00649	gene
+IKLEBLHF_00650	CDS	xkdM	Phage-like element PBSX protein XkdM
+IKLEBLHF_00650	gene	xkdM
+IKLEBLHF_00651	CDS	hypothetical protein
+IKLEBLHF_00651	gene
+IKLEBLHF_00652	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+IKLEBLHF_00652	gene	dctM
+IKLEBLHF_00653	CDS	hypothetical protein
+IKLEBLHF_00653	gene
+IKLEBLHF_00654	CDS	hypothetical protein
+IKLEBLHF_00654	gene
+IKLEBLHF_00655	CDS	dcd	3.5.4.13	dCTP deaminase
+IKLEBLHF_00655	gene	dcd
+IKLEBLHF_00656	CDS	hypothetical protein
+IKLEBLHF_00656	gene
+IKLEBLHF_00657	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+IKLEBLHF_00657	gene	speE
+IKLEBLHF_00658	CDS	prfC	Peptide chain release factor 3
+IKLEBLHF_00658	gene	prfC
+IKLEBLHF_00659	CDS	metG_1	6.1.1.10	Methionine--tRNA ligase
+IKLEBLHF_00659	gene	metG_1
+IKLEBLHF_00660	CDS	dtd3	3.1.1.96	D-aminoacyl-tRNA deacylase
+IKLEBLHF_00660	gene	dtd3
+IKLEBLHF_00661	CDS	hypothetical protein
+IKLEBLHF_00661	gene
+IKLEBLHF_00662	CDS	glpX	3.1.3.11	Fructose-1,6-bisphosphatase class 2
+IKLEBLHF_00662	gene	glpX
+IKLEBLHF_00663	CDS	sipT	3.4.21.89	Signal peptidase I T
+IKLEBLHF_00663	gene	sipT
+IKLEBLHF_00664	CDS	dapL	2.6.1.83	LL-diaminopimelate aminotransferase
+IKLEBLHF_00664	gene	dapL
+IKLEBLHF_00665	CDS	ychF	Ribosome-binding ATPase YchF
+IKLEBLHF_00665	gene	ychF
+IKLEBLHF_00666	CDS	sfsA	Sugar fermentation stimulation protein A
+IKLEBLHF_00666	gene	sfsA
+IKLEBLHF_00667	CDS	hypothetical protein
+IKLEBLHF_00667	gene
+IKLEBLHF_00668	CDS	hypothetical protein
+IKLEBLHF_00668	gene
+IKLEBLHF_00669	CDS	nikE_1	3.6.3.24	Nickel import ATP-binding protein NikE
+IKLEBLHF_00669	gene	nikE_1
+IKLEBLHF_00670	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+IKLEBLHF_00670	gene	oppD_1
+IKLEBLHF_00671	CDS	gsiD	Glutathione transport system permease protein GsiD
+IKLEBLHF_00671	gene	gsiD
+IKLEBLHF_00672	CDS	nikB_1	Nickel transport system permease protein NikB
+IKLEBLHF_00672	gene	nikB_1
+IKLEBLHF_00673	CDS	cmoM	2.1.1.-	tRNA 5-carboxymethoxyuridine methyltransferase
+IKLEBLHF_00673	gene	cmoM
+IKLEBLHF_00674	CDS	nikA_1	Nickel-binding periplasmic protein
+IKLEBLHF_00674	gene	nikA_1
+IKLEBLHF_00675	CDS	hypothetical protein
+IKLEBLHF_00675	gene
+IKLEBLHF_00676	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+IKLEBLHF_00676	gene	tyrS
+IKLEBLHF_00677	CDS	hypothetical protein
+IKLEBLHF_00677	gene
+IKLEBLHF_00678	CDS	sbcC	Nuclease SbcCD subunit C
+IKLEBLHF_00678	gene	sbcC
+IKLEBLHF_00679	CDS	sbcD	Nuclease SbcCD subunit D
+IKLEBLHF_00679	gene	sbcD
+IKLEBLHF_00680	CDS	hypothetical protein
+IKLEBLHF_00680	gene
+IKLEBLHF_00681	CDS	nfo	3.1.21.2	putative endonuclease 4
+IKLEBLHF_00681	gene	nfo
+IKLEBLHF_00682	CDS	hypothetical protein
+IKLEBLHF_00682	gene
+IKLEBLHF_00683	CDS	hypothetical protein
+IKLEBLHF_00683	gene
+IKLEBLHF_00684	CDS	hypothetical protein
+IKLEBLHF_00684	gene
+IKLEBLHF_00685	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+IKLEBLHF_00685	gene	recD2
+IKLEBLHF_00686	CDS	hypothetical protein
+IKLEBLHF_00686	gene
+IKLEBLHF_00687	CDS	proS	6.1.1.15	Proline--tRNA ligase
+IKLEBLHF_00687	gene	proS
+IKLEBLHF_00688	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+IKLEBLHF_00688	gene	ispG
+IKLEBLHF_00689	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+IKLEBLHF_00689	gene	rasP
+IKLEBLHF_00690	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+IKLEBLHF_00690	gene	dxr
+IKLEBLHF_00691	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+IKLEBLHF_00691	gene	cdsA
+IKLEBLHF_00692	CDS	hypothetical protein
+IKLEBLHF_00692	gene
+IKLEBLHF_00693	CDS	bamA	Outer membrane protein assembly factor BamA
+IKLEBLHF_00693	gene	bamA
+IKLEBLHF_00694	CDS	hypothetical protein
+IKLEBLHF_00694	gene
+IKLEBLHF_00695	CDS	hypothetical protein
+IKLEBLHF_00695	gene
+IKLEBLHF_00696	CDS	hypothetical protein
+IKLEBLHF_00696	gene
+IKLEBLHF_00697	CDS	hypothetical protein
+IKLEBLHF_00697	gene
+IKLEBLHF_00698	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+IKLEBLHF_00698	gene	lpxD
+IKLEBLHF_00699	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+IKLEBLHF_00699	gene
+IKLEBLHF_00700	CDS	hypothetical protein
+IKLEBLHF_00700	gene
+IKLEBLHF_00701	CDS	hypothetical protein
+IKLEBLHF_00701	gene
+IKLEBLHF_00702	CDS	gltC_1	HTH-type transcriptional regulator GltC
+IKLEBLHF_00702	gene	gltC_1
+IKLEBLHF_00703	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+IKLEBLHF_00703	gene	speF_3
+IKLEBLHF_00704	CDS	potE_2	Putrescine transporter PotE
+IKLEBLHF_00704	gene	potE_2
+IKLEBLHF_00705	CDS	speF_4	4.1.1.17	Inducible ornithine decarboxylase
+IKLEBLHF_00705	gene	speF_4
+IKLEBLHF_00706	CDS	hup	DNA-binding protein HU
+IKLEBLHF_00706	gene	hup
+IKLEBLHF_00707	CDS	mazG_2	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+IKLEBLHF_00707	gene	mazG_2
+IKLEBLHF_00708	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+IKLEBLHF_00708	gene	nifD_1
+IKLEBLHF_00709	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+IKLEBLHF_00709	gene	nifD_2
+IKLEBLHF_00710	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+IKLEBLHF_00710	gene	nifH1
+IKLEBLHF_00711	CDS	hypothetical protein
+IKLEBLHF_00711	gene
+IKLEBLHF_00712	CDS	hypothetical protein
+IKLEBLHF_00712	gene
+IKLEBLHF_00713	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+IKLEBLHF_00713	gene	ygfA
+IKLEBLHF_00714	CDS	hypothetical protein
+IKLEBLHF_00714	gene
+IKLEBLHF_00715	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+IKLEBLHF_00715	gene	tgt
+IKLEBLHF_00716	CDS	hypothetical protein
+IKLEBLHF_00716	gene
+IKLEBLHF_00717	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+IKLEBLHF_00717	gene	folE
+IKLEBLHF_00718	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+IKLEBLHF_00718	gene	queE
+IKLEBLHF_00719	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+IKLEBLHF_00719	gene	queD
+IKLEBLHF_00720	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+IKLEBLHF_00720	gene	queC
+IKLEBLHF_00721	CDS	hypothetical protein
+IKLEBLHF_00721	gene
+IKLEBLHF_00722	tRNA	tRNA-Ala(cgc)
+IKLEBLHF_00722	gene
+IKLEBLHF_00723	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+IKLEBLHF_00723	gene	metQ_1
+IKLEBLHF_00724	CDS	pheA	P-protein
+IKLEBLHF_00724	gene	pheA
+IKLEBLHF_00725	CDS	hypothetical protein
+IKLEBLHF_00725	gene
+IKLEBLHF_00726	CDS	gspF	Putative type II secretion system protein F
+IKLEBLHF_00726	gene	gspF
+IKLEBLHF_00727	CDS	hypothetical protein
+IKLEBLHF_00727	gene
+IKLEBLHF_00728	CDS	hypothetical protein
+IKLEBLHF_00728	gene
+IKLEBLHF_00729	tRNA	tRNA-Gly(tcc)
+IKLEBLHF_00729	gene
+IKLEBLHF_00730	tRNA	tRNA-Pro(cgg)
+IKLEBLHF_00730	gene
+IKLEBLHF_00731	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+IKLEBLHF_00731	gene	sdhA
+IKLEBLHF_00732	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+IKLEBLHF_00732	gene	sdhB
+IKLEBLHF_00733	CDS	hypothetical protein
+IKLEBLHF_00733	gene
+IKLEBLHF_00734	CDS	hypothetical protein
+IKLEBLHF_00734	gene
+IKLEBLHF_00735	CDS	2.7.1.176	Toxin zeta
+IKLEBLHF_00735	gene
+IKLEBLHF_00736	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+IKLEBLHF_00736	gene	queG
+IKLEBLHF_00737	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+IKLEBLHF_00737	gene	polC_2
+IKLEBLHF_00738	CDS	mrdB	2.4.1.129	Peptidoglycan glycosyltransferase MrdB
+IKLEBLHF_00738	gene	mrdB
+IKLEBLHF_00739	CDS	minD	Septum site-determining protein MinD
+IKLEBLHF_00739	gene	minD
+IKLEBLHF_00740	CDS	mrdA	3.4.16.4	Peptidoglycan D,D-transpeptidase MrdA
+IKLEBLHF_00740	gene	mrdA
+IKLEBLHF_00741	CDS	hypothetical protein
+IKLEBLHF_00741	gene
+IKLEBLHF_00742	CDS	mreC	Cell shape-determining protein MreC
+IKLEBLHF_00742	gene	mreC
+IKLEBLHF_00743	CDS	mreB_2	Rod shape-determining protein MreB
+IKLEBLHF_00743	gene	mreB_2
+IKLEBLHF_00744	CDS	pbpF_2	Penicillin-binding protein 1F
+IKLEBLHF_00744	gene	pbpF_2
+IKLEBLHF_00745	CDS	futA1_1	Iron uptake protein A1
+IKLEBLHF_00745	gene	futA1_1
+IKLEBLHF_00746	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+IKLEBLHF_00746	gene	ydcU
+IKLEBLHF_00747	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+IKLEBLHF_00747	gene	potA_1
+IKLEBLHF_00748	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+IKLEBLHF_00748	gene	bcp
+IKLEBLHF_00749	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+IKLEBLHF_00749	gene	csoR_2
+IKLEBLHF_00750	CDS	nikB_2	Nickel transport system permease protein NikB
+IKLEBLHF_00750	gene	nikB_2
+IKLEBLHF_00751	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+IKLEBLHF_00751	gene	yqfL
+IKLEBLHF_00752	CDS	ccpN	Transcriptional repressor CcpN
+IKLEBLHF_00752	gene	ccpN
+IKLEBLHF_00753	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+IKLEBLHF_00753	gene	ppsA
+IKLEBLHF_00754	CDS	putative transporter
+IKLEBLHF_00754	gene
+IKLEBLHF_00755	CDS	btuR_2	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+IKLEBLHF_00755	gene	btuR_2
+IKLEBLHF_00756	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+IKLEBLHF_00756	gene	ydjZ_1
+IKLEBLHF_00757	CDS	valS	6.1.1.9	Valine--tRNA ligase
+IKLEBLHF_00757	gene	valS
+IKLEBLHF_00758	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+IKLEBLHF_00758	gene	fpgS
+IKLEBLHF_00759	CDS	rbr	Rubrerythrin
+IKLEBLHF_00759	gene	rbr
+IKLEBLHF_00760	CDS	hypothetical protein
+IKLEBLHF_00760	gene
+IKLEBLHF_00761	CDS	hypothetical protein
+IKLEBLHF_00761	gene
+IKLEBLHF_00762	CDS	yeeO	putative FMN/FAD exporter YeeO
+IKLEBLHF_00762	gene	yeeO
+IKLEBLHF_00763	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+IKLEBLHF_00763	gene	yfkO
+IKLEBLHF_00764	CDS	hypothetical protein
+IKLEBLHF_00764	gene
+IKLEBLHF_00765	CDS	Oxalate-binding protein
+IKLEBLHF_00765	gene
+IKLEBLHF_00766	CDS	fbiB_1	6.3.2.31	Coenzyme F420:L-glutamate ligase
+IKLEBLHF_00766	gene	fbiB_1
+IKLEBLHF_00767	CDS	fbiB_2	6.3.2.31	Coenzyme F420:L-glutamate ligase
+IKLEBLHF_00767	gene	fbiB_2
+IKLEBLHF_00768	CDS	hypothetical protein
+IKLEBLHF_00768	gene
+IKLEBLHF_00769	CDS	hypothetical protein
+IKLEBLHF_00769	gene
+IKLEBLHF_00770	CDS	hypothetical protein
+IKLEBLHF_00770	gene
+IKLEBLHF_00771	CDS	hypothetical protein
+IKLEBLHF_00771	gene
+IKLEBLHF_00772	CDS	cirA_1	Colicin I receptor
+IKLEBLHF_00772	gene	cirA_1
+IKLEBLHF_00773	CDS	cirA_2	Colicin I receptor
+IKLEBLHF_00773	gene	cirA_2
+IKLEBLHF_00774	CDS	hypothetical protein
+IKLEBLHF_00774	gene
+IKLEBLHF_00775	CDS	fhuC	3.6.3.34	Iron(3+)-hydroxamate import ATP-binding protein FhuC
+IKLEBLHF_00775	gene	fhuC
+IKLEBLHF_00776	CDS	hmuU_2	Hemin transport system permease protein HmuU
+IKLEBLHF_00776	gene	hmuU_2
+IKLEBLHF_00777	CDS	hypothetical protein
+IKLEBLHF_00777	gene
+IKLEBLHF_00778	CDS	hypothetical protein
+IKLEBLHF_00778	gene
+IKLEBLHF_00779	CDS	perR_2	Peroxide operon regulator
+IKLEBLHF_00779	gene	perR_2
+IKLEBLHF_00780	CDS	hypothetical protein
+IKLEBLHF_00780	gene
+IKLEBLHF_00781	CDS	hypothetical protein
+IKLEBLHF_00781	gene
+IKLEBLHF_00782	CDS	hypothetical protein
+IKLEBLHF_00782	gene
+IKLEBLHF_00783	CDS	hypothetical protein
+IKLEBLHF_00783	gene
+IKLEBLHF_00784	CDS	htpX_2	3.4.24.-	Protease HtpX
+IKLEBLHF_00784	gene	htpX_2
+IKLEBLHF_00785	CDS	hypothetical protein
+IKLEBLHF_00785	gene
+IKLEBLHF_00786	CDS	hypothetical protein
+IKLEBLHF_00786	gene
+IKLEBLHF_00787	CDS	hypothetical protein
+IKLEBLHF_00787	gene
+IKLEBLHF_00788	CDS	hypothetical protein
+IKLEBLHF_00788	gene
+IKLEBLHF_00789	CDS	hypothetical protein
+IKLEBLHF_00789	gene
+IKLEBLHF_00790	CDS	rny	3.1.-.-	Ribonuclease Y
+IKLEBLHF_00790	gene	rny
+IKLEBLHF_00791	CDS	htrA	Putative serine protease HtrA
+IKLEBLHF_00791	gene	htrA
+IKLEBLHF_00792	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+IKLEBLHF_00792	gene	rlmH
+IKLEBLHF_00793	CDS	hypothetical protein
+IKLEBLHF_00793	gene
+IKLEBLHF_00794	CDS	hypothetical protein
+IKLEBLHF_00794	gene
+IKLEBLHF_00795	CDS	hypothetical protein
+IKLEBLHF_00795	gene
+IKLEBLHF_00796	CDS	hypothetical protein
+IKLEBLHF_00796	gene
+IKLEBLHF_00797	CDS	hypothetical protein
+IKLEBLHF_00797	gene
+IKLEBLHF_00798	CDS	hypothetical protein
+IKLEBLHF_00798	gene
+IKLEBLHF_00799	CDS	hypothetical protein
+IKLEBLHF_00799	gene
+IKLEBLHF_00800	CDS	hypothetical protein
+IKLEBLHF_00800	gene
+IKLEBLHF_00801	CDS	hypothetical protein
+IKLEBLHF_00801	gene
+IKLEBLHF_00802	CDS	hypothetical protein
+IKLEBLHF_00802	gene
+IKLEBLHF_00803	CDS	hypothetical protein
+IKLEBLHF_00803	gene
+IKLEBLHF_00804	CDS	hypothetical protein
+IKLEBLHF_00804	gene
+IKLEBLHF_00805	CDS	hypothetical protein
+IKLEBLHF_00805	gene
+IKLEBLHF_00806	CDS	hypothetical protein
+IKLEBLHF_00806	gene
+IKLEBLHF_00807	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+IKLEBLHF_00807	gene	purF_1
+IKLEBLHF_00808	CDS	hypothetical protein
+IKLEBLHF_00808	gene
+IKLEBLHF_00809	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+IKLEBLHF_00809	gene	ugtP
+IKLEBLHF_00810	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+IKLEBLHF_00810	gene	gtaB
+IKLEBLHF_00811	CDS	hypothetical protein
+IKLEBLHF_00811	gene
+IKLEBLHF_00812	CDS	hypothetical protein
+IKLEBLHF_00812	gene
+IKLEBLHF_00813	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+IKLEBLHF_00813	gene	rluC
+IKLEBLHF_00814	CDS	hypothetical protein
+IKLEBLHF_00814	gene
+IKLEBLHF_00815	CDS	hypothetical protein
+IKLEBLHF_00815	gene
+IKLEBLHF_00816	CDS	hypothetical protein
+IKLEBLHF_00816	gene
+IKLEBLHF_00817	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+IKLEBLHF_00817	gene
+IKLEBLHF_00818	CDS	hypothetical protein
+IKLEBLHF_00818	gene
+IKLEBLHF_00819	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+IKLEBLHF_00819	gene	ykoC
+IKLEBLHF_00820	CDS	ykoD	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+IKLEBLHF_00820	gene	ykoD
+IKLEBLHF_00821	CDS	hypothetical protein
+IKLEBLHF_00821	gene
+IKLEBLHF_00822	CDS	fusA	Elongation factor G
+IKLEBLHF_00822	gene	fusA
+IKLEBLHF_00823	CDS	rpsG	30S ribosomal protein S7
+IKLEBLHF_00823	gene	rpsG
+IKLEBLHF_00824	CDS	rpsL	30S ribosomal protein S12
+IKLEBLHF_00824	gene	rpsL
+IKLEBLHF_00825	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+IKLEBLHF_00825	gene	rplGB
+IKLEBLHF_00826	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+IKLEBLHF_00826	gene	fas6
+IKLEBLHF_00827	CDS	hypothetical protein
+IKLEBLHF_00827	gene
+IKLEBLHF_00828	CDS	hypothetical protein
+IKLEBLHF_00828	gene
+IKLEBLHF_00829	CDS	hypothetical protein
+IKLEBLHF_00829	gene
+IKLEBLHF_00830	CDS	hypothetical protein
+IKLEBLHF_00830	gene
+IKLEBLHF_00831	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+IKLEBLHF_00831	gene	braC
+IKLEBLHF_00832	CDS	hypothetical protein
+IKLEBLHF_00832	gene
+IKLEBLHF_00833	CDS	26 kDa periplasmic immunogenic protein
+IKLEBLHF_00833	gene
+IKLEBLHF_00834	CDS	rpmG2	50S ribosomal protein L33 2
+IKLEBLHF_00834	gene	rpmG2
+IKLEBLHF_00835	CDS	secE	Protein translocase subunit SecE
+IKLEBLHF_00835	gene	secE
+IKLEBLHF_00836	CDS	nusG	Transcription termination/antitermination protein NusG
+IKLEBLHF_00836	gene	nusG
+IKLEBLHF_00837	CDS	rplK	50S ribosomal protein L11
+IKLEBLHF_00837	gene	rplK
+IKLEBLHF_00838	CDS	rplA	50S ribosomal protein L1
+IKLEBLHF_00838	gene	rplA
+IKLEBLHF_00839	CDS	rplJ	50S ribosomal protein L10
+IKLEBLHF_00839	gene	rplJ
+IKLEBLHF_00840	CDS	rplL	50S ribosomal protein L7/L12
+IKLEBLHF_00840	gene	rplL
+IKLEBLHF_00841	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+IKLEBLHF_00841	gene	addB
+IKLEBLHF_00842	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+IKLEBLHF_00842	gene	addA
+IKLEBLHF_00843	CDS	hypothetical protein
+IKLEBLHF_00843	gene
+IKLEBLHF_00844	CDS	hypothetical protein
+IKLEBLHF_00844	gene
+IKLEBLHF_00845	CDS	hypothetical protein
+IKLEBLHF_00845	gene
+IKLEBLHF_00846	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+IKLEBLHF_00846	gene	recQ
+IKLEBLHF_00847	CDS	hypothetical protein
+IKLEBLHF_00847	gene
+IKLEBLHF_00848	CDS	hypothetical protein
+IKLEBLHF_00848	gene
+IKLEBLHF_00849	CDS	hypothetical protein
+IKLEBLHF_00849	gene
+IKLEBLHF_00850	CDS	hypothetical protein
+IKLEBLHF_00850	gene
+IKLEBLHF_00851	tRNA	tRNA-Leu(tag)
+IKLEBLHF_00851	gene
+IKLEBLHF_00852	CDS	mscL	Large-conductance mechanosensitive channel
+IKLEBLHF_00852	gene	mscL
+IKLEBLHF_00853	CDS	hypothetical protein
+IKLEBLHF_00853	gene
+IKLEBLHF_00854	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+IKLEBLHF_00854	gene	ulaF
+IKLEBLHF_00855	CDS	hypothetical protein
+IKLEBLHF_00855	gene
+IKLEBLHF_00856	CDS	hypothetical protein
+IKLEBLHF_00856	gene
+IKLEBLHF_00857	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+IKLEBLHF_00857	gene	rpoB
+IKLEBLHF_00858	CDS	rubA	Rubredoxin
+IKLEBLHF_00858	gene	rubA
+IKLEBLHF_00859	CDS	btuB_1	Vitamin B12 transporter BtuB
+IKLEBLHF_00859	gene	btuB_1
+IKLEBLHF_00860	CDS	hypothetical protein
+IKLEBLHF_00860	gene
+IKLEBLHF_00861	CDS	uraA	Uracil permease
+IKLEBLHF_00861	gene	uraA
+IKLEBLHF_00862	CDS	hypothetical protein
+IKLEBLHF_00862	gene
+IKLEBLHF_00863	CDS	hypothetical protein
+IKLEBLHF_00863	gene
+IKLEBLHF_00864	CDS	mutA	5.4.99.2	putative methylmalonyl-CoA mutase small subunit
+IKLEBLHF_00864	gene	mutA
+IKLEBLHF_00865	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+IKLEBLHF_00865	gene	mutB_1
+IKLEBLHF_00866	CDS	argK	3.6.5.-	GTPase ArgK
+IKLEBLHF_00866	gene	argK
+IKLEBLHF_00867	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+IKLEBLHF_00867	gene	msrA
+IKLEBLHF_00868	CDS	hypothetical protein
+IKLEBLHF_00868	gene
+IKLEBLHF_00869	CDS	hypothetical protein
+IKLEBLHF_00869	gene
+IKLEBLHF_00870	CDS	gltC_2	HTH-type transcriptional regulator GltC
+IKLEBLHF_00870	gene	gltC_2
+IKLEBLHF_00871	CDS	hypothetical protein
+IKLEBLHF_00871	gene
+IKLEBLHF_00872	CDS	norM	Multidrug resistance protein NorM
+IKLEBLHF_00872	gene	norM
+IKLEBLHF_00873	CDS	3.1.3.5	5'-nucleotidase
+IKLEBLHF_00873	gene
+IKLEBLHF_00874	CDS	hypothetical protein
+IKLEBLHF_00874	gene
+IKLEBLHF_00875	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+IKLEBLHF_00875	gene	pspE
+IKLEBLHF_00876	CDS	hypothetical protein
+IKLEBLHF_00876	gene
+IKLEBLHF_00877	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+IKLEBLHF_00877	gene	eptC_1
+IKLEBLHF_00878	CDS	hypothetical protein
+IKLEBLHF_00878	gene
+IKLEBLHF_00879	CDS	epsJ	2.4.-.-	putative glycosyltransferase EpsJ
+IKLEBLHF_00879	gene	epsJ
+IKLEBLHF_00880	CDS	hypothetical protein
+IKLEBLHF_00880	gene
+IKLEBLHF_00881	CDS	atpE	ATP synthase subunit c
+IKLEBLHF_00881	gene	atpE
+IKLEBLHF_00882	CDS	atpF	ATP synthase subunit b
+IKLEBLHF_00882	gene	atpF
+IKLEBLHF_00883	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+IKLEBLHF_00883	gene	atpH
+IKLEBLHF_00884	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+IKLEBLHF_00884	gene	atpA
+IKLEBLHF_00885	CDS	atpG	ATP synthase gamma chain
+IKLEBLHF_00885	gene	atpG
+IKLEBLHF_00886	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+IKLEBLHF_00886	gene	atpD
+IKLEBLHF_00887	CDS	atpC	ATP synthase epsilon chain
+IKLEBLHF_00887	gene	atpC
+IKLEBLHF_00888	CDS	murF	6.3.2.10	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+IKLEBLHF_00888	gene	murF
+IKLEBLHF_00889	CDS	mraY	2.7.8.13	Phospho-N-acetylmuramoyl-pentapeptide-transferase
+IKLEBLHF_00889	gene	mraY
+IKLEBLHF_00890	CDS	murD	6.3.2.9	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+IKLEBLHF_00890	gene	murD
+IKLEBLHF_00891	CDS	murG	2.4.1.227	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+IKLEBLHF_00891	gene	murG
+IKLEBLHF_00892	CDS	murC	6.3.2.8	UDP-N-acetylmuramate--L-alanine ligase
+IKLEBLHF_00892	gene	murC
+IKLEBLHF_00893	CDS	hypothetical protein
+IKLEBLHF_00893	gene
+IKLEBLHF_00894	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+IKLEBLHF_00894	gene	glmM
+IKLEBLHF_00895	CDS	cdaR	CdaA regulatory protein CdaR
+IKLEBLHF_00895	gene	cdaR
+IKLEBLHF_00896	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+IKLEBLHF_00896	gene	cdaA
+IKLEBLHF_00897	CDS	hypothetical protein
+IKLEBLHF_00897	gene
+IKLEBLHF_00898	CDS	gltC_3	HTH-type transcriptional regulator GltC
+IKLEBLHF_00898	gene	gltC_3
+IKLEBLHF_00899	CDS	hypothetical protein
+IKLEBLHF_00899	gene
+IKLEBLHF_00900	CDS	hypothetical protein
+IKLEBLHF_00900	gene
+IKLEBLHF_00901	tRNA	tRNA-Val(tac)
+IKLEBLHF_00901	gene
+IKLEBLHF_00902	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+IKLEBLHF_00902	gene	serC
+IKLEBLHF_00903	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+IKLEBLHF_00903	gene	serA
+IKLEBLHF_00904	CDS	pspA_2	3.1.3.3	Phosphoserine phosphatase 1
+IKLEBLHF_00904	gene	pspA_2
+IKLEBLHF_00905	CDS	hypothetical protein
+IKLEBLHF_00905	gene
+IKLEBLHF_00906	CDS	yofA_1	HTH-type transcriptional regulator YofA
+IKLEBLHF_00906	gene	yofA_1
+IKLEBLHF_00907	CDS	hypothetical protein
+IKLEBLHF_00907	gene
+IKLEBLHF_00908	CDS	hypothetical protein
+IKLEBLHF_00908	gene
+IKLEBLHF_00909	CDS	cptA	2.7.-.-	Phosphoethanolamine transferase CptA
+IKLEBLHF_00909	gene	cptA
+IKLEBLHF_00910	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+IKLEBLHF_00910	gene	trmB
+IKLEBLHF_00911	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+IKLEBLHF_00911	gene	ftsW
+IKLEBLHF_00912	CDS	hypothetical protein
+IKLEBLHF_00912	gene
+IKLEBLHF_00913	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+IKLEBLHF_00913	gene
+IKLEBLHF_00914	CDS	rfaC	2.-.-.-	Lipopolysaccharide heptosyltransferase 1
+IKLEBLHF_00914	gene	rfaC
+IKLEBLHF_00915	CDS	gmhB_1	3.1.3.82	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+IKLEBLHF_00915	gene	gmhB_1
+IKLEBLHF_00916	CDS	gmhA1	5.3.1.28	Phosphoheptose isomerase 1
+IKLEBLHF_00916	gene	gmhA1
+IKLEBLHF_00917	CDS	nrdR	Transcriptional repressor NrdR
+IKLEBLHF_00917	gene	nrdR
+IKLEBLHF_00918	CDS	ftsZ	Cell division protein FtsZ
+IKLEBLHF_00918	gene	ftsZ
+IKLEBLHF_00919	CDS	divIB	Cell division protein DivIB
+IKLEBLHF_00919	gene	divIB
+IKLEBLHF_00920	CDS	ddl	6.3.2.4	D-alanine--D-alanine ligase
+IKLEBLHF_00920	gene	ddl
+IKLEBLHF_00921	CDS	hypothetical protein
+IKLEBLHF_00921	gene
+IKLEBLHF_00922	CDS	hypothetical protein
+IKLEBLHF_00922	gene
+IKLEBLHF_00923	CDS	rnj	3.1.-.-	Ribonuclease J
+IKLEBLHF_00923	gene	rnj
+IKLEBLHF_00924	CDS	Putative universal stress protein
+IKLEBLHF_00924	gene
+IKLEBLHF_00925	CDS	hypothetical protein
+IKLEBLHF_00925	gene
+IKLEBLHF_00926	CDS	hypothetical protein
+IKLEBLHF_00926	gene
+IKLEBLHF_00927	CDS	hypothetical protein
+IKLEBLHF_00927	gene
+IKLEBLHF_00928	CDS	futA1_2	Iron uptake protein A1
+IKLEBLHF_00928	gene	futA1_2
+IKLEBLHF_00929	CDS	hypothetical protein
+IKLEBLHF_00929	gene
+IKLEBLHF_00930	CDS	cirA_3	Colicin I receptor
+IKLEBLHF_00930	gene	cirA_3
+IKLEBLHF_00931	CDS	hypothetical protein
+IKLEBLHF_00931	gene
+IKLEBLHF_00932	CDS	hypothetical protein
+IKLEBLHF_00932	gene
+IKLEBLHF_00933	CDS	hypothetical protein
+IKLEBLHF_00933	gene
+IKLEBLHF_00934	CDS	hypothetical protein
+IKLEBLHF_00934	gene
+IKLEBLHF_00935	CDS	sepF_1	Cell division protein SepF
+IKLEBLHF_00935	gene	sepF_1
+IKLEBLHF_00936	CDS	sepF_2	Cell division protein SepF
+IKLEBLHF_00936	gene	sepF_2
+IKLEBLHF_00937	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+IKLEBLHF_00937	gene	proC
+IKLEBLHF_00938	CDS	hypothetical protein
+IKLEBLHF_00938	gene
+IKLEBLHF_00939	CDS	divIVA	Septum site-determining protein DivIVA
+IKLEBLHF_00939	gene	divIVA
+IKLEBLHF_00940	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+IKLEBLHF_00940	gene	rebM
+IKLEBLHF_00941	CDS	putative membrane protein
+IKLEBLHF_00941	gene
+IKLEBLHF_00942	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+IKLEBLHF_00942	gene	arnT_1
+IKLEBLHF_00943	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+IKLEBLHF_00943	gene	arnT_2
+IKLEBLHF_00944	CDS	hypothetical protein
+IKLEBLHF_00944	gene
+IKLEBLHF_00945	CDS	hypothetical protein
+IKLEBLHF_00945	gene
+IKLEBLHF_00946	CDS	hypothetical protein
+IKLEBLHF_00946	gene
+IKLEBLHF_00947	CDS	hypothetical protein
+IKLEBLHF_00947	gene
+IKLEBLHF_00948	CDS	bioY_3	Biotin transporter BioY
+IKLEBLHF_00948	gene	bioY_3
+IKLEBLHF_00949	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+IKLEBLHF_00949	gene	bioD1
+IKLEBLHF_00950	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+IKLEBLHF_00950	gene	bioA
+IKLEBLHF_00951	CDS	flK_1	3.1.2.29	Fluoroacetyl-CoA thioesterase
+IKLEBLHF_00951	gene	flK_1
+IKLEBLHF_00952	CDS	hypothetical protein
+IKLEBLHF_00952	gene
+IKLEBLHF_00953	CDS	hypothetical protein
+IKLEBLHF_00953	gene
+IKLEBLHF_00954	CDS	cobU	2.7.1.156	Bifunctional adenosylcobalamin biosynthesis protein CobU
+IKLEBLHF_00954	gene	cobU
+IKLEBLHF_00955	CDS	cobQ	Cobyric acid synthase
+IKLEBLHF_00955	gene	cobQ
+IKLEBLHF_00956	CDS	cobD_2	Cobalamin biosynthesis protein CobD
+IKLEBLHF_00956	gene	cobD_2
+IKLEBLHF_00957	CDS	cobS	2.7.8.26	Adenosylcobinamide-GDP ribazoletransferase
+IKLEBLHF_00957	gene	cobS
+IKLEBLHF_00958	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+IKLEBLHF_00958	gene	yheS
+IKLEBLHF_00959	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+IKLEBLHF_00959	gene	pilQ
+IKLEBLHF_00960	CDS	hypothetical protein
+IKLEBLHF_00960	gene
+IKLEBLHF_00961	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+IKLEBLHF_00961	gene	pgi
+IKLEBLHF_00962	CDS	hypothetical protein
+IKLEBLHF_00962	gene
+IKLEBLHF_00963	CDS	hypothetical protein
+IKLEBLHF_00963	gene
+IKLEBLHF_00964	CDS	hypothetical protein
+IKLEBLHF_00964	gene
+IKLEBLHF_00965	CDS	hypothetical protein
+IKLEBLHF_00965	gene
+IKLEBLHF_00966	CDS	hypothetical protein
+IKLEBLHF_00966	gene
+IKLEBLHF_00967	CDS	hypothetical protein
+IKLEBLHF_00967	gene
+IKLEBLHF_00968	CDS	hypothetical protein
+IKLEBLHF_00968	gene
+IKLEBLHF_00969	CDS	hypothetical protein
+IKLEBLHF_00969	gene
+IKLEBLHF_00970	CDS	hypothetical protein
+IKLEBLHF_00970	gene
+IKLEBLHF_00971	CDS	hypothetical protein
+IKLEBLHF_00971	gene
+IKLEBLHF_00972	CDS	hypothetical protein
+IKLEBLHF_00972	gene
+IKLEBLHF_00973	CDS	hypothetical protein
+IKLEBLHF_00973	gene
+IKLEBLHF_00974	CDS	rpsR	30S ribosomal protein S18
+IKLEBLHF_00974	gene	rpsR
+IKLEBLHF_00975	CDS	ssb	Single-stranded DNA-binding protein
+IKLEBLHF_00975	gene	ssb
+IKLEBLHF_00976	CDS	rpsF	30S ribosomal protein S6
+IKLEBLHF_00976	gene	rpsF
+IKLEBLHF_00977	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+IKLEBLHF_00977	gene	citC
+IKLEBLHF_00978	CDS	srpC	putative chromate transport protein
+IKLEBLHF_00978	gene	srpC
+IKLEBLHF_00979	CDS	chrA1	Chromate transport protein
+IKLEBLHF_00979	gene	chrA1
+IKLEBLHF_00980	CDS	hypothetical protein
+IKLEBLHF_00980	gene
+IKLEBLHF_00981	CDS	hypothetical protein
+IKLEBLHF_00981	gene
+IKLEBLHF_00982	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+IKLEBLHF_00982	gene	menH
+IKLEBLHF_00983	CDS	tetA	Tetracycline resistance protein, class B
+IKLEBLHF_00983	gene	tetA
+IKLEBLHF_00984	CDS	hypothetical protein
+IKLEBLHF_00984	gene
+IKLEBLHF_00985	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+IKLEBLHF_00985	gene	aldA
+IKLEBLHF_00986	CDS	3.4.21.-	putative peptidase
+IKLEBLHF_00986	gene
+IKLEBLHF_00987	CDS	cirA_4	Colicin I receptor
+IKLEBLHF_00987	gene	cirA_4
+IKLEBLHF_00988	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+IKLEBLHF_00988	gene	mleN_2
+IKLEBLHF_00989	CDS	mntP	putative manganese efflux pump MntP
+IKLEBLHF_00989	gene	mntP
+IKLEBLHF_00990	CDS	hypothetical protein
+IKLEBLHF_00990	gene
+IKLEBLHF_00991	CDS	hypothetical protein
+IKLEBLHF_00991	gene
+IKLEBLHF_00992	CDS	hypothetical protein
+IKLEBLHF_00992	gene
+IKLEBLHF_00993	CDS	hypothetical protein
+IKLEBLHF_00993	gene
+IKLEBLHF_00994	CDS	hypothetical protein
+IKLEBLHF_00994	gene
+IKLEBLHF_00995	CDS	hypothetical protein
+IKLEBLHF_00995	gene
+IKLEBLHF_00996	CDS	aroL	2.7.1.71	Shikimate kinase 2
+IKLEBLHF_00996	gene	aroL
+IKLEBLHF_00997	CDS	hypothetical protein
+IKLEBLHF_00997	gene
+IKLEBLHF_00998	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+IKLEBLHF_00998	gene	pfkA
+IKLEBLHF_00999	CDS	hypothetical protein
+IKLEBLHF_00999	gene
+IKLEBLHF_01000	CDS	hypothetical protein
+IKLEBLHF_01000	gene
+IKLEBLHF_01001	CDS	hypothetical protein
+IKLEBLHF_01001	gene
+IKLEBLHF_01002	CDS	hypothetical protein
+IKLEBLHF_01002	gene
+IKLEBLHF_01003	CDS	xerC	Tyrosine recombinase XerC
+IKLEBLHF_01003	gene	xerC
+IKLEBLHF_01004	CDS	hypothetical protein
+IKLEBLHF_01004	gene
+IKLEBLHF_01005	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+IKLEBLHF_01005	gene	rpfG
+IKLEBLHF_01006	CDS	hypothetical protein
+IKLEBLHF_01006	gene
+IKLEBLHF_01007	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+IKLEBLHF_01007	gene	bacC
+IKLEBLHF_01008	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+IKLEBLHF_01008	gene	uppS
+IKLEBLHF_01009	CDS	hypothetical protein
+IKLEBLHF_01009	gene
+IKLEBLHF_01010	CDS	frr	Ribosome-recycling factor
+IKLEBLHF_01010	gene	frr
+IKLEBLHF_01011	CDS	pyrH	2.7.4.22	Uridylate kinase
+IKLEBLHF_01011	gene	pyrH
+IKLEBLHF_01012	CDS	tsf	Elongation factor Ts
+IKLEBLHF_01012	gene	tsf
+IKLEBLHF_01013	CDS	rpsB	30S ribosomal protein S2
+IKLEBLHF_01013	gene	rpsB
+IKLEBLHF_01014	CDS	hypothetical protein
+IKLEBLHF_01014	gene
+IKLEBLHF_01015	CDS	hypothetical protein
+IKLEBLHF_01015	gene
+IKLEBLHF_01016	CDS	hmuU_3	Hemin transport system permease protein HmuU
+IKLEBLHF_01016	gene	hmuU_3
+IKLEBLHF_01017	CDS	fepC	Ferric enterobactin transport ATP-binding protein FepC
+IKLEBLHF_01017	gene	fepC
+IKLEBLHF_01018	CDS	sspA	3.4.21.19	Glutamyl endopeptidase
+IKLEBLHF_01018	gene	sspA
+IKLEBLHF_01019	CDS	hypothetical protein
+IKLEBLHF_01019	gene
+IKLEBLHF_01020	CDS	artP_2	Arginine-binding extracellular protein ArtP
+IKLEBLHF_01020	gene	artP_2
+IKLEBLHF_01021	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+IKLEBLHF_01021	gene	rsuA
+IKLEBLHF_01022	CDS	regX3_1	Sensory transduction protein regX3
+IKLEBLHF_01022	gene	regX3_1
+IKLEBLHF_01023	CDS	nikE_2	3.6.3.24	Nickel import ATP-binding protein NikE
+IKLEBLHF_01023	gene	nikE_2
+IKLEBLHF_01024	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+IKLEBLHF_01024	gene	oppD_2
+IKLEBLHF_01025	CDS	oppC	Oligopeptide transport system permease protein OppC
+IKLEBLHF_01025	gene	oppC
+IKLEBLHF_01026	CDS	hypothetical protein
+IKLEBLHF_01026	gene
+IKLEBLHF_01027	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+IKLEBLHF_01027	gene	polC_3
+IKLEBLHF_01028	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+IKLEBLHF_01028	gene	glyQ
+IKLEBLHF_01029	CDS	hypothetical protein
+IKLEBLHF_01029	gene
+IKLEBLHF_01030	CDS	hypothetical protein
+IKLEBLHF_01030	gene
+IKLEBLHF_01031	CDS	hypothetical protein
+IKLEBLHF_01031	gene
+IKLEBLHF_01032	CDS	hypothetical protein
+IKLEBLHF_01032	gene
+IKLEBLHF_01033	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+IKLEBLHF_01033	gene	pyrE_2
+IKLEBLHF_01034	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+IKLEBLHF_01034	gene	guaA
+IKLEBLHF_01035	CDS	fliY_1	L-cystine-binding protein FliY
+IKLEBLHF_01035	gene	fliY_1
+IKLEBLHF_01036	CDS	glnP_2	Glutamine transport system permease protein GlnP
+IKLEBLHF_01036	gene	glnP_2
+IKLEBLHF_01037	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+IKLEBLHF_01037	gene	glnQ_2
+IKLEBLHF_01038	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+IKLEBLHF_01038	gene	pgcA
+IKLEBLHF_01039	CDS	galE_1	5.1.3.2	UDP-glucose 4-epimerase
+IKLEBLHF_01039	gene	galE_1
+IKLEBLHF_01040	CDS	hddA	2.7.1.168	D-glycero-alpha-D-manno-heptose 7-phosphate kinase
+IKLEBLHF_01040	gene	hddA
+IKLEBLHF_01041	CDS	gmhB_2	3.1.3.83	D-glycero-alpha-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+IKLEBLHF_01041	gene	gmhB_2
+IKLEBLHF_01042	CDS	galE_2	5.1.3.2	UDP-glucose 4-epimerase
+IKLEBLHF_01042	gene	galE_2
+IKLEBLHF_01043	CDS	gmhA	5.3.1.28	Phosphoheptose isomerase
+IKLEBLHF_01043	gene	gmhA
+IKLEBLHF_01044	CDS	glf_1	5.4.99.9	UDP-galactopyranose mutase
+IKLEBLHF_01044	gene	glf_1
+IKLEBLHF_01045	CDS	hypothetical protein
+IKLEBLHF_01045	gene
+IKLEBLHF_01046	CDS	3.4.21.-	putative peptidase
+IKLEBLHF_01046	gene
+IKLEBLHF_01047	CDS	hypothetical protein
+IKLEBLHF_01047	gene
+IKLEBLHF_01048	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+IKLEBLHF_01048	gene	tatD
+IKLEBLHF_01049	CDS	hypothetical protein
+IKLEBLHF_01049	gene
+IKLEBLHF_01050	CDS	yttP	putative HTH-type transcriptional regulator YttP
+IKLEBLHF_01050	gene	yttP
+IKLEBLHF_01051	CDS	ybhR	Inner membrane transport permease YbhR
+IKLEBLHF_01051	gene	ybhR
+IKLEBLHF_01052	CDS	hypothetical protein
+IKLEBLHF_01052	gene
+IKLEBLHF_01053	CDS	trxA_3	Thioredoxin
+IKLEBLHF_01053	gene	trxA_3
+IKLEBLHF_01054	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+IKLEBLHF_01054	gene	yddA
+IKLEBLHF_01055	CDS	hypothetical protein
+IKLEBLHF_01055	gene
+IKLEBLHF_01056	CDS	hypothetical protein
+IKLEBLHF_01056	gene
+IKLEBLHF_01057	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+IKLEBLHF_01057	gene	lpxC
+IKLEBLHF_01058	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+IKLEBLHF_01058	gene	fabZ
+IKLEBLHF_01059	CDS	hypothetical protein
+IKLEBLHF_01059	gene
+IKLEBLHF_01060	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+IKLEBLHF_01060	gene	lpxA
+IKLEBLHF_01061	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+IKLEBLHF_01061	gene	gabR
+IKLEBLHF_01062	CDS	hypothetical protein
+IKLEBLHF_01062	gene
+IKLEBLHF_01063	CDS	hypothetical protein
+IKLEBLHF_01063	gene
+IKLEBLHF_01064	CDS	zupT	Zinc transporter ZupT
+IKLEBLHF_01064	gene	zupT
+IKLEBLHF_01065	CDS	hypothetical protein
+IKLEBLHF_01065	gene
+IKLEBLHF_01066	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+IKLEBLHF_01066	gene	argS
+IKLEBLHF_01067	CDS	pyrG	6.3.4.2	CTP synthase
+IKLEBLHF_01067	gene	pyrG
+IKLEBLHF_01068	CDS	hypothetical protein
+IKLEBLHF_01068	gene
+IKLEBLHF_01069	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+IKLEBLHF_01069	gene	purL
+IKLEBLHF_01070	CDS	cas9_1	3.1.-.-	CRISPR-associated endonuclease Cas9
+IKLEBLHF_01070	gene	cas9_1
+IKLEBLHF_01071	CDS	cas9_2	3.1.-.-	CRISPR-associated endonuclease Cas9
+IKLEBLHF_01071	gene	cas9_2
+IKLEBLHF_01072	CDS	cas1_1	3.1.-.-	CRISPR-associated endonuclease Cas1
+IKLEBLHF_01072	gene	cas1_1
+IKLEBLHF_01073	CDS	cas2_1	3.1.-.-	CRISPR-associated endoribonuclease Cas2
+IKLEBLHF_01073	gene	cas2_1
+IKLEBLHF_01074	CDS	hypothetical protein
+IKLEBLHF_01074	gene
+IKLEBLHF_01075	CDS	hypothetical protein
+IKLEBLHF_01075	gene
+IKLEBLHF_01076	CDS	yfiY_1	putative siderophore-binding lipoprotein YfiY
+IKLEBLHF_01076	gene	yfiY_1
+IKLEBLHF_01077	CDS	hypothetical protein
+IKLEBLHF_01077	gene
+IKLEBLHF_01078	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+IKLEBLHF_01078	gene	corC_2
+IKLEBLHF_01079	CDS	acrR	HTH-type transcriptional regulator AcrR
+IKLEBLHF_01079	gene	acrR
+IKLEBLHF_01080	CDS	cirA_5	Colicin I receptor
+IKLEBLHF_01080	gene	cirA_5
+IKLEBLHF_01081	CDS	hypothetical protein
+IKLEBLHF_01081	gene
+IKLEBLHF_01082	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+IKLEBLHF_01082	gene	nrdG
+IKLEBLHF_01083	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+IKLEBLHF_01083	gene	nrdD
+IKLEBLHF_01084	CDS	putative ABC transporter ATP-binding protein
+IKLEBLHF_01084	gene
+IKLEBLHF_01085	CDS	hypothetical protein
+IKLEBLHF_01085	gene
+IKLEBLHF_01086	CDS	trxB	1.8.1.9	Thioredoxin reductase
+IKLEBLHF_01086	gene	trxB
+IKLEBLHF_01087	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+IKLEBLHF_01087	gene	ahpC
+IKLEBLHF_01088	CDS	hypothetical protein
+IKLEBLHF_01088	gene
+IKLEBLHF_01089	CDS	hypothetical protein
+IKLEBLHF_01089	gene
+IKLEBLHF_01090	CDS	Leu/Ile/Val-binding protein 
+IKLEBLHF_01090	gene
+IKLEBLHF_01091	CDS	ansA	3.5.1.1	L-asparaginase
+IKLEBLHF_01091	gene	ansA
+IKLEBLHF_01092	tRNA	tRNA-Cys(gca)
+IKLEBLHF_01092	gene
+IKLEBLHF_01093	CDS	hypothetical protein
+IKLEBLHF_01093	gene
+IKLEBLHF_01094	CDS	tuf1	Elongation factor Tu
+IKLEBLHF_01094	gene	tuf1
+IKLEBLHF_01095	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+IKLEBLHF_01095	gene	cobN
+IKLEBLHF_01096	CDS	yfiY_2	putative siderophore-binding lipoprotein YfiY
+IKLEBLHF_01096	gene	yfiY_2
+IKLEBLHF_01097	CDS	sdcS	Sodium-dependent dicarboxylate transporter SdcS
+IKLEBLHF_01097	gene	sdcS
+IKLEBLHF_01098	CDS	hypothetical protein
+IKLEBLHF_01098	gene
+IKLEBLHF_01099	CDS	hypothetical protein
+IKLEBLHF_01099	gene
+IKLEBLHF_01100	CDS	cynR	HTH-type transcriptional regulator CynR
+IKLEBLHF_01100	gene	cynR
+IKLEBLHF_01101	CDS	hypothetical protein
+IKLEBLHF_01101	gene
+IKLEBLHF_01102	CDS	hypothetical protein
+IKLEBLHF_01102	gene
+IKLEBLHF_01103	CDS	hypothetical protein
+IKLEBLHF_01103	gene
+IKLEBLHF_01104	CDS	hypothetical protein
+IKLEBLHF_01104	gene
+IKLEBLHF_01105	CDS	hypothetical protein
+IKLEBLHF_01105	gene
+IKLEBLHF_01106	CDS	hypothetical protein
+IKLEBLHF_01106	gene
+IKLEBLHF_01107	CDS	hypothetical protein
+IKLEBLHF_01107	gene
+IKLEBLHF_01108	CDS	hypothetical protein
+IKLEBLHF_01108	gene
+IKLEBLHF_01109	CDS	tfdR	HTH-type transcriptional regulator TdfR
+IKLEBLHF_01109	gene	tfdR
+IKLEBLHF_01110	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+IKLEBLHF_01110	gene	eptC_2
+IKLEBLHF_01111	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+IKLEBLHF_01111	gene
+IKLEBLHF_01112	CDS	hypothetical protein
+IKLEBLHF_01112	gene
+IKLEBLHF_01113	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+IKLEBLHF_01113	gene	ecfA1_2
+IKLEBLHF_01114	CDS	flK_2	3.1.2.29	Fluoroacetyl-CoA thioesterase
+IKLEBLHF_01114	gene	flK_2
+IKLEBLHF_01115	CDS	hypothetical protein
+IKLEBLHF_01115	gene
+IKLEBLHF_01116	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+IKLEBLHF_01116	gene	pbuO
+IKLEBLHF_01117	CDS	hypothetical protein
+IKLEBLHF_01117	gene
+IKLEBLHF_01118	CDS	adh	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+IKLEBLHF_01118	gene	adh
+IKLEBLHF_01119	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+IKLEBLHF_01119	gene	nrdZ
+IKLEBLHF_01120	CDS	ldhB	1.1.1.27	L-lactate dehydrogenase 2
+IKLEBLHF_01120	gene	ldhB
+IKLEBLHF_01121	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+IKLEBLHF_01121	gene	ecfA2_2
+IKLEBLHF_01122	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+IKLEBLHF_01122	gene	ecfT_2
+IKLEBLHF_01123	CDS	truA	5.4.99.12	tRNA pseudouridine synthase A
+IKLEBLHF_01123	gene	truA
+IKLEBLHF_01124	CDS	hypothetical protein
+IKLEBLHF_01124	gene
+IKLEBLHF_01125	CDS	mdtE	Multidrug resistance protein MdtE
+IKLEBLHF_01125	gene	mdtE
+IKLEBLHF_01126	CDS	hypothetical protein
+IKLEBLHF_01126	gene
+IKLEBLHF_01127	CDS	hypothetical protein
+IKLEBLHF_01127	gene
+IKLEBLHF_01128	CDS	hypothetical protein
+IKLEBLHF_01128	gene
+IKLEBLHF_01129	CDS	phoR	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+IKLEBLHF_01129	gene	phoR
+IKLEBLHF_01130	CDS	hypothetical protein
+IKLEBLHF_01130	gene
+IKLEBLHF_01131	CDS	hypothetical protein
+IKLEBLHF_01131	gene
+IKLEBLHF_01132	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+IKLEBLHF_01132	gene	potA_2
+IKLEBLHF_01133	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+IKLEBLHF_01133	gene	potB
+IKLEBLHF_01134	CDS	hypothetical protein
+IKLEBLHF_01134	gene
+IKLEBLHF_01135	CDS	argG	6.3.4.5	Argininosuccinate synthase
+IKLEBLHF_01135	gene	argG
+IKLEBLHF_01136	CDS	argH	4.3.2.1	Argininosuccinate lyase
+IKLEBLHF_01136	gene	argH
+IKLEBLHF_01137	CDS	hypothetical protein
+IKLEBLHF_01137	gene
+IKLEBLHF_01138	CDS	hypothetical protein
+IKLEBLHF_01138	gene
+IKLEBLHF_01139	CDS	hypothetical protein
+IKLEBLHF_01139	gene
+IKLEBLHF_01140	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+IKLEBLHF_01140	gene
+IKLEBLHF_01141	CDS	hypothetical protein
+IKLEBLHF_01141	gene
+IKLEBLHF_01142	CDS	fcuA	Ferrichrome receptor FcuA
+IKLEBLHF_01142	gene	fcuA
+IKLEBLHF_01143	CDS	bioB	2.8.1.6	Biotin synthase
+IKLEBLHF_01143	gene	bioB
+IKLEBLHF_01144	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+IKLEBLHF_01144	gene	rsmG
+IKLEBLHF_01145	CDS	hypothetical protein
+IKLEBLHF_01145	gene
+IKLEBLHF_01146	CDS	hypothetical protein
+IKLEBLHF_01146	gene
+IKLEBLHF_01147	CDS	hypothetical protein
+IKLEBLHF_01147	gene
+IKLEBLHF_01148	CDS	hypothetical protein
+IKLEBLHF_01148	gene
+IKLEBLHF_01149	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+IKLEBLHF_01149	gene
+IKLEBLHF_01150	CDS	hypothetical protein
+IKLEBLHF_01150	gene
+IKLEBLHF_01151	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+IKLEBLHF_01151	gene	gloA
+IKLEBLHF_01152	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+IKLEBLHF_01152	gene	tcdA
+IKLEBLHF_01153	CDS	hypothetical protein
+IKLEBLHF_01153	gene
+IKLEBLHF_01154	CDS	hypothetical protein
+IKLEBLHF_01154	gene
+IKLEBLHF_01155	CDS	hypothetical protein
+IKLEBLHF_01155	gene
+IKLEBLHF_01156	CDS	hypothetical protein
+IKLEBLHF_01156	gene
+IKLEBLHF_01157	CDS	hypothetical protein
+IKLEBLHF_01157	gene
+IKLEBLHF_01158	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+IKLEBLHF_01158	gene	bchI_1
+IKLEBLHF_01159	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+IKLEBLHF_01159	gene	bchI_2
+IKLEBLHF_01160	CDS	hypothetical protein
+IKLEBLHF_01160	gene
+IKLEBLHF_01161	CDS	rnr	3.1.13.1	Ribonuclease R
+IKLEBLHF_01161	gene	rnr
+IKLEBLHF_01162	CDS	smpB	SsrA-binding protein
+IKLEBLHF_01162	gene	smpB
+IKLEBLHF_01163	CDS	hypothetical protein
+IKLEBLHF_01163	gene
+IKLEBLHF_01164	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+IKLEBLHF_01164	gene	cwlC
+IKLEBLHF_01165	CDS	hypothetical protein
+IKLEBLHF_01165	gene
+IKLEBLHF_01166	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+IKLEBLHF_01166	gene	brnQ
+IKLEBLHF_01167	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+IKLEBLHF_01167	gene	proA
+IKLEBLHF_01168	CDS	hypothetical protein
+IKLEBLHF_01168	gene
+IKLEBLHF_01169	CDS	hypothetical protein
+IKLEBLHF_01169	gene
+IKLEBLHF_01170	CDS	hypothetical protein
+IKLEBLHF_01170	gene
+IKLEBLHF_01171	CDS	comM	Competence protein ComM
+IKLEBLHF_01171	gene	comM
+IKLEBLHF_01172	CDS	dprA	DNA processing protein DprA
+IKLEBLHF_01172	gene	dprA
+IKLEBLHF_01173	CDS	hypothetical protein
+IKLEBLHF_01173	gene
+IKLEBLHF_01174	CDS	hypothetical protein
+IKLEBLHF_01174	gene
+IKLEBLHF_01175	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+IKLEBLHF_01175	gene	oppF_1
+IKLEBLHF_01176	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+IKLEBLHF_01176	gene	oppD_3
+IKLEBLHF_01177	CDS	appA_1	Oligopeptide-binding protein AppA
+IKLEBLHF_01177	gene	appA_1
+IKLEBLHF_01178	CDS	rpmB	50S ribosomal protein L28
+IKLEBLHF_01178	gene	rpmB
+IKLEBLHF_01179	CDS	hypothetical protein
+IKLEBLHF_01179	gene
+IKLEBLHF_01180	CDS	hypothetical protein
+IKLEBLHF_01180	gene
+IKLEBLHF_01181	CDS	murI	5.1.1.3	Glutamate racemase
+IKLEBLHF_01181	gene	murI
+IKLEBLHF_01182	CDS	3.1.-.-	Putative esterase
+IKLEBLHF_01182	gene
+IKLEBLHF_01183	CDS	ktrA	Ktr system potassium uptake protein A
+IKLEBLHF_01183	gene	ktrA
+IKLEBLHF_01184	CDS	ktrB	Ktr system potassium uptake protein B
+IKLEBLHF_01184	gene	ktrB
+IKLEBLHF_01185	CDS	hypothetical protein
+IKLEBLHF_01185	gene
+IKLEBLHF_01186	CDS	yjiG	Inner membrane protein YjiG
+IKLEBLHF_01186	gene	yjiG
+IKLEBLHF_01187	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+IKLEBLHF_01187	gene	yxeP
+IKLEBLHF_01188	CDS	hypothetical protein
+IKLEBLHF_01188	gene
+IKLEBLHF_01189	CDS	hypothetical protein
+IKLEBLHF_01189	gene
+IKLEBLHF_01190	CDS	hypothetical protein
+IKLEBLHF_01190	gene
+IKLEBLHF_01191	CDS	hypothetical protein
+IKLEBLHF_01191	gene
+IKLEBLHF_01192	CDS	gcdB	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+IKLEBLHF_01192	gene	gcdB
+IKLEBLHF_01193	CDS	hypothetical protein
+IKLEBLHF_01193	gene
+IKLEBLHF_01194	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+IKLEBLHF_01194	gene	msrAB_1
+IKLEBLHF_01195	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+IKLEBLHF_01195	gene	msrAB_2
+IKLEBLHF_01196	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+IKLEBLHF_01196	gene	dsbD
+IKLEBLHF_01197	CDS	hypothetical protein
+IKLEBLHF_01197	gene
+IKLEBLHF_01198	CDS	hypothetical protein
+IKLEBLHF_01198	gene
+IKLEBLHF_01199	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+IKLEBLHF_01199	gene	mnaA
+IKLEBLHF_01200	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+IKLEBLHF_01200	gene	tagO
+IKLEBLHF_01201	CDS	hypothetical protein
+IKLEBLHF_01201	gene
+IKLEBLHF_01202	CDS	cirA_6	Colicin I receptor
+IKLEBLHF_01202	gene	cirA_6
+IKLEBLHF_01203	CDS	hypothetical protein
+IKLEBLHF_01203	gene
+IKLEBLHF_01204	CDS	hypothetical protein
+IKLEBLHF_01204	gene
+IKLEBLHF_01205	CDS	slpA_1	S-layer protein SlpA
+IKLEBLHF_01205	gene	slpA_1
+IKLEBLHF_01206	CDS	yfiH	Laccase domain protein YfiH
+IKLEBLHF_01206	gene	yfiH
+IKLEBLHF_01207	CDS	hypothetical protein
+IKLEBLHF_01207	gene
+IKLEBLHF_01208	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+IKLEBLHF_01208	gene	cpdA_2
+IKLEBLHF_01209	CDS	hypothetical protein
+IKLEBLHF_01209	gene
+IKLEBLHF_01210	CDS	fliY_2	L-cystine-binding protein FliY
+IKLEBLHF_01210	gene	fliY_2
+IKLEBLHF_01211	CDS	artQ	Arginine transport system permease protein ArtQ
+IKLEBLHF_01211	gene	artQ
+IKLEBLHF_01212	CDS	cas2_2	3.1.-.-	CRISPR-associated endoribonuclease Cas2
+IKLEBLHF_01212	gene	cas2_2
+IKLEBLHF_01213	CDS	cas1_2	3.1.-.-	CRISPR-associated endonuclease Cas1
+IKLEBLHF_01213	gene	cas1_2
+IKLEBLHF_01214	CDS	csm6	CRISPR-associated protein Csm6
+IKLEBLHF_01214	gene	csm6
+IKLEBLHF_01215	CDS	cas6	3.1.-.-	CRISPR-associated endoribonuclease Cas6
+IKLEBLHF_01215	gene	cas6
+IKLEBLHF_01216	CDS	hypothetical protein
+IKLEBLHF_01216	gene
+IKLEBLHF_01217	CDS	fliA	RNA polymerase sigma factor FliA
+IKLEBLHF_01217	gene	fliA
+IKLEBLHF_01218	CDS	hypothetical protein
+IKLEBLHF_01218	gene
+IKLEBLHF_01219	CDS	hypothetical protein
+IKLEBLHF_01219	gene
+IKLEBLHF_01220	CDS	hypothetical protein
+IKLEBLHF_01220	gene
+IKLEBLHF_01221	CDS	hypothetical protein
+IKLEBLHF_01221	gene
+IKLEBLHF_01222	CDS	ydcP	3.4.-.-	putative protease YdcP
+IKLEBLHF_01222	gene	ydcP
+IKLEBLHF_01223	CDS	5.3.2.-	putative tautomerase
+IKLEBLHF_01223	gene
+IKLEBLHF_01224	CDS	1.18.1.2	Ferredoxin--NADP reductase
+IKLEBLHF_01224	gene
+IKLEBLHF_01225	CDS	glnQ_3	Glutamine transport ATP-binding protein GlnQ
+IKLEBLHF_01225	gene	glnQ_3
+IKLEBLHF_01226	CDS	glnP_3	Glutamine transport system permease protein GlnP
+IKLEBLHF_01226	gene	glnP_3
+IKLEBLHF_01227	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+IKLEBLHF_01227	gene	glnM
+IKLEBLHF_01228	CDS	nfrA2_1	1.5.1.39	FMN reductase [NAD(P)H]
+IKLEBLHF_01228	gene	nfrA2_1
+IKLEBLHF_01229	CDS	hypothetical protein
+IKLEBLHF_01229	gene
+IKLEBLHF_01230	CDS	appA_2	Oligopeptide-binding protein AppA
+IKLEBLHF_01230	gene	appA_2
+IKLEBLHF_01231	CDS	hypothetical protein
+IKLEBLHF_01231	gene
+IKLEBLHF_01232	CDS	hypothetical protein
+IKLEBLHF_01232	gene
+IKLEBLHF_01233	CDS	hypothetical protein
+IKLEBLHF_01233	gene
+IKLEBLHF_01234	CDS	hypothetical protein
+IKLEBLHF_01234	gene
+IKLEBLHF_01235	CDS	hypothetical protein
+IKLEBLHF_01235	gene
+IKLEBLHF_01236	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+IKLEBLHF_01236	gene	nnr
+IKLEBLHF_01237	CDS	comEC_2	ComE operon protein 3
+IKLEBLHF_01237	gene	comEC_2
+IKLEBLHF_01238	CDS	hypothetical protein
+IKLEBLHF_01238	gene
+IKLEBLHF_01239	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+IKLEBLHF_01239	gene	ddh
+IKLEBLHF_01240	tRNA	tRNA-Ser(gct)
+IKLEBLHF_01240	gene
+IKLEBLHF_01241	CDS	cirA_7	Colicin I receptor
+IKLEBLHF_01241	gene	cirA_7
+IKLEBLHF_01242	CDS	hypothetical protein
+IKLEBLHF_01242	gene
+IKLEBLHF_01243	CDS	hypothetical protein
+IKLEBLHF_01243	gene
+IKLEBLHF_01244	CDS	relG	3.1.-.-	Toxin RelG
+IKLEBLHF_01244	gene	relG
+IKLEBLHF_01245	CDS	por	1.2.7.1	Pyruvate synthase
+IKLEBLHF_01245	gene	por
+IKLEBLHF_01246	CDS	lepA	3.6.5.-	Elongation factor 4
+IKLEBLHF_01246	gene	lepA
+IKLEBLHF_01247	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+IKLEBLHF_01247	gene	hemN
+IKLEBLHF_01248	CDS	alr	5.1.1.1	Alanine racemase
+IKLEBLHF_01248	gene	alr
+IKLEBLHF_01249	tRNA	tRNA-Arg(ccg)
+IKLEBLHF_01249	gene
+IKLEBLHF_01250	CDS	hypothetical protein
+IKLEBLHF_01250	gene
+IKLEBLHF_01251	CDS	yfkJ_1	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+IKLEBLHF_01251	gene	yfkJ_1
+IKLEBLHF_01252	CDS	fliU_1	Flagellar biosynthetic protein FliU
+IKLEBLHF_01252	gene	fliU_1
+IKLEBLHF_01253	CDS	hypothetical protein
+IKLEBLHF_01253	gene
+IKLEBLHF_01254	CDS	hypothetical protein
+IKLEBLHF_01254	gene
+IKLEBLHF_01255	CDS	omp-alpha	Outer membrane protein alpha
+IKLEBLHF_01255	gene	omp-alpha
+IKLEBLHF_01256	CDS	hypothetical protein
+IKLEBLHF_01256	gene
+IKLEBLHF_01257	CDS	rpmH	50S ribosomal protein L34
+IKLEBLHF_01257	gene	rpmH
+IKLEBLHF_01258	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+IKLEBLHF_01258	gene	rnpA
+IKLEBLHF_01259	CDS	yidD	Putative membrane protein insertion efficiency factor
+IKLEBLHF_01259	gene	yidD
+IKLEBLHF_01260	CDS	yidC	Membrane protein insertase YidC
+IKLEBLHF_01260	gene	yidC
+IKLEBLHF_01261	CDS	hypothetical protein
+IKLEBLHF_01261	gene
+IKLEBLHF_01262	CDS	hypothetical protein
+IKLEBLHF_01262	gene
+IKLEBLHF_01263	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+IKLEBLHF_01263	gene	mutB_2
+IKLEBLHF_01264	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+IKLEBLHF_01264	gene	gcdC
+IKLEBLHF_01265	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+IKLEBLHF_01265	gene	glyS
+IKLEBLHF_01266	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+IKLEBLHF_01266	gene	ynhG
+IKLEBLHF_01267	CDS	hypothetical protein
+IKLEBLHF_01267	gene
+IKLEBLHF_01268	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+IKLEBLHF_01268	gene	livF
+IKLEBLHF_01269	CDS	opuBA	Choline transport ATP-binding protein OpuBA
+IKLEBLHF_01269	gene	opuBA
+IKLEBLHF_01270	CDS	hypothetical protein
+IKLEBLHF_01270	gene
+IKLEBLHF_01271	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+IKLEBLHF_01271	gene	livH
+IKLEBLHF_01272	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+IKLEBLHF_01272	gene	yidA_1
+IKLEBLHF_01273	CDS	yvcJ	Nucleotide-binding protein YvcJ
+IKLEBLHF_01273	gene	yvcJ
+IKLEBLHF_01274	CDS	Gluconeogenesis factor
+IKLEBLHF_01274	gene
+IKLEBLHF_01275	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+IKLEBLHF_01275	gene	mnhA1
+IKLEBLHF_01276	CDS	hycD	Formate hydrogenlyase subunit 4
+IKLEBLHF_01276	gene	hycD
+IKLEBLHF_01277	CDS	hycG	Formate hydrogenlyase subunit 7
+IKLEBLHF_01277	gene	hycG
+IKLEBLHF_01278	CDS	hypothetical protein
+IKLEBLHF_01278	gene
+IKLEBLHF_01279	CDS	hypothetical protein
+IKLEBLHF_01279	gene
+IKLEBLHF_01280	CDS	hypothetical protein
+IKLEBLHF_01280	gene
+IKLEBLHF_01281	CDS	hypothetical protein
+IKLEBLHF_01281	gene
+IKLEBLHF_01282	CDS	hypothetical protein
+IKLEBLHF_01282	gene
+IKLEBLHF_01283	CDS	cmk_2	2.7.4.25	Cytidylate kinase
+IKLEBLHF_01283	gene	cmk_2
+IKLEBLHF_01284	CDS	lrgA	Antiholin-like protein LrgA
+IKLEBLHF_01284	gene	lrgA
+IKLEBLHF_01285	CDS	yohK	Inner membrane protein YohK
+IKLEBLHF_01285	gene	yohK
+IKLEBLHF_01286	CDS	hypothetical protein
+IKLEBLHF_01286	gene
+IKLEBLHF_01287	CDS	hypothetical protein
+IKLEBLHF_01287	gene
+IKLEBLHF_01288	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+IKLEBLHF_01288	gene	tcyL_1
+IKLEBLHF_01289	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+IKLEBLHF_01289	gene	tcyL_2
+IKLEBLHF_01290	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+IKLEBLHF_01290	gene	tcyC
+IKLEBLHF_01291	CDS	hypothetical protein
+IKLEBLHF_01291	gene
+IKLEBLHF_01292	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+IKLEBLHF_01292	gene	mggB
+IKLEBLHF_01293	CDS	hypothetical protein
+IKLEBLHF_01293	gene
+IKLEBLHF_01294	rRNA	5S ribosomal RNA
+IKLEBLHF_01294	gene
+IKLEBLHF_01295	CDS	ideR	Iron-dependent repressor IdeR
+IKLEBLHF_01295	gene	ideR
+IKLEBLHF_01296	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+IKLEBLHF_01296	gene	metQ_2
+IKLEBLHF_01297	CDS	hypothetical protein
+IKLEBLHF_01297	gene
+IKLEBLHF_01298	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+IKLEBLHF_01298	gene	rclA
+IKLEBLHF_01299	CDS	hypothetical protein
+IKLEBLHF_01299	gene
+IKLEBLHF_01300	CDS	hypothetical protein
+IKLEBLHF_01300	gene
+IKLEBLHF_01301	CDS	hypothetical protein
+IKLEBLHF_01301	gene
+IKLEBLHF_01302	CDS	hypothetical protein
+IKLEBLHF_01302	gene
+IKLEBLHF_01303	CDS	hypothetical protein
+IKLEBLHF_01303	gene
+IKLEBLHF_01304	CDS	cirA_8	Colicin I receptor
+IKLEBLHF_01304	gene	cirA_8
+IKLEBLHF_01305	CDS	lvr	1.1.1.-	Levodione reductase
+IKLEBLHF_01305	gene	lvr
+IKLEBLHF_01306	CDS	3.5.1.111	2-oxoglutaramate amidase
+IKLEBLHF_01306	gene
+IKLEBLHF_01307	CDS	kat	2.6.1.-	3-aminobutyryl-CoA aminotransferase
+IKLEBLHF_01307	gene	kat
+IKLEBLHF_01308	CDS	hypothetical protein
+IKLEBLHF_01308	gene
+IKLEBLHF_01309	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+IKLEBLHF_01309	gene	lcfB
+IKLEBLHF_01310	CDS	hypothetical protein
+IKLEBLHF_01310	gene
+IKLEBLHF_01311	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+IKLEBLHF_01311	gene	ileS
+IKLEBLHF_01312	CDS	hypothetical protein
+IKLEBLHF_01312	gene
+IKLEBLHF_01313	CDS	18 kDa heat shock protein
+IKLEBLHF_01313	gene
+IKLEBLHF_01314	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+IKLEBLHF_01314	gene	cfiB
+IKLEBLHF_01315	CDS	rimM	Ribosome maturation factor RimM
+IKLEBLHF_01315	gene	rimM
+IKLEBLHF_01316	CDS	hypothetical protein
+IKLEBLHF_01316	gene
+IKLEBLHF_01317	CDS	hypothetical protein
+IKLEBLHF_01317	gene
+IKLEBLHF_01318	CDS	rpsP	30S ribosomal protein S16
+IKLEBLHF_01318	gene	rpsP
+IKLEBLHF_01319	CDS	ffh	Signal recognition particle protein
+IKLEBLHF_01319	gene	ffh
+IKLEBLHF_01320	CDS	hypothetical protein
+IKLEBLHF_01320	gene
+IKLEBLHF_01321	CDS	ybhS	Inner membrane transport permease YbhS
+IKLEBLHF_01321	gene	ybhS
+IKLEBLHF_01322	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+IKLEBLHF_01322	gene	ybhF
+IKLEBLHF_01323	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+IKLEBLHF_01323	gene	oppF_2
+IKLEBLHF_01324	CDS	hypothetical protein
+IKLEBLHF_01324	gene
+IKLEBLHF_01325	CDS	hypothetical protein
+IKLEBLHF_01325	gene
+IKLEBLHF_01326	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+IKLEBLHF_01326	gene	bcrC
+IKLEBLHF_01327	CDS	prn_1	Pertactin autotransporter
+IKLEBLHF_01327	gene	prn_1
+IKLEBLHF_01328	CDS	cstA	Carbon starvation protein A
+IKLEBLHF_01328	gene	cstA
+IKLEBLHF_01329	CDS	hypothetical protein
+IKLEBLHF_01329	gene
+IKLEBLHF_01330	CDS	hypothetical protein
+IKLEBLHF_01330	gene
+IKLEBLHF_01331	CDS	mrgA	Metalloregulation DNA-binding stress protein
+IKLEBLHF_01331	gene	mrgA
+IKLEBLHF_01332	CDS	hypothetical protein
+IKLEBLHF_01332	gene
+IKLEBLHF_01333	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+IKLEBLHF_01333	gene	purE_1
+IKLEBLHF_01334	CDS	hypothetical protein
+IKLEBLHF_01334	gene
+IKLEBLHF_01335	CDS	hypothetical protein
+IKLEBLHF_01335	gene
+IKLEBLHF_01336	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+IKLEBLHF_01336	gene	purE_2
+IKLEBLHF_01337	CDS	hypothetical protein
+IKLEBLHF_01337	gene
+IKLEBLHF_01338	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+IKLEBLHF_01338	gene	dus
+IKLEBLHF_01339	CDS	rsmI	2.1.1.198	Ribosomal RNA small subunit methyltransferase I
+IKLEBLHF_01339	gene	rsmI
+IKLEBLHF_01340	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+IKLEBLHF_01340	gene	yfiC
+IKLEBLHF_01341	CDS	hypothetical protein
+IKLEBLHF_01341	gene
+IKLEBLHF_01342	CDS	dnaX_2	2.7.7.7	DNA polymerase III subunit gamma/tau
+IKLEBLHF_01342	gene	dnaX_2
+IKLEBLHF_01343	tRNA	tRNA-Lys(ctt)
+IKLEBLHF_01343	gene
+IKLEBLHF_01344	CDS	thrC	4.2.3.1	Threonine synthase
+IKLEBLHF_01344	gene	thrC
+IKLEBLHF_01345	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+IKLEBLHF_01345	gene	ydjZ_2
+IKLEBLHF_01346	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+IKLEBLHF_01346	gene	tabA
+IKLEBLHF_01347	CDS	hypothetical protein
+IKLEBLHF_01347	gene
+IKLEBLHF_01348	CDS	ygaZ	Inner membrane protein YgaZ
+IKLEBLHF_01348	gene	ygaZ
+IKLEBLHF_01349	CDS	hypothetical protein
+IKLEBLHF_01349	gene
+IKLEBLHF_01350	CDS	hypothetical protein
+IKLEBLHF_01350	gene
+IKLEBLHF_01351	CDS	hypothetical protein
+IKLEBLHF_01351	gene
+IKLEBLHF_01352	CDS	lolD	3.6.3.-	Lipoprotein-releasing system ATP-binding protein LolD
+IKLEBLHF_01352	gene	lolD
+IKLEBLHF_01353	CDS	hypothetical protein
+IKLEBLHF_01353	gene
+IKLEBLHF_01354	CDS	hypothetical protein
+IKLEBLHF_01354	gene
+IKLEBLHF_01355	CDS	hypothetical protein
+IKLEBLHF_01355	gene
+IKLEBLHF_01356	CDS	prn_2	Pertactin autotransporter
+IKLEBLHF_01356	gene	prn_2
+IKLEBLHF_01357	CDS	futA1_3	Iron uptake protein A1
+IKLEBLHF_01357	gene	futA1_3
+IKLEBLHF_01358	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+IKLEBLHF_01358	gene	ugpC
+IKLEBLHF_01359	CDS	cysW	Sulfate transport system permease protein CysW
+IKLEBLHF_01359	gene	cysW
+IKLEBLHF_01360	rRNA	5S ribosomal RNA
+IKLEBLHF_01360	gene
+IKLEBLHF_01361	CDS	slpA_2	S-layer protein SlpA
+IKLEBLHF_01361	gene	slpA_2
+IKLEBLHF_01362	CDS	trkA	Trk system potassium uptake protein TrkA
+IKLEBLHF_01362	gene	trkA
+IKLEBLHF_01363	CDS	5.1.3.2	UDP-glucose 4-epimerase
+IKLEBLHF_01363	gene
+IKLEBLHF_01364	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+IKLEBLHF_01364	gene	yidA_2
+IKLEBLHF_01365	CDS	yijE	putative cystine transporter YijE
+IKLEBLHF_01365	gene	yijE
+IKLEBLHF_01366	CDS	hypothetical protein
+IKLEBLHF_01366	gene
+IKLEBLHF_01367	CDS	hypothetical protein
+IKLEBLHF_01367	gene
+IKLEBLHF_01368	CDS	hypothetical protein
+IKLEBLHF_01368	gene
+IKLEBLHF_01369	CDS	putative ABC transporter permease protein
+IKLEBLHF_01369	gene
+IKLEBLHF_01370	CDS	putative ABC transporter ATP-binding protein
+IKLEBLHF_01370	gene
+IKLEBLHF_01371	CDS	hypothetical protein
+IKLEBLHF_01371	gene
+IKLEBLHF_01372	CDS	hypothetical protein
+IKLEBLHF_01372	gene
+IKLEBLHF_01373	CDS	purH	Bifunctional purine biosynthesis protein PurH
+IKLEBLHF_01373	gene	purH
+IKLEBLHF_01374	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+IKLEBLHF_01374	gene	purD
+IKLEBLHF_01375	CDS	rpsT	30S ribosomal protein S20
+IKLEBLHF_01375	gene	rpsT
+IKLEBLHF_01376	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+IKLEBLHF_01376	gene	acpS
+IKLEBLHF_01377	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+IKLEBLHF_01377	gene	gap1
+IKLEBLHF_01378	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+IKLEBLHF_01378	gene	pgk
+IKLEBLHF_01379	CDS	hypothetical protein
+IKLEBLHF_01379	gene
+IKLEBLHF_01380	CDS	rnjA	3.1.-.-	Ribonuclease J1
+IKLEBLHF_01380	gene	rnjA
+IKLEBLHF_01381	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+IKLEBLHF_01381	gene	copA
+IKLEBLHF_01382	CDS	alsT_3	Amino-acid carrier protein AlsT
+IKLEBLHF_01382	gene	alsT_3
+IKLEBLHF_01383	CDS	alsT_4	Amino-acid carrier protein AlsT
+IKLEBLHF_01383	gene	alsT_4
+IKLEBLHF_01384	CDS	hypothetical protein
+IKLEBLHF_01384	gene
+IKLEBLHF_01385	CDS	hypothetical protein
+IKLEBLHF_01385	gene
+IKLEBLHF_01386	CDS	hypothetical protein
+IKLEBLHF_01386	gene
+IKLEBLHF_01387	CDS	tal	2.2.1.2	Transaldolase
+IKLEBLHF_01387	gene	tal
+IKLEBLHF_01388	CDS	hypothetical protein
+IKLEBLHF_01388	gene
+IKLEBLHF_01389	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+IKLEBLHF_01389	gene	ddpC
+IKLEBLHF_01390	CDS	nikA_2	Nickel-binding periplasmic protein
+IKLEBLHF_01390	gene	nikA_2
+IKLEBLHF_01391	CDS	oppD_4	Oligopeptide transport ATP-binding protein OppD
+IKLEBLHF_01391	gene	oppD_4
+IKLEBLHF_01392	CDS	hypothetical protein
+IKLEBLHF_01392	gene
+IKLEBLHF_01393	CDS	hypothetical protein
+IKLEBLHF_01393	gene
+IKLEBLHF_01394	CDS	hypothetical protein
+IKLEBLHF_01394	gene
+IKLEBLHF_01395	CDS	hypothetical protein
+IKLEBLHF_01395	gene
+IKLEBLHF_01396	CDS	hypothetical protein
+IKLEBLHF_01396	gene
+IKLEBLHF_01397	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+IKLEBLHF_01397	gene	mutX
+IKLEBLHF_01398	CDS	tyrB	2.6.1.57	Aromatic-amino-acid aminotransferase
+IKLEBLHF_01398	gene	tyrB
+IKLEBLHF_01399	CDS	hypothetical protein
+IKLEBLHF_01399	gene
+IKLEBLHF_01400	CDS	hopD2	3.1.3.48	Effector protein hopD2
+IKLEBLHF_01400	gene	hopD2
+IKLEBLHF_01401	tRNA	tRNA-Arg(cct)
+IKLEBLHF_01401	gene
+IKLEBLHF_01402	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+IKLEBLHF_01402	gene	aroB
+IKLEBLHF_01403	CDS	rimI_2	2.3.1.255	N-alpha-acetyltransferase RimI
+IKLEBLHF_01403	gene	rimI_2
+IKLEBLHF_01404	CDS	hypothetical protein
+IKLEBLHF_01404	gene
+IKLEBLHF_01405	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+IKLEBLHF_01405	gene	clcA
+IKLEBLHF_01406	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+IKLEBLHF_01406	gene	fchA
+IKLEBLHF_01407	tRNA	tRNA-His(gtg)
+IKLEBLHF_01407	gene
+IKLEBLHF_01408	tRNA	tRNA-Gln(ttg)
+IKLEBLHF_01408	gene
+IKLEBLHF_01409	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+IKLEBLHF_01409	gene	purC
+IKLEBLHF_01410	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+IKLEBLHF_01410	gene	purF_2
+IKLEBLHF_01411	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+IKLEBLHF_01411	gene	purM
+IKLEBLHF_01412	CDS	hypothetical protein
+IKLEBLHF_01412	gene
+IKLEBLHF_01413	CDS	hypothetical protein
+IKLEBLHF_01413	gene
+IKLEBLHF_01414	CDS	hypothetical protein
+IKLEBLHF_01414	gene
+IKLEBLHF_01415	CDS	metG_2	6.1.1.10	Methionine--tRNA ligase
+IKLEBLHF_01415	gene	metG_2
+IKLEBLHF_01416	CDS	hypothetical protein
+IKLEBLHF_01416	gene
+IKLEBLHF_01417	CDS	hypothetical protein
+IKLEBLHF_01417	gene
+IKLEBLHF_01418	CDS	kly	3.4.24.-	Karilysin
+IKLEBLHF_01418	gene	kly
+IKLEBLHF_01419	CDS	hypothetical protein
+IKLEBLHF_01419	gene
+IKLEBLHF_01420	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+IKLEBLHF_01420	gene	deoC
+IKLEBLHF_01421	CDS	mntB_1	Manganese transport system membrane protein MntB
+IKLEBLHF_01421	gene	mntB_1
+IKLEBLHF_01422	CDS	mntB_2	Manganese transport system membrane protein MntB
+IKLEBLHF_01422	gene	mntB_2
+IKLEBLHF_01423	CDS	rfbX	Putative O-antigen transporter
+IKLEBLHF_01423	gene	rfbX
+IKLEBLHF_01424	CDS	hypothetical protein
+IKLEBLHF_01424	gene
+IKLEBLHF_01425	CDS	hypothetical protein
+IKLEBLHF_01425	gene
+IKLEBLHF_01426	CDS	hypothetical protein
+IKLEBLHF_01426	gene
+IKLEBLHF_01427	CDS	hypothetical protein
+IKLEBLHF_01427	gene
+IKLEBLHF_01428	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+IKLEBLHF_01428	gene	pgaB
+IKLEBLHF_01429	CDS	hypothetical protein
+IKLEBLHF_01429	gene
+IKLEBLHF_01430	CDS	sufD	FeS cluster assembly protein SufD
+IKLEBLHF_01430	gene	sufD
+IKLEBLHF_01431	CDS	sufB	FeS cluster assembly protein SufB
+IKLEBLHF_01431	gene	sufB
+IKLEBLHF_01432	CDS	hypothetical protein
+IKLEBLHF_01432	gene
+IKLEBLHF_01433	CDS	hypothetical protein
+IKLEBLHF_01433	gene
+IKLEBLHF_01434	CDS	hypothetical protein
+IKLEBLHF_01434	gene
+IKLEBLHF_01435	CDS	hypothetical protein
+IKLEBLHF_01435	gene
+IKLEBLHF_01436	CDS	topA	5.99.1.2	DNA topoisomerase 1
+IKLEBLHF_01436	gene	topA
+IKLEBLHF_01437	CDS	hypothetical protein
+IKLEBLHF_01437	gene
+IKLEBLHF_01438	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+IKLEBLHF_01438	gene	purA
+IKLEBLHF_01439	tRNA	tRNA-Gly(ccc)
+IKLEBLHF_01439	gene
+IKLEBLHF_01440	CDS	hypothetical protein
+IKLEBLHF_01440	gene
+IKLEBLHF_01441	CDS	prn_3	Pertactin autotransporter
+IKLEBLHF_01441	gene	prn_3
+IKLEBLHF_01442	CDS	whiA	Putative sporulation transcription regulator WhiA
+IKLEBLHF_01442	gene	whiA
+IKLEBLHF_01443	CDS	hypothetical protein
+IKLEBLHF_01443	gene
+IKLEBLHF_01444	CDS	hypothetical protein
+IKLEBLHF_01444	gene
+IKLEBLHF_01445	tRNA	tRNA-Thr(tgt)
+IKLEBLHF_01445	gene
+IKLEBLHF_01446	tRNA	tRNA-Tyr(gta)
+IKLEBLHF_01446	gene
+IKLEBLHF_01447	tRNA	tRNA-Met(cat)
+IKLEBLHF_01447	gene
+IKLEBLHF_01448	tRNA	tRNA-Thr(ggt)
+IKLEBLHF_01448	gene
+IKLEBLHF_01449	tRNA	tRNA-Met(cat)
+IKLEBLHF_01449	gene
+IKLEBLHF_01450	CDS	melR	Melibiose operon regulatory protein
+IKLEBLHF_01450	gene	melR
+IKLEBLHF_01451	CDS	gltP	Proton/glutamate-aspartate symporter
+IKLEBLHF_01451	gene	gltP
+IKLEBLHF_01452	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+IKLEBLHF_01452	gene	guaB_3
+IKLEBLHF_01453	CDS	gumD	2.7.8.31	UDP-glucose:undecaprenyl-phosphate glucose-1-phosphate transferase
+IKLEBLHF_01453	gene	gumD
+IKLEBLHF_01454	CDS	cugP	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+IKLEBLHF_01454	gene	cugP
+IKLEBLHF_01455	CDS	hypothetical protein
+IKLEBLHF_01455	gene
+IKLEBLHF_01456	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+IKLEBLHF_01456	gene	polC_4
+IKLEBLHF_01457	CDS	hypothetical protein
+IKLEBLHF_01457	gene
+IKLEBLHF_01458	CDS	hypothetical protein
+IKLEBLHF_01458	gene
+IKLEBLHF_01459	CDS	hypothetical protein
+IKLEBLHF_01459	gene
+IKLEBLHF_01460	CDS	btuB_2	Vitamin B12 transporter BtuB
+IKLEBLHF_01460	gene	btuB_2
+IKLEBLHF_01461	CDS	hypothetical protein
+IKLEBLHF_01461	gene
+IKLEBLHF_01462	CDS	hypothetical protein
+IKLEBLHF_01462	gene
+IKLEBLHF_01463	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+IKLEBLHF_01463	gene	mnmG
+IKLEBLHF_01464	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+IKLEBLHF_01464	gene	gyrA
+IKLEBLHF_01465	CDS	hypothetical protein
+IKLEBLHF_01465	gene
+IKLEBLHF_01466	CDS	hypothetical protein
+IKLEBLHF_01466	gene
+IKLEBLHF_01467	CDS	hypothetical protein
+IKLEBLHF_01467	gene
+IKLEBLHF_01468	CDS	hypothetical protein
+IKLEBLHF_01468	gene
+IKLEBLHF_01469	CDS	gsiC	Glutathione transport system permease protein GsiC
+IKLEBLHF_01469	gene	gsiC
+IKLEBLHF_01470	CDS	troA	Periplasmic zinc-binding protein TroA
+IKLEBLHF_01470	gene	troA
+IKLEBLHF_01471	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+IKLEBLHF_01471	gene	znuC_2
+IKLEBLHF_01472	CDS	mntB_3	Manganese transport system membrane protein MntB
+IKLEBLHF_01472	gene	mntB_3
+IKLEBLHF_01473	CDS	hypothetical protein
+IKLEBLHF_01473	gene
+IKLEBLHF_01474	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+IKLEBLHF_01474	gene	apeB
+IKLEBLHF_01475	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+IKLEBLHF_01475	gene	siaM
+IKLEBLHF_01476	CDS	hypothetical protein
+IKLEBLHF_01476	gene
+IKLEBLHF_01477	CDS	hypothetical protein
+IKLEBLHF_01477	gene
+IKLEBLHF_01478	CDS	hypothetical protein
+IKLEBLHF_01478	gene
+IKLEBLHF_01479	CDS	hypothetical protein
+IKLEBLHF_01479	gene
+IKLEBLHF_01480	CDS	fliU_2	Flagellar biosynthetic protein FliU
+IKLEBLHF_01480	gene	fliU_2
+IKLEBLHF_01481	CDS	yfkJ_2	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+IKLEBLHF_01481	gene	yfkJ_2
+IKLEBLHF_01482	CDS	gspE_1	Putative type II secretion system protein E
+IKLEBLHF_01482	gene	gspE_1
+IKLEBLHF_01483	CDS	dinB	2.7.7.7	DNA polymerase IV
+IKLEBLHF_01483	gene	dinB
+IKLEBLHF_01484	CDS	hypothetical protein
+IKLEBLHF_01484	gene
+IKLEBLHF_01485	CDS	hypothetical protein
+IKLEBLHF_01485	gene
+IKLEBLHF_01486	CDS	yrrB_2	TPR repeat-containing protein YrrB
+IKLEBLHF_01486	gene	yrrB_2
+IKLEBLHF_01487	CDS	hypothetical protein
+IKLEBLHF_01487	gene
+IKLEBLHF_01488	CDS	yfmC	Fe(3+)-citrate-binding protein YfmC
+IKLEBLHF_01488	gene	yfmC
+IKLEBLHF_01489	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+IKLEBLHF_01489	gene	dapH
+IKLEBLHF_01490	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+IKLEBLHF_01490	gene	lysA
+IKLEBLHF_01491	CDS	hypothetical protein
+IKLEBLHF_01491	gene
+IKLEBLHF_01492	CDS	putative transcriptional regulatory protein/MSMEI_2866
+IKLEBLHF_01492	gene
+IKLEBLHF_01493	CDS	hypothetical protein
+IKLEBLHF_01493	gene
+IKLEBLHF_01494	CDS	mdh	1.1.1.37	Malate dehydrogenase
+IKLEBLHF_01494	gene	mdh
+IKLEBLHF_01495	CDS	yofA_2	HTH-type transcriptional regulator YofA
+IKLEBLHF_01495	gene	yofA_2
+IKLEBLHF_01496	CDS	hypothetical protein
+IKLEBLHF_01496	gene
+IKLEBLHF_01497	CDS	yvgN	1.1.1.-	Glyoxal reductase
+IKLEBLHF_01497	gene	yvgN
+IKLEBLHF_01498	CDS	hypothetical protein
+IKLEBLHF_01498	gene
+IKLEBLHF_01499	CDS	hypothetical protein
+IKLEBLHF_01499	gene
+IKLEBLHF_01500	CDS	3.5.1.111	2-oxoglutaramate amidase
+IKLEBLHF_01500	gene
+IKLEBLHF_01501	CDS	cirA_9	Colicin I receptor
+IKLEBLHF_01501	gene	cirA_9
+IKLEBLHF_01502	CDS	hypothetical protein
+IKLEBLHF_01502	gene
+IKLEBLHF_01503	CDS	yafQ	3.1.-.-	mRNA interferase YafQ
+IKLEBLHF_01503	gene	yafQ
+IKLEBLHF_01504	CDS	ypdB	Transcriptional regulatory protein YpdB
+IKLEBLHF_01504	gene	ypdB
+IKLEBLHF_01505	CDS	ypdA	2.7.13.3	Sensor histidine kinase YpdA
+IKLEBLHF_01505	gene	ypdA
+IKLEBLHF_01506	CDS	hisP	Histidine transport ATP-binding protein HisP
+IKLEBLHF_01506	gene	hisP
+IKLEBLHF_01507	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+IKLEBLHF_01507	gene	loiP
+IKLEBLHF_01508	CDS	hypothetical protein
+IKLEBLHF_01508	gene
+IKLEBLHF_01509	CDS	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+IKLEBLHF_01509	gene
+IKLEBLHF_01510	CDS	regX3_2	Sensory transduction protein regX3
+IKLEBLHF_01510	gene	regX3_2
+IKLEBLHF_01511	CDS	baeS	2.7.13.3	Signal transduction histidine-protein kinase BaeS
+IKLEBLHF_01511	gene	baeS
+IKLEBLHF_01512	CDS	flr	Flavoredoxin
+IKLEBLHF_01512	gene	flr
+IKLEBLHF_01513	CDS	hypothetical protein
+IKLEBLHF_01513	gene
+IKLEBLHF_01514	CDS	hypothetical protein
+IKLEBLHF_01514	gene
+IKLEBLHF_01515	CDS	hypothetical protein
+IKLEBLHF_01515	gene
+IKLEBLHF_01516	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+IKLEBLHF_01516	gene	cysS
+IKLEBLHF_01517	CDS	arnT_3	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+IKLEBLHF_01517	gene	arnT_3
+IKLEBLHF_01518	CDS	5.1.3.2	UDP-glucose 4-epimerase
+IKLEBLHF_01518	gene
+IKLEBLHF_01519	CDS	hypothetical protein
+IKLEBLHF_01519	gene
+IKLEBLHF_01520	CDS	hypothetical protein
+IKLEBLHF_01520	gene
+IKLEBLHF_01521	CDS	hypothetical protein
+IKLEBLHF_01521	gene
+IKLEBLHF_01522	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+IKLEBLHF_01522	gene	deoD
+IKLEBLHF_01523	CDS	hypothetical protein
+IKLEBLHF_01523	gene
+IKLEBLHF_01524	CDS	hypothetical protein
+IKLEBLHF_01524	gene
+IKLEBLHF_01525	CDS	nikB_3	Nickel transport system permease protein NikB
+IKLEBLHF_01525	gene	nikB_3
+IKLEBLHF_01526	CDS	hypothetical protein
+IKLEBLHF_01526	gene
+IKLEBLHF_01527	CDS	hypothetical protein
+IKLEBLHF_01527	gene
+IKLEBLHF_01528	CDS	hypothetical protein
+IKLEBLHF_01528	gene
+IKLEBLHF_01529	CDS	hypothetical protein
+IKLEBLHF_01529	gene
+IKLEBLHF_01530	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+IKLEBLHF_01530	gene	cobB
+IKLEBLHF_01531	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+IKLEBLHF_01531	gene	rluD_2
+IKLEBLHF_01532	CDS	hypothetical protein
+IKLEBLHF_01532	gene
+IKLEBLHF_01533	CDS	hypothetical protein
+IKLEBLHF_01533	gene
+IKLEBLHF_01534	CDS	hypothetical protein
+IKLEBLHF_01534	gene
+IKLEBLHF_01535	CDS	hypothetical protein
+IKLEBLHF_01535	gene
+IKLEBLHF_01536	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+IKLEBLHF_01536	gene
+IKLEBLHF_01537	CDS	hypothetical protein
+IKLEBLHF_01537	gene
+IKLEBLHF_01538	CDS	secG	putative protein-export membrane protein SecG
+IKLEBLHF_01538	gene	secG
+IKLEBLHF_01539	CDS	hypothetical protein
+IKLEBLHF_01539	gene
+IKLEBLHF_01540	CDS	2.4.2.44	S-methyl-5'-thioinosine phosphorylase
+IKLEBLHF_01540	gene
+IKLEBLHF_01541	CDS	mtnA	5.3.1.23	Methylthioribose-1-phosphate isomerase
+IKLEBLHF_01541	gene	mtnA
+IKLEBLHF_01542	CDS	hypothetical protein
+IKLEBLHF_01542	gene
+IKLEBLHF_01543	CDS	hypothetical protein
+IKLEBLHF_01543	gene
+IKLEBLHF_01544	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+IKLEBLHF_01544	gene	cpdA_3
+IKLEBLHF_01545	CDS	hypothetical protein
+IKLEBLHF_01545	gene
+IKLEBLHF_01546	CDS	ypeA	2.3.1.-	Acetyltransferase YpeA
+IKLEBLHF_01546	gene	ypeA
+IKLEBLHF_01547	CDS	hypothetical protein
+IKLEBLHF_01547	gene
+IKLEBLHF_01548	CDS	hypothetical protein
+IKLEBLHF_01548	gene
+IKLEBLHF_01549	CDS	hypothetical protein
+IKLEBLHF_01549	gene
+IKLEBLHF_01550	CDS	hypothetical protein
+IKLEBLHF_01550	gene
+IKLEBLHF_01551	CDS	hypothetical protein
+IKLEBLHF_01551	gene
+IKLEBLHF_01552	CDS	hypothetical protein
+IKLEBLHF_01552	gene
+IKLEBLHF_01553	CDS	hypothetical protein
+IKLEBLHF_01553	gene
+IKLEBLHF_01554	CDS	srrA	Transcriptional regulatory protein SrrA
+IKLEBLHF_01554	gene	srrA
+IKLEBLHF_01555	CDS	5.1.3.2	UDP-glucose 4-epimerase
+IKLEBLHF_01555	gene
+IKLEBLHF_01556	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+IKLEBLHF_01556	gene	abgB
+IKLEBLHF_01557	CDS	hypothetical protein
+IKLEBLHF_01557	gene
+IKLEBLHF_01558	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+IKLEBLHF_01558	gene	rlmCD
+IKLEBLHF_01559	CDS	inhA	4.2.1.103	Isonitrile hydratase
+IKLEBLHF_01559	gene	inhA
+IKLEBLHF_01560	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+IKLEBLHF_01560	gene	potD
+IKLEBLHF_01561	CDS	hypothetical protein
+IKLEBLHF_01561	gene
+IKLEBLHF_01562	CDS	hypothetical protein
+IKLEBLHF_01562	gene
+IKLEBLHF_01563	CDS	hypothetical protein
+IKLEBLHF_01563	gene
+IKLEBLHF_01564	CDS	csm2	CRISPR type III-associated protein Csm2
+IKLEBLHF_01564	gene	csm2
+IKLEBLHF_01565	CDS	CRISPR-associated protein Cas10/Csm1
+IKLEBLHF_01565	gene
+IKLEBLHF_01566	CDS	opuCC	Glycine betaine/carnitine/choline-binding protein OpuCC
+IKLEBLHF_01566	gene	opuCC
+IKLEBLHF_01567	CDS	gspE_2	Putative type II secretion system protein E
+IKLEBLHF_01567	gene	gspE_2
+IKLEBLHF_01568	CDS	glf_2	5.4.99.9	UDP-galactopyranose mutase
+IKLEBLHF_01568	gene	glf_2
+IKLEBLHF_01569	CDS	hypothetical protein
+IKLEBLHF_01569	gene
+IKLEBLHF_01570	CDS	pilT	Twitching mobility protein
+IKLEBLHF_01570	gene	pilT
+IKLEBLHF_01571	CDS	hypothetical protein
+IKLEBLHF_01571	gene
+IKLEBLHF_01572	CDS	hypothetical protein
+IKLEBLHF_01572	gene
+IKLEBLHF_01573	CDS	hypothetical protein
+IKLEBLHF_01573	gene
+IKLEBLHF_01574	CDS	hypothetical protein
+IKLEBLHF_01574	gene
+IKLEBLHF_01575	CDS	hypothetical protein
+IKLEBLHF_01575	gene
+IKLEBLHF_01576	CDS	hypothetical protein
+IKLEBLHF_01576	gene
+IKLEBLHF_01577	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+IKLEBLHF_01577	gene	yabJ
+IKLEBLHF_01578	CDS	nfrA2_2	1.5.1.39	FMN reductase [NAD(P)H]
+IKLEBLHF_01578	gene	nfrA2_2
+IKLEBLHF_01579	CDS	mdtN	Multidrug resistance protein MdtN
+IKLEBLHF_01579	gene	mdtN
+IKLEBLHF_01580	CDS	hypothetical protein
+IKLEBLHF_01580	gene
+IKLEBLHF_01581	CDS	dapE	3.5.1.18	Succinyl-diaminopimelate desuccinylase
+IKLEBLHF_01581	gene	dapE
+IKLEBLHF_01582	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+IKLEBLHF_01582	gene	cadA
+IKLEBLHF_01583	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+IKLEBLHF_01583	gene	purN
+IKLEBLHF_01584	CDS	wcaJ	2.7.8.31	UDP-glucose:undecaprenyl-phosphate glucose-1-phosphate transferase
+IKLEBLHF_01584	gene	wcaJ
+IKLEBLHF_01585	CDS	hypothetical protein
+IKLEBLHF_01585	gene
+IKLEBLHF_01586	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+IKLEBLHF_01586	gene	rpoC

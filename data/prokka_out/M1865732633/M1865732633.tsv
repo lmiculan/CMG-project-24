@@ -1,0 +1,3191 @@
+locus_tag	ftype	gene	EC_number	product
+NMIIIIOD_00001	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+NMIIIIOD_00001	gene	ydfG
+NMIIIIOD_00002	tRNA	tRNA-Thr(cgt)
+NMIIIIOD_00002	gene
+NMIIIIOD_00003	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+NMIIIIOD_00003	gene	sodA
+NMIIIIOD_00004	CDS	bioY_1	Biotin transporter BioY
+NMIIIIOD_00004	gene	bioY_1
+NMIIIIOD_00005	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+NMIIIIOD_00005	gene	ispH
+NMIIIIOD_00006	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+NMIIIIOD_00006	gene	plsC
+NMIIIIOD_00007	CDS	cmk	2.7.4.25	Cytidylate kinase
+NMIIIIOD_00007	gene	cmk
+NMIIIIOD_00008	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+NMIIIIOD_00008	gene	mnmC
+NMIIIIOD_00009	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+NMIIIIOD_00009	gene	rluB
+NMIIIIOD_00010	CDS	scpB	Segregation and condensation protein B
+NMIIIIOD_00010	gene	scpB
+NMIIIIOD_00011	CDS	scpA_1	Segregation and condensation protein A
+NMIIIIOD_00011	gene	scpA_1
+NMIIIIOD_00012	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+NMIIIIOD_00012	gene	speF_1
+NMIIIIOD_00013	CDS	rpsD	30S ribosomal protein S4
+NMIIIIOD_00013	gene	rpsD
+NMIIIIOD_00014	CDS	hypothetical protein
+NMIIIIOD_00014	gene
+NMIIIIOD_00015	CDS	alsT_1	Amino-acid carrier protein AlsT
+NMIIIIOD_00015	gene	alsT_1
+NMIIIIOD_00016	CDS	aspC	2.6.1.1	Aspartate aminotransferase
+NMIIIIOD_00016	gene	aspC
+NMIIIIOD_00017	CDS	yhjX	putative MFS-type transporter YhjX
+NMIIIIOD_00017	gene	yhjX
+NMIIIIOD_00018	CDS	cirA_1	Colicin I receptor
+NMIIIIOD_00018	gene	cirA_1
+NMIIIIOD_00019	CDS	btuB_1	Vitamin B12 transporter BtuB
+NMIIIIOD_00019	gene	btuB_1
+NMIIIIOD_00020	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+NMIIIIOD_00020	gene	oppF_1
+NMIIIIOD_00021	CDS	gsiA	3.6.3.-	Glutathione import ATP-binding protein GsiA
+NMIIIIOD_00021	gene	gsiA
+NMIIIIOD_00022	CDS	hypothetical protein
+NMIIIIOD_00022	gene
+NMIIIIOD_00023	CDS	hypothetical protein
+NMIIIIOD_00023	gene
+NMIIIIOD_00024	CDS	hypothetical protein
+NMIIIIOD_00024	gene
+NMIIIIOD_00025	CDS	hypothetical protein
+NMIIIIOD_00025	gene
+NMIIIIOD_00026	CDS	hypothetical protein
+NMIIIIOD_00026	gene
+NMIIIIOD_00027	CDS	hypothetical protein
+NMIIIIOD_00027	gene
+NMIIIIOD_00028	CDS	hypothetical protein
+NMIIIIOD_00028	gene
+NMIIIIOD_00029	CDS	hypothetical protein
+NMIIIIOD_00029	gene
+NMIIIIOD_00030	CDS	hypothetical protein
+NMIIIIOD_00030	gene
+NMIIIIOD_00031	CDS	hypothetical protein
+NMIIIIOD_00031	gene
+NMIIIIOD_00032	CDS	hypothetical protein
+NMIIIIOD_00032	gene
+NMIIIIOD_00033	CDS	hypothetical protein
+NMIIIIOD_00033	gene
+NMIIIIOD_00034	CDS	hypothetical protein
+NMIIIIOD_00034	gene
+NMIIIIOD_00035	CDS	hypothetical protein
+NMIIIIOD_00035	gene
+NMIIIIOD_00036	CDS	hypothetical protein
+NMIIIIOD_00036	gene
+NMIIIIOD_00037	CDS	hypothetical protein
+NMIIIIOD_00037	gene
+NMIIIIOD_00038	CDS	hypothetical protein
+NMIIIIOD_00038	gene
+NMIIIIOD_00039	CDS	hypothetical protein
+NMIIIIOD_00039	gene
+NMIIIIOD_00040	CDS	hypothetical protein
+NMIIIIOD_00040	gene
+NMIIIIOD_00041	CDS	hypothetical protein
+NMIIIIOD_00041	gene
+NMIIIIOD_00042	CDS	ssb_1	Single-stranded DNA-binding protein
+NMIIIIOD_00042	gene	ssb_1
+NMIIIIOD_00043	CDS	hypothetical protein
+NMIIIIOD_00043	gene
+NMIIIIOD_00044	CDS	hypothetical protein
+NMIIIIOD_00044	gene
+NMIIIIOD_00045	CDS	hypothetical protein
+NMIIIIOD_00045	gene
+NMIIIIOD_00046	CDS	hypothetical protein
+NMIIIIOD_00046	gene
+NMIIIIOD_00047	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+NMIIIIOD_00047	gene	pncB2
+NMIIIIOD_00048	CDS	hypothetical protein
+NMIIIIOD_00048	gene
+NMIIIIOD_00049	CDS	hypothetical protein
+NMIIIIOD_00049	gene
+NMIIIIOD_00050	CDS	fliU	Flagellar biosynthetic protein FliU
+NMIIIIOD_00050	gene	fliU
+NMIIIIOD_00051	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+NMIIIIOD_00051	gene	yfkJ
+NMIIIIOD_00052	CDS	hypothetical protein
+NMIIIIOD_00052	gene
+NMIIIIOD_00053	CDS	hypothetical protein
+NMIIIIOD_00053	gene
+NMIIIIOD_00054	CDS	hypothetical protein
+NMIIIIOD_00054	gene
+NMIIIIOD_00055	CDS	gspE	Putative type II secretion system protein E
+NMIIIIOD_00055	gene	gspE
+NMIIIIOD_00056	CDS	pilT	Twitching mobility protein
+NMIIIIOD_00056	gene	pilT
+NMIIIIOD_00057	CDS	gspF	Putative type II secretion system protein F
+NMIIIIOD_00057	gene	gspF
+NMIIIIOD_00058	CDS	hypothetical protein
+NMIIIIOD_00058	gene
+NMIIIIOD_00059	CDS	pheA	P-protein
+NMIIIIOD_00059	gene	pheA
+NMIIIIOD_00060	CDS	metQ	D-methionine-binding lipoprotein MetQ
+NMIIIIOD_00060	gene	metQ
+NMIIIIOD_00061	tRNA	tRNA-Ala(cgc)
+NMIIIIOD_00061	gene
+NMIIIIOD_00062	CDS	hypothetical protein
+NMIIIIOD_00062	gene
+NMIIIIOD_00063	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+NMIIIIOD_00063	gene	queC
+NMIIIIOD_00064	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+NMIIIIOD_00064	gene	queD
+NMIIIIOD_00065	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+NMIIIIOD_00065	gene	queE
+NMIIIIOD_00066	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+NMIIIIOD_00066	gene	folE
+NMIIIIOD_00067	CDS	hypothetical protein
+NMIIIIOD_00067	gene
+NMIIIIOD_00068	CDS	hypothetical protein
+NMIIIIOD_00068	gene
+NMIIIIOD_00069	CDS	hypothetical protein
+NMIIIIOD_00069	gene
+NMIIIIOD_00070	CDS	rnj	3.1.-.-	Ribonuclease J
+NMIIIIOD_00070	gene	rnj
+NMIIIIOD_00071	CDS	Int-Tn_1	Transposase from transposon Tn916
+NMIIIIOD_00071	gene	Int-Tn_1
+NMIIIIOD_00072	CDS	hypothetical protein
+NMIIIIOD_00072	gene
+NMIIIIOD_00073	CDS	hypothetical protein
+NMIIIIOD_00073	gene
+NMIIIIOD_00074	CDS	Int-Tn_2	Transposase from transposon Tn916
+NMIIIIOD_00074	gene	Int-Tn_2
+NMIIIIOD_00075	CDS	hypothetical protein
+NMIIIIOD_00075	gene
+NMIIIIOD_00076	CDS	mazF	3.1.-.-	Endoribonuclease MazF
+NMIIIIOD_00076	gene	mazF
+NMIIIIOD_00077	CDS	hypothetical protein
+NMIIIIOD_00077	gene
+NMIIIIOD_00078	CDS	hypothetical protein
+NMIIIIOD_00078	gene
+NMIIIIOD_00079	CDS	frdB_1	1.3.5.1	Fumarate reductase iron-sulfur subunit
+NMIIIIOD_00079	gene	frdB_1
+NMIIIIOD_00080	CDS	sdhA_1	1.3.5.-	8-methylmenaquinol:fumarate reductase flavoprotein subunit
+NMIIIIOD_00080	gene	sdhA_1
+NMIIIIOD_00081	CDS	hypothetical protein
+NMIIIIOD_00081	gene
+NMIIIIOD_00082	CDS	hypothetical protein
+NMIIIIOD_00082	gene
+NMIIIIOD_00083	CDS	cadA_1	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+NMIIIIOD_00083	gene	cadA_1
+NMIIIIOD_00084	CDS	ziaR_1	Transcriptional repressor SmtB 
+NMIIIIOD_00084	gene	ziaR_1
+NMIIIIOD_00085	CDS	hypothetical protein
+NMIIIIOD_00085	gene
+NMIIIIOD_00086	CDS	arsC	1.20.4.1	Glutaredoxin arsenate reductase
+NMIIIIOD_00086	gene	arsC
+NMIIIIOD_00087	CDS	acr3	Arsenical-resistance protein Acr3
+NMIIIIOD_00087	gene	acr3
+NMIIIIOD_00088	CDS	hypothetical protein
+NMIIIIOD_00088	gene
+NMIIIIOD_00089	CDS	Putative two-component membrane permease complex subunit SMU_747c
+NMIIIIOD_00089	gene
+NMIIIIOD_00090	CDS	aseR	HTH-type transcriptional repressor AseR
+NMIIIIOD_00090	gene	aseR
+NMIIIIOD_00091	CDS	hypothetical protein
+NMIIIIOD_00091	gene
+NMIIIIOD_00092	CDS	hypothetical protein
+NMIIIIOD_00092	gene
+NMIIIIOD_00093	CDS	hypothetical protein
+NMIIIIOD_00093	gene
+NMIIIIOD_00094	CDS	hypothetical protein
+NMIIIIOD_00094	gene
+NMIIIIOD_00095	CDS	hypothetical protein
+NMIIIIOD_00095	gene
+NMIIIIOD_00096	CDS	udp	2.4.2.3	Uridine phosphorylase
+NMIIIIOD_00096	gene	udp
+NMIIIIOD_00097	CDS	perR_1	Transcriptional regulator PerR
+NMIIIIOD_00097	gene	perR_1
+NMIIIIOD_00098	CDS	hypothetical protein
+NMIIIIOD_00098	gene
+NMIIIIOD_00099	CDS	psaA	Manganese ABC transporter substrate-binding lipoprotein
+NMIIIIOD_00099	gene	psaA
+NMIIIIOD_00100	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+NMIIIIOD_00100	gene	znuC_1
+NMIIIIOD_00101	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+NMIIIIOD_00101	gene	znuB
+NMIIIIOD_00102	CDS	hypothetical protein
+NMIIIIOD_00102	gene
+NMIIIIOD_00103	CDS	mleA	4.1.1.101	Malolactic enzyme
+NMIIIIOD_00103	gene	mleA
+NMIIIIOD_00104	CDS	hypothetical protein
+NMIIIIOD_00104	gene
+NMIIIIOD_00105	CDS	hypothetical protein
+NMIIIIOD_00105	gene
+NMIIIIOD_00106	CDS	hypothetical protein
+NMIIIIOD_00106	gene
+NMIIIIOD_00107	CDS	hypothetical protein
+NMIIIIOD_00107	gene
+NMIIIIOD_00108	CDS	hypothetical protein
+NMIIIIOD_00108	gene
+NMIIIIOD_00109	CDS	upaG	Autotransporter adhesin UpaG
+NMIIIIOD_00109	gene	upaG
+NMIIIIOD_00110	CDS	yvgN	1.1.1.-	Glyoxal reductase
+NMIIIIOD_00110	gene	yvgN
+NMIIIIOD_00111	CDS	sirC	1.3.1.76	Precorrin-2 dehydrogenase
+NMIIIIOD_00111	gene	sirC
+NMIIIIOD_00112	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+NMIIIIOD_00112	gene	csoR_1
+NMIIIIOD_00113	CDS	rnhB	3.1.26.4	Ribonuclease HII
+NMIIIIOD_00113	gene	rnhB
+NMIIIIOD_00114	CDS	rbgA	Ribosome biogenesis GTPase A
+NMIIIIOD_00114	gene	rbgA
+NMIIIIOD_00115	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+NMIIIIOD_00115	gene	pitA
+NMIIIIOD_00116	CDS	hypothetical protein
+NMIIIIOD_00116	gene
+NMIIIIOD_00117	CDS	rbr	Rubrerythrin
+NMIIIIOD_00117	gene	rbr
+NMIIIIOD_00118	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+NMIIIIOD_00118	gene	fpgS
+NMIIIIOD_00119	CDS	valS_1	6.1.1.9	Valine--tRNA ligase
+NMIIIIOD_00119	gene	valS_1
+NMIIIIOD_00120	CDS	valS_2	6.1.1.9	Valine--tRNA ligase
+NMIIIIOD_00120	gene	valS_2
+NMIIIIOD_00121	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+NMIIIIOD_00121	gene	ydjZ_1
+NMIIIIOD_00122	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+NMIIIIOD_00122	gene	btuR
+NMIIIIOD_00123	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+NMIIIIOD_00123	gene	menI
+NMIIIIOD_00124	CDS	rnc	3.1.26.3	Ribonuclease 3
+NMIIIIOD_00124	gene	rnc
+NMIIIIOD_00125	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+NMIIIIOD_00125	gene	fabF
+NMIIIIOD_00126	CDS	acpP	Acyl carrier protein
+NMIIIIOD_00126	gene	acpP
+NMIIIIOD_00127	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+NMIIIIOD_00127	gene	fabG
+NMIIIIOD_00128	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+NMIIIIOD_00128	gene	fabD
+NMIIIIOD_00129	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+NMIIIIOD_00129	gene	fabH
+NMIIIIOD_00130	CDS	nusA	Transcription termination/antitermination protein NusA
+NMIIIIOD_00130	gene	nusA
+NMIIIIOD_00131	CDS	rimP	Ribosome maturation factor RimP
+NMIIIIOD_00131	gene	rimP
+NMIIIIOD_00132	CDS	hypothetical protein
+NMIIIIOD_00132	gene
+NMIIIIOD_00133	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+NMIIIIOD_00133	gene	slt
+NMIIIIOD_00134	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+NMIIIIOD_00134	gene	coaE_1
+NMIIIIOD_00135	CDS	polA	2.7.7.7	DNA polymerase I
+NMIIIIOD_00135	gene	polA
+NMIIIIOD_00136	CDS	hypothetical protein
+NMIIIIOD_00136	gene
+NMIIIIOD_00137	CDS	hypothetical protein
+NMIIIIOD_00137	gene
+NMIIIIOD_00138	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+NMIIIIOD_00138	gene	recD2
+NMIIIIOD_00139	CDS	hypothetical protein
+NMIIIIOD_00139	gene
+NMIIIIOD_00140	CDS	proS	6.1.1.15	Proline--tRNA ligase
+NMIIIIOD_00140	gene	proS
+NMIIIIOD_00141	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+NMIIIIOD_00141	gene	ispG
+NMIIIIOD_00142	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+NMIIIIOD_00142	gene	rasP
+NMIIIIOD_00143	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+NMIIIIOD_00143	gene	dxr
+NMIIIIOD_00144	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+NMIIIIOD_00144	gene	cdsA
+NMIIIIOD_00145	CDS	alr	5.1.1.1	Alanine racemase
+NMIIIIOD_00145	gene	alr
+NMIIIIOD_00146	tRNA	tRNA-Arg(ccg)
+NMIIIIOD_00146	gene
+NMIIIIOD_00147	tRNA	tRNA-Lys(ctt)
+NMIIIIOD_00147	gene
+NMIIIIOD_00148	CDS	thrC	4.2.3.1	Threonine synthase
+NMIIIIOD_00148	gene	thrC
+NMIIIIOD_00149	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+NMIIIIOD_00149	gene	ydjZ_2
+NMIIIIOD_00150	CDS	hypothetical protein
+NMIIIIOD_00150	gene
+NMIIIIOD_00151	CDS	recF_1	DNA replication and repair protein RecF
+NMIIIIOD_00151	gene	recF_1
+NMIIIIOD_00152	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+NMIIIIOD_00152	gene	pyrB
+NMIIIIOD_00153	CDS	pyrC	3.5.2.3	Dihydroorotase
+NMIIIIOD_00153	gene	pyrC
+NMIIIIOD_00154	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+NMIIIIOD_00154	gene	carA
+NMIIIIOD_00155	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+NMIIIIOD_00155	gene	carB
+NMIIIIOD_00156	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+NMIIIIOD_00156	gene	pyrK
+NMIIIIOD_00157	CDS	mleN	Malate-2H(+)/Na(+)-lactate antiporter
+NMIIIIOD_00157	gene	mleN
+NMIIIIOD_00158	CDS	mntP	putative manganese efflux pump MntP
+NMIIIIOD_00158	gene	mntP
+NMIIIIOD_00159	CDS	hypothetical protein
+NMIIIIOD_00159	gene
+NMIIIIOD_00160	CDS	hypothetical protein
+NMIIIIOD_00160	gene
+NMIIIIOD_00161	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+NMIIIIOD_00161	gene	purL
+NMIIIIOD_00162	CDS	hypothetical protein
+NMIIIIOD_00162	gene
+NMIIIIOD_00163	CDS	hypothetical protein
+NMIIIIOD_00163	gene
+NMIIIIOD_00164	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+NMIIIIOD_00164	gene	gluD
+NMIIIIOD_00165	CDS	hypothetical protein
+NMIIIIOD_00165	gene
+NMIIIIOD_00166	CDS	hypothetical protein
+NMIIIIOD_00166	gene
+NMIIIIOD_00167	CDS	hypothetical protein
+NMIIIIOD_00167	gene
+NMIIIIOD_00168	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+NMIIIIOD_00168	gene	nrdZ
+NMIIIIOD_00169	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+NMIIIIOD_00169	gene	ldhB_1
+NMIIIIOD_00170	CDS	hypothetical protein
+NMIIIIOD_00170	gene
+NMIIIIOD_00171	CDS	putative transcriptional regulatory protein
+NMIIIIOD_00171	gene
+NMIIIIOD_00172	CDS	hypothetical protein
+NMIIIIOD_00172	gene
+NMIIIIOD_00173	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+NMIIIIOD_00173	gene	trmD
+NMIIIIOD_00174	CDS	rimM	Ribosome maturation factor RimM
+NMIIIIOD_00174	gene	rimM
+NMIIIIOD_00175	CDS	hypothetical protein
+NMIIIIOD_00175	gene
+NMIIIIOD_00176	CDS	hypothetical protein
+NMIIIIOD_00176	gene
+NMIIIIOD_00177	CDS	rpsP	30S ribosomal protein S16
+NMIIIIOD_00177	gene	rpsP
+NMIIIIOD_00178	CDS	ffh	Signal recognition particle protein
+NMIIIIOD_00178	gene	ffh
+NMIIIIOD_00179	CDS	hypothetical protein
+NMIIIIOD_00179	gene
+NMIIIIOD_00180	CDS	hypothetical protein
+NMIIIIOD_00180	gene
+NMIIIIOD_00181	CDS	hypothetical protein
+NMIIIIOD_00181	gene
+NMIIIIOD_00182	CDS	argH	4.3.2.1	Argininosuccinate lyase
+NMIIIIOD_00182	gene	argH
+NMIIIIOD_00183	CDS	argG	6.3.4.5	Argininosuccinate synthase
+NMIIIIOD_00183	gene	argG
+NMIIIIOD_00184	CDS	hypothetical protein
+NMIIIIOD_00184	gene
+NMIIIIOD_00185	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+NMIIIIOD_00185	gene	nnr
+NMIIIIOD_00186	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+NMIIIIOD_00186	gene	acpS
+NMIIIIOD_00187	CDS	rpsT	30S ribosomal protein S20
+NMIIIIOD_00187	gene	rpsT
+NMIIIIOD_00188	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+NMIIIIOD_00188	gene	purD
+NMIIIIOD_00189	CDS	purH	Bifunctional purine biosynthesis protein PurH
+NMIIIIOD_00189	gene	purH
+NMIIIIOD_00190	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+NMIIIIOD_00190	gene	purN
+NMIIIIOD_00191	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+NMIIIIOD_00191	gene	purM
+NMIIIIOD_00192	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+NMIIIIOD_00192	gene	purF_1
+NMIIIIOD_00193	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+NMIIIIOD_00193	gene	purC
+NMIIIIOD_00194	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+NMIIIIOD_00194	gene	purE_1
+NMIIIIOD_00195	CDS	hypothetical protein
+NMIIIIOD_00195	gene
+NMIIIIOD_00196	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+NMIIIIOD_00196	gene	dus
+NMIIIIOD_00197	CDS	tcyJ	L-cystine-binding protein TcyJ
+NMIIIIOD_00197	gene	tcyJ
+NMIIIIOD_00198	CDS	cdaR	CdaA regulatory protein CdaR
+NMIIIIOD_00198	gene	cdaR
+NMIIIIOD_00199	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+NMIIIIOD_00199	gene	glmM
+NMIIIIOD_00200	CDS	hypothetical protein
+NMIIIIOD_00200	gene
+NMIIIIOD_00201	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+NMIIIIOD_00201	gene	nfrA1
+NMIIIIOD_00202	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+NMIIIIOD_00202	gene	yabJ
+NMIIIIOD_00203	CDS	hypothetical protein
+NMIIIIOD_00203	gene
+NMIIIIOD_00204	CDS	hypothetical protein
+NMIIIIOD_00204	gene
+NMIIIIOD_00205	CDS	hypothetical protein
+NMIIIIOD_00205	gene
+NMIIIIOD_00206	CDS	hypothetical protein
+NMIIIIOD_00206	gene
+NMIIIIOD_00207	CDS	bioY_2	Biotin transporter BioY
+NMIIIIOD_00207	gene	bioY_2
+NMIIIIOD_00208	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+NMIIIIOD_00208	gene	bioD1
+NMIIIIOD_00209	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+NMIIIIOD_00209	gene	bioA
+NMIIIIOD_00210	CDS	hypothetical protein
+NMIIIIOD_00210	gene
+NMIIIIOD_00211	CDS	ypdB	Transcriptional regulatory protein YpdB
+NMIIIIOD_00211	gene	ypdB
+NMIIIIOD_00212	CDS	ypdA	2.7.13.3	Sensor histidine kinase YpdA
+NMIIIIOD_00212	gene	ypdA
+NMIIIIOD_00213	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+NMIIIIOD_00213	gene	mnaA
+NMIIIIOD_00214	CDS	hypothetical protein
+NMIIIIOD_00214	gene
+NMIIIIOD_00215	CDS	hypothetical protein
+NMIIIIOD_00215	gene
+NMIIIIOD_00216	CDS	atpB	ATP synthase subunit a
+NMIIIIOD_00216	gene	atpB
+NMIIIIOD_00217	CDS	atpE	ATP synthase subunit c
+NMIIIIOD_00217	gene	atpE
+NMIIIIOD_00218	CDS	atpF	ATP synthase subunit b
+NMIIIIOD_00218	gene	atpF
+NMIIIIOD_00219	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+NMIIIIOD_00219	gene	atpH
+NMIIIIOD_00220	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+NMIIIIOD_00220	gene	atpA
+NMIIIIOD_00221	CDS	atpG	ATP synthase gamma chain
+NMIIIIOD_00221	gene	atpG
+NMIIIIOD_00222	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+NMIIIIOD_00222	gene	atpD
+NMIIIIOD_00223	CDS	atpC	ATP synthase epsilon chain
+NMIIIIOD_00223	gene	atpC
+NMIIIIOD_00224	CDS	hypothetical protein
+NMIIIIOD_00224	gene
+NMIIIIOD_00225	CDS	hypothetical protein
+NMIIIIOD_00225	gene
+NMIIIIOD_00226	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+NMIIIIOD_00226	gene	tcyL_1
+NMIIIIOD_00227	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+NMIIIIOD_00227	gene	tcyL_2
+NMIIIIOD_00228	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+NMIIIIOD_00228	gene	tcyC
+NMIIIIOD_00229	CDS	hypothetical protein
+NMIIIIOD_00229	gene
+NMIIIIOD_00230	CDS	odh	1.5.1.28	Opine dehydrogenase
+NMIIIIOD_00230	gene	odh
+NMIIIIOD_00231	CDS	hypothetical protein
+NMIIIIOD_00231	gene
+NMIIIIOD_00232	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+NMIIIIOD_00232	gene	deoC
+NMIIIIOD_00233	CDS	mntB_1	Manganese transport system membrane protein MntB
+NMIIIIOD_00233	gene	mntB_1
+NMIIIIOD_00234	CDS	mntB_2	Manganese transport system membrane protein MntB
+NMIIIIOD_00234	gene	mntB_2
+NMIIIIOD_00235	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+NMIIIIOD_00235	gene	znuC_2
+NMIIIIOD_00236	CDS	troA	Periplasmic zinc-binding protein TroA
+NMIIIIOD_00236	gene	troA
+NMIIIIOD_00237	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+NMIIIIOD_00237	gene	lcfB
+NMIIIIOD_00238	CDS	hypothetical protein
+NMIIIIOD_00238	gene
+NMIIIIOD_00239	CDS	hypothetical protein
+NMIIIIOD_00239	gene
+NMIIIIOD_00240	CDS	hypothetical protein
+NMIIIIOD_00240	gene
+NMIIIIOD_00241	CDS	yxeP_1	3.-.-.-	putative hydrolase YxeP
+NMIIIIOD_00241	gene	yxeP_1
+NMIIIIOD_00242	CDS	yjiG	Inner membrane protein YjiG
+NMIIIIOD_00242	gene	yjiG
+NMIIIIOD_00243	CDS	hypothetical protein
+NMIIIIOD_00243	gene
+NMIIIIOD_00244	tRNA	tRNA-Gly(ccc)
+NMIIIIOD_00244	gene
+NMIIIIOD_00245	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+NMIIIIOD_00245	gene	purA
+NMIIIIOD_00246	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+NMIIIIOD_00246	gene	purB
+NMIIIIOD_00247	CDS	1.18.1.2	Ferredoxin--NADP reductase
+NMIIIIOD_00247	gene
+NMIIIIOD_00248	CDS	5.3.2.-	putative tautomerase
+NMIIIIOD_00248	gene
+NMIIIIOD_00249	CDS	mepA_1	Multidrug export protein MepA
+NMIIIIOD_00249	gene	mepA_1
+NMIIIIOD_00250	CDS	hopD2	3.1.3.48	Effector protein hopD2
+NMIIIIOD_00250	gene	hopD2
+NMIIIIOD_00251	CDS	hypothetical protein
+NMIIIIOD_00251	gene
+NMIIIIOD_00252	CDS	hypothetical protein
+NMIIIIOD_00252	gene
+NMIIIIOD_00253	CDS	cirA_2	Colicin I receptor
+NMIIIIOD_00253	gene	cirA_2
+NMIIIIOD_00254	CDS	hypothetical protein
+NMIIIIOD_00254	gene
+NMIIIIOD_00255	CDS	hypothetical protein
+NMIIIIOD_00255	gene
+NMIIIIOD_00256	CDS	hypothetical protein
+NMIIIIOD_00256	gene
+NMIIIIOD_00257	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+NMIIIIOD_00257	gene	siaM
+NMIIIIOD_00258	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+NMIIIIOD_00258	gene	apeA
+NMIIIIOD_00259	CDS	hypothetical protein
+NMIIIIOD_00259	gene
+NMIIIIOD_00260	CDS	gcdB	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+NMIIIIOD_00260	gene	gcdB
+NMIIIIOD_00261	CDS	rpoZ	2.7.7.6	DNA-directed RNA polymerase subunit omega
+NMIIIIOD_00261	gene	rpoZ
+NMIIIIOD_00262	CDS	coaBC	Coenzyme A biosynthesis bifunctional protein CoaBC
+NMIIIIOD_00262	gene	coaBC
+NMIIIIOD_00263	CDS	metK	2.5.1.6	S-adenosylmethionine synthase
+NMIIIIOD_00263	gene	metK
+NMIIIIOD_00264	CDS	priA	3.6.4.-	Primosomal protein N'
+NMIIIIOD_00264	gene	priA
+NMIIIIOD_00265	CDS	def	3.5.1.88	Peptide deformylase
+NMIIIIOD_00265	gene	def
+NMIIIIOD_00266	CDS	fmt	2.1.2.9	Methionyl-tRNA formyltransferase
+NMIIIIOD_00266	gene	fmt
+NMIIIIOD_00267	CDS	rsmB	2.1.1.176	Ribosomal RNA small subunit methyltransferase B
+NMIIIIOD_00267	gene	rsmB
+NMIIIIOD_00268	CDS	rlmN	2.1.1.192	putative dual-specificity RNA methyltransferase RlmN
+NMIIIIOD_00268	gene	rlmN
+NMIIIIOD_00269	CDS	stp	3.1.3.16	Serine/threonine phosphatase stp
+NMIIIIOD_00269	gene	stp
+NMIIIIOD_00270	CDS	prkC	2.7.11.1	Serine/threonine-protein kinase PrkC
+NMIIIIOD_00270	gene	prkC
+NMIIIIOD_00271	CDS	hypothetical protein
+NMIIIIOD_00271	gene
+NMIIIIOD_00272	CDS	yafQ	3.1.-.-	mRNA interferase YafQ
+NMIIIIOD_00272	gene	yafQ
+NMIIIIOD_00273	CDS	hypothetical protein
+NMIIIIOD_00273	gene
+NMIIIIOD_00274	CDS	hypothetical protein
+NMIIIIOD_00274	gene
+NMIIIIOD_00275	CDS	ycfH_1	3.1.-.-	putative metal-dependent hydrolase YcfH
+NMIIIIOD_00275	gene	ycfH_1
+NMIIIIOD_00276	CDS	hypothetical protein
+NMIIIIOD_00276	gene
+NMIIIIOD_00277	CDS	hypothetical protein
+NMIIIIOD_00277	gene
+NMIIIIOD_00278	CDS	hypothetical protein
+NMIIIIOD_00278	gene
+NMIIIIOD_00279	CDS	lon	3.4.21.53	Lon protease
+NMIIIIOD_00279	gene	lon
+NMIIIIOD_00280	CDS	hypothetical protein
+NMIIIIOD_00280	gene
+NMIIIIOD_00281	CDS	hypothetical protein
+NMIIIIOD_00281	gene
+NMIIIIOD_00282	CDS	putative ABC transporter ATP-binding protein
+NMIIIIOD_00282	gene
+NMIIIIOD_00283	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+NMIIIIOD_00283	gene
+NMIIIIOD_00284	CDS	fepC	Ferric enterobactin transport ATP-binding protein FepC
+NMIIIIOD_00284	gene	fepC
+NMIIIIOD_00285	CDS	hmuU_1	Hemin transport system permease protein HmuU
+NMIIIIOD_00285	gene	hmuU_1
+NMIIIIOD_00286	CDS	btuF_1	Vitamin B12-binding protein
+NMIIIIOD_00286	gene	btuF_1
+NMIIIIOD_00287	CDS	hypothetical protein
+NMIIIIOD_00287	gene
+NMIIIIOD_00288	CDS	hypothetical protein
+NMIIIIOD_00288	gene
+NMIIIIOD_00289	CDS	hypothetical protein
+NMIIIIOD_00289	gene
+NMIIIIOD_00290	CDS	hypothetical protein
+NMIIIIOD_00290	gene
+NMIIIIOD_00291	CDS	hypothetical protein
+NMIIIIOD_00291	gene
+NMIIIIOD_00292	CDS	hypothetical protein
+NMIIIIOD_00292	gene
+NMIIIIOD_00293	CDS	sttH	3.5.2.19	Streptothricin hydrolase
+NMIIIIOD_00293	gene	sttH
+NMIIIIOD_00294	CDS	uvrA_1	UvrABC system protein A
+NMIIIIOD_00294	gene	uvrA_1
+NMIIIIOD_00295	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+NMIIIIOD_00295	gene	bepA
+NMIIIIOD_00296	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+NMIIIIOD_00296	gene	dacB
+NMIIIIOD_00297	CDS	ftsL_1	Cell division protein FtsL
+NMIIIIOD_00297	gene	ftsL_1
+NMIIIIOD_00298	CDS	yugI	General stress protein 13
+NMIIIIOD_00298	gene	yugI
+NMIIIIOD_00299	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+NMIIIIOD_00299	gene	ppx_1
+NMIIIIOD_00300	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+NMIIIIOD_00300	gene	tilS
+NMIIIIOD_00301	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+NMIIIIOD_00301	gene	hpt
+NMIIIIOD_00302	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+NMIIIIOD_00302	gene	ftsH
+NMIIIIOD_00303	CDS	rplM_1	50S ribosomal protein L13
+NMIIIIOD_00303	gene	rplM_1
+NMIIIIOD_00304	CDS	rpsI_1	30S ribosomal protein S9
+NMIIIIOD_00304	gene	rpsI_1
+NMIIIIOD_00305	CDS	hypothetical protein
+NMIIIIOD_00305	gene
+NMIIIIOD_00306	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+NMIIIIOD_00306	gene
+NMIIIIOD_00307	CDS	hypothetical protein
+NMIIIIOD_00307	gene
+NMIIIIOD_00308	CDS	hypothetical protein
+NMIIIIOD_00308	gene
+NMIIIIOD_00309	CDS	hypothetical protein
+NMIIIIOD_00309	gene
+NMIIIIOD_00310	CDS	lyc	3.2.1.17	Autolytic lysozyme
+NMIIIIOD_00310	gene	lyc
+NMIIIIOD_00311	CDS	hypothetical protein
+NMIIIIOD_00311	gene
+NMIIIIOD_00312	CDS	hypothetical protein
+NMIIIIOD_00312	gene
+NMIIIIOD_00313	CDS	yidA	3.1.3.23	Sugar phosphatase YidA
+NMIIIIOD_00313	gene	yidA
+NMIIIIOD_00314	CDS	yvcJ	Nucleotide-binding protein YvcJ
+NMIIIIOD_00314	gene	yvcJ
+NMIIIIOD_00315	CDS	Gluconeogenesis factor
+NMIIIIOD_00315	gene
+NMIIIIOD_00316	CDS	whiA	Putative sporulation transcription regulator WhiA
+NMIIIIOD_00316	gene	whiA
+NMIIIIOD_00317	CDS	hypothetical protein
+NMIIIIOD_00317	gene
+NMIIIIOD_00318	CDS	hypothetical protein
+NMIIIIOD_00318	gene
+NMIIIIOD_00319	tRNA	tRNA-Thr(tgt)
+NMIIIIOD_00319	gene
+NMIIIIOD_00320	tRNA	tRNA-Tyr(gta)
+NMIIIIOD_00320	gene
+NMIIIIOD_00321	tRNA	tRNA-Met(cat)
+NMIIIIOD_00321	gene
+NMIIIIOD_00322	tRNA	tRNA-Thr(ggt)
+NMIIIIOD_00322	gene
+NMIIIIOD_00323	CDS	1.3.99.-	putative acyl-CoA dehydrogenase fadE25
+NMIIIIOD_00323	gene
+NMIIIIOD_00324	CDS	pheS	6.1.1.20	Phenylalanine--tRNA ligase alpha subunit
+NMIIIIOD_00324	gene	pheS
+NMIIIIOD_00325	CDS	pheT	6.1.1.20	Phenylalanine--tRNA ligase beta subunit
+NMIIIIOD_00325	gene	pheT
+NMIIIIOD_00326	CDS	speH	4.1.1.50	S-adenosylmethionine decarboxylase proenzyme
+NMIIIIOD_00326	gene	speH
+NMIIIIOD_00327	CDS	rplU	50S ribosomal protein L21
+NMIIIIOD_00327	gene	rplU
+NMIIIIOD_00328	CDS	hypothetical protein
+NMIIIIOD_00328	gene
+NMIIIIOD_00329	CDS	rpmA	50S ribosomal protein L27
+NMIIIIOD_00329	gene	rpmA
+NMIIIIOD_00330	CDS	hypothetical protein
+NMIIIIOD_00330	gene
+NMIIIIOD_00331	tRNA	tRNA-Ser(cga)
+NMIIIIOD_00331	gene
+NMIIIIOD_00332	CDS	tadA	3.5.4.33	tRNA-specific adenosine deaminase
+NMIIIIOD_00332	gene	tadA
+NMIIIIOD_00333	CDS	hypothetical protein
+NMIIIIOD_00333	gene
+NMIIIIOD_00334	CDS	rplX	50S ribosomal protein L24
+NMIIIIOD_00334	gene	rplX
+NMIIIIOD_00335	CDS	rplN	50S ribosomal protein L14
+NMIIIIOD_00335	gene	rplN
+NMIIIIOD_00336	CDS	rpsQ	30S ribosomal protein S17
+NMIIIIOD_00336	gene	rpsQ
+NMIIIIOD_00337	CDS	rpmC	50S ribosomal protein L29
+NMIIIIOD_00337	gene	rpmC
+NMIIIIOD_00338	CDS	rplP	50S ribosomal protein L16
+NMIIIIOD_00338	gene	rplP
+NMIIIIOD_00339	CDS	rpsC	30S ribosomal protein S3
+NMIIIIOD_00339	gene	rpsC
+NMIIIIOD_00340	CDS	rplV	50S ribosomal protein L22
+NMIIIIOD_00340	gene	rplV
+NMIIIIOD_00341	CDS	rpsS	30S ribosomal protein S19
+NMIIIIOD_00341	gene	rpsS
+NMIIIIOD_00342	CDS	rplB	50S ribosomal protein L2
+NMIIIIOD_00342	gene	rplB
+NMIIIIOD_00343	CDS	rplW	50S ribosomal protein L23
+NMIIIIOD_00343	gene	rplW
+NMIIIIOD_00344	CDS	rplD	50S ribosomal protein L4
+NMIIIIOD_00344	gene	rplD
+NMIIIIOD_00345	CDS	rplC	50S ribosomal protein L3
+NMIIIIOD_00345	gene	rplC
+NMIIIIOD_00346	CDS	rpsJ	30S ribosomal protein S10
+NMIIIIOD_00346	gene	rpsJ
+NMIIIIOD_00347	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+NMIIIIOD_00347	gene	gyrB
+NMIIIIOD_00348	CDS	pbpF_1	Penicillin-binding protein 1F
+NMIIIIOD_00348	gene	pbpF_1
+NMIIIIOD_00349	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+NMIIIIOD_00349	gene	dcuB
+NMIIIIOD_00350	CDS	cadA_2	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+NMIIIIOD_00350	gene	cadA_2
+NMIIIIOD_00351	CDS	hypothetical protein
+NMIIIIOD_00351	gene
+NMIIIIOD_00352	CDS	hypothetical protein
+NMIIIIOD_00352	gene
+NMIIIIOD_00353	CDS	hypothetical protein
+NMIIIIOD_00353	gene
+NMIIIIOD_00354	CDS	hypothetical protein
+NMIIIIOD_00354	gene
+NMIIIIOD_00355	CDS	sdpR	Transcriptional repressor SdpR
+NMIIIIOD_00355	gene	sdpR
+NMIIIIOD_00356	CDS	hypothetical protein
+NMIIIIOD_00356	gene
+NMIIIIOD_00357	CDS	dinB	2.7.7.7	DNA polymerase IV
+NMIIIIOD_00357	gene	dinB
+NMIIIIOD_00358	CDS	pepT	3.4.11.4	Peptidase T
+NMIIIIOD_00358	gene	pepT
+NMIIIIOD_00359	CDS	hypothetical protein
+NMIIIIOD_00359	gene
+NMIIIIOD_00360	CDS	hypothetical protein
+NMIIIIOD_00360	gene
+NMIIIIOD_00361	CDS	hypothetical protein
+NMIIIIOD_00361	gene
+NMIIIIOD_00362	CDS	hypothetical protein
+NMIIIIOD_00362	gene
+NMIIIIOD_00363	CDS	hypothetical protein
+NMIIIIOD_00363	gene
+NMIIIIOD_00364	CDS	hypothetical protein
+NMIIIIOD_00364	gene
+NMIIIIOD_00365	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+NMIIIIOD_00365	gene	mggB
+NMIIIIOD_00366	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+NMIIIIOD_00366	gene
+NMIIIIOD_00367	CDS	hypothetical protein
+NMIIIIOD_00367	gene
+NMIIIIOD_00368	CDS	hypothetical protein
+NMIIIIOD_00368	gene
+NMIIIIOD_00369	CDS	hypothetical protein
+NMIIIIOD_00369	gene
+NMIIIIOD_00370	CDS	hypothetical protein
+NMIIIIOD_00370	gene
+NMIIIIOD_00371	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+NMIIIIOD_00371	gene	rsmG
+NMIIIIOD_00372	CDS	hypothetical protein
+NMIIIIOD_00372	gene
+NMIIIIOD_00373	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+NMIIIIOD_00373	gene	proA
+NMIIIIOD_00374	CDS	ykoD_1	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+NMIIIIOD_00374	gene	ykoD_1
+NMIIIIOD_00375	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+NMIIIIOD_00375	gene	ecfT_1
+NMIIIIOD_00376	CDS	hypothetical protein
+NMIIIIOD_00376	gene
+NMIIIIOD_00377	CDS	pchR	Regulatory protein PchR
+NMIIIIOD_00377	gene	pchR
+NMIIIIOD_00378	CDS	yfbR_1	3.1.3.89	5'-deoxynucleotidase YfbR
+NMIIIIOD_00378	gene	yfbR_1
+NMIIIIOD_00379	CDS	mepA_2	Multidrug export protein MepA
+NMIIIIOD_00379	gene	mepA_2
+NMIIIIOD_00380	CDS	hypothetical protein
+NMIIIIOD_00380	gene
+NMIIIIOD_00381	CDS	hypothetical protein
+NMIIIIOD_00381	gene
+NMIIIIOD_00382	CDS	hypothetical protein
+NMIIIIOD_00382	gene
+NMIIIIOD_00383	CDS	hypothetical protein
+NMIIIIOD_00383	gene
+NMIIIIOD_00384	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+NMIIIIOD_00384	gene	ulaF
+NMIIIIOD_00385	CDS	hypothetical protein
+NMIIIIOD_00385	gene
+NMIIIIOD_00386	CDS	hypothetical protein
+NMIIIIOD_00386	gene
+NMIIIIOD_00387	CDS	mscL	Large-conductance mechanosensitive channel
+NMIIIIOD_00387	gene	mscL
+NMIIIIOD_00388	tRNA	tRNA-Leu(tag)
+NMIIIIOD_00388	gene
+NMIIIIOD_00389	CDS	hypothetical protein
+NMIIIIOD_00389	gene
+NMIIIIOD_00390	CDS	hypothetical protein
+NMIIIIOD_00390	gene
+NMIIIIOD_00391	CDS	hypothetical protein
+NMIIIIOD_00391	gene
+NMIIIIOD_00392	CDS	hypothetical protein
+NMIIIIOD_00392	gene
+NMIIIIOD_00393	CDS	ziaR_2	Transcriptional repressor SmtB 
+NMIIIIOD_00393	gene	ziaR_2
+NMIIIIOD_00394	CDS	hypothetical protein
+NMIIIIOD_00394	gene
+NMIIIIOD_00395	CDS	hypothetical protein
+NMIIIIOD_00395	gene
+NMIIIIOD_00396	CDS	hypothetical protein
+NMIIIIOD_00396	gene
+NMIIIIOD_00397	CDS	hypothetical protein
+NMIIIIOD_00397	gene
+NMIIIIOD_00398	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+NMIIIIOD_00398	gene	gyrA
+NMIIIIOD_00399	CDS	hypothetical protein
+NMIIIIOD_00399	gene
+NMIIIIOD_00400	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+NMIIIIOD_00400	gene	cpdA_1
+NMIIIIOD_00401	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+NMIIIIOD_00401	gene	mutY
+NMIIIIOD_00402	CDS	hypothetical protein
+NMIIIIOD_00402	gene
+NMIIIIOD_00403	CDS	hypothetical protein
+NMIIIIOD_00403	gene
+NMIIIIOD_00404	CDS	recF_2	DNA replication and repair protein RecF
+NMIIIIOD_00404	gene	recF_2
+NMIIIIOD_00405	CDS	hypothetical protein
+NMIIIIOD_00405	gene
+NMIIIIOD_00406	CDS	dnaN	2.7.7.7	DNA polymerase III subunit beta
+NMIIIIOD_00406	gene	dnaN
+NMIIIIOD_00407	CDS	dnaA	Chromosomal replication initiator protein DnaA
+NMIIIIOD_00407	gene	dnaA
+NMIIIIOD_00408	tRNA	tRNA-Trp(cca)
+NMIIIIOD_00408	gene
+NMIIIIOD_00409	tRNA	tRNA-Arg(acg)
+NMIIIIOD_00409	gene
+NMIIIIOD_00410	CDS	hypothetical protein
+NMIIIIOD_00410	gene
+NMIIIIOD_00411	CDS	hypothetical protein
+NMIIIIOD_00411	gene
+NMIIIIOD_00412	CDS	yeeO	putative FMN/FAD exporter YeeO
+NMIIIIOD_00412	gene	yeeO
+NMIIIIOD_00413	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+NMIIIIOD_00413	gene	yfkO
+NMIIIIOD_00414	CDS	hypothetical protein
+NMIIIIOD_00414	gene
+NMIIIIOD_00415	CDS	hypothetical protein
+NMIIIIOD_00415	gene
+NMIIIIOD_00416	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+NMIIIIOD_00416	gene	gloA
+NMIIIIOD_00417	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+NMIIIIOD_00417	gene	tcdA
+NMIIIIOD_00418	CDS	hypothetical protein
+NMIIIIOD_00418	gene
+NMIIIIOD_00419	CDS	hypothetical protein
+NMIIIIOD_00419	gene
+NMIIIIOD_00420	CDS	hypothetical protein
+NMIIIIOD_00420	gene
+NMIIIIOD_00421	CDS	hypothetical protein
+NMIIIIOD_00421	gene
+NMIIIIOD_00422	CDS	hypothetical protein
+NMIIIIOD_00422	gene
+NMIIIIOD_00423	CDS	hypothetical protein
+NMIIIIOD_00423	gene
+NMIIIIOD_00424	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+NMIIIIOD_00424	gene	rluC
+NMIIIIOD_00425	CDS	hypothetical protein
+NMIIIIOD_00425	gene
+NMIIIIOD_00426	CDS	hypothetical protein
+NMIIIIOD_00426	gene
+NMIIIIOD_00427	CDS	hypothetical protein
+NMIIIIOD_00427	gene
+NMIIIIOD_00428	CDS	hypothetical protein
+NMIIIIOD_00428	gene
+NMIIIIOD_00429	CDS	hypothetical protein
+NMIIIIOD_00429	gene
+NMIIIIOD_00430	CDS	hypothetical protein
+NMIIIIOD_00430	gene
+NMIIIIOD_00431	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+NMIIIIOD_00431	gene	thiD
+NMIIIIOD_00432	CDS	yfbR_2	3.1.3.89	5'-deoxynucleotidase YfbR
+NMIIIIOD_00432	gene	yfbR_2
+NMIIIIOD_00433	CDS	hypothetical protein
+NMIIIIOD_00433	gene
+NMIIIIOD_00434	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+NMIIIIOD_00434	gene	rlmCD
+NMIIIIOD_00435	CDS	hypothetical protein
+NMIIIIOD_00435	gene
+NMIIIIOD_00436	CDS	hypothetical protein
+NMIIIIOD_00436	gene
+NMIIIIOD_00437	CDS	menG	2.1.1.163	Demethylmenaquinone methyltransferase
+NMIIIIOD_00437	gene	menG
+NMIIIIOD_00438	CDS	hypothetical protein
+NMIIIIOD_00438	gene
+NMIIIIOD_00439	CDS	hypothetical protein
+NMIIIIOD_00439	gene
+NMIIIIOD_00440	CDS	3.6.-.-	putative GTPase
+NMIIIIOD_00440	gene
+NMIIIIOD_00441	CDS	scpA_2	5.4.99.2	Methylmalonyl-CoA mutase
+NMIIIIOD_00441	gene	scpA_2
+NMIIIIOD_00442	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+NMIIIIOD_00442	gene	mutB_1
+NMIIIIOD_00443	CDS	cat1	2.8.3.-	Succinyl-CoA:coenzyme A transferase
+NMIIIIOD_00443	gene	cat1
+NMIIIIOD_00444	CDS	hypothetical protein
+NMIIIIOD_00444	gene
+NMIIIIOD_00445	CDS	hypothetical protein
+NMIIIIOD_00445	gene
+NMIIIIOD_00446	CDS	hypothetical protein
+NMIIIIOD_00446	gene
+NMIIIIOD_00447	CDS	hypothetical protein
+NMIIIIOD_00447	gene
+NMIIIIOD_00448	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+NMIIIIOD_00448	gene	clpY
+NMIIIIOD_00449	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+NMIIIIOD_00449	gene	hslV
+NMIIIIOD_00450	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+NMIIIIOD_00450	gene	trmFO
+NMIIIIOD_00451	CDS	topA	5.99.1.2	DNA topoisomerase 1
+NMIIIIOD_00451	gene	topA
+NMIIIIOD_00452	CDS	dprA	DNA processing protein DprA
+NMIIIIOD_00452	gene	dprA
+NMIIIIOD_00453	CDS	comM	Competence protein ComM
+NMIIIIOD_00453	gene	comM
+NMIIIIOD_00454	CDS	hypothetical protein
+NMIIIIOD_00454	gene
+NMIIIIOD_00455	CDS	hypothetical protein
+NMIIIIOD_00455	gene
+NMIIIIOD_00456	CDS	pyrG	6.3.4.2	CTP synthase
+NMIIIIOD_00456	gene	pyrG
+NMIIIIOD_00457	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+NMIIIIOD_00457	gene	argS
+NMIIIIOD_00458	CDS	hypothetical protein
+NMIIIIOD_00458	gene
+NMIIIIOD_00459	CDS	zupT	Zinc transporter ZupT
+NMIIIIOD_00459	gene	zupT
+NMIIIIOD_00460	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+NMIIIIOD_00460	gene	esiB_1
+NMIIIIOD_00461	CDS	slpA_1	S-layer protein SlpA
+NMIIIIOD_00461	gene	slpA_1
+NMIIIIOD_00462	CDS	glnP_1	Glutamine transport system permease protein GlnP
+NMIIIIOD_00462	gene	glnP_1
+NMIIIIOD_00463	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+NMIIIIOD_00463	gene	glnQ_1
+NMIIIIOD_00464	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+NMIIIIOD_00464	gene	pgcA
+NMIIIIOD_00465	CDS	galE_1	5.1.3.2	UDP-glucose 4-epimerase
+NMIIIIOD_00465	gene	galE_1
+NMIIIIOD_00466	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+NMIIIIOD_00466	gene	gtaB
+NMIIIIOD_00467	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+NMIIIIOD_00467	gene	ugtP
+NMIIIIOD_00468	CDS	hypothetical protein
+NMIIIIOD_00468	gene
+NMIIIIOD_00469	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+NMIIIIOD_00469	gene	purF_2
+NMIIIIOD_00470	CDS	hypothetical protein
+NMIIIIOD_00470	gene
+NMIIIIOD_00471	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+NMIIIIOD_00471	gene	rpoB
+NMIIIIOD_00472	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+NMIIIIOD_00472	gene	rpoC
+NMIIIIOD_00473	CDS	hypothetical protein
+NMIIIIOD_00473	gene
+NMIIIIOD_00474	CDS	hypothetical protein
+NMIIIIOD_00474	gene
+NMIIIIOD_00475	CDS	fhaC	Filamentous hemagglutinin transporter protein FhaC
+NMIIIIOD_00475	gene	fhaC
+NMIIIIOD_00476	CDS	ftsE	Cell division ATP-binding protein FtsE
+NMIIIIOD_00476	gene	ftsE
+NMIIIIOD_00477	CDS	dxs	2.2.1.7	1-deoxy-D-xylulose-5-phosphate synthase
+NMIIIIOD_00477	gene	dxs
+NMIIIIOD_00478	CDS	tktA	2.2.1.1	Transketolase 1
+NMIIIIOD_00478	gene	tktA
+NMIIIIOD_00479	CDS	hypothetical protein
+NMIIIIOD_00479	gene
+NMIIIIOD_00480	CDS	hypothetical protein
+NMIIIIOD_00480	gene
+NMIIIIOD_00481	CDS	prfB	Peptide chain release factor 2
+NMIIIIOD_00481	gene	prfB
+NMIIIIOD_00482	CDS	secA	Protein translocase subunit SecA
+NMIIIIOD_00482	gene	secA
+NMIIIIOD_00483	CDS	cirA_3	Colicin I receptor
+NMIIIIOD_00483	gene	cirA_3
+NMIIIIOD_00484	CDS	fecB	Fe(3+) dicitrate-binding periplasmic protein
+NMIIIIOD_00484	gene	fecB
+NMIIIIOD_00485	CDS	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+NMIIIIOD_00485	gene
+NMIIIIOD_00486	CDS	hypothetical protein
+NMIIIIOD_00486	gene
+NMIIIIOD_00487	CDS	hypothetical protein
+NMIIIIOD_00487	gene
+NMIIIIOD_00488	CDS	yicL	putative inner membrane transporter YicL
+NMIIIIOD_00488	gene	yicL
+NMIIIIOD_00489	CDS	lepA_1	3.6.5.-	Elongation factor 4
+NMIIIIOD_00489	gene	lepA_1
+NMIIIIOD_00490	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+NMIIIIOD_00490	gene	pth
+NMIIIIOD_00491	CDS	tmk	2.7.4.9	Thymidylate kinase
+NMIIIIOD_00491	gene	tmk
+NMIIIIOD_00492	CDS	ribD	Riboflavin biosynthesis protein RibD
+NMIIIIOD_00492	gene	ribD
+NMIIIIOD_00493	CDS	ribE	2.5.1.9	Riboflavin synthase
+NMIIIIOD_00493	gene	ribE
+NMIIIIOD_00494	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+NMIIIIOD_00494	gene	ribBA
+NMIIIIOD_00495	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+NMIIIIOD_00495	gene	ribH
+NMIIIIOD_00496	CDS	hypothetical protein
+NMIIIIOD_00496	gene
+NMIIIIOD_00497	CDS	hypothetical protein
+NMIIIIOD_00497	gene
+NMIIIIOD_00498	CDS	folP	2.5.1.15	Dihydropteroate synthase
+NMIIIIOD_00498	gene	folP
+NMIIIIOD_00499	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+NMIIIIOD_00499	gene	folB
+NMIIIIOD_00500	CDS	sulD	Bifunctional folate synthesis protein
+NMIIIIOD_00500	gene	sulD
+NMIIIIOD_00501	CDS	ata_1	Adhesin Ata autotransporter
+NMIIIIOD_00501	gene	ata_1
+NMIIIIOD_00502	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+NMIIIIOD_00502	gene	korA
+NMIIIIOD_00503	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+NMIIIIOD_00503	gene	korB
+NMIIIIOD_00504	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+NMIIIIOD_00504	gene	esiB_2
+NMIIIIOD_00505	CDS	yigZ	IMPACT family member YigZ
+NMIIIIOD_00505	gene	yigZ
+NMIIIIOD_00506	CDS	glf	5.4.99.9	UDP-galactopyranose mutase
+NMIIIIOD_00506	gene	glf
+NMIIIIOD_00507	CDS	gmhA_1	5.3.1.28	Phosphoheptose isomerase
+NMIIIIOD_00507	gene	gmhA_1
+NMIIIIOD_00508	CDS	galE_2	5.1.3.2	UDP-glucose 4-epimerase
+NMIIIIOD_00508	gene	galE_2
+NMIIIIOD_00509	CDS	gmhB_1	3.1.3.83	D-glycero-alpha-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+NMIIIIOD_00509	gene	gmhB_1
+NMIIIIOD_00510	CDS	hddA	2.7.1.168	D-glycero-alpha-D-manno-heptose 7-phosphate kinase
+NMIIIIOD_00510	gene	hddA
+NMIIIIOD_00511	CDS	cugP	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+NMIIIIOD_00511	gene	cugP
+NMIIIIOD_00512	CDS	gumD	2.7.8.31	UDP-glucose:undecaprenyl-phosphate glucose-1-phosphate transferase
+NMIIIIOD_00512	gene	gumD
+NMIIIIOD_00513	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+NMIIIIOD_00513	gene	pfkA
+NMIIIIOD_00514	CDS	hypothetical protein
+NMIIIIOD_00514	gene
+NMIIIIOD_00515	CDS	hypothetical protein
+NMIIIIOD_00515	gene
+NMIIIIOD_00516	CDS	futA1_1	Iron uptake protein A1
+NMIIIIOD_00516	gene	futA1_1
+NMIIIIOD_00517	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+NMIIIIOD_00517	gene	gndA
+NMIIIIOD_00518	CDS	hypothetical protein
+NMIIIIOD_00518	gene
+NMIIIIOD_00519	CDS	adh_1	1.1.1.1	Alcohol dehydrogenase
+NMIIIIOD_00519	gene	adh_1
+NMIIIIOD_00520	CDS	opuCB	Carnitine transport permease protein OpuCB
+NMIIIIOD_00520	gene	opuCB
+NMIIIIOD_00521	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+NMIIIIOD_00521	gene	opuBA_1
+NMIIIIOD_00522	CDS	hypothetical protein
+NMIIIIOD_00522	gene
+NMIIIIOD_00523	CDS	prfC	Peptide chain release factor 3
+NMIIIIOD_00523	gene	prfC
+NMIIIIOD_00524	CDS	hypothetical protein
+NMIIIIOD_00524	gene
+NMIIIIOD_00525	CDS	hypothetical protein
+NMIIIIOD_00525	gene
+NMIIIIOD_00526	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+NMIIIIOD_00526	gene	dnaE
+NMIIIIOD_00527	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+NMIIIIOD_00527	gene	carD
+NMIIIIOD_00528	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+NMIIIIOD_00528	gene	carE
+NMIIIIOD_00529	CDS	dat	2.6.1.21	D-alanine aminotransferase
+NMIIIIOD_00529	gene	dat
+NMIIIIOD_00530	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+NMIIIIOD_00530	gene	ruvC
+NMIIIIOD_00531	CDS	potE_1	Putrescine transporter PotE
+NMIIIIOD_00531	gene	potE_1
+NMIIIIOD_00532	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+NMIIIIOD_00532	gene	speF_2
+NMIIIIOD_00533	CDS	hypothetical protein
+NMIIIIOD_00533	gene
+NMIIIIOD_00534	CDS	lysS_1	6.1.1.6	Lysine--tRNA ligase
+NMIIIIOD_00534	gene	lysS_1
+NMIIIIOD_00535	CDS	hypothetical protein
+NMIIIIOD_00535	gene
+NMIIIIOD_00536	CDS	hypothetical protein
+NMIIIIOD_00536	gene
+NMIIIIOD_00537	CDS	hypothetical protein
+NMIIIIOD_00537	gene
+NMIIIIOD_00538	CDS	hypothetical protein
+NMIIIIOD_00538	gene
+NMIIIIOD_00539	CDS	hypothetical protein
+NMIIIIOD_00539	gene
+NMIIIIOD_00540	CDS	hypothetical protein
+NMIIIIOD_00540	gene
+NMIIIIOD_00541	CDS	hypothetical protein
+NMIIIIOD_00541	gene
+NMIIIIOD_00542	CDS	hypothetical protein
+NMIIIIOD_00542	gene
+NMIIIIOD_00543	CDS	hypothetical protein
+NMIIIIOD_00543	gene
+NMIIIIOD_00544	CDS	hypothetical protein
+NMIIIIOD_00544	gene
+NMIIIIOD_00545	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+NMIIIIOD_00545	gene	bcrC
+NMIIIIOD_00546	CDS	hypothetical protein
+NMIIIIOD_00546	gene
+NMIIIIOD_00547	CDS	hypothetical protein
+NMIIIIOD_00547	gene
+NMIIIIOD_00548	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+NMIIIIOD_00548	gene	oppF_2
+NMIIIIOD_00549	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+NMIIIIOD_00549	gene	oppD_1
+NMIIIIOD_00550	CDS	appA_1	Oligopeptide-binding protein AppA
+NMIIIIOD_00550	gene	appA_1
+NMIIIIOD_00551	rRNA	5S ribosomal RNA
+NMIIIIOD_00551	gene
+NMIIIIOD_00552	CDS	slpA_2	S-layer protein SlpA
+NMIIIIOD_00552	gene	slpA_2
+NMIIIIOD_00553	CDS	slpA_3	S-layer protein SlpA
+NMIIIIOD_00553	gene	slpA_3
+NMIIIIOD_00554	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+NMIIIIOD_00554	gene	guaB_1
+NMIIIIOD_00555	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+NMIIIIOD_00555	gene	livH
+NMIIIIOD_00556	CDS	hypothetical protein
+NMIIIIOD_00556	gene
+NMIIIIOD_00557	CDS	trkA	Trk system potassium uptake protein TrkA
+NMIIIIOD_00557	gene	trkA
+NMIIIIOD_00558	CDS	trkH	Trk system potassium uptake protein TrkH
+NMIIIIOD_00558	gene	trkH
+NMIIIIOD_00559	CDS	htpX_1	3.4.24.-	Protease HtpX 
+NMIIIIOD_00559	gene	htpX_1
+NMIIIIOD_00560	CDS	hypothetical protein
+NMIIIIOD_00560	gene
+NMIIIIOD_00561	CDS	mreB_1	Rod shape-determining protein MreB
+NMIIIIOD_00561	gene	mreB_1
+NMIIIIOD_00562	CDS	mreC	Cell shape-determining protein MreC
+NMIIIIOD_00562	gene	mreC
+NMIIIIOD_00563	CDS	hypothetical protein
+NMIIIIOD_00563	gene
+NMIIIIOD_00564	CDS	mrdA	3.4.16.4	Peptidoglycan D,D-transpeptidase MrdA
+NMIIIIOD_00564	gene	mrdA
+NMIIIIOD_00565	CDS	minD	Septum site-determining protein MinD
+NMIIIIOD_00565	gene	minD
+NMIIIIOD_00566	CDS	mrdB	2.4.1.129	Peptidoglycan glycosyltransferase MrdB
+NMIIIIOD_00566	gene	mrdB
+NMIIIIOD_00567	CDS	hypothetical protein
+NMIIIIOD_00567	gene
+NMIIIIOD_00568	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+NMIIIIOD_00568	gene	dnaC
+NMIIIIOD_00569	CDS	lon2	3.4.21.53	Lon protease 2
+NMIIIIOD_00569	gene	lon2
+NMIIIIOD_00570	CDS	hypothetical protein
+NMIIIIOD_00570	gene
+NMIIIIOD_00571	CDS	hypothetical protein
+NMIIIIOD_00571	gene
+NMIIIIOD_00572	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+NMIIIIOD_00572	gene	bioF
+NMIIIIOD_00573	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+NMIIIIOD_00573	gene	bioW
+NMIIIIOD_00574	CDS	hypothetical protein
+NMIIIIOD_00574	gene
+NMIIIIOD_00575	CDS	hypothetical protein
+NMIIIIOD_00575	gene
+NMIIIIOD_00576	CDS	alsT_2	Amino-acid carrier protein AlsT
+NMIIIIOD_00576	gene	alsT_2
+NMIIIIOD_00577	CDS	alsT_3	Amino-acid carrier protein AlsT
+NMIIIIOD_00577	gene	alsT_3
+NMIIIIOD_00578	CDS	hypothetical protein
+NMIIIIOD_00578	gene
+NMIIIIOD_00579	CDS	alsT_4	Amino-acid carrier protein AlsT
+NMIIIIOD_00579	gene	alsT_4
+NMIIIIOD_00580	CDS	ideR	Iron-dependent repressor IdeR
+NMIIIIOD_00580	gene	ideR
+NMIIIIOD_00581	CDS	hypothetical protein
+NMIIIIOD_00581	gene
+NMIIIIOD_00582	CDS	hypothetical protein
+NMIIIIOD_00582	gene
+NMIIIIOD_00583	CDS	hypothetical protein
+NMIIIIOD_00583	gene
+NMIIIIOD_00584	CDS	hypothetical protein
+NMIIIIOD_00584	gene
+NMIIIIOD_00585	CDS	hypothetical protein
+NMIIIIOD_00585	gene
+NMIIIIOD_00586	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+NMIIIIOD_00586	gene	clcA
+NMIIIIOD_00587	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+NMIIIIOD_00587	gene	fchA
+NMIIIIOD_00588	CDS	cbiK	4.99.1.3	Sirohydrochlorin cobaltochelatase
+NMIIIIOD_00588	gene	cbiK
+NMIIIIOD_00589	CDS	isdE	High-affinity heme uptake system protein IsdE
+NMIIIIOD_00589	gene	isdE
+NMIIIIOD_00590	CDS	yusV	putative siderophore transport system ATP-binding protein YusV
+NMIIIIOD_00590	gene	yusV
+NMIIIIOD_00591	CDS	hmuU_2	Hemin transport system permease protein HmuU
+NMIIIIOD_00591	gene	hmuU_2
+NMIIIIOD_00592	CDS	cbiC	5.4.99.60	Cobalt-precorrin-8 methylmutase
+NMIIIIOD_00592	gene	cbiC
+NMIIIIOD_00593	CDS	cbiJ	1.3.1.106	Cobalt-precorrin-6A reductase
+NMIIIIOD_00593	gene	cbiJ
+NMIIIIOD_00594	CDS	cbiH	2.1.1.-	putative cobalt-factor III C(17)-methyltransferase
+NMIIIIOD_00594	gene	cbiH
+NMIIIIOD_00595	CDS	cbiG	3.7.1.12	Cobalt-precorrin-5A hydrolase
+NMIIIIOD_00595	gene	cbiG
+NMIIIIOD_00596	CDS	cbiF	2.1.1.271	Cobalt-precorrin-4 C(11)-methyltransferase
+NMIIIIOD_00596	gene	cbiF
+NMIIIIOD_00597	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+NMIIIIOD_00597	gene	cbiT
+NMIIIIOD_00598	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+NMIIIIOD_00598	gene	miaB
+NMIIIIOD_00599	CDS	hypothetical protein
+NMIIIIOD_00599	gene
+NMIIIIOD_00600	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+NMIIIIOD_00600	gene	murB_1
+NMIIIIOD_00601	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+NMIIIIOD_00601	gene	fumC
+NMIIIIOD_00602	CDS	dnaX_1	2.7.7.7	DNA polymerase III subunit tau
+NMIIIIOD_00602	gene	dnaX_1
+NMIIIIOD_00603	CDS	copZ	Copper chaperone CopZ
+NMIIIIOD_00603	gene	copZ
+NMIIIIOD_00604	CDS	mdtN	Multidrug resistance protein MdtN
+NMIIIIOD_00604	gene	mdtN
+NMIIIIOD_00605	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+NMIIIIOD_00605	gene	ybhF
+NMIIIIOD_00606	CDS	ybhS	Inner membrane transport permease YbhS
+NMIIIIOD_00606	gene	ybhS
+NMIIIIOD_00607	CDS	ybhR	Inner membrane transport permease YbhR
+NMIIIIOD_00607	gene	ybhR
+NMIIIIOD_00608	CDS	yttP	putative HTH-type transcriptional regulator YttP
+NMIIIIOD_00608	gene	yttP
+NMIIIIOD_00609	CDS	hypothetical protein
+NMIIIIOD_00609	gene
+NMIIIIOD_00610	CDS	hypothetical protein
+NMIIIIOD_00610	gene
+NMIIIIOD_00611	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+NMIIIIOD_00611	gene	bacC
+NMIIIIOD_00612	CDS	hypothetical protein
+NMIIIIOD_00612	gene
+NMIIIIOD_00613	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+NMIIIIOD_00613	gene	ghrB
+NMIIIIOD_00614	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+NMIIIIOD_00614	gene	lysN
+NMIIIIOD_00615	CDS	ribF	Riboflavin biosynthesis protein RibF
+NMIIIIOD_00615	gene	ribF
+NMIIIIOD_00616	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+NMIIIIOD_00616	gene	truB
+NMIIIIOD_00617	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+NMIIIIOD_00617	gene	nrnA
+NMIIIIOD_00618	CDS	rbfA	Ribosome-binding factor A
+NMIIIIOD_00618	gene	rbfA
+NMIIIIOD_00619	CDS	infB	Translation initiation factor IF-2
+NMIIIIOD_00619	gene	infB
+NMIIIIOD_00620	CDS	hypothetical protein
+NMIIIIOD_00620	gene
+NMIIIIOD_00621	CDS	hypothetical protein
+NMIIIIOD_00621	gene
+NMIIIIOD_00622	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+NMIIIIOD_00622	gene	dgt
+NMIIIIOD_00623	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+NMIIIIOD_00623	gene	menH
+NMIIIIOD_00624	CDS	tetA	Tetracycline resistance protein, class B
+NMIIIIOD_00624	gene	tetA
+NMIIIIOD_00625	CDS	hypothetical protein
+NMIIIIOD_00625	gene
+NMIIIIOD_00626	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+NMIIIIOD_00626	gene	aldA
+NMIIIIOD_00627	CDS	3.4.21.-	putative peptidase
+NMIIIIOD_00627	gene
+NMIIIIOD_00628	CDS	glnH_1	Glutamine-binding periplasmic protein
+NMIIIIOD_00628	gene	glnH_1
+NMIIIIOD_00629	CDS	sufC	Vegetative protein 296
+NMIIIIOD_00629	gene	sufC
+NMIIIIOD_00630	CDS	sufB	FeS cluster assembly protein SufB
+NMIIIIOD_00630	gene	sufB
+NMIIIIOD_00631	CDS	sufD	FeS cluster assembly protein SufD
+NMIIIIOD_00631	gene	sufD
+NMIIIIOD_00632	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+NMIIIIOD_00632	gene	sufS
+NMIIIIOD_00633	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+NMIIIIOD_00633	gene	sufU
+NMIIIIOD_00634	CDS	hypothetical protein
+NMIIIIOD_00634	gene
+NMIIIIOD_00635	CDS	hypothetical protein
+NMIIIIOD_00635	gene
+NMIIIIOD_00636	CDS	hypothetical protein
+NMIIIIOD_00636	gene
+NMIIIIOD_00637	CDS	hypothetical protein
+NMIIIIOD_00637	gene
+NMIIIIOD_00638	CDS	hypothetical protein
+NMIIIIOD_00638	gene
+NMIIIIOD_00639	CDS	rplM_2	50S ribosomal protein L13
+NMIIIIOD_00639	gene	rplM_2
+NMIIIIOD_00640	CDS	rpsI_2	30S ribosomal protein S9
+NMIIIIOD_00640	gene	rpsI_2
+NMIIIIOD_00641	CDS	hypothetical protein
+NMIIIIOD_00641	gene
+NMIIIIOD_00642	CDS	cwlS	3.4.19.11	D-gamma-glutamyl-meso-diaminopimelic acid endopeptidase CwlS
+NMIIIIOD_00642	gene	cwlS
+NMIIIIOD_00643	CDS	hypothetical protein
+NMIIIIOD_00643	gene
+NMIIIIOD_00644	CDS	hypothetical protein
+NMIIIIOD_00644	gene
+NMIIIIOD_00645	CDS	hypothetical protein
+NMIIIIOD_00645	gene
+NMIIIIOD_00646	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+NMIIIIOD_00646	gene	gsiD_1
+NMIIIIOD_00647	CDS	gsiC	Glutathione transport system permease protein GsiC
+NMIIIIOD_00647	gene	gsiC
+NMIIIIOD_00648	CDS	hypothetical protein
+NMIIIIOD_00648	gene
+NMIIIIOD_00649	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+NMIIIIOD_00649	gene	livF
+NMIIIIOD_00650	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+NMIIIIOD_00650	gene	opuBA_2
+NMIIIIOD_00651	CDS	hypothetical protein
+NMIIIIOD_00651	gene
+NMIIIIOD_00652	CDS	fecE	Fe(3+) dicitrate transport ATP-binding protein FecE
+NMIIIIOD_00652	gene	fecE
+NMIIIIOD_00653	CDS	hmuU_3	Hemin transport system permease protein HmuU
+NMIIIIOD_00653	gene	hmuU_3
+NMIIIIOD_00654	CDS	fcuA_1	Ferrichrome receptor FcuA
+NMIIIIOD_00654	gene	fcuA_1
+NMIIIIOD_00655	CDS	fcuA_2	Ferrichrome receptor FcuA
+NMIIIIOD_00655	gene	fcuA_2
+NMIIIIOD_00656	CDS	hypothetical protein
+NMIIIIOD_00656	gene
+NMIIIIOD_00657	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+NMIIIIOD_00657	gene	pgi
+NMIIIIOD_00658	CDS	lptD	LPS-assembly protein LptD
+NMIIIIOD_00658	gene	lptD
+NMIIIIOD_00659	CDS	hypothetical protein
+NMIIIIOD_00659	gene
+NMIIIIOD_00660	CDS	hypothetical protein
+NMIIIIOD_00660	gene
+NMIIIIOD_00661	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+NMIIIIOD_00661	gene
+NMIIIIOD_00662	CDS	hypothetical protein
+NMIIIIOD_00662	gene
+NMIIIIOD_00663	CDS	hypothetical protein
+NMIIIIOD_00663	gene
+NMIIIIOD_00664	CDS	hypothetical protein
+NMIIIIOD_00664	gene
+NMIIIIOD_00665	CDS	prn_1	Pertactin autotransporter
+NMIIIIOD_00665	gene	prn_1
+NMIIIIOD_00666	CDS	hypothetical protein
+NMIIIIOD_00666	gene
+NMIIIIOD_00667	CDS	hypothetical protein
+NMIIIIOD_00667	gene
+NMIIIIOD_00668	CDS	hypothetical protein
+NMIIIIOD_00668	gene
+NMIIIIOD_00669	CDS	lepA_2	3.6.5.-	Elongation factor 4
+NMIIIIOD_00669	gene	lepA_2
+NMIIIIOD_00670	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+NMIIIIOD_00670	gene	polC_1
+NMIIIIOD_00671	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+NMIIIIOD_00671	gene	glyQ
+NMIIIIOD_00672	CDS	hypothetical protein
+NMIIIIOD_00672	gene
+NMIIIIOD_00673	CDS	DegV domain-containing protein
+NMIIIIOD_00673	gene
+NMIIIIOD_00674	CDS	hypothetical protein
+NMIIIIOD_00674	gene
+NMIIIIOD_00675	CDS	mutS2	3.1.-.-	Endonuclease MutS2
+NMIIIIOD_00675	gene	mutS2
+NMIIIIOD_00676	CDS	yvqK	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+NMIIIIOD_00676	gene	yvqK
+NMIIIIOD_00677	CDS	ndkA	2.7.4.6	Nucleoside diphosphate kinase
+NMIIIIOD_00677	gene	ndkA
+NMIIIIOD_00678	CDS	htpX_2	3.4.24.-	Protease HtpX 
+NMIIIIOD_00678	gene	htpX_2
+NMIIIIOD_00679	CDS	hypothetical protein
+NMIIIIOD_00679	gene
+NMIIIIOD_00680	CDS	hypothetical protein
+NMIIIIOD_00680	gene
+NMIIIIOD_00681	CDS	hypothetical protein
+NMIIIIOD_00681	gene
+NMIIIIOD_00682	CDS	hypothetical protein
+NMIIIIOD_00682	gene
+NMIIIIOD_00683	CDS	hypothetical protein
+NMIIIIOD_00683	gene
+NMIIIIOD_00684	CDS	hypothetical protein
+NMIIIIOD_00684	gene
+NMIIIIOD_00685	CDS	hypothetical protein
+NMIIIIOD_00685	gene
+NMIIIIOD_00686	CDS	hypothetical protein
+NMIIIIOD_00686	gene
+NMIIIIOD_00687	CDS	hypothetical protein
+NMIIIIOD_00687	gene
+NMIIIIOD_00688	CDS	hypothetical protein
+NMIIIIOD_00688	gene
+NMIIIIOD_00689	CDS	hypothetical protein
+NMIIIIOD_00689	gene
+NMIIIIOD_00690	CDS	hypothetical protein
+NMIIIIOD_00690	gene
+NMIIIIOD_00691	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+NMIIIIOD_00691	gene	rclA
+NMIIIIOD_00692	CDS	hypothetical protein
+NMIIIIOD_00692	gene
+NMIIIIOD_00693	CDS	ygaZ	Inner membrane protein YgaZ
+NMIIIIOD_00693	gene	ygaZ
+NMIIIIOD_00694	CDS	hypothetical protein
+NMIIIIOD_00694	gene
+NMIIIIOD_00695	CDS	hypothetical protein
+NMIIIIOD_00695	gene
+NMIIIIOD_00696	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+NMIIIIOD_00696	gene	glmS
+NMIIIIOD_00697	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+NMIIIIOD_00697	gene	trpS
+NMIIIIOD_00698	CDS	yocH_1	Cell wall-binding protein YocH
+NMIIIIOD_00698	gene	yocH_1
+NMIIIIOD_00699	CDS	glmU	Bifunctional protein GlmU
+NMIIIIOD_00699	gene	glmU
+NMIIIIOD_00700	CDS	argK	3.6.5.-	GTPase ArgK
+NMIIIIOD_00700	gene	argK
+NMIIIIOD_00701	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+NMIIIIOD_00701	gene	msrA
+NMIIIIOD_00702	CDS	hypothetical protein
+NMIIIIOD_00702	gene
+NMIIIIOD_00703	CDS	abgT	p-aminobenzoyl-glutamate transport protein
+NMIIIIOD_00703	gene	abgT
+NMIIIIOD_00704	CDS	yxeP_2	3.-.-.-	putative hydrolase YxeP
+NMIIIIOD_00704	gene	yxeP_2
+NMIIIIOD_00705	CDS	hypothetical protein
+NMIIIIOD_00705	gene
+NMIIIIOD_00706	CDS	hypothetical protein
+NMIIIIOD_00706	gene
+NMIIIIOD_00707	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+NMIIIIOD_00707	gene	ydcU
+NMIIIIOD_00708	CDS	futA1_2	Iron uptake protein A1
+NMIIIIOD_00708	gene	futA1_2
+NMIIIIOD_00709	CDS	pbpF_2	Penicillin-binding protein 1F
+NMIIIIOD_00709	gene	pbpF_2
+NMIIIIOD_00710	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+NMIIIIOD_00710	gene	queA
+NMIIIIOD_00711	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+NMIIIIOD_00711	gene	tgt
+NMIIIIOD_00712	CDS	hypothetical protein
+NMIIIIOD_00712	gene
+NMIIIIOD_00713	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+NMIIIIOD_00713	gene	ygfA
+NMIIIIOD_00714	CDS	hypothetical protein
+NMIIIIOD_00714	gene
+NMIIIIOD_00715	CDS	hypothetical protein
+NMIIIIOD_00715	gene
+NMIIIIOD_00716	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+NMIIIIOD_00716	gene	speF_3
+NMIIIIOD_00717	CDS	gltC_1	HTH-type transcriptional regulator GltC
+NMIIIIOD_00717	gene	gltC_1
+NMIIIIOD_00718	CDS	hypothetical protein
+NMIIIIOD_00718	gene
+NMIIIIOD_00719	CDS	hypothetical protein
+NMIIIIOD_00719	gene
+NMIIIIOD_00720	CDS	lolD	3.6.3.-	Lipoprotein-releasing system ATP-binding protein LolD
+NMIIIIOD_00720	gene	lolD
+NMIIIIOD_00721	CDS	hypothetical protein
+NMIIIIOD_00721	gene
+NMIIIIOD_00722	CDS	hypothetical protein
+NMIIIIOD_00722	gene
+NMIIIIOD_00723	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+NMIIIIOD_00723	gene	mnmE
+NMIIIIOD_00724	CDS	regX3_1	Sensory transduction protein regX3
+NMIIIIOD_00724	gene	regX3_1
+NMIIIIOD_00725	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+NMIIIIOD_00725	gene	nikE
+NMIIIIOD_00726	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+NMIIIIOD_00726	gene	oppD_2
+NMIIIIOD_00727	CDS	oppC	Oligopeptide transport system permease protein OppC
+NMIIIIOD_00727	gene	oppC
+NMIIIIOD_00728	CDS	dppB	Dipeptide transport system permease protein DppB
+NMIIIIOD_00728	gene	dppB
+NMIIIIOD_00729	CDS	appA_2	Oligopeptide-binding protein AppA
+NMIIIIOD_00729	gene	appA_2
+NMIIIIOD_00730	CDS	hypothetical protein
+NMIIIIOD_00730	gene
+NMIIIIOD_00731	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+NMIIIIOD_00731	gene	pdtaR
+NMIIIIOD_00732	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+NMIIIIOD_00732	gene	pdtaS
+NMIIIIOD_00733	CDS	tsaD	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+NMIIIIOD_00733	gene	tsaD
+NMIIIIOD_00734	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+NMIIIIOD_00734	gene	rimI
+NMIIIIOD_00735	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+NMIIIIOD_00735	gene	tsaB
+NMIIIIOD_00736	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+NMIIIIOD_00736	gene	tsaE
+NMIIIIOD_00737	CDS	hypothetical protein
+NMIIIIOD_00737	gene
+NMIIIIOD_00738	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+NMIIIIOD_00738	gene	polC_2
+NMIIIIOD_00739	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+NMIIIIOD_00739	gene	queG
+NMIIIIOD_00740	CDS	2.7.1.176	Toxin zeta
+NMIIIIOD_00740	gene
+NMIIIIOD_00741	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+NMIIIIOD_00741	gene	dagK
+NMIIIIOD_00742	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+NMIIIIOD_00742	gene	dctM
+NMIIIIOD_00743	CDS	hypothetical protein
+NMIIIIOD_00743	gene
+NMIIIIOD_00744	CDS	hypothetical protein
+NMIIIIOD_00744	gene
+NMIIIIOD_00745	CDS	dcd	3.5.4.13	dCTP deaminase
+NMIIIIOD_00745	gene	dcd
+NMIIIIOD_00746	CDS	hypothetical protein
+NMIIIIOD_00746	gene
+NMIIIIOD_00747	CDS	hypothetical protein
+NMIIIIOD_00747	gene
+NMIIIIOD_00748	CDS	hypothetical protein
+NMIIIIOD_00748	gene
+NMIIIIOD_00749	CDS	hypothetical protein
+NMIIIIOD_00749	gene
+NMIIIIOD_00750	CDS	hypothetical protein
+NMIIIIOD_00750	gene
+NMIIIIOD_00751	CDS	pglA	2.4.1.290	N,N'-diacetylbacillosaminyl-diphospho-undecaprenol alpha-1,3-N-acetylgalactosaminyltransferase
+NMIIIIOD_00751	gene	pglA
+NMIIIIOD_00752	CDS	hypothetical protein
+NMIIIIOD_00752	gene
+NMIIIIOD_00753	CDS	hypothetical protein
+NMIIIIOD_00753	gene
+NMIIIIOD_00754	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+NMIIIIOD_00754	gene	ywaC
+NMIIIIOD_00755	CDS	tcrA	Transcriptional regulatory protein TcrA
+NMIIIIOD_00755	gene	tcrA
+NMIIIIOD_00756	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+NMIIIIOD_00756	gene	phoR_1
+NMIIIIOD_00757	CDS	cas1_1	3.1.-.-	CRISPR-associated endonuclease Cas1
+NMIIIIOD_00757	gene	cas1_1
+NMIIIIOD_00758	CDS	hypothetical protein
+NMIIIIOD_00758	gene
+NMIIIIOD_00759	CDS	hypothetical protein
+NMIIIIOD_00759	gene
+NMIIIIOD_00760	CDS	hypothetical protein
+NMIIIIOD_00760	gene
+NMIIIIOD_00761	CDS	cynR_1	HTH-type transcriptional regulator CynR
+NMIIIIOD_00761	gene	cynR_1
+NMIIIIOD_00762	CDS	galE1	5.1.3.2	UDP-glucose 4-epimerase
+NMIIIIOD_00762	gene	galE1
+NMIIIIOD_00763	CDS	arnT	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+NMIIIIOD_00763	gene	arnT
+NMIIIIOD_00764	CDS	bepF	Efflux pump periplasmic linker BepF
+NMIIIIOD_00764	gene	bepF
+NMIIIIOD_00765	CDS	bepE	Efflux pump membrane transporter BepE
+NMIIIIOD_00765	gene	bepE
+NMIIIIOD_00766	CDS	ppaC_1	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+NMIIIIOD_00766	gene	ppaC_1
+NMIIIIOD_00767	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+NMIIIIOD_00767	gene	pcrA
+NMIIIIOD_00768	CDS	cas6	3.1.-.-	CRISPR-associated endoribonuclease Cas6
+NMIIIIOD_00768	gene	cas6
+NMIIIIOD_00769	CDS	hypothetical protein
+NMIIIIOD_00769	gene
+NMIIIIOD_00770	CDS	csm4	CRISPR type III-associated RAMP protein Csm4
+NMIIIIOD_00770	gene	csm4
+NMIIIIOD_00771	CDS	csm3	CRISPR type III-associated RAMP protein Csm3
+NMIIIIOD_00771	gene	csm3
+NMIIIIOD_00772	CDS	csm2	CRISPR type III-associated protein Csm2
+NMIIIIOD_00772	gene	csm2
+NMIIIIOD_00773	CDS	CRISPR-associated protein Cas10/Csm1
+NMIIIIOD_00773	gene
+NMIIIIOD_00774	CDS	lysC	2.7.2.4	Aspartokinase
+NMIIIIOD_00774	gene	lysC
+NMIIIIOD_00775	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+NMIIIIOD_00775	gene	cobO
+NMIIIIOD_00776	CDS	cbiA	6.3.5.11	Cobyrinate a,c-diamide synthase
+NMIIIIOD_00776	gene	cbiA
+NMIIIIOD_00777	CDS	cbiL	2.1.1.151	Cobalt-precorrin-2 C(20)-methyltransferase
+NMIIIIOD_00777	gene	cbiL
+NMIIIIOD_00778	CDS	hypothetical protein
+NMIIIIOD_00778	gene
+NMIIIIOD_00779	CDS	hypothetical protein
+NMIIIIOD_00779	gene
+NMIIIIOD_00780	CDS	hypothetical protein
+NMIIIIOD_00780	gene
+NMIIIIOD_00781	CDS	prn_2	Pertactin autotransporter
+NMIIIIOD_00781	gene	prn_2
+NMIIIIOD_00782	CDS	mutS	DNA mismatch repair protein MutS
+NMIIIIOD_00782	gene	mutS
+NMIIIIOD_00783	CDS	mutL	DNA mismatch repair protein MutL
+NMIIIIOD_00783	gene	mutL
+NMIIIIOD_00784	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+NMIIIIOD_00784	gene	rsmJ
+NMIIIIOD_00785	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+NMIIIIOD_00785	gene	miaA
+NMIIIIOD_00786	CDS	hfq	RNA-binding protein Hfq
+NMIIIIOD_00786	gene	hfq
+NMIIIIOD_00787	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+NMIIIIOD_00787	gene	cdaA
+NMIIIIOD_00788	CDS	hypothetical protein
+NMIIIIOD_00788	gene
+NMIIIIOD_00789	CDS	gltC_2	HTH-type transcriptional regulator GltC
+NMIIIIOD_00789	gene	gltC_2
+NMIIIIOD_00790	CDS	hypothetical protein
+NMIIIIOD_00790	gene
+NMIIIIOD_00791	CDS	hypothetical protein
+NMIIIIOD_00791	gene
+NMIIIIOD_00792	CDS	hypothetical protein
+NMIIIIOD_00792	gene
+NMIIIIOD_00793	CDS	yofA	HTH-type transcriptional regulator YofA
+NMIIIIOD_00793	gene	yofA
+NMIIIIOD_00794	CDS	hypothetical protein
+NMIIIIOD_00794	gene
+NMIIIIOD_00795	CDS	hypothetical protein
+NMIIIIOD_00795	gene
+NMIIIIOD_00796	CDS	ftsY	Signal recognition particle receptor FtsY
+NMIIIIOD_00796	gene	ftsY
+NMIIIIOD_00797	CDS	smc_1	Chromosome partition protein Smc
+NMIIIIOD_00797	gene	smc_1
+NMIIIIOD_00798	CDS	nfo	3.1.21.2	putative endonuclease 4
+NMIIIIOD_00798	gene	nfo
+NMIIIIOD_00799	CDS	hypothetical protein
+NMIIIIOD_00799	gene
+NMIIIIOD_00800	CDS	hypothetical protein
+NMIIIIOD_00800	gene
+NMIIIIOD_00801	CDS	tal	2.2.1.2	Transaldolase
+NMIIIIOD_00801	gene	tal
+NMIIIIOD_00802	CDS	hypothetical protein
+NMIIIIOD_00802	gene
+NMIIIIOD_00803	CDS	hypothetical protein
+NMIIIIOD_00803	gene
+NMIIIIOD_00804	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+NMIIIIOD_00804	gene	patB
+NMIIIIOD_00805	CDS	hypothetical protein
+NMIIIIOD_00805	gene
+NMIIIIOD_00806	CDS	glnH_2	ABC transporter glutamine-binding protein GlnH
+NMIIIIOD_00806	gene	glnH_2
+NMIIIIOD_00807	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+NMIIIIOD_00807	gene	glnQ_2
+NMIIIIOD_00808	CDS	glnP_2	Glutamine transport system permease protein GlnP
+NMIIIIOD_00808	gene	glnP_2
+NMIIIIOD_00809	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+NMIIIIOD_00809	gene	glnM
+NMIIIIOD_00810	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+NMIIIIOD_00810	gene	nfrA2
+NMIIIIOD_00811	CDS	acrR	HTH-type transcriptional regulator AcrR
+NMIIIIOD_00811	gene	acrR
+NMIIIIOD_00812	CDS	corC	Magnesium and cobalt efflux protein CorC
+NMIIIIOD_00812	gene	corC
+NMIIIIOD_00813	CDS	hypothetical protein
+NMIIIIOD_00813	gene
+NMIIIIOD_00814	CDS	yfiY_1	putative siderophore-binding lipoprotein YfiY
+NMIIIIOD_00814	gene	yfiY_1
+NMIIIIOD_00815	CDS	hypothetical protein
+NMIIIIOD_00815	gene
+NMIIIIOD_00816	CDS	hypothetical protein
+NMIIIIOD_00816	gene
+NMIIIIOD_00817	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+NMIIIIOD_00817	gene	gph
+NMIIIIOD_00818	CDS	sglT	Sodium/glucose cotransporter
+NMIIIIOD_00818	gene	sglT
+NMIIIIOD_00819	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+NMIIIIOD_00819	gene	soj
+NMIIIIOD_00820	CDS	parB	putative chromosome-partitioning protein ParB
+NMIIIIOD_00820	gene	parB
+NMIIIIOD_00821	CDS	hypothetical protein
+NMIIIIOD_00821	gene
+NMIIIIOD_00822	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+NMIIIIOD_00822	gene	mepM
+NMIIIIOD_00823	CDS	gmd	4.2.1.47	GDP-mannose 4,6-dehydratase
+NMIIIIOD_00823	gene	gmd
+NMIIIIOD_00824	CDS	hypothetical protein
+NMIIIIOD_00824	gene
+NMIIIIOD_00825	CDS	hypothetical protein
+NMIIIIOD_00825	gene
+NMIIIIOD_00826	CDS	hypothetical protein
+NMIIIIOD_00826	gene
+NMIIIIOD_00827	CDS	hypothetical protein
+NMIIIIOD_00827	gene
+NMIIIIOD_00828	CDS	aroL	2.7.1.71	Shikimate kinase 2
+NMIIIIOD_00828	gene	aroL
+NMIIIIOD_00829	CDS	hypothetical protein
+NMIIIIOD_00829	gene
+NMIIIIOD_00830	CDS	hypothetical protein
+NMIIIIOD_00830	gene
+NMIIIIOD_00831	CDS	hypothetical protein
+NMIIIIOD_00831	gene
+NMIIIIOD_00832	CDS	hypothetical protein
+NMIIIIOD_00832	gene
+NMIIIIOD_00833	CDS	hypothetical protein
+NMIIIIOD_00833	gene
+NMIIIIOD_00834	CDS	folA	1.5.1.3	Dihydrofolate reductase
+NMIIIIOD_00834	gene	folA
+NMIIIIOD_00835	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+NMIIIIOD_00835	gene	thyA1
+NMIIIIOD_00836	CDS	hypothetical protein
+NMIIIIOD_00836	gene
+NMIIIIOD_00837	CDS	hypothetical protein
+NMIIIIOD_00837	gene
+NMIIIIOD_00838	tRNA	tRNA-Gly(tcc)
+NMIIIIOD_00838	gene
+NMIIIIOD_00839	tRNA	tRNA-Pro(cgg)
+NMIIIIOD_00839	gene
+NMIIIIOD_00840	CDS	sdhA_2	4.3.1.17	L-serine dehydratase, alpha chain
+NMIIIIOD_00840	gene	sdhA_2
+NMIIIIOD_00841	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+NMIIIIOD_00841	gene	sdhB
+NMIIIIOD_00842	CDS	hypothetical protein
+NMIIIIOD_00842	gene
+NMIIIIOD_00843	CDS	hypothetical protein
+NMIIIIOD_00843	gene
+NMIIIIOD_00844	CDS	xerC	Tyrosine recombinase XerC
+NMIIIIOD_00844	gene	xerC
+NMIIIIOD_00845	CDS	xerD	Tyrosine recombinase XerD
+NMIIIIOD_00845	gene	xerD
+NMIIIIOD_00846	CDS	yneA	Cell division suppressor protein YneA
+NMIIIIOD_00846	gene	yneA
+NMIIIIOD_00847	CDS	lexA	3.4.21.88	LexA repressor
+NMIIIIOD_00847	gene	lexA
+NMIIIIOD_00848	CDS	cvfB	Conserved virulence factor B
+NMIIIIOD_00848	gene	cvfB
+NMIIIIOD_00849	CDS	rsfS	Ribosomal silencing factor RsfS
+NMIIIIOD_00849	gene	rsfS
+NMIIIIOD_00850	CDS	yvhJ	Putative transcriptional regulator YvhJ
+NMIIIIOD_00850	gene	yvhJ
+NMIIIIOD_00851	CDS	hypothetical protein
+NMIIIIOD_00851	gene
+NMIIIIOD_00852	CDS	rpmB	50S ribosomal protein L28
+NMIIIIOD_00852	gene	rpmB
+NMIIIIOD_00853	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+NMIIIIOD_00853	gene	recG
+NMIIIIOD_00854	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+NMIIIIOD_00854	gene	guaB_2
+NMIIIIOD_00855	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+NMIIIIOD_00855	gene	tagA
+NMIIIIOD_00856	CDS	hypothetical protein
+NMIIIIOD_00856	gene
+NMIIIIOD_00857	CDS	hypothetical protein
+NMIIIIOD_00857	gene
+NMIIIIOD_00858	tRNA	tRNA-Val(tac)
+NMIIIIOD_00858	gene
+NMIIIIOD_00859	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+NMIIIIOD_00859	gene	serC
+NMIIIIOD_00860	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+NMIIIIOD_00860	gene	serA
+NMIIIIOD_00861	CDS	patA	2.6.1.-	Putative N-acetyl-LL-diaminopimelate aminotransferase
+NMIIIIOD_00861	gene	patA
+NMIIIIOD_00862	CDS	hypothetical protein
+NMIIIIOD_00862	gene
+NMIIIIOD_00863	CDS	uppP	3.6.1.27	Undecaprenyl-diphosphatase
+NMIIIIOD_00863	gene	uppP
+NMIIIIOD_00864	CDS	hypothetical protein
+NMIIIIOD_00864	gene
+NMIIIIOD_00865	CDS	hypothetical protein
+NMIIIIOD_00865	gene
+NMIIIIOD_00866	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+NMIIIIOD_00866	gene	cfiB
+NMIIIIOD_00867	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+NMIIIIOD_00867	gene	dfx
+NMIIIIOD_00868	CDS	rd	1.-.-.-	Rubredoxin
+NMIIIIOD_00868	gene	rd
+NMIIIIOD_00869	CDS	pduX	2.7.1.177	L-threonine kinase
+NMIIIIOD_00869	gene	pduX
+NMIIIIOD_00870	CDS	cobS	2.7.8.26	Adenosylcobinamide-GDP ribazoletransferase
+NMIIIIOD_00870	gene	cobS
+NMIIIIOD_00871	CDS	cobD_1	Cobalamin biosynthesis protein CobD
+NMIIIIOD_00871	gene	cobD_1
+NMIIIIOD_00872	CDS	cobQ	Cobyric acid synthase
+NMIIIIOD_00872	gene	cobQ
+NMIIIIOD_00873	CDS	cobU	2.7.1.156	Bifunctional adenosylcobalamin biosynthesis protein CobU
+NMIIIIOD_00873	gene	cobU
+NMIIIIOD_00874	CDS	hypothetical protein
+NMIIIIOD_00874	gene
+NMIIIIOD_00875	CDS	uvrA_2	UvrABC system protein A
+NMIIIIOD_00875	gene	uvrA_2
+NMIIIIOD_00876	CDS	uvrB	UvrABC system protein B
+NMIIIIOD_00876	gene	uvrB
+NMIIIIOD_00877	CDS	udk	2.7.1.48	Uridine kinase
+NMIIIIOD_00877	gene	udk
+NMIIIIOD_00878	CDS	ahpF_1	1.8.1.-	Alkyl hydroperoxide reductase subunit F
+NMIIIIOD_00878	gene	ahpF_1
+NMIIIIOD_00879	CDS	nth	4.2.99.18	Endonuclease III
+NMIIIIOD_00879	gene	nth
+NMIIIIOD_00880	CDS	hypothetical protein
+NMIIIIOD_00880	gene
+NMIIIIOD_00881	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+NMIIIIOD_00881	gene	pncA
+NMIIIIOD_00882	CDS	hypothetical protein
+NMIIIIOD_00882	gene
+NMIIIIOD_00883	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+NMIIIIOD_00883	gene	polC_3
+NMIIIIOD_00884	CDS	hypothetical protein
+NMIIIIOD_00884	gene
+NMIIIIOD_00885	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+NMIIIIOD_00885	gene	ybiH
+NMIIIIOD_00886	CDS	hypothetical protein
+NMIIIIOD_00886	gene
+NMIIIIOD_00887	CDS	hypothetical protein
+NMIIIIOD_00887	gene
+NMIIIIOD_00888	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+NMIIIIOD_00888	gene	phoR_2
+NMIIIIOD_00889	CDS	hypothetical protein
+NMIIIIOD_00889	gene
+NMIIIIOD_00890	CDS	hypothetical protein
+NMIIIIOD_00890	gene
+NMIIIIOD_00891	CDS	ettA	Energy-dependent translational throttle protein EttA
+NMIIIIOD_00891	gene	ettA
+NMIIIIOD_00892	CDS	hypothetical protein
+NMIIIIOD_00892	gene
+NMIIIIOD_00893	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+NMIIIIOD_00893	gene	mutB_2
+NMIIIIOD_00894	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+NMIIIIOD_00894	gene	gcdC
+NMIIIIOD_00895	CDS	hypothetical protein
+NMIIIIOD_00895	gene
+NMIIIIOD_00896	CDS	2.1.3.1	Methylmalonyl-CoA carboxyltransferase 12S subunit
+NMIIIIOD_00896	gene
+NMIIIIOD_00897	CDS	hypothetical protein
+NMIIIIOD_00897	gene
+NMIIIIOD_00898	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+NMIIIIOD_00898	gene	ahpC
+NMIIIIOD_00899	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+NMIIIIOD_00899	gene	addB
+NMIIIIOD_00900	CDS	adk	2.7.4.3	Adenylate kinase
+NMIIIIOD_00900	gene	adk
+NMIIIIOD_00901	CDS	secY	Protein translocase subunit SecY
+NMIIIIOD_00901	gene	secY
+NMIIIIOD_00902	CDS	rplO	50S ribosomal protein L15
+NMIIIIOD_00902	gene	rplO
+NMIIIIOD_00903	CDS	rpmD	50S ribosomal protein L30
+NMIIIIOD_00903	gene	rpmD
+NMIIIIOD_00904	CDS	rpsE	30S ribosomal protein S5
+NMIIIIOD_00904	gene	rpsE
+NMIIIIOD_00905	CDS	rplR	50S ribosomal protein L18
+NMIIIIOD_00905	gene	rplR
+NMIIIIOD_00906	CDS	rplF	50S ribosomal protein L6
+NMIIIIOD_00906	gene	rplF
+NMIIIIOD_00907	CDS	rpsH	30S ribosomal protein S8
+NMIIIIOD_00907	gene	rpsH
+NMIIIIOD_00908	CDS	rpsN2	Alternate 30S ribosomal protein S14
+NMIIIIOD_00908	gene	rpsN2
+NMIIIIOD_00909	CDS	rplE	50S ribosomal protein L5
+NMIIIIOD_00909	gene	rplE
+NMIIIIOD_00910	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+NMIIIIOD_00910	gene	pyrF
+NMIIIIOD_00911	CDS	pyrE	2.4.2.10	Orotate phosphoribosyltransferase
+NMIIIIOD_00911	gene	pyrE
+NMIIIIOD_00912	CDS	hypothetical protein
+NMIIIIOD_00912	gene
+NMIIIIOD_00913	CDS	fapR	Transcription factor FapR
+NMIIIIOD_00913	gene	fapR
+NMIIIIOD_00914	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+NMIIIIOD_00914	gene	plsX
+NMIIIIOD_00915	CDS	leuS	6.1.1.4	Leucine--tRNA ligase
+NMIIIIOD_00915	gene	leuS
+NMIIIIOD_00916	CDS	4.3.2.3	Ureidoglycolate lyase
+NMIIIIOD_00916	gene
+NMIIIIOD_00917	CDS	pyrD	1.3.1.14	Dihydroorotate dehydrogenase B (NAD(+)), catalytic subunit
+NMIIIIOD_00917	gene	pyrD
+NMIIIIOD_00918	CDS	dnaX_2	2.7.7.7	DNA polymerase III subunit gamma/tau
+NMIIIIOD_00918	gene	dnaX_2
+NMIIIIOD_00919	CDS	hypothetical protein
+NMIIIIOD_00919	gene
+NMIIIIOD_00920	CDS	yfiC_1	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+NMIIIIOD_00920	gene	yfiC_1
+NMIIIIOD_00921	CDS	rsmI	2.1.1.198	Ribosomal RNA small subunit methyltransferase I
+NMIIIIOD_00921	gene	rsmI
+NMIIIIOD_00922	CDS	hypothetical protein
+NMIIIIOD_00922	gene
+NMIIIIOD_00923	CDS	hypothetical protein
+NMIIIIOD_00923	gene
+NMIIIIOD_00924	CDS	hypothetical protein
+NMIIIIOD_00924	gene
+NMIIIIOD_00925	CDS	rfaF	2.-.-.-	ADP-heptose--LPS heptosyltransferase 2
+NMIIIIOD_00925	gene	rfaF
+NMIIIIOD_00926	CDS	hldE_1	Bifunctional protein HldE
+NMIIIIOD_00926	gene	hldE_1
+NMIIIIOD_00927	CDS	hldD	5.1.3.20	ADP-L-glycero-D-manno-heptose-6-epimerase
+NMIIIIOD_00927	gene	hldD
+NMIIIIOD_00928	CDS	hypothetical protein
+NMIIIIOD_00928	gene
+NMIIIIOD_00929	CDS	hypothetical protein
+NMIIIIOD_00929	gene
+NMIIIIOD_00930	CDS	slpA_4	S-layer protein SlpA
+NMIIIIOD_00930	gene	slpA_4
+NMIIIIOD_00931	CDS	hypothetical protein
+NMIIIIOD_00931	gene
+NMIIIIOD_00932	CDS	hypothetical protein
+NMIIIIOD_00932	gene
+NMIIIIOD_00933	CDS	hypothetical protein
+NMIIIIOD_00933	gene
+NMIIIIOD_00934	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+NMIIIIOD_00934	gene	pbuO
+NMIIIIOD_00935	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+NMIIIIOD_00935	gene	murAA
+NMIIIIOD_00936	CDS	mreB_2	Rod shape-determining protein MreB
+NMIIIIOD_00936	gene	mreB_2
+NMIIIIOD_00937	CDS	hypothetical protein
+NMIIIIOD_00937	gene
+NMIIIIOD_00938	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+NMIIIIOD_00938	gene	spoIVB
+NMIIIIOD_00939	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+NMIIIIOD_00939	gene	mlaE
+NMIIIIOD_00940	CDS	hypothetical protein
+NMIIIIOD_00940	gene
+NMIIIIOD_00941	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+NMIIIIOD_00941	gene	ogt
+NMIIIIOD_00942	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+NMIIIIOD_00942	gene
+NMIIIIOD_00943	CDS	mexA	Multidrug resistance protein MexA
+NMIIIIOD_00943	gene	mexA
+NMIIIIOD_00944	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+NMIIIIOD_00944	gene	fprA1
+NMIIIIOD_00945	CDS	ykoD_2	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+NMIIIIOD_00945	gene	ykoD_2
+NMIIIIOD_00946	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+NMIIIIOD_00946	gene	ykoC
+NMIIIIOD_00947	CDS	hypothetical protein
+NMIIIIOD_00947	gene
+NMIIIIOD_00948	CDS	hypothetical protein
+NMIIIIOD_00948	gene
+NMIIIIOD_00949	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+NMIIIIOD_00949	gene	macB_1
+NMIIIIOD_00950	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+NMIIIIOD_00950	gene	macB_2
+NMIIIIOD_00951	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+NMIIIIOD_00951	gene	yknY
+NMIIIIOD_00952	CDS	rimO	2.8.4.4	Ribosomal protein S12 methylthiotransferase RimO
+NMIIIIOD_00952	gene	rimO
+NMIIIIOD_00953	CDS	cinA	Putative competence-damage inducible protein
+NMIIIIOD_00953	gene	cinA
+NMIIIIOD_00954	CDS	pncC	3.5.1.42	Nicotinamide-nucleotide amidohydrolase PncC
+NMIIIIOD_00954	gene	pncC
+NMIIIIOD_00955	CDS	recA	Protein RecA
+NMIIIIOD_00955	gene	recA
+NMIIIIOD_00956	CDS	recX	Regulatory protein RecX
+NMIIIIOD_00956	gene	recX
+NMIIIIOD_00957	CDS	uvrC	UvrABC system protein C
+NMIIIIOD_00957	gene	uvrC
+NMIIIIOD_00958	CDS	rpmF	50S ribosomal protein L32
+NMIIIIOD_00958	gene	rpmF
+NMIIIIOD_00959	CDS	hypothetical protein
+NMIIIIOD_00959	gene
+NMIIIIOD_00960	CDS	hypothetical protein
+NMIIIIOD_00960	gene
+NMIIIIOD_00961	CDS	hypothetical protein
+NMIIIIOD_00961	gene
+NMIIIIOD_00962	CDS	hypothetical protein
+NMIIIIOD_00962	gene
+NMIIIIOD_00963	CDS	uraA	Uracil permease
+NMIIIIOD_00963	gene	uraA
+NMIIIIOD_00964	CDS	hypothetical protein
+NMIIIIOD_00964	gene
+NMIIIIOD_00965	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+NMIIIIOD_00965	gene	oppF_3
+NMIIIIOD_00966	CDS	oppF_4	Oligopeptide transport ATP-binding protein OppF
+NMIIIIOD_00966	gene	oppF_4
+NMIIIIOD_00967	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+NMIIIIOD_00967	gene	gsiD_2
+NMIIIIOD_00968	CDS	nikB_1	Nickel transport system permease protein NikB
+NMIIIIOD_00968	gene	nikB_1
+NMIIIIOD_00969	CDS	cmoM	2.1.1.-	tRNA 5-carboxymethoxyuridine methyltransferase
+NMIIIIOD_00969	gene	cmoM
+NMIIIIOD_00970	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+NMIIIIOD_00970	gene	potD
+NMIIIIOD_00971	CDS	inhA	4.2.1.103	Isonitrile hydratase
+NMIIIIOD_00971	gene	inhA
+NMIIIIOD_00972	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+NMIIIIOD_00972	gene	ydcV
+NMIIIIOD_00973	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+NMIIIIOD_00973	gene	potB
+NMIIIIOD_00974	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+NMIIIIOD_00974	gene	potA_1
+NMIIIIOD_00975	CDS	hypothetical protein
+NMIIIIOD_00975	gene
+NMIIIIOD_00976	CDS	fliA	RNA polymerase sigma factor FliA
+NMIIIIOD_00976	gene	fliA
+NMIIIIOD_00977	CDS	hypothetical protein
+NMIIIIOD_00977	gene
+NMIIIIOD_00978	CDS	bamA	Outer membrane protein assembly factor BamA
+NMIIIIOD_00978	gene	bamA
+NMIIIIOD_00979	CDS	hypothetical protein
+NMIIIIOD_00979	gene
+NMIIIIOD_00980	CDS	hypothetical protein
+NMIIIIOD_00980	gene
+NMIIIIOD_00981	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+NMIIIIOD_00981	gene	exoA
+NMIIIIOD_00982	CDS	srrA	Transcriptional regulatory protein SrrA
+NMIIIIOD_00982	gene	srrA
+NMIIIIOD_00983	CDS	5.1.3.2	UDP-glucose 4-epimerase
+NMIIIIOD_00983	gene
+NMIIIIOD_00984	CDS	hypothetical protein
+NMIIIIOD_00984	gene
+NMIIIIOD_00985	CDS	hypothetical protein
+NMIIIIOD_00985	gene
+NMIIIIOD_00986	CDS	perR_2	Peroxide operon regulator
+NMIIIIOD_00986	gene	perR_2
+NMIIIIOD_00987	CDS	hypothetical protein
+NMIIIIOD_00987	gene
+NMIIIIOD_00988	CDS	cynR_2	HTH-type transcriptional regulator CynR
+NMIIIIOD_00988	gene	cynR_2
+NMIIIIOD_00989	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+NMIIIIOD_00989	gene	ldhB_2
+NMIIIIOD_00990	CDS	hypothetical protein
+NMIIIIOD_00990	gene
+NMIIIIOD_00991	CDS	hypothetical protein
+NMIIIIOD_00991	gene
+NMIIIIOD_00992	CDS	sigA_1	RNA polymerase sigma factor SigA
+NMIIIIOD_00992	gene	sigA_1
+NMIIIIOD_00993	CDS	rplS	50S ribosomal protein L19
+NMIIIIOD_00993	gene	rplS
+NMIIIIOD_00994	CDS	hypothetical protein
+NMIIIIOD_00994	gene
+NMIIIIOD_00995	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+NMIIIIOD_00995	gene	trmL
+NMIIIIOD_00996	CDS	hypothetical protein
+NMIIIIOD_00996	gene
+NMIIIIOD_00997	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+NMIIIIOD_00997	gene	murB_2
+NMIIIIOD_00998	CDS	groS	10 kDa chaperonin
+NMIIIIOD_00998	gene	groS
+NMIIIIOD_00999	CDS	hypothetical protein
+NMIIIIOD_00999	gene
+NMIIIIOD_01000	CDS	rnr	3.1.13.1	Ribonuclease R
+NMIIIIOD_01000	gene	rnr
+NMIIIIOD_01001	CDS	smpB	SsrA-binding protein
+NMIIIIOD_01001	gene	smpB
+NMIIIIOD_01002	CDS	hypothetical protein
+NMIIIIOD_01002	gene
+NMIIIIOD_01003	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+NMIIIIOD_01003	gene	cwlC
+NMIIIIOD_01004	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+NMIIIIOD_01004	gene	pgaB
+NMIIIIOD_01005	CDS	rnjA	3.1.-.-	Ribonuclease J1
+NMIIIIOD_01005	gene	rnjA
+NMIIIIOD_01006	CDS	hypothetical protein
+NMIIIIOD_01006	gene
+NMIIIIOD_01007	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+NMIIIIOD_01007	gene	gdpP
+NMIIIIOD_01008	CDS	rplI	50S ribosomal protein L9
+NMIIIIOD_01008	gene	rplI
+NMIIIIOD_01009	CDS	Putative prophage phiRv2 integrase
+NMIIIIOD_01009	gene
+NMIIIIOD_01010	CDS	hypothetical protein
+NMIIIIOD_01010	gene
+NMIIIIOD_01011	CDS	hypothetical protein
+NMIIIIOD_01011	gene
+NMIIIIOD_01012	CDS	hypothetical protein
+NMIIIIOD_01012	gene
+NMIIIIOD_01013	CDS	hypothetical protein
+NMIIIIOD_01013	gene
+NMIIIIOD_01014	CDS	xis	ICEBs1 excisionase
+NMIIIIOD_01014	gene	xis
+NMIIIIOD_01015	CDS	hypothetical protein
+NMIIIIOD_01015	gene
+NMIIIIOD_01016	CDS	hypothetical protein
+NMIIIIOD_01016	gene
+NMIIIIOD_01017	CDS	hypothetical protein
+NMIIIIOD_01017	gene
+NMIIIIOD_01018	CDS	hypothetical protein
+NMIIIIOD_01018	gene
+NMIIIIOD_01019	CDS	rpsB	30S ribosomal protein S2
+NMIIIIOD_01019	gene	rpsB
+NMIIIIOD_01020	CDS	tsf	Elongation factor Ts
+NMIIIIOD_01020	gene	tsf
+NMIIIIOD_01021	CDS	pyrH	2.7.4.22	Uridylate kinase
+NMIIIIOD_01021	gene	pyrH
+NMIIIIOD_01022	CDS	frr	Ribosome-recycling factor
+NMIIIIOD_01022	gene	frr
+NMIIIIOD_01023	CDS	hypothetical protein
+NMIIIIOD_01023	gene
+NMIIIIOD_01024	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+NMIIIIOD_01024	gene	uppS
+NMIIIIOD_01025	CDS	hypothetical protein
+NMIIIIOD_01025	gene
+NMIIIIOD_01026	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+NMIIIIOD_01026	gene	flK
+NMIIIIOD_01027	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+NMIIIIOD_01027	gene	mltG
+NMIIIIOD_01028	CDS	yfiC_2	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+NMIIIIOD_01028	gene	yfiC_2
+NMIIIIOD_01029	CDS	ydcP	3.4.-.-	putative protease YdcP
+NMIIIIOD_01029	gene	ydcP
+NMIIIIOD_01030	CDS	hypothetical protein
+NMIIIIOD_01030	gene
+NMIIIIOD_01031	CDS	hypothetical protein
+NMIIIIOD_01031	gene
+NMIIIIOD_01032	tRNA	tRNA-Asn(gtt)
+NMIIIIOD_01032	gene
+NMIIIIOD_01033	tRNA	tRNA-Gly(gcc)
+NMIIIIOD_01033	gene
+NMIIIIOD_01034	CDS	hypothetical protein
+NMIIIIOD_01034	gene
+NMIIIIOD_01035	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+NMIIIIOD_01035	gene	cobT_1
+NMIIIIOD_01036	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+NMIIIIOD_01036	gene	cobT_2
+NMIIIIOD_01037	CDS	hypothetical protein
+NMIIIIOD_01037	gene
+NMIIIIOD_01038	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+NMIIIIOD_01038	gene	hypF
+NMIIIIOD_01039	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+NMIIIIOD_01039	gene	hypC
+NMIIIIOD_01040	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+NMIIIIOD_01040	gene	hypD
+NMIIIIOD_01041	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+NMIIIIOD_01041	gene	hypE
+NMIIIIOD_01042	CDS	hypothetical protein
+NMIIIIOD_01042	gene
+NMIIIIOD_01043	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+NMIIIIOD_01043	gene	ftnA
+NMIIIIOD_01044	CDS	der	GTPase Der
+NMIIIIOD_01044	gene	der
+NMIIIIOD_01045	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+NMIIIIOD_01045	gene	plsY
+NMIIIIOD_01046	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+NMIIIIOD_01046	gene	gpsA
+NMIIIIOD_01047	CDS	ykoD_3	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+NMIIIIOD_01047	gene	ykoD_3
+NMIIIIOD_01048	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+NMIIIIOD_01048	gene	ecfA2_1
+NMIIIIOD_01049	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+NMIIIIOD_01049	gene	ecfT_2
+NMIIIIOD_01050	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+NMIIIIOD_01050	gene	queF
+NMIIIIOD_01051	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+NMIIIIOD_01051	gene	ppx_2
+NMIIIIOD_01052	CDS	hypothetical protein
+NMIIIIOD_01052	gene
+NMIIIIOD_01053	CDS	hypothetical protein
+NMIIIIOD_01053	gene
+NMIIIIOD_01054	CDS	hypothetical protein
+NMIIIIOD_01054	gene
+NMIIIIOD_01055	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+NMIIIIOD_01055	gene	map
+NMIIIIOD_01056	CDS	infA	Translation initiation factor IF-1
+NMIIIIOD_01056	gene	infA
+NMIIIIOD_01057	CDS	rpsM	30S ribosomal protein S13
+NMIIIIOD_01057	gene	rpsM
+NMIIIIOD_01058	CDS	rpsK	30S ribosomal protein S11
+NMIIIIOD_01058	gene	rpsK
+NMIIIIOD_01059	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+NMIIIIOD_01059	gene	rpoA
+NMIIIIOD_01060	CDS	rplQ	50S ribosomal protein L17
+NMIIIIOD_01060	gene	rplQ
+NMIIIIOD_01061	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+NMIIIIOD_01061	gene	polC_4
+NMIIIIOD_01062	CDS	hypothetical protein
+NMIIIIOD_01062	gene
+NMIIIIOD_01063	CDS	xcpT	Type II secretion system protein G
+NMIIIIOD_01063	gene	xcpT
+NMIIIIOD_01064	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+NMIIIIOD_01064	gene	trpB
+NMIIIIOD_01065	CDS	trpA	4.2.1.20	Tryptophan synthase alpha chain
+NMIIIIOD_01065	gene	trpA
+NMIIIIOD_01066	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+NMIIIIOD_01066	gene	rsmD
+NMIIIIOD_01067	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+NMIIIIOD_01067	gene	coaD
+NMIIIIOD_01068	CDS	hypothetical protein
+NMIIIIOD_01068	gene
+NMIIIIOD_01069	CDS	comEA	ComE operon protein 1
+NMIIIIOD_01069	gene	comEA
+NMIIIIOD_01070	CDS	hypothetical protein
+NMIIIIOD_01070	gene
+NMIIIIOD_01071	tRNA	tRNA-Gln(ttg)
+NMIIIIOD_01071	gene
+NMIIIIOD_01072	CDS	putative transporter
+NMIIIIOD_01072	gene
+NMIIIIOD_01073	CDS	hypothetical protein
+NMIIIIOD_01073	gene
+NMIIIIOD_01074	CDS	hypothetical protein
+NMIIIIOD_01074	gene
+NMIIIIOD_01075	CDS	hypothetical protein
+NMIIIIOD_01075	gene
+NMIIIIOD_01076	CDS	hypothetical protein
+NMIIIIOD_01076	gene
+NMIIIIOD_01077	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+NMIIIIOD_01077	gene	deoD
+NMIIIIOD_01078	CDS	hypothetical protein
+NMIIIIOD_01078	gene
+NMIIIIOD_01079	CDS	rnhA	3.1.26.4	Ribonuclease H
+NMIIIIOD_01079	gene	rnhA
+NMIIIIOD_01080	CDS	hypothetical protein
+NMIIIIOD_01080	gene
+NMIIIIOD_01081	CDS	hldE_2	Bifunctional protein HldE
+NMIIIIOD_01081	gene	hldE_2
+NMIIIIOD_01082	CDS	yheH	3.6.3.-	putative multidrug resistance ABC transporter ATP-binding/permease protein YheH
+NMIIIIOD_01082	gene	yheH
+NMIIIIOD_01083	CDS	hypothetical protein
+NMIIIIOD_01083	gene
+NMIIIIOD_01084	CDS	hxuC	Heme/hemopexin utilization protein C
+NMIIIIOD_01084	gene	hxuC
+NMIIIIOD_01085	CDS	S-adenosyl-L-methionine-binding protein
+NMIIIIOD_01085	gene
+NMIIIIOD_01086	CDS	hypothetical protein
+NMIIIIOD_01086	gene
+NMIIIIOD_01087	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+NMIIIIOD_01087	gene	rnpA
+NMIIIIOD_01088	CDS	yidD	Putative membrane protein insertion efficiency factor
+NMIIIIOD_01088	gene	yidD
+NMIIIIOD_01089	CDS	yidC	Membrane protein insertase YidC
+NMIIIIOD_01089	gene	yidC
+NMIIIIOD_01090	CDS	hypothetical protein
+NMIIIIOD_01090	gene
+NMIIIIOD_01091	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+NMIIIIOD_01091	gene	tagO
+NMIIIIOD_01092	CDS	lon1	3.4.21.53	Lon protease 1
+NMIIIIOD_01092	gene	lon1
+NMIIIIOD_01093	CDS	engB	putative GTP-binding protein EngB
+NMIIIIOD_01093	gene	engB
+NMIIIIOD_01094	CDS	hypothetical protein
+NMIIIIOD_01094	gene
+NMIIIIOD_01095	CDS	nadK	2.7.1.23	NAD kinase
+NMIIIIOD_01095	gene	nadK
+NMIIIIOD_01096	CDS	tlyA	Hemolysin A
+NMIIIIOD_01096	gene	tlyA
+NMIIIIOD_01097	CDS	2.5.1.10	Farnesyl diphosphate synthase
+NMIIIIOD_01097	gene
+NMIIIIOD_01098	CDS	xseB	3.1.11.6	Exodeoxyribonuclease 7 small subunit
+NMIIIIOD_01098	gene	xseB
+NMIIIIOD_01099	CDS	xseA	3.1.11.6	Exodeoxyribonuclease 7 large subunit
+NMIIIIOD_01099	gene	xseA
+NMIIIIOD_01100	CDS	hypothetical protein
+NMIIIIOD_01100	gene
+NMIIIIOD_01101	CDS	hypothetical protein
+NMIIIIOD_01101	gene
+NMIIIIOD_01102	CDS	exbB	Biopolymer transport protein ExbB
+NMIIIIOD_01102	gene	exbB
+NMIIIIOD_01103	CDS	hypothetical protein
+NMIIIIOD_01103	gene
+NMIIIIOD_01104	CDS	prn_3	Pertactin autotransporter
+NMIIIIOD_01104	gene	prn_3
+NMIIIIOD_01105	CDS	hypothetical protein
+NMIIIIOD_01105	gene
+NMIIIIOD_01106	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+NMIIIIOD_01106	gene	lptB
+NMIIIIOD_01107	CDS	hypothetical protein
+NMIIIIOD_01107	gene
+NMIIIIOD_01108	CDS	smc_2	Chromosome partition protein Smc
+NMIIIIOD_01108	gene	smc_2
+NMIIIIOD_01109	CDS	yqgF_1	3.1.-.-	Putative pre-16S rRNA nuclease
+NMIIIIOD_01109	gene	yqgF_1
+NMIIIIOD_01110	CDS	hypothetical protein
+NMIIIIOD_01110	gene
+NMIIIIOD_01111	CDS	hypothetical protein
+NMIIIIOD_01111	gene
+NMIIIIOD_01112	CDS	hypothetical protein
+NMIIIIOD_01112	gene
+NMIIIIOD_01113	CDS	hypothetical protein
+NMIIIIOD_01113	gene
+NMIIIIOD_01114	CDS	hypothetical protein
+NMIIIIOD_01114	gene
+NMIIIIOD_01115	CDS	hypothetical protein
+NMIIIIOD_01115	gene
+NMIIIIOD_01116	CDS	hypothetical protein
+NMIIIIOD_01116	gene
+NMIIIIOD_01117	CDS	hycG	Formate hydrogenlyase subunit 7
+NMIIIIOD_01117	gene	hycG
+NMIIIIOD_01118	CDS	hycD	Formate hydrogenlyase subunit 4
+NMIIIIOD_01118	gene	hycD
+NMIIIIOD_01119	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+NMIIIIOD_01119	gene	mnhA1
+NMIIIIOD_01120	CDS	ahpF_2	1.8.1.-	Alkyl hydroperoxide reductase subunit F
+NMIIIIOD_01120	gene	ahpF_2
+NMIIIIOD_01121	CDS	hypothetical protein
+NMIIIIOD_01121	gene
+NMIIIIOD_01122	CDS	rpsU	30S ribosomal protein S21
+NMIIIIOD_01122	gene	rpsU
+NMIIIIOD_01123	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+NMIIIIOD_01123	gene
+NMIIIIOD_01124	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+NMIIIIOD_01124	gene	mtaB
+NMIIIIOD_01125	CDS	Int-Tn_3	Transposase from transposon Tn916
+NMIIIIOD_01125	gene	Int-Tn_3
+NMIIIIOD_01126	CDS	18 kDa heat shock protein
+NMIIIIOD_01126	gene
+NMIIIIOD_01127	CDS	hypothetical protein
+NMIIIIOD_01127	gene
+NMIIIIOD_01128	CDS	hypothetical protein
+NMIIIIOD_01128	gene
+NMIIIIOD_01129	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+NMIIIIOD_01129	gene	ileS
+NMIIIIOD_01130	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+NMIIIIOD_01130	gene	kdsA
+NMIIIIOD_01131	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+NMIIIIOD_01131	gene	kdsD
+NMIIIIOD_01132	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+NMIIIIOD_01132	gene	kdsC
+NMIIIIOD_01133	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+NMIIIIOD_01133	gene
+NMIIIIOD_01134	CDS	hypothetical protein
+NMIIIIOD_01134	gene
+NMIIIIOD_01135	CDS	hypothetical protein
+NMIIIIOD_01135	gene
+NMIIIIOD_01136	CDS	hypothetical protein
+NMIIIIOD_01136	gene
+NMIIIIOD_01137	CDS	hypothetical protein
+NMIIIIOD_01137	gene
+NMIIIIOD_01138	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+NMIIIIOD_01138	gene	draG
+NMIIIIOD_01139	CDS	hypothetical protein
+NMIIIIOD_01139	gene
+NMIIIIOD_01140	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+NMIIIIOD_01140	gene	gabR
+NMIIIIOD_01141	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+NMIIIIOD_01141	gene	lpxA
+NMIIIIOD_01142	CDS	hypothetical protein
+NMIIIIOD_01142	gene
+NMIIIIOD_01143	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+NMIIIIOD_01143	gene	tag
+NMIIIIOD_01144	CDS	hypothetical protein
+NMIIIIOD_01144	gene
+NMIIIIOD_01145	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+NMIIIIOD_01145	gene	mnmA
+NMIIIIOD_01146	CDS	Oxalate-binding protein
+NMIIIIOD_01146	gene
+NMIIIIOD_01147	CDS	fbiB	6.3.2.31	Coenzyme F420:L-glutamate ligase
+NMIIIIOD_01147	gene	fbiB
+NMIIIIOD_01148	CDS	bltD	2.3.1.57	Spermine/spermidine acetyltransferase
+NMIIIIOD_01148	gene	bltD
+NMIIIIOD_01149	CDS	hypothetical protein
+NMIIIIOD_01149	gene
+NMIIIIOD_01150	CDS	hypothetical protein
+NMIIIIOD_01150	gene
+NMIIIIOD_01151	CDS	hypothetical protein
+NMIIIIOD_01151	gene
+NMIIIIOD_01152	CDS	hypothetical protein
+NMIIIIOD_01152	gene
+NMIIIIOD_01153	CDS	hypothetical protein
+NMIIIIOD_01153	gene
+NMIIIIOD_01154	CDS	hypothetical protein
+NMIIIIOD_01154	gene
+NMIIIIOD_01155	CDS	hypothetical protein
+NMIIIIOD_01155	gene
+NMIIIIOD_01156	CDS	gmhB_2	3.1.3.82	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+NMIIIIOD_01156	gene	gmhB_2
+NMIIIIOD_01157	CDS	gmhA_2	5.3.1.28	Phosphoheptose isomerase
+NMIIIIOD_01157	gene	gmhA_2
+NMIIIIOD_01158	CDS	nrdR	Transcriptional repressor NrdR
+NMIIIIOD_01158	gene	nrdR
+NMIIIIOD_01159	CDS	ftsZ	Cell division protein FtsZ
+NMIIIIOD_01159	gene	ftsZ
+NMIIIIOD_01160	CDS	divIB	Cell division protein DivIB
+NMIIIIOD_01160	gene	divIB
+NMIIIIOD_01161	CDS	nikB_2	Nickel transport system permease protein NikB
+NMIIIIOD_01161	gene	nikB_2
+NMIIIIOD_01162	CDS	hypothetical protein
+NMIIIIOD_01162	gene
+NMIIIIOD_01163	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+NMIIIIOD_01163	gene	yqfL
+NMIIIIOD_01164	CDS	ccpN	Transcriptional repressor CcpN
+NMIIIIOD_01164	gene	ccpN
+NMIIIIOD_01165	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+NMIIIIOD_01165	gene	nifD_1
+NMIIIIOD_01166	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+NMIIIIOD_01166	gene	nifD_2
+NMIIIIOD_01167	CDS	yfiY_2	putative siderophore-binding lipoprotein YfiY
+NMIIIIOD_01167	gene	yfiY_2
+NMIIIIOD_01168	CDS	hypothetical protein
+NMIIIIOD_01168	gene
+NMIIIIOD_01169	CDS	hypothetical protein
+NMIIIIOD_01169	gene
+NMIIIIOD_01170	CDS	hypothetical protein
+NMIIIIOD_01170	gene
+NMIIIIOD_01171	CDS	hypothetical protein
+NMIIIIOD_01171	gene
+NMIIIIOD_01172	CDS	bioB	2.8.1.6	Biotin synthase
+NMIIIIOD_01172	gene	bioB
+NMIIIIOD_01173	CDS	hypothetical protein
+NMIIIIOD_01173	gene
+NMIIIIOD_01174	CDS	hypothetical protein
+NMIIIIOD_01174	gene
+NMIIIIOD_01175	CDS	hypothetical protein
+NMIIIIOD_01175	gene
+NMIIIIOD_01176	CDS	sstT	Serine/threonine transporter SstT
+NMIIIIOD_01176	gene	sstT
+NMIIIIOD_01177	CDS	hypothetical protein
+NMIIIIOD_01177	gene
+NMIIIIOD_01178	CDS	hypothetical protein
+NMIIIIOD_01178	gene
+NMIIIIOD_01179	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+NMIIIIOD_01179	gene	ispE
+NMIIIIOD_01180	CDS	hypothetical protein
+NMIIIIOD_01180	gene
+NMIIIIOD_01181	CDS	tig	5.2.1.8	Trigger factor
+NMIIIIOD_01181	gene	tig
+NMIIIIOD_01182	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+NMIIIIOD_01182	gene	clpP
+NMIIIIOD_01183	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+NMIIIIOD_01183	gene	clpX
+NMIIIIOD_01184	CDS	hypothetical protein
+NMIIIIOD_01184	gene
+NMIIIIOD_01185	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+NMIIIIOD_01185	gene
+NMIIIIOD_01186	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+NMIIIIOD_01186	gene	lpxD
+NMIIIIOD_01187	CDS	hypothetical protein
+NMIIIIOD_01187	gene
+NMIIIIOD_01188	CDS	hypothetical protein
+NMIIIIOD_01188	gene
+NMIIIIOD_01189	CDS	hypothetical protein
+NMIIIIOD_01189	gene
+NMIIIIOD_01190	CDS	hypothetical protein
+NMIIIIOD_01190	gene
+NMIIIIOD_01191	CDS	mdtE	Multidrug resistance protein MdtE
+NMIIIIOD_01191	gene	mdtE
+NMIIIIOD_01192	CDS	hypothetical protein
+NMIIIIOD_01192	gene
+NMIIIIOD_01193	CDS	hypothetical protein
+NMIIIIOD_01193	gene
+NMIIIIOD_01194	CDS	hypothetical protein
+NMIIIIOD_01194	gene
+NMIIIIOD_01195	CDS	hypothetical protein
+NMIIIIOD_01195	gene
+NMIIIIOD_01196	CDS	hypothetical protein
+NMIIIIOD_01196	gene
+NMIIIIOD_01197	CDS	mtnA	5.3.1.23	Methylthioribose-1-phosphate isomerase
+NMIIIIOD_01197	gene	mtnA
+NMIIIIOD_01198	CDS	2.4.2.44	S-methyl-5'-thioinosine phosphorylase
+NMIIIIOD_01198	gene
+NMIIIIOD_01199	CDS	hslO	33 kDa chaperonin
+NMIIIIOD_01199	gene	hslO
+NMIIIIOD_01200	CDS	rpe	5.1.3.1	Ribulose-phosphate 3-epimerase
+NMIIIIOD_01200	gene	rpe
+NMIIIIOD_01201	CDS	cspC	Cold shock protein CspC
+NMIIIIOD_01201	gene	cspC
+NMIIIIOD_01202	CDS	glnQ_3	Glutamine transport ATP-binding protein GlnQ
+NMIIIIOD_01202	gene	glnQ_3
+NMIIIIOD_01203	CDS	glnP_3	Glutamine transport system permease protein GlnP
+NMIIIIOD_01203	gene	glnP_3
+NMIIIIOD_01204	CDS	gltX_1	6.1.1.17	Glutamate--tRNA ligase
+NMIIIIOD_01204	gene	gltX_1
+NMIIIIOD_01205	CDS	spoIIIE	DNA translocase SpoIIIE
+NMIIIIOD_01205	gene	spoIIIE
+NMIIIIOD_01206	CDS	putative AAA domain-containing protein
+NMIIIIOD_01206	gene
+NMIIIIOD_01207	CDS	Iron-sulfur flavoprotein
+NMIIIIOD_01207	gene
+NMIIIIOD_01208	CDS	hypothetical protein
+NMIIIIOD_01208	gene
+NMIIIIOD_01209	CDS	ytrB	ABC transporter ATP-binding protein YtrB
+NMIIIIOD_01209	gene	ytrB
+NMIIIIOD_01210	CDS	hypothetical protein
+NMIIIIOD_01210	gene
+NMIIIIOD_01211	CDS	hypothetical protein
+NMIIIIOD_01211	gene
+NMIIIIOD_01212	CDS	hmuU_4	Hemin transport system permease protein HmuU
+NMIIIIOD_01212	gene	hmuU_4
+NMIIIIOD_01213	CDS	fhuC	3.6.3.34	Iron(3+)-hydroxamate import ATP-binding protein FhuC
+NMIIIIOD_01213	gene	fhuC
+NMIIIIOD_01214	CDS	hypothetical protein
+NMIIIIOD_01214	gene
+NMIIIIOD_01215	CDS	ecfA1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+NMIIIIOD_01215	gene	ecfA1
+NMIIIIOD_01216	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+NMIIIIOD_01216	gene	ecfA2_2
+NMIIIIOD_01217	CDS	ecfT_3	Energy-coupling factor transporter transmembrane protein EcfT
+NMIIIIOD_01217	gene	ecfT_3
+NMIIIIOD_01218	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+NMIIIIOD_01218	gene	truA_1
+NMIIIIOD_01219	CDS	rpiB	5.3.1.6	Ribose-5-phosphate isomerase B
+NMIIIIOD_01219	gene	rpiB
+NMIIIIOD_01220	CDS	hypothetical protein
+NMIIIIOD_01220	gene
+NMIIIIOD_01221	CDS	glyA	2.1.2.1	Serine hydroxymethyltransferase
+NMIIIIOD_01221	gene	glyA
+NMIIIIOD_01222	CDS	hypothetical protein
+NMIIIIOD_01222	gene
+NMIIIIOD_01223	CDS	xerH	Tyrosine recombinase XerH
+NMIIIIOD_01223	gene	xerH
+NMIIIIOD_01224	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+NMIIIIOD_01224	gene	truA_2
+NMIIIIOD_01225	CDS	hypothetical protein
+NMIIIIOD_01225	gene
+NMIIIIOD_01226	CDS	hypothetical protein
+NMIIIIOD_01226	gene
+NMIIIIOD_01227	CDS	hypothetical protein
+NMIIIIOD_01227	gene
+NMIIIIOD_01228	CDS	hypothetical protein
+NMIIIIOD_01228	gene
+NMIIIIOD_01229	CDS	hypothetical protein
+NMIIIIOD_01229	gene
+NMIIIIOD_01230	CDS	hypothetical protein
+NMIIIIOD_01230	gene
+NMIIIIOD_01231	CDS	greA	Transcription elongation factor GreA
+NMIIIIOD_01231	gene	greA
+NMIIIIOD_01232	CDS	hypothetical protein
+NMIIIIOD_01232	gene
+NMIIIIOD_01233	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+NMIIIIOD_01233	gene
+NMIIIIOD_01234	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+NMIIIIOD_01234	gene	waaA
+NMIIIIOD_01235	CDS	cdd	3.5.4.5	Cytidine deaminase
+NMIIIIOD_01235	gene	cdd
+NMIIIIOD_01236	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+NMIIIIOD_01236	gene	ybeY
+NMIIIIOD_01237	CDS	PhoH-like protein
+NMIIIIOD_01237	gene
+NMIIIIOD_01238	CDS	hypothetical protein
+NMIIIIOD_01238	gene
+NMIIIIOD_01239	CDS	xanP	Xanthine permease XanP
+NMIIIIOD_01239	gene	xanP
+NMIIIIOD_01240	CDS	futA1_3	Iron uptake protein A1
+NMIIIIOD_01240	gene	futA1_3
+NMIIIIOD_01241	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+NMIIIIOD_01241	gene	potA_2
+NMIIIIOD_01242	CDS	hypothetical protein
+NMIIIIOD_01242	gene
+NMIIIIOD_01243	CDS	hypothetical protein
+NMIIIIOD_01243	gene
+NMIIIIOD_01244	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+NMIIIIOD_01244	gene	pspE
+NMIIIIOD_01245	CDS	hypothetical protein
+NMIIIIOD_01245	gene
+NMIIIIOD_01246	CDS	hypothetical protein
+NMIIIIOD_01246	gene
+NMIIIIOD_01247	CDS	hypothetical protein
+NMIIIIOD_01247	gene
+NMIIIIOD_01248	CDS	hypothetical protein
+NMIIIIOD_01248	gene
+NMIIIIOD_01249	CDS	hypothetical protein
+NMIIIIOD_01249	gene
+NMIIIIOD_01250	CDS	hypothetical protein
+NMIIIIOD_01250	gene
+NMIIIIOD_01251	CDS	hypothetical protein
+NMIIIIOD_01251	gene
+NMIIIIOD_01252	CDS	rfbX	Putative O-antigen transporter
+NMIIIIOD_01252	gene	rfbX
+NMIIIIOD_01253	CDS	hypothetical protein
+NMIIIIOD_01253	gene
+NMIIIIOD_01254	CDS	hypothetical protein
+NMIIIIOD_01254	gene
+NMIIIIOD_01255	CDS	fliY	L-cystine-binding protein FliY
+NMIIIIOD_01255	gene	fliY
+NMIIIIOD_01256	CDS	artQ	Arginine transport system permease protein ArtQ
+NMIIIIOD_01256	gene	artQ
+NMIIIIOD_01257	CDS	occP	Octopine permease ATP-binding protein P
+NMIIIIOD_01257	gene	occP
+NMIIIIOD_01258	CDS	lysS_2	6.1.1.6	Lysine--tRNA ligase
+NMIIIIOD_01258	gene	lysS_2
+NMIIIIOD_01259	CDS	cirA_4	Colicin I receptor
+NMIIIIOD_01259	gene	cirA_4
+NMIIIIOD_01260	CDS	hypothetical protein
+NMIIIIOD_01260	gene
+NMIIIIOD_01261	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+NMIIIIOD_01261	gene	nrdG
+NMIIIIOD_01262	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+NMIIIIOD_01262	gene	nrdD
+NMIIIIOD_01263	CDS	rpsO	30S ribosomal protein S15
+NMIIIIOD_01263	gene	rpsO
+NMIIIIOD_01264	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+NMIIIIOD_01264	gene	pnp
+NMIIIIOD_01265	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+NMIIIIOD_01265	gene	dut
+NMIIIIOD_01266	CDS	yocH_2	Cell wall-binding protein YocH
+NMIIIIOD_01266	gene	yocH_2
+NMIIIIOD_01267	CDS	ppk	2.7.4.1	Polyphosphate kinase
+NMIIIIOD_01267	gene	ppk
+NMIIIIOD_01268	CDS	hypothetical protein
+NMIIIIOD_01268	gene
+NMIIIIOD_01269	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+NMIIIIOD_01269	gene	cbiD
+NMIIIIOD_01270	CDS	sipT	3.4.21.89	Signal peptidase I T
+NMIIIIOD_01270	gene	sipT
+NMIIIIOD_01271	CDS	glpX	3.1.3.11	Fructose-1,6-bisphosphatase class 2
+NMIIIIOD_01271	gene	glpX
+NMIIIIOD_01272	CDS	hypothetical protein
+NMIIIIOD_01272	gene
+NMIIIIOD_01273	CDS	ycfH_2	3.1.-.-	putative metal-dependent hydrolase YcfH
+NMIIIIOD_01273	gene	ycfH_2
+NMIIIIOD_01274	CDS	hypothetical protein
+NMIIIIOD_01274	gene
+NMIIIIOD_01275	CDS	hypothetical protein
+NMIIIIOD_01275	gene
+NMIIIIOD_01276	CDS	hypothetical protein
+NMIIIIOD_01276	gene
+NMIIIIOD_01277	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+NMIIIIOD_01277	gene	cpdA_2
+NMIIIIOD_01278	CDS	sigA_2	RNA polymerase sigma factor SigA
+NMIIIIOD_01278	gene	sigA_2
+NMIIIIOD_01279	tRNA	tRNA-Met(cat)
+NMIIIIOD_01279	gene
+NMIIIIOD_01280	CDS	trmK	2.1.1.217	tRNA (adenine(22)-N(1))-methyltransferase
+NMIIIIOD_01280	gene	trmK
+NMIIIIOD_01281	CDS	GTP cyclohydrolase 1 type 2 
+NMIIIIOD_01281	gene
+NMIIIIOD_01282	CDS	hypothetical protein
+NMIIIIOD_01282	gene
+NMIIIIOD_01283	CDS	hypothetical protein
+NMIIIIOD_01283	gene
+NMIIIIOD_01284	CDS	hypothetical protein
+NMIIIIOD_01284	gene
+NMIIIIOD_01285	CDS	mrgA	Metalloregulation DNA-binding stress protein
+NMIIIIOD_01285	gene	mrgA
+NMIIIIOD_01286	CDS	adh_2	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+NMIIIIOD_01286	gene	adh_2
+NMIIIIOD_01287	CDS	modB	Molybdenum transport system permease protein ModB
+NMIIIIOD_01287	gene	modB
+NMIIIIOD_01288	CDS	hypothetical protein
+NMIIIIOD_01288	gene
+NMIIIIOD_01289	CDS	sepF	Cell division protein SepF
+NMIIIIOD_01289	gene	sepF
+NMIIIIOD_01290	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+NMIIIIOD_01290	gene	proC
+NMIIIIOD_01291	CDS	hypothetical protein
+NMIIIIOD_01291	gene
+NMIIIIOD_01292	CDS	divIVA	Septum site-determining protein DivIVA
+NMIIIIOD_01292	gene	divIVA
+NMIIIIOD_01293	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+NMIIIIOD_01293	gene	rebM
+NMIIIIOD_01294	CDS	hypothetical protein
+NMIIIIOD_01294	gene
+NMIIIIOD_01295	CDS	putative ABC transporter permease protein
+NMIIIIOD_01295	gene
+NMIIIIOD_01296	CDS	putative ABC transporter ATP-binding protein
+NMIIIIOD_01296	gene
+NMIIIIOD_01297	CDS	ppaC_2	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+NMIIIIOD_01297	gene	ppaC_2
+NMIIIIOD_01298	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+NMIIIIOD_01298	gene	lpxC
+NMIIIIOD_01299	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+NMIIIIOD_01299	gene	fabZ
+NMIIIIOD_01300	CDS	hypothetical protein
+NMIIIIOD_01300	gene
+NMIIIIOD_01301	CDS	hypothetical protein
+NMIIIIOD_01301	gene
+NMIIIIOD_01302	CDS	hypothetical protein
+NMIIIIOD_01302	gene
+NMIIIIOD_01303	CDS	ribN	Riboflavin transporter
+NMIIIIOD_01303	gene	ribN
+NMIIIIOD_01304	CDS	hypothetical protein
+NMIIIIOD_01304	gene
+NMIIIIOD_01305	CDS	hypothetical protein
+NMIIIIOD_01305	gene
+NMIIIIOD_01306	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+NMIIIIOD_01306	gene	guaA
+NMIIIIOD_01307	CDS	htrA	Putative serine protease HtrA
+NMIIIIOD_01307	gene	htrA
+NMIIIIOD_01308	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+NMIIIIOD_01308	gene	rlmH
+NMIIIIOD_01309	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+NMIIIIOD_01309	gene	guaB_3
+NMIIIIOD_01310	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+NMIIIIOD_01310	gene	nadE
+NMIIIIOD_01311	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+NMIIIIOD_01311	gene	cshA
+NMIIIIOD_01312	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+NMIIIIOD_01312	gene	fas6
+NMIIIIOD_01313	CDS	hypothetical protein
+NMIIIIOD_01313	gene
+NMIIIIOD_01314	CDS	hypothetical protein
+NMIIIIOD_01314	gene
+NMIIIIOD_01315	CDS	hypothetical protein
+NMIIIIOD_01315	gene
+NMIIIIOD_01316	CDS	sbcD	Nuclease SbcCD subunit D
+NMIIIIOD_01316	gene	sbcD
+NMIIIIOD_01317	CDS	arfA	Peptidoglycan-binding protein ArfA
+NMIIIIOD_01317	gene	arfA
+NMIIIIOD_01318	CDS	hypothetical protein
+NMIIIIOD_01318	gene
+NMIIIIOD_01319	CDS	hypothetical protein
+NMIIIIOD_01319	gene
+NMIIIIOD_01320	CDS	hypothetical protein
+NMIIIIOD_01320	gene
+NMIIIIOD_01321	CDS	csm6	CRISPR-associated protein Csm6
+NMIIIIOD_01321	gene	csm6
+NMIIIIOD_01322	CDS	cas1_2	3.1.-.-	CRISPR-associated endonuclease Cas1
+NMIIIIOD_01322	gene	cas1_2
+NMIIIIOD_01323	CDS	cas2	3.1.-.-	CRISPR-associated endoribonuclease Cas2
+NMIIIIOD_01323	gene	cas2
+NMIIIIOD_01324	CDS	spoVD	Stage V sporulation protein D
+NMIIIIOD_01324	gene	spoVD
+NMIIIIOD_01325	CDS	hypothetical protein
+NMIIIIOD_01325	gene
+NMIIIIOD_01326	CDS	dapL	2.6.1.83	LL-diaminopimelate aminotransferase
+NMIIIIOD_01326	gene	dapL
+NMIIIIOD_01327	CDS	ychF	Ribosome-binding ATPase YchF
+NMIIIIOD_01327	gene	ychF
+NMIIIIOD_01328	CDS	hypothetical protein
+NMIIIIOD_01328	gene
+NMIIIIOD_01329	CDS	nikB_3	Nickel transport system permease protein NikB
+NMIIIIOD_01329	gene	nikB_3
+NMIIIIOD_01330	CDS	gsiD_3	Glutathione transport system permease protein GsiD
+NMIIIIOD_01330	gene	gsiD_3
+NMIIIIOD_01331	CDS	potE_2	Putrescine transporter PotE
+NMIIIIOD_01331	gene	potE_2
+NMIIIIOD_01332	CDS	speF_4	4.1.1.17	Inducible ornithine decarboxylase
+NMIIIIOD_01332	gene	speF_4
+NMIIIIOD_01333	CDS	hypothetical protein
+NMIIIIOD_01333	gene
+NMIIIIOD_01334	CDS	hypothetical protein
+NMIIIIOD_01334	gene
+NMIIIIOD_01335	CDS	hypothetical protein
+NMIIIIOD_01335	gene
+NMIIIIOD_01336	CDS	hypothetical protein
+NMIIIIOD_01336	gene
+NMIIIIOD_01337	CDS	hypothetical protein
+NMIIIIOD_01337	gene
+NMIIIIOD_01338	CDS	hypothetical protein
+NMIIIIOD_01338	gene
+NMIIIIOD_01339	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+NMIIIIOD_01339	gene	amaA
+NMIIIIOD_01340	CDS	yxeP_3	3.-.-.-	putative hydrolase YxeP
+NMIIIIOD_01340	gene	yxeP_3
+NMIIIIOD_01341	CDS	hypothetical protein
+NMIIIIOD_01341	gene
+NMIIIIOD_01342	CDS	tfdR	HTH-type transcriptional regulator TdfR
+NMIIIIOD_01342	gene	tfdR
+NMIIIIOD_01343	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+NMIIIIOD_01343	gene
+NMIIIIOD_01344	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+NMIIIIOD_01344	gene	hemC
+NMIIIIOD_01345	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+NMIIIIOD_01345	gene	hemA
+NMIIIIOD_01346	CDS	hypothetical protein
+NMIIIIOD_01346	gene
+NMIIIIOD_01347	CDS	hypothetical protein
+NMIIIIOD_01347	gene
+NMIIIIOD_01348	CDS	lgt	2.4.99.-	Prolipoprotein diacylglyceryl transferase
+NMIIIIOD_01348	gene	lgt
+NMIIIIOD_01349	CDS	hypothetical protein
+NMIIIIOD_01349	gene
+NMIIIIOD_01350	CDS	hypothetical protein
+NMIIIIOD_01350	gene
+NMIIIIOD_01351	CDS	hypothetical protein
+NMIIIIOD_01351	gene
+NMIIIIOD_01352	CDS	yddM	putative HTH-type transcriptional regulator YddM
+NMIIIIOD_01352	gene	yddM
+NMIIIIOD_01353	CDS	hypothetical protein
+NMIIIIOD_01353	gene
+NMIIIIOD_01354	CDS	ppiA	5.2.1.8	Peptidyl-prolyl cis-trans isomerase A
+NMIIIIOD_01354	gene	ppiA
+NMIIIIOD_01355	CDS	hypothetical protein
+NMIIIIOD_01355	gene
+NMIIIIOD_01356	CDS	hypothetical protein
+NMIIIIOD_01356	gene
+NMIIIIOD_01357	CDS	ssb_2	Single-stranded DNA-binding protein
+NMIIIIOD_01357	gene	ssb_2
+NMIIIIOD_01358	CDS	hypothetical protein
+NMIIIIOD_01358	gene
+NMIIIIOD_01359	CDS	ydiP	2.1.1.37	putative BsuMI modification methylase subunit YdiP
+NMIIIIOD_01359	gene	ydiP
+NMIIIIOD_01360	CDS	banIM	2.1.1.37	Modification methylase BanI
+NMIIIIOD_01360	gene	banIM
+NMIIIIOD_01361	CDS	hypothetical protein
+NMIIIIOD_01361	gene
+NMIIIIOD_01362	CDS	hypothetical protein
+NMIIIIOD_01362	gene
+NMIIIIOD_01363	CDS	bacA	Vitamin B12 transport ATP-binding protein BacA
+NMIIIIOD_01363	gene	bacA
+NMIIIIOD_01364	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+NMIIIIOD_01364	gene	yddA
+NMIIIIOD_01365	CDS	trxA_1	Thioredoxin
+NMIIIIOD_01365	gene	trxA_1
+NMIIIIOD_01366	CDS	hypothetical protein
+NMIIIIOD_01366	gene
+NMIIIIOD_01367	CDS	putative membrane protein
+NMIIIIOD_01367	gene
+NMIIIIOD_01368	CDS	phnV	Putative 2-aminoethylphosphonate transport system permease protein PhnV
+NMIIIIOD_01368	gene	phnV
+NMIIIIOD_01369	CDS	hypothetical protein
+NMIIIIOD_01369	gene
+NMIIIIOD_01370	CDS	rpmH	50S ribosomal protein L34
+NMIIIIOD_01370	gene	rpmH
+NMIIIIOD_01371	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+NMIIIIOD_01371	gene	lysA
+NMIIIIOD_01372	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+NMIIIIOD_01372	gene	dapH
+NMIIIIOD_01373	CDS	1.13.12.16	Nitronate monooxygenase
+NMIIIIOD_01373	gene
+NMIIIIOD_01374	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+NMIIIIOD_01374	gene	gatC
+NMIIIIOD_01375	CDS	ligA	6.5.1.2	DNA ligase
+NMIIIIOD_01375	gene	ligA
+NMIIIIOD_01376	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+NMIIIIOD_01376	gene	cobB
+NMIIIIOD_01377	CDS	hypothetical protein
+NMIIIIOD_01377	gene
+NMIIIIOD_01378	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+NMIIIIOD_01378	gene	pgk
+NMIIIIOD_01379	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+NMIIIIOD_01379	gene	tpiA
+NMIIIIOD_01380	CDS	eno	4.2.1.11	Enolase
+NMIIIIOD_01380	gene	eno
+NMIIIIOD_01381	tRNA	tRNA-Ser(gct)
+NMIIIIOD_01381	gene
+NMIIIIOD_01382	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+NMIIIIOD_01382	gene	ddh
+NMIIIIOD_01383	CDS	hypothetical protein
+NMIIIIOD_01383	gene
+NMIIIIOD_01384	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+NMIIIIOD_01384	gene	upp
+NMIIIIOD_01385	CDS	hypothetical protein
+NMIIIIOD_01385	gene
+NMIIIIOD_01386	CDS	potE_3	Putrescine transporter PotE
+NMIIIIOD_01386	gene	potE_3
+NMIIIIOD_01387	CDS	cas6f	3.1.-.-	CRISPR-associated endonuclease Cas6/Csy4
+NMIIIIOD_01387	gene	cas6f
+NMIIIIOD_01388	CDS	csy3	CRISPR-associated protein Csy3
+NMIIIIOD_01388	gene	csy3
+NMIIIIOD_01389	CDS	csy2	CRISPR-associated protein Csy2
+NMIIIIOD_01389	gene	csy2
+NMIIIIOD_01390	CDS	hypothetical protein
+NMIIIIOD_01390	gene
+NMIIIIOD_01391	CDS	hypothetical protein
+NMIIIIOD_01391	gene
+NMIIIIOD_01392	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+NMIIIIOD_01392	gene	cobN
+NMIIIIOD_01393	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+NMIIIIOD_01393	gene	mftC
+NMIIIIOD_01394	CDS	hypothetical protein
+NMIIIIOD_01394	gene
+NMIIIIOD_01395	CDS	efeU	Ferrous iron permease EfeU
+NMIIIIOD_01395	gene	efeU
+NMIIIIOD_01396	CDS	putative ABC transporter ATP-binding protein
+NMIIIIOD_01396	gene
+NMIIIIOD_01397	CDS	hypothetical protein
+NMIIIIOD_01397	gene
+NMIIIIOD_01398	CDS	hypothetical protein
+NMIIIIOD_01398	gene
+NMIIIIOD_01399	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+NMIIIIOD_01399	gene	yrrK
+NMIIIIOD_01400	CDS	hypothetical protein
+NMIIIIOD_01400	gene
+NMIIIIOD_01401	CDS	yacL	3.1.-.-	putative PIN and TRAM-domain containing protein YacL
+NMIIIIOD_01401	gene	yacL
+NMIIIIOD_01402	CDS	radA	3.6.4.-	DNA repair protein RadA
+NMIIIIOD_01402	gene	radA
+NMIIIIOD_01403	CDS	hypothetical protein
+NMIIIIOD_01403	gene
+NMIIIIOD_01404	CDS	hypothetical protein
+NMIIIIOD_01404	gene
+NMIIIIOD_01405	CDS	hypothetical protein
+NMIIIIOD_01405	gene
+NMIIIIOD_01406	CDS	hypothetical protein
+NMIIIIOD_01406	gene
+NMIIIIOD_01407	CDS	hypothetical protein
+NMIIIIOD_01407	gene
+NMIIIIOD_01408	CDS	hypothetical protein
+NMIIIIOD_01408	gene
+NMIIIIOD_01409	CDS	hypothetical protein
+NMIIIIOD_01409	gene
+NMIIIIOD_01410	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+NMIIIIOD_01410	gene	ruvB
+NMIIIIOD_01411	CDS	hypothetical protein
+NMIIIIOD_01411	gene
+NMIIIIOD_01412	tRNA	tRNA-Glu(ctc)
+NMIIIIOD_01412	gene
+NMIIIIOD_01413	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+NMIIIIOD_01413	gene	coaX
+NMIIIIOD_01414	CDS	bioY_3	Biotin transporter BioY
+NMIIIIOD_01414	gene	bioY_3
+NMIIIIOD_01415	CDS	hypothetical protein
+NMIIIIOD_01415	gene
+NMIIIIOD_01416	CDS	2.4.-.-	putative glycosyltransferase
+NMIIIIOD_01416	gene
+NMIIIIOD_01417	CDS	hypothetical protein
+NMIIIIOD_01417	gene
+NMIIIIOD_01418	CDS	hypothetical protein
+NMIIIIOD_01418	gene
+NMIIIIOD_01419	CDS	3.5.1.-	Carbohydrate deacetylase
+NMIIIIOD_01419	gene
+NMIIIIOD_01420	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+NMIIIIOD_01420	gene
+NMIIIIOD_01421	CDS	recR	Recombination protein RecR
+NMIIIIOD_01421	gene	recR
+NMIIIIOD_01422	CDS	hypothetical protein
+NMIIIIOD_01422	gene
+NMIIIIOD_01423	CDS	dnaJ	Chaperone protein DnaJ
+NMIIIIOD_01423	gene	dnaJ
+NMIIIIOD_01424	CDS	hisS	6.1.1.21	Histidine--tRNA ligase
+NMIIIIOD_01424	gene	hisS
+NMIIIIOD_01425	CDS	hypothetical protein
+NMIIIIOD_01425	gene
+NMIIIIOD_01426	CDS	ata_2	Adhesin Ata autotransporter
+NMIIIIOD_01426	gene	ata_2
+NMIIIIOD_01427	CDS	hypothetical protein
+NMIIIIOD_01427	gene
+NMIIIIOD_01428	CDS	ktrB	Ktr system potassium uptake protein B
+NMIIIIOD_01428	gene	ktrB
+NMIIIIOD_01429	tRNA	tRNA-Leu(cag)
+NMIIIIOD_01429	gene
+NMIIIIOD_01430	tRNA	tRNA-Leu(gag)
+NMIIIIOD_01430	gene
+NMIIIIOD_01431	CDS	tolC	Outer membrane protein TolC
+NMIIIIOD_01431	gene	tolC
+NMIIIIOD_01432	CDS	hypothetical protein
+NMIIIIOD_01432	gene
+NMIIIIOD_01433	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+NMIIIIOD_01433	gene	rsmA
+NMIIIIOD_01434	CDS	rnmV	3.1.26.8	Ribonuclease M5
+NMIIIIOD_01434	gene	rnmV
+NMIIIIOD_01435	CDS	prrA	Transcriptional regulatory protein PrrA
+NMIIIIOD_01435	gene	prrA
+NMIIIIOD_01436	CDS	asd	1.2.1.11	Aspartate-semialdehyde dehydrogenase
+NMIIIIOD_01436	gene	asd
+NMIIIIOD_01437	CDS	dapB	1.17.1.8	4-hydroxy-tetrahydrodipicolinate reductase
+NMIIIIOD_01437	gene	dapB
+NMIIIIOD_01438	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+NMIIIIOD_01438	gene	trmB
+NMIIIIOD_01439	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+NMIIIIOD_01439	gene	ftsW
+NMIIIIOD_01440	CDS	hypothetical protein
+NMIIIIOD_01440	gene
+NMIIIIOD_01441	CDS	hypothetical protein
+NMIIIIOD_01441	gene
+NMIIIIOD_01442	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+NMIIIIOD_01442	gene	purE_2
+NMIIIIOD_01443	CDS	hypothetical protein
+NMIIIIOD_01443	gene
+NMIIIIOD_01444	CDS	hypothetical protein
+NMIIIIOD_01444	gene
+NMIIIIOD_01445	CDS	hypothetical protein
+NMIIIIOD_01445	gene
+NMIIIIOD_01446	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+NMIIIIOD_01446	gene	tatD
+NMIIIIOD_01447	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+NMIIIIOD_01447	gene	bcp
+NMIIIIOD_01448	CDS	hypothetical protein
+NMIIIIOD_01448	gene
+NMIIIIOD_01449	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+NMIIIIOD_01449	gene	csoR_2
+NMIIIIOD_01450	CDS	cirA_5	Colicin I receptor
+NMIIIIOD_01450	gene	cirA_5
+NMIIIIOD_01451	CDS	hypothetical protein
+NMIIIIOD_01451	gene
+NMIIIIOD_01452	CDS	hypothetical protein
+NMIIIIOD_01452	gene
+NMIIIIOD_01453	CDS	mraY	2.7.8.13	Phospho-N-acetylmuramoyl-pentapeptide-transferase
+NMIIIIOD_01453	gene	mraY
+NMIIIIOD_01454	CDS	murF	6.3.2.10	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+NMIIIIOD_01454	gene	murF
+NMIIIIOD_01455	CDS	yfiH	Laccase domain protein YfiH
+NMIIIIOD_01455	gene	yfiH
+NMIIIIOD_01456	CDS	hypothetical protein
+NMIIIIOD_01456	gene
+NMIIIIOD_01457	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+NMIIIIOD_01457	gene	cpdA_3
+NMIIIIOD_01458	CDS	hypothetical protein
+NMIIIIOD_01458	gene
+NMIIIIOD_01459	CDS	msrAB	Peptide methionine sulfoxide reductase MsrA/MsrB
+NMIIIIOD_01459	gene	msrAB
+NMIIIIOD_01460	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+NMIIIIOD_01460	gene	dsbD
+NMIIIIOD_01461	CDS	hypothetical protein
+NMIIIIOD_01461	gene
+NMIIIIOD_01462	CDS	hypothetical protein
+NMIIIIOD_01462	gene
+NMIIIIOD_01463	CDS	ahcY	3.3.1.1	Adenosylhomocysteinase
+NMIIIIOD_01463	gene	ahcY
+NMIIIIOD_01464	CDS	srpC	putative chromate transport protein
+NMIIIIOD_01464	gene	srpC
+NMIIIIOD_01465	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+NMIIIIOD_01465	gene	citC
+NMIIIIOD_01466	CDS	rpmE2	50S ribosomal protein L31 type B
+NMIIIIOD_01466	gene	rpmE2
+NMIIIIOD_01467	CDS	trxA_2	Thioredoxin
+NMIIIIOD_01467	gene	trxA_2
+NMIIIIOD_01468	CDS	rng	3.1.26.-	Ribonuclease G
+NMIIIIOD_01468	gene	rng
+NMIIIIOD_01469	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+NMIIIIOD_01469	gene	gap1
+NMIIIIOD_01470	CDS	hypothetical protein
+NMIIIIOD_01470	gene
+NMIIIIOD_01471	CDS	hypothetical protein
+NMIIIIOD_01471	gene
+NMIIIIOD_01472	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+NMIIIIOD_01472	gene	tyrA
+NMIIIIOD_01473	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+NMIIIIOD_01473	gene	aroB
+NMIIIIOD_01474	CDS	hypothetical protein
+NMIIIIOD_01474	gene
+NMIIIIOD_01475	CDS	hypothetical protein
+NMIIIIOD_01475	gene
+NMIIIIOD_01476	CDS	typA	GTP-binding protein TypA/BipA
+NMIIIIOD_01476	gene	typA
+NMIIIIOD_01477	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+NMIIIIOD_01477	gene	hemB
+NMIIIIOD_01478	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+NMIIIIOD_01478	gene	hemL
+NMIIIIOD_01479	CDS	hypothetical protein
+NMIIIIOD_01479	gene
+NMIIIIOD_01480	CDS	hypothetical protein
+NMIIIIOD_01480	gene
+NMIIIIOD_01481	CDS	hypothetical protein
+NMIIIIOD_01481	gene
+NMIIIIOD_01482	tRNA	tRNA-Ser(tga)
+NMIIIIOD_01482	gene
+NMIIIIOD_01483	tRNA	tRNA-Ser(gga)
+NMIIIIOD_01483	gene
+NMIIIIOD_01484	CDS	hypothetical protein
+NMIIIIOD_01484	gene
+NMIIIIOD_01485	CDS	putP	Sodium/proline symporter
+NMIIIIOD_01485	gene	putP
+NMIIIIOD_01486	CDS	mraZ	Transcriptional regulator MraZ
+NMIIIIOD_01486	gene	mraZ
+NMIIIIOD_01487	CDS	gltX_2	6.1.1.17	Glutamate--tRNA ligase
+NMIIIIOD_01487	gene	gltX_2
+NMIIIIOD_01488	CDS	cobD_2	4.1.1.81	Threonine-phosphate decarboxylase
+NMIIIIOD_01488	gene	cobD_2
+NMIIIIOD_01489	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+NMIIIIOD_01489	gene	pspA
+NMIIIIOD_01490	CDS	ftsL_2	Cell division protein FtsL
+NMIIIIOD_01490	gene	ftsL_2
+NMIIIIOD_01491	CDS	hypothetical protein
+NMIIIIOD_01491	gene
+NMIIIIOD_01492	CDS	hypothetical protein
+NMIIIIOD_01492	gene
+NMIIIIOD_01493	CDS	hypothetical protein
+NMIIIIOD_01493	gene
+NMIIIIOD_01494	CDS	hypothetical protein
+NMIIIIOD_01494	gene
+NMIIIIOD_01495	CDS	hypothetical protein
+NMIIIIOD_01495	gene
+NMIIIIOD_01496	CDS	rpsR	30S ribosomal protein S18
+NMIIIIOD_01496	gene	rpsR
+NMIIIIOD_01497	CDS	ssb_3	Single-stranded DNA-binding protein
+NMIIIIOD_01497	gene	ssb_3
+NMIIIIOD_01498	CDS	bchI	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+NMIIIIOD_01498	gene	bchI
+NMIIIIOD_01499	CDS	hypothetical protein
+NMIIIIOD_01499	gene
+NMIIIIOD_01500	CDS	hypothetical protein
+NMIIIIOD_01500	gene
+NMIIIIOD_01501	CDS	hypothetical protein
+NMIIIIOD_01501	gene
+NMIIIIOD_01502	CDS	hypothetical protein
+NMIIIIOD_01502	gene
+NMIIIIOD_01503	CDS	hypothetical protein
+NMIIIIOD_01503	gene
+NMIIIIOD_01504	CDS	hypothetical protein
+NMIIIIOD_01504	gene
+NMIIIIOD_01505	CDS	hypothetical protein
+NMIIIIOD_01505	gene
+NMIIIIOD_01506	CDS	hypothetical protein
+NMIIIIOD_01506	gene
+NMIIIIOD_01507	CDS	hypothetical protein
+NMIIIIOD_01507	gene
+NMIIIIOD_01508	CDS	artP	Arginine-binding extracellular protein ArtP
+NMIIIIOD_01508	gene	artP
+NMIIIIOD_01509	CDS	hypothetical protein
+NMIIIIOD_01509	gene
+NMIIIIOD_01510	CDS	regX3_2	Sensory transduction protein regX3
+NMIIIIOD_01510	gene	regX3_2
+NMIIIIOD_01511	CDS	hypothetical protein
+NMIIIIOD_01511	gene
+NMIIIIOD_01512	CDS	hypothetical protein
+NMIIIIOD_01512	gene
+NMIIIIOD_01513	CDS	hypothetical protein
+NMIIIIOD_01513	gene
+NMIIIIOD_01514	CDS	hypothetical protein
+NMIIIIOD_01514	gene
+NMIIIIOD_01515	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+NMIIIIOD_01515	gene	mnmG
+NMIIIIOD_01516	CDS	hypothetical protein
+NMIIIIOD_01516	gene
+NMIIIIOD_01517	CDS	hypothetical protein
+NMIIIIOD_01517	gene
+NMIIIIOD_01518	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+NMIIIIOD_01518	gene	lspA
+NMIIIIOD_01519	CDS	rluD	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+NMIIIIOD_01519	gene	rluD
+NMIIIIOD_01520	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+NMIIIIOD_01520	gene	kdsB
+NMIIIIOD_01521	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+NMIIIIOD_01521	gene	lpxK
+NMIIIIOD_01522	CDS	prfA	Peptide chain release factor 1
+NMIIIIOD_01522	gene	prfA
+NMIIIIOD_01523	CDS	prmC	2.1.1.297	Release factor glutamine methyltransferase
+NMIIIIOD_01523	gene	prmC
+NMIIIIOD_01524	CDS	hypothetical protein
+NMIIIIOD_01524	gene
+NMIIIIOD_01525	CDS	hypothetical protein
+NMIIIIOD_01525	gene
+NMIIIIOD_01526	CDS	hypothetical protein
+NMIIIIOD_01526	gene
+NMIIIIOD_01527	CDS	hypothetical protein
+NMIIIIOD_01527	gene
+NMIIIIOD_01528	CDS	frdB_2	1.3.5.1	Fumarate reductase iron-sulfur subunit
+NMIIIIOD_01528	gene	frdB_2
+NMIIIIOD_01529	CDS	apbE	2.7.1.180	FAD:protein FMN transferase
+NMIIIIOD_01529	gene	apbE
+NMIIIIOD_01530	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+NMIIIIOD_01530	gene	gpmA
+NMIIIIOD_01531	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+NMIIIIOD_01531	gene	thiL
+NMIIIIOD_01532	CDS	murI	5.1.1.3	Glutamate racemase
+NMIIIIOD_01532	gene	murI
+NMIIIIOD_01533	CDS	3.1.-.-	Putative esterase
+NMIIIIOD_01533	gene
+NMIIIIOD_01534	CDS	hypothetical protein
+NMIIIIOD_01534	gene
+NMIIIIOD_01535	CDS	Barstar
+NMIIIIOD_01535	gene
+NMIIIIOD_01536	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+NMIIIIOD_01536	gene	rpfG
+NMIIIIOD_01537	CDS	hypothetical protein
+NMIIIIOD_01537	gene
+NMIIIIOD_01538	CDS	cas3	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+NMIIIIOD_01538	gene	cas3
+NMIIIIOD_01539	CDS	folD	Bifunctional protein FolD protein
+NMIIIIOD_01539	gene	folD
+NMIIIIOD_01540	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+NMIIIIOD_01540	gene	fhs
+NMIIIIOD_01541	CDS	hypothetical protein
+NMIIIIOD_01541	gene
+NMIIIIOD_01542	CDS	gltP	Proton/glutamate-aspartate symporter
+NMIIIIOD_01542	gene	gltP
+NMIIIIOD_01543	CDS	hypothetical protein
+NMIIIIOD_01543	gene
+NMIIIIOD_01544	CDS	hypothetical protein
+NMIIIIOD_01544	gene
+NMIIIIOD_01545	CDS	hypothetical protein
+NMIIIIOD_01545	gene
+NMIIIIOD_01546	CDS	axeA1	3.1.1.72	Acetylxylan esterase
+NMIIIIOD_01546	gene	axeA1
+NMIIIIOD_01547	CDS	yqgF_2	3.1.-.-	Putative pre-16S rRNA nuclease
+NMIIIIOD_01547	gene	yqgF_2
+NMIIIIOD_01548	tRNA	tRNA-Pro(tgg)
+NMIIIIOD_01548	gene
+NMIIIIOD_01549	tRNA	tRNA-Arg(tct)
+NMIIIIOD_01549	gene
+NMIIIIOD_01550	CDS	putative ABC transporter ATP-binding protein
+NMIIIIOD_01550	gene
+NMIIIIOD_01551	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+NMIIIIOD_01551	gene	thiM
+NMIIIIOD_01552	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+NMIIIIOD_01552	gene	thiE
+NMIIIIOD_01553	CDS	spoVB	Stage V sporulation protein B
+NMIIIIOD_01553	gene	spoVB
+NMIIIIOD_01554	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+NMIIIIOD_01554	gene	gatB
+NMIIIIOD_01555	CDS	hypothetical protein
+NMIIIIOD_01555	gene
+NMIIIIOD_01556	CDS	hypothetical protein
+NMIIIIOD_01556	gene
+NMIIIIOD_01557	CDS	fieF	Ferrous-iron efflux pump FieF
+NMIIIIOD_01557	gene	fieF
+NMIIIIOD_01558	CDS	yacG	DNA gyrase inhibitor YacG
+NMIIIIOD_01558	gene	yacG
+NMIIIIOD_01559	CDS	zapD	Cell division protein ZapD
+NMIIIIOD_01559	gene	zapD
+NMIIIIOD_01560	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+NMIIIIOD_01560	gene	coaE_2
+NMIIIIOD_01561	CDS	hypothetical protein
+NMIIIIOD_01561	gene
+NMIIIIOD_01562	CDS	secG	putative protein-export membrane protein SecG
+NMIIIIOD_01562	gene	secG
+NMIIIIOD_01563	CDS	hypothetical protein
+NMIIIIOD_01563	gene
+NMIIIIOD_01564	CDS	hypothetical protein
+NMIIIIOD_01564	gene
+NMIIIIOD_01565	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+NMIIIIOD_01565	gene	mfd
+NMIIIIOD_01566	CDS	hypothetical protein
+NMIIIIOD_01566	gene
+NMIIIIOD_01567	CDS	alsT_5	Amino-acid carrier protein AlsT
+NMIIIIOD_01567	gene	alsT_5
+NMIIIIOD_01568	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+NMIIIIOD_01568	gene	cysS
+NMIIIIOD_01569	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+NMIIIIOD_01569	gene	mrnC
+NMIIIIOD_01570	CDS	btuB_2	Vitamin B12 transporter BtuB
+NMIIIIOD_01570	gene	btuB_2
+NMIIIIOD_01571	CDS	3.5.1.111	2-oxoglutaramate amidase
+NMIIIIOD_01571	gene
+NMIIIIOD_01572	CDS	glnA	6.3.1.2	Glutamine synthetase
+NMIIIIOD_01572	gene	glnA
+NMIIIIOD_01573	CDS	hypothetical protein
+NMIIIIOD_01573	gene
+NMIIIIOD_01574	CDS	hypothetical protein
+NMIIIIOD_01574	gene
+NMIIIIOD_01575	CDS	mscS	Small-conductance mechanosensitive channel
+NMIIIIOD_01575	gene	mscS
+NMIIIIOD_01576	CDS	hypothetical protein
+NMIIIIOD_01576	gene
+NMIIIIOD_01577	CDS	3.1.3.5	5'-nucleotidase
+NMIIIIOD_01577	gene
+NMIIIIOD_01578	CDS	mdtK	Multidrug resistance protein MdtK
+NMIIIIOD_01578	gene	mdtK
+NMIIIIOD_01579	CDS	1.1.1.38	NAD-dependent malic enzyme
+NMIIIIOD_01579	gene
+NMIIIIOD_01580	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+NMIIIIOD_01580	gene	speE
+NMIIIIOD_01581	CDS	hypothetical protein
+NMIIIIOD_01581	gene
+NMIIIIOD_01582	CDS	hypothetical protein
+NMIIIIOD_01582	gene
+NMIIIIOD_01583	CDS	hypothetical protein
+NMIIIIOD_01583	gene
+NMIIIIOD_01584	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+NMIIIIOD_01584	gene	xpt
+NMIIIIOD_01585	CDS	hypothetical protein
+NMIIIIOD_01585	gene
+NMIIIIOD_01586	CDS	btuF_2	Vitamin B12-binding protein
+NMIIIIOD_01586	gene	btuF_2
+NMIIIIOD_01587	CDS	hmuU_5	Hemin transport system permease protein HmuU
+NMIIIIOD_01587	gene	hmuU_5
+NMIIIIOD_01588	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+NMIIIIOD_01588	gene	psd
+NMIIIIOD_01589	CDS	hypothetical protein
+NMIIIIOD_01589	gene
+NMIIIIOD_01590	CDS	orr	5.1.1.12	Ornithine racemase
+NMIIIIOD_01590	gene	orr
+NMIIIIOD_01591	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+NMIIIIOD_01591	gene	frp
+NMIIIIOD_01592	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+NMIIIIOD_01592	gene	pilQ
+NMIIIIOD_01593	CDS	ftsX	Cell division protein FtsX
+NMIIIIOD_01593	gene	ftsX
+NMIIIIOD_01594	CDS	relA	2.7.6.5	GTP pyrophosphokinase
+NMIIIIOD_01594	gene	relA
+NMIIIIOD_01595	CDS	dtd	3.1.1.96	D-aminoacyl-tRNA deacylase
+NMIIIIOD_01595	gene	dtd

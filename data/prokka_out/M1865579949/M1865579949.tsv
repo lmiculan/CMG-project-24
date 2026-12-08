@@ -1,0 +1,3123 @@
+locus_tag	ftype	gene	EC_number	product
+FOHFCOLO_00001	CDS	rpsK	30S ribosomal protein S11
+FOHFCOLO_00001	gene	rpsK
+FOHFCOLO_00002	CDS	rpsM	30S ribosomal protein S13
+FOHFCOLO_00002	gene	rpsM
+FOHFCOLO_00003	CDS	infA	Translation initiation factor IF-1
+FOHFCOLO_00003	gene	infA
+FOHFCOLO_00004	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+FOHFCOLO_00004	gene	map
+FOHFCOLO_00005	CDS	adk	2.7.4.3	Adenylate kinase
+FOHFCOLO_00005	gene	adk
+FOHFCOLO_00006	CDS	secY	Protein translocase subunit SecY
+FOHFCOLO_00006	gene	secY
+FOHFCOLO_00007	CDS	rplO	50S ribosomal protein L15
+FOHFCOLO_00007	gene	rplO
+FOHFCOLO_00008	CDS	rpmD	50S ribosomal protein L30
+FOHFCOLO_00008	gene	rpmD
+FOHFCOLO_00009	CDS	rpsE	30S ribosomal protein S5
+FOHFCOLO_00009	gene	rpsE
+FOHFCOLO_00010	CDS	rplR	50S ribosomal protein L18
+FOHFCOLO_00010	gene	rplR
+FOHFCOLO_00011	CDS	rplF	50S ribosomal protein L6
+FOHFCOLO_00011	gene	rplF
+FOHFCOLO_00012	CDS	rpsH	30S ribosomal protein S8
+FOHFCOLO_00012	gene	rpsH
+FOHFCOLO_00013	CDS	rpsN2	Alternate 30S ribosomal protein S14
+FOHFCOLO_00013	gene	rpsN2
+FOHFCOLO_00014	CDS	rplE	50S ribosomal protein L5
+FOHFCOLO_00014	gene	rplE
+FOHFCOLO_00015	CDS	rplX	50S ribosomal protein L24
+FOHFCOLO_00015	gene	rplX
+FOHFCOLO_00016	CDS	rplN	50S ribosomal protein L14
+FOHFCOLO_00016	gene	rplN
+FOHFCOLO_00017	CDS	rpsQ	30S ribosomal protein S17
+FOHFCOLO_00017	gene	rpsQ
+FOHFCOLO_00018	CDS	rpmC	50S ribosomal protein L29
+FOHFCOLO_00018	gene	rpmC
+FOHFCOLO_00019	CDS	rplP	50S ribosomal protein L16
+FOHFCOLO_00019	gene	rplP
+FOHFCOLO_00020	CDS	rpsC	30S ribosomal protein S3
+FOHFCOLO_00020	gene	rpsC
+FOHFCOLO_00021	CDS	rplV	50S ribosomal protein L22
+FOHFCOLO_00021	gene	rplV
+FOHFCOLO_00022	CDS	rpsS	30S ribosomal protein S19
+FOHFCOLO_00022	gene	rpsS
+FOHFCOLO_00023	CDS	rplB	50S ribosomal protein L2
+FOHFCOLO_00023	gene	rplB
+FOHFCOLO_00024	CDS	rplW	50S ribosomal protein L23
+FOHFCOLO_00024	gene	rplW
+FOHFCOLO_00025	CDS	rplD	50S ribosomal protein L4
+FOHFCOLO_00025	gene	rplD
+FOHFCOLO_00026	CDS	rplC	50S ribosomal protein L3
+FOHFCOLO_00026	gene	rplC
+FOHFCOLO_00027	CDS	rpsJ	30S ribosomal protein S10
+FOHFCOLO_00027	gene	rpsJ
+FOHFCOLO_00028	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+FOHFCOLO_00028	gene	gyrB
+FOHFCOLO_00029	CDS	pbpF_1	Penicillin-binding protein 1F
+FOHFCOLO_00029	gene	pbpF_1
+FOHFCOLO_00030	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+FOHFCOLO_00030	gene	dcuB
+FOHFCOLO_00031	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+FOHFCOLO_00031	gene	fabM
+FOHFCOLO_00032	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+FOHFCOLO_00032	gene	mnmA
+FOHFCOLO_00033	CDS	hypothetical protein
+FOHFCOLO_00033	gene
+FOHFCOLO_00034	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+FOHFCOLO_00034	gene	tag
+FOHFCOLO_00035	CDS	hypothetical protein
+FOHFCOLO_00035	gene
+FOHFCOLO_00036	CDS	Leu/Ile/Val-binding protein 
+FOHFCOLO_00036	gene
+FOHFCOLO_00037	CDS	ansB	3.5.1.1	L-asparaginase 2
+FOHFCOLO_00037	gene	ansB
+FOHFCOLO_00038	tRNA	tRNA-Cys(gca)
+FOHFCOLO_00038	gene
+FOHFCOLO_00039	CDS	hypothetical protein
+FOHFCOLO_00039	gene
+FOHFCOLO_00040	CDS	yohK	Inner membrane protein YohK
+FOHFCOLO_00040	gene	yohK
+FOHFCOLO_00041	CDS	lrgA	Antiholin-like protein LrgA
+FOHFCOLO_00041	gene	lrgA
+FOHFCOLO_00042	CDS	cmk_1	2.7.4.25	Cytidylate kinase
+FOHFCOLO_00042	gene	cmk_1
+FOHFCOLO_00043	CDS	cirA_1	Colicin I receptor
+FOHFCOLO_00043	gene	cirA_1
+FOHFCOLO_00044	CDS	hypothetical protein
+FOHFCOLO_00044	gene
+FOHFCOLO_00045	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+FOHFCOLO_00045	gene	nrdG
+FOHFCOLO_00046	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+FOHFCOLO_00046	gene	nrdD
+FOHFCOLO_00047	CDS	pbpF_2	Penicillin-binding protein 1F
+FOHFCOLO_00047	gene	pbpF_2
+FOHFCOLO_00048	CDS	futA1_1	Iron uptake protein A1
+FOHFCOLO_00048	gene	futA1_1
+FOHFCOLO_00049	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+FOHFCOLO_00049	gene	ydcU
+FOHFCOLO_00050	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+FOHFCOLO_00050	gene	potA_1
+FOHFCOLO_00051	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+FOHFCOLO_00051	gene	bcp
+FOHFCOLO_00052	CDS	hypothetical protein
+FOHFCOLO_00052	gene
+FOHFCOLO_00053	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+FOHFCOLO_00053	gene	csoR_1
+FOHFCOLO_00054	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+FOHFCOLO_00054	gene	copA
+FOHFCOLO_00055	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+FOHFCOLO_00055	gene	fic
+FOHFCOLO_00056	CDS	hypothetical protein
+FOHFCOLO_00056	gene
+FOHFCOLO_00057	CDS	gltC_1	HTH-type transcriptional regulator GltC
+FOHFCOLO_00057	gene	gltC_1
+FOHFCOLO_00058	CDS	hypothetical protein
+FOHFCOLO_00058	gene
+FOHFCOLO_00059	CDS	norM	Multidrug resistance protein NorM
+FOHFCOLO_00059	gene	norM
+FOHFCOLO_00060	CDS	3.1.3.5	5'-nucleotidase
+FOHFCOLO_00060	gene
+FOHFCOLO_00061	CDS	hypothetical protein
+FOHFCOLO_00061	gene
+FOHFCOLO_00062	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+FOHFCOLO_00062	gene	pspE
+FOHFCOLO_00063	CDS	hypothetical protein
+FOHFCOLO_00063	gene
+FOHFCOLO_00064	CDS	chrA1	Chromate transport protein
+FOHFCOLO_00064	gene	chrA1
+FOHFCOLO_00065	CDS	srpC	putative chromate transport protein
+FOHFCOLO_00065	gene	srpC
+FOHFCOLO_00066	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+FOHFCOLO_00066	gene	citC
+FOHFCOLO_00067	CDS	rpsF	30S ribosomal protein S6
+FOHFCOLO_00067	gene	rpsF
+FOHFCOLO_00068	CDS	ssb	Single-stranded DNA-binding protein
+FOHFCOLO_00068	gene	ssb
+FOHFCOLO_00069	CDS	rpsR	30S ribosomal protein S18
+FOHFCOLO_00069	gene	rpsR
+FOHFCOLO_00070	CDS	hypothetical protein
+FOHFCOLO_00070	gene
+FOHFCOLO_00071	CDS	hypothetical protein
+FOHFCOLO_00071	gene
+FOHFCOLO_00072	CDS	hypothetical protein
+FOHFCOLO_00072	gene
+FOHFCOLO_00073	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+FOHFCOLO_00073	gene	arnT_1
+FOHFCOLO_00074	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+FOHFCOLO_00074	gene	arnT_2
+FOHFCOLO_00075	CDS	putative membrane protein
+FOHFCOLO_00075	gene
+FOHFCOLO_00076	CDS	glnH_1	Glutamine-binding periplasmic protein
+FOHFCOLO_00076	gene	glnH_1
+FOHFCOLO_00077	CDS	hypothetical protein
+FOHFCOLO_00077	gene
+FOHFCOLO_00078	CDS	xcpT	Type II secretion system protein G
+FOHFCOLO_00078	gene	xcpT
+FOHFCOLO_00079	CDS	hypothetical protein
+FOHFCOLO_00079	gene
+FOHFCOLO_00080	CDS	hypothetical protein
+FOHFCOLO_00080	gene
+FOHFCOLO_00081	CDS	glnA	6.3.1.2	Glutamine synthetase
+FOHFCOLO_00081	gene	glnA
+FOHFCOLO_00082	CDS	hypothetical protein
+FOHFCOLO_00082	gene
+FOHFCOLO_00083	CDS	rpsU	30S ribosomal protein S21
+FOHFCOLO_00083	gene	rpsU
+FOHFCOLO_00084	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+FOHFCOLO_00084	gene
+FOHFCOLO_00085	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+FOHFCOLO_00085	gene	mtaB
+FOHFCOLO_00086	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+FOHFCOLO_00086	gene	act
+FOHFCOLO_00087	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+FOHFCOLO_00087	gene	dut
+FOHFCOLO_00088	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+FOHFCOLO_00088	gene	pnp
+FOHFCOLO_00089	CDS	rpsO	30S ribosomal protein S15
+FOHFCOLO_00089	gene	rpsO
+FOHFCOLO_00090	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+FOHFCOLO_00090	gene	yxdL
+FOHFCOLO_00091	CDS	hypothetical protein
+FOHFCOLO_00091	gene
+FOHFCOLO_00092	CDS	hypothetical protein
+FOHFCOLO_00092	gene
+FOHFCOLO_00093	CDS	hypothetical protein
+FOHFCOLO_00093	gene
+FOHFCOLO_00094	CDS	rpmF	50S ribosomal protein L32
+FOHFCOLO_00094	gene	rpmF
+FOHFCOLO_00095	CDS	uvrC	UvrABC system protein C
+FOHFCOLO_00095	gene	uvrC
+FOHFCOLO_00096	CDS	uvrA	UvrABC system protein A
+FOHFCOLO_00096	gene	uvrA
+FOHFCOLO_00097	CDS	uvrB	UvrABC system protein B
+FOHFCOLO_00097	gene	uvrB
+FOHFCOLO_00098	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+FOHFCOLO_00098	gene	carE
+FOHFCOLO_00099	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+FOHFCOLO_00099	gene	carD
+FOHFCOLO_00100	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+FOHFCOLO_00100	gene	dnaE
+FOHFCOLO_00101	CDS	hypothetical protein
+FOHFCOLO_00101	gene
+FOHFCOLO_00102	CDS	hypothetical protein
+FOHFCOLO_00102	gene
+FOHFCOLO_00103	CDS	hypothetical protein
+FOHFCOLO_00103	gene
+FOHFCOLO_00104	CDS	hypothetical protein
+FOHFCOLO_00104	gene
+FOHFCOLO_00105	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+FOHFCOLO_00105	gene	ftsW
+FOHFCOLO_00106	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+FOHFCOLO_00106	gene	trmB
+FOHFCOLO_00107	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+FOHFCOLO_00107	gene	eptC_1
+FOHFCOLO_00108	CDS	hypothetical protein
+FOHFCOLO_00108	gene
+FOHFCOLO_00109	CDS	hypothetical protein
+FOHFCOLO_00109	gene
+FOHFCOLO_00110	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+FOHFCOLO_00110	gene	exoA
+FOHFCOLO_00111	CDS	srrA	Transcriptional regulatory protein SrrA
+FOHFCOLO_00111	gene	srrA
+FOHFCOLO_00112	CDS	5.1.3.2	UDP-glucose 4-epimerase
+FOHFCOLO_00112	gene
+FOHFCOLO_00113	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+FOHFCOLO_00113	gene	yidA_1
+FOHFCOLO_00114	CDS	yijE	putative cystine transporter YijE
+FOHFCOLO_00114	gene	yijE
+FOHFCOLO_00115	CDS	rluC_1	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+FOHFCOLO_00115	gene	rluC_1
+FOHFCOLO_00116	CDS	hypothetical protein
+FOHFCOLO_00116	gene
+FOHFCOLO_00117	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+FOHFCOLO_00117	gene
+FOHFCOLO_00118	CDS	1.1.1.38	NAD-dependent malic enzyme
+FOHFCOLO_00118	gene
+FOHFCOLO_00119	CDS	cca	2.7.7.72	CCA-adding enzyme
+FOHFCOLO_00119	gene	cca
+FOHFCOLO_00120	CDS	spoVD	Stage V sporulation protein D
+FOHFCOLO_00120	gene	spoVD
+FOHFCOLO_00121	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+FOHFCOLO_00121	gene	fhs
+FOHFCOLO_00122	CDS	folD	Bifunctional protein FolD protein
+FOHFCOLO_00122	gene	folD
+FOHFCOLO_00123	CDS	mscS	Small-conductance mechanosensitive channel
+FOHFCOLO_00123	gene	mscS
+FOHFCOLO_00124	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+FOHFCOLO_00124	gene	ecfA1_1
+FOHFCOLO_00125	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+FOHFCOLO_00125	gene	ecfA2_1
+FOHFCOLO_00126	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+FOHFCOLO_00126	gene	ecfT_1
+FOHFCOLO_00127	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+FOHFCOLO_00127	gene	queF
+FOHFCOLO_00128	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+FOHFCOLO_00128	gene	ppx_1
+FOHFCOLO_00129	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+FOHFCOLO_00129	gene	gppA
+FOHFCOLO_00130	CDS	hypothetical protein
+FOHFCOLO_00130	gene
+FOHFCOLO_00131	CDS	hypothetical protein
+FOHFCOLO_00131	gene
+FOHFCOLO_00132	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+FOHFCOLO_00132	gene	yheS
+FOHFCOLO_00133	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+FOHFCOLO_00133	gene	pilQ
+FOHFCOLO_00134	CDS	hypothetical protein
+FOHFCOLO_00134	gene
+FOHFCOLO_00135	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+FOHFCOLO_00135	gene	pgi
+FOHFCOLO_00136	CDS	lptD_1	LPS-assembly protein LptD
+FOHFCOLO_00136	gene	lptD_1
+FOHFCOLO_00137	CDS	hypothetical protein
+FOHFCOLO_00137	gene
+FOHFCOLO_00138	CDS	hypothetical protein
+FOHFCOLO_00138	gene
+FOHFCOLO_00139	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+FOHFCOLO_00139	gene
+FOHFCOLO_00140	CDS	hypothetical protein
+FOHFCOLO_00140	gene
+FOHFCOLO_00141	CDS	hypothetical protein
+FOHFCOLO_00141	gene
+FOHFCOLO_00142	tRNA	tRNA-Gly(tcc)
+FOHFCOLO_00142	gene
+FOHFCOLO_00143	tRNA	tRNA-Pro(cgg)
+FOHFCOLO_00143	gene
+FOHFCOLO_00144	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+FOHFCOLO_00144	gene	sdhA
+FOHFCOLO_00145	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+FOHFCOLO_00145	gene	sdhB
+FOHFCOLO_00146	CDS	hypothetical protein
+FOHFCOLO_00146	gene
+FOHFCOLO_00147	CDS	hypothetical protein
+FOHFCOLO_00147	gene
+FOHFCOLO_00148	CDS	2.7.1.176	Toxin zeta
+FOHFCOLO_00148	gene
+FOHFCOLO_00149	CDS	hypothetical protein
+FOHFCOLO_00149	gene
+FOHFCOLO_00150	CDS	hypothetical protein
+FOHFCOLO_00150	gene
+FOHFCOLO_00151	CDS	dapF	5.1.1.7	Diaminopimelate epimerase
+FOHFCOLO_00151	gene	dapF
+FOHFCOLO_00152	CDS	hypothetical protein
+FOHFCOLO_00152	gene
+FOHFCOLO_00153	CDS	dapA	4.3.3.7	4-hydroxy-tetrahydrodipicolinate synthase
+FOHFCOLO_00153	gene	dapA
+FOHFCOLO_00154	CDS	asd	1.2.1.11	Aspartate-semialdehyde dehydrogenase
+FOHFCOLO_00154	gene	asd
+FOHFCOLO_00155	CDS	dapB	1.17.1.8	4-hydroxy-tetrahydrodipicolinate reductase
+FOHFCOLO_00155	gene	dapB
+FOHFCOLO_00156	CDS	recN	DNA repair protein RecN
+FOHFCOLO_00156	gene	recN
+FOHFCOLO_00157	CDS	argR	Arginine repressor
+FOHFCOLO_00157	gene	argR
+FOHFCOLO_00158	CDS	nadK	2.7.1.23	NAD kinase
+FOHFCOLO_00158	gene	nadK
+FOHFCOLO_00159	CDS	tlyA	Hemolysin A
+FOHFCOLO_00159	gene	tlyA
+FOHFCOLO_00160	CDS	2.5.1.10	Farnesyl diphosphate synthase
+FOHFCOLO_00160	gene
+FOHFCOLO_00161	CDS	xseB	3.1.11.6	Exodeoxyribonuclease 7 small subunit
+FOHFCOLO_00161	gene	xseB
+FOHFCOLO_00162	CDS	xseA	3.1.11.6	Exodeoxyribonuclease 7 large subunit
+FOHFCOLO_00162	gene	xseA
+FOHFCOLO_00163	CDS	tsaD_1	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+FOHFCOLO_00163	gene	tsaD_1
+FOHFCOLO_00164	CDS	nusB	N utilization substance protein B 
+FOHFCOLO_00164	gene	nusB
+FOHFCOLO_00165	CDS	hypothetical protein
+FOHFCOLO_00165	gene
+FOHFCOLO_00166	CDS	Alkaline shock protein 23
+FOHFCOLO_00166	gene
+FOHFCOLO_00167	CDS	efp	Elongation factor P
+FOHFCOLO_00167	gene	efp
+FOHFCOLO_00168	CDS	ypdF	3.4.11.-	Aminopeptidase YpdF
+FOHFCOLO_00168	gene	ypdF
+FOHFCOLO_00169	CDS	rng	3.1.26.-	Ribonuclease G
+FOHFCOLO_00169	gene	rng
+FOHFCOLO_00170	CDS	hypothetical protein
+FOHFCOLO_00170	gene
+FOHFCOLO_00171	CDS	hypothetical protein
+FOHFCOLO_00171	gene
+FOHFCOLO_00172	CDS	mrdB	2.4.1.129	Peptidoglycan glycosyltransferase MrdB
+FOHFCOLO_00172	gene	mrdB
+FOHFCOLO_00173	CDS	minD	Septum site-determining protein MinD
+FOHFCOLO_00173	gene	minD
+FOHFCOLO_00174	CDS	mrdA	3.4.16.4	Peptidoglycan D,D-transpeptidase MrdA
+FOHFCOLO_00174	gene	mrdA
+FOHFCOLO_00175	CDS	hypothetical protein
+FOHFCOLO_00175	gene
+FOHFCOLO_00176	CDS	mreC	Cell shape-determining protein MreC
+FOHFCOLO_00176	gene	mreC
+FOHFCOLO_00177	CDS	mreB_1	Rod shape-determining protein MreB
+FOHFCOLO_00177	gene	mreB_1
+FOHFCOLO_00178	CDS	cbiK	4.99.1.3	Sirohydrochlorin cobaltochelatase
+FOHFCOLO_00178	gene	cbiK
+FOHFCOLO_00179	CDS	isdE	High-affinity heme uptake system protein IsdE
+FOHFCOLO_00179	gene	isdE
+FOHFCOLO_00180	CDS	yusV	putative siderophore transport system ATP-binding protein YusV
+FOHFCOLO_00180	gene	yusV
+FOHFCOLO_00181	CDS	hmuU_1	Hemin transport system permease protein HmuU
+FOHFCOLO_00181	gene	hmuU_1
+FOHFCOLO_00182	CDS	cbiC	5.4.99.60	Cobalt-precorrin-8 methylmutase
+FOHFCOLO_00182	gene	cbiC
+FOHFCOLO_00183	CDS	cbiJ	1.3.1.106	Cobalt-precorrin-6A reductase
+FOHFCOLO_00183	gene	cbiJ
+FOHFCOLO_00184	CDS	cbiH	2.1.1.-	putative cobalt-factor III C(17)-methyltransferase
+FOHFCOLO_00184	gene	cbiH
+FOHFCOLO_00185	CDS	cbiG	3.7.1.12	Cobalt-precorrin-5A hydrolase
+FOHFCOLO_00185	gene	cbiG
+FOHFCOLO_00186	CDS	hypothetical protein
+FOHFCOLO_00186	gene
+FOHFCOLO_00187	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+FOHFCOLO_00187	gene	mnhA1
+FOHFCOLO_00188	CDS	hycD	Formate hydrogenlyase subunit 4
+FOHFCOLO_00188	gene	hycD
+FOHFCOLO_00189	CDS	hycG	Formate hydrogenlyase subunit 7
+FOHFCOLO_00189	gene	hycG
+FOHFCOLO_00190	CDS	hypothetical protein
+FOHFCOLO_00190	gene
+FOHFCOLO_00191	CDS	hycE	Formate hydrogenlyase subunit 5
+FOHFCOLO_00191	gene	hycE
+FOHFCOLO_00192	CDS	nuoI	1.6.5.11	NADH-quinone oxidoreductase subunit I
+FOHFCOLO_00192	gene	nuoI
+FOHFCOLO_00193	CDS	hypA	hydrogenase nickel incorporation protein HypA
+FOHFCOLO_00193	gene	hypA
+FOHFCOLO_00194	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+FOHFCOLO_00194	gene	hypB
+FOHFCOLO_00195	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+FOHFCOLO_00195	gene	hypF
+FOHFCOLO_00196	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+FOHFCOLO_00196	gene	hypC
+FOHFCOLO_00197	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+FOHFCOLO_00197	gene	hypD
+FOHFCOLO_00198	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+FOHFCOLO_00198	gene	hypE
+FOHFCOLO_00199	CDS	glnH_2	Glutamine-binding periplasmic protein
+FOHFCOLO_00199	gene	glnH_2
+FOHFCOLO_00200	CDS	sufC	Vegetative protein 296
+FOHFCOLO_00200	gene	sufC
+FOHFCOLO_00201	CDS	sufB	FeS cluster assembly protein SufB
+FOHFCOLO_00201	gene	sufB
+FOHFCOLO_00202	CDS	mntP	putative manganese efflux pump MntP
+FOHFCOLO_00202	gene	mntP
+FOHFCOLO_00203	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+FOHFCOLO_00203	gene	mleN_1
+FOHFCOLO_00204	CDS	hypothetical protein
+FOHFCOLO_00204	gene
+FOHFCOLO_00205	CDS	cirA_2	Colicin I receptor
+FOHFCOLO_00205	gene	cirA_2
+FOHFCOLO_00206	CDS	3.5.1.111	2-oxoglutaramate amidase
+FOHFCOLO_00206	gene
+FOHFCOLO_00207	CDS	hypothetical protein
+FOHFCOLO_00207	gene
+FOHFCOLO_00208	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+FOHFCOLO_00208	gene	addA
+FOHFCOLO_00209	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+FOHFCOLO_00209	gene	addB
+FOHFCOLO_00210	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+FOHFCOLO_00210	gene	ahpC
+FOHFCOLO_00211	CDS	trxB	1.8.1.9	Thioredoxin reductase
+FOHFCOLO_00211	gene	trxB
+FOHFCOLO_00212	CDS	hypothetical protein
+FOHFCOLO_00212	gene
+FOHFCOLO_00213	CDS	hypothetical protein
+FOHFCOLO_00213	gene
+FOHFCOLO_00214	CDS	hypothetical protein
+FOHFCOLO_00214	gene
+FOHFCOLO_00215	CDS	hypothetical protein
+FOHFCOLO_00215	gene
+FOHFCOLO_00216	CDS	lexA	3.4.21.88	LexA repressor
+FOHFCOLO_00216	gene	lexA
+FOHFCOLO_00217	CDS	hypothetical protein
+FOHFCOLO_00217	gene
+FOHFCOLO_00218	CDS	hypothetical protein
+FOHFCOLO_00218	gene
+FOHFCOLO_00219	CDS	hypothetical protein
+FOHFCOLO_00219	gene
+FOHFCOLO_00220	CDS	xerC	Tyrosine recombinase XerC
+FOHFCOLO_00220	gene	xerC
+FOHFCOLO_00221	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+FOHFCOLO_00221	gene	truA_1
+FOHFCOLO_00222	CDS	hypothetical protein
+FOHFCOLO_00222	gene
+FOHFCOLO_00223	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+FOHFCOLO_00223	gene	apeB
+FOHFCOLO_00224	CDS	S-adenosyl-L-methionine-binding protein
+FOHFCOLO_00224	gene
+FOHFCOLO_00225	CDS	hypothetical protein
+FOHFCOLO_00225	gene
+FOHFCOLO_00226	CDS	hypothetical protein
+FOHFCOLO_00226	gene
+FOHFCOLO_00227	CDS	hypothetical protein
+FOHFCOLO_00227	gene
+FOHFCOLO_00228	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+FOHFCOLO_00228	gene	lysS
+FOHFCOLO_00229	CDS	greA	Transcription elongation factor GreA
+FOHFCOLO_00229	gene	greA
+FOHFCOLO_00230	CDS	hypothetical protein
+FOHFCOLO_00230	gene
+FOHFCOLO_00231	CDS	hypothetical protein
+FOHFCOLO_00231	gene
+FOHFCOLO_00232	tRNA	tRNA-Ser(cga)
+FOHFCOLO_00232	gene
+FOHFCOLO_00233	CDS	tadA	3.5.4.33	tRNA-specific adenosine deaminase
+FOHFCOLO_00233	gene	tadA
+FOHFCOLO_00234	CDS	hypothetical protein
+FOHFCOLO_00234	gene
+FOHFCOLO_00235	CDS	recJ	3.1.-.-	Single-stranded-DNA-specific exonuclease RecJ
+FOHFCOLO_00235	gene	recJ
+FOHFCOLO_00236	CDS	relA	2.7.6.5	GTP pyrophosphokinase
+FOHFCOLO_00236	gene	relA
+FOHFCOLO_00237	CDS	dtd	3.1.1.96	D-aminoacyl-tRNA deacylase
+FOHFCOLO_00237	gene	dtd
+FOHFCOLO_00238	CDS	gloC	3.1.2.6	Hydroxyacylglutathione hydrolase GloC
+FOHFCOLO_00238	gene	gloC
+FOHFCOLO_00239	CDS	hypothetical protein
+FOHFCOLO_00239	gene
+FOHFCOLO_00240	CDS	fur	Ferric uptake regulation protein
+FOHFCOLO_00240	gene	fur
+FOHFCOLO_00241	CDS	hisS	6.1.1.21	Histidine--tRNA ligase
+FOHFCOLO_00241	gene	hisS
+FOHFCOLO_00242	CDS	aspS	6.1.1.12	Aspartate--tRNA ligase
+FOHFCOLO_00242	gene	aspS
+FOHFCOLO_00243	CDS	putative AAA domain-containing protein
+FOHFCOLO_00243	gene
+FOHFCOLO_00244	CDS	spoIIIE	DNA translocase SpoIIIE
+FOHFCOLO_00244	gene	spoIIIE
+FOHFCOLO_00245	CDS	hypothetical protein
+FOHFCOLO_00245	gene
+FOHFCOLO_00246	CDS	PhoH-like protein
+FOHFCOLO_00246	gene
+FOHFCOLO_00247	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+FOHFCOLO_00247	gene	ybeY
+FOHFCOLO_00248	CDS	cdd	3.5.4.5	Cytidine deaminase
+FOHFCOLO_00248	gene	cdd
+FOHFCOLO_00249	CDS	era_1	GTPase Era
+FOHFCOLO_00249	gene	era_1
+FOHFCOLO_00250	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+FOHFCOLO_00250	gene	corC_1
+FOHFCOLO_00251	CDS	recO	DNA repair protein RecO
+FOHFCOLO_00251	gene	recO
+FOHFCOLO_00252	CDS	sstT	Serine/threonine transporter SstT
+FOHFCOLO_00252	gene	sstT
+FOHFCOLO_00253	CDS	hypothetical protein
+FOHFCOLO_00253	gene
+FOHFCOLO_00254	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+FOHFCOLO_00254	gene	lpxB
+FOHFCOLO_00255	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+FOHFCOLO_00255	gene
+FOHFCOLO_00256	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+FOHFCOLO_00256	gene	waaA
+FOHFCOLO_00257	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+FOHFCOLO_00257	gene	lpxK
+FOHFCOLO_00258	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+FOHFCOLO_00258	gene	kdsB
+FOHFCOLO_00259	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+FOHFCOLO_00259	gene	kdsA
+FOHFCOLO_00260	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+FOHFCOLO_00260	gene	kdsD
+FOHFCOLO_00261	CDS	bamA	Outer membrane protein assembly factor BamA
+FOHFCOLO_00261	gene	bamA
+FOHFCOLO_00262	CDS	hypothetical protein
+FOHFCOLO_00262	gene
+FOHFCOLO_00263	CDS	fliA	RNA polymerase sigma factor FliA
+FOHFCOLO_00263	gene	fliA
+FOHFCOLO_00264	CDS	hypothetical protein
+FOHFCOLO_00264	gene
+FOHFCOLO_00265	CDS	tolC	Outer membrane protein TolC
+FOHFCOLO_00265	gene	tolC
+FOHFCOLO_00266	CDS	hypothetical protein
+FOHFCOLO_00266	gene
+FOHFCOLO_00267	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+FOHFCOLO_00267	gene	mkl
+FOHFCOLO_00268	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+FOHFCOLO_00268	gene	mlaE
+FOHFCOLO_00269	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+FOHFCOLO_00269	gene	spoIVB
+FOHFCOLO_00270	CDS	hypothetical protein
+FOHFCOLO_00270	gene
+FOHFCOLO_00271	CDS	mreB_2	Rod shape-determining protein MreB
+FOHFCOLO_00271	gene	mreB_2
+FOHFCOLO_00272	CDS	murA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase
+FOHFCOLO_00272	gene	murA
+FOHFCOLO_00273	CDS	potE_1	Putrescine transporter PotE
+FOHFCOLO_00273	gene	potE_1
+FOHFCOLO_00274	CDS	hypothetical protein
+FOHFCOLO_00274	gene
+FOHFCOLO_00275	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+FOHFCOLO_00275	gene	upp
+FOHFCOLO_00276	CDS	hypothetical protein
+FOHFCOLO_00276	gene
+FOHFCOLO_00277	CDS	hypothetical protein
+FOHFCOLO_00277	gene
+FOHFCOLO_00278	CDS	typA	GTP-binding protein TypA/BipA
+FOHFCOLO_00278	gene	typA
+FOHFCOLO_00279	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+FOHFCOLO_00279	gene	teaD
+FOHFCOLO_00280	CDS	Putative universal stress protein
+FOHFCOLO_00280	gene
+FOHFCOLO_00281	CDS	Putative universal stress protein
+FOHFCOLO_00281	gene
+FOHFCOLO_00282	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+FOHFCOLO_00282	gene	cnrA
+FOHFCOLO_00283	CDS	mdtE	Multidrug resistance protein MdtE
+FOHFCOLO_00283	gene	mdtE
+FOHFCOLO_00284	CDS	hypothetical protein
+FOHFCOLO_00284	gene
+FOHFCOLO_00285	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+FOHFCOLO_00285	gene	truA_2
+FOHFCOLO_00286	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+FOHFCOLO_00286	gene	ecfT_2
+FOHFCOLO_00287	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+FOHFCOLO_00287	gene	ecfA2_2
+FOHFCOLO_00288	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+FOHFCOLO_00288	gene	ecfA1_2
+FOHFCOLO_00289	CDS	hypothetical protein
+FOHFCOLO_00289	gene
+FOHFCOLO_00290	CDS	hypothetical protein
+FOHFCOLO_00290	gene
+FOHFCOLO_00291	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+FOHFCOLO_00291	gene
+FOHFCOLO_00292	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+FOHFCOLO_00292	gene	recD2
+FOHFCOLO_00293	CDS	hypothetical protein
+FOHFCOLO_00293	gene
+FOHFCOLO_00294	CDS	proS	6.1.1.15	Proline--tRNA ligase
+FOHFCOLO_00294	gene	proS
+FOHFCOLO_00295	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+FOHFCOLO_00295	gene	ispG
+FOHFCOLO_00296	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+FOHFCOLO_00296	gene	rasP
+FOHFCOLO_00297	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+FOHFCOLO_00297	gene	dxr
+FOHFCOLO_00298	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+FOHFCOLO_00298	gene	cdsA
+FOHFCOLO_00299	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+FOHFCOLO_00299	gene	uppS
+FOHFCOLO_00300	CDS	hypothetical protein
+FOHFCOLO_00300	gene
+FOHFCOLO_00301	CDS	frr	Ribosome-recycling factor
+FOHFCOLO_00301	gene	frr
+FOHFCOLO_00302	CDS	pyrH	2.7.4.22	Uridylate kinase
+FOHFCOLO_00302	gene	pyrH
+FOHFCOLO_00303	CDS	tsf	Elongation factor Ts
+FOHFCOLO_00303	gene	tsf
+FOHFCOLO_00304	CDS	rpsB	30S ribosomal protein S2
+FOHFCOLO_00304	gene	rpsB
+FOHFCOLO_00305	CDS	hypothetical protein
+FOHFCOLO_00305	gene
+FOHFCOLO_00306	CDS	hypothetical protein
+FOHFCOLO_00306	gene
+FOHFCOLO_00307	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+FOHFCOLO_00307	gene	folB
+FOHFCOLO_00308	CDS	folP	2.5.1.15	Dihydropteroate synthase
+FOHFCOLO_00308	gene	folP
+FOHFCOLO_00309	CDS	hypothetical protein
+FOHFCOLO_00309	gene
+FOHFCOLO_00310	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+FOHFCOLO_00310	gene	ribH
+FOHFCOLO_00311	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+FOHFCOLO_00311	gene	ribBA
+FOHFCOLO_00312	CDS	ribE	2.5.1.9	Riboflavin synthase
+FOHFCOLO_00312	gene	ribE
+FOHFCOLO_00313	CDS	ribD	Riboflavin biosynthesis protein RibD
+FOHFCOLO_00313	gene	ribD
+FOHFCOLO_00314	CDS	tmk	2.7.4.9	Thymidylate kinase
+FOHFCOLO_00314	gene	tmk
+FOHFCOLO_00315	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+FOHFCOLO_00315	gene	pth
+FOHFCOLO_00316	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+FOHFCOLO_00316	gene	prs
+FOHFCOLO_00317	CDS	glmU	Bifunctional protein GlmU
+FOHFCOLO_00317	gene	glmU
+FOHFCOLO_00318	CDS	yocH_1	Cell wall-binding protein YocH
+FOHFCOLO_00318	gene	yocH_1
+FOHFCOLO_00319	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+FOHFCOLO_00319	gene	trpS
+FOHFCOLO_00320	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+FOHFCOLO_00320	gene	glmS
+FOHFCOLO_00321	CDS	hypothetical protein
+FOHFCOLO_00321	gene
+FOHFCOLO_00322	CDS	ftsZ	Cell division protein FtsZ
+FOHFCOLO_00322	gene	ftsZ
+FOHFCOLO_00323	CDS	nrdR	Transcriptional repressor NrdR
+FOHFCOLO_00323	gene	nrdR
+FOHFCOLO_00324	CDS	gmhA	5.3.1.28	Phosphoheptose isomerase
+FOHFCOLO_00324	gene	gmhA
+FOHFCOLO_00325	CDS	gmhB	3.1.3.82	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+FOHFCOLO_00325	gene	gmhB
+FOHFCOLO_00326	CDS	rfaC	2.-.-.-	Lipopolysaccharide heptosyltransferase 1
+FOHFCOLO_00326	gene	rfaC
+FOHFCOLO_00327	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+FOHFCOLO_00327	gene
+FOHFCOLO_00328	CDS	3.5.1.-	Carbohydrate deacetylase
+FOHFCOLO_00328	gene
+FOHFCOLO_00329	CDS	hypothetical protein
+FOHFCOLO_00329	gene
+FOHFCOLO_00330	CDS	hom	1.1.1.3	Homoserine dehydrogenase
+FOHFCOLO_00330	gene	hom
+FOHFCOLO_00331	CDS	thrB	2.7.1.39	Homoserine kinase
+FOHFCOLO_00331	gene	thrB
+FOHFCOLO_00332	tRNA	tRNA-Pro(ggg)
+FOHFCOLO_00332	gene
+FOHFCOLO_00333	CDS	htpX_1	3.4.24.-	Protease HtpX 
+FOHFCOLO_00333	gene	htpX_1
+FOHFCOLO_00334	CDS	ndkA	2.7.4.6	Nucleoside diphosphate kinase
+FOHFCOLO_00334	gene	ndkA
+FOHFCOLO_00335	CDS	yvqK	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+FOHFCOLO_00335	gene	yvqK
+FOHFCOLO_00336	CDS	mutS2	3.1.-.-	Endonuclease MutS2
+FOHFCOLO_00336	gene	mutS2
+FOHFCOLO_00337	CDS	hypothetical protein
+FOHFCOLO_00337	gene
+FOHFCOLO_00338	CDS	DegV domain-containing protein
+FOHFCOLO_00338	gene
+FOHFCOLO_00339	CDS	hypothetical protein
+FOHFCOLO_00339	gene
+FOHFCOLO_00340	CDS	polA	2.7.7.7	DNA polymerase I
+FOHFCOLO_00340	gene	polA
+FOHFCOLO_00341	CDS	coaE	2.7.1.24	Dephospho-CoA kinase
+FOHFCOLO_00341	gene	coaE
+FOHFCOLO_00342	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+FOHFCOLO_00342	gene	slt
+FOHFCOLO_00343	CDS	hypothetical protein
+FOHFCOLO_00343	gene
+FOHFCOLO_00344	CDS	rimP	Ribosome maturation factor RimP
+FOHFCOLO_00344	gene	rimP
+FOHFCOLO_00345	CDS	nusA	Transcription termination/antitermination protein NusA
+FOHFCOLO_00345	gene	nusA
+FOHFCOLO_00346	CDS	hypothetical protein
+FOHFCOLO_00346	gene
+FOHFCOLO_00347	CDS	rplGA	putative ribosomal protein YlxQ
+FOHFCOLO_00347	gene	rplGA
+FOHFCOLO_00348	CDS	infB	Translation initiation factor IF-2
+FOHFCOLO_00348	gene	infB
+FOHFCOLO_00349	CDS	rbfA	Ribosome-binding factor A
+FOHFCOLO_00349	gene	rbfA
+FOHFCOLO_00350	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+FOHFCOLO_00350	gene	nrnA
+FOHFCOLO_00351	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+FOHFCOLO_00351	gene	truB
+FOHFCOLO_00352	CDS	ribF	Riboflavin biosynthesis protein RibF
+FOHFCOLO_00352	gene	ribF
+FOHFCOLO_00353	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+FOHFCOLO_00353	gene	lysN
+FOHFCOLO_00354	CDS	ghrA	1.1.1.79	Glyoxylate/hydroxypyruvate reductase A
+FOHFCOLO_00354	gene	ghrA
+FOHFCOLO_00355	CDS	hypothetical protein
+FOHFCOLO_00355	gene
+FOHFCOLO_00356	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+FOHFCOLO_00356	gene	cpdA_1
+FOHFCOLO_00357	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+FOHFCOLO_00357	gene	mutY
+FOHFCOLO_00358	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+FOHFCOLO_00358	gene	mutX
+FOHFCOLO_00359	CDS	hypothetical protein
+FOHFCOLO_00359	gene
+FOHFCOLO_00360	CDS	hypothetical protein
+FOHFCOLO_00360	gene
+FOHFCOLO_00361	CDS	hypothetical protein
+FOHFCOLO_00361	gene
+FOHFCOLO_00362	CDS	hypothetical protein
+FOHFCOLO_00362	gene
+FOHFCOLO_00363	CDS	hypothetical protein
+FOHFCOLO_00363	gene
+FOHFCOLO_00364	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+FOHFCOLO_00364	gene	bcrC
+FOHFCOLO_00365	CDS	hypothetical protein
+FOHFCOLO_00365	gene
+FOHFCOLO_00366	CDS	hypothetical protein
+FOHFCOLO_00366	gene
+FOHFCOLO_00367	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+FOHFCOLO_00367	gene	oppF_1
+FOHFCOLO_00368	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+FOHFCOLO_00368	gene	oppD_1
+FOHFCOLO_00369	CDS	nikA_1	Nickel-binding periplasmic protein
+FOHFCOLO_00369	gene	nikA_1
+FOHFCOLO_00370	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+FOHFCOLO_00370	gene	ddpC
+FOHFCOLO_00371	CDS	nikB_1	Nickel transport system permease protein NikB
+FOHFCOLO_00371	gene	nikB_1
+FOHFCOLO_00372	CDS	hypothetical protein
+FOHFCOLO_00372	gene
+FOHFCOLO_00373	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+FOHFCOLO_00373	gene	purE_1
+FOHFCOLO_00374	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+FOHFCOLO_00374	gene	purC
+FOHFCOLO_00375	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+FOHFCOLO_00375	gene	purF_1
+FOHFCOLO_00376	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+FOHFCOLO_00376	gene	purM
+FOHFCOLO_00377	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+FOHFCOLO_00377	gene	purN
+FOHFCOLO_00378	CDS	purH	Bifunctional purine biosynthesis protein PurH
+FOHFCOLO_00378	gene	purH
+FOHFCOLO_00379	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+FOHFCOLO_00379	gene	purD
+FOHFCOLO_00380	CDS	rpsT	30S ribosomal protein S20
+FOHFCOLO_00380	gene	rpsT
+FOHFCOLO_00381	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+FOHFCOLO_00381	gene	acpS
+FOHFCOLO_00382	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+FOHFCOLO_00382	gene	nnr
+FOHFCOLO_00383	CDS	comEC	ComE operon protein 3
+FOHFCOLO_00383	gene	comEC
+FOHFCOLO_00384	CDS	hypothetical protein
+FOHFCOLO_00384	gene
+FOHFCOLO_00385	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+FOHFCOLO_00385	gene	ddh
+FOHFCOLO_00386	tRNA	tRNA-Ser(gct)
+FOHFCOLO_00386	gene
+FOHFCOLO_00387	CDS	hypothetical protein
+FOHFCOLO_00387	gene
+FOHFCOLO_00388	CDS	hypothetical protein
+FOHFCOLO_00388	gene
+FOHFCOLO_00389	CDS	hypothetical protein
+FOHFCOLO_00389	gene
+FOHFCOLO_00390	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+FOHFCOLO_00390	gene	queA
+FOHFCOLO_00391	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+FOHFCOLO_00391	gene	tgt
+FOHFCOLO_00392	CDS	hypothetical protein
+FOHFCOLO_00392	gene
+FOHFCOLO_00393	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+FOHFCOLO_00393	gene	ygfA
+FOHFCOLO_00394	CDS	hypothetical protein
+FOHFCOLO_00394	gene
+FOHFCOLO_00395	CDS	hypothetical protein
+FOHFCOLO_00395	gene
+FOHFCOLO_00396	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+FOHFCOLO_00396	gene	nifH1
+FOHFCOLO_00397	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+FOHFCOLO_00397	gene	nifD_1
+FOHFCOLO_00398	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+FOHFCOLO_00398	gene	nifD_2
+FOHFCOLO_00399	CDS	yfiY_1	putative siderophore-binding lipoprotein YfiY
+FOHFCOLO_00399	gene	yfiY_1
+FOHFCOLO_00400	CDS	hypothetical protein
+FOHFCOLO_00400	gene
+FOHFCOLO_00401	CDS	hypothetical protein
+FOHFCOLO_00401	gene
+FOHFCOLO_00402	CDS	hypothetical protein
+FOHFCOLO_00402	gene
+FOHFCOLO_00403	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+FOHFCOLO_00403	gene	clcA
+FOHFCOLO_00404	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+FOHFCOLO_00404	gene	fchA
+FOHFCOLO_00405	tRNA	tRNA-His(gtg)
+FOHFCOLO_00405	gene
+FOHFCOLO_00406	tRNA	tRNA-Gln(ttg)
+FOHFCOLO_00406	gene
+FOHFCOLO_00407	CDS	putative transporter
+FOHFCOLO_00407	gene
+FOHFCOLO_00408	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+FOHFCOLO_00408	gene	ppsA
+FOHFCOLO_00409	CDS	ccpN	Transcriptional repressor CcpN
+FOHFCOLO_00409	gene	ccpN
+FOHFCOLO_00410	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+FOHFCOLO_00410	gene	yqfL
+FOHFCOLO_00411	CDS	prkC	2.7.11.1	Serine/threonine-protein kinase PrkC
+FOHFCOLO_00411	gene	prkC
+FOHFCOLO_00412	CDS	stp	3.1.3.16	Serine/threonine phosphatase stp
+FOHFCOLO_00412	gene	stp
+FOHFCOLO_00413	CDS	rlmN	2.1.1.192	putative dual-specificity RNA methyltransferase RlmN
+FOHFCOLO_00413	gene	rlmN
+FOHFCOLO_00414	CDS	rsmB	2.1.1.176	Ribosomal RNA small subunit methyltransferase B
+FOHFCOLO_00414	gene	rsmB
+FOHFCOLO_00415	CDS	fmt	2.1.2.9	Methionyl-tRNA formyltransferase
+FOHFCOLO_00415	gene	fmt
+FOHFCOLO_00416	CDS	def	3.5.1.88	Peptide deformylase
+FOHFCOLO_00416	gene	def
+FOHFCOLO_00417	CDS	priA	3.6.4.-	Primosomal protein N'
+FOHFCOLO_00417	gene	priA
+FOHFCOLO_00418	CDS	metK	2.5.1.6	S-adenosylmethionine synthase
+FOHFCOLO_00418	gene	metK
+FOHFCOLO_00419	CDS	coaBC_1	Coenzyme A biosynthesis bifunctional protein CoaBC
+FOHFCOLO_00419	gene	coaBC_1
+FOHFCOLO_00420	CDS	coaBC_2	Coenzyme A biosynthesis bifunctional protein CoaBC
+FOHFCOLO_00420	gene	coaBC_2
+FOHFCOLO_00421	CDS	rpoZ	2.7.7.6	DNA-directed RNA polymerase subunit omega
+FOHFCOLO_00421	gene	rpoZ
+FOHFCOLO_00422	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+FOHFCOLO_00422	gene	bchI_1
+FOHFCOLO_00423	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+FOHFCOLO_00423	gene	bchI_2
+FOHFCOLO_00424	CDS	hypothetical protein
+FOHFCOLO_00424	gene
+FOHFCOLO_00425	CDS	ykoD_1	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+FOHFCOLO_00425	gene	ykoD_1
+FOHFCOLO_00426	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+FOHFCOLO_00426	gene	ykoC
+FOHFCOLO_00427	CDS	hypothetical protein
+FOHFCOLO_00427	gene
+FOHFCOLO_00428	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+FOHFCOLO_00428	gene
+FOHFCOLO_00429	CDS	hldE	Bifunctional protein HldE
+FOHFCOLO_00429	gene	hldE
+FOHFCOLO_00430	CDS	hypothetical protein
+FOHFCOLO_00430	gene
+FOHFCOLO_00431	tRNA	tRNA-Leu(taa)
+FOHFCOLO_00431	gene
+FOHFCOLO_00432	tRNA	tRNA-Cys(gca)
+FOHFCOLO_00432	gene
+FOHFCOLO_00433	tRNA	tRNA-Gly(gcc)
+FOHFCOLO_00433	gene
+FOHFCOLO_00434	tRNA	tRNA-Asp(gtc)
+FOHFCOLO_00434	gene
+FOHFCOLO_00435	tRNA	tRNA-Val(gac)
+FOHFCOLO_00435	gene
+FOHFCOLO_00436	CDS	hypothetical protein
+FOHFCOLO_00436	gene
+FOHFCOLO_00437	CDS	hfq	RNA-binding protein Hfq
+FOHFCOLO_00437	gene	hfq
+FOHFCOLO_00438	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+FOHFCOLO_00438	gene	miaA
+FOHFCOLO_00439	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+FOHFCOLO_00439	gene	rsmJ
+FOHFCOLO_00440	CDS	mutL	DNA mismatch repair protein MutL
+FOHFCOLO_00440	gene	mutL
+FOHFCOLO_00441	CDS	mutS	DNA mismatch repair protein MutS
+FOHFCOLO_00441	gene	mutS
+FOHFCOLO_00442	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+FOHFCOLO_00442	gene	miaB
+FOHFCOLO_00443	CDS	hypothetical protein
+FOHFCOLO_00443	gene
+FOHFCOLO_00444	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+FOHFCOLO_00444	gene	murB_1
+FOHFCOLO_00445	CDS	nucA	3.1.30.-	Nuclease
+FOHFCOLO_00445	gene	nucA
+FOHFCOLO_00446	CDS	hypothetical protein
+FOHFCOLO_00446	gene
+FOHFCOLO_00447	CDS	hypothetical protein
+FOHFCOLO_00447	gene
+FOHFCOLO_00448	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+FOHFCOLO_00448	gene	cysS
+FOHFCOLO_00449	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+FOHFCOLO_00449	gene	mrnC
+FOHFCOLO_00450	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+FOHFCOLO_00450	gene
+FOHFCOLO_00451	CDS	hypothetical protein
+FOHFCOLO_00451	gene
+FOHFCOLO_00452	CDS	secG	putative protein-export membrane protein SecG
+FOHFCOLO_00452	gene	secG
+FOHFCOLO_00453	CDS	rnr	3.1.13.1	Ribonuclease R
+FOHFCOLO_00453	gene	rnr
+FOHFCOLO_00454	CDS	smpB	SsrA-binding protein
+FOHFCOLO_00454	gene	smpB
+FOHFCOLO_00455	CDS	hypothetical protein
+FOHFCOLO_00455	gene
+FOHFCOLO_00456	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+FOHFCOLO_00456	gene	cwlC
+FOHFCOLO_00457	CDS	hypothetical protein
+FOHFCOLO_00457	gene
+FOHFCOLO_00458	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+FOHFCOLO_00458	gene	alaS
+FOHFCOLO_00459	CDS	3.5.1.111	2-oxoglutaramate amidase
+FOHFCOLO_00459	gene
+FOHFCOLO_00460	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+FOHFCOLO_00460	gene	pgdS
+FOHFCOLO_00461	CDS	fieF	Ferrous-iron efflux pump FieF
+FOHFCOLO_00461	gene	fieF
+FOHFCOLO_00462	CDS	hypothetical protein
+FOHFCOLO_00462	gene
+FOHFCOLO_00463	CDS	hypothetical protein
+FOHFCOLO_00463	gene
+FOHFCOLO_00464	CDS	hypothetical protein
+FOHFCOLO_00464	gene
+FOHFCOLO_00465	CDS	hypothetical protein
+FOHFCOLO_00465	gene
+FOHFCOLO_00466	CDS	hypothetical protein
+FOHFCOLO_00466	gene
+FOHFCOLO_00467	CDS	serS	6.1.1.11	Serine--tRNA ligase
+FOHFCOLO_00467	gene	serS
+FOHFCOLO_00468	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+FOHFCOLO_00468	gene	rsmA
+FOHFCOLO_00469	CDS	murE	6.3.2.13	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase
+FOHFCOLO_00469	gene	murE
+FOHFCOLO_00470	CDS	ftsL_1	Cell division protein FtsL
+FOHFCOLO_00470	gene	ftsL_1
+FOHFCOLO_00471	CDS	rsmH	2.1.1.199	Ribosomal RNA small subunit methyltransferase H
+FOHFCOLO_00471	gene	rsmH
+FOHFCOLO_00472	CDS	mraZ	Transcriptional regulator MraZ
+FOHFCOLO_00472	gene	mraZ
+FOHFCOLO_00473	CDS	gltX	6.1.1.17	Glutamate--tRNA ligase
+FOHFCOLO_00473	gene	gltX
+FOHFCOLO_00474	CDS	hypothetical protein
+FOHFCOLO_00474	gene
+FOHFCOLO_00475	CDS	lysC	2.7.2.4	Aspartokinase
+FOHFCOLO_00475	gene	lysC
+FOHFCOLO_00476	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+FOHFCOLO_00476	gene	cobO
+FOHFCOLO_00477	CDS	cbiA	6.3.5.11	Cobyrinate a,c-diamide synthase
+FOHFCOLO_00477	gene	cbiA
+FOHFCOLO_00478	CDS	hypothetical protein
+FOHFCOLO_00478	gene
+FOHFCOLO_00479	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+FOHFCOLO_00479	gene	patB
+FOHFCOLO_00480	CDS	hypothetical protein
+FOHFCOLO_00480	gene
+FOHFCOLO_00481	CDS	glnH_3	ABC transporter glutamine-binding protein GlnH
+FOHFCOLO_00481	gene	glnH_3
+FOHFCOLO_00482	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+FOHFCOLO_00482	gene	glnQ_1
+FOHFCOLO_00483	CDS	glnP_1	Glutamine transport system permease protein GlnP
+FOHFCOLO_00483	gene	glnP_1
+FOHFCOLO_00484	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+FOHFCOLO_00484	gene	glnM
+FOHFCOLO_00485	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+FOHFCOLO_00485	gene	nfrA2
+FOHFCOLO_00486	CDS	tcyK	L-cystine-binding protein TcyK
+FOHFCOLO_00486	gene	tcyK
+FOHFCOLO_00487	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+FOHFCOLO_00487	gene	dus
+FOHFCOLO_00488	CDS	hypothetical protein
+FOHFCOLO_00488	gene
+FOHFCOLO_00489	CDS	hypothetical protein
+FOHFCOLO_00489	gene
+FOHFCOLO_00490	CDS	hypothetical protein
+FOHFCOLO_00490	gene
+FOHFCOLO_00491	CDS	hypothetical protein
+FOHFCOLO_00491	gene
+FOHFCOLO_00492	CDS	yknY_1	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+FOHFCOLO_00492	gene	yknY_1
+FOHFCOLO_00493	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+FOHFCOLO_00493	gene	macB_1
+FOHFCOLO_00494	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+FOHFCOLO_00494	gene	macB_2
+FOHFCOLO_00495	CDS	hypothetical protein
+FOHFCOLO_00495	gene
+FOHFCOLO_00496	CDS	tpd	34 kDa membrane antigen
+FOHFCOLO_00496	gene	tpd
+FOHFCOLO_00497	CDS	efeU	Ferrous iron permease EfeU
+FOHFCOLO_00497	gene	efeU
+FOHFCOLO_00498	CDS	hypothetical protein
+FOHFCOLO_00498	gene
+FOHFCOLO_00499	CDS	hypothetical protein
+FOHFCOLO_00499	gene
+FOHFCOLO_00500	CDS	exbB_1	Biopolymer transport protein ExbB
+FOHFCOLO_00500	gene	exbB_1
+FOHFCOLO_00501	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+FOHFCOLO_00501	gene	apbE_1
+FOHFCOLO_00502	CDS	hypothetical protein
+FOHFCOLO_00502	gene
+FOHFCOLO_00503	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+FOHFCOLO_00503	gene	glyQ
+FOHFCOLO_00504	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+FOHFCOLO_00504	gene	glyS
+FOHFCOLO_00505	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+FOHFCOLO_00505	gene	ynhG
+FOHFCOLO_00506	CDS	hypothetical protein
+FOHFCOLO_00506	gene
+FOHFCOLO_00507	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+FOHFCOLO_00507	gene	cobB
+FOHFCOLO_00508	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+FOHFCOLO_00508	gene	rluD_1
+FOHFCOLO_00509	CDS	hypothetical protein
+FOHFCOLO_00509	gene
+FOHFCOLO_00510	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+FOHFCOLO_00510	gene	cpdA_2
+FOHFCOLO_00511	CDS	hypothetical protein
+FOHFCOLO_00511	gene
+FOHFCOLO_00512	CDS	fliY_1	L-cystine-binding protein FliY
+FOHFCOLO_00512	gene	fliY_1
+FOHFCOLO_00513	CDS	artQ	Arginine transport system permease protein ArtQ
+FOHFCOLO_00513	gene	artQ
+FOHFCOLO_00514	CDS	occP	Octopine permease ATP-binding protein P
+FOHFCOLO_00514	gene	occP
+FOHFCOLO_00515	CDS	hypothetical protein
+FOHFCOLO_00515	gene
+FOHFCOLO_00516	CDS	bepF	Efflux pump periplasmic linker BepF
+FOHFCOLO_00516	gene	bepF
+FOHFCOLO_00517	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+FOHFCOLO_00517	gene	tabA
+FOHFCOLO_00518	CDS	ydjZ	TVP38/TMEM64 family inner membrane protein YdjZ
+FOHFCOLO_00518	gene	ydjZ
+FOHFCOLO_00519	CDS	thrC	4.2.3.1	Threonine synthase
+FOHFCOLO_00519	gene	thrC
+FOHFCOLO_00520	tRNA	tRNA-Lys(ctt)
+FOHFCOLO_00520	gene
+FOHFCOLO_00521	tRNA	tRNA-Arg(ccg)
+FOHFCOLO_00521	gene
+FOHFCOLO_00522	CDS	alr	5.1.1.1	Alanine racemase
+FOHFCOLO_00522	gene	alr
+FOHFCOLO_00523	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+FOHFCOLO_00523	gene	hemN
+FOHFCOLO_00524	CDS	lepA	3.6.5.-	Elongation factor 4
+FOHFCOLO_00524	gene	lepA
+FOHFCOLO_00525	CDS	yicL	putative inner membrane transporter YicL
+FOHFCOLO_00525	gene	yicL
+FOHFCOLO_00526	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+FOHFCOLO_00526	gene	mnmE
+FOHFCOLO_00527	CDS	udp	2.4.2.3	Uridine phosphorylase
+FOHFCOLO_00527	gene	udp
+FOHFCOLO_00528	CDS	perR	Transcriptional regulator PerR
+FOHFCOLO_00528	gene	perR
+FOHFCOLO_00529	CDS	hypothetical protein
+FOHFCOLO_00529	gene
+FOHFCOLO_00530	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+FOHFCOLO_00530	gene	znuA
+FOHFCOLO_00531	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+FOHFCOLO_00531	gene	znuC_1
+FOHFCOLO_00532	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+FOHFCOLO_00532	gene	znuB
+FOHFCOLO_00533	CDS	hypothetical protein
+FOHFCOLO_00533	gene
+FOHFCOLO_00534	CDS	hypothetical protein
+FOHFCOLO_00534	gene
+FOHFCOLO_00535	CDS	hypothetical protein
+FOHFCOLO_00535	gene
+FOHFCOLO_00536	CDS	hypothetical protein
+FOHFCOLO_00536	gene
+FOHFCOLO_00537	CDS	hypothetical protein
+FOHFCOLO_00537	gene
+FOHFCOLO_00538	CDS	hypothetical protein
+FOHFCOLO_00538	gene
+FOHFCOLO_00539	CDS	omp-alpha	Outer membrane protein alpha
+FOHFCOLO_00539	gene	omp-alpha
+FOHFCOLO_00540	CDS	rplK	50S ribosomal protein L11
+FOHFCOLO_00540	gene	rplK
+FOHFCOLO_00541	CDS	nusG	Transcription termination/antitermination protein NusG
+FOHFCOLO_00541	gene	nusG
+FOHFCOLO_00542	CDS	secE	Protein translocase subunit SecE
+FOHFCOLO_00542	gene	secE
+FOHFCOLO_00543	CDS	rpmG2	50S ribosomal protein L33 2
+FOHFCOLO_00543	gene	rpmG2
+FOHFCOLO_00544	CDS	26 kDa periplasmic immunogenic protein
+FOHFCOLO_00544	gene
+FOHFCOLO_00545	CDS	hypothetical protein
+FOHFCOLO_00545	gene
+FOHFCOLO_00546	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+FOHFCOLO_00546	gene	braC
+FOHFCOLO_00547	CDS	Leu/Ile/Val-binding protein 
+FOHFCOLO_00547	gene
+FOHFCOLO_00548	CDS	hypothetical protein
+FOHFCOLO_00548	gene
+FOHFCOLO_00549	CDS	hypothetical protein
+FOHFCOLO_00549	gene
+FOHFCOLO_00550	CDS	hypothetical protein
+FOHFCOLO_00550	gene
+FOHFCOLO_00551	CDS	hypothetical protein
+FOHFCOLO_00551	gene
+FOHFCOLO_00552	CDS	hypothetical protein
+FOHFCOLO_00552	gene
+FOHFCOLO_00553	CDS	hypothetical protein
+FOHFCOLO_00553	gene
+FOHFCOLO_00554	CDS	hypothetical protein
+FOHFCOLO_00554	gene
+FOHFCOLO_00555	CDS	hypothetical protein
+FOHFCOLO_00555	gene
+FOHFCOLO_00556	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+FOHFCOLO_00556	gene	bepA
+FOHFCOLO_00557	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+FOHFCOLO_00557	gene	dacB
+FOHFCOLO_00558	CDS	ftsL_2	Cell division protein FtsL
+FOHFCOLO_00558	gene	ftsL_2
+FOHFCOLO_00559	CDS	yugI	General stress protein 13
+FOHFCOLO_00559	gene	yugI
+FOHFCOLO_00560	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+FOHFCOLO_00560	gene	ppx_2
+FOHFCOLO_00561	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+FOHFCOLO_00561	gene	tilS
+FOHFCOLO_00562	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+FOHFCOLO_00562	gene	hpt
+FOHFCOLO_00563	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+FOHFCOLO_00563	gene	ftsH
+FOHFCOLO_00564	CDS	rplM	50S ribosomal protein L13
+FOHFCOLO_00564	gene	rplM
+FOHFCOLO_00565	CDS	rpsI	30S ribosomal protein S9
+FOHFCOLO_00565	gene	rpsI
+FOHFCOLO_00566	CDS	btuB_1	Vitamin B12 transporter BtuB
+FOHFCOLO_00566	gene	btuB_1
+FOHFCOLO_00567	CDS	cirA_3	Colicin I receptor
+FOHFCOLO_00567	gene	cirA_3
+FOHFCOLO_00568	CDS	hypothetical protein
+FOHFCOLO_00568	gene
+FOHFCOLO_00569	CDS	cirA_4	Colicin I receptor
+FOHFCOLO_00569	gene	cirA_4
+FOHFCOLO_00570	CDS	hypothetical protein
+FOHFCOLO_00570	gene
+FOHFCOLO_00571	CDS	hypothetical protein
+FOHFCOLO_00571	gene
+FOHFCOLO_00572	CDS	hypothetical protein
+FOHFCOLO_00572	gene
+FOHFCOLO_00573	CDS	hypothetical protein
+FOHFCOLO_00573	gene
+FOHFCOLO_00574	CDS	hypothetical protein
+FOHFCOLO_00574	gene
+FOHFCOLO_00575	CDS	hypothetical protein
+FOHFCOLO_00575	gene
+FOHFCOLO_00576	CDS	hypothetical protein
+FOHFCOLO_00576	gene
+FOHFCOLO_00577	CDS	hypothetical protein
+FOHFCOLO_00577	gene
+FOHFCOLO_00578	CDS	hypothetical protein
+FOHFCOLO_00578	gene
+FOHFCOLO_00579	CDS	hypothetical protein
+FOHFCOLO_00579	gene
+FOHFCOLO_00580	CDS	hypothetical protein
+FOHFCOLO_00580	gene
+FOHFCOLO_00581	CDS	hypothetical protein
+FOHFCOLO_00581	gene
+FOHFCOLO_00582	CDS	hypothetical protein
+FOHFCOLO_00582	gene
+FOHFCOLO_00583	CDS	hypothetical protein
+FOHFCOLO_00583	gene
+FOHFCOLO_00584	CDS	hypothetical protein
+FOHFCOLO_00584	gene
+FOHFCOLO_00585	CDS	hypothetical protein
+FOHFCOLO_00585	gene
+FOHFCOLO_00586	CDS	hypothetical protein
+FOHFCOLO_00586	gene
+FOHFCOLO_00587	CDS	hypothetical protein
+FOHFCOLO_00587	gene
+FOHFCOLO_00588	CDS	hypothetical protein
+FOHFCOLO_00588	gene
+FOHFCOLO_00589	CDS	hypothetical protein
+FOHFCOLO_00589	gene
+FOHFCOLO_00590	CDS	hypothetical protein
+FOHFCOLO_00590	gene
+FOHFCOLO_00591	CDS	hypothetical protein
+FOHFCOLO_00591	gene
+FOHFCOLO_00592	CDS	hypothetical protein
+FOHFCOLO_00592	gene
+FOHFCOLO_00593	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+FOHFCOLO_00593	gene	frp
+FOHFCOLO_00594	CDS	orr	5.1.1.12	Ornithine racemase
+FOHFCOLO_00594	gene	orr
+FOHFCOLO_00595	CDS	alsT_1	Amino-acid carrier protein AlsT
+FOHFCOLO_00595	gene	alsT_1
+FOHFCOLO_00596	CDS	yigZ	IMPACT family member YigZ
+FOHFCOLO_00596	gene	yigZ
+FOHFCOLO_00597	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+FOHFCOLO_00597	gene	esiB_1
+FOHFCOLO_00598	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+FOHFCOLO_00598	gene	korB
+FOHFCOLO_00599	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+FOHFCOLO_00599	gene	korA
+FOHFCOLO_00600	CDS	hypothetical protein
+FOHFCOLO_00600	gene
+FOHFCOLO_00601	CDS	hypothetical protein
+FOHFCOLO_00601	gene
+FOHFCOLO_00602	CDS	hypothetical protein
+FOHFCOLO_00602	gene
+FOHFCOLO_00603	CDS	hypothetical protein
+FOHFCOLO_00603	gene
+FOHFCOLO_00604	CDS	hypothetical protein
+FOHFCOLO_00604	gene
+FOHFCOLO_00605	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+FOHFCOLO_00605	gene	polC_1
+FOHFCOLO_00606	CDS	hypothetical protein
+FOHFCOLO_00606	gene
+FOHFCOLO_00607	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+FOHFCOLO_00607	gene	ybiH
+FOHFCOLO_00608	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+FOHFCOLO_00608	gene	hadI
+FOHFCOLO_00609	CDS	hypothetical protein
+FOHFCOLO_00609	gene
+FOHFCOLO_00610	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+FOHFCOLO_00610	gene	fas6
+FOHFCOLO_00611	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+FOHFCOLO_00611	gene	yfkJ
+FOHFCOLO_00612	CDS	gspE	Putative type II secretion system protein E
+FOHFCOLO_00612	gene	gspE
+FOHFCOLO_00613	CDS	pilT	Twitching mobility protein
+FOHFCOLO_00613	gene	pilT
+FOHFCOLO_00614	CDS	gspF	Putative type II secretion system protein F
+FOHFCOLO_00614	gene	gspF
+FOHFCOLO_00615	CDS	hypothetical protein
+FOHFCOLO_00615	gene
+FOHFCOLO_00616	CDS	pheA	P-protein
+FOHFCOLO_00616	gene	pheA
+FOHFCOLO_00617	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+FOHFCOLO_00617	gene	metQ_1
+FOHFCOLO_00618	tRNA	tRNA-Ala(cgc)
+FOHFCOLO_00618	gene
+FOHFCOLO_00619	CDS	hypothetical protein
+FOHFCOLO_00619	gene
+FOHFCOLO_00620	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+FOHFCOLO_00620	gene	queC
+FOHFCOLO_00621	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+FOHFCOLO_00621	gene	queD
+FOHFCOLO_00622	CDS	hypothetical protein
+FOHFCOLO_00622	gene
+FOHFCOLO_00623	CDS	arfA	Peptidoglycan-binding protein ArfA
+FOHFCOLO_00623	gene	arfA
+FOHFCOLO_00624	CDS	GTP cyclohydrolase 1 type 2 
+FOHFCOLO_00624	gene
+FOHFCOLO_00625	CDS	rarA	Replication-associated recombination protein A
+FOHFCOLO_00625	gene	rarA
+FOHFCOLO_00626	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+FOHFCOLO_00626	gene	gph
+FOHFCOLO_00627	CDS	sglT	Sodium/glucose cotransporter
+FOHFCOLO_00627	gene	sglT
+FOHFCOLO_00628	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+FOHFCOLO_00628	gene	soj
+FOHFCOLO_00629	CDS	parB	putative chromosome-partitioning protein ParB
+FOHFCOLO_00629	gene	parB
+FOHFCOLO_00630	CDS	hypothetical protein
+FOHFCOLO_00630	gene
+FOHFCOLO_00631	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+FOHFCOLO_00631	gene	mepM
+FOHFCOLO_00632	CDS	hypothetical protein
+FOHFCOLO_00632	gene
+FOHFCOLO_00633	CDS	pyrC	3.5.2.3	Dihydroorotase
+FOHFCOLO_00633	gene	pyrC
+FOHFCOLO_00634	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+FOHFCOLO_00634	gene	carA
+FOHFCOLO_00635	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+FOHFCOLO_00635	gene	carB
+FOHFCOLO_00636	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+FOHFCOLO_00636	gene	pyrK
+FOHFCOLO_00637	CDS	pyrDB	1.3.1.14	Dihydroorotate dehydrogenase B (NAD(+)), catalytic subunit
+FOHFCOLO_00637	gene	pyrDB
+FOHFCOLO_00638	CDS	dnaX_1	2.7.7.7	DNA polymerase III subunit gamma/tau
+FOHFCOLO_00638	gene	dnaX_1
+FOHFCOLO_00639	CDS	hypothetical protein
+FOHFCOLO_00639	gene
+FOHFCOLO_00640	CDS	yfiC_1	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+FOHFCOLO_00640	gene	yfiC_1
+FOHFCOLO_00641	CDS	rsmI	2.1.1.198	Ribosomal RNA small subunit methyltransferase I
+FOHFCOLO_00641	gene	rsmI
+FOHFCOLO_00642	CDS	hypothetical protein
+FOHFCOLO_00642	gene
+FOHFCOLO_00643	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+FOHFCOLO_00643	gene	speE
+FOHFCOLO_00644	CDS	prfC	Peptide chain release factor 3
+FOHFCOLO_00644	gene	prfC
+FOHFCOLO_00645	CDS	hypothetical protein
+FOHFCOLO_00645	gene
+FOHFCOLO_00646	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+FOHFCOLO_00646	gene	opuBA_1
+FOHFCOLO_00647	CDS	opuCB	Carnitine transport permease protein OpuCB
+FOHFCOLO_00647	gene	opuCB
+FOHFCOLO_00648	CDS	yjmD	1.-.-.-	putative zinc-type alcohol dehydrogenase-like protein YjmD
+FOHFCOLO_00648	gene	yjmD
+FOHFCOLO_00649	CDS	hypothetical protein
+FOHFCOLO_00649	gene
+FOHFCOLO_00650	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+FOHFCOLO_00650	gene	gndA
+FOHFCOLO_00651	CDS	hypothetical protein
+FOHFCOLO_00651	gene
+FOHFCOLO_00652	CDS	grpE	Protein GrpE
+FOHFCOLO_00652	gene	grpE
+FOHFCOLO_00653	CDS	hrcA	Heat-inducible transcription repressor HrcA
+FOHFCOLO_00653	gene	hrcA
+FOHFCOLO_00654	CDS	hypothetical protein
+FOHFCOLO_00654	gene
+FOHFCOLO_00655	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+FOHFCOLO_00655	gene	pdtaR
+FOHFCOLO_00656	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+FOHFCOLO_00656	gene	pdtaS
+FOHFCOLO_00657	CDS	tsaD_2	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+FOHFCOLO_00657	gene	tsaD_2
+FOHFCOLO_00658	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+FOHFCOLO_00658	gene	rimI
+FOHFCOLO_00659	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+FOHFCOLO_00659	gene	tsaB
+FOHFCOLO_00660	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+FOHFCOLO_00660	gene	tsaE
+FOHFCOLO_00661	CDS	hypothetical protein
+FOHFCOLO_00661	gene
+FOHFCOLO_00662	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+FOHFCOLO_00662	gene	gpmA
+FOHFCOLO_00663	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+FOHFCOLO_00663	gene	pgaB
+FOHFCOLO_00664	CDS	hypothetical protein
+FOHFCOLO_00664	gene
+FOHFCOLO_00665	CDS	hypothetical protein
+FOHFCOLO_00665	gene
+FOHFCOLO_00666	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+FOHFCOLO_00666	gene	pyrF
+FOHFCOLO_00667	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+FOHFCOLO_00667	gene	pyrE_1
+FOHFCOLO_00668	CDS	hypothetical protein
+FOHFCOLO_00668	gene
+FOHFCOLO_00669	CDS	fapR	Transcription factor FapR
+FOHFCOLO_00669	gene	fapR
+FOHFCOLO_00670	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+FOHFCOLO_00670	gene	plsX
+FOHFCOLO_00671	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+FOHFCOLO_00671	gene	fabH
+FOHFCOLO_00672	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+FOHFCOLO_00672	gene	fabD
+FOHFCOLO_00673	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+FOHFCOLO_00673	gene	mfd
+FOHFCOLO_00674	CDS	spoVB	Stage V sporulation protein B
+FOHFCOLO_00674	gene	spoVB
+FOHFCOLO_00675	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+FOHFCOLO_00675	gene	mazG
+FOHFCOLO_00676	CDS	hup	DNA-binding protein HU
+FOHFCOLO_00676	gene	hup
+FOHFCOLO_00677	CDS	speF	4.1.1.17	Inducible ornithine decarboxylase
+FOHFCOLO_00677	gene	speF
+FOHFCOLO_00678	CDS	potE_2	Putrescine transporter PotE
+FOHFCOLO_00678	gene	potE_2
+FOHFCOLO_00679	CDS	odcI	4.1.1.17	Inducible ornithine decarboxylase
+FOHFCOLO_00679	gene	odcI
+FOHFCOLO_00680	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+FOHFCOLO_00680	gene	bioW
+FOHFCOLO_00681	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+FOHFCOLO_00681	gene	bioF
+FOHFCOLO_00682	CDS	hypothetical protein
+FOHFCOLO_00682	gene
+FOHFCOLO_00683	CDS	hypothetical protein
+FOHFCOLO_00683	gene
+FOHFCOLO_00684	CDS	hypothetical protein
+FOHFCOLO_00684	gene
+FOHFCOLO_00685	CDS	lon2	3.4.21.53	Lon protease 2
+FOHFCOLO_00685	gene	lon2
+FOHFCOLO_00686	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+FOHFCOLO_00686	gene	dnaC
+FOHFCOLO_00687	CDS	hypothetical protein
+FOHFCOLO_00687	gene
+FOHFCOLO_00688	CDS	Virulence protein
+FOHFCOLO_00688	gene
+FOHFCOLO_00689	CDS	hypothetical protein
+FOHFCOLO_00689	gene
+FOHFCOLO_00690	CDS	hypothetical protein
+FOHFCOLO_00690	gene
+FOHFCOLO_00691	CDS	ctpB	3.4.21.102	Carboxy-terminal processing protease CtpB
+FOHFCOLO_00691	gene	ctpB
+FOHFCOLO_00692	CDS	ctpA	3.4.21.102	Carboxy-terminal processing protease CtpA
+FOHFCOLO_00692	gene	ctpA
+FOHFCOLO_00693	CDS	envC	Murein hydrolase activator EnvC
+FOHFCOLO_00693	gene	envC
+FOHFCOLO_00694	CDS	ftsX	Cell division protein FtsX
+FOHFCOLO_00694	gene	ftsX
+FOHFCOLO_00695	CDS	ftsE	Cell division ATP-binding protein FtsE
+FOHFCOLO_00695	gene	ftsE
+FOHFCOLO_00696	CDS	dxs	2.2.1.7	1-deoxy-D-xylulose-5-phosphate synthase
+FOHFCOLO_00696	gene	dxs
+FOHFCOLO_00697	CDS	tktA	2.2.1.1	Transketolase 1
+FOHFCOLO_00697	gene	tktA
+FOHFCOLO_00698	CDS	hypothetical protein
+FOHFCOLO_00698	gene
+FOHFCOLO_00699	CDS	hypothetical protein
+FOHFCOLO_00699	gene
+FOHFCOLO_00700	CDS	prfB	Peptide chain release factor 2
+FOHFCOLO_00700	gene	prfB
+FOHFCOLO_00701	CDS	5.3.2.-	putative tautomerase
+FOHFCOLO_00701	gene
+FOHFCOLO_00702	CDS	1.18.1.2	Ferredoxin--NADP reductase
+FOHFCOLO_00702	gene
+FOHFCOLO_00703	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+FOHFCOLO_00703	gene	purB
+FOHFCOLO_00704	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+FOHFCOLO_00704	gene	purA
+FOHFCOLO_00705	tRNA	tRNA-Gly(ccc)
+FOHFCOLO_00705	gene
+FOHFCOLO_00706	CDS	hypothetical protein
+FOHFCOLO_00706	gene
+FOHFCOLO_00707	CDS	yjiG	Inner membrane protein YjiG
+FOHFCOLO_00707	gene	yjiG
+FOHFCOLO_00708	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+FOHFCOLO_00708	gene	yxeP
+FOHFCOLO_00709	CDS	hypothetical protein
+FOHFCOLO_00709	gene
+FOHFCOLO_00710	CDS	sufD	FeS cluster assembly protein SufD
+FOHFCOLO_00710	gene	sufD
+FOHFCOLO_00711	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+FOHFCOLO_00711	gene	sufS
+FOHFCOLO_00712	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+FOHFCOLO_00712	gene	sufU
+FOHFCOLO_00713	CDS	hypothetical protein
+FOHFCOLO_00713	gene
+FOHFCOLO_00714	CDS	hypothetical protein
+FOHFCOLO_00714	gene
+FOHFCOLO_00715	CDS	hypothetical protein
+FOHFCOLO_00715	gene
+FOHFCOLO_00716	tRNA	tRNA-Phe(gaa)
+FOHFCOLO_00716	gene
+FOHFCOLO_00717	tRNA	tRNA-Leu(gag)
+FOHFCOLO_00717	gene
+FOHFCOLO_00718	tRNA	tRNA-Leu(cag)
+FOHFCOLO_00718	gene
+FOHFCOLO_00719	CDS	ktrB	Ktr system potassium uptake protein B
+FOHFCOLO_00719	gene	ktrB
+FOHFCOLO_00720	CDS	ktrA	Ktr system potassium uptake protein A
+FOHFCOLO_00720	gene	ktrA
+FOHFCOLO_00721	CDS	3.1.-.-	Putative esterase
+FOHFCOLO_00721	gene
+FOHFCOLO_00722	CDS	murI	5.1.1.3	Glutamate racemase
+FOHFCOLO_00722	gene	murI
+FOHFCOLO_00723	CDS	hypothetical protein
+FOHFCOLO_00723	gene
+FOHFCOLO_00724	CDS	hypothetical protein
+FOHFCOLO_00724	gene
+FOHFCOLO_00725	CDS	rpmB	50S ribosomal protein L28
+FOHFCOLO_00725	gene	rpmB
+FOHFCOLO_00726	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+FOHFCOLO_00726	gene	recG
+FOHFCOLO_00727	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+FOHFCOLO_00727	gene	guaB_1
+FOHFCOLO_00728	tRNA	tRNA-Asp(gtc)
+FOHFCOLO_00728	gene
+FOHFCOLO_00729	tRNA	tRNA-Val(tac)
+FOHFCOLO_00729	gene
+FOHFCOLO_00730	tRNA	tRNA-Glu(ttc)
+FOHFCOLO_00730	gene
+FOHFCOLO_00731	tRNA	tRNA-Lys(ttt)
+FOHFCOLO_00731	gene
+FOHFCOLO_00732	tRNA	tRNA-Gln(ctg)
+FOHFCOLO_00732	gene
+FOHFCOLO_00733	tRNA	tRNA-Asn(gtt)
+FOHFCOLO_00733	gene
+FOHFCOLO_00734	tRNA	tRNA-Gly(gcc)
+FOHFCOLO_00734	gene
+FOHFCOLO_00735	CDS	hypothetical protein
+FOHFCOLO_00735	gene
+FOHFCOLO_00736	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+FOHFCOLO_00736	gene	cobT_1
+FOHFCOLO_00737	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+FOHFCOLO_00737	gene	cobT_2
+FOHFCOLO_00738	CDS	hypothetical protein
+FOHFCOLO_00738	gene
+FOHFCOLO_00739	CDS	hypothetical protein
+FOHFCOLO_00739	gene
+FOHFCOLO_00740	CDS	hypothetical protein
+FOHFCOLO_00740	gene
+FOHFCOLO_00741	CDS	groL	60 kDa chaperonin
+FOHFCOLO_00741	gene	groL
+FOHFCOLO_00742	CDS	groS	10 kDa chaperonin
+FOHFCOLO_00742	gene	groS
+FOHFCOLO_00743	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+FOHFCOLO_00743	gene	murB_2
+FOHFCOLO_00744	CDS	2.4.-.-	putative glycosyltransferase
+FOHFCOLO_00744	gene
+FOHFCOLO_00745	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+FOHFCOLO_00745	gene	mtnW
+FOHFCOLO_00746	CDS	hypothetical protein
+FOHFCOLO_00746	gene
+FOHFCOLO_00747	CDS	engB	putative GTP-binding protein EngB
+FOHFCOLO_00747	gene	engB
+FOHFCOLO_00748	CDS	lon1	3.4.21.53	Lon protease 1
+FOHFCOLO_00748	gene	lon1
+FOHFCOLO_00749	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+FOHFCOLO_00749	gene	clpX
+FOHFCOLO_00750	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+FOHFCOLO_00750	gene	clpP
+FOHFCOLO_00751	CDS	tig	5.2.1.8	Trigger factor
+FOHFCOLO_00751	gene	tig
+FOHFCOLO_00752	CDS	hypothetical protein
+FOHFCOLO_00752	gene
+FOHFCOLO_00753	CDS	atpG	ATP synthase gamma chain
+FOHFCOLO_00753	gene	atpG
+FOHFCOLO_00754	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+FOHFCOLO_00754	gene	atpA
+FOHFCOLO_00755	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+FOHFCOLO_00755	gene	atpH
+FOHFCOLO_00756	CDS	atpF	ATP synthase subunit b
+FOHFCOLO_00756	gene	atpF
+FOHFCOLO_00757	CDS	atpE	ATP synthase subunit c
+FOHFCOLO_00757	gene	atpE
+FOHFCOLO_00758	CDS	atpB	ATP synthase subunit a
+FOHFCOLO_00758	gene	atpB
+FOHFCOLO_00759	CDS	hypothetical protein
+FOHFCOLO_00759	gene
+FOHFCOLO_00760	CDS	hypothetical protein
+FOHFCOLO_00760	gene
+FOHFCOLO_00761	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+FOHFCOLO_00761	gene	mnaA
+FOHFCOLO_00762	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+FOHFCOLO_00762	gene	tagO
+FOHFCOLO_00763	CDS	hypothetical protein
+FOHFCOLO_00763	gene
+FOHFCOLO_00764	CDS	hypothetical protein
+FOHFCOLO_00764	gene
+FOHFCOLO_00765	CDS	hypothetical protein
+FOHFCOLO_00765	gene
+FOHFCOLO_00766	CDS	hypothetical protein
+FOHFCOLO_00766	gene
+FOHFCOLO_00767	CDS	pyrG	6.3.4.2	CTP synthase
+FOHFCOLO_00767	gene	pyrG
+FOHFCOLO_00768	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+FOHFCOLO_00768	gene	argS
+FOHFCOLO_00769	CDS	hypothetical protein
+FOHFCOLO_00769	gene
+FOHFCOLO_00770	CDS	zupT	Zinc transporter ZupT
+FOHFCOLO_00770	gene	zupT
+FOHFCOLO_00771	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+FOHFCOLO_00771	gene	esiB_2
+FOHFCOLO_00772	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+FOHFCOLO_00772	gene	queG
+FOHFCOLO_00773	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+FOHFCOLO_00773	gene	polC_2
+FOHFCOLO_00774	CDS	vanW	Vancomycin B-type resistance protein VanW
+FOHFCOLO_00774	gene	vanW
+FOHFCOLO_00775	CDS	hypothetical protein
+FOHFCOLO_00775	gene
+FOHFCOLO_00776	CDS	hypothetical protein
+FOHFCOLO_00776	gene
+FOHFCOLO_00777	CDS	hypothetical protein
+FOHFCOLO_00777	gene
+FOHFCOLO_00778	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+FOHFCOLO_00778	gene	bacC
+FOHFCOLO_00779	CDS	hypothetical protein
+FOHFCOLO_00779	gene
+FOHFCOLO_00780	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+FOHFCOLO_00780	gene	rpfG
+FOHFCOLO_00781	CDS	hypothetical protein
+FOHFCOLO_00781	gene
+FOHFCOLO_00782	CDS	hypothetical protein
+FOHFCOLO_00782	gene
+FOHFCOLO_00783	CDS	hypothetical protein
+FOHFCOLO_00783	gene
+FOHFCOLO_00784	CDS	rny	3.1.-.-	Ribonuclease Y
+FOHFCOLO_00784	gene	rny
+FOHFCOLO_00785	CDS	hypothetical protein
+FOHFCOLO_00785	gene
+FOHFCOLO_00786	CDS	hypothetical protein
+FOHFCOLO_00786	gene
+FOHFCOLO_00787	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+FOHFCOLO_00787	gene	ftnA
+FOHFCOLO_00788	CDS	der	GTPase Der
+FOHFCOLO_00788	gene	der
+FOHFCOLO_00789	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+FOHFCOLO_00789	gene	plsY
+FOHFCOLO_00790	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+FOHFCOLO_00790	gene	gpsA
+FOHFCOLO_00791	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+FOHFCOLO_00791	gene	rsmD
+FOHFCOLO_00792	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+FOHFCOLO_00792	gene	coaD
+FOHFCOLO_00793	CDS	hypothetical protein
+FOHFCOLO_00793	gene
+FOHFCOLO_00794	CDS	comEA	ComE operon protein 1
+FOHFCOLO_00794	gene	comEA
+FOHFCOLO_00795	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+FOHFCOLO_00795	gene	tyrA
+FOHFCOLO_00796	CDS	hypothetical protein
+FOHFCOLO_00796	gene
+FOHFCOLO_00797	CDS	hypothetical protein
+FOHFCOLO_00797	gene
+FOHFCOLO_00798	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+FOHFCOLO_00798	gene	mnmG
+FOHFCOLO_00799	CDS	hypothetical protein
+FOHFCOLO_00799	gene
+FOHFCOLO_00800	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+FOHFCOLO_00800	gene	lcfB
+FOHFCOLO_00801	CDS	hypothetical protein
+FOHFCOLO_00801	gene
+FOHFCOLO_00802	CDS	argG	6.3.4.5	Argininosuccinate synthase
+FOHFCOLO_00802	gene	argG
+FOHFCOLO_00803	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+FOHFCOLO_00803	gene	rebM
+FOHFCOLO_00804	CDS	divIVA	Septum site-determining protein DivIVA
+FOHFCOLO_00804	gene	divIVA
+FOHFCOLO_00805	CDS	hypothetical protein
+FOHFCOLO_00805	gene
+FOHFCOLO_00806	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+FOHFCOLO_00806	gene	proC
+FOHFCOLO_00807	CDS	sepF_1	Cell division protein SepF
+FOHFCOLO_00807	gene	sepF_1
+FOHFCOLO_00808	CDS	sepF_2	Cell division protein SepF
+FOHFCOLO_00808	gene	sepF_2
+FOHFCOLO_00809	CDS	hypothetical protein
+FOHFCOLO_00809	gene
+FOHFCOLO_00810	CDS	hypothetical protein
+FOHFCOLO_00810	gene
+FOHFCOLO_00811	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+FOHFCOLO_00811	gene	queE
+FOHFCOLO_00812	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+FOHFCOLO_00812	gene	folE
+FOHFCOLO_00813	CDS	hypothetical protein
+FOHFCOLO_00813	gene
+FOHFCOLO_00814	CDS	hypothetical protein
+FOHFCOLO_00814	gene
+FOHFCOLO_00815	CDS	hypothetical protein
+FOHFCOLO_00815	gene
+FOHFCOLO_00816	CDS	rnj	3.1.-.-	Ribonuclease J
+FOHFCOLO_00816	gene	rnj
+FOHFCOLO_00817	CDS	Putative universal stress protein
+FOHFCOLO_00817	gene
+FOHFCOLO_00818	CDS	hypothetical protein
+FOHFCOLO_00818	gene
+FOHFCOLO_00819	CDS	hypothetical protein
+FOHFCOLO_00819	gene
+FOHFCOLO_00820	CDS	ddpA	putative D,D-dipeptide-binding periplasmic protein DdpA
+FOHFCOLO_00820	gene	ddpA
+FOHFCOLO_00821	CDS	slmA	Nucleoid occlusion factor SlmA
+FOHFCOLO_00821	gene	slmA
+FOHFCOLO_00822	CDS	sbcC	Nuclease SbcCD subunit C
+FOHFCOLO_00822	gene	sbcC
+FOHFCOLO_00823	CDS	sbcD	Nuclease SbcCD subunit D
+FOHFCOLO_00823	gene	sbcD
+FOHFCOLO_00824	CDS	hypothetical protein
+FOHFCOLO_00824	gene
+FOHFCOLO_00825	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+FOHFCOLO_00825	gene	recQ
+FOHFCOLO_00826	CDS	corA	Cobalt/magnesium transport protein CorA
+FOHFCOLO_00826	gene	corA
+FOHFCOLO_00827	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+FOHFCOLO_00827	gene	brnQ
+FOHFCOLO_00828	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+FOHFCOLO_00828	gene	proA
+FOHFCOLO_00829	CDS	hypothetical protein
+FOHFCOLO_00829	gene
+FOHFCOLO_00830	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+FOHFCOLO_00830	gene	aldA
+FOHFCOLO_00831	CDS	hypothetical protein
+FOHFCOLO_00831	gene
+FOHFCOLO_00832	CDS	tetA	Tetracycline resistance protein, class B
+FOHFCOLO_00832	gene	tetA
+FOHFCOLO_00833	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+FOHFCOLO_00833	gene	menH
+FOHFCOLO_00834	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+FOHFCOLO_00834	gene	dgt
+FOHFCOLO_00835	CDS	regX3_1	Sensory transduction protein regX3
+FOHFCOLO_00835	gene	regX3_1
+FOHFCOLO_00836	CDS	baeS	2.7.13.3	Signal transduction histidine-protein kinase BaeS
+FOHFCOLO_00836	gene	baeS
+FOHFCOLO_00837	CDS	hypothetical protein
+FOHFCOLO_00837	gene
+FOHFCOLO_00838	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+FOHFCOLO_00838	gene	hemL
+FOHFCOLO_00839	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+FOHFCOLO_00839	gene	hemB
+FOHFCOLO_00840	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+FOHFCOLO_00840	gene	nasF
+FOHFCOLO_00841	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+FOHFCOLO_00841	gene	hemC
+FOHFCOLO_00842	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+FOHFCOLO_00842	gene	hemA
+FOHFCOLO_00843	CDS	cysG	Siroheme synthase
+FOHFCOLO_00843	gene	cysG
+FOHFCOLO_00844	CDS	argK_1	3.6.5.-	GTPase ArgK
+FOHFCOLO_00844	gene	argK_1
+FOHFCOLO_00845	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+FOHFCOLO_00845	gene	mutB_1
+FOHFCOLO_00846	CDS	scpA_1	5.4.99.2	Methylmalonyl-CoA mutase
+FOHFCOLO_00846	gene	scpA_1
+FOHFCOLO_00847	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+FOHFCOLO_00847	gene	mutB_2
+FOHFCOLO_00848	CDS	hypothetical protein
+FOHFCOLO_00848	gene
+FOHFCOLO_00849	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+FOHFCOLO_00849	gene	gtaB
+FOHFCOLO_00850	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+FOHFCOLO_00850	gene	galE
+FOHFCOLO_00851	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+FOHFCOLO_00851	gene	pgcA
+FOHFCOLO_00852	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+FOHFCOLO_00852	gene	glnQ_2
+FOHFCOLO_00853	CDS	glnP_2	Glutamine transport system permease protein GlnP
+FOHFCOLO_00853	gene	glnP_2
+FOHFCOLO_00854	CDS	fliY_2	L-cystine-binding protein FliY
+FOHFCOLO_00854	gene	fliY_2
+FOHFCOLO_00855	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+FOHFCOLO_00855	gene	ulaF
+FOHFCOLO_00856	CDS	hypothetical protein
+FOHFCOLO_00856	gene
+FOHFCOLO_00857	CDS	mscL	Large-conductance mechanosensitive channel
+FOHFCOLO_00857	gene	mscL
+FOHFCOLO_00858	tRNA	tRNA-Leu(tag)
+FOHFCOLO_00858	gene
+FOHFCOLO_00859	CDS	hypothetical protein
+FOHFCOLO_00859	gene
+FOHFCOLO_00860	CDS	hypothetical protein
+FOHFCOLO_00860	gene
+FOHFCOLO_00861	CDS	hypothetical protein
+FOHFCOLO_00861	gene
+FOHFCOLO_00862	CDS	hypothetical protein
+FOHFCOLO_00862	gene
+FOHFCOLO_00863	CDS	hypothetical protein
+FOHFCOLO_00863	gene
+FOHFCOLO_00864	CDS	hypothetical protein
+FOHFCOLO_00864	gene
+FOHFCOLO_00865	CDS	hypothetical protein
+FOHFCOLO_00865	gene
+FOHFCOLO_00866	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+FOHFCOLO_00866	gene	lpxD
+FOHFCOLO_00867	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+FOHFCOLO_00867	gene
+FOHFCOLO_00868	CDS	hypothetical protein
+FOHFCOLO_00868	gene
+FOHFCOLO_00869	CDS	hypothetical protein
+FOHFCOLO_00869	gene
+FOHFCOLO_00870	CDS	arnT_3	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+FOHFCOLO_00870	gene	arnT_3
+FOHFCOLO_00871	CDS	galE1	5.1.3.2	UDP-glucose 4-epimerase
+FOHFCOLO_00871	gene	galE1
+FOHFCOLO_00872	CDS	cynR	HTH-type transcriptional regulator CynR
+FOHFCOLO_00872	gene	cynR
+FOHFCOLO_00873	CDS	hypothetical protein
+FOHFCOLO_00873	gene
+FOHFCOLO_00874	CDS	hypothetical protein
+FOHFCOLO_00874	gene
+FOHFCOLO_00875	CDS	hypothetical protein
+FOHFCOLO_00875	gene
+FOHFCOLO_00876	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+FOHFCOLO_00876	gene	pitA
+FOHFCOLO_00877	CDS	hypothetical protein
+FOHFCOLO_00877	gene
+FOHFCOLO_00878	CDS	rbr	Rubrerythrin
+FOHFCOLO_00878	gene	rbr
+FOHFCOLO_00879	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+FOHFCOLO_00879	gene	fpgS
+FOHFCOLO_00880	CDS	valS	6.1.1.9	Valine--tRNA ligase
+FOHFCOLO_00880	gene	valS
+FOHFCOLO_00881	CDS	hypothetical protein
+FOHFCOLO_00881	gene
+FOHFCOLO_00882	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+FOHFCOLO_00882	gene	rpoA
+FOHFCOLO_00883	CDS	rplQ	50S ribosomal protein L17
+FOHFCOLO_00883	gene	rplQ
+FOHFCOLO_00884	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+FOHFCOLO_00884	gene	polC_3
+FOHFCOLO_00885	CDS	ribN	Riboflavin transporter
+FOHFCOLO_00885	gene	ribN
+FOHFCOLO_00886	CDS	hypothetical protein
+FOHFCOLO_00886	gene
+FOHFCOLO_00887	CDS	hypothetical protein
+FOHFCOLO_00887	gene
+FOHFCOLO_00888	tRNA	tRNA-Ser(tga)
+FOHFCOLO_00888	gene
+FOHFCOLO_00889	CDS	hypothetical protein
+FOHFCOLO_00889	gene
+FOHFCOLO_00890	CDS	ldhB	1.1.1.27	L-lactate dehydrogenase 2
+FOHFCOLO_00890	gene	ldhB
+FOHFCOLO_00891	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+FOHFCOLO_00891	gene	cfiB
+FOHFCOLO_00892	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+FOHFCOLO_00892	gene	dfx
+FOHFCOLO_00893	CDS	rd	1.-.-.-	Rubredoxin
+FOHFCOLO_00893	gene	rd
+FOHFCOLO_00894	CDS	hypothetical protein
+FOHFCOLO_00894	gene
+FOHFCOLO_00895	CDS	hypothetical protein
+FOHFCOLO_00895	gene
+FOHFCOLO_00896	CDS	btuB_2	Vitamin B12 transporter BtuB
+FOHFCOLO_00896	gene	btuB_2
+FOHFCOLO_00897	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+FOHFCOLO_00897	gene	oppF_2
+FOHFCOLO_00898	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+FOHFCOLO_00898	gene	oppD_2
+FOHFCOLO_00899	CDS	appA	Oligopeptide-binding protein AppA
+FOHFCOLO_00899	gene	appA
+FOHFCOLO_00900	CDS	recA	Protein RecA
+FOHFCOLO_00900	gene	recA
+FOHFCOLO_00901	CDS	recX	Regulatory protein RecX
+FOHFCOLO_00901	gene	recX
+FOHFCOLO_00902	CDS	ctsR	Transcriptional regulator CtsR
+FOHFCOLO_00902	gene	ctsR
+FOHFCOLO_00903	CDS	mcsA	Protein-arginine kinase activator protein
+FOHFCOLO_00903	gene	mcsA
+FOHFCOLO_00904	CDS	clpC	ATP-dependent Clp protease ATP-binding subunit ClpC
+FOHFCOLO_00904	gene	clpC
+FOHFCOLO_00905	CDS	radA	3.6.4.-	DNA repair protein RadA
+FOHFCOLO_00905	gene	radA
+FOHFCOLO_00906	CDS	yacL	3.1.-.-	putative PIN and TRAM-domain containing protein YacL
+FOHFCOLO_00906	gene	yacL
+FOHFCOLO_00907	CDS	hypothetical protein
+FOHFCOLO_00907	gene
+FOHFCOLO_00908	CDS	algC	5.4.2.2	Phosphomannomutase/phosphoglucomutase
+FOHFCOLO_00908	gene	algC
+FOHFCOLO_00909	CDS	hypothetical protein
+FOHFCOLO_00909	gene
+FOHFCOLO_00910	CDS	metN	3.6.3.-	Methionine import ATP-binding protein MetN
+FOHFCOLO_00910	gene	metN
+FOHFCOLO_00911	CDS	metI	D-methionine transport system permease protein MetI
+FOHFCOLO_00911	gene	metI
+FOHFCOLO_00912	CDS	hypothetical protein
+FOHFCOLO_00912	gene
+FOHFCOLO_00913	CDS	hypothetical protein
+FOHFCOLO_00913	gene
+FOHFCOLO_00914	CDS	hypothetical protein
+FOHFCOLO_00914	gene
+FOHFCOLO_00915	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+FOHFCOLO_00915	gene	rpoB
+FOHFCOLO_00916	CDS	hypothetical protein
+FOHFCOLO_00916	gene
+FOHFCOLO_00917	CDS	hypothetical protein
+FOHFCOLO_00917	gene
+FOHFCOLO_00918	CDS	hypothetical protein
+FOHFCOLO_00918	gene
+FOHFCOLO_00919	CDS	htpX_2	3.4.24.-	Protease HtpX
+FOHFCOLO_00919	gene	htpX_2
+FOHFCOLO_00920	CDS	trkH	Trk system potassium uptake protein TrkH
+FOHFCOLO_00920	gene	trkH
+FOHFCOLO_00921	CDS	trkA	Trk system potassium uptake protein TrkA
+FOHFCOLO_00921	gene	trkA
+FOHFCOLO_00922	CDS	tufA	Elongation factor Tu-A
+FOHFCOLO_00922	gene	tufA
+FOHFCOLO_00923	CDS	hypothetical protein
+FOHFCOLO_00923	gene
+FOHFCOLO_00924	CDS	hypothetical protein
+FOHFCOLO_00924	gene
+FOHFCOLO_00925	CDS	recR	Recombination protein RecR
+FOHFCOLO_00925	gene	recR
+FOHFCOLO_00926	CDS	Nucleoid-associated protein
+FOHFCOLO_00926	gene
+FOHFCOLO_00927	CDS	dnaX_2	2.7.7.7	DNA polymerase III subunit tau
+FOHFCOLO_00927	gene	dnaX_2
+FOHFCOLO_00928	CDS	hypothetical protein
+FOHFCOLO_00928	gene
+FOHFCOLO_00929	CDS	hypothetical protein
+FOHFCOLO_00929	gene
+FOHFCOLO_00930	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+FOHFCOLO_00930	gene	mleN_2
+FOHFCOLO_00931	CDS	hypothetical protein
+FOHFCOLO_00931	gene
+FOHFCOLO_00932	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+FOHFCOLO_00932	gene	fprA1
+FOHFCOLO_00933	CDS	mexA	Multidrug resistance protein MexA
+FOHFCOLO_00933	gene	mexA
+FOHFCOLO_00934	CDS	ftsY	Signal recognition particle receptor FtsY
+FOHFCOLO_00934	gene	ftsY
+FOHFCOLO_00935	CDS	hypothetical protein
+FOHFCOLO_00935	gene
+FOHFCOLO_00936	CDS	yofA	HTH-type transcriptional regulator YofA
+FOHFCOLO_00936	gene	yofA
+FOHFCOLO_00937	CDS	hypothetical protein
+FOHFCOLO_00937	gene
+FOHFCOLO_00938	CDS	pspA_1	3.1.3.3	Phosphoserine phosphatase 1
+FOHFCOLO_00938	gene	pspA_1
+FOHFCOLO_00939	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+FOHFCOLO_00939	gene	serA
+FOHFCOLO_00940	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+FOHFCOLO_00940	gene	serC
+FOHFCOLO_00941	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+FOHFCOLO_00941	gene	yidA_2
+FOHFCOLO_00942	CDS	yvcJ	Nucleotide-binding protein YvcJ
+FOHFCOLO_00942	gene	yvcJ
+FOHFCOLO_00943	CDS	Gluconeogenesis factor
+FOHFCOLO_00943	gene
+FOHFCOLO_00944	CDS	whiA	Putative sporulation transcription regulator WhiA
+FOHFCOLO_00944	gene	whiA
+FOHFCOLO_00945	CDS	hypothetical protein
+FOHFCOLO_00945	gene
+FOHFCOLO_00946	CDS	hypothetical protein
+FOHFCOLO_00946	gene
+FOHFCOLO_00947	tRNA	tRNA-Thr(tgt)
+FOHFCOLO_00947	gene
+FOHFCOLO_00948	tRNA	tRNA-Tyr(gta)
+FOHFCOLO_00948	gene
+FOHFCOLO_00949	tRNA	tRNA-Met(cat)
+FOHFCOLO_00949	gene
+FOHFCOLO_00950	tRNA	tRNA-Thr(ggt)
+FOHFCOLO_00950	gene
+FOHFCOLO_00951	tRNA	tRNA-Met(cat)
+FOHFCOLO_00951	gene
+FOHFCOLO_00952	CDS	hypothetical protein
+FOHFCOLO_00952	gene
+FOHFCOLO_00953	CDS	hypothetical protein
+FOHFCOLO_00953	gene
+FOHFCOLO_00954	CDS	rluC_2	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+FOHFCOLO_00954	gene	rluC_2
+FOHFCOLO_00955	CDS	hypothetical protein
+FOHFCOLO_00955	gene
+FOHFCOLO_00956	CDS	hypothetical protein
+FOHFCOLO_00956	gene
+FOHFCOLO_00957	CDS	hypothetical protein
+FOHFCOLO_00957	gene
+FOHFCOLO_00958	CDS	nfo	3.1.21.2	putative endonuclease 4
+FOHFCOLO_00958	gene	nfo
+FOHFCOLO_00959	CDS	hypothetical protein
+FOHFCOLO_00959	gene
+FOHFCOLO_00960	CDS	hypothetical protein
+FOHFCOLO_00960	gene
+FOHFCOLO_00961	CDS	tal	2.2.1.2	Transaldolase
+FOHFCOLO_00961	gene	tal
+FOHFCOLO_00962	CDS	gltC_2	HTH-type transcriptional regulator GltC
+FOHFCOLO_00962	gene	gltC_2
+FOHFCOLO_00963	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+FOHFCOLO_00963	gene	glmM
+FOHFCOLO_00964	CDS	cdaR	CdaA regulatory protein CdaR
+FOHFCOLO_00964	gene	cdaR
+FOHFCOLO_00965	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+FOHFCOLO_00965	gene	cdaA
+FOHFCOLO_00966	CDS	hypothetical protein
+FOHFCOLO_00966	gene
+FOHFCOLO_00967	CDS	gltC_3	HTH-type transcriptional regulator GltC
+FOHFCOLO_00967	gene	gltC_3
+FOHFCOLO_00968	CDS	hypothetical protein
+FOHFCOLO_00968	gene
+FOHFCOLO_00969	CDS	hypothetical protein
+FOHFCOLO_00969	gene
+FOHFCOLO_00970	CDS	ywnA	Putative HTH-type transcriptional regulator YwnA
+FOHFCOLO_00970	gene	ywnA
+FOHFCOLO_00971	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+FOHFCOLO_00971	gene	lysA
+FOHFCOLO_00972	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+FOHFCOLO_00972	gene	dapH
+FOHFCOLO_00973	CDS	1.13.12.16	Nitronate monooxygenase
+FOHFCOLO_00973	gene
+FOHFCOLO_00974	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+FOHFCOLO_00974	gene	gap1
+FOHFCOLO_00975	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+FOHFCOLO_00975	gene	pgk
+FOHFCOLO_00976	CDS	hypothetical protein
+FOHFCOLO_00976	gene
+FOHFCOLO_00977	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+FOHFCOLO_00977	gene	oppF_3
+FOHFCOLO_00978	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+FOHFCOLO_00978	gene	oppD_3
+FOHFCOLO_00979	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+FOHFCOLO_00979	gene	gsiD_1
+FOHFCOLO_00980	CDS	nikB_2	Nickel transport system permease protein NikB
+FOHFCOLO_00980	gene	nikB_2
+FOHFCOLO_00981	CDS	cmoM	2.1.1.-	tRNA 5-carboxymethoxyuridine methyltransferase
+FOHFCOLO_00981	gene	cmoM
+FOHFCOLO_00982	CDS	nikA_2	Nickel-binding periplasmic protein
+FOHFCOLO_00982	gene	nikA_2
+FOHFCOLO_00983	CDS	ydhD	3.2.-.-	Putative sporulation-specific glycosylase YdhD
+FOHFCOLO_00983	gene	ydhD
+FOHFCOLO_00984	CDS	leuS	6.1.1.4	Leucine--tRNA ligase
+FOHFCOLO_00984	gene	leuS
+FOHFCOLO_00985	CDS	4.3.2.3	Ureidoglycolate lyase
+FOHFCOLO_00985	gene
+FOHFCOLO_00986	CDS	hypothetical protein
+FOHFCOLO_00986	gene
+FOHFCOLO_00987	CDS	hypothetical protein
+FOHFCOLO_00987	gene
+FOHFCOLO_00988	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+FOHFCOLO_00988	gene	purL
+FOHFCOLO_00989	CDS	hypothetical protein
+FOHFCOLO_00989	gene
+FOHFCOLO_00990	CDS	hypothetical protein
+FOHFCOLO_00990	gene
+FOHFCOLO_00991	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+FOHFCOLO_00991	gene	flK
+FOHFCOLO_00992	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+FOHFCOLO_00992	gene	mltG
+FOHFCOLO_00993	CDS	yfiC_2	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+FOHFCOLO_00993	gene	yfiC_2
+FOHFCOLO_00994	CDS	ydcP	3.4.-.-	putative protease YdcP
+FOHFCOLO_00994	gene	ydcP
+FOHFCOLO_00995	CDS	hypothetical protein
+FOHFCOLO_00995	gene
+FOHFCOLO_00996	CDS	hypothetical protein
+FOHFCOLO_00996	gene
+FOHFCOLO_00997	CDS	hypothetical protein
+FOHFCOLO_00997	gene
+FOHFCOLO_00998	CDS	alsT_2	Amino-acid carrier protein AlsT
+FOHFCOLO_00998	gene	alsT_2
+FOHFCOLO_00999	CDS	ideR	Iron-dependent repressor IdeR
+FOHFCOLO_00999	gene	ideR
+FOHFCOLO_01000	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+FOHFCOLO_01000	gene	metQ_2
+FOHFCOLO_01001	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+FOHFCOLO_01001	gene	bioD1
+FOHFCOLO_01002	CDS	bioY_1	Biotin transporter BioY
+FOHFCOLO_01002	gene	bioY_1
+FOHFCOLO_01003	CDS	hypothetical protein
+FOHFCOLO_01003	gene
+FOHFCOLO_01004	CDS	hypothetical protein
+FOHFCOLO_01004	gene
+FOHFCOLO_01005	CDS	hypothetical protein
+FOHFCOLO_01005	gene
+FOHFCOLO_01006	CDS	hypothetical protein
+FOHFCOLO_01006	gene
+FOHFCOLO_01007	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+FOHFCOLO_01007	gene	yabJ
+FOHFCOLO_01008	CDS	hypothetical protein
+FOHFCOLO_01008	gene
+FOHFCOLO_01009	CDS	hypothetical protein
+FOHFCOLO_01009	gene
+FOHFCOLO_01010	CDS	hypothetical protein
+FOHFCOLO_01010	gene
+FOHFCOLO_01011	CDS	hypothetical protein
+FOHFCOLO_01011	gene
+FOHFCOLO_01012	CDS	yfiY_2	putative siderophore-binding lipoprotein YfiY
+FOHFCOLO_01012	gene	yfiY_2
+FOHFCOLO_01013	CDS	hypothetical protein
+FOHFCOLO_01013	gene
+FOHFCOLO_01014	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+FOHFCOLO_01014	gene	corC_2
+FOHFCOLO_01015	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+FOHFCOLO_01015	gene	gyrA
+FOHFCOLO_01016	CDS	hypothetical protein
+FOHFCOLO_01016	gene
+FOHFCOLO_01017	CDS	hypothetical protein
+FOHFCOLO_01017	gene
+FOHFCOLO_01018	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+FOHFCOLO_01018	gene	draG
+FOHFCOLO_01019	CDS	hypothetical protein
+FOHFCOLO_01019	gene
+FOHFCOLO_01020	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+FOHFCOLO_01020	gene	ywaC
+FOHFCOLO_01021	CDS	tcrA	Transcriptional regulatory protein TcrA
+FOHFCOLO_01021	gene	tcrA
+FOHFCOLO_01022	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+FOHFCOLO_01022	gene	phoR_1
+FOHFCOLO_01023	CDS	hypothetical protein
+FOHFCOLO_01023	gene
+FOHFCOLO_01024	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+FOHFCOLO_01024	gene	guaA
+FOHFCOLO_01025	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+FOHFCOLO_01025	gene	pyrE_2
+FOHFCOLO_01026	CDS	hypothetical protein
+FOHFCOLO_01026	gene
+FOHFCOLO_01027	CDS	hypothetical protein
+FOHFCOLO_01027	gene
+FOHFCOLO_01028	CDS	hypothetical protein
+FOHFCOLO_01028	gene
+FOHFCOLO_01029	CDS	hypothetical protein
+FOHFCOLO_01029	gene
+FOHFCOLO_01030	CDS	hypothetical protein
+FOHFCOLO_01030	gene
+FOHFCOLO_01031	CDS	hypothetical protein
+FOHFCOLO_01031	gene
+FOHFCOLO_01032	CDS	hypothetical protein
+FOHFCOLO_01032	gene
+FOHFCOLO_01033	CDS	hypothetical protein
+FOHFCOLO_01033	gene
+FOHFCOLO_01034	CDS	hypothetical protein
+FOHFCOLO_01034	gene
+FOHFCOLO_01035	CDS	hypothetical protein
+FOHFCOLO_01035	gene
+FOHFCOLO_01036	CDS	hypothetical protein
+FOHFCOLO_01036	gene
+FOHFCOLO_01037	CDS	hypothetical protein
+FOHFCOLO_01037	gene
+FOHFCOLO_01038	CDS	hypothetical protein
+FOHFCOLO_01038	gene
+FOHFCOLO_01039	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+FOHFCOLO_01039	gene	rclA
+FOHFCOLO_01040	CDS	hypothetical protein
+FOHFCOLO_01040	gene
+FOHFCOLO_01041	CDS	hypothetical protein
+FOHFCOLO_01041	gene
+FOHFCOLO_01042	CDS	hypothetical protein
+FOHFCOLO_01042	gene
+FOHFCOLO_01043	CDS	hypothetical protein
+FOHFCOLO_01043	gene
+FOHFCOLO_01044	CDS	pspA_2	3.1.3.3	Phosphoserine phosphatase 1
+FOHFCOLO_01044	gene	pspA_2
+FOHFCOLO_01045	CDS	cobD_1	4.1.1.81	Threonine-phosphate decarboxylase
+FOHFCOLO_01045	gene	cobD_1
+FOHFCOLO_01046	CDS	pduX	2.7.1.177	L-threonine kinase
+FOHFCOLO_01046	gene	pduX
+FOHFCOLO_01047	CDS	cobS	2.7.8.26	Adenosylcobinamide-GDP ribazoletransferase
+FOHFCOLO_01047	gene	cobS
+FOHFCOLO_01048	CDS	cobD_2	Cobalamin biosynthesis protein CobD
+FOHFCOLO_01048	gene	cobD_2
+FOHFCOLO_01049	CDS	cobQ	Cobyric acid synthase
+FOHFCOLO_01049	gene	cobQ
+FOHFCOLO_01050	CDS	hypothetical protein
+FOHFCOLO_01050	gene
+FOHFCOLO_01051	CDS	comM	Competence protein ComM
+FOHFCOLO_01051	gene	comM
+FOHFCOLO_01052	CDS	dprA	DNA processing protein DprA
+FOHFCOLO_01052	gene	dprA
+FOHFCOLO_01053	CDS	hypothetical protein
+FOHFCOLO_01053	gene
+FOHFCOLO_01054	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+FOHFCOLO_01054	gene	deoD
+FOHFCOLO_01055	CDS	hypothetical protein
+FOHFCOLO_01055	gene
+FOHFCOLO_01056	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+FOHFCOLO_01056	gene	ileS
+FOHFCOLO_01057	CDS	hypothetical protein
+FOHFCOLO_01057	gene
+FOHFCOLO_01058	CDS	yeeO	putative FMN/FAD exporter YeeO
+FOHFCOLO_01058	gene	yeeO
+FOHFCOLO_01059	CDS	hypothetical protein
+FOHFCOLO_01059	gene
+FOHFCOLO_01060	tRNA	tRNA-Arg(acg)
+FOHFCOLO_01060	gene
+FOHFCOLO_01061	tRNA	tRNA-Trp(cca)
+FOHFCOLO_01061	gene
+FOHFCOLO_01062	CDS	dnaA	Chromosomal replication initiator protein DnaA
+FOHFCOLO_01062	gene	dnaA
+FOHFCOLO_01063	tRNA	tRNA-Glu(ctc)
+FOHFCOLO_01063	gene
+FOHFCOLO_01064	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+FOHFCOLO_01064	gene	coaX
+FOHFCOLO_01065	CDS	bioY_2	Biotin transporter BioY
+FOHFCOLO_01065	gene	bioY_2
+FOHFCOLO_01066	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+FOHFCOLO_01066	gene	birA
+FOHFCOLO_01067	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+FOHFCOLO_01067	gene	clpY
+FOHFCOLO_01068	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+FOHFCOLO_01068	gene	hslV
+FOHFCOLO_01069	CDS	hypothetical protein
+FOHFCOLO_01069	gene
+FOHFCOLO_01070	CDS	hypothetical protein
+FOHFCOLO_01070	gene
+FOHFCOLO_01071	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+FOHFCOLO_01071	gene	apbE_2
+FOHFCOLO_01072	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+FOHFCOLO_01072	gene	frdB
+FOHFCOLO_01073	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+FOHFCOLO_01073	gene	frdA
+FOHFCOLO_01074	CDS	hypothetical protein
+FOHFCOLO_01074	gene
+FOHFCOLO_01075	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+FOHFCOLO_01075	gene	gsiD_2
+FOHFCOLO_01076	CDS	nikB_3	Nickel transport system permease protein NikB
+FOHFCOLO_01076	gene	nikB_3
+FOHFCOLO_01077	CDS	gsiB	Glutathione-binding protein GsiB
+FOHFCOLO_01077	gene	gsiB
+FOHFCOLO_01078	CDS	fcuA_1	Ferrichrome receptor FcuA
+FOHFCOLO_01078	gene	fcuA_1
+FOHFCOLO_01079	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+FOHFCOLO_01079	gene	pcrA
+FOHFCOLO_01080	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+FOHFCOLO_01080	gene	ppaC
+FOHFCOLO_01081	CDS	bepE	Efflux pump membrane transporter BepE
+FOHFCOLO_01081	gene	bepE
+FOHFCOLO_01082	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+FOHFCOLO_01082	gene	dagK
+FOHFCOLO_01083	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+FOHFCOLO_01083	gene	dctM
+FOHFCOLO_01084	CDS	hypothetical protein
+FOHFCOLO_01084	gene
+FOHFCOLO_01085	CDS	hypothetical protein
+FOHFCOLO_01085	gene
+FOHFCOLO_01086	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+FOHFCOLO_01086	gene	potA_2
+FOHFCOLO_01087	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+FOHFCOLO_01087	gene	potB
+FOHFCOLO_01088	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+FOHFCOLO_01088	gene	ydcV
+FOHFCOLO_01089	CDS	inhA	4.2.1.103	Isonitrile hydratase
+FOHFCOLO_01089	gene	inhA
+FOHFCOLO_01090	CDS	hypothetical protein
+FOHFCOLO_01090	gene
+FOHFCOLO_01091	CDS	era_2	GTPase Era
+FOHFCOLO_01091	gene	era_2
+FOHFCOLO_01092	CDS	hypothetical protein
+FOHFCOLO_01092	gene
+FOHFCOLO_01093	CDS	hypothetical protein
+FOHFCOLO_01093	gene
+FOHFCOLO_01094	CDS	hypothetical protein
+FOHFCOLO_01094	gene
+FOHFCOLO_01095	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+FOHFCOLO_01095	gene	abgB
+FOHFCOLO_01096	CDS	pucK	Uric acid permease PucK
+FOHFCOLO_01096	gene	pucK
+FOHFCOLO_01097	CDS	pepT	3.4.11.4	Peptidase T
+FOHFCOLO_01097	gene	pepT
+FOHFCOLO_01098	CDS	dinB	2.7.7.7	DNA polymerase IV
+FOHFCOLO_01098	gene	dinB
+FOHFCOLO_01099	CDS	hypothetical protein
+FOHFCOLO_01099	gene
+FOHFCOLO_01100	CDS	sdpR	Transcriptional repressor SdpR
+FOHFCOLO_01100	gene	sdpR
+FOHFCOLO_01101	CDS	hypothetical protein
+FOHFCOLO_01101	gene
+FOHFCOLO_01102	CDS	hypothetical protein
+FOHFCOLO_01102	gene
+FOHFCOLO_01103	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+FOHFCOLO_01103	gene
+FOHFCOLO_01104	CDS	hypothetical protein
+FOHFCOLO_01104	gene
+FOHFCOLO_01105	CDS	lptD_2	LPS-assembly protein LptD
+FOHFCOLO_01105	gene	lptD_2
+FOHFCOLO_01106	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+FOHFCOLO_01106	gene	lptB
+FOHFCOLO_01107	CDS	hypothetical protein
+FOHFCOLO_01107	gene
+FOHFCOLO_01108	tmRNA	ssrA	transfer-messenger RNA, SsrA
+FOHFCOLO_01108	gene	ssrA
+FOHFCOLO_01109	CDS	3.4.11.-	putative aminopeptidase
+FOHFCOLO_01109	gene
+FOHFCOLO_01110	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+FOHFCOLO_01110	gene	rluD_2
+FOHFCOLO_01111	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+FOHFCOLO_01111	gene	lspA
+FOHFCOLO_01112	CDS	yocH_2	Cell wall-binding protein YocH
+FOHFCOLO_01112	gene	yocH_2
+FOHFCOLO_01113	CDS	ppk	2.7.4.1	Polyphosphate kinase
+FOHFCOLO_01113	gene	ppk
+FOHFCOLO_01114	CDS	hypothetical protein
+FOHFCOLO_01114	gene
+FOHFCOLO_01115	tRNA	tRNA-Leu(caa)
+FOHFCOLO_01115	gene
+FOHFCOLO_01116	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+FOHFCOLO_01116	gene	amaA
+FOHFCOLO_01117	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+FOHFCOLO_01117	gene	cshE
+FOHFCOLO_01118	CDS	hypothetical protein
+FOHFCOLO_01118	gene
+FOHFCOLO_01119	CDS	hypothetical protein
+FOHFCOLO_01119	gene
+FOHFCOLO_01120	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+FOHFCOLO_01120	gene	purF_2
+FOHFCOLO_01121	CDS	hypothetical protein
+FOHFCOLO_01121	gene
+FOHFCOLO_01122	CDS	hypothetical protein
+FOHFCOLO_01122	gene
+FOHFCOLO_01123	CDS	putative transporter
+FOHFCOLO_01123	gene
+FOHFCOLO_01124	CDS	hypothetical protein
+FOHFCOLO_01124	gene
+FOHFCOLO_01125	CDS	hypothetical protein
+FOHFCOLO_01125	gene
+FOHFCOLO_01126	CDS	hypothetical protein
+FOHFCOLO_01126	gene
+FOHFCOLO_01127	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+FOHFCOLO_01127	gene	nadE
+FOHFCOLO_01128	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+FOHFCOLO_01128	gene	cshA
+FOHFCOLO_01129	tRNA	tRNA-Val(tac)
+FOHFCOLO_01129	gene
+FOHFCOLO_01130	tRNA	tRNA-Glu(ttc)
+FOHFCOLO_01130	gene
+FOHFCOLO_01131	tRNA	tRNA-Asn(gtt)
+FOHFCOLO_01131	gene
+FOHFCOLO_01132	CDS	hypothetical protein
+FOHFCOLO_01132	gene
+FOHFCOLO_01133	CDS	hypothetical protein
+FOHFCOLO_01133	gene
+FOHFCOLO_01134	CDS	hypothetical protein
+FOHFCOLO_01134	gene
+FOHFCOLO_01135	CDS	hypothetical protein
+FOHFCOLO_01135	gene
+FOHFCOLO_01136	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+FOHFCOLO_01136	gene	gloA
+FOHFCOLO_01137	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+FOHFCOLO_01137	gene	tcdA
+FOHFCOLO_01138	CDS	hypothetical protein
+FOHFCOLO_01138	gene
+FOHFCOLO_01139	CDS	hypothetical protein
+FOHFCOLO_01139	gene
+FOHFCOLO_01140	CDS	hypothetical protein
+FOHFCOLO_01140	gene
+FOHFCOLO_01141	CDS	hypothetical protein
+FOHFCOLO_01141	gene
+FOHFCOLO_01142	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+FOHFCOLO_01142	gene	nrdZ
+FOHFCOLO_01143	CDS	adh	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+FOHFCOLO_01143	gene	adh
+FOHFCOLO_01144	CDS	por	1.2.7.1	Pyruvate synthase
+FOHFCOLO_01144	gene	por
+FOHFCOLO_01145	CDS	hypothetical protein
+FOHFCOLO_01145	gene
+FOHFCOLO_01146	CDS	btuB_3	Vitamin B12 transporter BtuB
+FOHFCOLO_01146	gene	btuB_3
+FOHFCOLO_01147	CDS	rplL	50S ribosomal protein L7/L12
+FOHFCOLO_01147	gene	rplL
+FOHFCOLO_01148	CDS	rplJ	50S ribosomal protein L10
+FOHFCOLO_01148	gene	rplJ
+FOHFCOLO_01149	CDS	hypothetical protein
+FOHFCOLO_01149	gene
+FOHFCOLO_01150	CDS	slpA_1	S-layer protein SlpA
+FOHFCOLO_01150	gene	slpA_1
+FOHFCOLO_01151	CDS	hypothetical protein
+FOHFCOLO_01151	gene
+FOHFCOLO_01152	CDS	ziaR	Transcriptional repressor SmtB 
+FOHFCOLO_01152	gene	ziaR
+FOHFCOLO_01153	CDS	fbiB_1	6.3.2.31	Coenzyme F420:L-glutamate ligase
+FOHFCOLO_01153	gene	fbiB_1
+FOHFCOLO_01154	CDS	fbiB_2	6.3.2.31	Coenzyme F420:L-glutamate ligase
+FOHFCOLO_01154	gene	fbiB_2
+FOHFCOLO_01155	CDS	Oxalate-binding protein
+FOHFCOLO_01155	gene
+FOHFCOLO_01156	CDS	hypothetical protein
+FOHFCOLO_01156	gene
+FOHFCOLO_01157	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+FOHFCOLO_01157	gene	yfkO
+FOHFCOLO_01158	CDS	hypothetical protein
+FOHFCOLO_01158	gene
+FOHFCOLO_01159	CDS	ywlF	5.3.1.-	Putative sugar phosphate isomerase YwlF
+FOHFCOLO_01159	gene	ywlF
+FOHFCOLO_01160	CDS	ywlC	2.7.7.87	Threonylcarbamoyl-AMP synthase
+FOHFCOLO_01160	gene	ywlC
+FOHFCOLO_01161	CDS	prmC	2.1.1.297	Release factor glutamine methyltransferase
+FOHFCOLO_01161	gene	prmC
+FOHFCOLO_01162	CDS	prfA	Peptide chain release factor 1
+FOHFCOLO_01162	gene	prfA
+FOHFCOLO_01163	CDS	hypothetical protein
+FOHFCOLO_01163	gene
+FOHFCOLO_01164	CDS	hypothetical protein
+FOHFCOLO_01164	gene
+FOHFCOLO_01165	CDS	lolD	3.6.3.-	Lipoprotein-releasing system ATP-binding protein LolD
+FOHFCOLO_01165	gene	lolD
+FOHFCOLO_01166	CDS	hypothetical protein
+FOHFCOLO_01166	gene
+FOHFCOLO_01167	CDS	mtnP	2.4.2.1	S-methyl-5'-thioadenosine phosphorylase
+FOHFCOLO_01167	gene	mtnP
+FOHFCOLO_01168	CDS	mtnA	5.3.1.23	Methylthioribose-1-phosphate isomerase
+FOHFCOLO_01168	gene	mtnA
+FOHFCOLO_01169	CDS	ahcY	3.3.1.1	Adenosylhomocysteinase
+FOHFCOLO_01169	gene	ahcY
+FOHFCOLO_01170	CDS	mtaD	3.5.4.28	5-methylthioadenosine/S-adenosylhomocysteine deaminase
+FOHFCOLO_01170	gene	mtaD
+FOHFCOLO_01171	CDS	xerD	Tyrosine recombinase XerD
+FOHFCOLO_01171	gene	xerD
+FOHFCOLO_01172	CDS	hypothetical protein
+FOHFCOLO_01172	gene
+FOHFCOLO_01173	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+FOHFCOLO_01173	gene	purE_2
+FOHFCOLO_01174	CDS	hypothetical protein
+FOHFCOLO_01174	gene
+FOHFCOLO_01175	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+FOHFCOLO_01175	gene	lpxC
+FOHFCOLO_01176	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+FOHFCOLO_01176	gene	fabZ
+FOHFCOLO_01177	CDS	ddlB	6.3.2.4	D-alanine--D-alanine ligase B
+FOHFCOLO_01177	gene	ddlB
+FOHFCOLO_01178	CDS	murC	6.3.2.8	UDP-N-acetylmuramate--L-alanine ligase
+FOHFCOLO_01178	gene	murC
+FOHFCOLO_01179	CDS	murG	2.4.1.227	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+FOHFCOLO_01179	gene	murG
+FOHFCOLO_01180	CDS	murD	6.3.2.9	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+FOHFCOLO_01180	gene	murD
+FOHFCOLO_01181	CDS	mraY	2.7.8.13	Phospho-N-acetylmuramoyl-pentapeptide-transferase
+FOHFCOLO_01181	gene	mraY
+FOHFCOLO_01182	CDS	ligA	6.5.1.2	DNA ligase
+FOHFCOLO_01182	gene	ligA
+FOHFCOLO_01183	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+FOHFCOLO_01183	gene	gatC
+FOHFCOLO_01184	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+FOHFCOLO_01184	gene	gatA
+FOHFCOLO_01185	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+FOHFCOLO_01185	gene	gatB
+FOHFCOLO_01186	CDS	hypothetical protein
+FOHFCOLO_01186	gene
+FOHFCOLO_01187	CDS	btuB_4	Vitamin B12 transporter BtuB
+FOHFCOLO_01187	gene	btuB_4
+FOHFCOLO_01188	CDS	hypothetical protein
+FOHFCOLO_01188	gene
+FOHFCOLO_01189	CDS	hypothetical protein
+FOHFCOLO_01189	gene
+FOHFCOLO_01190	CDS	hypothetical protein
+FOHFCOLO_01190	gene
+FOHFCOLO_01191	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+FOHFCOLO_01191	gene	trmL
+FOHFCOLO_01192	CDS	hypothetical protein
+FOHFCOLO_01192	gene
+FOHFCOLO_01193	CDS	rplS	50S ribosomal protein L19
+FOHFCOLO_01193	gene	rplS
+FOHFCOLO_01194	CDS	sigA_1	RNA polymerase sigma factor SigA
+FOHFCOLO_01194	gene	sigA_1
+FOHFCOLO_01195	tRNA	tRNA-Arg(tct)
+FOHFCOLO_01195	gene
+FOHFCOLO_01196	tRNA	tRNA-Pro(tgg)
+FOHFCOLO_01196	gene
+FOHFCOLO_01197	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+FOHFCOLO_01197	gene	yqgF
+FOHFCOLO_01198	CDS	hypothetical protein
+FOHFCOLO_01198	gene
+FOHFCOLO_01199	CDS	obg	3.6.5.-	GTPase Obg
+FOHFCOLO_01199	gene	obg
+FOHFCOLO_01200	CDS	yhbY	RNA-binding protein YhbY
+FOHFCOLO_01200	gene	yhbY
+FOHFCOLO_01201	CDS	proB	2.7.2.11	Glutamate 5-kinase
+FOHFCOLO_01201	gene	proB
+FOHFCOLO_01202	CDS	nadD	2.7.7.18	putative nicotinate-nucleotide adenylyltransferase
+FOHFCOLO_01202	gene	nadD
+FOHFCOLO_01203	CDS	hypothetical protein
+FOHFCOLO_01203	gene
+FOHFCOLO_01204	CDS	hypothetical protein
+FOHFCOLO_01204	gene
+FOHFCOLO_01205	CDS	hypothetical protein
+FOHFCOLO_01205	gene
+FOHFCOLO_01206	CDS	hypothetical protein
+FOHFCOLO_01206	gene
+FOHFCOLO_01207	CDS	hypothetical protein
+FOHFCOLO_01207	gene
+FOHFCOLO_01208	CDS	hypothetical protein
+FOHFCOLO_01208	gene
+FOHFCOLO_01209	CDS	hypothetical protein
+FOHFCOLO_01209	gene
+FOHFCOLO_01210	CDS	cat1	2.8.3.-	Succinyl-CoA:coenzyme A transferase
+FOHFCOLO_01210	gene	cat1
+FOHFCOLO_01211	CDS	hypothetical protein
+FOHFCOLO_01211	gene
+FOHFCOLO_01212	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+FOHFCOLO_01212	gene	tcyC
+FOHFCOLO_01213	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+FOHFCOLO_01213	gene	tcyL_1
+FOHFCOLO_01214	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+FOHFCOLO_01214	gene	tcyL_2
+FOHFCOLO_01215	CDS	dnaJ_1	Chaperone protein DnaJ
+FOHFCOLO_01215	gene	dnaJ_1
+FOHFCOLO_01216	CDS	yhaI	Inner membrane protein YhaI
+FOHFCOLO_01216	gene	yhaI
+FOHFCOLO_01217	CDS	hypothetical protein
+FOHFCOLO_01217	gene
+FOHFCOLO_01218	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+FOHFCOLO_01218	gene	msrAB_1
+FOHFCOLO_01219	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+FOHFCOLO_01219	gene	msrAB_2
+FOHFCOLO_01220	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+FOHFCOLO_01220	gene	dsbD
+FOHFCOLO_01221	CDS	scpA_2	Segregation and condensation protein A
+FOHFCOLO_01221	gene	scpA_2
+FOHFCOLO_01222	CDS	scpB	Segregation and condensation protein B
+FOHFCOLO_01222	gene	scpB
+FOHFCOLO_01223	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+FOHFCOLO_01223	gene	rluB
+FOHFCOLO_01224	CDS	pfeA	Ferric enterobactin receptor
+FOHFCOLO_01224	gene	pfeA
+FOHFCOLO_01225	CDS	hypothetical protein
+FOHFCOLO_01225	gene
+FOHFCOLO_01226	CDS	hypothetical protein
+FOHFCOLO_01226	gene
+FOHFCOLO_01227	CDS	hypothetical protein
+FOHFCOLO_01227	gene
+FOHFCOLO_01228	CDS	hypothetical protein
+FOHFCOLO_01228	gene
+FOHFCOLO_01229	CDS	hypothetical protein
+FOHFCOLO_01229	gene
+FOHFCOLO_01230	CDS	hypothetical protein
+FOHFCOLO_01230	gene
+FOHFCOLO_01231	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+FOHFCOLO_01231	gene	livF
+FOHFCOLO_01232	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+FOHFCOLO_01232	gene	opuBA_2
+FOHFCOLO_01233	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+FOHFCOLO_01233	gene	guaB_2
+FOHFCOLO_01234	CDS	slpA_2	S-layer protein SlpA
+FOHFCOLO_01234	gene	slpA_2
+FOHFCOLO_01235	CDS	dapL	2.6.1.83	LL-diaminopimelate aminotransferase
+FOHFCOLO_01235	gene	dapL
+FOHFCOLO_01236	CDS	ychF	Ribosome-binding ATPase YchF
+FOHFCOLO_01236	gene	ychF
+FOHFCOLO_01237	CDS	sfsA	Sugar fermentation stimulation protein A
+FOHFCOLO_01237	gene	sfsA
+FOHFCOLO_01238	CDS	sigA_2	RNA polymerase sigma factor SigA
+FOHFCOLO_01238	gene	sigA_2
+FOHFCOLO_01239	CDS	dnaG	2.7.7.-	DNA primase
+FOHFCOLO_01239	gene	dnaG
+FOHFCOLO_01240	CDS	hypothetical protein
+FOHFCOLO_01240	gene
+FOHFCOLO_01241	CDS	pccB	6.4.1.3	Propionyl-CoA carboxylase beta chain
+FOHFCOLO_01241	gene	pccB
+FOHFCOLO_01242	CDS	hypothetical protein
+FOHFCOLO_01242	gene
+FOHFCOLO_01243	CDS	3.6.-.-	putative GTPase
+FOHFCOLO_01243	gene
+FOHFCOLO_01244	CDS	scpA_3	5.4.99.2	Methylmalonyl-CoA mutase
+FOHFCOLO_01244	gene	scpA_3
+FOHFCOLO_01245	CDS	mutB_3	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+FOHFCOLO_01245	gene	mutB_3
+FOHFCOLO_01246	CDS	hypothetical protein
+FOHFCOLO_01246	gene
+FOHFCOLO_01247	CDS	mta	HTH-type transcriptional activator mta
+FOHFCOLO_01247	gene	mta
+FOHFCOLO_01248	CDS	hypothetical protein
+FOHFCOLO_01248	gene
+FOHFCOLO_01249	CDS	glf	5.4.99.9	UDP-galactopyranose mutase
+FOHFCOLO_01249	gene	glf
+FOHFCOLO_01250	CDS	hypothetical protein
+FOHFCOLO_01250	gene
+FOHFCOLO_01251	CDS	hypothetical protein
+FOHFCOLO_01251	gene
+FOHFCOLO_01252	CDS	hypothetical protein
+FOHFCOLO_01252	gene
+FOHFCOLO_01253	CDS	hypothetical protein
+FOHFCOLO_01253	gene
+FOHFCOLO_01254	CDS	hypothetical protein
+FOHFCOLO_01254	gene
+FOHFCOLO_01255	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+FOHFCOLO_01255	gene	mggB
+FOHFCOLO_01256	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+FOHFCOLO_01256	gene
+FOHFCOLO_01257	CDS	hypothetical protein
+FOHFCOLO_01257	gene
+FOHFCOLO_01258	CDS	hypothetical protein
+FOHFCOLO_01258	gene
+FOHFCOLO_01259	CDS	hypothetical protein
+FOHFCOLO_01259	gene
+FOHFCOLO_01260	CDS	aroL	2.7.1.71	Shikimate kinase 2
+FOHFCOLO_01260	gene	aroL
+FOHFCOLO_01261	CDS	hypothetical protein
+FOHFCOLO_01261	gene
+FOHFCOLO_01262	CDS	hypothetical protein
+FOHFCOLO_01262	gene
+FOHFCOLO_01263	CDS	hypothetical protein
+FOHFCOLO_01263	gene
+FOHFCOLO_01264	CDS	hypothetical protein
+FOHFCOLO_01264	gene
+FOHFCOLO_01265	CDS	recF	DNA replication and repair protein RecF
+FOHFCOLO_01265	gene	recF
+FOHFCOLO_01266	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+FOHFCOLO_01266	gene	pyrB
+FOHFCOLO_01267	CDS	hypothetical protein
+FOHFCOLO_01267	gene
+FOHFCOLO_01268	CDS	hypothetical protein
+FOHFCOLO_01268	gene
+FOHFCOLO_01269	CDS	hypothetical protein
+FOHFCOLO_01269	gene
+FOHFCOLO_01270	CDS	hypothetical protein
+FOHFCOLO_01270	gene
+FOHFCOLO_01271	CDS	hypothetical protein
+FOHFCOLO_01271	gene
+FOHFCOLO_01272	CDS	hypothetical protein
+FOHFCOLO_01272	gene
+FOHFCOLO_01273	CDS	hypothetical protein
+FOHFCOLO_01273	gene
+FOHFCOLO_01274	CDS	hypothetical protein
+FOHFCOLO_01274	gene
+FOHFCOLO_01275	CDS	hypothetical protein
+FOHFCOLO_01275	gene
+FOHFCOLO_01276	CDS	Putative prophage phiRv2 integrase
+FOHFCOLO_01276	gene
+FOHFCOLO_01277	CDS	hypothetical protein
+FOHFCOLO_01277	gene
+FOHFCOLO_01278	CDS	hypothetical protein
+FOHFCOLO_01278	gene
+FOHFCOLO_01279	CDS	hypothetical protein
+FOHFCOLO_01279	gene
+FOHFCOLO_01280	CDS	hypothetical protein
+FOHFCOLO_01280	gene
+FOHFCOLO_01281	CDS	hypothetical protein
+FOHFCOLO_01281	gene
+FOHFCOLO_01282	CDS	hypothetical protein
+FOHFCOLO_01282	gene
+FOHFCOLO_01283	CDS	tfdR	HTH-type transcriptional regulator TdfR
+FOHFCOLO_01283	gene	tfdR
+FOHFCOLO_01284	CDS	hypothetical protein
+FOHFCOLO_01284	gene
+FOHFCOLO_01285	CDS	hypothetical protein
+FOHFCOLO_01285	gene
+FOHFCOLO_01286	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+FOHFCOLO_01286	gene	msrA
+FOHFCOLO_01287	CDS	argK_2	3.6.5.-	GTPase ArgK
+FOHFCOLO_01287	gene	argK_2
+FOHFCOLO_01288	CDS	hypothetical protein
+FOHFCOLO_01288	gene
+FOHFCOLO_01289	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+FOHFCOLO_01289	gene	gabR
+FOHFCOLO_01290	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+FOHFCOLO_01290	gene	lpxA
+FOHFCOLO_01291	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+FOHFCOLO_01291	gene	fabG
+FOHFCOLO_01292	CDS	acpP	Acyl carrier protein
+FOHFCOLO_01292	gene	acpP
+FOHFCOLO_01293	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+FOHFCOLO_01293	gene	fabF
+FOHFCOLO_01294	CDS	rnc	3.1.26.3	Ribonuclease 3
+FOHFCOLO_01294	gene	rnc
+FOHFCOLO_01295	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+FOHFCOLO_01295	gene	menI
+FOHFCOLO_01296	CDS	btuB_5	Vitamin B12 transporter BtuB
+FOHFCOLO_01296	gene	btuB_5
+FOHFCOLO_01297	CDS	hypothetical protein
+FOHFCOLO_01297	gene
+FOHFCOLO_01298	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+FOHFCOLO_01298	gene	znuC_2
+FOHFCOLO_01299	CDS	mntB_1	Manganese transport system membrane protein MntB
+FOHFCOLO_01299	gene	mntB_1
+FOHFCOLO_01300	CDS	mntB_2	Manganese transport system membrane protein MntB
+FOHFCOLO_01300	gene	mntB_2
+FOHFCOLO_01301	CDS	hypothetical protein
+FOHFCOLO_01301	gene
+FOHFCOLO_01302	CDS	rpsG	30S ribosomal protein S7
+FOHFCOLO_01302	gene	rpsG
+FOHFCOLO_01303	CDS	rpsL	30S ribosomal protein S12
+FOHFCOLO_01303	gene	rpsL
+FOHFCOLO_01304	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+FOHFCOLO_01304	gene	rplGB
+FOHFCOLO_01305	CDS	eno	4.2.1.11	Enolase
+FOHFCOLO_01305	gene	eno
+FOHFCOLO_01306	CDS	arlR	Response regulator ArlR
+FOHFCOLO_01306	gene	arlR
+FOHFCOLO_01307	CDS	rnmV	3.1.26.8	Ribonuclease M5
+FOHFCOLO_01307	gene	rnmV
+FOHFCOLO_01308	CDS	putP	High-affinity proline transporter PutP
+FOHFCOLO_01308	gene	putP
+FOHFCOLO_01309	CDS	GTP cyclohydrolase 1 type 2 
+FOHFCOLO_01309	gene
+FOHFCOLO_01310	CDS	trmK	2.1.1.217	tRNA (adenine(22)-N(1))-methyltransferase
+FOHFCOLO_01310	gene	trmK
+FOHFCOLO_01311	tRNA	tRNA-Met(cat)
+FOHFCOLO_01311	gene
+FOHFCOLO_01312	CDS	htrA	Putative serine protease HtrA
+FOHFCOLO_01312	gene	htrA
+FOHFCOLO_01313	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+FOHFCOLO_01313	gene	rlmH
+FOHFCOLO_01314	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+FOHFCOLO_01314	gene	guaB_3
+FOHFCOLO_01315	CDS	hypothetical protein
+FOHFCOLO_01315	gene
+FOHFCOLO_01316	CDS	hypothetical protein
+FOHFCOLO_01316	gene
+FOHFCOLO_01317	CDS	cas1	3.1.-.-	CRISPR-associated endonuclease Cas1
+FOHFCOLO_01317	gene	cas1
+FOHFCOLO_01318	CDS	hypothetical protein
+FOHFCOLO_01318	gene
+FOHFCOLO_01319	CDS	ffh	Signal recognition particle protein
+FOHFCOLO_01319	gene	ffh
+FOHFCOLO_01320	CDS	rpsP	30S ribosomal protein S16
+FOHFCOLO_01320	gene	rpsP
+FOHFCOLO_01321	CDS	hypothetical protein
+FOHFCOLO_01321	gene
+FOHFCOLO_01322	CDS	hypothetical protein
+FOHFCOLO_01322	gene
+FOHFCOLO_01323	CDS	hypothetical protein
+FOHFCOLO_01323	gene
+FOHFCOLO_01324	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+FOHFCOLO_01324	gene	potA_3
+FOHFCOLO_01325	CDS	futA1_2	Iron uptake protein A1
+FOHFCOLO_01325	gene	futA1_2
+FOHFCOLO_01326	CDS	hypothetical protein
+FOHFCOLO_01326	gene
+FOHFCOLO_01327	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+FOHFCOLO_01327	gene	cbiD
+FOHFCOLO_01328	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+FOHFCOLO_01328	gene	cbiE
+FOHFCOLO_01329	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+FOHFCOLO_01329	gene	cbiT
+FOHFCOLO_01330	CDS	hypothetical protein
+FOHFCOLO_01330	gene
+FOHFCOLO_01331	CDS	xkdM	Phage-like element PBSX protein XkdM
+FOHFCOLO_01331	gene	xkdM
+FOHFCOLO_01332	CDS	hypothetical protein
+FOHFCOLO_01332	gene
+FOHFCOLO_01333	CDS	hypothetical protein
+FOHFCOLO_01333	gene
+FOHFCOLO_01334	CDS	Barstar
+FOHFCOLO_01334	gene
+FOHFCOLO_01335	CDS	3.1.27.-	Ribonuclease
+FOHFCOLO_01335	gene
+FOHFCOLO_01336	CDS	hypothetical protein
+FOHFCOLO_01336	gene
+FOHFCOLO_01337	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+FOHFCOLO_01337	gene	eptC_2
+FOHFCOLO_01338	CDS	hypothetical protein
+FOHFCOLO_01338	gene
+FOHFCOLO_01339	CDS	hypothetical protein
+FOHFCOLO_01339	gene
+FOHFCOLO_01340	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+FOHFCOLO_01340	gene	gdpP
+FOHFCOLO_01341	CDS	rplI	50S ribosomal protein L9
+FOHFCOLO_01341	gene	rplI
+FOHFCOLO_01342	CDS	hypothetical protein
+FOHFCOLO_01342	gene
+FOHFCOLO_01343	CDS	alsT_3	Amino-acid carrier protein AlsT
+FOHFCOLO_01343	gene	alsT_3
+FOHFCOLO_01344	CDS	hypothetical protein
+FOHFCOLO_01344	gene
+FOHFCOLO_01345	CDS	yhaO	putative metallophosphoesterase YhaO
+FOHFCOLO_01345	gene	yhaO
+FOHFCOLO_01346	CDS	hypothetical protein
+FOHFCOLO_01346	gene
+FOHFCOLO_01347	CDS	melR	Melibiose operon regulatory protein
+FOHFCOLO_01347	gene	melR
+FOHFCOLO_01348	CDS	gltP	Proton/glutamate-aspartate symporter
+FOHFCOLO_01348	gene	gltP
+FOHFCOLO_01349	CDS	hypothetical protein
+FOHFCOLO_01349	gene
+FOHFCOLO_01350	CDS	hypothetical protein
+FOHFCOLO_01350	gene
+FOHFCOLO_01351	CDS	hypothetical protein
+FOHFCOLO_01351	gene
+FOHFCOLO_01352	CDS	hypothetical protein
+FOHFCOLO_01352	gene
+FOHFCOLO_01353	CDS	flr	Flavoredoxin
+FOHFCOLO_01353	gene	flr
+FOHFCOLO_01354	CDS	hypothetical protein
+FOHFCOLO_01354	gene
+FOHFCOLO_01355	CDS	yidC2	Membrane protein insertase YidC 2
+FOHFCOLO_01355	gene	yidC2
+FOHFCOLO_01356	CDS	yidD	Putative membrane protein insertion efficiency factor
+FOHFCOLO_01356	gene	yidD
+FOHFCOLO_01357	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+FOHFCOLO_01357	gene	rnpA
+FOHFCOLO_01358	CDS	rpmH	50S ribosomal protein L34
+FOHFCOLO_01358	gene	rpmH
+FOHFCOLO_01359	CDS	hypothetical protein
+FOHFCOLO_01359	gene
+FOHFCOLO_01360	CDS	hypothetical protein
+FOHFCOLO_01360	gene
+FOHFCOLO_01361	CDS	prn	Pertactin autotransporter
+FOHFCOLO_01361	gene	prn
+FOHFCOLO_01362	CDS	thrS	6.1.1.3	Threonine--tRNA ligase
+FOHFCOLO_01362	gene	thrS
+FOHFCOLO_01363	CDS	hypothetical protein
+FOHFCOLO_01363	gene
+FOHFCOLO_01364	CDS	infC	Translation initiation factor IF-3
+FOHFCOLO_01364	gene	infC
+FOHFCOLO_01365	CDS	rpmI	50S ribosomal protein L35
+FOHFCOLO_01365	gene	rpmI
+FOHFCOLO_01366	CDS	rplT	50S ribosomal protein L20
+FOHFCOLO_01366	gene	rplT
+FOHFCOLO_01367	CDS	fba	4.1.2.13	Fructose-bisphosphate aldolase
+FOHFCOLO_01367	gene	fba
+FOHFCOLO_01368	CDS	hypothetical protein
+FOHFCOLO_01368	gene
+FOHFCOLO_01369	CDS	yvgN	1.1.1.-	Glyoxal reductase
+FOHFCOLO_01369	gene	yvgN
+FOHFCOLO_01370	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+FOHFCOLO_01370	gene
+FOHFCOLO_01371	CDS	hypothetical protein
+FOHFCOLO_01371	gene
+FOHFCOLO_01372	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+FOHFCOLO_01372	gene	psd
+FOHFCOLO_01373	CDS	hmuU_2	Hemin transport system permease protein HmuU
+FOHFCOLO_01373	gene	hmuU_2
+FOHFCOLO_01374	CDS	hypothetical protein
+FOHFCOLO_01374	gene
+FOHFCOLO_01375	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+FOHFCOLO_01375	gene	cadA
+FOHFCOLO_01376	CDS	hypothetical protein
+FOHFCOLO_01376	gene
+FOHFCOLO_01377	CDS	yknY_2	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+FOHFCOLO_01377	gene	yknY_2
+FOHFCOLO_01378	CDS	macA	Macrolide export protein MacA
+FOHFCOLO_01378	gene	macA
+FOHFCOLO_01379	CDS	glyA	2.1.2.1	Serine hydroxymethyltransferase
+FOHFCOLO_01379	gene	glyA
+FOHFCOLO_01380	CDS	hypothetical protein
+FOHFCOLO_01380	gene
+FOHFCOLO_01381	CDS	hypothetical protein
+FOHFCOLO_01381	gene
+FOHFCOLO_01382	CDS	hypothetical protein
+FOHFCOLO_01382	gene
+FOHFCOLO_01383	tRNA	tRNA-Ala(ggc)
+FOHFCOLO_01383	gene
+FOHFCOLO_01384	CDS	fcuA_2	Ferrichrome receptor FcuA
+FOHFCOLO_01384	gene	fcuA_2
+FOHFCOLO_01385	CDS	hypothetical protein
+FOHFCOLO_01385	gene
+FOHFCOLO_01386	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+FOHFCOLO_01386	gene	rsmG
+FOHFCOLO_01387	CDS	hypothetical protein
+FOHFCOLO_01387	gene
+FOHFCOLO_01388	CDS	hypothetical protein
+FOHFCOLO_01388	gene
+FOHFCOLO_01389	CDS	hypothetical protein
+FOHFCOLO_01389	gene
+FOHFCOLO_01390	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+FOHFCOLO_01390	gene	phoR_2
+FOHFCOLO_01391	CDS	hypothetical protein
+FOHFCOLO_01391	gene
+FOHFCOLO_01392	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+FOHFCOLO_01392	gene	rsuA
+FOHFCOLO_01393	CDS	regX3_2	Sensory transduction protein regX3
+FOHFCOLO_01393	gene	regX3_2
+FOHFCOLO_01394	CDS	acoA	1.1.1.-	Acetoin:2,6-dichlorophenolindophenol oxidoreductase subunit alpha
+FOHFCOLO_01394	gene	acoA
+FOHFCOLO_01395	CDS	bfmBAB	1.2.4.4	2-oxoisovalerate dehydrogenase subunit beta
+FOHFCOLO_01395	gene	bfmBAB
+FOHFCOLO_01396	CDS	ttuB	Putative tartrate transporter
+FOHFCOLO_01396	gene	ttuB
+FOHFCOLO_01397	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+FOHFCOLO_01397	gene	yddA
+FOHFCOLO_01398	CDS	trxA_1	Thioredoxin
+FOHFCOLO_01398	gene	trxA_1
+FOHFCOLO_01399	CDS	hypothetical protein
+FOHFCOLO_01399	gene
+FOHFCOLO_01400	CDS	hypothetical protein
+FOHFCOLO_01400	gene
+FOHFCOLO_01401	tRNA	tRNA-Arg(cct)
+FOHFCOLO_01401	gene
+FOHFCOLO_01402	CDS	hypothetical protein
+FOHFCOLO_01402	gene
+FOHFCOLO_01403	CDS	ybhS	Inner membrane transport permease YbhS
+FOHFCOLO_01403	gene	ybhS
+FOHFCOLO_01404	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+FOHFCOLO_01404	gene	ybhF
+FOHFCOLO_01405	CDS	fepC	Ferric enterobactin transport ATP-binding protein FepC
+FOHFCOLO_01405	gene	fepC
+FOHFCOLO_01406	CDS	hmuU_3	Hemin transport system permease protein HmuU
+FOHFCOLO_01406	gene	hmuU_3
+FOHFCOLO_01407	CDS	hypothetical protein
+FOHFCOLO_01407	gene
+FOHFCOLO_01408	CDS	ecfT_3	Energy-coupling factor transporter transmembrane protein EcfT
+FOHFCOLO_01408	gene	ecfT_3
+FOHFCOLO_01409	CDS	ykoD_2	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+FOHFCOLO_01409	gene	ykoD_2
+FOHFCOLO_01410	CDS	mntR	Transcriptional regulator MntR
+FOHFCOLO_01410	gene	mntR
+FOHFCOLO_01411	CDS	ypdB	Transcriptional regulatory protein YpdB
+FOHFCOLO_01411	gene	ypdB
+FOHFCOLO_01412	CDS	ypdA	2.7.13.3	Sensor histidine kinase YpdA
+FOHFCOLO_01412	gene	ypdA
+FOHFCOLO_01413	CDS	argH	4.3.2.1	Argininosuccinate lyase
+FOHFCOLO_01413	gene	argH
+FOHFCOLO_01414	CDS	hypothetical protein
+FOHFCOLO_01414	gene
+FOHFCOLO_01415	CDS	hypothetical protein
+FOHFCOLO_01415	gene
+FOHFCOLO_01416	CDS	ahpF	1.6.99.3	NADH dehydrogenase
+FOHFCOLO_01416	gene	ahpF
+FOHFCOLO_01417	CDS	nth	4.2.99.18	Endonuclease III
+FOHFCOLO_01417	gene	nth
+FOHFCOLO_01418	CDS	hypothetical protein
+FOHFCOLO_01418	gene
+FOHFCOLO_01419	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+FOHFCOLO_01419	gene	pncA
+FOHFCOLO_01420	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+FOHFCOLO_01420	gene	thiL
+FOHFCOLO_01421	CDS	exbB_2	Biopolymer transport protein ExbB
+FOHFCOLO_01421	gene	exbB_2
+FOHFCOLO_01422	CDS	exbD	Biopolymer transport protein ExbD
+FOHFCOLO_01422	gene	exbD
+FOHFCOLO_01423	CDS	hypothetical protein
+FOHFCOLO_01423	gene
+FOHFCOLO_01424	CDS	hypothetical protein
+FOHFCOLO_01424	gene
+FOHFCOLO_01425	CDS	folA	1.5.1.3	Dihydrofolate reductase
+FOHFCOLO_01425	gene	folA
+FOHFCOLO_01426	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+FOHFCOLO_01426	gene	thyA1
+FOHFCOLO_01427	CDS	hypothetical protein
+FOHFCOLO_01427	gene
+FOHFCOLO_01428	CDS	hypothetical protein
+FOHFCOLO_01428	gene
+FOHFCOLO_01429	CDS	hypothetical protein
+FOHFCOLO_01429	gene
+FOHFCOLO_01430	CDS	csy2	CRISPR-associated protein Csy2
+FOHFCOLO_01430	gene	csy2
+FOHFCOLO_01431	CDS	csy3	CRISPR-associated protein Csy3
+FOHFCOLO_01431	gene	csy3
+FOHFCOLO_01432	CDS	cas6f	3.1.-.-	CRISPR-associated endonuclease Cas6/Csy4
+FOHFCOLO_01432	gene	cas6f
+FOHFCOLO_01433	CDS	hypothetical protein
+FOHFCOLO_01433	gene
+FOHFCOLO_01434	CDS	hypothetical protein
+FOHFCOLO_01434	gene
+FOHFCOLO_01435	CDS	hypothetical protein
+FOHFCOLO_01435	gene
+FOHFCOLO_01436	CDS	hypothetical protein
+FOHFCOLO_01436	gene
+FOHFCOLO_01437	CDS	hypothetical protein
+FOHFCOLO_01437	gene
+FOHFCOLO_01438	CDS	hypothetical protein
+FOHFCOLO_01438	gene
+FOHFCOLO_01439	CDS	hypothetical protein
+FOHFCOLO_01439	gene
+FOHFCOLO_01440	CDS	patA	2.6.1.-	Putative N-acetyl-LL-diaminopimelate aminotransferase
+FOHFCOLO_01440	gene	patA
+FOHFCOLO_01441	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+FOHFCOLO_01441	gene	plsC
+FOHFCOLO_01442	CDS	cmk_2	2.7.4.25	Cytidylate kinase
+FOHFCOLO_01442	gene	cmk_2
+FOHFCOLO_01443	CDS	hypothetical protein
+FOHFCOLO_01443	gene
+FOHFCOLO_01444	CDS	macB_3	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+FOHFCOLO_01444	gene	macB_3
+FOHFCOLO_01445	CDS	acdA	1.3.99.-	Acyl-CoA dehydrogenase
+FOHFCOLO_01445	gene	acdA
+FOHFCOLO_01446	CDS	hypothetical protein
+FOHFCOLO_01446	gene
+FOHFCOLO_01447	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+FOHFCOLO_01447	gene	ispE
+FOHFCOLO_01448	CDS	hypothetical protein
+FOHFCOLO_01448	gene
+FOHFCOLO_01449	CDS	sdcS	Sodium-dependent dicarboxylate transporter SdcS
+FOHFCOLO_01449	gene	sdcS
+FOHFCOLO_01450	CDS	hypothetical protein
+FOHFCOLO_01450	gene
+FOHFCOLO_01451	CDS	dnaJ_2	Chaperone protein DnaJ
+FOHFCOLO_01451	gene	dnaJ_2
+FOHFCOLO_01452	CDS	dnaK	Chaperone protein DnaK
+FOHFCOLO_01452	gene	dnaK
+FOHFCOLO_01453	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+FOHFCOLO_01453	gene	mftC
+FOHFCOLO_01454	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+FOHFCOLO_01454	gene	cobN
+FOHFCOLO_01455	CDS	hypothetical protein
+FOHFCOLO_01455	gene
+FOHFCOLO_01456	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+FOHFCOLO_01456	gene	siaM
+FOHFCOLO_01457	CDS	hypothetical protein
+FOHFCOLO_01457	gene
+FOHFCOLO_01458	CDS	hypothetical protein
+FOHFCOLO_01458	gene
+FOHFCOLO_01459	CDS	rpsD	30S ribosomal protein S4
+FOHFCOLO_01459	gene	rpsD
+FOHFCOLO_01460	CDS	alsT_4	Amino-acid carrier protein AlsT
+FOHFCOLO_01460	gene	alsT_4
+FOHFCOLO_01461	CDS	hypothetical protein
+FOHFCOLO_01461	gene
+FOHFCOLO_01462	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+FOHFCOLO_01462	gene	ogt
+FOHFCOLO_01463	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+FOHFCOLO_01463	gene	livH
+FOHFCOLO_01464	CDS	hypothetical protein
+FOHFCOLO_01464	gene
+FOHFCOLO_01465	CDS	trxA_2	Thioredoxin
+FOHFCOLO_01465	gene	trxA_2
+FOHFCOLO_01466	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+FOHFCOLO_01466	gene	thiM
+FOHFCOLO_01467	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+FOHFCOLO_01467	gene	thiE
+FOHFCOLO_01468	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+FOHFCOLO_01468	gene	trmD
+FOHFCOLO_01469	CDS	hypothetical protein
+FOHFCOLO_01469	gene
+FOHFCOLO_01470	CDS	putative transcriptional regulatory protein
+FOHFCOLO_01470	gene
+FOHFCOLO_01471	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+FOHFCOLO_01471	gene	bshA
+FOHFCOLO_01472	CDS	icaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+FOHFCOLO_01472	gene	icaB
+FOHFCOLO_01473	CDS	modB	Molybdenum transport system permease protein ModB
+FOHFCOLO_01473	gene	modB
+FOHFCOLO_01474	CDS	gdhA	1.4.1.3	Glutamate dehydrogenase
+FOHFCOLO_01474	gene	gdhA
+FOHFCOLO_01475	CDS	hypothetical protein
+FOHFCOLO_01475	gene
+FOHFCOLO_01476	CDS	eptC_3	2.7.-.-	Phosphoethanolamine transferase EptC
+FOHFCOLO_01476	gene	eptC_3
+FOHFCOLO_01477	CDS	pheS	6.1.1.20	Phenylalanine--tRNA ligase alpha subunit
+FOHFCOLO_01477	gene	pheS
+FOHFCOLO_01478	CDS	pheT	6.1.1.20	Phenylalanine--tRNA ligase beta subunit
+FOHFCOLO_01478	gene	pheT
+FOHFCOLO_01479	CDS	speH	4.1.1.50	S-adenosylmethionine decarboxylase proenzyme
+FOHFCOLO_01479	gene	speH
+FOHFCOLO_01480	CDS	rplU	50S ribosomal protein L21
+FOHFCOLO_01480	gene	rplU
+FOHFCOLO_01481	CDS	hypothetical protein
+FOHFCOLO_01481	gene
+FOHFCOLO_01482	CDS	glpX	3.1.3.11	Fructose-1,6-bisphosphatase class 2
+FOHFCOLO_01482	gene	glpX
+FOHFCOLO_01483	CDS	sipT	3.4.21.89	Signal peptidase I T
+FOHFCOLO_01483	gene	sipT
+FOHFCOLO_01484	CDS	yhjX	putative MFS-type transporter YhjX
+FOHFCOLO_01484	gene	yhjX
+FOHFCOLO_01485	CDS	hypothetical protein
+FOHFCOLO_01485	gene
+FOHFCOLO_01486	CDS	btuB_6	Vitamin B12 transporter BtuB
+FOHFCOLO_01486	gene	btuB_6
+FOHFCOLO_01487	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+FOHFCOLO_01487	gene	rpoC
+FOHFCOLO_01488	CDS	hypothetical protein
+FOHFCOLO_01488	gene
+FOHFCOLO_01489	CDS	hypothetical protein
+FOHFCOLO_01489	gene
+FOHFCOLO_01490	CDS	hypothetical protein
+FOHFCOLO_01490	gene
+FOHFCOLO_01491	CDS	hypothetical protein
+FOHFCOLO_01491	gene
+FOHFCOLO_01492	CDS	hypothetical protein
+FOHFCOLO_01492	gene
+FOHFCOLO_01493	CDS	hmuU_4	Hemin transport system permease protein HmuU
+FOHFCOLO_01493	gene	hmuU_4
+FOHFCOLO_01494	CDS	fhuC	3.6.3.34	Iron(3+)-hydroxamate import ATP-binding protein FhuC
+FOHFCOLO_01494	gene	fhuC
+FOHFCOLO_01495	CDS	hypothetical protein
+FOHFCOLO_01495	gene
+FOHFCOLO_01496	CDS	hypothetical protein
+FOHFCOLO_01496	gene
+FOHFCOLO_01497	CDS	dat	2.6.1.21	D-alanine aminotransferase
+FOHFCOLO_01497	gene	dat
+FOHFCOLO_01498	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+FOHFCOLO_01498	gene	ruvC
+FOHFCOLO_01499	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+FOHFCOLO_01499	gene	ruvA
+FOHFCOLO_01500	CDS	hypothetical protein
+FOHFCOLO_01500	gene
+FOHFCOLO_01501	CDS	hypothetical protein
+FOHFCOLO_01501	gene
+FOHFCOLO_01502	CDS	hypothetical protein
+FOHFCOLO_01502	gene
+FOHFCOLO_01503	CDS	putative ABC transporter ATP-binding protein
+FOHFCOLO_01503	gene
+FOHFCOLO_01504	CDS	metG	6.1.1.10	Methionine--tRNA ligase
+FOHFCOLO_01504	gene	metG
+FOHFCOLO_01505	CDS	dtd3	3.1.1.96	D-aminoacyl-tRNA deacylase
+FOHFCOLO_01505	gene	dtd3
+FOHFCOLO_01506	CDS	hypothetical protein
+FOHFCOLO_01506	gene
+FOHFCOLO_01507	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+FOHFCOLO_01507	gene	csoR_2
+FOHFCOLO_01508	CDS	rnhB	3.1.26.4	Ribonuclease HII
+FOHFCOLO_01508	gene	rnhB
+FOHFCOLO_01509	CDS	rbgA	Ribosome biogenesis GTPase A
+FOHFCOLO_01509	gene	rbgA
+FOHFCOLO_01510	CDS	oppF_4	Oligopeptide transport ATP-binding protein OppF
+FOHFCOLO_01510	gene	oppF_4
+FOHFCOLO_01511	CDS	ddpD	putative D,D-dipeptide transport ATP-binding protein DdpD
+FOHFCOLO_01511	gene	ddpD
+FOHFCOLO_01512	CDS	hypothetical protein
+FOHFCOLO_01512	gene
+FOHFCOLO_01513	CDS	hypothetical protein
+FOHFCOLO_01513	gene
+FOHFCOLO_01514	CDS	Flavodoxin
+FOHFCOLO_01514	gene
+FOHFCOLO_01515	CDS	Flavodoxin
+FOHFCOLO_01515	gene
+FOHFCOLO_01516	CDS	hypothetical protein
+FOHFCOLO_01516	gene
+FOHFCOLO_01517	CDS	hypothetical protein
+FOHFCOLO_01517	gene
+FOHFCOLO_01518	CDS	hypothetical protein
+FOHFCOLO_01518	gene
+FOHFCOLO_01519	CDS	hypothetical protein
+FOHFCOLO_01519	gene
+FOHFCOLO_01520	CDS	hypothetical protein
+FOHFCOLO_01520	gene
+FOHFCOLO_01521	CDS	hypothetical protein
+FOHFCOLO_01521	gene
+FOHFCOLO_01522	CDS	hypothetical protein
+FOHFCOLO_01522	gene
+FOHFCOLO_01523	CDS	cobU	2.7.1.156	Bifunctional adenosylcobalamin biosynthesis protein CobU
+FOHFCOLO_01523	gene	cobU
+FOHFCOLO_01524	CDS	hypothetical protein
+FOHFCOLO_01524	gene
+FOHFCOLO_01525	CDS	hypothetical protein
+FOHFCOLO_01525	gene
+FOHFCOLO_01526	CDS	hypothetical protein
+FOHFCOLO_01526	gene
+FOHFCOLO_01527	CDS	uraA	Uracil permease
+FOHFCOLO_01527	gene	uraA
+FOHFCOLO_01528	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+FOHFCOLO_01528	gene	ugpC
+FOHFCOLO_01529	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+FOHFCOLO_01529	gene	polC_4
+FOHFCOLO_01530	CDS	rimO	2.8.4.4	Ribosomal protein S12 methylthiotransferase RimO
+FOHFCOLO_01530	gene	rimO
+FOHFCOLO_01531	CDS	hypothetical protein
+FOHFCOLO_01531	gene
+FOHFCOLO_01532	CDS	hypothetical protein
+FOHFCOLO_01532	gene
+FOHFCOLO_01533	CDS	epsJ	2.4.-.-	putative glycosyltransferase EpsJ
+FOHFCOLO_01533	gene	epsJ
+FOHFCOLO_01534	CDS	hypothetical protein
+FOHFCOLO_01534	gene
+FOHFCOLO_01535	CDS	hypothetical protein
+FOHFCOLO_01535	gene
+FOHFCOLO_01536	CDS	hypothetical protein
+FOHFCOLO_01536	gene
+FOHFCOLO_01537	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+FOHFCOLO_01537	gene	ruvB
+FOHFCOLO_01538	CDS	hypothetical protein
+FOHFCOLO_01538	gene
+FOHFCOLO_01539	CDS	hmuU_5	Hemin transport system permease protein HmuU
+FOHFCOLO_01539	gene	hmuU_5
+FOHFCOLO_01540	CDS	hypothetical protein
+FOHFCOLO_01540	gene
+FOHFCOLO_01541	CDS	hypothetical protein
+FOHFCOLO_01541	gene
+FOHFCOLO_01542	CDS	ispDF	Bifunctional enzyme IspD/IspF
+FOHFCOLO_01542	gene	ispDF
+FOHFCOLO_01543	CDS	hypothetical protein
+FOHFCOLO_01543	gene
+FOHFCOLO_01544	CDS	hypothetical protein
+FOHFCOLO_01544	gene
+FOHFCOLO_01545	CDS	hypothetical protein
+FOHFCOLO_01545	gene
+FOHFCOLO_01546	CDS	hypothetical protein
+FOHFCOLO_01546	gene
+FOHFCOLO_01547	CDS	hypothetical protein
+FOHFCOLO_01547	gene
+FOHFCOLO_01548	CDS	hypothetical protein
+FOHFCOLO_01548	gene
+FOHFCOLO_01549	CDS	topA	5.99.1.2	DNA topoisomerase 1
+FOHFCOLO_01549	gene	topA
+FOHFCOLO_01550	CDS	hypothetical protein
+FOHFCOLO_01550	gene
+FOHFCOLO_01551	CDS	hypothetical protein
+FOHFCOLO_01551	gene
+FOHFCOLO_01552	CDS	hypothetical protein
+FOHFCOLO_01552	gene
+FOHFCOLO_01553	CDS	hypothetical protein
+FOHFCOLO_01553	gene
+FOHFCOLO_01554	CDS	hypothetical protein
+FOHFCOLO_01554	gene
+FOHFCOLO_01555	CDS	hypothetical protein
+FOHFCOLO_01555	gene
+FOHFCOLO_01556	CDS	hypothetical protein
+FOHFCOLO_01556	gene
+FOHFCOLO_01557	CDS	hepT	2.5.1.30	Heptaprenyl diphosphate synthase component 2
+FOHFCOLO_01557	gene	hepT
+FOHFCOLO_01558	CDS	trpA	4.2.1.20	Tryptophan synthase alpha chain
+FOHFCOLO_01558	gene	trpA
+FOHFCOLO_01559	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+FOHFCOLO_01559	gene	trpB
+FOHFCOLO_01560	CDS	hypothetical protein
+FOHFCOLO_01560	gene
+FOHFCOLO_01561	CDS	hypothetical protein
+FOHFCOLO_01561	gene

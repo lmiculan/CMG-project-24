@@ -1,0 +1,2791 @@
+locus_tag	ftype	gene	EC_number	product
+IBBEKEBF_00001	CDS	hypothetical protein
+IBBEKEBF_00001	gene
+IBBEKEBF_00002	CDS	slpA_1	S-layer protein SlpA
+IBBEKEBF_00002	gene	slpA_1
+IBBEKEBF_00003	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+IBBEKEBF_00003	gene	guaB_1
+IBBEKEBF_00004	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+IBBEKEBF_00004	gene	livH
+IBBEKEBF_00005	CDS	hypothetical protein
+IBBEKEBF_00005	gene
+IBBEKEBF_00006	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+IBBEKEBF_00006	gene	opuBA_1
+IBBEKEBF_00007	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+IBBEKEBF_00007	gene	livF
+IBBEKEBF_00008	CDS	hypothetical protein
+IBBEKEBF_00008	gene
+IBBEKEBF_00009	CDS	gsiC	Glutathione transport system permease protein GsiC
+IBBEKEBF_00009	gene	gsiC
+IBBEKEBF_00010	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+IBBEKEBF_00010	gene	gsiD_1
+IBBEKEBF_00011	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+IBBEKEBF_00011	gene	ddpA_1
+IBBEKEBF_00012	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+IBBEKEBF_00012	gene	oppD_1
+IBBEKEBF_00013	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+IBBEKEBF_00013	gene	oppF_1
+IBBEKEBF_00014	CDS	btuB_1	Vitamin B12 transporter BtuB
+IBBEKEBF_00014	gene	btuB_1
+IBBEKEBF_00015	CDS	cirA_1	Colicin I receptor
+IBBEKEBF_00015	gene	cirA_1
+IBBEKEBF_00016	CDS	hypothetical protein
+IBBEKEBF_00016	gene
+IBBEKEBF_00017	CDS	cirA_2	Colicin I receptor
+IBBEKEBF_00017	gene	cirA_2
+IBBEKEBF_00018	CDS	yhjX	putative MFS-type transporter YhjX
+IBBEKEBF_00018	gene	yhjX
+IBBEKEBF_00019	CDS	aspC	2.6.1.1	Aspartate aminotransferase
+IBBEKEBF_00019	gene	aspC
+IBBEKEBF_00020	CDS	alsT_1	Amino-acid carrier protein AlsT
+IBBEKEBF_00020	gene	alsT_1
+IBBEKEBF_00021	CDS	hypothetical protein
+IBBEKEBF_00021	gene
+IBBEKEBF_00022	CDS	rpsD	30S ribosomal protein S4
+IBBEKEBF_00022	gene	rpsD
+IBBEKEBF_00023	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+IBBEKEBF_00023	gene	speF_1
+IBBEKEBF_00024	CDS	scpA_1	Segregation and condensation protein A
+IBBEKEBF_00024	gene	scpA_1
+IBBEKEBF_00025	CDS	scpB	Segregation and condensation protein B
+IBBEKEBF_00025	gene	scpB
+IBBEKEBF_00026	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+IBBEKEBF_00026	gene	rluB
+IBBEKEBF_00027	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+IBBEKEBF_00027	gene	mnmC
+IBBEKEBF_00028	CDS	cmk_1	2.7.4.25	Cytidylate kinase
+IBBEKEBF_00028	gene	cmk_1
+IBBEKEBF_00029	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+IBBEKEBF_00029	gene	plsC
+IBBEKEBF_00030	CDS	rpsA	30S ribosomal protein S1
+IBBEKEBF_00030	gene	rpsA
+IBBEKEBF_00031	CDS	bioY_1	Biotin transporter BioY
+IBBEKEBF_00031	gene	bioY_1
+IBBEKEBF_00032	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+IBBEKEBF_00032	gene	sodA
+IBBEKEBF_00033	tRNA	tRNA-Thr(cgt)
+IBBEKEBF_00033	gene
+IBBEKEBF_00034	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+IBBEKEBF_00034	gene	ydfG
+IBBEKEBF_00035	CDS	hypothetical protein
+IBBEKEBF_00035	gene
+IBBEKEBF_00036	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+IBBEKEBF_00036	gene	patB
+IBBEKEBF_00037	CDS	glnH_1	ABC transporter glutamine-binding protein GlnH
+IBBEKEBF_00037	gene	glnH_1
+IBBEKEBF_00038	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+IBBEKEBF_00038	gene	glnQ_1
+IBBEKEBF_00039	CDS	glnP_1	Glutamine transport system permease protein GlnP
+IBBEKEBF_00039	gene	glnP_1
+IBBEKEBF_00040	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+IBBEKEBF_00040	gene	glnM
+IBBEKEBF_00041	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+IBBEKEBF_00041	gene	nfrA2
+IBBEKEBF_00042	CDS	tcyJ	L-cystine-binding protein TcyJ
+IBBEKEBF_00042	gene	tcyJ
+IBBEKEBF_00043	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+IBBEKEBF_00043	gene	dus
+IBBEKEBF_00044	CDS	hypothetical protein
+IBBEKEBF_00044	gene
+IBBEKEBF_00045	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+IBBEKEBF_00045	gene	purE_1
+IBBEKEBF_00046	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+IBBEKEBF_00046	gene	purC
+IBBEKEBF_00047	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+IBBEKEBF_00047	gene	purF_1
+IBBEKEBF_00048	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+IBBEKEBF_00048	gene	purM
+IBBEKEBF_00049	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+IBBEKEBF_00049	gene	purN
+IBBEKEBF_00050	CDS	purH	Bifunctional purine biosynthesis protein PurH
+IBBEKEBF_00050	gene	purH
+IBBEKEBF_00051	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+IBBEKEBF_00051	gene	purD
+IBBEKEBF_00052	CDS	rpsT	30S ribosomal protein S20
+IBBEKEBF_00052	gene	rpsT
+IBBEKEBF_00053	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+IBBEKEBF_00053	gene	acpS
+IBBEKEBF_00054	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+IBBEKEBF_00054	gene	nnr
+IBBEKEBF_00055	CDS	comEC_1	ComE operon protein 3
+IBBEKEBF_00055	gene	comEC_1
+IBBEKEBF_00056	CDS	hypothetical protein
+IBBEKEBF_00056	gene
+IBBEKEBF_00057	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+IBBEKEBF_00057	gene	ddh
+IBBEKEBF_00058	tRNA	tRNA-Ser(gct)
+IBBEKEBF_00058	gene
+IBBEKEBF_00059	CDS	hypothetical protein
+IBBEKEBF_00059	gene
+IBBEKEBF_00060	CDS	hypothetical protein
+IBBEKEBF_00060	gene
+IBBEKEBF_00061	CDS	hypothetical protein
+IBBEKEBF_00061	gene
+IBBEKEBF_00062	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+IBBEKEBF_00062	gene	pyrE_1
+IBBEKEBF_00063	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+IBBEKEBF_00063	gene	guaA
+IBBEKEBF_00064	CDS	hypothetical protein
+IBBEKEBF_00064	gene
+IBBEKEBF_00065	CDS	taqIM	2.1.1.72	Modification methylase TaqI
+IBBEKEBF_00065	gene	taqIM
+IBBEKEBF_00066	CDS	haeIIIM	2.1.1.37	Modification methylase HaeIII
+IBBEKEBF_00066	gene	haeIIIM
+IBBEKEBF_00067	CDS	hypothetical protein
+IBBEKEBF_00067	gene
+IBBEKEBF_00068	CDS	hypothetical protein
+IBBEKEBF_00068	gene
+IBBEKEBF_00069	CDS	hypothetical protein
+IBBEKEBF_00069	gene
+IBBEKEBF_00070	CDS	hypothetical protein
+IBBEKEBF_00070	gene
+IBBEKEBF_00071	CDS	hypothetical protein
+IBBEKEBF_00071	gene
+IBBEKEBF_00072	CDS	hypothetical protein
+IBBEKEBF_00072	gene
+IBBEKEBF_00073	CDS	hypothetical protein
+IBBEKEBF_00073	gene
+IBBEKEBF_00074	CDS	hypothetical protein
+IBBEKEBF_00074	gene
+IBBEKEBF_00075	CDS	hypothetical protein
+IBBEKEBF_00075	gene
+IBBEKEBF_00076	CDS	hypothetical protein
+IBBEKEBF_00076	gene
+IBBEKEBF_00077	CDS	queC_1	6.3.4.20	7-cyano-7-deazaguanine synthase
+IBBEKEBF_00077	gene	queC_1
+IBBEKEBF_00078	CDS	tatD_1	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+IBBEKEBF_00078	gene	tatD_1
+IBBEKEBF_00079	CDS	hypothetical protein
+IBBEKEBF_00079	gene
+IBBEKEBF_00080	CDS	hypothetical protein
+IBBEKEBF_00080	gene
+IBBEKEBF_00081	CDS	hypothetical protein
+IBBEKEBF_00081	gene
+IBBEKEBF_00082	CDS	hypothetical protein
+IBBEKEBF_00082	gene
+IBBEKEBF_00083	CDS	hypothetical protein
+IBBEKEBF_00083	gene
+IBBEKEBF_00084	CDS	hypothetical protein
+IBBEKEBF_00084	gene
+IBBEKEBF_00085	CDS	hypothetical protein
+IBBEKEBF_00085	gene
+IBBEKEBF_00086	CDS	sspA	3.4.21.19	Glutamyl endopeptidase
+IBBEKEBF_00086	gene	sspA
+IBBEKEBF_00087	CDS	hypothetical protein
+IBBEKEBF_00087	gene
+IBBEKEBF_00088	CDS	hypothetical protein
+IBBEKEBF_00088	gene
+IBBEKEBF_00089	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+IBBEKEBF_00089	gene	cysS
+IBBEKEBF_00090	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+IBBEKEBF_00090	gene	mrnC
+IBBEKEBF_00091	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+IBBEKEBF_00091	gene
+IBBEKEBF_00092	CDS	hypothetical protein
+IBBEKEBF_00092	gene
+IBBEKEBF_00093	CDS	secG	putative protein-export membrane protein SecG
+IBBEKEBF_00093	gene	secG
+IBBEKEBF_00094	CDS	rnr	3.1.13.1	Ribonuclease R
+IBBEKEBF_00094	gene	rnr
+IBBEKEBF_00095	CDS	smpB	SsrA-binding protein
+IBBEKEBF_00095	gene	smpB
+IBBEKEBF_00096	CDS	hypothetical protein
+IBBEKEBF_00096	gene
+IBBEKEBF_00097	CDS	lytC	3.5.1.28	N-acetylmuramoyl-L-alanine amidase LytC
+IBBEKEBF_00097	gene	lytC
+IBBEKEBF_00098	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+IBBEKEBF_00098	gene	pgaB
+IBBEKEBF_00099	CDS	hypothetical protein
+IBBEKEBF_00099	gene
+IBBEKEBF_00100	CDS	hypothetical protein
+IBBEKEBF_00100	gene
+IBBEKEBF_00101	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+IBBEKEBF_00101	gene	pyrF
+IBBEKEBF_00102	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+IBBEKEBF_00102	gene	pyrE_2
+IBBEKEBF_00103	CDS	hypothetical protein
+IBBEKEBF_00103	gene
+IBBEKEBF_00104	CDS	fapR	Transcription factor FapR
+IBBEKEBF_00104	gene	fapR
+IBBEKEBF_00105	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+IBBEKEBF_00105	gene	plsX
+IBBEKEBF_00106	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+IBBEKEBF_00106	gene	fabH
+IBBEKEBF_00107	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+IBBEKEBF_00107	gene	fabD
+IBBEKEBF_00108	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+IBBEKEBF_00108	gene	fabG
+IBBEKEBF_00109	CDS	acpP	Acyl carrier protein
+IBBEKEBF_00109	gene	acpP
+IBBEKEBF_00110	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+IBBEKEBF_00110	gene	fabF
+IBBEKEBF_00111	CDS	rnc	3.1.26.3	Ribonuclease 3
+IBBEKEBF_00111	gene	rnc
+IBBEKEBF_00112	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+IBBEKEBF_00112	gene	menI
+IBBEKEBF_00113	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+IBBEKEBF_00113	gene	btuR
+IBBEKEBF_00114	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+IBBEKEBF_00114	gene	ydjZ_1
+IBBEKEBF_00115	CDS	valS	6.1.1.9	Valine--tRNA ligase
+IBBEKEBF_00115	gene	valS
+IBBEKEBF_00116	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+IBBEKEBF_00116	gene	fpgS
+IBBEKEBF_00117	CDS	rbr	Rubrerythrin
+IBBEKEBF_00117	gene	rbr
+IBBEKEBF_00118	CDS	hypothetical protein
+IBBEKEBF_00118	gene
+IBBEKEBF_00119	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+IBBEKEBF_00119	gene	pitA
+IBBEKEBF_00120	CDS	rbgA	Ribosome biogenesis GTPase A
+IBBEKEBF_00120	gene	rbgA
+IBBEKEBF_00121	CDS	rnhB	3.1.26.4	Ribonuclease HII
+IBBEKEBF_00121	gene	rnhB
+IBBEKEBF_00122	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+IBBEKEBF_00122	gene	csoR_1
+IBBEKEBF_00123	CDS	cysG	Siroheme synthase
+IBBEKEBF_00123	gene	cysG
+IBBEKEBF_00124	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+IBBEKEBF_00124	gene	hemA
+IBBEKEBF_00125	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+IBBEKEBF_00125	gene	hemC
+IBBEKEBF_00126	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+IBBEKEBF_00126	gene	nasF
+IBBEKEBF_00127	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+IBBEKEBF_00127	gene	hemB
+IBBEKEBF_00128	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+IBBEKEBF_00128	gene	hemL
+IBBEKEBF_00129	CDS	hypothetical protein
+IBBEKEBF_00129	gene
+IBBEKEBF_00130	CDS	hypothetical protein
+IBBEKEBF_00130	gene
+IBBEKEBF_00131	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+IBBEKEBF_00131	gene	purF_2
+IBBEKEBF_00132	CDS	hypothetical protein
+IBBEKEBF_00132	gene
+IBBEKEBF_00133	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+IBBEKEBF_00133	gene	ugtP
+IBBEKEBF_00134	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+IBBEKEBF_00134	gene	gtaB
+IBBEKEBF_00135	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+IBBEKEBF_00135	gene	galE
+IBBEKEBF_00136	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+IBBEKEBF_00136	gene	pgcA
+IBBEKEBF_00137	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+IBBEKEBF_00137	gene	glnQ_2
+IBBEKEBF_00138	CDS	glnP_2	Glutamine transport system permease protein GlnP
+IBBEKEBF_00138	gene	glnP_2
+IBBEKEBF_00139	CDS	fliY_1	L-cystine-binding protein FliY
+IBBEKEBF_00139	gene	fliY_1
+IBBEKEBF_00140	CDS	artP_1	Arginine-binding extracellular protein ArtP
+IBBEKEBF_00140	gene	artP_1
+IBBEKEBF_00141	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+IBBEKEBF_00141	gene	rsuA
+IBBEKEBF_00142	CDS	regX3	Sensory transduction protein regX3
+IBBEKEBF_00142	gene	regX3
+IBBEKEBF_00143	CDS	nikE_1	3.6.3.24	Nickel import ATP-binding protein NikE
+IBBEKEBF_00143	gene	nikE_1
+IBBEKEBF_00144	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+IBBEKEBF_00144	gene	oppD_2
+IBBEKEBF_00145	CDS	oppC	Oligopeptide transport system permease protein OppC
+IBBEKEBF_00145	gene	oppC
+IBBEKEBF_00146	CDS	dppB	Dipeptide transport system permease protein DppB
+IBBEKEBF_00146	gene	dppB
+IBBEKEBF_00147	CDS	appA	Oligopeptide-binding protein AppA
+IBBEKEBF_00147	gene	appA
+IBBEKEBF_00148	CDS	hypothetical protein
+IBBEKEBF_00148	gene
+IBBEKEBF_00149	CDS	hypothetical protein
+IBBEKEBF_00149	gene
+IBBEKEBF_00150	CDS	hypothetical protein
+IBBEKEBF_00150	gene
+IBBEKEBF_00151	CDS	hypothetical protein
+IBBEKEBF_00151	gene
+IBBEKEBF_00152	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+IBBEKEBF_00152	gene	cpdA_1
+IBBEKEBF_00153	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+IBBEKEBF_00153	gene	mleN_1
+IBBEKEBF_00154	CDS	hypothetical protein
+IBBEKEBF_00154	gene
+IBBEKEBF_00155	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+IBBEKEBF_00155	gene	fprA1
+IBBEKEBF_00156	CDS	mexA	Multidrug resistance protein MexA
+IBBEKEBF_00156	gene	mexA
+IBBEKEBF_00157	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+IBBEKEBF_00157	gene
+IBBEKEBF_00158	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+IBBEKEBF_00158	gene	ogt
+IBBEKEBF_00159	CDS	smc_1	Chromosome partition protein Smc
+IBBEKEBF_00159	gene	smc_1
+IBBEKEBF_00160	CDS	ftsY	Signal recognition particle receptor FtsY
+IBBEKEBF_00160	gene	ftsY
+IBBEKEBF_00161	CDS	hypothetical protein
+IBBEKEBF_00161	gene
+IBBEKEBF_00162	CDS	yofA	HTH-type transcriptional regulator YofA
+IBBEKEBF_00162	gene	yofA
+IBBEKEBF_00163	CDS	hypothetical protein
+IBBEKEBF_00163	gene
+IBBEKEBF_00164	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+IBBEKEBF_00164	gene	pspA
+IBBEKEBF_00165	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+IBBEKEBF_00165	gene	serA
+IBBEKEBF_00166	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+IBBEKEBF_00166	gene	serC
+IBBEKEBF_00167	tRNA	tRNA-Val(tac)
+IBBEKEBF_00167	gene
+IBBEKEBF_00168	CDS	hypothetical protein
+IBBEKEBF_00168	gene
+IBBEKEBF_00169	CDS	hypothetical protein
+IBBEKEBF_00169	gene
+IBBEKEBF_00170	tRNA	tRNA-Asn(gtt)
+IBBEKEBF_00170	gene
+IBBEKEBF_00171	tRNA	tRNA-Glu(ttc)
+IBBEKEBF_00171	gene
+IBBEKEBF_00172	tRNA	tRNA-Val(tac)
+IBBEKEBF_00172	gene
+IBBEKEBF_00173	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+IBBEKEBF_00173	gene	cshA
+IBBEKEBF_00174	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+IBBEKEBF_00174	gene	nadE
+IBBEKEBF_00175	CDS	hypothetical protein
+IBBEKEBF_00175	gene
+IBBEKEBF_00176	CDS	PhoH-like protein
+IBBEKEBF_00176	gene
+IBBEKEBF_00177	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+IBBEKEBF_00177	gene	ybeY
+IBBEKEBF_00178	CDS	cdd	3.5.4.5	Cytidine deaminase
+IBBEKEBF_00178	gene	cdd
+IBBEKEBF_00179	CDS	era	GTPase Era
+IBBEKEBF_00179	gene	era
+IBBEKEBF_00180	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+IBBEKEBF_00180	gene	corC_1
+IBBEKEBF_00181	CDS	recO	DNA repair protein RecO
+IBBEKEBF_00181	gene	recO
+IBBEKEBF_00182	CDS	sstT	Serine/threonine transporter SstT
+IBBEKEBF_00182	gene	sstT
+IBBEKEBF_00183	CDS	hypothetical protein
+IBBEKEBF_00183	gene
+IBBEKEBF_00184	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+IBBEKEBF_00184	gene	lpxB
+IBBEKEBF_00185	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+IBBEKEBF_00185	gene
+IBBEKEBF_00186	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+IBBEKEBF_00186	gene	waaA
+IBBEKEBF_00187	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+IBBEKEBF_00187	gene	lpxK
+IBBEKEBF_00188	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+IBBEKEBF_00188	gene	kdsB
+IBBEKEBF_00189	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+IBBEKEBF_00189	gene	kdsA
+IBBEKEBF_00190	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+IBBEKEBF_00190	gene	kdsD
+IBBEKEBF_00191	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+IBBEKEBF_00191	gene	kdsC
+IBBEKEBF_00192	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+IBBEKEBF_00192	gene
+IBBEKEBF_00193	CDS	hypothetical protein
+IBBEKEBF_00193	gene
+IBBEKEBF_00194	CDS	lptD_1	LPS-assembly protein LptD
+IBBEKEBF_00194	gene	lptD_1
+IBBEKEBF_00195	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+IBBEKEBF_00195	gene	lptB
+IBBEKEBF_00196	CDS	hypothetical protein
+IBBEKEBF_00196	gene
+IBBEKEBF_00197	CDS	smc_2	Chromosome partition protein Smc
+IBBEKEBF_00197	gene	smc_2
+IBBEKEBF_00198	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+IBBEKEBF_00198	gene	yqgF
+IBBEKEBF_00199	tRNA	tRNA-Pro(tgg)
+IBBEKEBF_00199	gene
+IBBEKEBF_00200	tRNA	tRNA-Arg(tct)
+IBBEKEBF_00200	gene
+IBBEKEBF_00201	CDS	sigA_1	RNA polymerase sigma factor SigA
+IBBEKEBF_00201	gene	sigA_1
+IBBEKEBF_00202	CDS	rplS	50S ribosomal protein L19
+IBBEKEBF_00202	gene	rplS
+IBBEKEBF_00203	CDS	hypothetical protein
+IBBEKEBF_00203	gene
+IBBEKEBF_00204	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+IBBEKEBF_00204	gene	trmL
+IBBEKEBF_00205	CDS	hypothetical protein
+IBBEKEBF_00205	gene
+IBBEKEBF_00206	CDS	murB	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+IBBEKEBF_00206	gene	murB
+IBBEKEBF_00207	CDS	groS	10 kDa chaperonin
+IBBEKEBF_00207	gene	groS
+IBBEKEBF_00208	CDS	groL	60 kDa chaperonin
+IBBEKEBF_00208	gene	groL
+IBBEKEBF_00209	CDS	hypothetical protein
+IBBEKEBF_00209	gene
+IBBEKEBF_00210	CDS	hypothetical protein
+IBBEKEBF_00210	gene
+IBBEKEBF_00211	CDS	hypothetical protein
+IBBEKEBF_00211	gene
+IBBEKEBF_00212	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+IBBEKEBF_00212	gene	cobT_1
+IBBEKEBF_00213	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+IBBEKEBF_00213	gene	cobT_2
+IBBEKEBF_00214	CDS	hypothetical protein
+IBBEKEBF_00214	gene
+IBBEKEBF_00215	tRNA	tRNA-Gly(gcc)
+IBBEKEBF_00215	gene
+IBBEKEBF_00216	tRNA	tRNA-Asn(gtt)
+IBBEKEBF_00216	gene
+IBBEKEBF_00217	tRNA	tRNA-Gln(ctg)
+IBBEKEBF_00217	gene
+IBBEKEBF_00218	tRNA	tRNA-Lys(ttt)
+IBBEKEBF_00218	gene
+IBBEKEBF_00219	tRNA	tRNA-Glu(ttc)
+IBBEKEBF_00219	gene
+IBBEKEBF_00220	tRNA	tRNA-Val(tac)
+IBBEKEBF_00220	gene
+IBBEKEBF_00221	tRNA	tRNA-Asp(gtc)
+IBBEKEBF_00221	gene
+IBBEKEBF_00222	tRNA	tRNA-Phe(gaa)
+IBBEKEBF_00222	gene
+IBBEKEBF_00223	tRNA	tRNA-Leu(gag)
+IBBEKEBF_00223	gene
+IBBEKEBF_00224	tRNA	tRNA-Leu(cag)
+IBBEKEBF_00224	gene
+IBBEKEBF_00225	CDS	ktrB	Ktr system potassium uptake protein B
+IBBEKEBF_00225	gene	ktrB
+IBBEKEBF_00226	CDS	ktrA	Ktr system potassium uptake protein A
+IBBEKEBF_00226	gene	ktrA
+IBBEKEBF_00227	CDS	3.1.-.-	Putative esterase
+IBBEKEBF_00227	gene
+IBBEKEBF_00228	CDS	murI	5.1.1.3	Glutamate racemase
+IBBEKEBF_00228	gene	murI
+IBBEKEBF_00229	CDS	hypothetical protein
+IBBEKEBF_00229	gene
+IBBEKEBF_00230	CDS	hypothetical protein
+IBBEKEBF_00230	gene
+IBBEKEBF_00231	CDS	rpmB	50S ribosomal protein L28
+IBBEKEBF_00231	gene	rpmB
+IBBEKEBF_00232	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+IBBEKEBF_00232	gene	recG
+IBBEKEBF_00233	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+IBBEKEBF_00233	gene	guaB_2
+IBBEKEBF_00234	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+IBBEKEBF_00234	gene	tagA
+IBBEKEBF_00235	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+IBBEKEBF_00235	gene	psd
+IBBEKEBF_00236	CDS	hypothetical protein
+IBBEKEBF_00236	gene
+IBBEKEBF_00237	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+IBBEKEBF_00237	gene
+IBBEKEBF_00238	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+IBBEKEBF_00238	gene	surE
+IBBEKEBF_00239	tRNA	tRNA-Leu(caa)
+IBBEKEBF_00239	gene
+IBBEKEBF_00240	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+IBBEKEBF_00240	gene	amaA
+IBBEKEBF_00241	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+IBBEKEBF_00241	gene	cshE
+IBBEKEBF_00242	CDS	hypothetical protein
+IBBEKEBF_00242	gene
+IBBEKEBF_00243	CDS	panT	Pantothenic acid transporter PanT
+IBBEKEBF_00243	gene	panT
+IBBEKEBF_00244	CDS	hypothetical protein
+IBBEKEBF_00244	gene
+IBBEKEBF_00245	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+IBBEKEBF_00245	gene	bepA
+IBBEKEBF_00246	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+IBBEKEBF_00246	gene	dacB
+IBBEKEBF_00247	CDS	ftsL	Cell division protein FtsL
+IBBEKEBF_00247	gene	ftsL
+IBBEKEBF_00248	CDS	yugI	General stress protein 13
+IBBEKEBF_00248	gene	yugI
+IBBEKEBF_00249	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+IBBEKEBF_00249	gene	ppx_1
+IBBEKEBF_00250	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+IBBEKEBF_00250	gene	tilS
+IBBEKEBF_00251	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+IBBEKEBF_00251	gene	hpt
+IBBEKEBF_00252	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+IBBEKEBF_00252	gene	ftsH
+IBBEKEBF_00253	CDS	rplM	50S ribosomal protein L13
+IBBEKEBF_00253	gene	rplM
+IBBEKEBF_00254	CDS	rpsI	30S ribosomal protein S9
+IBBEKEBF_00254	gene	rpsI
+IBBEKEBF_00255	CDS	hypothetical protein
+IBBEKEBF_00255	gene
+IBBEKEBF_00256	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+IBBEKEBF_00256	gene
+IBBEKEBF_00257	CDS	1.1.1.38	NAD-dependent malic enzyme
+IBBEKEBF_00257	gene
+IBBEKEBF_00258	CDS	cca	2.7.7.72	CCA-adding enzyme
+IBBEKEBF_00258	gene	cca
+IBBEKEBF_00259	CDS	spoVD	Stage V sporulation protein D
+IBBEKEBF_00259	gene	spoVD
+IBBEKEBF_00260	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+IBBEKEBF_00260	gene	fhs
+IBBEKEBF_00261	CDS	folD	Bifunctional protein FolD protein
+IBBEKEBF_00261	gene	folD
+IBBEKEBF_00262	CDS	mscS	Small-conductance mechanosensitive channel
+IBBEKEBF_00262	gene	mscS
+IBBEKEBF_00263	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+IBBEKEBF_00263	gene	ecfA1_1
+IBBEKEBF_00264	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+IBBEKEBF_00264	gene	ecfA2_1
+IBBEKEBF_00265	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+IBBEKEBF_00265	gene	ecfT_1
+IBBEKEBF_00266	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+IBBEKEBF_00266	gene	queF
+IBBEKEBF_00267	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+IBBEKEBF_00267	gene	ppx_2
+IBBEKEBF_00268	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+IBBEKEBF_00268	gene	gppA
+IBBEKEBF_00269	CDS	ppk	2.7.4.1	Polyphosphate kinase
+IBBEKEBF_00269	gene	ppk
+IBBEKEBF_00270	CDS	yocH_1	Cell wall-binding protein YocH
+IBBEKEBF_00270	gene	yocH_1
+IBBEKEBF_00271	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+IBBEKEBF_00271	gene	lspA
+IBBEKEBF_00272	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+IBBEKEBF_00272	gene	rluD_1
+IBBEKEBF_00273	CDS	3.4.11.-	putative aminopeptidase
+IBBEKEBF_00273	gene
+IBBEKEBF_00274	tmRNA	ssrA	transfer-messenger RNA, SsrA
+IBBEKEBF_00274	gene	ssrA
+IBBEKEBF_00275	CDS	trxA_1	Thioredoxin
+IBBEKEBF_00275	gene	trxA_1
+IBBEKEBF_00276	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+IBBEKEBF_00276	gene	thiM
+IBBEKEBF_00277	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+IBBEKEBF_00277	gene	thiE
+IBBEKEBF_00278	CDS	hypothetical protein
+IBBEKEBF_00278	gene
+IBBEKEBF_00279	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+IBBEKEBF_00279	gene	ywaC
+IBBEKEBF_00280	CDS	tcrA	Transcriptional regulatory protein TcrA
+IBBEKEBF_00280	gene	tcrA
+IBBEKEBF_00281	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+IBBEKEBF_00281	gene	phoR_1
+IBBEKEBF_00282	CDS	cas1	3.1.-.-	CRISPR-associated endonuclease Cas1
+IBBEKEBF_00282	gene	cas1
+IBBEKEBF_00283	CDS	cas3_1	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+IBBEKEBF_00283	gene	cas3_1
+IBBEKEBF_00284	CDS	cas3_2	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+IBBEKEBF_00284	gene	cas3_2
+IBBEKEBF_00285	CDS	csy1	CRISPR-associated protein Csy1
+IBBEKEBF_00285	gene	csy1
+IBBEKEBF_00286	CDS	csy2	CRISPR-associated protein Csy2
+IBBEKEBF_00286	gene	csy2
+IBBEKEBF_00287	CDS	csy3	CRISPR-associated protein Csy3
+IBBEKEBF_00287	gene	csy3
+IBBEKEBF_00288	CDS	cas6f	3.1.-.-	CRISPR-associated endonuclease Cas6/Csy4
+IBBEKEBF_00288	gene	cas6f
+IBBEKEBF_00289	CDS	hypothetical protein
+IBBEKEBF_00289	gene
+IBBEKEBF_00290	CDS	comM	Competence protein ComM
+IBBEKEBF_00290	gene	comM
+IBBEKEBF_00291	CDS	dprA	DNA processing protein DprA
+IBBEKEBF_00291	gene	dprA
+IBBEKEBF_00292	CDS	topA	5.99.1.2	DNA topoisomerase 1
+IBBEKEBF_00292	gene	topA
+IBBEKEBF_00293	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+IBBEKEBF_00293	gene	trmFO
+IBBEKEBF_00294	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+IBBEKEBF_00294	gene	hslV
+IBBEKEBF_00295	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+IBBEKEBF_00295	gene	clpY
+IBBEKEBF_00296	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+IBBEKEBF_00296	gene	birA
+IBBEKEBF_00297	CDS	bioY_2	Biotin transporter BioY
+IBBEKEBF_00297	gene	bioY_2
+IBBEKEBF_00298	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+IBBEKEBF_00298	gene	coaX
+IBBEKEBF_00299	tRNA	tRNA-Glu(ctc)
+IBBEKEBF_00299	gene
+IBBEKEBF_00300	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+IBBEKEBF_00300	gene	sppA
+IBBEKEBF_00301	CDS	hypothetical protein
+IBBEKEBF_00301	gene
+IBBEKEBF_00302	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+IBBEKEBF_00302	gene	glmS
+IBBEKEBF_00303	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+IBBEKEBF_00303	gene	trpS
+IBBEKEBF_00304	CDS	yocH_2	Cell wall-binding protein YocH
+IBBEKEBF_00304	gene	yocH_2
+IBBEKEBF_00305	CDS	glmU	Bifunctional protein GlmU
+IBBEKEBF_00305	gene	glmU
+IBBEKEBF_00306	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+IBBEKEBF_00306	gene	prs
+IBBEKEBF_00307	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+IBBEKEBF_00307	gene	pth
+IBBEKEBF_00308	CDS	tmk	2.7.4.9	Thymidylate kinase
+IBBEKEBF_00308	gene	tmk
+IBBEKEBF_00309	CDS	ribD	Riboflavin biosynthesis protein RibD
+IBBEKEBF_00309	gene	ribD
+IBBEKEBF_00310	CDS	ribE	2.5.1.9	Riboflavin synthase
+IBBEKEBF_00310	gene	ribE
+IBBEKEBF_00311	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+IBBEKEBF_00311	gene	ribBA
+IBBEKEBF_00312	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+IBBEKEBF_00312	gene	ribH
+IBBEKEBF_00313	CDS	hypothetical protein
+IBBEKEBF_00313	gene
+IBBEKEBF_00314	CDS	hypothetical protein
+IBBEKEBF_00314	gene
+IBBEKEBF_00315	CDS	folP	2.5.1.15	Dihydropteroate synthase
+IBBEKEBF_00315	gene	folP
+IBBEKEBF_00316	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+IBBEKEBF_00316	gene	folB
+IBBEKEBF_00317	CDS	sulD	Bifunctional folate synthesis protein
+IBBEKEBF_00317	gene	sulD
+IBBEKEBF_00318	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+IBBEKEBF_00318	gene	mfd
+IBBEKEBF_00319	CDS	spoVB	Stage V sporulation protein B
+IBBEKEBF_00319	gene	spoVB
+IBBEKEBF_00320	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+IBBEKEBF_00320	gene	mazG
+IBBEKEBF_00321	CDS	hup	DNA-binding protein HU
+IBBEKEBF_00321	gene	hup
+IBBEKEBF_00322	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+IBBEKEBF_00322	gene	speF_2
+IBBEKEBF_00323	CDS	potE_1	Putrescine transporter PotE
+IBBEKEBF_00323	gene	potE_1
+IBBEKEBF_00324	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+IBBEKEBF_00324	gene	speF_3
+IBBEKEBF_00325	CDS	gltC_1	HTH-type transcriptional regulator GltC
+IBBEKEBF_00325	gene	gltC_1
+IBBEKEBF_00326	CDS	hypothetical protein
+IBBEKEBF_00326	gene
+IBBEKEBF_00327	CDS	norM	Multidrug resistance protein NorM
+IBBEKEBF_00327	gene	norM
+IBBEKEBF_00328	CDS	3.1.3.5	5'-nucleotidase
+IBBEKEBF_00328	gene
+IBBEKEBF_00329	CDS	hypothetical protein
+IBBEKEBF_00329	gene
+IBBEKEBF_00330	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+IBBEKEBF_00330	gene	pspE
+IBBEKEBF_00331	CDS	hypothetical protein
+IBBEKEBF_00331	gene
+IBBEKEBF_00332	CDS	chrA1	Chromate transport protein
+IBBEKEBF_00332	gene	chrA1
+IBBEKEBF_00333	CDS	srpC	putative chromate transport protein
+IBBEKEBF_00333	gene	srpC
+IBBEKEBF_00334	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+IBBEKEBF_00334	gene	citC
+IBBEKEBF_00335	CDS	rpsF	30S ribosomal protein S6
+IBBEKEBF_00335	gene	rpsF
+IBBEKEBF_00336	CDS	ssb	Single-stranded DNA-binding protein
+IBBEKEBF_00336	gene	ssb
+IBBEKEBF_00337	CDS	rpsR	30S ribosomal protein S18
+IBBEKEBF_00337	gene	rpsR
+IBBEKEBF_00338	CDS	hypothetical protein
+IBBEKEBF_00338	gene
+IBBEKEBF_00339	CDS	hypothetical protein
+IBBEKEBF_00339	gene
+IBBEKEBF_00340	CDS	hypothetical protein
+IBBEKEBF_00340	gene
+IBBEKEBF_00341	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+IBBEKEBF_00341	gene	arnT_1
+IBBEKEBF_00342	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+IBBEKEBF_00342	gene	arnT_2
+IBBEKEBF_00343	CDS	putative membrane protein
+IBBEKEBF_00343	gene
+IBBEKEBF_00344	CDS	glnH_2	Glutamine-binding periplasmic protein
+IBBEKEBF_00344	gene	glnH_2
+IBBEKEBF_00345	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+IBBEKEBF_00345	gene	lysA
+IBBEKEBF_00346	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+IBBEKEBF_00346	gene	dapH
+IBBEKEBF_00347	CDS	1.13.12.16	Nitronate monooxygenase
+IBBEKEBF_00347	gene
+IBBEKEBF_00348	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+IBBEKEBF_00348	gene	gap1
+IBBEKEBF_00349	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+IBBEKEBF_00349	gene	pgk
+IBBEKEBF_00350	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+IBBEKEBF_00350	gene	tpiA
+IBBEKEBF_00351	CDS	eno	4.2.1.11	Enolase
+IBBEKEBF_00351	gene	eno
+IBBEKEBF_00352	CDS	arlR	Response regulator ArlR
+IBBEKEBF_00352	gene	arlR
+IBBEKEBF_00353	CDS	rnmV	3.1.26.8	Ribonuclease M5
+IBBEKEBF_00353	gene	rnmV
+IBBEKEBF_00354	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+IBBEKEBF_00354	gene	rsmA
+IBBEKEBF_00355	CDS	serS	6.1.1.11	Serine--tRNA ligase
+IBBEKEBF_00355	gene	serS
+IBBEKEBF_00356	CDS	hypothetical protein
+IBBEKEBF_00356	gene
+IBBEKEBF_00357	CDS	hypothetical protein
+IBBEKEBF_00357	gene
+IBBEKEBF_00358	CDS	hypothetical protein
+IBBEKEBF_00358	gene
+IBBEKEBF_00359	CDS	hypothetical protein
+IBBEKEBF_00359	gene
+IBBEKEBF_00360	CDS	hypothetical protein
+IBBEKEBF_00360	gene
+IBBEKEBF_00361	CDS	fieF	Ferrous-iron efflux pump FieF
+IBBEKEBF_00361	gene	fieF
+IBBEKEBF_00362	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+IBBEKEBF_00362	gene	pgdS
+IBBEKEBF_00363	CDS	3.5.1.111	2-oxoglutaramate amidase
+IBBEKEBF_00363	gene
+IBBEKEBF_00364	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+IBBEKEBF_00364	gene	alaS
+IBBEKEBF_00365	CDS	hypothetical protein
+IBBEKEBF_00365	gene
+IBBEKEBF_00366	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+IBBEKEBF_00366	gene	yrrK
+IBBEKEBF_00367	CDS	hypothetical protein
+IBBEKEBF_00367	gene
+IBBEKEBF_00368	CDS	yhaO	putative metallophosphoesterase YhaO
+IBBEKEBF_00368	gene	yhaO
+IBBEKEBF_00369	CDS	recF_1	DNA replication and repair protein RecF
+IBBEKEBF_00369	gene	recF_1
+IBBEKEBF_00370	CDS	hypothetical protein
+IBBEKEBF_00370	gene
+IBBEKEBF_00371	CDS	rpsB	30S ribosomal protein S2
+IBBEKEBF_00371	gene	rpsB
+IBBEKEBF_00372	CDS	tsf	Elongation factor Ts
+IBBEKEBF_00372	gene	tsf
+IBBEKEBF_00373	CDS	pyrH	2.7.4.22	Uridylate kinase
+IBBEKEBF_00373	gene	pyrH
+IBBEKEBF_00374	CDS	frr	Ribosome-recycling factor
+IBBEKEBF_00374	gene	frr
+IBBEKEBF_00375	CDS	hypothetical protein
+IBBEKEBF_00375	gene
+IBBEKEBF_00376	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+IBBEKEBF_00376	gene	uppS
+IBBEKEBF_00377	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+IBBEKEBF_00377	gene	cdsA
+IBBEKEBF_00378	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+IBBEKEBF_00378	gene	dxr
+IBBEKEBF_00379	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+IBBEKEBF_00379	gene	rasP
+IBBEKEBF_00380	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+IBBEKEBF_00380	gene	ispG
+IBBEKEBF_00381	CDS	proS	6.1.1.15	Proline--tRNA ligase
+IBBEKEBF_00381	gene	proS
+IBBEKEBF_00382	CDS	hypothetical protein
+IBBEKEBF_00382	gene
+IBBEKEBF_00383	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+IBBEKEBF_00383	gene	recD2
+IBBEKEBF_00384	CDS	hypothetical protein
+IBBEKEBF_00384	gene
+IBBEKEBF_00385	CDS	hypothetical protein
+IBBEKEBF_00385	gene
+IBBEKEBF_00386	CDS	polA	2.7.7.7	DNA polymerase I
+IBBEKEBF_00386	gene	polA
+IBBEKEBF_00387	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+IBBEKEBF_00387	gene	coaE_1
+IBBEKEBF_00388	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+IBBEKEBF_00388	gene	slt
+IBBEKEBF_00389	CDS	hypothetical protein
+IBBEKEBF_00389	gene
+IBBEKEBF_00390	CDS	rimP	Ribosome maturation factor RimP
+IBBEKEBF_00390	gene	rimP
+IBBEKEBF_00391	CDS	nusA	Transcription termination/antitermination protein NusA
+IBBEKEBF_00391	gene	nusA
+IBBEKEBF_00392	CDS	hypothetical protein
+IBBEKEBF_00392	gene
+IBBEKEBF_00393	CDS	rplGA	putative ribosomal protein YlxQ
+IBBEKEBF_00393	gene	rplGA
+IBBEKEBF_00394	CDS	infB	Translation initiation factor IF-2
+IBBEKEBF_00394	gene	infB
+IBBEKEBF_00395	CDS	rbfA	Ribosome-binding factor A
+IBBEKEBF_00395	gene	rbfA
+IBBEKEBF_00396	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+IBBEKEBF_00396	gene	nrnA
+IBBEKEBF_00397	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+IBBEKEBF_00397	gene	truB
+IBBEKEBF_00398	CDS	ribF	Riboflavin biosynthesis protein RibF
+IBBEKEBF_00398	gene	ribF
+IBBEKEBF_00399	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+IBBEKEBF_00399	gene	lysN
+IBBEKEBF_00400	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+IBBEKEBF_00400	gene	ghrB
+IBBEKEBF_00401	CDS	hypothetical protein
+IBBEKEBF_00401	gene
+IBBEKEBF_00402	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+IBBEKEBF_00402	gene	bacC
+IBBEKEBF_00403	CDS	hypothetical protein
+IBBEKEBF_00403	gene
+IBBEKEBF_00404	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+IBBEKEBF_00404	gene	rpfG
+IBBEKEBF_00405	CDS	hypothetical protein
+IBBEKEBF_00405	gene
+IBBEKEBF_00406	CDS	hypothetical protein
+IBBEKEBF_00406	gene
+IBBEKEBF_00407	CDS	hypothetical protein
+IBBEKEBF_00407	gene
+IBBEKEBF_00408	CDS	rny	3.1.-.-	Ribonuclease Y
+IBBEKEBF_00408	gene	rny
+IBBEKEBF_00409	CDS	htrA	Putative serine protease HtrA
+IBBEKEBF_00409	gene	htrA
+IBBEKEBF_00410	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+IBBEKEBF_00410	gene	rlmH
+IBBEKEBF_00411	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+IBBEKEBF_00411	gene	guaB_3
+IBBEKEBF_00412	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+IBBEKEBF_00412	gene	murAA
+IBBEKEBF_00413	CDS	mreB	Rod shape-determining protein MreB
+IBBEKEBF_00413	gene	mreB
+IBBEKEBF_00414	CDS	hypothetical protein
+IBBEKEBF_00414	gene
+IBBEKEBF_00415	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+IBBEKEBF_00415	gene	spoIVB
+IBBEKEBF_00416	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+IBBEKEBF_00416	gene	mlaE
+IBBEKEBF_00417	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+IBBEKEBF_00417	gene	mkl
+IBBEKEBF_00418	CDS	hypothetical protein
+IBBEKEBF_00418	gene
+IBBEKEBF_00419	CDS	tolC	Outer membrane protein TolC
+IBBEKEBF_00419	gene	tolC
+IBBEKEBF_00420	CDS	hypothetical protein
+IBBEKEBF_00420	gene
+IBBEKEBF_00421	CDS	fliA	RNA polymerase sigma factor FliA
+IBBEKEBF_00421	gene	fliA
+IBBEKEBF_00422	CDS	hypothetical protein
+IBBEKEBF_00422	gene
+IBBEKEBF_00423	CDS	bamA	Outer membrane protein assembly factor BamA
+IBBEKEBF_00423	gene	bamA
+IBBEKEBF_00424	CDS	hypothetical protein
+IBBEKEBF_00424	gene
+IBBEKEBF_00425	CDS	hypothetical protein
+IBBEKEBF_00425	gene
+IBBEKEBF_00426	CDS	hypothetical protein
+IBBEKEBF_00426	gene
+IBBEKEBF_00427	CDS	hypothetical protein
+IBBEKEBF_00427	gene
+IBBEKEBF_00428	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+IBBEKEBF_00428	gene	lpxD
+IBBEKEBF_00429	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+IBBEKEBF_00429	gene
+IBBEKEBF_00430	CDS	hypothetical protein
+IBBEKEBF_00430	gene
+IBBEKEBF_00431	CDS	hypothetical protein
+IBBEKEBF_00431	gene
+IBBEKEBF_00432	CDS	udk	2.7.1.48	Uridine kinase
+IBBEKEBF_00432	gene	udk
+IBBEKEBF_00433	CDS	ahpF	1.6.99.3	NADH dehydrogenase
+IBBEKEBF_00433	gene	ahpF
+IBBEKEBF_00434	CDS	nth	4.2.99.18	Endonuclease III
+IBBEKEBF_00434	gene	nth
+IBBEKEBF_00435	CDS	hypothetical protein
+IBBEKEBF_00435	gene
+IBBEKEBF_00436	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+IBBEKEBF_00436	gene	pncA
+IBBEKEBF_00437	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+IBBEKEBF_00437	gene	thiL
+IBBEKEBF_00438	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+IBBEKEBF_00438	gene	gpmA
+IBBEKEBF_00439	CDS	hypothetical protein
+IBBEKEBF_00439	gene
+IBBEKEBF_00440	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+IBBEKEBF_00440	gene	tsaE
+IBBEKEBF_00441	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+IBBEKEBF_00441	gene	tsaB
+IBBEKEBF_00442	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+IBBEKEBF_00442	gene	rimI
+IBBEKEBF_00443	CDS	tsaD	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+IBBEKEBF_00443	gene	tsaD
+IBBEKEBF_00444	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+IBBEKEBF_00444	gene	pdtaS
+IBBEKEBF_00445	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+IBBEKEBF_00445	gene	pdtaR
+IBBEKEBF_00446	CDS	hypothetical protein
+IBBEKEBF_00446	gene
+IBBEKEBF_00447	CDS	hrcA	Heat-inducible transcription repressor HrcA
+IBBEKEBF_00447	gene	hrcA
+IBBEKEBF_00448	CDS	grpE	Protein GrpE
+IBBEKEBF_00448	gene	grpE
+IBBEKEBF_00449	CDS	dnaK	Chaperone protein DnaK
+IBBEKEBF_00449	gene	dnaK
+IBBEKEBF_00450	CDS	dnaJ_1	Chaperone protein DnaJ
+IBBEKEBF_00450	gene	dnaJ_1
+IBBEKEBF_00451	CDS	hypothetical protein
+IBBEKEBF_00451	gene
+IBBEKEBF_00452	CDS	slpA_2	S-layer protein SlpA
+IBBEKEBF_00452	gene	slpA_2
+IBBEKEBF_00453	CDS	hypothetical protein
+IBBEKEBF_00453	gene
+IBBEKEBF_00454	CDS	ziaR	Transcriptional repressor SmtB 
+IBBEKEBF_00454	gene	ziaR
+IBBEKEBF_00455	CDS	hypothetical protein
+IBBEKEBF_00455	gene
+IBBEKEBF_00456	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+IBBEKEBF_00456	gene	cadA
+IBBEKEBF_00457	CDS	hypothetical protein
+IBBEKEBF_00457	gene
+IBBEKEBF_00458	CDS	hypothetical protein
+IBBEKEBF_00458	gene
+IBBEKEBF_00459	CDS	hypothetical protein
+IBBEKEBF_00459	gene
+IBBEKEBF_00460	CDS	hypothetical protein
+IBBEKEBF_00460	gene
+IBBEKEBF_00461	CDS	sdpR	Transcriptional repressor SdpR
+IBBEKEBF_00461	gene	sdpR
+IBBEKEBF_00462	CDS	hypothetical protein
+IBBEKEBF_00462	gene
+IBBEKEBF_00463	CDS	dinB	2.7.7.7	DNA polymerase IV
+IBBEKEBF_00463	gene	dinB
+IBBEKEBF_00464	CDS	pepT	3.4.11.4	Peptidase T
+IBBEKEBF_00464	gene	pepT
+IBBEKEBF_00465	CDS	hypothetical protein
+IBBEKEBF_00465	gene
+IBBEKEBF_00466	CDS	hypothetical protein
+IBBEKEBF_00466	gene
+IBBEKEBF_00467	CDS	hypothetical protein
+IBBEKEBF_00467	gene
+IBBEKEBF_00468	CDS	hypothetical protein
+IBBEKEBF_00468	gene
+IBBEKEBF_00469	CDS	hypothetical protein
+IBBEKEBF_00469	gene
+IBBEKEBF_00470	CDS	hypothetical protein
+IBBEKEBF_00470	gene
+IBBEKEBF_00471	CDS	hypothetical protein
+IBBEKEBF_00471	gene
+IBBEKEBF_00472	CDS	hypothetical protein
+IBBEKEBF_00472	gene
+IBBEKEBF_00473	CDS	hypothetical protein
+IBBEKEBF_00473	gene
+IBBEKEBF_00474	CDS	hypothetical protein
+IBBEKEBF_00474	gene
+IBBEKEBF_00475	CDS	hypothetical protein
+IBBEKEBF_00475	gene
+IBBEKEBF_00476	CDS	hypothetical protein
+IBBEKEBF_00476	gene
+IBBEKEBF_00477	CDS	hypothetical protein
+IBBEKEBF_00477	gene
+IBBEKEBF_00478	CDS	hypothetical protein
+IBBEKEBF_00478	gene
+IBBEKEBF_00479	CDS	hypothetical protein
+IBBEKEBF_00479	gene
+IBBEKEBF_00480	CDS	hypothetical protein
+IBBEKEBF_00480	gene
+IBBEKEBF_00481	CDS	hypothetical protein
+IBBEKEBF_00481	gene
+IBBEKEBF_00482	CDS	hypothetical protein
+IBBEKEBF_00482	gene
+IBBEKEBF_00483	CDS	hypothetical protein
+IBBEKEBF_00483	gene
+IBBEKEBF_00484	CDS	hypothetical protein
+IBBEKEBF_00484	gene
+IBBEKEBF_00485	CDS	hypothetical protein
+IBBEKEBF_00485	gene
+IBBEKEBF_00486	CDS	hypothetical protein
+IBBEKEBF_00486	gene
+IBBEKEBF_00487	CDS	hypothetical protein
+IBBEKEBF_00487	gene
+IBBEKEBF_00488	CDS	sigA_2	RNA polymerase sigma factor SigA
+IBBEKEBF_00488	gene	sigA_2
+IBBEKEBF_00489	CDS	hypothetical protein
+IBBEKEBF_00489	gene
+IBBEKEBF_00490	CDS	hypothetical protein
+IBBEKEBF_00490	gene
+IBBEKEBF_00491	CDS	hypothetical protein
+IBBEKEBF_00491	gene
+IBBEKEBF_00492	CDS	hypothetical protein
+IBBEKEBF_00492	gene
+IBBEKEBF_00493	CDS	hypothetical protein
+IBBEKEBF_00493	gene
+IBBEKEBF_00494	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+IBBEKEBF_00494	gene	yddA
+IBBEKEBF_00495	CDS	trxA_2	Thioredoxin
+IBBEKEBF_00495	gene	trxA_2
+IBBEKEBF_00496	CDS	hypothetical protein
+IBBEKEBF_00496	gene
+IBBEKEBF_00497	CDS	hypothetical protein
+IBBEKEBF_00497	gene
+IBBEKEBF_00498	CDS	hypothetical protein
+IBBEKEBF_00498	gene
+IBBEKEBF_00499	CDS	hypothetical protein
+IBBEKEBF_00499	gene
+IBBEKEBF_00500	CDS	yohK	Inner membrane protein YohK
+IBBEKEBF_00500	gene	yohK
+IBBEKEBF_00501	CDS	lrgA	Antiholin-like protein LrgA
+IBBEKEBF_00501	gene	lrgA
+IBBEKEBF_00502	CDS	cmk_2	2.7.4.25	Cytidylate kinase
+IBBEKEBF_00502	gene	cmk_2
+IBBEKEBF_00503	CDS	cirA_3	Colicin I receptor
+IBBEKEBF_00503	gene	cirA_3
+IBBEKEBF_00504	CDS	hypothetical protein
+IBBEKEBF_00504	gene
+IBBEKEBF_00505	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+IBBEKEBF_00505	gene	nrdG
+IBBEKEBF_00506	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+IBBEKEBF_00506	gene	nrdD
+IBBEKEBF_00507	CDS	pbpF_1	Penicillin-binding protein 1F
+IBBEKEBF_00507	gene	pbpF_1
+IBBEKEBF_00508	CDS	futA1_1	Iron uptake protein A1
+IBBEKEBF_00508	gene	futA1_1
+IBBEKEBF_00509	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+IBBEKEBF_00509	gene	ydcU
+IBBEKEBF_00510	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+IBBEKEBF_00510	gene	potA_1
+IBBEKEBF_00511	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+IBBEKEBF_00511	gene	bcp
+IBBEKEBF_00512	CDS	hypothetical protein
+IBBEKEBF_00512	gene
+IBBEKEBF_00513	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+IBBEKEBF_00513	gene	csoR_2
+IBBEKEBF_00514	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+IBBEKEBF_00514	gene	copA
+IBBEKEBF_00515	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+IBBEKEBF_00515	gene	fic
+IBBEKEBF_00516	CDS	mdtN	Multidrug resistance protein MdtN
+IBBEKEBF_00516	gene	mdtN
+IBBEKEBF_00517	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+IBBEKEBF_00517	gene	ybhF
+IBBEKEBF_00518	CDS	ybhS	Inner membrane transport permease YbhS
+IBBEKEBF_00518	gene	ybhS
+IBBEKEBF_00519	CDS	ybhR_1	Inner membrane transport permease YbhR
+IBBEKEBF_00519	gene	ybhR_1
+IBBEKEBF_00520	CDS	yttP	putative HTH-type transcriptional regulator YttP
+IBBEKEBF_00520	gene	yttP
+IBBEKEBF_00521	CDS	hypothetical protein
+IBBEKEBF_00521	gene
+IBBEKEBF_00522	CDS	hypothetical protein
+IBBEKEBF_00522	gene
+IBBEKEBF_00523	CDS	hypothetical protein
+IBBEKEBF_00523	gene
+IBBEKEBF_00524	CDS	tatD_2	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+IBBEKEBF_00524	gene	tatD_2
+IBBEKEBF_00525	CDS	hypothetical protein
+IBBEKEBF_00525	gene
+IBBEKEBF_00526	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+IBBEKEBF_00526	gene	aldA
+IBBEKEBF_00527	CDS	hypothetical protein
+IBBEKEBF_00527	gene
+IBBEKEBF_00528	CDS	tetA	Tetracycline resistance protein, class B
+IBBEKEBF_00528	gene	tetA
+IBBEKEBF_00529	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+IBBEKEBF_00529	gene	menH
+IBBEKEBF_00530	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+IBBEKEBF_00530	gene	dgt
+IBBEKEBF_00531	CDS	cynR	HTH-type transcriptional regulator CynR
+IBBEKEBF_00531	gene	cynR
+IBBEKEBF_00532	CDS	hypothetical protein
+IBBEKEBF_00532	gene
+IBBEKEBF_00533	CDS	hypothetical protein
+IBBEKEBF_00533	gene
+IBBEKEBF_00534	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+IBBEKEBF_00534	gene	sdcS_1
+IBBEKEBF_00535	CDS	hypothetical protein
+IBBEKEBF_00535	gene
+IBBEKEBF_00536	CDS	hypothetical protein
+IBBEKEBF_00536	gene
+IBBEKEBF_00537	CDS	hypothetical protein
+IBBEKEBF_00537	gene
+IBBEKEBF_00538	CDS	hypothetical protein
+IBBEKEBF_00538	gene
+IBBEKEBF_00539	CDS	hypothetical protein
+IBBEKEBF_00539	gene
+IBBEKEBF_00540	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+IBBEKEBF_00540	gene	clcA
+IBBEKEBF_00541	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+IBBEKEBF_00541	gene	fchA
+IBBEKEBF_00542	tRNA	tRNA-His(gtg)
+IBBEKEBF_00542	gene
+IBBEKEBF_00543	tRNA	tRNA-Gln(ttg)
+IBBEKEBF_00543	gene
+IBBEKEBF_00544	CDS	putative transporter
+IBBEKEBF_00544	gene
+IBBEKEBF_00545	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+IBBEKEBF_00545	gene	ppsA
+IBBEKEBF_00546	CDS	ccpN	Transcriptional repressor CcpN
+IBBEKEBF_00546	gene	ccpN
+IBBEKEBF_00547	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+IBBEKEBF_00547	gene	yqfL
+IBBEKEBF_00548	CDS	nikB_1	Nickel transport system permease protein NikB
+IBBEKEBF_00548	gene	nikB_1
+IBBEKEBF_00549	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+IBBEKEBF_00549	gene	ddpC
+IBBEKEBF_00550	CDS	nikA_1	Nickel-binding periplasmic protein
+IBBEKEBF_00550	gene	nikA_1
+IBBEKEBF_00551	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+IBBEKEBF_00551	gene	oppD_3
+IBBEKEBF_00552	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+IBBEKEBF_00552	gene	oppF_2
+IBBEKEBF_00553	CDS	hypothetical protein
+IBBEKEBF_00553	gene
+IBBEKEBF_00554	CDS	hypothetical protein
+IBBEKEBF_00554	gene
+IBBEKEBF_00555	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+IBBEKEBF_00555	gene	bcrC
+IBBEKEBF_00556	CDS	hypothetical protein
+IBBEKEBF_00556	gene
+IBBEKEBF_00557	CDS	hypothetical protein
+IBBEKEBF_00557	gene
+IBBEKEBF_00558	CDS	hypothetical protein
+IBBEKEBF_00558	gene
+IBBEKEBF_00559	CDS	hypothetical protein
+IBBEKEBF_00559	gene
+IBBEKEBF_00560	CDS	hypothetical protein
+IBBEKEBF_00560	gene
+IBBEKEBF_00561	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+IBBEKEBF_00561	gene	mutX
+IBBEKEBF_00562	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+IBBEKEBF_00562	gene	mutY
+IBBEKEBF_00563	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+IBBEKEBF_00563	gene	cpdA_2
+IBBEKEBF_00564	CDS	hypothetical protein
+IBBEKEBF_00564	gene
+IBBEKEBF_00565	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+IBBEKEBF_00565	gene	gyrA
+IBBEKEBF_00566	CDS	hypothetical protein
+IBBEKEBF_00566	gene
+IBBEKEBF_00567	CDS	hypothetical protein
+IBBEKEBF_00567	gene
+IBBEKEBF_00568	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+IBBEKEBF_00568	gene	draG
+IBBEKEBF_00569	CDS	hypothetical protein
+IBBEKEBF_00569	gene
+IBBEKEBF_00570	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+IBBEKEBF_00570	gene	gabR
+IBBEKEBF_00571	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+IBBEKEBF_00571	gene	lpxA
+IBBEKEBF_00572	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+IBBEKEBF_00572	gene	fabZ
+IBBEKEBF_00573	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+IBBEKEBF_00573	gene	lpxC
+IBBEKEBF_00574	CDS	hypothetical protein
+IBBEKEBF_00574	gene
+IBBEKEBF_00575	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+IBBEKEBF_00575	gene	purE_2
+IBBEKEBF_00576	CDS	hypothetical protein
+IBBEKEBF_00576	gene
+IBBEKEBF_00577	CDS	hypothetical protein
+IBBEKEBF_00577	gene
+IBBEKEBF_00578	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+IBBEKEBF_00578	gene	deoD
+IBBEKEBF_00579	CDS	hypothetical protein
+IBBEKEBF_00579	gene
+IBBEKEBF_00580	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+IBBEKEBF_00580	gene	ileS
+IBBEKEBF_00581	CDS	hypothetical protein
+IBBEKEBF_00581	gene
+IBBEKEBF_00582	CDS	18 kDa heat shock protein
+IBBEKEBF_00582	gene
+IBBEKEBF_00583	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+IBBEKEBF_00583	gene	coaE_2
+IBBEKEBF_00584	CDS	bioB	2.8.1.6	Biotin synthase
+IBBEKEBF_00584	gene	bioB
+IBBEKEBF_00585	CDS	fcuA_1	Ferrichrome receptor FcuA
+IBBEKEBF_00585	gene	fcuA_1
+IBBEKEBF_00586	CDS	gsiB	Glutathione-binding protein GsiB
+IBBEKEBF_00586	gene	gsiB
+IBBEKEBF_00587	CDS	nikB_2	Nickel transport system permease protein NikB
+IBBEKEBF_00587	gene	nikB_2
+IBBEKEBF_00588	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+IBBEKEBF_00588	gene	gsiD_2
+IBBEKEBF_00589	CDS	ddpD	putative D,D-dipeptide transport ATP-binding protein DdpD
+IBBEKEBF_00589	gene	ddpD
+IBBEKEBF_00590	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+IBBEKEBF_00590	gene	oppF_3
+IBBEKEBF_00591	CDS	fcuA_2	Ferrichrome receptor FcuA
+IBBEKEBF_00591	gene	fcuA_2
+IBBEKEBF_00592	CDS	fcuA_3	Ferrichrome receptor FcuA
+IBBEKEBF_00592	gene	fcuA_3
+IBBEKEBF_00593	CDS	hmuU_1	Hemin transport system permease protein HmuU
+IBBEKEBF_00593	gene	hmuU_1
+IBBEKEBF_00594	CDS	fecE	Fe(3+) dicitrate transport ATP-binding protein FecE
+IBBEKEBF_00594	gene	fecE
+IBBEKEBF_00595	CDS	hmuU_2	Hemin transport system permease protein HmuU
+IBBEKEBF_00595	gene	hmuU_2
+IBBEKEBF_00596	CDS	yhfQ	Putative ABC transporter substrate-binding lipoprotein YhfQ
+IBBEKEBF_00596	gene	yhfQ
+IBBEKEBF_00597	CDS	fcuA_4	Ferrichrome receptor FcuA
+IBBEKEBF_00597	gene	fcuA_4
+IBBEKEBF_00598	CDS	por	1.2.7.1	Pyruvate synthase
+IBBEKEBF_00598	gene	por
+IBBEKEBF_00599	CDS	gltC_2	HTH-type transcriptional regulator GltC
+IBBEKEBF_00599	gene	gltC_2
+IBBEKEBF_00600	CDS	hypothetical protein
+IBBEKEBF_00600	gene
+IBBEKEBF_00601	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+IBBEKEBF_00601	gene	cdaA
+IBBEKEBF_00602	CDS	cdaR	CdaA regulatory protein CdaR
+IBBEKEBF_00602	gene	cdaR
+IBBEKEBF_00603	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+IBBEKEBF_00603	gene	glmM
+IBBEKEBF_00604	CDS	hypothetical protein
+IBBEKEBF_00604	gene
+IBBEKEBF_00605	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+IBBEKEBF_00605	gene	nfrA1
+IBBEKEBF_00606	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+IBBEKEBF_00606	gene	yabJ
+IBBEKEBF_00607	CDS	hypothetical protein
+IBBEKEBF_00607	gene
+IBBEKEBF_00608	CDS	hypothetical protein
+IBBEKEBF_00608	gene
+IBBEKEBF_00609	CDS	hypothetical protein
+IBBEKEBF_00609	gene
+IBBEKEBF_00610	CDS	hypothetical protein
+IBBEKEBF_00610	gene
+IBBEKEBF_00611	CDS	bioY_3	Biotin transporter BioY
+IBBEKEBF_00611	gene	bioY_3
+IBBEKEBF_00612	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+IBBEKEBF_00612	gene	bioD1
+IBBEKEBF_00613	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+IBBEKEBF_00613	gene	bioA
+IBBEKEBF_00614	CDS	hypothetical protein
+IBBEKEBF_00614	gene
+IBBEKEBF_00615	CDS	ybhR_2	Inner membrane transport permease YbhR
+IBBEKEBF_00615	gene	ybhR_2
+IBBEKEBF_00616	CDS	rbbA	Ribosome-associated ATPase
+IBBEKEBF_00616	gene	rbbA
+IBBEKEBF_00617	CDS	mdtA	Multidrug resistance protein MdtA
+IBBEKEBF_00617	gene	mdtA
+IBBEKEBF_00618	CDS	kstR2	HTH-type transcriptional repressor KstR2
+IBBEKEBF_00618	gene	kstR2
+IBBEKEBF_00619	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+IBBEKEBF_00619	gene	madA
+IBBEKEBF_00620	CDS	hypothetical protein
+IBBEKEBF_00620	gene
+IBBEKEBF_00621	CDS	yfmC	Fe(3+)-citrate-binding protein YfmC
+IBBEKEBF_00621	gene	yfmC
+IBBEKEBF_00622	CDS	fepC_1	Ferric enterobactin transport ATP-binding protein FepC
+IBBEKEBF_00622	gene	fepC_1
+IBBEKEBF_00623	CDS	hmuU_3	Hemin transport system permease protein HmuU
+IBBEKEBF_00623	gene	hmuU_3
+IBBEKEBF_00624	CDS	Barstar
+IBBEKEBF_00624	gene
+IBBEKEBF_00625	CDS	3.1.27.-	Ribonuclease
+IBBEKEBF_00625	gene
+IBBEKEBF_00626	CDS	gltC_3	HTH-type transcriptional regulator GltC
+IBBEKEBF_00626	gene	gltC_3
+IBBEKEBF_00627	CDS	tal	2.2.1.2	Transaldolase
+IBBEKEBF_00627	gene	tal
+IBBEKEBF_00628	CDS	hypothetical protein
+IBBEKEBF_00628	gene
+IBBEKEBF_00629	CDS	hypothetical protein
+IBBEKEBF_00629	gene
+IBBEKEBF_00630	CDS	nfo	3.1.21.2	putative endonuclease 4
+IBBEKEBF_00630	gene	nfo
+IBBEKEBF_00631	CDS	hypothetical protein
+IBBEKEBF_00631	gene
+IBBEKEBF_00632	CDS	sbcD	Nuclease SbcCD subunit D
+IBBEKEBF_00632	gene	sbcD
+IBBEKEBF_00633	CDS	sbcC	Nuclease SbcCD subunit C
+IBBEKEBF_00633	gene	sbcC
+IBBEKEBF_00634	CDS	slmA	Nucleoid occlusion factor SlmA
+IBBEKEBF_00634	gene	slmA
+IBBEKEBF_00635	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+IBBEKEBF_00635	gene	ddpA_2
+IBBEKEBF_00636	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+IBBEKEBF_00636	gene	tyrS
+IBBEKEBF_00637	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+IBBEKEBF_00637	gene	gloA
+IBBEKEBF_00638	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+IBBEKEBF_00638	gene	tcdA
+IBBEKEBF_00639	CDS	hypothetical protein
+IBBEKEBF_00639	gene
+IBBEKEBF_00640	CDS	hypothetical protein
+IBBEKEBF_00640	gene
+IBBEKEBF_00641	CDS	hypothetical protein
+IBBEKEBF_00641	gene
+IBBEKEBF_00642	CDS	hypothetical protein
+IBBEKEBF_00642	gene
+IBBEKEBF_00643	CDS	hypothetical protein
+IBBEKEBF_00643	gene
+IBBEKEBF_00644	CDS	hypothetical protein
+IBBEKEBF_00644	gene
+IBBEKEBF_00645	CDS	rluC_1	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+IBBEKEBF_00645	gene	rluC_1
+IBBEKEBF_00646	CDS	hypothetical protein
+IBBEKEBF_00646	gene
+IBBEKEBF_00647	CDS	hypothetical protein
+IBBEKEBF_00647	gene
+IBBEKEBF_00648	CDS	hypothetical protein
+IBBEKEBF_00648	gene
+IBBEKEBF_00649	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+IBBEKEBF_00649	gene	gluD
+IBBEKEBF_00650	CDS	hypothetical protein
+IBBEKEBF_00650	gene
+IBBEKEBF_00651	CDS	hypothetical protein
+IBBEKEBF_00651	gene
+IBBEKEBF_00652	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+IBBEKEBF_00652	gene	purL
+IBBEKEBF_00653	CDS	hypothetical protein
+IBBEKEBF_00653	gene
+IBBEKEBF_00654	CDS	hypothetical protein
+IBBEKEBF_00654	gene
+IBBEKEBF_00655	CDS	mntP	putative manganese efflux pump MntP
+IBBEKEBF_00655	gene	mntP
+IBBEKEBF_00656	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+IBBEKEBF_00656	gene	mleN_2
+IBBEKEBF_00657	CDS	cirA_4	Colicin I receptor
+IBBEKEBF_00657	gene	cirA_4
+IBBEKEBF_00658	CDS	3.5.1.111	2-oxoglutaramate amidase
+IBBEKEBF_00658	gene
+IBBEKEBF_00659	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+IBBEKEBF_00659	gene	addA
+IBBEKEBF_00660	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+IBBEKEBF_00660	gene	addB
+IBBEKEBF_00661	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+IBBEKEBF_00661	gene	ahpC
+IBBEKEBF_00662	CDS	trxB	1.8.1.9	Thioredoxin reductase
+IBBEKEBF_00662	gene	trxB
+IBBEKEBF_00663	CDS	hypothetical protein
+IBBEKEBF_00663	gene
+IBBEKEBF_00664	CDS	putative ABC transporter ATP-binding protein
+IBBEKEBF_00664	gene
+IBBEKEBF_00665	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+IBBEKEBF_00665	gene	mnhA1
+IBBEKEBF_00666	CDS	hycD	Formate hydrogenlyase subunit 4
+IBBEKEBF_00666	gene	hycD
+IBBEKEBF_00667	CDS	hycG	Formate hydrogenlyase subunit 7
+IBBEKEBF_00667	gene	hycG
+IBBEKEBF_00668	CDS	hypothetical protein
+IBBEKEBF_00668	gene
+IBBEKEBF_00669	CDS	hycE	Formate hydrogenlyase subunit 5
+IBBEKEBF_00669	gene	hycE
+IBBEKEBF_00670	CDS	ndhI	1.6.5.-	NAD(P)H-quinone oxidoreductase subunit I
+IBBEKEBF_00670	gene	ndhI
+IBBEKEBF_00671	CDS	hypA	hydrogenase nickel incorporation protein HypA
+IBBEKEBF_00671	gene	hypA
+IBBEKEBF_00672	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+IBBEKEBF_00672	gene	hypB
+IBBEKEBF_00673	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+IBBEKEBF_00673	gene	hypF
+IBBEKEBF_00674	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+IBBEKEBF_00674	gene	hypC
+IBBEKEBF_00675	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+IBBEKEBF_00675	gene	hypD
+IBBEKEBF_00676	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+IBBEKEBF_00676	gene	hypE
+IBBEKEBF_00677	CDS	artP_2	Arginine-binding extracellular protein ArtP
+IBBEKEBF_00677	gene	artP_2
+IBBEKEBF_00678	CDS	sufC	Vegetative protein 296
+IBBEKEBF_00678	gene	sufC
+IBBEKEBF_00679	CDS	sufB	FeS cluster assembly protein SufB
+IBBEKEBF_00679	gene	sufB
+IBBEKEBF_00680	CDS	sufD	FeS cluster assembly protein SufD
+IBBEKEBF_00680	gene	sufD
+IBBEKEBF_00681	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+IBBEKEBF_00681	gene	sufS
+IBBEKEBF_00682	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+IBBEKEBF_00682	gene	sufU
+IBBEKEBF_00683	CDS	hypothetical protein
+IBBEKEBF_00683	gene
+IBBEKEBF_00684	CDS	hypothetical protein
+IBBEKEBF_00684	gene
+IBBEKEBF_00685	CDS	nucS	3.1.-.-	Endonuclease NucS
+IBBEKEBF_00685	gene	nucS
+IBBEKEBF_00686	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+IBBEKEBF_00686	gene	polC_1
+IBBEKEBF_00687	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+IBBEKEBF_00687	gene	glyQ
+IBBEKEBF_00688	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+IBBEKEBF_00688	gene	glyS
+IBBEKEBF_00689	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+IBBEKEBF_00689	gene	ynhG
+IBBEKEBF_00690	CDS	hypothetical protein
+IBBEKEBF_00690	gene
+IBBEKEBF_00691	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+IBBEKEBF_00691	gene	cobB
+IBBEKEBF_00692	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+IBBEKEBF_00692	gene	rluD_2
+IBBEKEBF_00693	CDS	hypothetical protein
+IBBEKEBF_00693	gene
+IBBEKEBF_00694	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+IBBEKEBF_00694	gene	cpdA_3
+IBBEKEBF_00695	CDS	hypothetical protein
+IBBEKEBF_00695	gene
+IBBEKEBF_00696	CDS	fliY_2	L-cystine-binding protein FliY
+IBBEKEBF_00696	gene	fliY_2
+IBBEKEBF_00697	CDS	artQ	Arginine transport system permease protein ArtQ
+IBBEKEBF_00697	gene	artQ
+IBBEKEBF_00698	CDS	occP	Octopine permease ATP-binding protein P
+IBBEKEBF_00698	gene	occP
+IBBEKEBF_00699	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+IBBEKEBF_00699	gene	loiP
+IBBEKEBF_00700	CDS	hypothetical protein
+IBBEKEBF_00700	gene
+IBBEKEBF_00701	CDS	rplT	50S ribosomal protein L20
+IBBEKEBF_00701	gene	rplT
+IBBEKEBF_00702	CDS	rpmI	50S ribosomal protein L35
+IBBEKEBF_00702	gene	rpmI
+IBBEKEBF_00703	CDS	infC	Translation initiation factor IF-3
+IBBEKEBF_00703	gene	infC
+IBBEKEBF_00704	CDS	hypothetical protein
+IBBEKEBF_00704	gene
+IBBEKEBF_00705	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+IBBEKEBF_00705	gene	thrZ
+IBBEKEBF_00706	CDS	hypothetical protein
+IBBEKEBF_00706	gene
+IBBEKEBF_00707	CDS	algC	5.4.2.2	Phosphomannomutase/phosphoglucomutase
+IBBEKEBF_00707	gene	algC
+IBBEKEBF_00708	CDS	hypothetical protein
+IBBEKEBF_00708	gene
+IBBEKEBF_00709	CDS	metN	3.6.3.-	Methionine import ATP-binding protein MetN
+IBBEKEBF_00709	gene	metN
+IBBEKEBF_00710	CDS	metI	D-methionine transport system permease protein MetI
+IBBEKEBF_00710	gene	metI
+IBBEKEBF_00711	CDS	rnhA	3.1.26.4	Ribonuclease H
+IBBEKEBF_00711	gene	rnhA
+IBBEKEBF_00712	CDS	hypothetical protein
+IBBEKEBF_00712	gene
+IBBEKEBF_00713	CDS	hldE	Bifunctional protein HldE
+IBBEKEBF_00713	gene	hldE
+IBBEKEBF_00714	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+IBBEKEBF_00714	gene
+IBBEKEBF_00715	CDS	hypothetical protein
+IBBEKEBF_00715	gene
+IBBEKEBF_00716	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+IBBEKEBF_00716	gene	ykoC
+IBBEKEBF_00717	CDS	ykoD	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+IBBEKEBF_00717	gene	ykoD
+IBBEKEBF_00718	CDS	hypothetical protein
+IBBEKEBF_00718	gene
+IBBEKEBF_00719	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+IBBEKEBF_00719	gene	bchI_1
+IBBEKEBF_00720	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+IBBEKEBF_00720	gene	bchI_2
+IBBEKEBF_00721	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+IBBEKEBF_00721	gene	mftC
+IBBEKEBF_00722	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+IBBEKEBF_00722	gene	cobN
+IBBEKEBF_00723	CDS	yfiY_1	putative siderophore-binding lipoprotein YfiY
+IBBEKEBF_00723	gene	yfiY_1
+IBBEKEBF_00724	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+IBBEKEBF_00724	gene	nifD_1
+IBBEKEBF_00725	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+IBBEKEBF_00725	gene	nifD_2
+IBBEKEBF_00726	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+IBBEKEBF_00726	gene	nifH1
+IBBEKEBF_00727	CDS	hypothetical protein
+IBBEKEBF_00727	gene
+IBBEKEBF_00728	CDS	hypothetical protein
+IBBEKEBF_00728	gene
+IBBEKEBF_00729	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+IBBEKEBF_00729	gene	ygfA
+IBBEKEBF_00730	CDS	hypothetical protein
+IBBEKEBF_00730	gene
+IBBEKEBF_00731	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+IBBEKEBF_00731	gene	tgt
+IBBEKEBF_00732	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+IBBEKEBF_00732	gene	queA
+IBBEKEBF_00733	CDS	lytB	Amidase enhancer
+IBBEKEBF_00733	gene	lytB
+IBBEKEBF_00734	CDS	hypothetical protein
+IBBEKEBF_00734	gene
+IBBEKEBF_00735	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+IBBEKEBF_00735	gene	ruvB
+IBBEKEBF_00736	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+IBBEKEBF_00736	gene	ruvA
+IBBEKEBF_00737	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+IBBEKEBF_00737	gene	ruvC
+IBBEKEBF_00738	CDS	dat	2.6.1.21	D-alanine aminotransferase
+IBBEKEBF_00738	gene	dat
+IBBEKEBF_00739	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+IBBEKEBF_00739	gene	carE
+IBBEKEBF_00740	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+IBBEKEBF_00740	gene	carD
+IBBEKEBF_00741	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+IBBEKEBF_00741	gene	dnaE
+IBBEKEBF_00742	CDS	hypothetical protein
+IBBEKEBF_00742	gene
+IBBEKEBF_00743	CDS	hypothetical protein
+IBBEKEBF_00743	gene
+IBBEKEBF_00744	CDS	hypothetical protein
+IBBEKEBF_00744	gene
+IBBEKEBF_00745	CDS	hypothetical protein
+IBBEKEBF_00745	gene
+IBBEKEBF_00746	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+IBBEKEBF_00746	gene	ftsW
+IBBEKEBF_00747	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+IBBEKEBF_00747	gene	trmB
+IBBEKEBF_00748	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+IBBEKEBF_00748	gene	eptC_1
+IBBEKEBF_00749	CDS	hypothetical protein
+IBBEKEBF_00749	gene
+IBBEKEBF_00750	CDS	hypothetical protein
+IBBEKEBF_00750	gene
+IBBEKEBF_00751	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+IBBEKEBF_00751	gene	exoA
+IBBEKEBF_00752	CDS	srrA	Transcriptional regulatory protein SrrA
+IBBEKEBF_00752	gene	srrA
+IBBEKEBF_00753	CDS	5.1.3.2	UDP-glucose 4-epimerase
+IBBEKEBF_00753	gene
+IBBEKEBF_00754	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+IBBEKEBF_00754	gene	yidA_1
+IBBEKEBF_00755	CDS	yijE	putative cystine transporter YijE
+IBBEKEBF_00755	gene	yijE
+IBBEKEBF_00756	CDS	rluC_2	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+IBBEKEBF_00756	gene	rluC_2
+IBBEKEBF_00757	CDS	hypothetical protein
+IBBEKEBF_00757	gene
+IBBEKEBF_00758	CDS	hypothetical protein
+IBBEKEBF_00758	gene
+IBBEKEBF_00759	CDS	hypothetical protein
+IBBEKEBF_00759	gene
+IBBEKEBF_00760	CDS	hypothetical protein
+IBBEKEBF_00760	gene
+IBBEKEBF_00761	CDS	hypothetical protein
+IBBEKEBF_00761	gene
+IBBEKEBF_00762	CDS	hypothetical protein
+IBBEKEBF_00762	gene
+IBBEKEBF_00763	CDS	trpA	4.2.1.20	Tryptophan synthase alpha chain
+IBBEKEBF_00763	gene	trpA
+IBBEKEBF_00764	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+IBBEKEBF_00764	gene	trpB
+IBBEKEBF_00765	CDS	xcpT	Type II secretion system protein G
+IBBEKEBF_00765	gene	xcpT
+IBBEKEBF_00766	CDS	hypothetical protein
+IBBEKEBF_00766	gene
+IBBEKEBF_00767	CDS	hypothetical protein
+IBBEKEBF_00767	gene
+IBBEKEBF_00768	CDS	glnA	6.3.1.2	Glutamine synthetase
+IBBEKEBF_00768	gene	glnA
+IBBEKEBF_00769	CDS	hypothetical protein
+IBBEKEBF_00769	gene
+IBBEKEBF_00770	CDS	rpsU	30S ribosomal protein S21
+IBBEKEBF_00770	gene	rpsU
+IBBEKEBF_00771	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+IBBEKEBF_00771	gene
+IBBEKEBF_00772	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+IBBEKEBF_00772	gene	mtaB
+IBBEKEBF_00773	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+IBBEKEBF_00773	gene	act
+IBBEKEBF_00774	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+IBBEKEBF_00774	gene	dut
+IBBEKEBF_00775	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+IBBEKEBF_00775	gene	pnp
+IBBEKEBF_00776	CDS	rpsO	30S ribosomal protein S15
+IBBEKEBF_00776	gene	rpsO
+IBBEKEBF_00777	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+IBBEKEBF_00777	gene	yxdL
+IBBEKEBF_00778	CDS	hypothetical protein
+IBBEKEBF_00778	gene
+IBBEKEBF_00779	CDS	hypothetical protein
+IBBEKEBF_00779	gene
+IBBEKEBF_00780	CDS	hypothetical protein
+IBBEKEBF_00780	gene
+IBBEKEBF_00781	CDS	hypothetical protein
+IBBEKEBF_00781	gene
+IBBEKEBF_00782	CDS	uvrC	UvrABC system protein C
+IBBEKEBF_00782	gene	uvrC
+IBBEKEBF_00783	CDS	uvrA	UvrABC system protein A
+IBBEKEBF_00783	gene	uvrA
+IBBEKEBF_00784	CDS	uvrB	UvrABC system protein B
+IBBEKEBF_00784	gene	uvrB
+IBBEKEBF_00785	CDS	hypothetical protein
+IBBEKEBF_00785	gene
+IBBEKEBF_00786	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+IBBEKEBF_00786	gene	gatB
+IBBEKEBF_00787	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+IBBEKEBF_00787	gene	gatA
+IBBEKEBF_00788	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+IBBEKEBF_00788	gene	gatC
+IBBEKEBF_00789	CDS	ligA	6.5.1.2	DNA ligase
+IBBEKEBF_00789	gene	ligA
+IBBEKEBF_00790	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+IBBEKEBF_00790	gene	pcrA
+IBBEKEBF_00791	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+IBBEKEBF_00791	gene	ppaC
+IBBEKEBF_00792	CDS	bepE	Efflux pump membrane transporter BepE
+IBBEKEBF_00792	gene	bepE
+IBBEKEBF_00793	CDS	bepF	Efflux pump periplasmic linker BepF
+IBBEKEBF_00793	gene	bepF
+IBBEKEBF_00794	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+IBBEKEBF_00794	gene	tabA
+IBBEKEBF_00795	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+IBBEKEBF_00795	gene	ydjZ_2
+IBBEKEBF_00796	CDS	thrC	4.2.3.1	Threonine synthase
+IBBEKEBF_00796	gene	thrC
+IBBEKEBF_00797	tRNA	tRNA-Lys(ctt)
+IBBEKEBF_00797	gene
+IBBEKEBF_00798	tRNA	tRNA-Arg(ccg)
+IBBEKEBF_00798	gene
+IBBEKEBF_00799	CDS	alr	5.1.1.1	Alanine racemase
+IBBEKEBF_00799	gene	alr
+IBBEKEBF_00800	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+IBBEKEBF_00800	gene	hemN
+IBBEKEBF_00801	CDS	lepA	3.6.5.-	Elongation factor 4
+IBBEKEBF_00801	gene	lepA
+IBBEKEBF_00802	CDS	yicL	putative inner membrane transporter YicL
+IBBEKEBF_00802	gene	yicL
+IBBEKEBF_00803	rRNA	23S ribosomal RNA
+IBBEKEBF_00803	gene
+IBBEKEBF_00804	tRNA	tRNA-Ala(tgc)
+IBBEKEBF_00804	gene
+IBBEKEBF_00805	tRNA	tRNA-Ile(gat)
+IBBEKEBF_00805	gene
+IBBEKEBF_00806	rRNA	16S ribosomal RNA
+IBBEKEBF_00806	gene
+IBBEKEBF_00807	CDS	hypothetical protein
+IBBEKEBF_00807	gene
+IBBEKEBF_00808	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+IBBEKEBF_00808	gene	mepM
+IBBEKEBF_00809	CDS	hypothetical protein
+IBBEKEBF_00809	gene
+IBBEKEBF_00810	CDS	parB	putative chromosome-partitioning protein ParB
+IBBEKEBF_00810	gene	parB
+IBBEKEBF_00811	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+IBBEKEBF_00811	gene	soj
+IBBEKEBF_00812	CDS	sglT	Sodium/glucose cotransporter
+IBBEKEBF_00812	gene	sglT
+IBBEKEBF_00813	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+IBBEKEBF_00813	gene	gph
+IBBEKEBF_00814	CDS	GTP cyclohydrolase 1 type 2 
+IBBEKEBF_00814	gene
+IBBEKEBF_00815	CDS	arfA	Peptidoglycan-binding protein ArfA
+IBBEKEBF_00815	gene	arfA
+IBBEKEBF_00816	CDS	hypothetical protein
+IBBEKEBF_00816	gene
+IBBEKEBF_00817	CDS	hypothetical protein
+IBBEKEBF_00817	gene
+IBBEKEBF_00818	CDS	hypothetical protein
+IBBEKEBF_00818	gene
+IBBEKEBF_00819	CDS	hypothetical protein
+IBBEKEBF_00819	gene
+IBBEKEBF_00820	CDS	recF_2	DNA replication and repair protein RecF
+IBBEKEBF_00820	gene	recF_2
+IBBEKEBF_00821	CDS	hypothetical protein
+IBBEKEBF_00821	gene
+IBBEKEBF_00822	CDS	dnaN	2.7.7.7	DNA polymerase III subunit beta
+IBBEKEBF_00822	gene	dnaN
+IBBEKEBF_00823	CDS	dnaA	Chromosomal replication initiator protein DnaA
+IBBEKEBF_00823	gene	dnaA
+IBBEKEBF_00824	tRNA	tRNA-Trp(cca)
+IBBEKEBF_00824	gene
+IBBEKEBF_00825	tRNA	tRNA-Arg(acg)
+IBBEKEBF_00825	gene
+IBBEKEBF_00826	CDS	hypothetical protein
+IBBEKEBF_00826	gene
+IBBEKEBF_00827	CDS	yeeO	putative FMN/FAD exporter YeeO
+IBBEKEBF_00827	gene	yeeO
+IBBEKEBF_00828	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+IBBEKEBF_00828	gene	yfkO
+IBBEKEBF_00829	CDS	hypothetical protein
+IBBEKEBF_00829	gene
+IBBEKEBF_00830	CDS	Oxalate-binding protein
+IBBEKEBF_00830	gene
+IBBEKEBF_00831	CDS	fbiB_1	6.3.2.31	Coenzyme F420:L-glutamate ligase
+IBBEKEBF_00831	gene	fbiB_1
+IBBEKEBF_00832	CDS	fbiB_2	6.3.2.31	Coenzyme F420:L-glutamate ligase
+IBBEKEBF_00832	gene	fbiB_2
+IBBEKEBF_00833	CDS	hypothetical protein
+IBBEKEBF_00833	gene
+IBBEKEBF_00834	CDS	hypothetical protein
+IBBEKEBF_00834	gene
+IBBEKEBF_00835	CDS	hypothetical protein
+IBBEKEBF_00835	gene
+IBBEKEBF_00836	CDS	yhaI	Inner membrane protein YhaI
+IBBEKEBF_00836	gene	yhaI
+IBBEKEBF_00837	CDS	dnaJ_2	Chaperone protein DnaJ
+IBBEKEBF_00837	gene	dnaJ_2
+IBBEKEBF_00838	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+IBBEKEBF_00838	gene	tcyL_1
+IBBEKEBF_00839	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+IBBEKEBF_00839	gene	tcyL_2
+IBBEKEBF_00840	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+IBBEKEBF_00840	gene	tcyC
+IBBEKEBF_00841	CDS	hypothetical protein
+IBBEKEBF_00841	gene
+IBBEKEBF_00842	CDS	odh	1.5.1.28	Opine dehydrogenase
+IBBEKEBF_00842	gene	odh
+IBBEKEBF_00843	CDS	hypothetical protein
+IBBEKEBF_00843	gene
+IBBEKEBF_00844	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+IBBEKEBF_00844	gene	deoC
+IBBEKEBF_00845	CDS	mntB_1	Manganese transport system membrane protein MntB
+IBBEKEBF_00845	gene	mntB_1
+IBBEKEBF_00846	CDS	mntB_2	Manganese transport system membrane protein MntB
+IBBEKEBF_00846	gene	mntB_2
+IBBEKEBF_00847	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+IBBEKEBF_00847	gene	znuC_1
+IBBEKEBF_00848	CDS	troA	Periplasmic zinc-binding protein TroA
+IBBEKEBF_00848	gene	troA
+IBBEKEBF_00849	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+IBBEKEBF_00849	gene	lcfB
+IBBEKEBF_00850	CDS	hypothetical protein
+IBBEKEBF_00850	gene
+IBBEKEBF_00851	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+IBBEKEBF_00851	gene	mnmG
+IBBEKEBF_00852	CDS	hypothetical protein
+IBBEKEBF_00852	gene
+IBBEKEBF_00853	CDS	hypothetical protein
+IBBEKEBF_00853	gene
+IBBEKEBF_00854	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+IBBEKEBF_00854	gene	tyrA
+IBBEKEBF_00855	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+IBBEKEBF_00855	gene	aroB
+IBBEKEBF_00856	tRNA	tRNA-Arg(cct)
+IBBEKEBF_00856	gene
+IBBEKEBF_00857	CDS	hypothetical protein
+IBBEKEBF_00857	gene
+IBBEKEBF_00858	CDS	hypothetical protein
+IBBEKEBF_00858	gene
+IBBEKEBF_00859	CDS	hypothetical protein
+IBBEKEBF_00859	gene
+IBBEKEBF_00860	CDS	hypothetical protein
+IBBEKEBF_00860	gene
+IBBEKEBF_00861	CDS	epsH_1	2.4.-.-	Putative glycosyltransferase EpsH
+IBBEKEBF_00861	gene	epsH_1
+IBBEKEBF_00862	CDS	hypothetical protein
+IBBEKEBF_00862	gene
+IBBEKEBF_00863	CDS	spsI	Bifunctional IPC transferase and DIPP synthase
+IBBEKEBF_00863	gene	spsI
+IBBEKEBF_00864	CDS	hypothetical protein
+IBBEKEBF_00864	gene
+IBBEKEBF_00865	CDS	hypothetical protein
+IBBEKEBF_00865	gene
+IBBEKEBF_00866	CDS	hypothetical protein
+IBBEKEBF_00866	gene
+IBBEKEBF_00867	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+IBBEKEBF_00867	gene	eptC_2
+IBBEKEBF_00868	CDS	hypothetical protein
+IBBEKEBF_00868	gene
+IBBEKEBF_00869	CDS	icaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+IBBEKEBF_00869	gene	icaB
+IBBEKEBF_00870	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+IBBEKEBF_00870	gene	bshA
+IBBEKEBF_00871	CDS	yvgN	1.1.1.-	Glyoxal reductase
+IBBEKEBF_00871	gene	yvgN
+IBBEKEBF_00872	CDS	omp-alpha_1	Outer membrane protein alpha
+IBBEKEBF_00872	gene	omp-alpha_1
+IBBEKEBF_00873	CDS	hypothetical protein
+IBBEKEBF_00873	gene
+IBBEKEBF_00874	CDS	hypothetical protein
+IBBEKEBF_00874	gene
+IBBEKEBF_00875	tRNA	tRNA-Cys(gca)
+IBBEKEBF_00875	gene
+IBBEKEBF_00876	CDS	ansB	3.5.1.1	L-asparaginase 2
+IBBEKEBF_00876	gene	ansB
+IBBEKEBF_00877	CDS	Leu/Ile/Val-binding protein 
+IBBEKEBF_00877	gene
+IBBEKEBF_00878	CDS	hypothetical protein
+IBBEKEBF_00878	gene
+IBBEKEBF_00879	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+IBBEKEBF_00879	gene	tag
+IBBEKEBF_00880	CDS	hypothetical protein
+IBBEKEBF_00880	gene
+IBBEKEBF_00881	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+IBBEKEBF_00881	gene	mnmA
+IBBEKEBF_00882	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+IBBEKEBF_00882	gene	fabM
+IBBEKEBF_00883	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+IBBEKEBF_00883	gene	dcuB
+IBBEKEBF_00884	CDS	pbpF_2	Penicillin-binding protein 1F
+IBBEKEBF_00884	gene	pbpF_2
+IBBEKEBF_00885	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+IBBEKEBF_00885	gene	gyrB
+IBBEKEBF_00886	CDS	rpsJ	30S ribosomal protein S10
+IBBEKEBF_00886	gene	rpsJ
+IBBEKEBF_00887	CDS	rplC	50S ribosomal protein L3
+IBBEKEBF_00887	gene	rplC
+IBBEKEBF_00888	CDS	rplD	50S ribosomal protein L4
+IBBEKEBF_00888	gene	rplD
+IBBEKEBF_00889	CDS	rplW	50S ribosomal protein L23
+IBBEKEBF_00889	gene	rplW
+IBBEKEBF_00890	CDS	rplB	50S ribosomal protein L2
+IBBEKEBF_00890	gene	rplB
+IBBEKEBF_00891	CDS	rpsS	30S ribosomal protein S19
+IBBEKEBF_00891	gene	rpsS
+IBBEKEBF_00892	CDS	rplV	50S ribosomal protein L22
+IBBEKEBF_00892	gene	rplV
+IBBEKEBF_00893	CDS	rpsC	30S ribosomal protein S3
+IBBEKEBF_00893	gene	rpsC
+IBBEKEBF_00894	CDS	rplP	50S ribosomal protein L16
+IBBEKEBF_00894	gene	rplP
+IBBEKEBF_00895	CDS	rpmC	50S ribosomal protein L29
+IBBEKEBF_00895	gene	rpmC
+IBBEKEBF_00896	CDS	rpsQ	30S ribosomal protein S17
+IBBEKEBF_00896	gene	rpsQ
+IBBEKEBF_00897	CDS	rplN	50S ribosomal protein L14
+IBBEKEBF_00897	gene	rplN
+IBBEKEBF_00898	CDS	rplX	50S ribosomal protein L24
+IBBEKEBF_00898	gene	rplX
+IBBEKEBF_00899	CDS	rplE	50S ribosomal protein L5
+IBBEKEBF_00899	gene	rplE
+IBBEKEBF_00900	CDS	rpsN2	Alternate 30S ribosomal protein S14
+IBBEKEBF_00900	gene	rpsN2
+IBBEKEBF_00901	CDS	rpsH	30S ribosomal protein S8
+IBBEKEBF_00901	gene	rpsH
+IBBEKEBF_00902	CDS	rplF	50S ribosomal protein L6
+IBBEKEBF_00902	gene	rplF
+IBBEKEBF_00903	CDS	rplR	50S ribosomal protein L18
+IBBEKEBF_00903	gene	rplR
+IBBEKEBF_00904	CDS	rpsE	30S ribosomal protein S5
+IBBEKEBF_00904	gene	rpsE
+IBBEKEBF_00905	CDS	rpmD	50S ribosomal protein L30
+IBBEKEBF_00905	gene	rpmD
+IBBEKEBF_00906	CDS	rplO	50S ribosomal protein L15
+IBBEKEBF_00906	gene	rplO
+IBBEKEBF_00907	CDS	secY	Protein translocase subunit SecY
+IBBEKEBF_00907	gene	secY
+IBBEKEBF_00908	CDS	adk	2.7.4.3	Adenylate kinase
+IBBEKEBF_00908	gene	adk
+IBBEKEBF_00909	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+IBBEKEBF_00909	gene	map
+IBBEKEBF_00910	CDS	infA	Translation initiation factor IF-1
+IBBEKEBF_00910	gene	infA
+IBBEKEBF_00911	CDS	rpsM	30S ribosomal protein S13
+IBBEKEBF_00911	gene	rpsM
+IBBEKEBF_00912	CDS	rpsK	30S ribosomal protein S11
+IBBEKEBF_00912	gene	rpsK
+IBBEKEBF_00913	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+IBBEKEBF_00913	gene	rpoA
+IBBEKEBF_00914	CDS	rplQ	50S ribosomal protein L17
+IBBEKEBF_00914	gene	rplQ
+IBBEKEBF_00915	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+IBBEKEBF_00915	gene	polC_2
+IBBEKEBF_00916	CDS	ribN	Riboflavin transporter
+IBBEKEBF_00916	gene	ribN
+IBBEKEBF_00917	CDS	hypothetical protein
+IBBEKEBF_00917	gene
+IBBEKEBF_00918	CDS	hypothetical protein
+IBBEKEBF_00918	gene
+IBBEKEBF_00919	tRNA	tRNA-Ser(tga)
+IBBEKEBF_00919	gene
+IBBEKEBF_00920	CDS	tig	5.2.1.8	Trigger factor
+IBBEKEBF_00920	gene	tig
+IBBEKEBF_00921	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+IBBEKEBF_00921	gene	clpP
+IBBEKEBF_00922	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+IBBEKEBF_00922	gene	clpX
+IBBEKEBF_00923	CDS	lon1	3.4.21.53	Lon protease 1
+IBBEKEBF_00923	gene	lon1
+IBBEKEBF_00924	CDS	engB	putative GTP-binding protein EngB
+IBBEKEBF_00924	gene	engB
+IBBEKEBF_00925	CDS	hypothetical protein
+IBBEKEBF_00925	gene
+IBBEKEBF_00926	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+IBBEKEBF_00926	gene	mtnW
+IBBEKEBF_00927	CDS	2.4.-.-	putative glycosyltransferase
+IBBEKEBF_00927	gene
+IBBEKEBF_00928	CDS	hypothetical protein
+IBBEKEBF_00928	gene
+IBBEKEBF_00929	CDS	hypothetical protein
+IBBEKEBF_00929	gene
+IBBEKEBF_00930	CDS	hypothetical protein
+IBBEKEBF_00930	gene
+IBBEKEBF_00931	CDS	hypothetical protein
+IBBEKEBF_00931	gene
+IBBEKEBF_00932	CDS	hypothetical protein
+IBBEKEBF_00932	gene
+IBBEKEBF_00933	CDS	hypothetical protein
+IBBEKEBF_00933	gene
+IBBEKEBF_00934	CDS	Leu/Ile/Val-binding protein 
+IBBEKEBF_00934	gene
+IBBEKEBF_00935	CDS	hypothetical protein
+IBBEKEBF_00935	gene
+IBBEKEBF_00936	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+IBBEKEBF_00936	gene	braC
+IBBEKEBF_00937	CDS	hypothetical protein
+IBBEKEBF_00937	gene
+IBBEKEBF_00938	CDS	26 kDa periplasmic immunogenic protein
+IBBEKEBF_00938	gene
+IBBEKEBF_00939	CDS	rpmG2	50S ribosomal protein L33 2
+IBBEKEBF_00939	gene	rpmG2
+IBBEKEBF_00940	CDS	secE	Protein translocase subunit SecE
+IBBEKEBF_00940	gene	secE
+IBBEKEBF_00941	CDS	nusG	Transcription termination/antitermination protein NusG
+IBBEKEBF_00941	gene	nusG
+IBBEKEBF_00942	CDS	rplK	50S ribosomal protein L11
+IBBEKEBF_00942	gene	rplK
+IBBEKEBF_00943	CDS	rplA	50S ribosomal protein L1
+IBBEKEBF_00943	gene	rplA
+IBBEKEBF_00944	CDS	rplJ	50S ribosomal protein L10
+IBBEKEBF_00944	gene	rplJ
+IBBEKEBF_00945	CDS	rplL	50S ribosomal protein L7/L12
+IBBEKEBF_00945	gene	rplL
+IBBEKEBF_00946	CDS	cirA_5	Colicin I receptor
+IBBEKEBF_00946	gene	cirA_5
+IBBEKEBF_00947	CDS	hypothetical protein
+IBBEKEBF_00947	gene
+IBBEKEBF_00948	CDS	upaG	Autotransporter adhesin UpaG
+IBBEKEBF_00948	gene	upaG
+IBBEKEBF_00949	CDS	trkA	Trk system potassium uptake protein TrkA
+IBBEKEBF_00949	gene	trkA
+IBBEKEBF_00950	CDS	trkH	Trk system potassium uptake protein TrkH
+IBBEKEBF_00950	gene	trkH
+IBBEKEBF_00951	CDS	htpX	3.4.24.-	Protease HtpX
+IBBEKEBF_00951	gene	htpX
+IBBEKEBF_00952	CDS	hypothetical protein
+IBBEKEBF_00952	gene
+IBBEKEBF_00953	CDS	hypothetical protein
+IBBEKEBF_00953	gene
+IBBEKEBF_00954	CDS	hypothetical protein
+IBBEKEBF_00954	gene
+IBBEKEBF_00955	CDS	perR_1	Peroxide operon regulator
+IBBEKEBF_00955	gene	perR_1
+IBBEKEBF_00956	CDS	hypothetical protein
+IBBEKEBF_00956	gene
+IBBEKEBF_00957	CDS	hypothetical protein
+IBBEKEBF_00957	gene
+IBBEKEBF_00958	CDS	flr	Flavoredoxin
+IBBEKEBF_00958	gene	flr
+IBBEKEBF_00959	CDS	hypothetical protein
+IBBEKEBF_00959	gene
+IBBEKEBF_00960	CDS	hypothetical protein
+IBBEKEBF_00960	gene
+IBBEKEBF_00961	CDS	hypothetical protein
+IBBEKEBF_00961	gene
+IBBEKEBF_00962	CDS	hypothetical protein
+IBBEKEBF_00962	gene
+IBBEKEBF_00963	CDS	hypothetical protein
+IBBEKEBF_00963	gene
+IBBEKEBF_00964	CDS	hypothetical protein
+IBBEKEBF_00964	gene
+IBBEKEBF_00965	CDS	glf	5.4.99.9	UDP-galactopyranose mutase
+IBBEKEBF_00965	gene	glf
+IBBEKEBF_00966	CDS	gumD	2.7.8.31	UDP-glucose:undecaprenyl-phosphate glucose-1-phosphate transferase
+IBBEKEBF_00966	gene	gumD
+IBBEKEBF_00967	CDS	hypothetical protein
+IBBEKEBF_00967	gene
+IBBEKEBF_00968	CDS	ugd	1.1.1.22	UDP-glucose 6-dehydrogenase
+IBBEKEBF_00968	gene	ugd
+IBBEKEBF_00969	CDS	epsJ_1	2.4.-.-	putative glycosyltransferase EpsJ
+IBBEKEBF_00969	gene	epsJ_1
+IBBEKEBF_00970	CDS	epsH_2	2.4.-.-	Putative glycosyltransferase EpsH
+IBBEKEBF_00970	gene	epsH_2
+IBBEKEBF_00971	CDS	epsJ_2	2.4.-.-	putative glycosyltransferase EpsJ
+IBBEKEBF_00971	gene	epsJ_2
+IBBEKEBF_00972	CDS	epsJ_3	2.4.-.-	putative glycosyltransferase EpsJ
+IBBEKEBF_00972	gene	epsJ_3
+IBBEKEBF_00973	CDS	tagH	3.6.3.40	Teichoic acids export ATP-binding protein TagH
+IBBEKEBF_00973	gene	tagH
+IBBEKEBF_00974	CDS	kpsM	Polysialic acid transport protein KpsM
+IBBEKEBF_00974	gene	kpsM
+IBBEKEBF_00975	CDS	glfT2	2.4.1.288	Galactofuranosyltransferase GlfT2
+IBBEKEBF_00975	gene	glfT2
+IBBEKEBF_00976	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+IBBEKEBF_00976	gene	pfkA
+IBBEKEBF_00977	CDS	hypothetical protein
+IBBEKEBF_00977	gene
+IBBEKEBF_00978	CDS	aroL	2.7.1.71	Shikimate kinase 2
+IBBEKEBF_00978	gene	aroL
+IBBEKEBF_00979	CDS	hypothetical protein
+IBBEKEBF_00979	gene
+IBBEKEBF_00980	CDS	hypothetical protein
+IBBEKEBF_00980	gene
+IBBEKEBF_00981	CDS	hypothetical protein
+IBBEKEBF_00981	gene
+IBBEKEBF_00982	CDS	hypothetical protein
+IBBEKEBF_00982	gene
+IBBEKEBF_00983	CDS	hypothetical protein
+IBBEKEBF_00983	gene
+IBBEKEBF_00984	CDS	folA	1.5.1.3	Dihydrofolate reductase
+IBBEKEBF_00984	gene	folA
+IBBEKEBF_00985	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+IBBEKEBF_00985	gene	thyA1
+IBBEKEBF_00986	CDS	hypothetical protein
+IBBEKEBF_00986	gene
+IBBEKEBF_00987	CDS	lolD	3.6.3.-	Lipoprotein-releasing system ATP-binding protein LolD
+IBBEKEBF_00987	gene	lolD
+IBBEKEBF_00988	CDS	hypothetical protein
+IBBEKEBF_00988	gene
+IBBEKEBF_00989	CDS	hypothetical protein
+IBBEKEBF_00989	gene
+IBBEKEBF_00990	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+IBBEKEBF_00990	gene	mnmE
+IBBEKEBF_00991	CDS	udp	2.4.2.3	Uridine phosphorylase
+IBBEKEBF_00991	gene	udp
+IBBEKEBF_00992	CDS	perR_2	Transcriptional regulator PerR
+IBBEKEBF_00992	gene	perR_2
+IBBEKEBF_00993	CDS	hypothetical protein
+IBBEKEBF_00993	gene
+IBBEKEBF_00994	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+IBBEKEBF_00994	gene	znuA
+IBBEKEBF_00995	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+IBBEKEBF_00995	gene	znuC_2
+IBBEKEBF_00996	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+IBBEKEBF_00996	gene	znuB
+IBBEKEBF_00997	CDS	hypothetical protein
+IBBEKEBF_00997	gene
+IBBEKEBF_00998	CDS	hypothetical protein
+IBBEKEBF_00998	gene
+IBBEKEBF_00999	CDS	hypothetical protein
+IBBEKEBF_00999	gene
+IBBEKEBF_01000	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+IBBEKEBF_01000	gene	apbE_1
+IBBEKEBF_01001	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+IBBEKEBF_01001	gene	frdB
+IBBEKEBF_01002	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+IBBEKEBF_01002	gene	frdA
+IBBEKEBF_01003	CDS	hypothetical protein
+IBBEKEBF_01003	gene
+IBBEKEBF_01004	CDS	hypothetical protein
+IBBEKEBF_01004	gene
+IBBEKEBF_01005	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+IBBEKEBF_01005	gene	apbE_2
+IBBEKEBF_01006	CDS	exbB	Biopolymer transport protein ExbB
+IBBEKEBF_01006	gene	exbB
+IBBEKEBF_01007	CDS	exbD	Biopolymer transport protein ExbD
+IBBEKEBF_01007	gene	exbD
+IBBEKEBF_01008	CDS	hypothetical protein
+IBBEKEBF_01008	gene
+IBBEKEBF_01009	CDS	efeU	Ferrous iron permease EfeU
+IBBEKEBF_01009	gene	efeU
+IBBEKEBF_01010	CDS	tpd	34 kDa membrane antigen
+IBBEKEBF_01010	gene	tpd
+IBBEKEBF_01011	CDS	hypothetical protein
+IBBEKEBF_01011	gene
+IBBEKEBF_01012	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+IBBEKEBF_01012	gene	macB_1
+IBBEKEBF_01013	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+IBBEKEBF_01013	gene	macB_2
+IBBEKEBF_01014	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+IBBEKEBF_01014	gene	yknY
+IBBEKEBF_01015	CDS	hypothetical protein
+IBBEKEBF_01015	gene
+IBBEKEBF_01016	CDS	hypothetical protein
+IBBEKEBF_01016	gene
+IBBEKEBF_01017	CDS	hypothetical protein
+IBBEKEBF_01017	gene
+IBBEKEBF_01018	CDS	hypothetical protein
+IBBEKEBF_01018	gene
+IBBEKEBF_01019	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+IBBEKEBF_01019	gene	ftnA
+IBBEKEBF_01020	CDS	der	GTPase Der
+IBBEKEBF_01020	gene	der
+IBBEKEBF_01021	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+IBBEKEBF_01021	gene	plsY
+IBBEKEBF_01022	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+IBBEKEBF_01022	gene	gpsA
+IBBEKEBF_01023	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+IBBEKEBF_01023	gene	rsmD
+IBBEKEBF_01024	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+IBBEKEBF_01024	gene	coaD
+IBBEKEBF_01025	CDS	hypothetical protein
+IBBEKEBF_01025	gene
+IBBEKEBF_01026	CDS	comEA	ComE operon protein 1
+IBBEKEBF_01026	gene	comEA
+IBBEKEBF_01027	CDS	comEC_2	ComE operon protein 3
+IBBEKEBF_01027	gene	comEC_2
+IBBEKEBF_01028	CDS	hypothetical protein
+IBBEKEBF_01028	gene
+IBBEKEBF_01029	CDS	vanW	Vancomycin B-type resistance protein VanW
+IBBEKEBF_01029	gene	vanW
+IBBEKEBF_01030	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+IBBEKEBF_01030	gene	polC_3
+IBBEKEBF_01031	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+IBBEKEBF_01031	gene	queG
+IBBEKEBF_01032	CDS	2.7.1.176	Toxin zeta
+IBBEKEBF_01032	gene
+IBBEKEBF_01033	CDS	hypothetical protein
+IBBEKEBF_01033	gene
+IBBEKEBF_01034	CDS	hypothetical protein
+IBBEKEBF_01034	gene
+IBBEKEBF_01035	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+IBBEKEBF_01035	gene	sdhB
+IBBEKEBF_01036	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+IBBEKEBF_01036	gene	sdhA
+IBBEKEBF_01037	tRNA	tRNA-Pro(cgg)
+IBBEKEBF_01037	gene
+IBBEKEBF_01038	tRNA	tRNA-Gly(tcc)
+IBBEKEBF_01038	gene
+IBBEKEBF_01039	CDS	hypothetical protein
+IBBEKEBF_01039	gene
+IBBEKEBF_01040	CDS	hypothetical protein
+IBBEKEBF_01040	gene
+IBBEKEBF_01041	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+IBBEKEBF_01041	gene
+IBBEKEBF_01042	CDS	hypothetical protein
+IBBEKEBF_01042	gene
+IBBEKEBF_01043	CDS	hypothetical protein
+IBBEKEBF_01043	gene
+IBBEKEBF_01044	CDS	lptD_2	LPS-assembly protein LptD
+IBBEKEBF_01044	gene	lptD_2
+IBBEKEBF_01045	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+IBBEKEBF_01045	gene	pgi
+IBBEKEBF_01046	CDS	hypothetical protein
+IBBEKEBF_01046	gene
+IBBEKEBF_01047	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+IBBEKEBF_01047	gene	pilQ
+IBBEKEBF_01048	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+IBBEKEBF_01048	gene	yheS
+IBBEKEBF_01049	CDS	hypothetical protein
+IBBEKEBF_01049	gene
+IBBEKEBF_01050	CDS	hypothetical protein
+IBBEKEBF_01050	gene
+IBBEKEBF_01051	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+IBBEKEBF_01051	gene	ldhB_1
+IBBEKEBF_01052	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+IBBEKEBF_01052	gene	cfiB
+IBBEKEBF_01053	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+IBBEKEBF_01053	gene	dfx
+IBBEKEBF_01054	CDS	rd	1.-.-.-	Rubredoxin
+IBBEKEBF_01054	gene	rd
+IBBEKEBF_01055	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+IBBEKEBF_01055	gene	rpoB
+IBBEKEBF_01056	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+IBBEKEBF_01056	gene	rpoC
+IBBEKEBF_01057	CDS	hypothetical protein
+IBBEKEBF_01057	gene
+IBBEKEBF_01058	CDS	hypothetical protein
+IBBEKEBF_01058	gene
+IBBEKEBF_01059	CDS	hypothetical protein
+IBBEKEBF_01059	gene
+IBBEKEBF_01060	CDS	hypothetical protein
+IBBEKEBF_01060	gene
+IBBEKEBF_01061	CDS	hypothetical protein
+IBBEKEBF_01061	gene
+IBBEKEBF_01062	CDS	hypothetical protein
+IBBEKEBF_01062	gene
+IBBEKEBF_01063	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+IBBEKEBF_01063	gene	metQ_1
+IBBEKEBF_01064	CDS	ideR	Iron-dependent repressor IdeR
+IBBEKEBF_01064	gene	ideR
+IBBEKEBF_01065	CDS	alsT_2	Amino-acid carrier protein AlsT
+IBBEKEBF_01065	gene	alsT_2
+IBBEKEBF_01066	CDS	hypothetical protein
+IBBEKEBF_01066	gene
+IBBEKEBF_01067	CDS	alsT_3	Amino-acid carrier protein AlsT
+IBBEKEBF_01067	gene	alsT_3
+IBBEKEBF_01068	CDS	alsT_4	Amino-acid carrier protein AlsT
+IBBEKEBF_01068	gene	alsT_4
+IBBEKEBF_01069	CDS	hypothetical protein
+IBBEKEBF_01069	gene
+IBBEKEBF_01070	CDS	gltP	Proton/glutamate-aspartate symporter
+IBBEKEBF_01070	gene	gltP
+IBBEKEBF_01071	CDS	rhaS	HTH-type transcriptional activator RhaS
+IBBEKEBF_01071	gene	rhaS
+IBBEKEBF_01072	CDS	mrgA	Metalloregulation DNA-binding stress protein
+IBBEKEBF_01072	gene	mrgA
+IBBEKEBF_01073	CDS	hypothetical protein
+IBBEKEBF_01073	gene
+IBBEKEBF_01074	CDS	hypothetical protein
+IBBEKEBF_01074	gene
+IBBEKEBF_01075	CDS	cstA	Carbon starvation protein A
+IBBEKEBF_01075	gene	cstA
+IBBEKEBF_01076	CDS	hypothetical protein
+IBBEKEBF_01076	gene
+IBBEKEBF_01077	CDS	bcr	Bicyclomycin resistance protein
+IBBEKEBF_01077	gene	bcr
+IBBEKEBF_01078	CDS	hypothetical protein
+IBBEKEBF_01078	gene
+IBBEKEBF_01079	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+IBBEKEBF_01079	gene	polC_4
+IBBEKEBF_01080	CDS	hypothetical protein
+IBBEKEBF_01080	gene
+IBBEKEBF_01081	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+IBBEKEBF_01081	gene	ybiH
+IBBEKEBF_01082	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+IBBEKEBF_01082	gene	hadI
+IBBEKEBF_01083	CDS	hypothetical protein
+IBBEKEBF_01083	gene
+IBBEKEBF_01084	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+IBBEKEBF_01084	gene	fas6
+IBBEKEBF_01085	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+IBBEKEBF_01085	gene	rplGB
+IBBEKEBF_01086	CDS	rpsL	30S ribosomal protein S12
+IBBEKEBF_01086	gene	rpsL
+IBBEKEBF_01087	CDS	rpsG	30S ribosomal protein S7
+IBBEKEBF_01087	gene	rpsG
+IBBEKEBF_01088	CDS	fusA	Elongation factor G
+IBBEKEBF_01088	gene	fusA
+IBBEKEBF_01089	CDS	hypothetical protein
+IBBEKEBF_01089	gene
+IBBEKEBF_01090	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+IBBEKEBF_01090	gene	rlmCD
+IBBEKEBF_01091	CDS	hypothetical protein
+IBBEKEBF_01091	gene
+IBBEKEBF_01092	CDS	hypothetical protein
+IBBEKEBF_01092	gene
+IBBEKEBF_01093	CDS	hypothetical protein
+IBBEKEBF_01093	gene
+IBBEKEBF_01094	CDS	hypothetical protein
+IBBEKEBF_01094	gene
+IBBEKEBF_01095	CDS	hypothetical protein
+IBBEKEBF_01095	gene
+IBBEKEBF_01096	CDS	hypothetical protein
+IBBEKEBF_01096	gene
+IBBEKEBF_01097	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+IBBEKEBF_01097	gene	gcdB_1
+IBBEKEBF_01098	CDS	hypothetical protein
+IBBEKEBF_01098	gene
+IBBEKEBF_01099	CDS	hopD2	3.1.3.48	Effector protein hopD2
+IBBEKEBF_01099	gene	hopD2
+IBBEKEBF_01100	CDS	hypothetical protein
+IBBEKEBF_01100	gene
+IBBEKEBF_01101	CDS	hypothetical protein
+IBBEKEBF_01101	gene
+IBBEKEBF_01102	CDS	mepA	Multidrug export protein MepA
+IBBEKEBF_01102	gene	mepA
+IBBEKEBF_01103	CDS	5.3.2.-	putative tautomerase
+IBBEKEBF_01103	gene
+IBBEKEBF_01104	CDS	1.18.1.2	Ferredoxin--NADP reductase
+IBBEKEBF_01104	gene
+IBBEKEBF_01105	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+IBBEKEBF_01105	gene	purB
+IBBEKEBF_01106	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+IBBEKEBF_01106	gene	purA
+IBBEKEBF_01107	tRNA	tRNA-Gly(ccc)
+IBBEKEBF_01107	gene
+IBBEKEBF_01108	CDS	hypothetical protein
+IBBEKEBF_01108	gene
+IBBEKEBF_01109	CDS	yjiG	Inner membrane protein YjiG
+IBBEKEBF_01109	gene	yjiG
+IBBEKEBF_01110	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+IBBEKEBF_01110	gene	yxeP
+IBBEKEBF_01111	CDS	hypothetical protein
+IBBEKEBF_01111	gene
+IBBEKEBF_01112	CDS	hypothetical protein
+IBBEKEBF_01112	gene
+IBBEKEBF_01113	CDS	hypothetical protein
+IBBEKEBF_01113	gene
+IBBEKEBF_01114	CDS	hypothetical protein
+IBBEKEBF_01114	gene
+IBBEKEBF_01115	CDS	hypothetical protein
+IBBEKEBF_01115	gene
+IBBEKEBF_01116	CDS	hypothetical protein
+IBBEKEBF_01116	gene
+IBBEKEBF_01117	CDS	hypothetical protein
+IBBEKEBF_01117	gene
+IBBEKEBF_01118	CDS	hypothetical protein
+IBBEKEBF_01118	gene
+IBBEKEBF_01119	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+IBBEKEBF_01119	gene	rclA
+IBBEKEBF_01120	CDS	ygaZ	Inner membrane protein YgaZ
+IBBEKEBF_01120	gene	ygaZ
+IBBEKEBF_01121	CDS	hypothetical protein
+IBBEKEBF_01121	gene
+IBBEKEBF_01122	CDS	hypothetical protein
+IBBEKEBF_01122	gene
+IBBEKEBF_01123	CDS	hypothetical protein
+IBBEKEBF_01123	gene
+IBBEKEBF_01124	CDS	fyuA	Pesticin receptor
+IBBEKEBF_01124	gene	fyuA
+IBBEKEBF_01125	CDS	nikA_2	Nickel-binding periplasmic protein
+IBBEKEBF_01125	gene	nikA_2
+IBBEKEBF_01126	CDS	cmoM	2.1.1.-	tRNA 5-carboxymethoxyuridine methyltransferase
+IBBEKEBF_01126	gene	cmoM
+IBBEKEBF_01127	CDS	nikB_3	Nickel transport system permease protein NikB
+IBBEKEBF_01127	gene	nikB_3
+IBBEKEBF_01128	CDS	gsiD_3	Glutathione transport system permease protein GsiD
+IBBEKEBF_01128	gene	gsiD_3
+IBBEKEBF_01129	CDS	oppD_4	Oligopeptide transport ATP-binding protein OppD
+IBBEKEBF_01129	gene	oppD_4
+IBBEKEBF_01130	CDS	nikE_2	3.6.3.24	Nickel import ATP-binding protein NikE
+IBBEKEBF_01130	gene	nikE_2
+IBBEKEBF_01131	CDS	hypothetical protein
+IBBEKEBF_01131	gene
+IBBEKEBF_01132	CDS	mutB_1	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+IBBEKEBF_01132	gene	mutB_1
+IBBEKEBF_01133	CDS	scpA_2	5.4.99.2	Methylmalonyl-CoA mutase
+IBBEKEBF_01133	gene	scpA_2
+IBBEKEBF_01134	CDS	mutB_2	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+IBBEKEBF_01134	gene	mutB_2
+IBBEKEBF_01135	CDS	argK	3.6.5.-	GTPase ArgK
+IBBEKEBF_01135	gene	argK
+IBBEKEBF_01136	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+IBBEKEBF_01136	gene	msrA
+IBBEKEBF_01137	CDS	hypothetical protein
+IBBEKEBF_01137	gene
+IBBEKEBF_01138	CDS	hypothetical protein
+IBBEKEBF_01138	gene
+IBBEKEBF_01139	CDS	tfdR	HTH-type transcriptional regulator TdfR
+IBBEKEBF_01139	gene	tfdR
+IBBEKEBF_01140	CDS	eptC_3	2.7.-.-	Phosphoethanolamine transferase EptC
+IBBEKEBF_01140	gene	eptC_3
+IBBEKEBF_01141	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+IBBEKEBF_01141	gene
+IBBEKEBF_01142	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+IBBEKEBF_01142	gene	ecfA1_2
+IBBEKEBF_01143	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+IBBEKEBF_01143	gene	ecfA2_2
+IBBEKEBF_01144	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+IBBEKEBF_01144	gene	ecfT_2
+IBBEKEBF_01145	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+IBBEKEBF_01145	gene	truA_1
+IBBEKEBF_01146	CDS	hypothetical protein
+IBBEKEBF_01146	gene
+IBBEKEBF_01147	CDS	ttgD	Toluene efflux pump periplasmic linker protein TtgD
+IBBEKEBF_01147	gene	ttgD
+IBBEKEBF_01148	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+IBBEKEBF_01148	gene	cnrA
+IBBEKEBF_01149	CDS	Putative universal stress protein
+IBBEKEBF_01149	gene
+IBBEKEBF_01150	CDS	Putative universal stress protein
+IBBEKEBF_01150	gene
+IBBEKEBF_01151	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+IBBEKEBF_01151	gene	teaD
+IBBEKEBF_01152	CDS	typA	GTP-binding protein TypA/BipA
+IBBEKEBF_01152	gene	typA
+IBBEKEBF_01153	CDS	hypothetical protein
+IBBEKEBF_01153	gene
+IBBEKEBF_01154	CDS	hypothetical protein
+IBBEKEBF_01154	gene
+IBBEKEBF_01155	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+IBBEKEBF_01155	gene	upp
+IBBEKEBF_01156	CDS	hypothetical protein
+IBBEKEBF_01156	gene
+IBBEKEBF_01157	CDS	potE_2	Putrescine transporter PotE
+IBBEKEBF_01157	gene	potE_2
+IBBEKEBF_01158	CDS	greA	Transcription elongation factor GreA
+IBBEKEBF_01158	gene	greA
+IBBEKEBF_01159	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+IBBEKEBF_01159	gene	lysS
+IBBEKEBF_01160	CDS	hypothetical protein
+IBBEKEBF_01160	gene
+IBBEKEBF_01161	CDS	hypothetical protein
+IBBEKEBF_01161	gene
+IBBEKEBF_01162	CDS	hypothetical protein
+IBBEKEBF_01162	gene
+IBBEKEBF_01163	CDS	S-adenosyl-L-methionine-binding protein
+IBBEKEBF_01163	gene
+IBBEKEBF_01164	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+IBBEKEBF_01164	gene	apeB
+IBBEKEBF_01165	CDS	hypothetical protein
+IBBEKEBF_01165	gene
+IBBEKEBF_01166	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+IBBEKEBF_01166	gene	truA_2
+IBBEKEBF_01167	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+IBBEKEBF_01167	gene	yidA_2
+IBBEKEBF_01168	CDS	yvcJ	Nucleotide-binding protein YvcJ
+IBBEKEBF_01168	gene	yvcJ
+IBBEKEBF_01169	CDS	Gluconeogenesis factor
+IBBEKEBF_01169	gene
+IBBEKEBF_01170	CDS	whiA	Putative sporulation transcription regulator WhiA
+IBBEKEBF_01170	gene	whiA
+IBBEKEBF_01171	CDS	hypothetical protein
+IBBEKEBF_01171	gene
+IBBEKEBF_01172	CDS	hypothetical protein
+IBBEKEBF_01172	gene
+IBBEKEBF_01173	tRNA	tRNA-Thr(tgt)
+IBBEKEBF_01173	gene
+IBBEKEBF_01174	tRNA	tRNA-Tyr(gta)
+IBBEKEBF_01174	gene
+IBBEKEBF_01175	tRNA	tRNA-Met(cat)
+IBBEKEBF_01175	gene
+IBBEKEBF_01176	tRNA	tRNA-Thr(ggt)
+IBBEKEBF_01176	gene
+IBBEKEBF_01177	tRNA	tRNA-Met(cat)
+IBBEKEBF_01177	gene
+IBBEKEBF_01178	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+IBBEKEBF_01178	gene	potD
+IBBEKEBF_01179	CDS	inhA	4.2.1.103	Isonitrile hydratase
+IBBEKEBF_01179	gene	inhA
+IBBEKEBF_01180	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+IBBEKEBF_01180	gene	ydcV
+IBBEKEBF_01181	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+IBBEKEBF_01181	gene	potB
+IBBEKEBF_01182	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+IBBEKEBF_01182	gene	potA_2
+IBBEKEBF_01183	CDS	hypothetical protein
+IBBEKEBF_01183	gene
+IBBEKEBF_01184	CDS	hypothetical protein
+IBBEKEBF_01184	gene
+IBBEKEBF_01185	CDS	hypothetical protein
+IBBEKEBF_01185	gene
+IBBEKEBF_01186	CDS	hypothetical protein
+IBBEKEBF_01186	gene
+IBBEKEBF_01187	CDS	hypothetical protein
+IBBEKEBF_01187	gene
+IBBEKEBF_01188	CDS	hypothetical protein
+IBBEKEBF_01188	gene
+IBBEKEBF_01189	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+IBBEKEBF_01189	gene	ulaF
+IBBEKEBF_01190	CDS	hypothetical protein
+IBBEKEBF_01190	gene
+IBBEKEBF_01191	CDS	mscL	Large-conductance mechanosensitive channel
+IBBEKEBF_01191	gene	mscL
+IBBEKEBF_01192	tRNA	tRNA-Leu(tag)
+IBBEKEBF_01192	gene
+IBBEKEBF_01193	CDS	hypothetical protein
+IBBEKEBF_01193	gene
+IBBEKEBF_01194	CDS	hypothetical protein
+IBBEKEBF_01194	gene
+IBBEKEBF_01195	CDS	hypothetical protein
+IBBEKEBF_01195	gene
+IBBEKEBF_01196	CDS	slpA_3	S-layer protein SlpA
+IBBEKEBF_01196	gene	slpA_3
+IBBEKEBF_01197	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+IBBEKEBF_01197	gene	esiB_1
+IBBEKEBF_01198	CDS	zupT	Zinc transporter ZupT
+IBBEKEBF_01198	gene	zupT
+IBBEKEBF_01199	CDS	hypothetical protein
+IBBEKEBF_01199	gene
+IBBEKEBF_01200	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+IBBEKEBF_01200	gene	argS
+IBBEKEBF_01201	CDS	pyrG	6.3.4.2	CTP synthase
+IBBEKEBF_01201	gene	pyrG
+IBBEKEBF_01202	CDS	hypothetical protein
+IBBEKEBF_01202	gene
+IBBEKEBF_01203	CDS	hypothetical protein
+IBBEKEBF_01203	gene
+IBBEKEBF_01204	CDS	hypothetical protein
+IBBEKEBF_01204	gene
+IBBEKEBF_01205	CDS	hypothetical protein
+IBBEKEBF_01205	gene
+IBBEKEBF_01206	CDS	hmuV	3.6.3.-	Hemin import ATP-binding protein HmuV
+IBBEKEBF_01206	gene	hmuV
+IBBEKEBF_01207	CDS	patA	2.3.1.-	Peptidoglycan O-acetyltransferase
+IBBEKEBF_01207	gene	patA
+IBBEKEBF_01208	CDS	hypothetical protein
+IBBEKEBF_01208	gene
+IBBEKEBF_01209	CDS	hypothetical protein
+IBBEKEBF_01209	gene
+IBBEKEBF_01210	CDS	hypothetical protein
+IBBEKEBF_01210	gene
+IBBEKEBF_01211	CDS	hypothetical protein
+IBBEKEBF_01211	gene
+IBBEKEBF_01212	CDS	hypothetical protein
+IBBEKEBF_01212	gene
+IBBEKEBF_01213	CDS	hypothetical protein
+IBBEKEBF_01213	gene
+IBBEKEBF_01214	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+IBBEKEBF_01214	gene	ispE
+IBBEKEBF_01215	CDS	hypothetical protein
+IBBEKEBF_01215	gene
+IBBEKEBF_01216	CDS	hypothetical protein
+IBBEKEBF_01216	gene
+IBBEKEBF_01217	CDS	hypothetical protein
+IBBEKEBF_01217	gene
+IBBEKEBF_01218	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+IBBEKEBF_01218	gene	siaM
+IBBEKEBF_01219	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+IBBEKEBF_01219	gene	apeA
+IBBEKEBF_01220	CDS	hypothetical protein
+IBBEKEBF_01220	gene
+IBBEKEBF_01221	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+IBBEKEBF_01221	gene	gcdB_2
+IBBEKEBF_01222	CDS	hypothetical protein
+IBBEKEBF_01222	gene
+IBBEKEBF_01223	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+IBBEKEBF_01223	gene	msrAB_1
+IBBEKEBF_01224	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+IBBEKEBF_01224	gene	msrAB_2
+IBBEKEBF_01225	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+IBBEKEBF_01225	gene	dsbD
+IBBEKEBF_01226	CDS	prn_1	Pertactin autotransporter
+IBBEKEBF_01226	gene	prn_1
+IBBEKEBF_01227	CDS	btuB_2	Vitamin B12 transporter BtuB
+IBBEKEBF_01227	gene	btuB_2
+IBBEKEBF_01228	CDS	gcdB_3	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+IBBEKEBF_01228	gene	gcdB_3
+IBBEKEBF_01229	CDS	hypothetical protein
+IBBEKEBF_01229	gene
+IBBEKEBF_01230	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+IBBEKEBF_01230	gene	sdcS_2
+IBBEKEBF_01231	CDS	gcdB_4	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+IBBEKEBF_01231	gene	gcdB_4
+IBBEKEBF_01232	CDS	hypothetical protein
+IBBEKEBF_01232	gene
+IBBEKEBF_01233	CDS	sdcS_3	Sodium-dependent dicarboxylate transporter SdcS
+IBBEKEBF_01233	gene	sdcS_3
+IBBEKEBF_01234	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+IBBEKEBF_01234	gene	yfbR
+IBBEKEBF_01235	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+IBBEKEBF_01235	gene	thiD
+IBBEKEBF_01236	CDS	hypothetical protein
+IBBEKEBF_01236	gene
+IBBEKEBF_01237	CDS	hypothetical protein
+IBBEKEBF_01237	gene
+IBBEKEBF_01238	CDS	hypothetical protein
+IBBEKEBF_01238	gene
+IBBEKEBF_01239	CDS	Putative universal stress protein
+IBBEKEBF_01239	gene
+IBBEKEBF_01240	CDS	rnj	3.1.-.-	Ribonuclease J
+IBBEKEBF_01240	gene	rnj
+IBBEKEBF_01241	CDS	hypothetical protein
+IBBEKEBF_01241	gene
+IBBEKEBF_01242	CDS	hypothetical protein
+IBBEKEBF_01242	gene
+IBBEKEBF_01243	CDS	hypothetical protein
+IBBEKEBF_01243	gene
+IBBEKEBF_01244	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+IBBEKEBF_01244	gene	folE
+IBBEKEBF_01245	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+IBBEKEBF_01245	gene	queE
+IBBEKEBF_01246	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+IBBEKEBF_01246	gene	queD
+IBBEKEBF_01247	CDS	queC_2	6.3.4.20	7-cyano-7-deazaguanine synthase
+IBBEKEBF_01247	gene	queC_2
+IBBEKEBF_01248	CDS	hypothetical protein
+IBBEKEBF_01248	gene
+IBBEKEBF_01249	tRNA	tRNA-Ala(cgc)
+IBBEKEBF_01249	gene
+IBBEKEBF_01250	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+IBBEKEBF_01250	gene	metQ_2
+IBBEKEBF_01251	CDS	pheA	P-protein
+IBBEKEBF_01251	gene	pheA
+IBBEKEBF_01252	CDS	hypothetical protein
+IBBEKEBF_01252	gene
+IBBEKEBF_01253	CDS	gspF	Putative type II secretion system protein F
+IBBEKEBF_01253	gene	gspF
+IBBEKEBF_01254	CDS	pilT	Twitching mobility protein
+IBBEKEBF_01254	gene	pilT
+IBBEKEBF_01255	CDS	gspE	Putative type II secretion system protein E
+IBBEKEBF_01255	gene	gspE
+IBBEKEBF_01256	CDS	hypothetical protein
+IBBEKEBF_01256	gene
+IBBEKEBF_01257	CDS	hypothetical protein
+IBBEKEBF_01257	gene
+IBBEKEBF_01258	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+IBBEKEBF_01258	gene	yfkJ
+IBBEKEBF_01259	CDS	fliU	Flagellar biosynthetic protein FliU
+IBBEKEBF_01259	gene	fliU
+IBBEKEBF_01260	CDS	hypothetical protein
+IBBEKEBF_01260	gene
+IBBEKEBF_01261	CDS	hypothetical protein
+IBBEKEBF_01261	gene
+IBBEKEBF_01262	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+IBBEKEBF_01262	gene	pncB2
+IBBEKEBF_01263	CDS	hypothetical protein
+IBBEKEBF_01263	gene
+IBBEKEBF_01264	CDS	hypothetical protein
+IBBEKEBF_01264	gene
+IBBEKEBF_01265	CDS	ydcP	3.4.-.-	putative protease YdcP
+IBBEKEBF_01265	gene	ydcP
+IBBEKEBF_01266	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+IBBEKEBF_01266	gene	yfiC
+IBBEKEBF_01267	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+IBBEKEBF_01267	gene	mltG
+IBBEKEBF_01268	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+IBBEKEBF_01268	gene	flK
+IBBEKEBF_01269	CDS	hypothetical protein
+IBBEKEBF_01269	gene
+IBBEKEBF_01270	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+IBBEKEBF_01270	gene	pbuO
+IBBEKEBF_01271	CDS	hypothetical protein
+IBBEKEBF_01271	gene
+IBBEKEBF_01272	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+IBBEKEBF_01272	gene	dctM
+IBBEKEBF_01273	CDS	hypothetical protein
+IBBEKEBF_01273	gene
+IBBEKEBF_01274	CDS	hypothetical protein
+IBBEKEBF_01274	gene
+IBBEKEBF_01275	CDS	dcd	3.5.4.13	dCTP deaminase
+IBBEKEBF_01275	gene	dcd
+IBBEKEBF_01276	CDS	hypothetical protein
+IBBEKEBF_01276	gene
+IBBEKEBF_01277	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+IBBEKEBF_01277	gene	speE
+IBBEKEBF_01278	CDS	prfC	Peptide chain release factor 3
+IBBEKEBF_01278	gene	prfC
+IBBEKEBF_01279	CDS	hypothetical protein
+IBBEKEBF_01279	gene
+IBBEKEBF_01280	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+IBBEKEBF_01280	gene	opuBA_2
+IBBEKEBF_01281	CDS	opuCB	Carnitine transport permease protein OpuCB
+IBBEKEBF_01281	gene	opuCB
+IBBEKEBF_01282	CDS	yjmD	1.-.-.-	putative zinc-type alcohol dehydrogenase-like protein YjmD
+IBBEKEBF_01282	gene	yjmD
+IBBEKEBF_01283	CDS	hypothetical protein
+IBBEKEBF_01283	gene
+IBBEKEBF_01284	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+IBBEKEBF_01284	gene	gndA
+IBBEKEBF_01285	CDS	futA1_2	Iron uptake protein A1
+IBBEKEBF_01285	gene	futA1_2
+IBBEKEBF_01286	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+IBBEKEBF_01286	gene	ugpC
+IBBEKEBF_01287	CDS	modB_1	Molybdenum transport system permease protein ModB
+IBBEKEBF_01287	gene	modB_1
+IBBEKEBF_01288	CDS	eptC_4	2.7.-.-	Phosphoethanolamine transferase EptC
+IBBEKEBF_01288	gene	eptC_4
+IBBEKEBF_01289	CDS	adh	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+IBBEKEBF_01289	gene	adh
+IBBEKEBF_01290	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+IBBEKEBF_01290	gene	nrdZ
+IBBEKEBF_01291	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+IBBEKEBF_01291	gene	ldhB_2
+IBBEKEBF_01292	CDS	hypothetical protein
+IBBEKEBF_01292	gene
+IBBEKEBF_01293	CDS	hypothetical protein
+IBBEKEBF_01293	gene
+IBBEKEBF_01294	CDS	hypothetical protein
+IBBEKEBF_01294	gene
+IBBEKEBF_01295	CDS	hypothetical protein
+IBBEKEBF_01295	gene
+IBBEKEBF_01296	CDS	putative transporter
+IBBEKEBF_01296	gene
+IBBEKEBF_01297	CDS	hypothetical protein
+IBBEKEBF_01297	gene
+IBBEKEBF_01298	CDS	hypothetical protein
+IBBEKEBF_01298	gene
+IBBEKEBF_01299	CDS	Virulence protein
+IBBEKEBF_01299	gene
+IBBEKEBF_01300	CDS	hypothetical protein
+IBBEKEBF_01300	gene
+IBBEKEBF_01301	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+IBBEKEBF_01301	gene	dnaC
+IBBEKEBF_01302	CDS	lon2	3.4.21.53	Lon protease 2
+IBBEKEBF_01302	gene	lon2
+IBBEKEBF_01303	CDS	hypothetical protein
+IBBEKEBF_01303	gene
+IBBEKEBF_01304	CDS	hypothetical protein
+IBBEKEBF_01304	gene
+IBBEKEBF_01305	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+IBBEKEBF_01305	gene	bioF
+IBBEKEBF_01306	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+IBBEKEBF_01306	gene	bioW
+IBBEKEBF_01307	CDS	rplI	50S ribosomal protein L9
+IBBEKEBF_01307	gene	rplI
+IBBEKEBF_01308	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+IBBEKEBF_01308	gene	gdpP
+IBBEKEBF_01309	CDS	hypothetical protein
+IBBEKEBF_01309	gene
+IBBEKEBF_01310	CDS	rnjA	3.1.-.-	Ribonuclease J1
+IBBEKEBF_01310	gene	rnjA
+IBBEKEBF_01311	CDS	hypothetical protein
+IBBEKEBF_01311	gene
+IBBEKEBF_01312	CDS	fepC_2	Ferric enterobactin transport ATP-binding protein FepC
+IBBEKEBF_01312	gene	fepC_2
+IBBEKEBF_01313	CDS	hmuU_4	Hemin transport system permease protein HmuU
+IBBEKEBF_01313	gene	hmuU_4
+IBBEKEBF_01314	CDS	hypothetical protein
+IBBEKEBF_01314	gene
+IBBEKEBF_01315	CDS	tuf1	Elongation factor Tu
+IBBEKEBF_01315	gene	tuf1
+IBBEKEBF_01316	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+IBBEKEBF_01316	gene	korA
+IBBEKEBF_01317	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+IBBEKEBF_01317	gene	korB
+IBBEKEBF_01318	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+IBBEKEBF_01318	gene	esiB_2
+IBBEKEBF_01319	CDS	yigZ	IMPACT family member YigZ
+IBBEKEBF_01319	gene	yigZ
+IBBEKEBF_01320	CDS	alsT_5	Amino-acid carrier protein AlsT
+IBBEKEBF_01320	gene	alsT_5
+IBBEKEBF_01321	CDS	orr	5.1.1.12	Ornithine racemase
+IBBEKEBF_01321	gene	orr
+IBBEKEBF_01322	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+IBBEKEBF_01322	gene	frp
+IBBEKEBF_01323	CDS	hypothetical protein
+IBBEKEBF_01323	gene
+IBBEKEBF_01324	CDS	hypothetical protein
+IBBEKEBF_01324	gene
+IBBEKEBF_01325	CDS	acrR	HTH-type transcriptional regulator AcrR
+IBBEKEBF_01325	gene	acrR
+IBBEKEBF_01326	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+IBBEKEBF_01326	gene	corC_2
+IBBEKEBF_01327	CDS	hypothetical protein
+IBBEKEBF_01327	gene
+IBBEKEBF_01328	CDS	yfiY_2	putative siderophore-binding lipoprotein YfiY
+IBBEKEBF_01328	gene	yfiY_2
+IBBEKEBF_01329	CDS	hypothetical protein
+IBBEKEBF_01329	gene
+IBBEKEBF_01330	CDS	hypothetical protein
+IBBEKEBF_01330	gene
+IBBEKEBF_01331	CDS	hypothetical protein
+IBBEKEBF_01331	gene
+IBBEKEBF_01332	CDS	hypothetical protein
+IBBEKEBF_01332	gene
+IBBEKEBF_01333	CDS	uraA	Uracil permease
+IBBEKEBF_01333	gene	uraA
+IBBEKEBF_01334	CDS	hypothetical protein
+IBBEKEBF_01334	gene
+IBBEKEBF_01335	CDS	btuB_3	Vitamin B12 transporter BtuB
+IBBEKEBF_01335	gene	btuB_3
+IBBEKEBF_01336	CDS	hypothetical protein
+IBBEKEBF_01336	gene
+IBBEKEBF_01337	CDS	hypothetical protein
+IBBEKEBF_01337	gene
+IBBEKEBF_01338	CDS	hypothetical protein
+IBBEKEBF_01338	gene
+IBBEKEBF_01339	CDS	hypothetical protein
+IBBEKEBF_01339	gene
+IBBEKEBF_01340	CDS	hypothetical protein
+IBBEKEBF_01340	gene
+IBBEKEBF_01341	CDS	argH	4.3.2.1	Argininosuccinate lyase
+IBBEKEBF_01341	gene	argH
+IBBEKEBF_01342	CDS	argG	6.3.4.5	Argininosuccinate synthase
+IBBEKEBF_01342	gene	argG
+IBBEKEBF_01343	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+IBBEKEBF_01343	gene	rebM
+IBBEKEBF_01344	CDS	divIVA	Septum site-determining protein DivIVA
+IBBEKEBF_01344	gene	divIVA
+IBBEKEBF_01345	CDS	hypothetical protein
+IBBEKEBF_01345	gene
+IBBEKEBF_01346	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+IBBEKEBF_01346	gene	proC
+IBBEKEBF_01347	CDS	sepF_1	Cell division protein SepF
+IBBEKEBF_01347	gene	sepF_1
+IBBEKEBF_01348	CDS	sepF_2	Cell division protein SepF
+IBBEKEBF_01348	gene	sepF_2
+IBBEKEBF_01349	CDS	hypothetical protein
+IBBEKEBF_01349	gene
+IBBEKEBF_01350	CDS	epsH_3	2.4.-.-	Putative glycosyltransferase EpsH
+IBBEKEBF_01350	gene	epsH_3
+IBBEKEBF_01351	rRNA	5S ribosomal RNA
+IBBEKEBF_01351	gene
+IBBEKEBF_01352	CDS	hypothetical protein
+IBBEKEBF_01352	gene
+IBBEKEBF_01353	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+IBBEKEBF_01353	gene	mggB
+IBBEKEBF_01354	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+IBBEKEBF_01354	gene
+IBBEKEBF_01355	CDS	hypothetical protein
+IBBEKEBF_01355	gene
+IBBEKEBF_01356	CDS	hypothetical protein
+IBBEKEBF_01356	gene
+IBBEKEBF_01357	CDS	hypothetical protein
+IBBEKEBF_01357	gene
+IBBEKEBF_01358	CDS	hypothetical protein
+IBBEKEBF_01358	gene
+IBBEKEBF_01359	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+IBBEKEBF_01359	gene	rsmG
+IBBEKEBF_01360	CDS	hypothetical protein
+IBBEKEBF_01360	gene
+IBBEKEBF_01361	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+IBBEKEBF_01361	gene	proA
+IBBEKEBF_01362	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+IBBEKEBF_01362	gene	brnQ
+IBBEKEBF_01363	CDS	corA	Cobalt/magnesium transport protein CorA
+IBBEKEBF_01363	gene	corA
+IBBEKEBF_01364	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+IBBEKEBF_01364	gene	recQ
+IBBEKEBF_01365	CDS	modB_2	Molybdenum transport system permease protein ModB
+IBBEKEBF_01365	gene	modB_2
+IBBEKEBF_01366	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+IBBEKEBF_01366	gene	potA_3
+IBBEKEBF_01367	CDS	futA1_3	Iron uptake protein A1
+IBBEKEBF_01367	gene	futA1_3
+IBBEKEBF_01368	CDS	hypothetical protein
+IBBEKEBF_01368	gene
+IBBEKEBF_01369	CDS	cirA_6	Colicin I receptor
+IBBEKEBF_01369	gene	cirA_6
+IBBEKEBF_01370	CDS	hypothetical protein
+IBBEKEBF_01370	gene
+IBBEKEBF_01371	CDS	hypothetical protein
+IBBEKEBF_01371	gene
+IBBEKEBF_01372	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+IBBEKEBF_01372	gene	abgB
+IBBEKEBF_01373	CDS	xanP	Xanthine permease XanP
+IBBEKEBF_01373	gene	xanP
+IBBEKEBF_01374	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+IBBEKEBF_01374	gene	xpt
+IBBEKEBF_01375	CDS	prn_2	Pertactin autotransporter
+IBBEKEBF_01375	gene	prn_2
+IBBEKEBF_01376	CDS	hypothetical protein
+IBBEKEBF_01376	gene
+IBBEKEBF_01377	CDS	hypothetical protein
+IBBEKEBF_01377	gene
+IBBEKEBF_01378	CDS	hypothetical protein
+IBBEKEBF_01378	gene
+IBBEKEBF_01379	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+IBBEKEBF_01379	gene	trmD
+IBBEKEBF_01380	CDS	rimM	Ribosome maturation factor RimM
+IBBEKEBF_01380	gene	rimM
+IBBEKEBF_01381	CDS	hypothetical protein
+IBBEKEBF_01381	gene
+IBBEKEBF_01382	CDS	hypothetical protein
+IBBEKEBF_01382	gene
+IBBEKEBF_01383	CDS	rpsP	30S ribosomal protein S16
+IBBEKEBF_01383	gene	rpsP
+IBBEKEBF_01384	CDS	ffh	Signal recognition particle protein
+IBBEKEBF_01384	gene	ffh
+IBBEKEBF_01385	CDS	hypothetical protein
+IBBEKEBF_01385	gene
+IBBEKEBF_01386	CDS	hypothetical protein
+IBBEKEBF_01386	gene
+IBBEKEBF_01387	CDS	hypothetical protein
+IBBEKEBF_01387	gene
+IBBEKEBF_01388	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+IBBEKEBF_01388	gene	phoR_2
+IBBEKEBF_01389	CDS	hypothetical protein
+IBBEKEBF_01389	gene
+IBBEKEBF_01390	CDS	hypothetical protein
+IBBEKEBF_01390	gene
+IBBEKEBF_01391	CDS	hypothetical protein
+IBBEKEBF_01391	gene
+IBBEKEBF_01392	CDS	hypothetical protein
+IBBEKEBF_01392	gene
+IBBEKEBF_01393	CDS	hypothetical protein
+IBBEKEBF_01393	gene
+IBBEKEBF_01394	CDS	hypothetical protein
+IBBEKEBF_01394	gene
+IBBEKEBF_01395	CDS	omp-alpha_2	Outer membrane protein alpha
+IBBEKEBF_01395	gene	omp-alpha_2

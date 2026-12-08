@@ -1,0 +1,2175 @@
+locus_tag	ftype	gene	EC_number	product
+HPNAEGLL_00001	rRNA	16S ribosomal RNA (partial)
+HPNAEGLL_00001	gene
+HPNAEGLL_00002	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+HPNAEGLL_00002	gene	thiE
+HPNAEGLL_00003	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+HPNAEGLL_00003	gene	thiM
+HPNAEGLL_00004	CDS	trxA_1	Thioredoxin
+HPNAEGLL_00004	gene	trxA_1
+HPNAEGLL_00005	tmRNA	ssrA	transfer-messenger RNA, SsrA
+HPNAEGLL_00005	gene	ssrA
+HPNAEGLL_00006	CDS	3.4.11.-	putative aminopeptidase
+HPNAEGLL_00006	gene
+HPNAEGLL_00007	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+HPNAEGLL_00007	gene	rluD_1
+HPNAEGLL_00008	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+HPNAEGLL_00008	gene	lspA
+HPNAEGLL_00009	CDS	yocH_1	Cell wall-binding protein YocH
+HPNAEGLL_00009	gene	yocH_1
+HPNAEGLL_00010	CDS	ppk	2.7.4.1	Polyphosphate kinase
+HPNAEGLL_00010	gene	ppk
+HPNAEGLL_00011	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+HPNAEGLL_00011	gene	gppA
+HPNAEGLL_00012	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+HPNAEGLL_00012	gene	ppx_1
+HPNAEGLL_00013	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+HPNAEGLL_00013	gene	queF
+HPNAEGLL_00014	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+HPNAEGLL_00014	gene	ecfT_1
+HPNAEGLL_00015	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+HPNAEGLL_00015	gene	ecfA2_1
+HPNAEGLL_00016	CDS	ecfA1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+HPNAEGLL_00016	gene	ecfA1
+HPNAEGLL_00017	CDS	mscS	Small-conductance mechanosensitive channel
+HPNAEGLL_00017	gene	mscS
+HPNAEGLL_00018	CDS	folD	Bifunctional protein FolD protein
+HPNAEGLL_00018	gene	folD
+HPNAEGLL_00019	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+HPNAEGLL_00019	gene	fhs
+HPNAEGLL_00020	CDS	spoVD	Stage V sporulation protein D
+HPNAEGLL_00020	gene	spoVD
+HPNAEGLL_00021	CDS	cca	2.7.7.72	CCA-adding enzyme
+HPNAEGLL_00021	gene	cca
+HPNAEGLL_00022	CDS	1.1.1.38	NAD-dependent malic enzyme
+HPNAEGLL_00022	gene
+HPNAEGLL_00023	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+HPNAEGLL_00023	gene
+HPNAEGLL_00024	CDS	hypothetical protein
+HPNAEGLL_00024	gene
+HPNAEGLL_00025	CDS	rpsI	30S ribosomal protein S9
+HPNAEGLL_00025	gene	rpsI
+HPNAEGLL_00026	CDS	rplM	50S ribosomal protein L13
+HPNAEGLL_00026	gene	rplM
+HPNAEGLL_00027	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+HPNAEGLL_00027	gene	ftsH
+HPNAEGLL_00028	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+HPNAEGLL_00028	gene	hpt
+HPNAEGLL_00029	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+HPNAEGLL_00029	gene	tilS
+HPNAEGLL_00030	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+HPNAEGLL_00030	gene	ppx_2
+HPNAEGLL_00031	CDS	yugI	General stress protein 13
+HPNAEGLL_00031	gene	yugI
+HPNAEGLL_00032	CDS	ftsL	Cell division protein FtsL
+HPNAEGLL_00032	gene	ftsL
+HPNAEGLL_00033	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+HPNAEGLL_00033	gene	dacB
+HPNAEGLL_00034	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+HPNAEGLL_00034	gene	bepA
+HPNAEGLL_00035	CDS	hypothetical protein
+HPNAEGLL_00035	gene
+HPNAEGLL_00036	CDS	panT	Pantothenic acid transporter PanT
+HPNAEGLL_00036	gene	panT
+HPNAEGLL_00037	CDS	hypothetical protein
+HPNAEGLL_00037	gene
+HPNAEGLL_00038	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+HPNAEGLL_00038	gene	cshE
+HPNAEGLL_00039	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+HPNAEGLL_00039	gene	amaA
+HPNAEGLL_00040	tRNA	tRNA-Leu(caa)
+HPNAEGLL_00040	gene
+HPNAEGLL_00041	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+HPNAEGLL_00041	gene	surE
+HPNAEGLL_00042	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+HPNAEGLL_00042	gene
+HPNAEGLL_00043	CDS	hypothetical protein
+HPNAEGLL_00043	gene
+HPNAEGLL_00044	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+HPNAEGLL_00044	gene	psd
+HPNAEGLL_00045	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+HPNAEGLL_00045	gene	tagA
+HPNAEGLL_00046	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+HPNAEGLL_00046	gene	guaB_1
+HPNAEGLL_00047	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+HPNAEGLL_00047	gene	recG
+HPNAEGLL_00048	CDS	rpmB	50S ribosomal protein L28
+HPNAEGLL_00048	gene	rpmB
+HPNAEGLL_00049	CDS	hypothetical protein
+HPNAEGLL_00049	gene
+HPNAEGLL_00050	CDS	hypothetical protein
+HPNAEGLL_00050	gene
+HPNAEGLL_00051	CDS	murI	5.1.1.3	Glutamate racemase
+HPNAEGLL_00051	gene	murI
+HPNAEGLL_00052	CDS	3.1.-.-	Putative esterase
+HPNAEGLL_00052	gene
+HPNAEGLL_00053	CDS	ktrA	Ktr system potassium uptake protein A
+HPNAEGLL_00053	gene	ktrA
+HPNAEGLL_00054	CDS	ktrB	Ktr system potassium uptake protein B
+HPNAEGLL_00054	gene	ktrB
+HPNAEGLL_00055	tRNA	tRNA-Leu(cag)
+HPNAEGLL_00055	gene
+HPNAEGLL_00056	tRNA	tRNA-Leu(gag)
+HPNAEGLL_00056	gene
+HPNAEGLL_00057	tRNA	tRNA-Phe(gaa)
+HPNAEGLL_00057	gene
+HPNAEGLL_00058	tRNA	tRNA-Asp(gtc)
+HPNAEGLL_00058	gene
+HPNAEGLL_00059	tRNA	tRNA-Val(tac)
+HPNAEGLL_00059	gene
+HPNAEGLL_00060	tRNA	tRNA-Glu(ttc)
+HPNAEGLL_00060	gene
+HPNAEGLL_00061	tRNA	tRNA-Lys(ttt)
+HPNAEGLL_00061	gene
+HPNAEGLL_00062	tRNA	tRNA-Gln(ctg)
+HPNAEGLL_00062	gene
+HPNAEGLL_00063	tRNA	tRNA-Asn(gtt)
+HPNAEGLL_00063	gene
+HPNAEGLL_00064	tRNA	tRNA-Gly(gcc)
+HPNAEGLL_00064	gene
+HPNAEGLL_00065	CDS	hypothetical protein
+HPNAEGLL_00065	gene
+HPNAEGLL_00066	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+HPNAEGLL_00066	gene	cobT_1
+HPNAEGLL_00067	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+HPNAEGLL_00067	gene	cobT_2
+HPNAEGLL_00068	CDS	hypothetical protein
+HPNAEGLL_00068	gene
+HPNAEGLL_00069	CDS	hypothetical protein
+HPNAEGLL_00069	gene
+HPNAEGLL_00070	CDS	hypothetical protein
+HPNAEGLL_00070	gene
+HPNAEGLL_00071	CDS	groL	60 kDa chaperonin
+HPNAEGLL_00071	gene	groL
+HPNAEGLL_00072	CDS	groS	10 kDa chaperonin
+HPNAEGLL_00072	gene	groS
+HPNAEGLL_00073	CDS	murB	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+HPNAEGLL_00073	gene	murB
+HPNAEGLL_00074	CDS	hypothetical protein
+HPNAEGLL_00074	gene
+HPNAEGLL_00075	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+HPNAEGLL_00075	gene	trmL
+HPNAEGLL_00076	CDS	hypothetical protein
+HPNAEGLL_00076	gene
+HPNAEGLL_00077	CDS	rplS	50S ribosomal protein L19
+HPNAEGLL_00077	gene	rplS
+HPNAEGLL_00078	CDS	sigA	RNA polymerase sigma factor SigA
+HPNAEGLL_00078	gene	sigA
+HPNAEGLL_00079	tRNA	tRNA-Arg(tct)
+HPNAEGLL_00079	gene
+HPNAEGLL_00080	tRNA	tRNA-Pro(tgg)
+HPNAEGLL_00080	gene
+HPNAEGLL_00081	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+HPNAEGLL_00081	gene	yqgF
+HPNAEGLL_00082	CDS	smc_1	Chromosome partition protein Smc
+HPNAEGLL_00082	gene	smc_1
+HPNAEGLL_00083	CDS	hypothetical protein
+HPNAEGLL_00083	gene
+HPNAEGLL_00084	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+HPNAEGLL_00084	gene	lptB
+HPNAEGLL_00085	CDS	lptD_1	LPS-assembly protein LptD
+HPNAEGLL_00085	gene	lptD_1
+HPNAEGLL_00086	CDS	hypothetical protein
+HPNAEGLL_00086	gene
+HPNAEGLL_00087	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+HPNAEGLL_00087	gene
+HPNAEGLL_00088	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+HPNAEGLL_00088	gene	kdsC
+HPNAEGLL_00089	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+HPNAEGLL_00089	gene	kdsD
+HPNAEGLL_00090	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+HPNAEGLL_00090	gene	kdsA
+HPNAEGLL_00091	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+HPNAEGLL_00091	gene	kdsB
+HPNAEGLL_00092	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+HPNAEGLL_00092	gene	lpxK
+HPNAEGLL_00093	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+HPNAEGLL_00093	gene	waaA
+HPNAEGLL_00094	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+HPNAEGLL_00094	gene
+HPNAEGLL_00095	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+HPNAEGLL_00095	gene	lpxB
+HPNAEGLL_00096	CDS	hypothetical protein
+HPNAEGLL_00096	gene
+HPNAEGLL_00097	CDS	hypothetical protein
+HPNAEGLL_00097	gene
+HPNAEGLL_00098	CDS	hypothetical protein
+HPNAEGLL_00098	gene
+HPNAEGLL_00099	CDS	1.13.12.16	Nitronate monooxygenase
+HPNAEGLL_00099	gene
+HPNAEGLL_00100	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+HPNAEGLL_00100	gene	gap1
+HPNAEGLL_00101	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+HPNAEGLL_00101	gene	pgk
+HPNAEGLL_00102	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+HPNAEGLL_00102	gene	tpiA
+HPNAEGLL_00103	CDS	eno	4.2.1.11	Enolase
+HPNAEGLL_00103	gene	eno
+HPNAEGLL_00104	CDS	arlR	Response regulator ArlR
+HPNAEGLL_00104	gene	arlR
+HPNAEGLL_00105	CDS	rnmV	3.1.26.8	Ribonuclease M5
+HPNAEGLL_00105	gene	rnmV
+HPNAEGLL_00106	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+HPNAEGLL_00106	gene	rsmA
+HPNAEGLL_00107	CDS	serS	6.1.1.11	Serine--tRNA ligase
+HPNAEGLL_00107	gene	serS
+HPNAEGLL_00108	CDS	hypothetical protein
+HPNAEGLL_00108	gene
+HPNAEGLL_00109	CDS	hypothetical protein
+HPNAEGLL_00109	gene
+HPNAEGLL_00110	CDS	hypothetical protein
+HPNAEGLL_00110	gene
+HPNAEGLL_00111	CDS	hypothetical protein
+HPNAEGLL_00111	gene
+HPNAEGLL_00112	CDS	hypothetical protein
+HPNAEGLL_00112	gene
+HPNAEGLL_00113	CDS	fieF	Ferrous-iron efflux pump FieF
+HPNAEGLL_00113	gene	fieF
+HPNAEGLL_00114	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+HPNAEGLL_00114	gene	pgdS
+HPNAEGLL_00115	CDS	3.5.1.111	2-oxoglutaramate amidase
+HPNAEGLL_00115	gene
+HPNAEGLL_00116	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+HPNAEGLL_00116	gene	alaS
+HPNAEGLL_00117	CDS	hypothetical protein
+HPNAEGLL_00117	gene
+HPNAEGLL_00118	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+HPNAEGLL_00118	gene	yrrK
+HPNAEGLL_00119	CDS	hypothetical protein
+HPNAEGLL_00119	gene
+HPNAEGLL_00120	CDS	yhaO	putative metallophosphoesterase YhaO
+HPNAEGLL_00120	gene	yhaO
+HPNAEGLL_00121	CDS	recF	DNA replication and repair protein RecF
+HPNAEGLL_00121	gene	recF
+HPNAEGLL_00122	CDS	hypothetical protein
+HPNAEGLL_00122	gene
+HPNAEGLL_00123	CDS	rpsB	30S ribosomal protein S2
+HPNAEGLL_00123	gene	rpsB
+HPNAEGLL_00124	CDS	tsf	Elongation factor Ts
+HPNAEGLL_00124	gene	tsf
+HPNAEGLL_00125	CDS	pyrH	2.7.4.22	Uridylate kinase
+HPNAEGLL_00125	gene	pyrH
+HPNAEGLL_00126	CDS	frr	Ribosome-recycling factor
+HPNAEGLL_00126	gene	frr
+HPNAEGLL_00127	CDS	hypothetical protein
+HPNAEGLL_00127	gene
+HPNAEGLL_00128	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+HPNAEGLL_00128	gene	uppS
+HPNAEGLL_00129	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+HPNAEGLL_00129	gene	cdsA
+HPNAEGLL_00130	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+HPNAEGLL_00130	gene	dxr
+HPNAEGLL_00131	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+HPNAEGLL_00131	gene	rasP
+HPNAEGLL_00132	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+HPNAEGLL_00132	gene	ispG
+HPNAEGLL_00133	CDS	proS	6.1.1.15	Proline--tRNA ligase
+HPNAEGLL_00133	gene	proS
+HPNAEGLL_00134	CDS	hypothetical protein
+HPNAEGLL_00134	gene
+HPNAEGLL_00135	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+HPNAEGLL_00135	gene	recD2
+HPNAEGLL_00136	CDS	hypothetical protein
+HPNAEGLL_00136	gene
+HPNAEGLL_00137	CDS	hypothetical protein
+HPNAEGLL_00137	gene
+HPNAEGLL_00138	CDS	polA	2.7.7.7	DNA polymerase I
+HPNAEGLL_00138	gene	polA
+HPNAEGLL_00139	CDS	coaE	2.7.1.24	Dephospho-CoA kinase
+HPNAEGLL_00139	gene	coaE
+HPNAEGLL_00140	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+HPNAEGLL_00140	gene	slt
+HPNAEGLL_00141	CDS	hypothetical protein
+HPNAEGLL_00141	gene
+HPNAEGLL_00142	CDS	rimP	Ribosome maturation factor RimP
+HPNAEGLL_00142	gene	rimP
+HPNAEGLL_00143	CDS	nusA	Transcription termination/antitermination protein NusA
+HPNAEGLL_00143	gene	nusA
+HPNAEGLL_00144	CDS	hypothetical protein
+HPNAEGLL_00144	gene
+HPNAEGLL_00145	CDS	rplGA	putative ribosomal protein YlxQ
+HPNAEGLL_00145	gene	rplGA
+HPNAEGLL_00146	CDS	infB	Translation initiation factor IF-2
+HPNAEGLL_00146	gene	infB
+HPNAEGLL_00147	CDS	rbfA	Ribosome-binding factor A
+HPNAEGLL_00147	gene	rbfA
+HPNAEGLL_00148	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+HPNAEGLL_00148	gene	nrnA
+HPNAEGLL_00149	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+HPNAEGLL_00149	gene	truB
+HPNAEGLL_00150	CDS	ribF	Riboflavin biosynthesis protein RibF
+HPNAEGLL_00150	gene	ribF
+HPNAEGLL_00151	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+HPNAEGLL_00151	gene	lysN
+HPNAEGLL_00152	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+HPNAEGLL_00152	gene	ghrB
+HPNAEGLL_00153	CDS	hypothetical protein
+HPNAEGLL_00153	gene
+HPNAEGLL_00154	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+HPNAEGLL_00154	gene	dagK
+HPNAEGLL_00155	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+HPNAEGLL_00155	gene	dctM
+HPNAEGLL_00156	CDS	hypothetical protein
+HPNAEGLL_00156	gene
+HPNAEGLL_00157	CDS	hypothetical protein
+HPNAEGLL_00157	gene
+HPNAEGLL_00158	CDS	dcd	3.5.4.13	dCTP deaminase
+HPNAEGLL_00158	gene	dcd
+HPNAEGLL_00159	CDS	hypothetical protein
+HPNAEGLL_00159	gene
+HPNAEGLL_00160	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+HPNAEGLL_00160	gene	speE
+HPNAEGLL_00161	CDS	prfC	Peptide chain release factor 3
+HPNAEGLL_00161	gene	prfC
+HPNAEGLL_00162	CDS	hypothetical protein
+HPNAEGLL_00162	gene
+HPNAEGLL_00163	CDS	hypothetical protein
+HPNAEGLL_00163	gene
+HPNAEGLL_00164	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+HPNAEGLL_00164	gene	opuBA_1
+HPNAEGLL_00165	CDS	opuCB	Carnitine transport permease protein OpuCB
+HPNAEGLL_00165	gene	opuCB
+HPNAEGLL_00166	CDS	yjmD	1.-.-.-	putative zinc-type alcohol dehydrogenase-like protein YjmD
+HPNAEGLL_00166	gene	yjmD
+HPNAEGLL_00167	CDS	hypothetical protein
+HPNAEGLL_00167	gene
+HPNAEGLL_00168	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+HPNAEGLL_00168	gene	gndA
+HPNAEGLL_00169	CDS	futA1_1	Iron uptake protein A1
+HPNAEGLL_00169	gene	futA1_1
+HPNAEGLL_00170	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+HPNAEGLL_00170	gene	ugpC
+HPNAEGLL_00171	CDS	modB_1	Molybdenum transport system permease protein ModB
+HPNAEGLL_00171	gene	modB_1
+HPNAEGLL_00172	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+HPNAEGLL_00172	gene	eptC_1
+HPNAEGLL_00173	CDS	adh	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+HPNAEGLL_00173	gene	adh
+HPNAEGLL_00174	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+HPNAEGLL_00174	gene	nrdZ
+HPNAEGLL_00175	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+HPNAEGLL_00175	gene	ldhB_1
+HPNAEGLL_00176	CDS	hypothetical protein
+HPNAEGLL_00176	gene
+HPNAEGLL_00177	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+HPNAEGLL_00177	gene	fabM
+HPNAEGLL_00178	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+HPNAEGLL_00178	gene	dcuB
+HPNAEGLL_00179	CDS	pbpF	Penicillin-binding protein 1F
+HPNAEGLL_00179	gene	pbpF
+HPNAEGLL_00180	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+HPNAEGLL_00180	gene	gyrB
+HPNAEGLL_00181	CDS	rpsJ	30S ribosomal protein S10
+HPNAEGLL_00181	gene	rpsJ
+HPNAEGLL_00182	CDS	rplC	50S ribosomal protein L3
+HPNAEGLL_00182	gene	rplC
+HPNAEGLL_00183	CDS	rplD	50S ribosomal protein L4
+HPNAEGLL_00183	gene	rplD
+HPNAEGLL_00184	CDS	rplW	50S ribosomal protein L23
+HPNAEGLL_00184	gene	rplW
+HPNAEGLL_00185	CDS	rplB	50S ribosomal protein L2
+HPNAEGLL_00185	gene	rplB
+HPNAEGLL_00186	CDS	rpsS	30S ribosomal protein S19
+HPNAEGLL_00186	gene	rpsS
+HPNAEGLL_00187	CDS	rplV	50S ribosomal protein L22
+HPNAEGLL_00187	gene	rplV
+HPNAEGLL_00188	CDS	rpsC	30S ribosomal protein S3
+HPNAEGLL_00188	gene	rpsC
+HPNAEGLL_00189	CDS	rplP	50S ribosomal protein L16
+HPNAEGLL_00189	gene	rplP
+HPNAEGLL_00190	CDS	rpmC	50S ribosomal protein L29
+HPNAEGLL_00190	gene	rpmC
+HPNAEGLL_00191	CDS	rpsQ	30S ribosomal protein S17
+HPNAEGLL_00191	gene	rpsQ
+HPNAEGLL_00192	CDS	rplN	50S ribosomal protein L14
+HPNAEGLL_00192	gene	rplN
+HPNAEGLL_00193	CDS	rplX	50S ribosomal protein L24
+HPNAEGLL_00193	gene	rplX
+HPNAEGLL_00194	CDS	rplE	50S ribosomal protein L5
+HPNAEGLL_00194	gene	rplE
+HPNAEGLL_00195	CDS	rpsN2	Alternate 30S ribosomal protein S14
+HPNAEGLL_00195	gene	rpsN2
+HPNAEGLL_00196	CDS	rpsH	30S ribosomal protein S8
+HPNAEGLL_00196	gene	rpsH
+HPNAEGLL_00197	CDS	rplF	50S ribosomal protein L6
+HPNAEGLL_00197	gene	rplF
+HPNAEGLL_00198	CDS	rplR	50S ribosomal protein L18
+HPNAEGLL_00198	gene	rplR
+HPNAEGLL_00199	CDS	rpsE	30S ribosomal protein S5
+HPNAEGLL_00199	gene	rpsE
+HPNAEGLL_00200	CDS	rpmD	50S ribosomal protein L30
+HPNAEGLL_00200	gene	rpmD
+HPNAEGLL_00201	CDS	rplO	50S ribosomal protein L15
+HPNAEGLL_00201	gene	rplO
+HPNAEGLL_00202	CDS	secY	Protein translocase subunit SecY
+HPNAEGLL_00202	gene	secY
+HPNAEGLL_00203	CDS	adk	2.7.4.3	Adenylate kinase
+HPNAEGLL_00203	gene	adk
+HPNAEGLL_00204	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+HPNAEGLL_00204	gene	map
+HPNAEGLL_00205	CDS	infA	Translation initiation factor IF-1
+HPNAEGLL_00205	gene	infA
+HPNAEGLL_00206	CDS	rpsM	30S ribosomal protein S13
+HPNAEGLL_00206	gene	rpsM
+HPNAEGLL_00207	CDS	rpsK	30S ribosomal protein S11
+HPNAEGLL_00207	gene	rpsK
+HPNAEGLL_00208	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+HPNAEGLL_00208	gene	rpoA
+HPNAEGLL_00209	CDS	rplQ	50S ribosomal protein L17
+HPNAEGLL_00209	gene	rplQ
+HPNAEGLL_00210	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+HPNAEGLL_00210	gene	polC_1
+HPNAEGLL_00211	CDS	ribN	Riboflavin transporter
+HPNAEGLL_00211	gene	ribN
+HPNAEGLL_00212	CDS	hypothetical protein
+HPNAEGLL_00212	gene
+HPNAEGLL_00213	CDS	hypothetical protein
+HPNAEGLL_00213	gene
+HPNAEGLL_00214	tRNA	tRNA-Ser(tga)
+HPNAEGLL_00214	gene
+HPNAEGLL_00215	CDS	hypothetical protein
+HPNAEGLL_00215	gene
+HPNAEGLL_00216	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+HPNAEGLL_00216	gene	speF_1
+HPNAEGLL_00217	CDS	hup	DNA-binding protein HU
+HPNAEGLL_00217	gene	hup
+HPNAEGLL_00218	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+HPNAEGLL_00218	gene	mazG
+HPNAEGLL_00219	CDS	spoVB	Stage V sporulation protein B
+HPNAEGLL_00219	gene	spoVB
+HPNAEGLL_00220	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+HPNAEGLL_00220	gene	mfd
+HPNAEGLL_00221	CDS	sulD	Bifunctional folate synthesis protein
+HPNAEGLL_00221	gene	sulD
+HPNAEGLL_00222	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+HPNAEGLL_00222	gene	folB
+HPNAEGLL_00223	CDS	folP	2.5.1.15	Dihydropteroate synthase
+HPNAEGLL_00223	gene	folP
+HPNAEGLL_00224	CDS	hypothetical protein
+HPNAEGLL_00224	gene
+HPNAEGLL_00225	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+HPNAEGLL_00225	gene	ribH
+HPNAEGLL_00226	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+HPNAEGLL_00226	gene	ribBA
+HPNAEGLL_00227	CDS	ribE	2.5.1.9	Riboflavin synthase
+HPNAEGLL_00227	gene	ribE
+HPNAEGLL_00228	CDS	ribD	Riboflavin biosynthesis protein RibD
+HPNAEGLL_00228	gene	ribD
+HPNAEGLL_00229	CDS	tmk	2.7.4.9	Thymidylate kinase
+HPNAEGLL_00229	gene	tmk
+HPNAEGLL_00230	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+HPNAEGLL_00230	gene	pth
+HPNAEGLL_00231	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+HPNAEGLL_00231	gene	prs
+HPNAEGLL_00232	CDS	glmU	Bifunctional protein GlmU
+HPNAEGLL_00232	gene	glmU
+HPNAEGLL_00233	CDS	yocH_2	Cell wall-binding protein YocH
+HPNAEGLL_00233	gene	yocH_2
+HPNAEGLL_00234	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+HPNAEGLL_00234	gene	trpS
+HPNAEGLL_00235	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+HPNAEGLL_00235	gene	glmS
+HPNAEGLL_00236	CDS	hypothetical protein
+HPNAEGLL_00236	gene
+HPNAEGLL_00237	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+HPNAEGLL_00237	gene	sppA
+HPNAEGLL_00238	CDS	ata_1	Adhesin Ata autotransporter
+HPNAEGLL_00238	gene	ata_1
+HPNAEGLL_00239	CDS	hypothetical protein
+HPNAEGLL_00239	gene
+HPNAEGLL_00240	CDS	atpC	ATP synthase epsilon chain
+HPNAEGLL_00240	gene	atpC
+HPNAEGLL_00241	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+HPNAEGLL_00241	gene	atpD
+HPNAEGLL_00242	CDS	atpG	ATP synthase gamma chain
+HPNAEGLL_00242	gene	atpG
+HPNAEGLL_00243	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+HPNAEGLL_00243	gene	atpA
+HPNAEGLL_00244	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+HPNAEGLL_00244	gene	atpH
+HPNAEGLL_00245	CDS	atpF	ATP synthase subunit b
+HPNAEGLL_00245	gene	atpF
+HPNAEGLL_00246	CDS	atpE	ATP synthase subunit c
+HPNAEGLL_00246	gene	atpE
+HPNAEGLL_00247	CDS	atpB	ATP synthase subunit a
+HPNAEGLL_00247	gene	atpB
+HPNAEGLL_00248	CDS	hypothetical protein
+HPNAEGLL_00248	gene
+HPNAEGLL_00249	CDS	hypothetical protein
+HPNAEGLL_00249	gene
+HPNAEGLL_00250	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+HPNAEGLL_00250	gene	mnaA
+HPNAEGLL_00251	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+HPNAEGLL_00251	gene	tagO
+HPNAEGLL_00252	CDS	hypothetical protein
+HPNAEGLL_00252	gene
+HPNAEGLL_00253	CDS	yidC	Membrane protein insertase YidC
+HPNAEGLL_00253	gene	yidC
+HPNAEGLL_00254	CDS	yidD	Putative membrane protein insertion efficiency factor
+HPNAEGLL_00254	gene	yidD
+HPNAEGLL_00255	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+HPNAEGLL_00255	gene	rnpA
+HPNAEGLL_00256	CDS	rpmH	50S ribosomal protein L34
+HPNAEGLL_00256	gene	rpmH
+HPNAEGLL_00257	CDS	hypothetical protein
+HPNAEGLL_00257	gene
+HPNAEGLL_00258	CDS	modB_2	Molybdenum transport system permease protein ModB
+HPNAEGLL_00258	gene	modB_2
+HPNAEGLL_00259	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+HPNAEGLL_00259	gene	potA_1
+HPNAEGLL_00260	CDS	futA1_2	Iron uptake protein A1
+HPNAEGLL_00260	gene	futA1_2
+HPNAEGLL_00261	CDS	hypothetical protein
+HPNAEGLL_00261	gene
+HPNAEGLL_00262	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+HPNAEGLL_00262	gene	hemA
+HPNAEGLL_00263	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+HPNAEGLL_00263	gene	hemC
+HPNAEGLL_00264	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+HPNAEGLL_00264	gene	nasF
+HPNAEGLL_00265	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+HPNAEGLL_00265	gene	hemB
+HPNAEGLL_00266	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+HPNAEGLL_00266	gene	hemL
+HPNAEGLL_00267	CDS	hypothetical protein
+HPNAEGLL_00267	gene
+HPNAEGLL_00268	CDS	hypothetical protein
+HPNAEGLL_00268	gene
+HPNAEGLL_00269	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+HPNAEGLL_00269	gene	purF_1
+HPNAEGLL_00270	CDS	hypothetical protein
+HPNAEGLL_00270	gene
+HPNAEGLL_00271	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+HPNAEGLL_00271	gene	ugtP
+HPNAEGLL_00272	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+HPNAEGLL_00272	gene	gtaB
+HPNAEGLL_00273	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+HPNAEGLL_00273	gene	galE
+HPNAEGLL_00274	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+HPNAEGLL_00274	gene	pgcA
+HPNAEGLL_00275	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+HPNAEGLL_00275	gene	glnQ_1
+HPNAEGLL_00276	CDS	glnP_1	Glutamine transport system permease protein GlnP
+HPNAEGLL_00276	gene	glnP_1
+HPNAEGLL_00277	CDS	fliY	L-cystine-binding protein FliY
+HPNAEGLL_00277	gene	fliY
+HPNAEGLL_00278	CDS	artP	Arginine-binding extracellular protein ArtP
+HPNAEGLL_00278	gene	artP
+HPNAEGLL_00279	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+HPNAEGLL_00279	gene	rsuA
+HPNAEGLL_00280	CDS	regX3_1	Sensory transduction protein regX3
+HPNAEGLL_00280	gene	regX3_1
+HPNAEGLL_00281	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+HPNAEGLL_00281	gene	nikE
+HPNAEGLL_00282	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+HPNAEGLL_00282	gene	oppD_1
+HPNAEGLL_00283	CDS	oppC	Oligopeptide transport system permease protein OppC
+HPNAEGLL_00283	gene	oppC
+HPNAEGLL_00284	CDS	dppB	Dipeptide transport system permease protein DppB
+HPNAEGLL_00284	gene	dppB
+HPNAEGLL_00285	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+HPNAEGLL_00285	gene	ogt
+HPNAEGLL_00286	CDS	smc_2	Chromosome partition protein Smc
+HPNAEGLL_00286	gene	smc_2
+HPNAEGLL_00287	CDS	ftsY	Signal recognition particle receptor FtsY
+HPNAEGLL_00287	gene	ftsY
+HPNAEGLL_00288	CDS	hypothetical protein
+HPNAEGLL_00288	gene
+HPNAEGLL_00289	CDS	yofA	HTH-type transcriptional regulator YofA
+HPNAEGLL_00289	gene	yofA
+HPNAEGLL_00290	CDS	hypothetical protein
+HPNAEGLL_00290	gene
+HPNAEGLL_00291	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+HPNAEGLL_00291	gene	pspA
+HPNAEGLL_00292	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+HPNAEGLL_00292	gene	serA
+HPNAEGLL_00293	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+HPNAEGLL_00293	gene	serC
+HPNAEGLL_00294	tRNA	tRNA-Val(tac)
+HPNAEGLL_00294	gene
+HPNAEGLL_00295	CDS	hypothetical protein
+HPNAEGLL_00295	gene
+HPNAEGLL_00296	CDS	hypothetical protein
+HPNAEGLL_00296	gene
+HPNAEGLL_00297	tRNA	tRNA-Asn(gtt)
+HPNAEGLL_00297	gene
+HPNAEGLL_00298	tRNA	tRNA-Glu(ttc)
+HPNAEGLL_00298	gene
+HPNAEGLL_00299	tRNA	tRNA-Val(tac)
+HPNAEGLL_00299	gene
+HPNAEGLL_00300	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+HPNAEGLL_00300	gene	cshA
+HPNAEGLL_00301	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+HPNAEGLL_00301	gene	nadE
+HPNAEGLL_00302	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein YqeR
+HPNAEGLL_00302	gene	hemN
+HPNAEGLL_00303	CDS	PhoH-like protein
+HPNAEGLL_00303	gene
+HPNAEGLL_00304	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+HPNAEGLL_00304	gene	ybeY
+HPNAEGLL_00305	CDS	cdd	3.5.4.5	Cytidine deaminase
+HPNAEGLL_00305	gene	cdd
+HPNAEGLL_00306	CDS	era	GTPase Era
+HPNAEGLL_00306	gene	era
+HPNAEGLL_00307	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+HPNAEGLL_00307	gene	corC_1
+HPNAEGLL_00308	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+HPNAEGLL_00308	gene	cysS
+HPNAEGLL_00309	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+HPNAEGLL_00309	gene	mrnC
+HPNAEGLL_00310	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+HPNAEGLL_00310	gene
+HPNAEGLL_00311	CDS	hypothetical protein
+HPNAEGLL_00311	gene
+HPNAEGLL_00312	CDS	secG	putative protein-export membrane protein SecG
+HPNAEGLL_00312	gene	secG
+HPNAEGLL_00313	CDS	rnr	3.1.13.1	Ribonuclease R
+HPNAEGLL_00313	gene	rnr
+HPNAEGLL_00314	CDS	smpB	SsrA-binding protein
+HPNAEGLL_00314	gene	smpB
+HPNAEGLL_00315	CDS	hypothetical protein
+HPNAEGLL_00315	gene
+HPNAEGLL_00316	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+HPNAEGLL_00316	gene	cwlC
+HPNAEGLL_00317	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+HPNAEGLL_00317	gene	pgaB
+HPNAEGLL_00318	CDS	hypothetical protein
+HPNAEGLL_00318	gene
+HPNAEGLL_00319	CDS	hypothetical protein
+HPNAEGLL_00319	gene
+HPNAEGLL_00320	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+HPNAEGLL_00320	gene	pyrF
+HPNAEGLL_00321	CDS	pyrE	2.4.2.10	Orotate phosphoribosyltransferase
+HPNAEGLL_00321	gene	pyrE
+HPNAEGLL_00322	CDS	hypothetical protein
+HPNAEGLL_00322	gene
+HPNAEGLL_00323	CDS	fapR	Transcription factor FapR
+HPNAEGLL_00323	gene	fapR
+HPNAEGLL_00324	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+HPNAEGLL_00324	gene	plsX
+HPNAEGLL_00325	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+HPNAEGLL_00325	gene	fabH
+HPNAEGLL_00326	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+HPNAEGLL_00326	gene	fabD
+HPNAEGLL_00327	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+HPNAEGLL_00327	gene	fabG
+HPNAEGLL_00328	CDS	acpP	Acyl carrier protein
+HPNAEGLL_00328	gene	acpP
+HPNAEGLL_00329	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+HPNAEGLL_00329	gene	fabF
+HPNAEGLL_00330	CDS	rnc	3.1.26.3	Ribonuclease 3
+HPNAEGLL_00330	gene	rnc
+HPNAEGLL_00331	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+HPNAEGLL_00331	gene	menI
+HPNAEGLL_00332	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+HPNAEGLL_00332	gene	cobO
+HPNAEGLL_00333	CDS	hypothetical protein
+HPNAEGLL_00333	gene
+HPNAEGLL_00334	CDS	hypothetical protein
+HPNAEGLL_00334	gene
+HPNAEGLL_00335	tRNA	tRNA-Arg(cct)
+HPNAEGLL_00335	gene
+HPNAEGLL_00336	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+HPNAEGLL_00336	gene	aroB
+HPNAEGLL_00337	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+HPNAEGLL_00337	gene	tyrA
+HPNAEGLL_00338	CDS	hypothetical protein
+HPNAEGLL_00338	gene
+HPNAEGLL_00339	CDS	hypothetical protein
+HPNAEGLL_00339	gene
+HPNAEGLL_00340	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+HPNAEGLL_00340	gene	mnmG
+HPNAEGLL_00341	CDS	hypothetical protein
+HPNAEGLL_00341	gene
+HPNAEGLL_00342	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+HPNAEGLL_00342	gene	lcfB
+HPNAEGLL_00343	CDS	troA	Periplasmic zinc-binding protein TroA
+HPNAEGLL_00343	gene	troA
+HPNAEGLL_00344	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+HPNAEGLL_00344	gene	znuC_1
+HPNAEGLL_00345	CDS	mntB_1	Manganese transport system membrane protein MntB
+HPNAEGLL_00345	gene	mntB_1
+HPNAEGLL_00346	CDS	mntB_2	Manganese transport system membrane protein MntB
+HPNAEGLL_00346	gene	mntB_2
+HPNAEGLL_00347	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+HPNAEGLL_00347	gene	deoC
+HPNAEGLL_00348	CDS	hypothetical protein
+HPNAEGLL_00348	gene
+HPNAEGLL_00349	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+HPNAEGLL_00349	gene	bioD1
+HPNAEGLL_00350	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+HPNAEGLL_00350	gene	bioA
+HPNAEGLL_00351	CDS	flK_1	3.1.2.29	Fluoroacetyl-CoA thioesterase
+HPNAEGLL_00351	gene	flK_1
+HPNAEGLL_00352	CDS	hypothetical protein
+HPNAEGLL_00352	gene
+HPNAEGLL_00353	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+HPNAEGLL_00353	gene	gcdB_1
+HPNAEGLL_00354	CDS	hypothetical protein
+HPNAEGLL_00354	gene
+HPNAEGLL_00355	CDS	yafQ	3.1.-.-	mRNA interferase YafQ
+HPNAEGLL_00355	gene	yafQ
+HPNAEGLL_00356	CDS	ypdB	Transcriptional regulatory protein YpdB
+HPNAEGLL_00356	gene	ypdB
+HPNAEGLL_00357	CDS	ypdA	2.7.13.3	Sensor histidine kinase YpdA
+HPNAEGLL_00357	gene	ypdA
+HPNAEGLL_00358	CDS	hypothetical protein
+HPNAEGLL_00358	gene
+HPNAEGLL_00359	CDS	hypothetical protein
+HPNAEGLL_00359	gene
+HPNAEGLL_00360	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+HPNAEGLL_00360	gene	madA
+HPNAEGLL_00361	CDS	hypothetical protein
+HPNAEGLL_00361	gene
+HPNAEGLL_00362	CDS	yfmC	Fe(3+)-citrate-binding protein YfmC
+HPNAEGLL_00362	gene	yfmC
+HPNAEGLL_00363	CDS	fepC	Ferric enterobactin transport ATP-binding protein FepC
+HPNAEGLL_00363	gene	fepC
+HPNAEGLL_00364	CDS	hmuU	Hemin transport system permease protein HmuU
+HPNAEGLL_00364	gene	hmuU
+HPNAEGLL_00365	CDS	Barstar
+HPNAEGLL_00365	gene
+HPNAEGLL_00366	CDS	3.1.27.-	Ribonuclease
+HPNAEGLL_00366	gene
+HPNAEGLL_00367	CDS	gltC_1	HTH-type transcriptional regulator GltC
+HPNAEGLL_00367	gene	gltC_1
+HPNAEGLL_00368	CDS	uvrA	UvrABC system protein A
+HPNAEGLL_00368	gene	uvrA
+HPNAEGLL_00369	CDS	uvrB	UvrABC system protein B
+HPNAEGLL_00369	gene	uvrB
+HPNAEGLL_00370	CDS	hypothetical protein
+HPNAEGLL_00370	gene
+HPNAEGLL_00371	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+HPNAEGLL_00371	gene	gatB
+HPNAEGLL_00372	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+HPNAEGLL_00372	gene	gatA
+HPNAEGLL_00373	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+HPNAEGLL_00373	gene	gatC
+HPNAEGLL_00374	CDS	ligA	6.5.1.2	DNA ligase
+HPNAEGLL_00374	gene	ligA
+HPNAEGLL_00375	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+HPNAEGLL_00375	gene	pcrA
+HPNAEGLL_00376	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+HPNAEGLL_00376	gene	ppaC
+HPNAEGLL_00377	CDS	bepE	Efflux pump membrane transporter BepE
+HPNAEGLL_00377	gene	bepE
+HPNAEGLL_00378	CDS	hypothetical protein
+HPNAEGLL_00378	gene
+HPNAEGLL_00379	CDS	hypothetical protein
+HPNAEGLL_00379	gene
+HPNAEGLL_00380	CDS	hypothetical protein
+HPNAEGLL_00380	gene
+HPNAEGLL_00381	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+HPNAEGLL_00381	gene	ldhB_2
+HPNAEGLL_00382	CDS	hypothetical protein
+HPNAEGLL_00382	gene
+HPNAEGLL_00383	CDS	hypothetical protein
+HPNAEGLL_00383	gene
+HPNAEGLL_00384	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+HPNAEGLL_00384	gene	oppF_1
+HPNAEGLL_00385	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+HPNAEGLL_00385	gene	oppD_2
+HPNAEGLL_00386	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+HPNAEGLL_00386	gene	gsiD_1
+HPNAEGLL_00387	CDS	nikB	Nickel transport system permease protein NikB
+HPNAEGLL_00387	gene	nikB
+HPNAEGLL_00388	CDS	cmoM	2.1.1.-	tRNA 5-carboxymethoxyuridine methyltransferase
+HPNAEGLL_00388	gene	cmoM
+HPNAEGLL_00389	CDS	nikA	Nickel-binding periplasmic protein
+HPNAEGLL_00389	gene	nikA
+HPNAEGLL_00390	CDS	fyuA	Pesticin receptor
+HPNAEGLL_00390	gene	fyuA
+HPNAEGLL_00391	CDS	hypothetical protein
+HPNAEGLL_00391	gene
+HPNAEGLL_00392	CDS	hypothetical protein
+HPNAEGLL_00392	gene
+HPNAEGLL_00393	CDS	hypothetical protein
+HPNAEGLL_00393	gene
+HPNAEGLL_00394	CDS	ygaZ	Inner membrane protein YgaZ
+HPNAEGLL_00394	gene	ygaZ
+HPNAEGLL_00395	CDS	rpsR	30S ribosomal protein S18
+HPNAEGLL_00395	gene	rpsR
+HPNAEGLL_00396	CDS	ssb	Single-stranded DNA-binding protein
+HPNAEGLL_00396	gene	ssb
+HPNAEGLL_00397	CDS	rpsF	30S ribosomal protein S6
+HPNAEGLL_00397	gene	rpsF
+HPNAEGLL_00398	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+HPNAEGLL_00398	gene	citC
+HPNAEGLL_00399	CDS	srpC	putative chromate transport protein
+HPNAEGLL_00399	gene	srpC
+HPNAEGLL_00400	CDS	chrA1	Chromate transport protein
+HPNAEGLL_00400	gene	chrA1
+HPNAEGLL_00401	CDS	hypothetical protein
+HPNAEGLL_00401	gene
+HPNAEGLL_00402	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+HPNAEGLL_00402	gene	pspE
+HPNAEGLL_00403	CDS	hypothetical protein
+HPNAEGLL_00403	gene
+HPNAEGLL_00404	CDS	3.1.3.5	5'-nucleotidase
+HPNAEGLL_00404	gene
+HPNAEGLL_00405	CDS	norM	Multidrug resistance protein NorM
+HPNAEGLL_00405	gene	norM
+HPNAEGLL_00406	CDS	hypothetical protein
+HPNAEGLL_00406	gene
+HPNAEGLL_00407	CDS	gltC_2	HTH-type transcriptional regulator GltC
+HPNAEGLL_00407	gene	gltC_2
+HPNAEGLL_00408	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+HPNAEGLL_00408	gene	speF_2
+HPNAEGLL_00409	CDS	potE_1	Putrescine transporter PotE
+HPNAEGLL_00409	gene	potE_1
+HPNAEGLL_00410	CDS	hypothetical protein
+HPNAEGLL_00410	gene
+HPNAEGLL_00411	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+HPNAEGLL_00411	gene
+HPNAEGLL_00412	CDS	hypothetical protein
+HPNAEGLL_00412	gene
+HPNAEGLL_00413	CDS	hypothetical protein
+HPNAEGLL_00413	gene
+HPNAEGLL_00414	CDS	lptD_2	LPS-assembly protein LptD
+HPNAEGLL_00414	gene	lptD_2
+HPNAEGLL_00415	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+HPNAEGLL_00415	gene	pgi
+HPNAEGLL_00416	CDS	hypothetical protein
+HPNAEGLL_00416	gene
+HPNAEGLL_00417	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+HPNAEGLL_00417	gene	pilQ
+HPNAEGLL_00418	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+HPNAEGLL_00418	gene	yheS
+HPNAEGLL_00419	CDS	hypothetical protein
+HPNAEGLL_00419	gene
+HPNAEGLL_00420	CDS	hypothetical protein
+HPNAEGLL_00420	gene
+HPNAEGLL_00421	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+HPNAEGLL_00421	gene	phoR_1
+HPNAEGLL_00422	CDS	hypothetical protein
+HPNAEGLL_00422	gene
+HPNAEGLL_00423	CDS	hypothetical protein
+HPNAEGLL_00423	gene
+HPNAEGLL_00424	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+HPNAEGLL_00424	gene	cpdA_1
+HPNAEGLL_00425	CDS	hypothetical protein
+HPNAEGLL_00425	gene
+HPNAEGLL_00426	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+HPNAEGLL_00426	gene	rluD_2
+HPNAEGLL_00427	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+HPNAEGLL_00427	gene	cobB
+HPNAEGLL_00428	CDS	hypothetical protein
+HPNAEGLL_00428	gene
+HPNAEGLL_00429	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+HPNAEGLL_00429	gene	ynhG
+HPNAEGLL_00430	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+HPNAEGLL_00430	gene	glyS
+HPNAEGLL_00431	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+HPNAEGLL_00431	gene	glyQ
+HPNAEGLL_00432	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+HPNAEGLL_00432	gene	polC_2
+HPNAEGLL_00433	CDS	hypothetical protein
+HPNAEGLL_00433	gene
+HPNAEGLL_00434	CDS	hypothetical protein
+HPNAEGLL_00434	gene
+HPNAEGLL_00435	CDS	hypothetical protein
+HPNAEGLL_00435	gene
+HPNAEGLL_00436	CDS	trkA	Trk system potassium uptake protein TrkA
+HPNAEGLL_00436	gene	trkA
+HPNAEGLL_00437	CDS	trkH	Trk system potassium uptake protein TrkH
+HPNAEGLL_00437	gene	trkH
+HPNAEGLL_00438	CDS	htpX	3.4.24.-	Protease HtpX
+HPNAEGLL_00438	gene	htpX
+HPNAEGLL_00439	CDS	hypothetical protein
+HPNAEGLL_00439	gene
+HPNAEGLL_00440	CDS	hypothetical protein
+HPNAEGLL_00440	gene
+HPNAEGLL_00441	CDS	hypothetical protein
+HPNAEGLL_00441	gene
+HPNAEGLL_00442	CDS	cas9	3.1.-.-	CRISPR-associated endonuclease Cas9
+HPNAEGLL_00442	gene	cas9
+HPNAEGLL_00443	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+HPNAEGLL_00443	gene	fchA
+HPNAEGLL_00444	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+HPNAEGLL_00444	gene	clcA
+HPNAEGLL_00445	CDS	hypothetical protein
+HPNAEGLL_00445	gene
+HPNAEGLL_00446	CDS	hypothetical protein
+HPNAEGLL_00446	gene
+HPNAEGLL_00447	CDS	hypothetical protein
+HPNAEGLL_00447	gene
+HPNAEGLL_00448	CDS	hypothetical protein
+HPNAEGLL_00448	gene
+HPNAEGLL_00449	CDS	hypothetical protein
+HPNAEGLL_00449	gene
+HPNAEGLL_00450	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+HPNAEGLL_00450	gene	thiD
+HPNAEGLL_00451	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+HPNAEGLL_00451	gene	yfbR
+HPNAEGLL_00452	CDS	hypothetical protein
+HPNAEGLL_00452	gene
+HPNAEGLL_00453	CDS	mta	HTH-type transcriptional activator mta
+HPNAEGLL_00453	gene	mta
+HPNAEGLL_00454	CDS	hypothetical protein
+HPNAEGLL_00454	gene
+HPNAEGLL_00455	CDS	fcuA_1	Ferrichrome receptor FcuA
+HPNAEGLL_00455	gene	fcuA_1
+HPNAEGLL_00456	CDS	hadI_1	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+HPNAEGLL_00456	gene	hadI_1
+HPNAEGLL_00457	CDS	rimI	2.3.1.255	N-alpha-acetyltransferase RimI
+HPNAEGLL_00457	gene	rimI
+HPNAEGLL_00458	CDS	hypothetical protein
+HPNAEGLL_00458	gene
+HPNAEGLL_00459	CDS	hypothetical protein
+HPNAEGLL_00459	gene
+HPNAEGLL_00460	CDS	hypothetical protein
+HPNAEGLL_00460	gene
+HPNAEGLL_00461	CDS	hypothetical protein
+HPNAEGLL_00461	gene
+HPNAEGLL_00462	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+HPNAEGLL_00462	gene	yknY
+HPNAEGLL_00463	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+HPNAEGLL_00463	gene	macB_1
+HPNAEGLL_00464	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+HPNAEGLL_00464	gene	macB_2
+HPNAEGLL_00465	CDS	hypothetical protein
+HPNAEGLL_00465	gene
+HPNAEGLL_00466	CDS	tpd	34 kDa membrane antigen
+HPNAEGLL_00466	gene	tpd
+HPNAEGLL_00467	CDS	efeU	Ferrous iron permease EfeU
+HPNAEGLL_00467	gene	efeU
+HPNAEGLL_00468	CDS	hypothetical protein
+HPNAEGLL_00468	gene
+HPNAEGLL_00469	CDS	hypothetical protein
+HPNAEGLL_00469	gene
+HPNAEGLL_00470	CDS	hypothetical protein
+HPNAEGLL_00470	gene
+HPNAEGLL_00471	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+HPNAEGLL_00471	gene	cpdA_2
+HPNAEGLL_00472	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+HPNAEGLL_00472	gene	mutY
+HPNAEGLL_00473	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+HPNAEGLL_00473	gene	mutX
+HPNAEGLL_00474	CDS	hypothetical protein
+HPNAEGLL_00474	gene
+HPNAEGLL_00475	CDS	hypothetical protein
+HPNAEGLL_00475	gene
+HPNAEGLL_00476	CDS	hypothetical protein
+HPNAEGLL_00476	gene
+HPNAEGLL_00477	CDS	hypothetical protein
+HPNAEGLL_00477	gene
+HPNAEGLL_00478	CDS	hypothetical protein
+HPNAEGLL_00478	gene
+HPNAEGLL_00479	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+HPNAEGLL_00479	gene	bcrC
+HPNAEGLL_00480	CDS	hypothetical protein
+HPNAEGLL_00480	gene
+HPNAEGLL_00481	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+HPNAEGLL_00481	gene	ybiH
+HPNAEGLL_00482	CDS	hadI_2	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+HPNAEGLL_00482	gene	hadI_2
+HPNAEGLL_00483	CDS	hypothetical protein
+HPNAEGLL_00483	gene
+HPNAEGLL_00484	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+HPNAEGLL_00484	gene	fas6
+HPNAEGLL_00485	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+HPNAEGLL_00485	gene	rplGB
+HPNAEGLL_00486	CDS	rpsL	30S ribosomal protein S12
+HPNAEGLL_00486	gene	rpsL
+HPNAEGLL_00487	CDS	rpsG	30S ribosomal protein S7
+HPNAEGLL_00487	gene	rpsG
+HPNAEGLL_00488	CDS	fusA	Elongation factor G
+HPNAEGLL_00488	gene	fusA
+HPNAEGLL_00489	CDS	purE	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+HPNAEGLL_00489	gene	purE
+HPNAEGLL_00490	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+HPNAEGLL_00490	gene	purC
+HPNAEGLL_00491	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+HPNAEGLL_00491	gene	purF_2
+HPNAEGLL_00492	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+HPNAEGLL_00492	gene	purM
+HPNAEGLL_00493	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+HPNAEGLL_00493	gene	purN
+HPNAEGLL_00494	CDS	purH	Bifunctional purine biosynthesis protein PurH
+HPNAEGLL_00494	gene	purH
+HPNAEGLL_00495	CDS	purD_1	6.3.4.13	Phosphoribosylamine--glycine ligase
+HPNAEGLL_00495	gene	purD_1
+HPNAEGLL_00496	CDS	rpsT_1	30S ribosomal protein S20
+HPNAEGLL_00496	gene	rpsT_1
+HPNAEGLL_00497	CDS	acpS_1	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+HPNAEGLL_00497	gene	acpS_1
+HPNAEGLL_00498	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+HPNAEGLL_00498	gene	apeB
+HPNAEGLL_00499	CDS	S-adenosyl-L-methionine-binding protein
+HPNAEGLL_00499	gene
+HPNAEGLL_00500	CDS	hypothetical protein
+HPNAEGLL_00500	gene
+HPNAEGLL_00501	CDS	hypothetical protein
+HPNAEGLL_00501	gene
+HPNAEGLL_00502	CDS	hypothetical protein
+HPNAEGLL_00502	gene
+HPNAEGLL_00503	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+HPNAEGLL_00503	gene	lysS
+HPNAEGLL_00504	CDS	greA	Transcription elongation factor GreA
+HPNAEGLL_00504	gene	greA
+HPNAEGLL_00505	CDS	potE_2	Putrescine transporter PotE
+HPNAEGLL_00505	gene	potE_2
+HPNAEGLL_00506	CDS	hypothetical protein
+HPNAEGLL_00506	gene
+HPNAEGLL_00507	CDS	btuB_1	Vitamin B12 transporter BtuB
+HPNAEGLL_00507	gene	btuB_1
+HPNAEGLL_00508	CDS	hypothetical protein
+HPNAEGLL_00508	gene
+HPNAEGLL_00509	CDS	hypothetical protein
+HPNAEGLL_00509	gene
+HPNAEGLL_00510	CDS	relG	3.1.-.-	Toxin RelG
+HPNAEGLL_00510	gene	relG
+HPNAEGLL_00511	CDS	por	1.2.7.1	Pyruvate synthase
+HPNAEGLL_00511	gene	por
+HPNAEGLL_00512	CDS	gltC_3	HTH-type transcriptional regulator GltC
+HPNAEGLL_00512	gene	gltC_3
+HPNAEGLL_00513	CDS	hypothetical protein
+HPNAEGLL_00513	gene
+HPNAEGLL_00514	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+HPNAEGLL_00514	gene	cdaA
+HPNAEGLL_00515	CDS	cdaR	CdaA regulatory protein CdaR
+HPNAEGLL_00515	gene	cdaR
+HPNAEGLL_00516	CDS	hypothetical protein
+HPNAEGLL_00516	gene
+HPNAEGLL_00517	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+HPNAEGLL_00517	gene	tcyC
+HPNAEGLL_00518	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+HPNAEGLL_00518	gene	tcyL_1
+HPNAEGLL_00519	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+HPNAEGLL_00519	gene	tcyL_2
+HPNAEGLL_00520	CDS	dnaJ	Chaperone protein DnaJ
+HPNAEGLL_00520	gene	dnaJ
+HPNAEGLL_00521	CDS	yhaI	Inner membrane protein YhaI
+HPNAEGLL_00521	gene	yhaI
+HPNAEGLL_00522	CDS	hypothetical protein
+HPNAEGLL_00522	gene
+HPNAEGLL_00523	CDS	hypothetical protein
+HPNAEGLL_00523	gene
+HPNAEGLL_00524	CDS	2.3.1.-	Acetyltransferase
+HPNAEGLL_00524	gene
+HPNAEGLL_00525	CDS	fbiB_1	6.3.2.31	Coenzyme F420:L-glutamate ligase
+HPNAEGLL_00525	gene	fbiB_1
+HPNAEGLL_00526	CDS	fbiB_2	6.3.2.31	Coenzyme F420:L-glutamate ligase
+HPNAEGLL_00526	gene	fbiB_2
+HPNAEGLL_00527	CDS	Oxalate-binding protein
+HPNAEGLL_00527	gene
+HPNAEGLL_00528	CDS	hypothetical protein
+HPNAEGLL_00528	gene
+HPNAEGLL_00529	CDS	hypothetical protein
+HPNAEGLL_00529	gene
+HPNAEGLL_00530	CDS	btuB_2	Vitamin B12 transporter BtuB
+HPNAEGLL_00530	gene	btuB_2
+HPNAEGLL_00531	CDS	prn_1	Pertactin autotransporter
+HPNAEGLL_00531	gene	prn_1
+HPNAEGLL_00532	CDS	hypothetical protein
+HPNAEGLL_00532	gene
+HPNAEGLL_00533	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+HPNAEGLL_00533	gene	braC
+HPNAEGLL_00534	CDS	hypothetical protein
+HPNAEGLL_00534	gene
+HPNAEGLL_00535	CDS	26 kDa periplasmic immunogenic protein
+HPNAEGLL_00535	gene
+HPNAEGLL_00536	CDS	rpmG2	50S ribosomal protein L33 2
+HPNAEGLL_00536	gene	rpmG2
+HPNAEGLL_00537	CDS	secE	Protein translocase subunit SecE
+HPNAEGLL_00537	gene	secE
+HPNAEGLL_00538	CDS	nusG	Transcription termination/antitermination protein NusG
+HPNAEGLL_00538	gene	nusG
+HPNAEGLL_00539	CDS	rplK	50S ribosomal protein L11
+HPNAEGLL_00539	gene	rplK
+HPNAEGLL_00540	CDS	rplA	50S ribosomal protein L1
+HPNAEGLL_00540	gene	rplA
+HPNAEGLL_00541	CDS	rplJ	50S ribosomal protein L10
+HPNAEGLL_00541	gene	rplJ
+HPNAEGLL_00542	CDS	rplL	50S ribosomal protein L7/L12
+HPNAEGLL_00542	gene	rplL
+HPNAEGLL_00543	CDS	hypothetical protein
+HPNAEGLL_00543	gene
+HPNAEGLL_00544	CDS	gsiC	Glutathione transport system permease protein GsiC
+HPNAEGLL_00544	gene	gsiC
+HPNAEGLL_00545	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+HPNAEGLL_00545	gene	gsiD_2
+HPNAEGLL_00546	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+HPNAEGLL_00546	gene	ddpA_1
+HPNAEGLL_00547	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+HPNAEGLL_00547	gene	oppD_3
+HPNAEGLL_00548	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+HPNAEGLL_00548	gene	oppF_2
+HPNAEGLL_00549	CDS	hypothetical protein
+HPNAEGLL_00549	gene
+HPNAEGLL_00550	CDS	btuB_3	Vitamin B12 transporter BtuB
+HPNAEGLL_00550	gene	btuB_3
+HPNAEGLL_00551	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+HPNAEGLL_00551	gene	tcdA
+HPNAEGLL_00552	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+HPNAEGLL_00552	gene	gloA
+HPNAEGLL_00553	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+HPNAEGLL_00553	gene	tyrS
+HPNAEGLL_00554	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+HPNAEGLL_00554	gene	ddpA_2
+HPNAEGLL_00555	CDS	slmA	Nucleoid occlusion factor SlmA
+HPNAEGLL_00555	gene	slmA
+HPNAEGLL_00556	CDS	sbcC	Nuclease SbcCD subunit C
+HPNAEGLL_00556	gene	sbcC
+HPNAEGLL_00557	CDS	hypothetical protein
+HPNAEGLL_00557	gene
+HPNAEGLL_00558	CDS	hypothetical protein
+HPNAEGLL_00558	gene
+HPNAEGLL_00559	CDS	hypothetical protein
+HPNAEGLL_00559	gene
+HPNAEGLL_00560	CDS	valS	6.1.1.9	Valine--tRNA ligase
+HPNAEGLL_00560	gene	valS
+HPNAEGLL_00561	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+HPNAEGLL_00561	gene	fpgS
+HPNAEGLL_00562	CDS	rbr	Rubrerythrin
+HPNAEGLL_00562	gene	rbr
+HPNAEGLL_00563	CDS	hypothetical protein
+HPNAEGLL_00563	gene
+HPNAEGLL_00564	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+HPNAEGLL_00564	gene	pitA
+HPNAEGLL_00565	CDS	hypothetical protein
+HPNAEGLL_00565	gene
+HPNAEGLL_00566	CDS	cirA_1	Colicin I receptor
+HPNAEGLL_00566	gene	cirA_1
+HPNAEGLL_00567	CDS	cirA_2	Colicin I receptor
+HPNAEGLL_00567	gene	cirA_2
+HPNAEGLL_00568	CDS	hypothetical protein
+HPNAEGLL_00568	gene
+HPNAEGLL_00569	CDS	fhuC	3.6.3.34	Iron(3+)-hydroxamate import ATP-binding protein FhuC
+HPNAEGLL_00569	gene	fhuC
+HPNAEGLL_00570	CDS	prn_2	Pertactin autotransporter
+HPNAEGLL_00570	gene	prn_2
+HPNAEGLL_00571	CDS	hypothetical protein
+HPNAEGLL_00571	gene
+HPNAEGLL_00572	CDS	hypothetical protein
+HPNAEGLL_00572	gene
+HPNAEGLL_00573	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+HPNAEGLL_00573	gene	bshA
+HPNAEGLL_00574	CDS	icaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+HPNAEGLL_00574	gene	icaB
+HPNAEGLL_00575	CDS	hypothetical protein
+HPNAEGLL_00575	gene
+HPNAEGLL_00576	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+HPNAEGLL_00576	gene	eptC_2
+HPNAEGLL_00577	CDS	hypothetical protein
+HPNAEGLL_00577	gene
+HPNAEGLL_00578	CDS	epsJ	2.4.-.-	putative glycosyltransferase EpsJ
+HPNAEGLL_00578	gene	epsJ
+HPNAEGLL_00579	CDS	hypothetical protein
+HPNAEGLL_00579	gene
+HPNAEGLL_00580	CDS	hypothetical protein
+HPNAEGLL_00580	gene
+HPNAEGLL_00581	CDS	sbcD	Nuclease SbcCD subunit D
+HPNAEGLL_00581	gene	sbcD
+HPNAEGLL_00582	CDS	hypothetical protein
+HPNAEGLL_00582	gene
+HPNAEGLL_00583	CDS	nfo	3.1.21.2	putative endonuclease 4
+HPNAEGLL_00583	gene	nfo
+HPNAEGLL_00584	CDS	hypothetical protein
+HPNAEGLL_00584	gene
+HPNAEGLL_00585	CDS	hypothetical protein
+HPNAEGLL_00585	gene
+HPNAEGLL_00586	CDS	tal	2.2.1.2	Transaldolase
+HPNAEGLL_00586	gene	tal
+HPNAEGLL_00587	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+HPNAEGLL_00587	gene	truA_1
+HPNAEGLL_00588	CDS	yidA	3.1.3.23	Sugar phosphatase YidA
+HPNAEGLL_00588	gene	yidA
+HPNAEGLL_00589	CDS	yvcJ	Nucleotide-binding protein YvcJ
+HPNAEGLL_00589	gene	yvcJ
+HPNAEGLL_00590	CDS	Gluconeogenesis factor
+HPNAEGLL_00590	gene
+HPNAEGLL_00591	CDS	whiA	Putative sporulation transcription regulator WhiA
+HPNAEGLL_00591	gene	whiA
+HPNAEGLL_00592	CDS	hypothetical protein
+HPNAEGLL_00592	gene
+HPNAEGLL_00593	CDS	hypothetical protein
+HPNAEGLL_00593	gene
+HPNAEGLL_00594	tRNA	tRNA-Thr(tgt)
+HPNAEGLL_00594	gene
+HPNAEGLL_00595	tRNA	tRNA-Tyr(gta)
+HPNAEGLL_00595	gene
+HPNAEGLL_00596	tRNA	tRNA-Met(cat)
+HPNAEGLL_00596	gene
+HPNAEGLL_00597	tRNA	tRNA-Thr(ggt)
+HPNAEGLL_00597	gene
+HPNAEGLL_00598	tRNA	tRNA-Met(cat)
+HPNAEGLL_00598	gene
+HPNAEGLL_00599	CDS	hypothetical protein
+HPNAEGLL_00599	gene
+HPNAEGLL_00600	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+HPNAEGLL_00600	gene	proA
+HPNAEGLL_00601	CDS	hypothetical protein
+HPNAEGLL_00601	gene
+HPNAEGLL_00602	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+HPNAEGLL_00602	gene	rsmG
+HPNAEGLL_00603	CDS	hypothetical protein
+HPNAEGLL_00603	gene
+HPNAEGLL_00604	CDS	hypothetical protein
+HPNAEGLL_00604	gene
+HPNAEGLL_00605	CDS	hypothetical protein
+HPNAEGLL_00605	gene
+HPNAEGLL_00606	CDS	hypothetical protein
+HPNAEGLL_00606	gene
+HPNAEGLL_00607	CDS	glnH_1	Glutamine-binding periplasmic protein
+HPNAEGLL_00607	gene	glnH_1
+HPNAEGLL_00608	CDS	putative membrane protein
+HPNAEGLL_00608	gene
+HPNAEGLL_00609	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+HPNAEGLL_00609	gene	arnT_1
+HPNAEGLL_00610	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+HPNAEGLL_00610	gene	arnT_2
+HPNAEGLL_00611	CDS	hypothetical protein
+HPNAEGLL_00611	gene
+HPNAEGLL_00612	CDS	hypothetical protein
+HPNAEGLL_00612	gene
+HPNAEGLL_00613	CDS	hypothetical protein
+HPNAEGLL_00613	gene
+HPNAEGLL_00614	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+HPNAEGLL_00614	gene	ahpC
+HPNAEGLL_00615	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+HPNAEGLL_00615	gene	addB
+HPNAEGLL_00616	CDS	hypothetical protein
+HPNAEGLL_00616	gene
+HPNAEGLL_00617	CDS	der	GTPase Der
+HPNAEGLL_00617	gene	der
+HPNAEGLL_00618	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+HPNAEGLL_00618	gene	plsY
+HPNAEGLL_00619	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+HPNAEGLL_00619	gene	gpsA
+HPNAEGLL_00620	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+HPNAEGLL_00620	gene	rsmD
+HPNAEGLL_00621	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+HPNAEGLL_00621	gene	coaD
+HPNAEGLL_00622	CDS	hypothetical protein
+HPNAEGLL_00622	gene
+HPNAEGLL_00623	CDS	comEA	ComE operon protein 1
+HPNAEGLL_00623	gene	comEA
+HPNAEGLL_00624	CDS	hypothetical protein
+HPNAEGLL_00624	gene
+HPNAEGLL_00625	CDS	hypothetical protein
+HPNAEGLL_00625	gene
+HPNAEGLL_00626	CDS	hypothetical protein
+HPNAEGLL_00626	gene
+HPNAEGLL_00627	CDS	hypothetical protein
+HPNAEGLL_00627	gene
+HPNAEGLL_00628	CDS	hypothetical protein
+HPNAEGLL_00628	gene
+HPNAEGLL_00629	CDS	hypothetical protein
+HPNAEGLL_00629	gene
+HPNAEGLL_00630	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+HPNAEGLL_00630	gene	patB
+HPNAEGLL_00631	CDS	yrrB	TPR repeat-containing protein YrrB
+HPNAEGLL_00631	gene	yrrB
+HPNAEGLL_00632	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+HPNAEGLL_00632	gene	ydfG
+HPNAEGLL_00633	tRNA	tRNA-Thr(cgt)
+HPNAEGLL_00633	gene
+HPNAEGLL_00634	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+HPNAEGLL_00634	gene	sodA
+HPNAEGLL_00635	CDS	bioY_1	Biotin transporter BioY
+HPNAEGLL_00635	gene	bioY_1
+HPNAEGLL_00636	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+HPNAEGLL_00636	gene	ispH
+HPNAEGLL_00637	CDS	hypothetical protein
+HPNAEGLL_00637	gene
+HPNAEGLL_00638	CDS	hypothetical protein
+HPNAEGLL_00638	gene
+HPNAEGLL_00639	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+HPNAEGLL_00639	gene	abgB
+HPNAEGLL_00640	CDS	xanQ	Xanthine permease XanQ
+HPNAEGLL_00640	gene	xanQ
+HPNAEGLL_00641	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+HPNAEGLL_00641	gene	xpt
+HPNAEGLL_00642	CDS	hypothetical protein
+HPNAEGLL_00642	gene
+HPNAEGLL_00643	CDS	ata_2	Adhesin Ata autotransporter
+HPNAEGLL_00643	gene	ata_2
+HPNAEGLL_00644	CDS	hypothetical protein
+HPNAEGLL_00644	gene
+HPNAEGLL_00645	CDS	hypothetical protein
+HPNAEGLL_00645	gene
+HPNAEGLL_00646	CDS	vanW	Vancomycin B-type resistance protein VanW
+HPNAEGLL_00646	gene	vanW
+HPNAEGLL_00647	CDS	hypothetical protein
+HPNAEGLL_00647	gene
+HPNAEGLL_00648	CDS	hypothetical protein
+HPNAEGLL_00648	gene
+HPNAEGLL_00649	CDS	hypothetical protein
+HPNAEGLL_00649	gene
+HPNAEGLL_00650	CDS	hypothetical protein
+HPNAEGLL_00650	gene
+HPNAEGLL_00651	CDS	hypothetical protein
+HPNAEGLL_00651	gene
+HPNAEGLL_00652	CDS	hypothetical protein
+HPNAEGLL_00652	gene
+HPNAEGLL_00653	CDS	hypothetical protein
+HPNAEGLL_00653	gene
+HPNAEGLL_00654	CDS	hypothetical protein
+HPNAEGLL_00654	gene
+HPNAEGLL_00655	CDS	hypothetical protein
+HPNAEGLL_00655	gene
+HPNAEGLL_00656	CDS	pepT	3.4.11.4	Peptidase T
+HPNAEGLL_00656	gene	pepT
+HPNAEGLL_00657	CDS	hypothetical protein
+HPNAEGLL_00657	gene
+HPNAEGLL_00658	CDS	hypothetical protein
+HPNAEGLL_00658	gene
+HPNAEGLL_00659	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+HPNAEGLL_00659	gene	hypB
+HPNAEGLL_00660	CDS	hypA	hydrogenase nickel incorporation protein HypA
+HPNAEGLL_00660	gene	hypA
+HPNAEGLL_00661	CDS	nuoI	1.6.5.11	NADH-quinone oxidoreductase subunit I
+HPNAEGLL_00661	gene	nuoI
+HPNAEGLL_00662	CDS	hycE	Formate hydrogenlyase subunit 5
+HPNAEGLL_00662	gene	hycE
+HPNAEGLL_00663	CDS	hypothetical protein
+HPNAEGLL_00663	gene
+HPNAEGLL_00664	CDS	hycG	Formate hydrogenlyase subunit 7
+HPNAEGLL_00664	gene	hycG
+HPNAEGLL_00665	CDS	hycD	Formate hydrogenlyase subunit 4
+HPNAEGLL_00665	gene	hycD
+HPNAEGLL_00666	CDS	ndhB	1.6.5.11	NAD(P)H-quinone oxidoreductase subunit 2, chloroplastic
+HPNAEGLL_00666	gene	ndhB
+HPNAEGLL_00667	CDS	hypothetical protein
+HPNAEGLL_00667	gene
+HPNAEGLL_00668	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+HPNAEGLL_00668	gene	argS
+HPNAEGLL_00669	CDS	hypothetical protein
+HPNAEGLL_00669	gene
+HPNAEGLL_00670	CDS	zupT	Zinc transporter ZupT
+HPNAEGLL_00670	gene	zupT
+HPNAEGLL_00671	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+HPNAEGLL_00671	gene	esiB_1
+HPNAEGLL_00672	CDS	hypothetical protein
+HPNAEGLL_00672	gene
+HPNAEGLL_00673	CDS	omp-alpha	Outer membrane protein alpha
+HPNAEGLL_00673	gene	omp-alpha
+HPNAEGLL_00674	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+HPNAEGLL_00674	gene	korA
+HPNAEGLL_00675	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+HPNAEGLL_00675	gene	korB
+HPNAEGLL_00676	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+HPNAEGLL_00676	gene	esiB_2
+HPNAEGLL_00677	CDS	yigZ	IMPACT family member YigZ
+HPNAEGLL_00677	gene	yigZ
+HPNAEGLL_00678	CDS	Putative universal stress protein
+HPNAEGLL_00678	gene
+HPNAEGLL_00679	CDS	rnj	3.1.-.-	Ribonuclease J
+HPNAEGLL_00679	gene	rnj
+HPNAEGLL_00680	CDS	hypothetical protein
+HPNAEGLL_00680	gene
+HPNAEGLL_00681	CDS	hypothetical protein
+HPNAEGLL_00681	gene
+HPNAEGLL_00682	CDS	hypothetical protein
+HPNAEGLL_00682	gene
+HPNAEGLL_00683	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+HPNAEGLL_00683	gene	folE
+HPNAEGLL_00684	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+HPNAEGLL_00684	gene	queE
+HPNAEGLL_00685	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+HPNAEGLL_00685	gene	queD
+HPNAEGLL_00686	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+HPNAEGLL_00686	gene	queC
+HPNAEGLL_00687	CDS	hypothetical protein
+HPNAEGLL_00687	gene
+HPNAEGLL_00688	tRNA	tRNA-Ala(cgc)
+HPNAEGLL_00688	gene
+HPNAEGLL_00689	CDS	typA	GTP-binding protein TypA/BipA
+HPNAEGLL_00689	gene	typA
+HPNAEGLL_00690	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+HPNAEGLL_00690	gene	teaD
+HPNAEGLL_00691	CDS	Putative universal stress protein
+HPNAEGLL_00691	gene
+HPNAEGLL_00692	CDS	Putative universal stress protein
+HPNAEGLL_00692	gene
+HPNAEGLL_00693	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+HPNAEGLL_00693	gene	cnrA
+HPNAEGLL_00694	CDS	hypothetical protein
+HPNAEGLL_00694	gene
+HPNAEGLL_00695	CDS	futA1_3	Iron uptake protein A1
+HPNAEGLL_00695	gene	futA1_3
+HPNAEGLL_00696	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+HPNAEGLL_00696	gene	ydcU
+HPNAEGLL_00697	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+HPNAEGLL_00697	gene	potA_2
+HPNAEGLL_00698	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+HPNAEGLL_00698	gene	bcp
+HPNAEGLL_00699	CDS	hypothetical protein
+HPNAEGLL_00699	gene
+HPNAEGLL_00700	CDS	csoR	Copper-sensing transcriptional repressor CsoR
+HPNAEGLL_00700	gene	csoR
+HPNAEGLL_00701	CDS	hypothetical protein
+HPNAEGLL_00701	gene
+HPNAEGLL_00702	CDS	putative transcriptional regulatory protein
+HPNAEGLL_00702	gene
+HPNAEGLL_00703	CDS	hypothetical protein
+HPNAEGLL_00703	gene
+HPNAEGLL_00704	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+HPNAEGLL_00704	gene	trmD
+HPNAEGLL_00705	CDS	rimM	Ribosome maturation factor RimM
+HPNAEGLL_00705	gene	rimM
+HPNAEGLL_00706	CDS	hypothetical protein
+HPNAEGLL_00706	gene
+HPNAEGLL_00707	CDS	hypothetical protein
+HPNAEGLL_00707	gene
+HPNAEGLL_00708	CDS	rpsP	30S ribosomal protein S16
+HPNAEGLL_00708	gene	rpsP
+HPNAEGLL_00709	CDS	ffh	Signal recognition particle protein
+HPNAEGLL_00709	gene	ffh
+HPNAEGLL_00710	CDS	hypothetical protein
+HPNAEGLL_00710	gene
+HPNAEGLL_00711	CDS	hypothetical protein
+HPNAEGLL_00711	gene
+HPNAEGLL_00712	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+HPNAEGLL_00712	gene	nrdD
+HPNAEGLL_00713	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+HPNAEGLL_00713	gene	nrdG
+HPNAEGLL_00714	CDS	hypothetical protein
+HPNAEGLL_00714	gene
+HPNAEGLL_00715	CDS	cirA_3	Colicin I receptor
+HPNAEGLL_00715	gene	cirA_3
+HPNAEGLL_00716	CDS	hypothetical protein
+HPNAEGLL_00716	gene
+HPNAEGLL_00717	CDS	hypothetical protein
+HPNAEGLL_00717	gene
+HPNAEGLL_00718	CDS	hypothetical protein
+HPNAEGLL_00718	gene
+HPNAEGLL_00719	tRNA	tRNA-Leu(tag)
+HPNAEGLL_00719	gene
+HPNAEGLL_00720	CDS	mscL	Large-conductance mechanosensitive channel
+HPNAEGLL_00720	gene	mscL
+HPNAEGLL_00721	CDS	hypothetical protein
+HPNAEGLL_00721	gene
+HPNAEGLL_00722	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+HPNAEGLL_00722	gene	ulaF
+HPNAEGLL_00723	CDS	hypothetical protein
+HPNAEGLL_00723	gene
+HPNAEGLL_00724	CDS	hypothetical protein
+HPNAEGLL_00724	gene
+HPNAEGLL_00725	CDS	Virulence protein
+HPNAEGLL_00725	gene
+HPNAEGLL_00726	CDS	hypothetical protein
+HPNAEGLL_00726	gene
+HPNAEGLL_00727	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+HPNAEGLL_00727	gene	dnaC
+HPNAEGLL_00728	CDS	lon2	3.4.21.53	Lon protease 2
+HPNAEGLL_00728	gene	lon2
+HPNAEGLL_00729	CDS	hypothetical protein
+HPNAEGLL_00729	gene
+HPNAEGLL_00730	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+HPNAEGLL_00730	gene	recQ
+HPNAEGLL_00731	CDS	hypothetical protein
+HPNAEGLL_00731	gene
+HPNAEGLL_00732	CDS	btuB_4	Vitamin B12 transporter BtuB
+HPNAEGLL_00732	gene	btuB_4
+HPNAEGLL_00733	CDS	hypothetical protein
+HPNAEGLL_00733	gene
+HPNAEGLL_00734	CDS	hypothetical protein
+HPNAEGLL_00734	gene
+HPNAEGLL_00735	CDS	exbB_1	Biopolymer transport protein ExbB
+HPNAEGLL_00735	gene	exbB_1
+HPNAEGLL_00736	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+HPNAEGLL_00736	gene	dgt
+HPNAEGLL_00737	CDS	regX3_2	Sensory transduction protein regX3
+HPNAEGLL_00737	gene	regX3_2
+HPNAEGLL_00738	CDS	baeS	2.7.13.3	Signal transduction histidine-protein kinase BaeS
+HPNAEGLL_00738	gene	baeS
+HPNAEGLL_00739	CDS	arnT_3	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+HPNAEGLL_00739	gene	arnT_3
+HPNAEGLL_00740	CDS	galE1	5.1.3.2	UDP-glucose 4-epimerase
+HPNAEGLL_00740	gene	galE1
+HPNAEGLL_00741	CDS	hypothetical protein
+HPNAEGLL_00741	gene
+HPNAEGLL_00742	CDS	hypothetical protein
+HPNAEGLL_00742	gene
+HPNAEGLL_00743	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+HPNAEGLL_00743	gene	msrA
+HPNAEGLL_00744	CDS	argK	3.6.5.-	GTPase ArgK
+HPNAEGLL_00744	gene	argK
+HPNAEGLL_00745	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+HPNAEGLL_00745	gene	mutB_1
+HPNAEGLL_00746	CDS	hypothetical protein
+HPNAEGLL_00746	gene
+HPNAEGLL_00747	tRNA	tRNA-Ala(cgc)
+HPNAEGLL_00747	gene
+HPNAEGLL_00748	CDS	hypothetical protein
+HPNAEGLL_00748	gene
+HPNAEGLL_00749	CDS	fhuA	Ferrichrome-iron receptor
+HPNAEGLL_00749	gene	fhuA
+HPNAEGLL_00750	CDS	bacA	Vitamin B12 transport ATP-binding protein BacA
+HPNAEGLL_00750	gene	bacA
+HPNAEGLL_00751	CDS	hypothetical protein
+HPNAEGLL_00751	gene
+HPNAEGLL_00752	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+HPNAEGLL_00752	gene	gluD
+HPNAEGLL_00753	CDS	hypothetical protein
+HPNAEGLL_00753	gene
+HPNAEGLL_00754	CDS	hypothetical protein
+HPNAEGLL_00754	gene
+HPNAEGLL_00755	CDS	hypothetical protein
+HPNAEGLL_00755	gene
+HPNAEGLL_00756	CDS	hypothetical protein
+HPNAEGLL_00756	gene
+HPNAEGLL_00757	CDS	hypothetical protein
+HPNAEGLL_00757	gene
+HPNAEGLL_00758	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+HPNAEGLL_00758	gene	gcdB_2
+HPNAEGLL_00759	CDS	hypothetical protein
+HPNAEGLL_00759	gene
+HPNAEGLL_00760	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+HPNAEGLL_00760	gene	msrAB_1
+HPNAEGLL_00761	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+HPNAEGLL_00761	gene	msrAB_2
+HPNAEGLL_00762	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+HPNAEGLL_00762	gene	dsbD
+HPNAEGLL_00763	CDS	hypothetical protein
+HPNAEGLL_00763	gene
+HPNAEGLL_00764	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+HPNAEGLL_00764	gene	pfkA
+HPNAEGLL_00765	CDS	gumD	2.7.8.31	UDP-glucose:undecaprenyl-phosphate glucose-1-phosphate transferase
+HPNAEGLL_00765	gene	gumD
+HPNAEGLL_00766	CDS	glf	5.4.99.9	UDP-galactopyranose mutase
+HPNAEGLL_00766	gene	glf
+HPNAEGLL_00767	CDS	cas1	3.1.-.-	CRISPR-associated endonuclease Cas1
+HPNAEGLL_00767	gene	cas1
+HPNAEGLL_00768	CDS	hypothetical protein
+HPNAEGLL_00768	gene
+HPNAEGLL_00769	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+HPNAEGLL_00769	gene	phoR_2
+HPNAEGLL_00770	CDS	tcrA	Transcriptional regulatory protein TcrA
+HPNAEGLL_00770	gene	tcrA
+HPNAEGLL_00771	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+HPNAEGLL_00771	gene	ywaC
+HPNAEGLL_00772	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase
+HPNAEGLL_00772	gene	purL
+HPNAEGLL_00773	CDS	hypothetical protein
+HPNAEGLL_00773	gene
+HPNAEGLL_00774	CDS	hypothetical protein
+HPNAEGLL_00774	gene
+HPNAEGLL_00775	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+HPNAEGLL_00775	gene	guaB_2
+HPNAEGLL_00776	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+HPNAEGLL_00776	gene	guaB_3
+HPNAEGLL_00777	CDS	hypothetical protein
+HPNAEGLL_00777	gene
+HPNAEGLL_00778	CDS	hypothetical protein
+HPNAEGLL_00778	gene
+HPNAEGLL_00779	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+HPNAEGLL_00779	gene	ispE
+HPNAEGLL_00780	CDS	hypothetical protein
+HPNAEGLL_00780	gene
+HPNAEGLL_00781	CDS	slpA	S-layer protein SlpA
+HPNAEGLL_00781	gene	slpA
+HPNAEGLL_00782	CDS	tcyJ	L-cystine-binding protein TcyJ
+HPNAEGLL_00782	gene	tcyJ
+HPNAEGLL_00783	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+HPNAEGLL_00783	gene	nfrA2
+HPNAEGLL_00784	CDS	glnM_1	putative glutamine ABC transporter permease protein GlnM
+HPNAEGLL_00784	gene	glnM_1
+HPNAEGLL_00785	CDS	glnP_2	Glutamine transport system permease protein GlnP
+HPNAEGLL_00785	gene	glnP_2
+HPNAEGLL_00786	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+HPNAEGLL_00786	gene	glnQ_2
+HPNAEGLL_00787	CDS	hypothetical protein
+HPNAEGLL_00787	gene
+HPNAEGLL_00788	CDS	hypothetical protein
+HPNAEGLL_00788	gene
+HPNAEGLL_00789	CDS	hypothetical protein
+HPNAEGLL_00789	gene
+HPNAEGLL_00790	CDS	yfiY	putative siderophore-binding lipoprotein YfiY
+HPNAEGLL_00790	gene	yfiY
+HPNAEGLL_00791	CDS	hypothetical protein
+HPNAEGLL_00791	gene
+HPNAEGLL_00792	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+HPNAEGLL_00792	gene	corC_2
+HPNAEGLL_00793	CDS	acrR	HTH-type transcriptional regulator AcrR
+HPNAEGLL_00793	gene	acrR
+HPNAEGLL_00794	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+HPNAEGLL_00794	gene	gdpP
+HPNAEGLL_00795	CDS	rplI	50S ribosomal protein L9
+HPNAEGLL_00795	gene	rplI
+HPNAEGLL_00796	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+HPNAEGLL_00796	gene	bioW
+HPNAEGLL_00797	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+HPNAEGLL_00797	gene	bioF
+HPNAEGLL_00798	CDS	hypothetical protein
+HPNAEGLL_00798	gene
+HPNAEGLL_00799	CDS	hypothetical protein
+HPNAEGLL_00799	gene
+HPNAEGLL_00800	CDS	gcdB_3	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+HPNAEGLL_00800	gene	gcdB_3
+HPNAEGLL_00801	CDS	hypothetical protein
+HPNAEGLL_00801	gene
+HPNAEGLL_00802	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+HPNAEGLL_00802	gene	sdcS_1
+HPNAEGLL_00803	CDS	hypothetical protein
+HPNAEGLL_00803	gene
+HPNAEGLL_00804	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+HPNAEGLL_00804	gene	rebM
+HPNAEGLL_00805	CDS	divIVA	Septum site-determining protein DivIVA
+HPNAEGLL_00805	gene	divIVA
+HPNAEGLL_00806	CDS	hypothetical protein
+HPNAEGLL_00806	gene
+HPNAEGLL_00807	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+HPNAEGLL_00807	gene	proC
+HPNAEGLL_00808	CDS	sepF_1	Cell division protein SepF
+HPNAEGLL_00808	gene	sepF_1
+HPNAEGLL_00809	CDS	sepF_2	Cell division protein SepF
+HPNAEGLL_00809	gene	sepF_2
+HPNAEGLL_00810	CDS	hypothetical protein
+HPNAEGLL_00810	gene
+HPNAEGLL_00811	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+HPNAEGLL_00811	gene	znuB
+HPNAEGLL_00812	CDS	hypothetical protein
+HPNAEGLL_00812	gene
+HPNAEGLL_00813	CDS	mleA	4.1.1.101	Malolactic enzyme
+HPNAEGLL_00813	gene	mleA
+HPNAEGLL_00814	CDS	hypothetical protein
+HPNAEGLL_00814	gene
+HPNAEGLL_00815	CDS	hypothetical protein
+HPNAEGLL_00815	gene
+HPNAEGLL_00816	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+HPNAEGLL_00816	gene	sdcS_2
+HPNAEGLL_00817	CDS	hypothetical protein
+HPNAEGLL_00817	gene
+HPNAEGLL_00818	CDS	hypothetical protein
+HPNAEGLL_00818	gene
+HPNAEGLL_00819	CDS	hypothetical protein
+HPNAEGLL_00819	gene
+HPNAEGLL_00820	CDS	bcr	Bicyclomycin resistance protein
+HPNAEGLL_00820	gene	bcr
+HPNAEGLL_00821	CDS	hypothetical protein
+HPNAEGLL_00821	gene
+HPNAEGLL_00822	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+HPNAEGLL_00822	gene	polC_3
+HPNAEGLL_00823	CDS	hypothetical protein
+HPNAEGLL_00823	gene
+HPNAEGLL_00824	CDS	hypothetical protein
+HPNAEGLL_00824	gene
+HPNAEGLL_00825	CDS	cstA	Carbon starvation protein A
+HPNAEGLL_00825	gene	cstA
+HPNAEGLL_00826	CDS	hypothetical protein
+HPNAEGLL_00826	gene
+HPNAEGLL_00827	tRNA	tRNA-Asp(gtc)
+HPNAEGLL_00827	gene
+HPNAEGLL_00828	tRNA	tRNA-Val(gac)
+HPNAEGLL_00828	gene
+HPNAEGLL_00829	CDS	hypothetical protein
+HPNAEGLL_00829	gene
+HPNAEGLL_00830	CDS	hfq	RNA-binding protein Hfq
+HPNAEGLL_00830	gene	hfq
+HPNAEGLL_00831	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+HPNAEGLL_00831	gene	miaA
+HPNAEGLL_00832	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+HPNAEGLL_00832	gene	rsmJ
+HPNAEGLL_00833	CDS	mutL	DNA mismatch repair protein MutL
+HPNAEGLL_00833	gene	mutL
+HPNAEGLL_00834	CDS	hypothetical protein
+HPNAEGLL_00834	gene
+HPNAEGLL_00835	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+HPNAEGLL_00835	gene	mepM
+HPNAEGLL_00836	CDS	hypothetical protein
+HPNAEGLL_00836	gene
+HPNAEGLL_00837	CDS	parB	putative chromosome-partitioning protein ParB
+HPNAEGLL_00837	gene	parB
+HPNAEGLL_00838	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+HPNAEGLL_00838	gene	soj
+HPNAEGLL_00839	CDS	mdtE	Multidrug resistance protein MdtE
+HPNAEGLL_00839	gene	mdtE
+HPNAEGLL_00840	CDS	hypothetical protein
+HPNAEGLL_00840	gene
+HPNAEGLL_00841	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+HPNAEGLL_00841	gene	truA_2
+HPNAEGLL_00842	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+HPNAEGLL_00842	gene	ecfT_2
+HPNAEGLL_00843	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+HPNAEGLL_00843	gene	ecfA2_2
+HPNAEGLL_00844	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+HPNAEGLL_00844	gene	nnr
+HPNAEGLL_00845	CDS	comEC	ComE operon protein 3
+HPNAEGLL_00845	gene	comEC
+HPNAEGLL_00846	CDS	hypothetical protein
+HPNAEGLL_00846	gene
+HPNAEGLL_00847	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+HPNAEGLL_00847	gene	ddh
+HPNAEGLL_00848	tRNA	tRNA-Ser(gct)
+HPNAEGLL_00848	gene
+HPNAEGLL_00849	CDS	hypothetical protein
+HPNAEGLL_00849	gene
+HPNAEGLL_00850	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+HPNAEGLL_00850	gene	ileS
+HPNAEGLL_00851	CDS	hypothetical protein
+HPNAEGLL_00851	gene
+HPNAEGLL_00852	CDS	hypothetical protein
+HPNAEGLL_00852	gene
+HPNAEGLL_00853	CDS	hypothetical protein
+HPNAEGLL_00853	gene
+HPNAEGLL_00854	CDS	hypothetical protein
+HPNAEGLL_00854	gene
+HPNAEGLL_00855	CDS	hypothetical protein
+HPNAEGLL_00855	gene
+HPNAEGLL_00856	CDS	gspF	Putative type II secretion system protein F
+HPNAEGLL_00856	gene	gspF
+HPNAEGLL_00857	CDS	hypothetical protein
+HPNAEGLL_00857	gene
+HPNAEGLL_00858	CDS	pheA	P-protein
+HPNAEGLL_00858	gene	pheA
+HPNAEGLL_00859	CDS	metQ	D-methionine-binding lipoprotein MetQ
+HPNAEGLL_00859	gene	metQ
+HPNAEGLL_00860	CDS	hypothetical protein
+HPNAEGLL_00860	gene
+HPNAEGLL_00861	CDS	hypothetical protein
+HPNAEGLL_00861	gene
+HPNAEGLL_00862	CDS	hypothetical protein
+HPNAEGLL_00862	gene
+HPNAEGLL_00863	CDS	ydcP	3.4.-.-	putative protease YdcP
+HPNAEGLL_00863	gene	ydcP
+HPNAEGLL_00864	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+HPNAEGLL_00864	gene	yfiC
+HPNAEGLL_00865	CDS	hslU	ATP-dependent protease ATPase subunit HslU
+HPNAEGLL_00865	gene	hslU
+HPNAEGLL_00866	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+HPNAEGLL_00866	gene	birA
+HPNAEGLL_00867	CDS	bioY_2	Biotin transporter BioY
+HPNAEGLL_00867	gene	bioY_2
+HPNAEGLL_00868	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+HPNAEGLL_00868	gene	coaX
+HPNAEGLL_00869	tRNA	tRNA-Glu(ctc)
+HPNAEGLL_00869	gene
+HPNAEGLL_00870	CDS	gspE	Putative type II secretion system protein E
+HPNAEGLL_00870	gene	gspE
+HPNAEGLL_00871	CDS	pilT	Twitching mobility protein
+HPNAEGLL_00871	gene	pilT
+HPNAEGLL_00872	CDS	hypothetical protein
+HPNAEGLL_00872	gene
+HPNAEGLL_00873	CDS	hypothetical protein
+HPNAEGLL_00873	gene
+HPNAEGLL_00874	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+HPNAEGLL_00874	gene	apbE_1
+HPNAEGLL_00875	CDS	exbB_2	Biopolymer transport protein ExbB
+HPNAEGLL_00875	gene	exbB_2
+HPNAEGLL_00876	CDS	mutS	DNA mismatch repair protein MutS
+HPNAEGLL_00876	gene	mutS
+HPNAEGLL_00877	CDS	hypothetical protein
+HPNAEGLL_00877	gene
+HPNAEGLL_00878	CDS	hypothetical protein
+HPNAEGLL_00878	gene
+HPNAEGLL_00879	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+HPNAEGLL_00879	gene	pbuO
+HPNAEGLL_00880	CDS	hypothetical protein
+HPNAEGLL_00880	gene
+HPNAEGLL_00881	CDS	flK_2	3.1.2.29	Fluoroacetyl-CoA thioesterase
+HPNAEGLL_00881	gene	flK_2
+HPNAEGLL_00882	CDS	argH	4.3.2.1	Argininosuccinate lyase
+HPNAEGLL_00882	gene	argH
+HPNAEGLL_00883	CDS	argG	6.3.4.5	Argininosuccinate synthase
+HPNAEGLL_00883	gene	argG
+HPNAEGLL_00884	CDS	scpA	Segregation and condensation protein A
+HPNAEGLL_00884	gene	scpA
+HPNAEGLL_00885	CDS	scpB	Segregation and condensation protein B
+HPNAEGLL_00885	gene	scpB
+HPNAEGLL_00886	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+HPNAEGLL_00886	gene	rluB
+HPNAEGLL_00887	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+HPNAEGLL_00887	gene	mnmC
+HPNAEGLL_00888	CDS	hypothetical protein
+HPNAEGLL_00888	gene
+HPNAEGLL_00889	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+HPNAEGLL_00889	gene	hypE
+HPNAEGLL_00890	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+HPNAEGLL_00890	gene	hypD
+HPNAEGLL_00891	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+HPNAEGLL_00891	gene	hypC
+HPNAEGLL_00892	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+HPNAEGLL_00892	gene	hypF
+HPNAEGLL_00893	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+HPNAEGLL_00893	gene	lpxC
+HPNAEGLL_00894	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+HPNAEGLL_00894	gene	fabZ
+HPNAEGLL_00895	CDS	hypothetical protein
+HPNAEGLL_00895	gene
+HPNAEGLL_00896	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+HPNAEGLL_00896	gene	lpxA
+HPNAEGLL_00897	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+HPNAEGLL_00897	gene	gabR
+HPNAEGLL_00898	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+HPNAEGLL_00898	gene
+HPNAEGLL_00899	CDS	mexA	Multidrug resistance protein MexA
+HPNAEGLL_00899	gene	mexA
+HPNAEGLL_00900	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+HPNAEGLL_00900	gene	fprA1
+HPNAEGLL_00901	CDS	hypothetical protein
+HPNAEGLL_00901	gene
+HPNAEGLL_00902	CDS	hypothetical protein
+HPNAEGLL_00902	gene
+HPNAEGLL_00903	CDS	bioB	2.8.1.6	Biotin synthase
+HPNAEGLL_00903	gene	bioB
+HPNAEGLL_00904	CDS	hypothetical protein
+HPNAEGLL_00904	gene
+HPNAEGLL_00905	CDS	CRISPR-associated protein Cas10/Csm1
+HPNAEGLL_00905	gene
+HPNAEGLL_00906	CDS	csm2	CRISPR type III-associated protein Csm2
+HPNAEGLL_00906	gene	csm2
+HPNAEGLL_00907	CDS	csm3	CRISPR type III-associated RAMP protein Csm3
+HPNAEGLL_00907	gene	csm3
+HPNAEGLL_00908	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+HPNAEGLL_00908	gene
+HPNAEGLL_00909	CDS	mggB_1	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+HPNAEGLL_00909	gene	mggB_1
+HPNAEGLL_00910	CDS	hypothetical protein
+HPNAEGLL_00910	gene
+HPNAEGLL_00911	CDS	orr	5.1.1.12	Ornithine racemase
+HPNAEGLL_00911	gene	orr
+HPNAEGLL_00912	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+HPNAEGLL_00912	gene	frp
+HPNAEGLL_00913	CDS	hypothetical protein
+HPNAEGLL_00913	gene
+HPNAEGLL_00914	CDS	hypothetical protein
+HPNAEGLL_00914	gene
+HPNAEGLL_00915	CDS	perR_1	Peroxide operon regulator
+HPNAEGLL_00915	gene	perR_1
+HPNAEGLL_00916	CDS	hypothetical protein
+HPNAEGLL_00916	gene
+HPNAEGLL_00917	CDS	hypothetical protein
+HPNAEGLL_00917	gene
+HPNAEGLL_00918	CDS	btuB_5	Vitamin B12 transporter BtuB
+HPNAEGLL_00918	gene	btuB_5
+HPNAEGLL_00919	CDS	hypothetical protein
+HPNAEGLL_00919	gene
+HPNAEGLL_00920	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+HPNAEGLL_00920	gene	fic
+HPNAEGLL_00921	CDS	copA	3.6.3.54	Copper-exporting P-type ATPase A
+HPNAEGLL_00921	gene	copA
+HPNAEGLL_00922	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+HPNAEGLL_00922	gene	livH
+HPNAEGLL_00923	CDS	hypothetical protein
+HPNAEGLL_00923	gene
+HPNAEGLL_00924	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+HPNAEGLL_00924	gene	opuBA_2
+HPNAEGLL_00925	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+HPNAEGLL_00925	gene	livF
+HPNAEGLL_00926	CDS	sufB	FeS cluster assembly protein SufB
+HPNAEGLL_00926	gene	sufB
+HPNAEGLL_00927	CDS	sufC	Vegetative protein 296
+HPNAEGLL_00927	gene	sufC
+HPNAEGLL_00928	CDS	glnH_2	ABC transporter glutamine-binding protein GlnH
+HPNAEGLL_00928	gene	glnH_2
+HPNAEGLL_00929	CDS	purD_2	6.3.4.13	Phosphoribosylamine--glycine ligase
+HPNAEGLL_00929	gene	purD_2
+HPNAEGLL_00930	CDS	rpsT_2	30S ribosomal protein S20
+HPNAEGLL_00930	gene	rpsT_2
+HPNAEGLL_00931	CDS	acpS_2	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+HPNAEGLL_00931	gene	acpS_2
+HPNAEGLL_00932	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+HPNAEGLL_00932	gene	gyrA
+HPNAEGLL_00933	CDS	hypothetical protein
+HPNAEGLL_00933	gene
+HPNAEGLL_00934	CDS	hypothetical protein
+HPNAEGLL_00934	gene
+HPNAEGLL_00935	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+HPNAEGLL_00935	gene	draG
+HPNAEGLL_00936	CDS	lon1	3.4.21.53	Lon protease 1
+HPNAEGLL_00936	gene	lon1
+HPNAEGLL_00937	CDS	engB	putative GTP-binding protein EngB
+HPNAEGLL_00937	gene	engB
+HPNAEGLL_00938	CDS	bmr3	Multidrug resistance protein 3
+HPNAEGLL_00938	gene	bmr3
+HPNAEGLL_00939	CDS	hypothetical protein
+HPNAEGLL_00939	gene
+HPNAEGLL_00940	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+HPNAEGLL_00940	gene	aldA
+HPNAEGLL_00941	CDS	hypothetical protein
+HPNAEGLL_00941	gene
+HPNAEGLL_00942	CDS	alsT	Amino-acid carrier protein AlsT
+HPNAEGLL_00942	gene	alsT
+HPNAEGLL_00943	CDS	hypothetical protein
+HPNAEGLL_00943	gene
+HPNAEGLL_00944	CDS	hypothetical protein
+HPNAEGLL_00944	gene
+HPNAEGLL_00945	CDS	gsiB	Glutathione-binding protein GsiB
+HPNAEGLL_00945	gene	gsiB
+HPNAEGLL_00946	CDS	fcuA_2	Ferrichrome receptor FcuA
+HPNAEGLL_00946	gene	fcuA_2
+HPNAEGLL_00947	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+HPNAEGLL_00947	gene	pncB2
+HPNAEGLL_00948	CDS	hypothetical protein
+HPNAEGLL_00948	gene
+HPNAEGLL_00949	CDS	hypothetical protein
+HPNAEGLL_00949	gene
+HPNAEGLL_00950	CDS	hypothetical protein
+HPNAEGLL_00950	gene
+HPNAEGLL_00951	CDS	ansB	3.5.1.1	L-asparaginase 2
+HPNAEGLL_00951	gene	ansB
+HPNAEGLL_00952	CDS	Leu/Ile/Val-binding protein 
+HPNAEGLL_00952	gene
+HPNAEGLL_00953	CDS	hypothetical protein
+HPNAEGLL_00953	gene
+HPNAEGLL_00954	CDS	glnM_2	putative glutamine ABC transporter permease protein GlnM
+HPNAEGLL_00954	gene	glnM_2
+HPNAEGLL_00955	CDS	occP	Octopine permease ATP-binding protein P
+HPNAEGLL_00955	gene	occP
+HPNAEGLL_00956	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+HPNAEGLL_00956	gene	loiP
+HPNAEGLL_00957	CDS	hypothetical protein
+HPNAEGLL_00957	gene
+HPNAEGLL_00958	CDS	hypothetical protein
+HPNAEGLL_00958	gene
+HPNAEGLL_00959	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+HPNAEGLL_00959	gene	mtnW
+HPNAEGLL_00960	CDS	2.4.-.-	putative glycosyltransferase
+HPNAEGLL_00960	gene
+HPNAEGLL_00961	CDS	hypothetical protein
+HPNAEGLL_00961	gene
+HPNAEGLL_00962	CDS	ideR	Iron-dependent repressor IdeR
+HPNAEGLL_00962	gene	ideR
+HPNAEGLL_00963	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+HPNAEGLL_00963	gene	mutB_2
+HPNAEGLL_00964	CDS	hypothetical protein
+HPNAEGLL_00964	gene
+HPNAEGLL_00965	CDS	hypothetical protein
+HPNAEGLL_00965	gene
+HPNAEGLL_00966	CDS	hypothetical protein
+HPNAEGLL_00966	gene
+HPNAEGLL_00967	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+HPNAEGLL_00967	gene	sdhB
+HPNAEGLL_00968	CDS	sdhA_1	4.3.1.17	L-serine dehydratase, alpha chain
+HPNAEGLL_00968	gene	sdhA_1
+HPNAEGLL_00969	tRNA	tRNA-Pro(cgg)
+HPNAEGLL_00969	gene
+HPNAEGLL_00970	tRNA	tRNA-Gly(tcc)
+HPNAEGLL_00970	gene
+HPNAEGLL_00971	CDS	hypothetical protein
+HPNAEGLL_00971	gene
+HPNAEGLL_00972	CDS	rnjA	3.1.-.-	Ribonuclease J1
+HPNAEGLL_00972	gene	rnjA
+HPNAEGLL_00973	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+HPNAEGLL_00973	gene	znuC_2
+HPNAEGLL_00974	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+HPNAEGLL_00974	gene	znuA
+HPNAEGLL_00975	CDS	hypothetical protein
+HPNAEGLL_00975	gene
+HPNAEGLL_00976	CDS	perR_2	Transcriptional regulator PerR
+HPNAEGLL_00976	gene	perR_2
+HPNAEGLL_00977	CDS	hypothetical protein
+HPNAEGLL_00977	gene
+HPNAEGLL_00978	CDS	hypothetical protein
+HPNAEGLL_00978	gene
+HPNAEGLL_00979	CDS	hypothetical protein
+HPNAEGLL_00979	gene
+HPNAEGLL_00980	CDS	trxA_2	Thioredoxin
+HPNAEGLL_00980	gene	trxA_2
+HPNAEGLL_00981	CDS	hypothetical protein
+HPNAEGLL_00981	gene
+HPNAEGLL_00982	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+HPNAEGLL_00982	gene	ybhF
+HPNAEGLL_00983	CDS	ybhS	Inner membrane transport permease YbhS
+HPNAEGLL_00983	gene	ybhS
+HPNAEGLL_00984	CDS	hypothetical protein
+HPNAEGLL_00984	gene
+HPNAEGLL_00985	CDS	hypothetical protein
+HPNAEGLL_00985	gene
+HPNAEGLL_00986	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+HPNAEGLL_00986	gene	apbE_2
+HPNAEGLL_00987	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+HPNAEGLL_00987	gene	frdB
+HPNAEGLL_00988	CDS	sdhA_2	1.3.5.1	Succinate dehydrogenase flavoprotein subunit
+HPNAEGLL_00988	gene	sdhA_2
+HPNAEGLL_00989	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+HPNAEGLL_00989	gene	trmFO
+HPNAEGLL_00990	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+HPNAEGLL_00990	gene	hslV
+HPNAEGLL_00991	CDS	hypothetical protein
+HPNAEGLL_00991	gene
+HPNAEGLL_00992	CDS	hypothetical protein
+HPNAEGLL_00992	gene
+HPNAEGLL_00993	CDS	hypothetical protein
+HPNAEGLL_00993	gene
+HPNAEGLL_00994	CDS	sdpR	Transcriptional repressor SdpR
+HPNAEGLL_00994	gene	sdpR
+HPNAEGLL_00995	CDS	mdtN	Multidrug resistance protein MdtN
+HPNAEGLL_00995	gene	mdtN
+HPNAEGLL_00996	CDS	hypothetical protein
+HPNAEGLL_00996	gene
+HPNAEGLL_00997	CDS	hypothetical protein
+HPNAEGLL_00997	gene
+HPNAEGLL_00998	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+HPNAEGLL_00998	gene	yfkJ
+HPNAEGLL_00999	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+HPNAEGLL_00999	gene	glmM
+HPNAEGLL_01000	CDS	hypothetical protein
+HPNAEGLL_01000	gene
+HPNAEGLL_01001	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+HPNAEGLL_01001	gene	nfrA1
+HPNAEGLL_01002	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+HPNAEGLL_01002	gene	yabJ
+HPNAEGLL_01003	CDS	topA	5.99.1.2	DNA topoisomerase 1
+HPNAEGLL_01003	gene	topA
+HPNAEGLL_01004	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+HPNAEGLL_01004	gene	oppF_3
+HPNAEGLL_01005	CDS	oppD_4	Oligopeptide transport ATP-binding protein OppD
+HPNAEGLL_01005	gene	oppD_4
+HPNAEGLL_01006	CDS	appA	Oligopeptide-binding protein AppA
+HPNAEGLL_01006	gene	appA
+HPNAEGLL_01007	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+HPNAEGLL_01007	gene	yqfL
+HPNAEGLL_01008	CDS	ccpN	Transcriptional repressor CcpN
+HPNAEGLL_01008	gene	ccpN
+HPNAEGLL_01009	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+HPNAEGLL_01009	gene	ppsA
+HPNAEGLL_01010	CDS	mepA	Multidrug export protein MepA
+HPNAEGLL_01010	gene	mepA
+HPNAEGLL_01011	CDS	hypothetical protein
+HPNAEGLL_01011	gene
+HPNAEGLL_01012	CDS	gltP	Proton/glutamate-aspartate symporter
+HPNAEGLL_01012	gene	gltP
+HPNAEGLL_01013	CDS	melR	Melibiose operon regulatory protein
+HPNAEGLL_01013	gene	melR
+HPNAEGLL_01014	CDS	hypothetical protein
+HPNAEGLL_01014	gene
+HPNAEGLL_01015	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+HPNAEGLL_01015	gene	yfkO
+HPNAEGLL_01016	CDS	hypothetical protein
+HPNAEGLL_01016	gene
+HPNAEGLL_01017	CDS	gcdB_4	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+HPNAEGLL_01017	gene	gcdB_4
+HPNAEGLL_01018	CDS	sdcS_3	Sodium-dependent dicarboxylate transporter SdcS
+HPNAEGLL_01018	gene	sdcS_3
+HPNAEGLL_01019	CDS	hypothetical protein
+HPNAEGLL_01019	gene
+HPNAEGLL_01020	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+HPNAEGLL_01020	gene	sufS
+HPNAEGLL_01021	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+HPNAEGLL_01021	gene	sufU
+HPNAEGLL_01022	CDS	hypothetical protein
+HPNAEGLL_01022	gene
+HPNAEGLL_01023	CDS	oppF_4	Oligopeptide transport ATP-binding protein OppF
+HPNAEGLL_01023	gene	oppF_4
+HPNAEGLL_01024	CDS	ddpD	putative D,D-dipeptide transport ATP-binding protein DdpD
+HPNAEGLL_01024	gene	ddpD
+HPNAEGLL_01025	CDS	hypothetical protein
+HPNAEGLL_01025	gene
+HPNAEGLL_01026	CDS	hypothetical protein
+HPNAEGLL_01026	gene
+HPNAEGLL_01027	CDS	bioY_3	Biotin transporter BioY
+HPNAEGLL_01027	gene	bioY_3
+HPNAEGLL_01028	CDS	mggB_2	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+HPNAEGLL_01028	gene	mggB_2
+HPNAEGLL_01029	CDS	eptC_3	2.7.-.-	Phosphoethanolamine transferase EptC
+HPNAEGLL_01029	gene	eptC_3
+HPNAEGLL_01030	CDS	hypothetical protein
+HPNAEGLL_01030	gene
+HPNAEGLL_01031	CDS	hypothetical protein
+HPNAEGLL_01031	gene
+HPNAEGLL_01032	CDS	hypothetical protein
+HPNAEGLL_01032	gene
+HPNAEGLL_01033	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+HPNAEGLL_01033	gene	mnmE
+HPNAEGLL_01034	CDS	hypothetical protein
+HPNAEGLL_01034	gene
+HPNAEGLL_01035	CDS	hypothetical protein
+HPNAEGLL_01035	gene
+HPNAEGLL_01036	CDS	hypothetical protein
+HPNAEGLL_01036	gene
+HPNAEGLL_01037	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+HPNAEGLL_01037	gene	potD
+HPNAEGLL_01038	CDS	hypothetical protein
+HPNAEGLL_01038	gene
+HPNAEGLL_01039	CDS	1.18.1.2	Ferredoxin--NADP reductase
+HPNAEGLL_01039	gene
+HPNAEGLL_01040	CDS	aroL	2.7.1.71	Shikimate kinase 2
+HPNAEGLL_01040	gene	aroL
+HPNAEGLL_01041	CDS	hypothetical protein
+HPNAEGLL_01041	gene
+HPNAEGLL_01042	CDS	hypothetical protein
+HPNAEGLL_01042	gene
+HPNAEGLL_01043	CDS	hypothetical protein
+HPNAEGLL_01043	gene
+HPNAEGLL_01044	CDS	hypothetical protein
+HPNAEGLL_01044	gene
+HPNAEGLL_01045	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+HPNAEGLL_01045	gene	cadA
+HPNAEGLL_01046	CDS	clpP_1	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+HPNAEGLL_01046	gene	clpP_1
+HPNAEGLL_01047	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+HPNAEGLL_01047	gene	clpX
+HPNAEGLL_01048	CDS	exbB_3	Biopolymer transport protein ExbB
+HPNAEGLL_01048	gene	exbB_3
+HPNAEGLL_01049	CDS	hypothetical protein
+HPNAEGLL_01049	gene
+HPNAEGLL_01050	CDS	hypothetical protein
+HPNAEGLL_01050	gene
+HPNAEGLL_01051	CDS	hypothetical protein
+HPNAEGLL_01051	gene
+HPNAEGLL_01052	CDS	hypothetical protein
+HPNAEGLL_01052	gene
+HPNAEGLL_01053	CDS	hypothetical protein
+HPNAEGLL_01053	gene
+HPNAEGLL_01054	CDS	hypothetical protein
+HPNAEGLL_01054	gene
+HPNAEGLL_01055	CDS	hypothetical protein
+HPNAEGLL_01055	gene
+HPNAEGLL_01056	CDS	hypothetical protein
+HPNAEGLL_01056	gene
+HPNAEGLL_01057	CDS	hypothetical protein
+HPNAEGLL_01057	gene
+HPNAEGLL_01058	CDS	hypothetical protein
+HPNAEGLL_01058	gene
+HPNAEGLL_01059	CDS	hypothetical protein
+HPNAEGLL_01059	gene
+HPNAEGLL_01060	CDS	yttP	putative HTH-type transcriptional regulator YttP
+HPNAEGLL_01060	gene	yttP
+HPNAEGLL_01061	CDS	ybhR	Inner membrane transport permease YbhR
+HPNAEGLL_01061	gene	ybhR
+HPNAEGLL_01062	CDS	hypothetical protein
+HPNAEGLL_01062	gene
+HPNAEGLL_01063	CDS	hypothetical protein
+HPNAEGLL_01063	gene
+HPNAEGLL_01064	CDS	hypothetical protein
+HPNAEGLL_01064	gene
+HPNAEGLL_01065	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+HPNAEGLL_01065	gene	potA_3
+HPNAEGLL_01066	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+HPNAEGLL_01066	gene	potB
+HPNAEGLL_01067	CDS	hypothetical protein
+HPNAEGLL_01067	gene
+HPNAEGLL_01068	CDS	hypothetical protein
+HPNAEGLL_01068	gene
+HPNAEGLL_01069	CDS	gcdB_5	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+HPNAEGLL_01069	gene	gcdB_5
+HPNAEGLL_01070	CDS	clpP_2	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+HPNAEGLL_01070	gene	clpP_2
+HPNAEGLL_01071	CDS	hypothetical protein
+HPNAEGLL_01071	gene
+HPNAEGLL_01072	CDS	hypothetical protein
+HPNAEGLL_01072	gene
+HPNAEGLL_01073	CDS	hypothetical protein
+HPNAEGLL_01073	gene
+HPNAEGLL_01074	CDS	hypothetical protein
+HPNAEGLL_01074	gene
+HPNAEGLL_01075	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+HPNAEGLL_01075	gene	addA
+HPNAEGLL_01076	CDS	hypothetical protein
+HPNAEGLL_01076	gene
+HPNAEGLL_01077	CDS	3.5.1.111	2-oxoglutaramate amidase
+HPNAEGLL_01077	gene
+HPNAEGLL_01078	CDS	hypothetical protein
+HPNAEGLL_01078	gene
+HPNAEGLL_01079	CDS	dfrA	1.5.1.3	Dihydrofolate reductase
+HPNAEGLL_01079	gene	dfrA
+HPNAEGLL_01080	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+HPNAEGLL_01080	gene	thyA1
+HPNAEGLL_01081	CDS	rpsD	30S ribosomal protein S4
+HPNAEGLL_01081	gene	rpsD
+HPNAEGLL_01082	CDS	hypothetical protein
+HPNAEGLL_01082	gene
+HPNAEGLL_01083	CDS	hypothetical protein
+HPNAEGLL_01083	gene
+HPNAEGLL_01084	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+HPNAEGLL_01084	gene	upp
+HPNAEGLL_01085	CDS	hypothetical protein
+HPNAEGLL_01085	gene
+HPNAEGLL_01086	CDS	hypothetical protein
+HPNAEGLL_01086	gene
+HPNAEGLL_01087	CDS	hopD2	3.1.3.48	Effector protein hopD2
+HPNAEGLL_01087	gene	hopD2

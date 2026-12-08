@@ -1,0 +1,3023 @@
+locus_tag	ftype	gene	EC_number	product
+EPNDHBCI_00001	CDS	hypothetical protein
+EPNDHBCI_00001	gene
+EPNDHBCI_00002	CDS	hypothetical protein
+EPNDHBCI_00002	gene
+EPNDHBCI_00003	CDS	hypothetical protein
+EPNDHBCI_00003	gene
+EPNDHBCI_00004	CDS	hypothetical protein
+EPNDHBCI_00004	gene
+EPNDHBCI_00005	CDS	hypothetical protein
+EPNDHBCI_00005	gene
+EPNDHBCI_00006	CDS	hypothetical protein
+EPNDHBCI_00006	gene
+EPNDHBCI_00007	CDS	hsdR	3.1.21.3	Type-1 restriction enzyme R protein
+EPNDHBCI_00007	gene	hsdR
+EPNDHBCI_00008	CDS	hypothetical protein
+EPNDHBCI_00008	gene
+EPNDHBCI_00009	CDS	hypothetical protein
+EPNDHBCI_00009	gene
+EPNDHBCI_00010	CDS	hypothetical protein
+EPNDHBCI_00010	gene
+EPNDHBCI_00011	CDS	xerC	Tyrosine recombinase XerC
+EPNDHBCI_00011	gene	xerC
+EPNDHBCI_00012	CDS	hypothetical protein
+EPNDHBCI_00012	gene
+EPNDHBCI_00013	CDS	hypothetical protein
+EPNDHBCI_00013	gene
+EPNDHBCI_00014	CDS	hsdM	2.1.1.72	Type I restriction enzyme EcoKI M protein
+EPNDHBCI_00014	gene	hsdM
+EPNDHBCI_00015	CDS	hypothetical protein
+EPNDHBCI_00015	gene
+EPNDHBCI_00016	CDS	hypothetical protein
+EPNDHBCI_00016	gene
+EPNDHBCI_00017	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+EPNDHBCI_00017	gene	guaA
+EPNDHBCI_00018	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+EPNDHBCI_00018	gene	pyrE_1
+EPNDHBCI_00019	CDS	hypothetical protein
+EPNDHBCI_00019	gene
+EPNDHBCI_00020	CDS	hypothetical protein
+EPNDHBCI_00020	gene
+EPNDHBCI_00021	CDS	hypothetical protein
+EPNDHBCI_00021	gene
+EPNDHBCI_00022	tRNA	tRNA-Ser(gct)
+EPNDHBCI_00022	gene
+EPNDHBCI_00023	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+EPNDHBCI_00023	gene	ddh
+EPNDHBCI_00024	CDS	hypothetical protein
+EPNDHBCI_00024	gene
+EPNDHBCI_00025	CDS	comEC	ComE operon protein 3
+EPNDHBCI_00025	gene	comEC
+EPNDHBCI_00026	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+EPNDHBCI_00026	gene	nnr
+EPNDHBCI_00027	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+EPNDHBCI_00027	gene	acpS
+EPNDHBCI_00028	CDS	rpsT	30S ribosomal protein S20
+EPNDHBCI_00028	gene	rpsT
+EPNDHBCI_00029	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+EPNDHBCI_00029	gene	purD
+EPNDHBCI_00030	CDS	purH	Bifunctional purine biosynthesis protein PurH
+EPNDHBCI_00030	gene	purH
+EPNDHBCI_00031	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+EPNDHBCI_00031	gene	purN
+EPNDHBCI_00032	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+EPNDHBCI_00032	gene	purM
+EPNDHBCI_00033	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+EPNDHBCI_00033	gene	purF_1
+EPNDHBCI_00034	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+EPNDHBCI_00034	gene	purC
+EPNDHBCI_00035	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+EPNDHBCI_00035	gene	purE_1
+EPNDHBCI_00036	CDS	hypothetical protein
+EPNDHBCI_00036	gene
+EPNDHBCI_00037	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+EPNDHBCI_00037	gene	dus
+EPNDHBCI_00038	CDS	tcyJ	L-cystine-binding protein TcyJ
+EPNDHBCI_00038	gene	tcyJ
+EPNDHBCI_00039	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+EPNDHBCI_00039	gene	nfrA2
+EPNDHBCI_00040	CDS	hypothetical protein
+EPNDHBCI_00040	gene
+EPNDHBCI_00041	CDS	hypothetical protein
+EPNDHBCI_00041	gene
+EPNDHBCI_00042	CDS	yhaI	Inner membrane protein YhaI
+EPNDHBCI_00042	gene	yhaI
+EPNDHBCI_00043	CDS	dnaJ_1	Chaperone protein DnaJ
+EPNDHBCI_00043	gene	dnaJ_1
+EPNDHBCI_00044	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+EPNDHBCI_00044	gene	tcyL_1
+EPNDHBCI_00045	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+EPNDHBCI_00045	gene	tcyL_2
+EPNDHBCI_00046	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+EPNDHBCI_00046	gene	tcyC
+EPNDHBCI_00047	CDS	hypothetical protein
+EPNDHBCI_00047	gene
+EPNDHBCI_00048	CDS	odh	1.5.1.28	Opine dehydrogenase
+EPNDHBCI_00048	gene	odh
+EPNDHBCI_00049	CDS	hypothetical protein
+EPNDHBCI_00049	gene
+EPNDHBCI_00050	CDS	yfdC	Inner membrane protein YfdC
+EPNDHBCI_00050	gene	yfdC
+EPNDHBCI_00051	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+EPNDHBCI_00051	gene	deoC
+EPNDHBCI_00052	CDS	mntB_1	Manganese transport system membrane protein MntB
+EPNDHBCI_00052	gene	mntB_1
+EPNDHBCI_00053	CDS	mntB_2	Manganese transport system membrane protein MntB
+EPNDHBCI_00053	gene	mntB_2
+EPNDHBCI_00054	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+EPNDHBCI_00054	gene	znuC_1
+EPNDHBCI_00055	CDS	troA	Periplasmic zinc-binding protein TroA
+EPNDHBCI_00055	gene	troA
+EPNDHBCI_00056	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+EPNDHBCI_00056	gene	lcfB
+EPNDHBCI_00057	CDS	hypothetical protein
+EPNDHBCI_00057	gene
+EPNDHBCI_00058	CDS	hypothetical protein
+EPNDHBCI_00058	gene
+EPNDHBCI_00059	CDS	hypothetical protein
+EPNDHBCI_00059	gene
+EPNDHBCI_00060	CDS	hypothetical protein
+EPNDHBCI_00060	gene
+EPNDHBCI_00061	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+EPNDHBCI_00061	gene	mnmG
+EPNDHBCI_00062	CDS	hypothetical protein
+EPNDHBCI_00062	gene
+EPNDHBCI_00063	CDS	hypothetical protein
+EPNDHBCI_00063	gene
+EPNDHBCI_00064	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+EPNDHBCI_00064	gene	tyrA
+EPNDHBCI_00065	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+EPNDHBCI_00065	gene	aroB
+EPNDHBCI_00066	tRNA	tRNA-Arg(cct)
+EPNDHBCI_00066	gene
+EPNDHBCI_00067	CDS	hypothetical protein
+EPNDHBCI_00067	gene
+EPNDHBCI_00068	CDS	hypothetical protein
+EPNDHBCI_00068	gene
+EPNDHBCI_00069	CDS	hypothetical protein
+EPNDHBCI_00069	gene
+EPNDHBCI_00070	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+EPNDHBCI_00070	gene	mnmA
+EPNDHBCI_00071	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+EPNDHBCI_00071	gene	fabM
+EPNDHBCI_00072	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+EPNDHBCI_00072	gene	dcuB
+EPNDHBCI_00073	CDS	pbpF_1	Penicillin-binding protein 1F
+EPNDHBCI_00073	gene	pbpF_1
+EPNDHBCI_00074	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+EPNDHBCI_00074	gene	gyrB
+EPNDHBCI_00075	CDS	rpsJ	30S ribosomal protein S10
+EPNDHBCI_00075	gene	rpsJ
+EPNDHBCI_00076	CDS	rplC	50S ribosomal protein L3
+EPNDHBCI_00076	gene	rplC
+EPNDHBCI_00077	CDS	rplD	50S ribosomal protein L4
+EPNDHBCI_00077	gene	rplD
+EPNDHBCI_00078	CDS	rplW	50S ribosomal protein L23
+EPNDHBCI_00078	gene	rplW
+EPNDHBCI_00079	CDS	rplB	50S ribosomal protein L2
+EPNDHBCI_00079	gene	rplB
+EPNDHBCI_00080	CDS	rpsS	30S ribosomal protein S19
+EPNDHBCI_00080	gene	rpsS
+EPNDHBCI_00081	CDS	rplV	50S ribosomal protein L22
+EPNDHBCI_00081	gene	rplV
+EPNDHBCI_00082	CDS	rpsC	30S ribosomal protein S3
+EPNDHBCI_00082	gene	rpsC
+EPNDHBCI_00083	CDS	rplP	50S ribosomal protein L16
+EPNDHBCI_00083	gene	rplP
+EPNDHBCI_00084	CDS	rpmC	50S ribosomal protein L29
+EPNDHBCI_00084	gene	rpmC
+EPNDHBCI_00085	CDS	rpsQ	30S ribosomal protein S17
+EPNDHBCI_00085	gene	rpsQ
+EPNDHBCI_00086	CDS	rplN	50S ribosomal protein L14
+EPNDHBCI_00086	gene	rplN
+EPNDHBCI_00087	CDS	rplX	50S ribosomal protein L24
+EPNDHBCI_00087	gene	rplX
+EPNDHBCI_00088	CDS	rplE	50S ribosomal protein L5
+EPNDHBCI_00088	gene	rplE
+EPNDHBCI_00089	CDS	rpsN2	Alternate 30S ribosomal protein S14
+EPNDHBCI_00089	gene	rpsN2
+EPNDHBCI_00090	CDS	rpsH	30S ribosomal protein S8
+EPNDHBCI_00090	gene	rpsH
+EPNDHBCI_00091	CDS	rplF	50S ribosomal protein L6
+EPNDHBCI_00091	gene	rplF
+EPNDHBCI_00092	CDS	rplR	50S ribosomal protein L18
+EPNDHBCI_00092	gene	rplR
+EPNDHBCI_00093	CDS	rpsE	30S ribosomal protein S5
+EPNDHBCI_00093	gene	rpsE
+EPNDHBCI_00094	CDS	rpmD	50S ribosomal protein L30
+EPNDHBCI_00094	gene	rpmD
+EPNDHBCI_00095	CDS	rplO	50S ribosomal protein L15
+EPNDHBCI_00095	gene	rplO
+EPNDHBCI_00096	CDS	secY	Protein translocase subunit SecY
+EPNDHBCI_00096	gene	secY
+EPNDHBCI_00097	CDS	adk	2.7.4.3	Adenylate kinase
+EPNDHBCI_00097	gene	adk
+EPNDHBCI_00098	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+EPNDHBCI_00098	gene	map
+EPNDHBCI_00099	CDS	infA	Translation initiation factor IF-1
+EPNDHBCI_00099	gene	infA
+EPNDHBCI_00100	CDS	rpsM	30S ribosomal protein S13
+EPNDHBCI_00100	gene	rpsM
+EPNDHBCI_00101	CDS	rpsK	30S ribosomal protein S11
+EPNDHBCI_00101	gene	rpsK
+EPNDHBCI_00102	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+EPNDHBCI_00102	gene	rpoA
+EPNDHBCI_00103	CDS	rplQ	50S ribosomal protein L17
+EPNDHBCI_00103	gene	rplQ
+EPNDHBCI_00104	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+EPNDHBCI_00104	gene	polC_1
+EPNDHBCI_00105	CDS	ribN	Riboflavin transporter
+EPNDHBCI_00105	gene	ribN
+EPNDHBCI_00106	CDS	hypothetical protein
+EPNDHBCI_00106	gene
+EPNDHBCI_00107	CDS	hypothetical protein
+EPNDHBCI_00107	gene
+EPNDHBCI_00108	tRNA	tRNA-Ser(tga)
+EPNDHBCI_00108	gene
+EPNDHBCI_00109	tRNA	tRNA-Ser(gga)
+EPNDHBCI_00109	gene
+EPNDHBCI_00110	CDS	hypothetical protein
+EPNDHBCI_00110	gene
+EPNDHBCI_00111	CDS	hypothetical protein
+EPNDHBCI_00111	gene
+EPNDHBCI_00112	CDS	hypothetical protein
+EPNDHBCI_00112	gene
+EPNDHBCI_00113	CDS	hypothetical protein
+EPNDHBCI_00113	gene
+EPNDHBCI_00114	CDS	hypothetical protein
+EPNDHBCI_00114	gene
+EPNDHBCI_00115	CDS	hypothetical protein
+EPNDHBCI_00115	gene
+EPNDHBCI_00116	CDS	hypothetical protein
+EPNDHBCI_00116	gene
+EPNDHBCI_00117	CDS	hypothetical protein
+EPNDHBCI_00117	gene
+EPNDHBCI_00118	CDS	hypothetical protein
+EPNDHBCI_00118	gene
+EPNDHBCI_00119	CDS	hypothetical protein
+EPNDHBCI_00119	gene
+EPNDHBCI_00120	CDS	hypothetical protein
+EPNDHBCI_00120	gene
+EPNDHBCI_00121	CDS	hypothetical protein
+EPNDHBCI_00121	gene
+EPNDHBCI_00122	CDS	hypothetical protein
+EPNDHBCI_00122	gene
+EPNDHBCI_00123	CDS	hypothetical protein
+EPNDHBCI_00123	gene
+EPNDHBCI_00124	CDS	hypothetical protein
+EPNDHBCI_00124	gene
+EPNDHBCI_00125	CDS	hypothetical protein
+EPNDHBCI_00125	gene
+EPNDHBCI_00126	CDS	hypothetical protein
+EPNDHBCI_00126	gene
+EPNDHBCI_00127	CDS	hypothetical protein
+EPNDHBCI_00127	gene
+EPNDHBCI_00128	CDS	hypothetical protein
+EPNDHBCI_00128	gene
+EPNDHBCI_00129	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+EPNDHBCI_00129	gene	yddA
+EPNDHBCI_00130	CDS	trxA_1	Thioredoxin
+EPNDHBCI_00130	gene	trxA_1
+EPNDHBCI_00131	CDS	hypothetical protein
+EPNDHBCI_00131	gene
+EPNDHBCI_00132	CDS	hypothetical protein
+EPNDHBCI_00132	gene
+EPNDHBCI_00133	CDS	hypothetical protein
+EPNDHBCI_00133	gene
+EPNDHBCI_00134	CDS	hypothetical protein
+EPNDHBCI_00134	gene
+EPNDHBCI_00135	CDS	hypothetical protein
+EPNDHBCI_00135	gene
+EPNDHBCI_00136	CDS	cirA_1	Colicin I receptor
+EPNDHBCI_00136	gene	cirA_1
+EPNDHBCI_00137	CDS	hypothetical protein
+EPNDHBCI_00137	gene
+EPNDHBCI_00138	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+EPNDHBCI_00138	gene	nrdG
+EPNDHBCI_00139	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+EPNDHBCI_00139	gene	nrdD
+EPNDHBCI_00140	CDS	pbpF_2	Penicillin-binding protein 1F
+EPNDHBCI_00140	gene	pbpF_2
+EPNDHBCI_00141	CDS	futA1_1	Iron uptake protein A1
+EPNDHBCI_00141	gene	futA1_1
+EPNDHBCI_00142	CDS	4.3.2.3	Ureidoglycolate lyase
+EPNDHBCI_00142	gene
+EPNDHBCI_00143	CDS	leuS	6.1.1.4	Leucine--tRNA ligase
+EPNDHBCI_00143	gene	leuS
+EPNDHBCI_00144	CDS	ydhD	3.2.-.-	Putative sporulation-specific glycosylase YdhD
+EPNDHBCI_00144	gene	ydhD
+EPNDHBCI_00145	CDS	lgt	2.4.99.-	Prolipoprotein diacylglyceryl transferase
+EPNDHBCI_00145	gene	lgt
+EPNDHBCI_00146	CDS	sfsA	Sugar fermentation stimulation protein A
+EPNDHBCI_00146	gene	sfsA
+EPNDHBCI_00147	CDS	ychF	Ribosome-binding ATPase YchF
+EPNDHBCI_00147	gene	ychF
+EPNDHBCI_00148	CDS	dapL	2.6.1.83	LL-diaminopimelate aminotransferase
+EPNDHBCI_00148	gene	dapL
+EPNDHBCI_00149	CDS	sipT	3.4.21.89	Signal peptidase I T
+EPNDHBCI_00149	gene	sipT
+EPNDHBCI_00150	CDS	glpX	3.1.3.11	Fructose-1,6-bisphosphatase class 2
+EPNDHBCI_00150	gene	glpX
+EPNDHBCI_00151	CDS	hypothetical protein
+EPNDHBCI_00151	gene
+EPNDHBCI_00152	CDS	dtd3	3.1.1.96	D-aminoacyl-tRNA deacylase
+EPNDHBCI_00152	gene	dtd3
+EPNDHBCI_00153	CDS	metG	6.1.1.10	Methionine--tRNA ligase
+EPNDHBCI_00153	gene	metG
+EPNDHBCI_00154	CDS	rsmI	2.1.1.198	Ribosomal RNA small subunit methyltransferase I
+EPNDHBCI_00154	gene	rsmI
+EPNDHBCI_00155	CDS	yfiC_1	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+EPNDHBCI_00155	gene	yfiC_1
+EPNDHBCI_00156	CDS	hypothetical protein
+EPNDHBCI_00156	gene
+EPNDHBCI_00157	CDS	dnaX	2.7.7.7	DNA polymerase III subunit gamma/tau
+EPNDHBCI_00157	gene	dnaX
+EPNDHBCI_00158	CDS	hypothetical protein
+EPNDHBCI_00158	gene
+EPNDHBCI_00159	CDS	pyrDB	1.3.1.14	Dihydroorotate dehydrogenase B (NAD(+)), catalytic subunit
+EPNDHBCI_00159	gene	pyrDB
+EPNDHBCI_00160	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+EPNDHBCI_00160	gene	pyrK
+EPNDHBCI_00161	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+EPNDHBCI_00161	gene	carB
+EPNDHBCI_00162	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+EPNDHBCI_00162	gene	rplGB
+EPNDHBCI_00163	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+EPNDHBCI_00163	gene	fas6
+EPNDHBCI_00164	CDS	hypothetical protein
+EPNDHBCI_00164	gene
+EPNDHBCI_00165	CDS	hadI_1	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+EPNDHBCI_00165	gene	hadI_1
+EPNDHBCI_00166	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+EPNDHBCI_00166	gene	ybiH
+EPNDHBCI_00167	CDS	hypothetical protein
+EPNDHBCI_00167	gene
+EPNDHBCI_00168	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+EPNDHBCI_00168	gene	polC_2
+EPNDHBCI_00169	CDS	hypothetical protein
+EPNDHBCI_00169	gene
+EPNDHBCI_00170	CDS	hypothetical protein
+EPNDHBCI_00170	gene
+EPNDHBCI_00171	CDS	cstA	Carbon starvation protein A
+EPNDHBCI_00171	gene	cstA
+EPNDHBCI_00172	CDS	hypothetical protein
+EPNDHBCI_00172	gene
+EPNDHBCI_00173	CDS	hypothetical protein
+EPNDHBCI_00173	gene
+EPNDHBCI_00174	CDS	mrgA	Metalloregulation DNA-binding stress protein
+EPNDHBCI_00174	gene	mrgA
+EPNDHBCI_00175	CDS	melR	Melibiose operon regulatory protein
+EPNDHBCI_00175	gene	melR
+EPNDHBCI_00176	CDS	gltP	Proton/glutamate-aspartate symporter
+EPNDHBCI_00176	gene	gltP
+EPNDHBCI_00177	CDS	hypothetical protein
+EPNDHBCI_00177	gene
+EPNDHBCI_00178	CDS	alsT_1	Amino-acid carrier protein AlsT
+EPNDHBCI_00178	gene	alsT_1
+EPNDHBCI_00179	CDS	alsT_2	Amino-acid carrier protein AlsT
+EPNDHBCI_00179	gene	alsT_2
+EPNDHBCI_00180	CDS	hypothetical protein
+EPNDHBCI_00180	gene
+EPNDHBCI_00181	CDS	ispDF	Bifunctional enzyme IspD/IspF
+EPNDHBCI_00181	gene	ispDF
+EPNDHBCI_00182	CDS	yacL	3.1.-.-	putative PIN and TRAM-domain containing protein YacL
+EPNDHBCI_00182	gene	yacL
+EPNDHBCI_00183	CDS	radA	3.6.4.-	DNA repair protein RadA
+EPNDHBCI_00183	gene	radA
+EPNDHBCI_00184	CDS	clpC	ATP-dependent Clp protease ATP-binding subunit ClpC
+EPNDHBCI_00184	gene	clpC
+EPNDHBCI_00185	CDS	mcsA	Protein-arginine kinase activator protein
+EPNDHBCI_00185	gene	mcsA
+EPNDHBCI_00186	CDS	ctsR	Transcriptional regulator CtsR
+EPNDHBCI_00186	gene	ctsR
+EPNDHBCI_00187	CDS	recX	Regulatory protein RecX
+EPNDHBCI_00187	gene	recX
+EPNDHBCI_00188	CDS	recA	Protein RecA
+EPNDHBCI_00188	gene	recA
+EPNDHBCI_00189	CDS	cinA	Putative competence-damage inducible protein
+EPNDHBCI_00189	gene	cinA
+EPNDHBCI_00190	CDS	rimO	2.8.4.4	Ribosomal protein S12 methylthiotransferase RimO
+EPNDHBCI_00190	gene	rimO
+EPNDHBCI_00191	CDS	hypothetical protein
+EPNDHBCI_00191	gene
+EPNDHBCI_00192	CDS	spoIIIE	DNA translocase SpoIIIE
+EPNDHBCI_00192	gene	spoIIIE
+EPNDHBCI_00193	CDS	putative AAA domain-containing protein
+EPNDHBCI_00193	gene
+EPNDHBCI_00194	CDS	aspS	6.1.1.12	Aspartate--tRNA ligase
+EPNDHBCI_00194	gene	aspS
+EPNDHBCI_00195	CDS	hisS	6.1.1.21	Histidine--tRNA ligase
+EPNDHBCI_00195	gene	hisS
+EPNDHBCI_00196	CDS	fur	Ferric uptake regulation protein
+EPNDHBCI_00196	gene	fur
+EPNDHBCI_00197	CDS	hypothetical protein
+EPNDHBCI_00197	gene
+EPNDHBCI_00198	CDS	spoVB	Stage V sporulation protein B
+EPNDHBCI_00198	gene	spoVB
+EPNDHBCI_00199	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+EPNDHBCI_00199	gene	mazG
+EPNDHBCI_00200	CDS	hup	DNA-binding protein HU
+EPNDHBCI_00200	gene	hup
+EPNDHBCI_00201	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+EPNDHBCI_00201	gene	speF_1
+EPNDHBCI_00202	CDS	potE	Putrescine transporter PotE
+EPNDHBCI_00202	gene	potE
+EPNDHBCI_00203	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+EPNDHBCI_00203	gene	speF_2
+EPNDHBCI_00204	CDS	gltC_1	HTH-type transcriptional regulator GltC
+EPNDHBCI_00204	gene	gltC_1
+EPNDHBCI_00205	CDS	hypothetical protein
+EPNDHBCI_00205	gene
+EPNDHBCI_00206	CDS	norM	Multidrug resistance protein NorM
+EPNDHBCI_00206	gene	norM
+EPNDHBCI_00207	CDS	3.1.3.5	5'-nucleotidase
+EPNDHBCI_00207	gene
+EPNDHBCI_00208	CDS	hypothetical protein
+EPNDHBCI_00208	gene
+EPNDHBCI_00209	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+EPNDHBCI_00209	gene	pspE
+EPNDHBCI_00210	CDS	hypothetical protein
+EPNDHBCI_00210	gene
+EPNDHBCI_00211	CDS	chrA1	Chromate transport protein
+EPNDHBCI_00211	gene	chrA1
+EPNDHBCI_00212	CDS	srpC	putative chromate transport protein
+EPNDHBCI_00212	gene	srpC
+EPNDHBCI_00213	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+EPNDHBCI_00213	gene	citC
+EPNDHBCI_00214	CDS	fliY	L-cystine-binding protein FliY
+EPNDHBCI_00214	gene	fliY
+EPNDHBCI_00215	CDS	glnP_1	Glutamine transport system permease protein GlnP
+EPNDHBCI_00215	gene	glnP_1
+EPNDHBCI_00216	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+EPNDHBCI_00216	gene	glnQ_1
+EPNDHBCI_00217	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+EPNDHBCI_00217	gene	pgcA
+EPNDHBCI_00218	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+EPNDHBCI_00218	gene	galE
+EPNDHBCI_00219	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+EPNDHBCI_00219	gene	gtaB
+EPNDHBCI_00220	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+EPNDHBCI_00220	gene	ugtP
+EPNDHBCI_00221	CDS	hypothetical protein
+EPNDHBCI_00221	gene
+EPNDHBCI_00222	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+EPNDHBCI_00222	gene	purF_2
+EPNDHBCI_00223	CDS	hypothetical protein
+EPNDHBCI_00223	gene
+EPNDHBCI_00224	CDS	hypothetical protein
+EPNDHBCI_00224	gene
+EPNDHBCI_00225	CDS	hypothetical protein
+EPNDHBCI_00225	gene
+EPNDHBCI_00226	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+EPNDHBCI_00226	gene	hemL
+EPNDHBCI_00227	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+EPNDHBCI_00227	gene	hemB
+EPNDHBCI_00228	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+EPNDHBCI_00228	gene	nasF
+EPNDHBCI_00229	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+EPNDHBCI_00229	gene	hemC
+EPNDHBCI_00230	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+EPNDHBCI_00230	gene	hemA
+EPNDHBCI_00231	CDS	cysG	Siroheme synthase
+EPNDHBCI_00231	gene	cysG
+EPNDHBCI_00232	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+EPNDHBCI_00232	gene	csoR_1
+EPNDHBCI_00233	CDS	rnhB	3.1.26.4	Ribonuclease HII
+EPNDHBCI_00233	gene	rnhB
+EPNDHBCI_00234	CDS	lexA_1	3.4.21.88	LexA repressor
+EPNDHBCI_00234	gene	lexA_1
+EPNDHBCI_00235	tRNA	tRNA-Arg(acg)
+EPNDHBCI_00235	gene
+EPNDHBCI_00236	tRNA	tRNA-Trp(cca)
+EPNDHBCI_00236	gene
+EPNDHBCI_00237	CDS	dnaA	Chromosomal replication initiator protein DnaA
+EPNDHBCI_00237	gene	dnaA
+EPNDHBCI_00238	CDS	dnaN	2.7.7.7	DNA polymerase III subunit beta
+EPNDHBCI_00238	gene	dnaN
+EPNDHBCI_00239	CDS	hypothetical protein
+EPNDHBCI_00239	gene
+EPNDHBCI_00240	CDS	recF_1	DNA replication and repair protein RecF
+EPNDHBCI_00240	gene	recF_1
+EPNDHBCI_00241	CDS	hypothetical protein
+EPNDHBCI_00241	gene
+EPNDHBCI_00242	CDS	hypothetical protein
+EPNDHBCI_00242	gene
+EPNDHBCI_00243	CDS	hypothetical protein
+EPNDHBCI_00243	gene
+EPNDHBCI_00244	CDS	arfA	Peptidoglycan-binding protein ArfA
+EPNDHBCI_00244	gene	arfA
+EPNDHBCI_00245	CDS	GTP cyclohydrolase 1 type 2 
+EPNDHBCI_00245	gene
+EPNDHBCI_00246	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+EPNDHBCI_00246	gene	gph
+EPNDHBCI_00247	CDS	sglT	Sodium/glucose cotransporter
+EPNDHBCI_00247	gene	sglT
+EPNDHBCI_00248	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+EPNDHBCI_00248	gene	soj
+EPNDHBCI_00249	CDS	parB	putative chromosome-partitioning protein ParB
+EPNDHBCI_00249	gene	parB
+EPNDHBCI_00250	CDS	hypothetical protein
+EPNDHBCI_00250	gene
+EPNDHBCI_00251	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+EPNDHBCI_00251	gene	mepM
+EPNDHBCI_00252	CDS	hypothetical protein
+EPNDHBCI_00252	gene
+EPNDHBCI_00253	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+EPNDHBCI_00253	gene	yqfL
+EPNDHBCI_00254	CDS	ccpN	Transcriptional repressor CcpN
+EPNDHBCI_00254	gene	ccpN
+EPNDHBCI_00255	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+EPNDHBCI_00255	gene	ppsA
+EPNDHBCI_00256	CDS	putative transporter
+EPNDHBCI_00256	gene
+EPNDHBCI_00257	CDS	hypothetical protein
+EPNDHBCI_00257	gene
+EPNDHBCI_00258	CDS	fcuA_1	Ferrichrome receptor FcuA
+EPNDHBCI_00258	gene	fcuA_1
+EPNDHBCI_00259	tRNA	tRNA-Gln(ttg)
+EPNDHBCI_00259	gene
+EPNDHBCI_00260	tRNA	tRNA-His(gtg)
+EPNDHBCI_00260	gene
+EPNDHBCI_00261	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+EPNDHBCI_00261	gene	fchA
+EPNDHBCI_00262	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+EPNDHBCI_00262	gene	clcA
+EPNDHBCI_00263	CDS	hypothetical protein
+EPNDHBCI_00263	gene
+EPNDHBCI_00264	CDS	hypothetical protein
+EPNDHBCI_00264	gene
+EPNDHBCI_00265	CDS	hypothetical protein
+EPNDHBCI_00265	gene
+EPNDHBCI_00266	CDS	hypothetical protein
+EPNDHBCI_00266	gene
+EPNDHBCI_00267	CDS	hypothetical protein
+EPNDHBCI_00267	gene
+EPNDHBCI_00268	CDS	hypothetical protein
+EPNDHBCI_00268	gene
+EPNDHBCI_00269	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+EPNDHBCI_00269	gene	mggB
+EPNDHBCI_00270	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+EPNDHBCI_00270	gene
+EPNDHBCI_00271	CDS	hypothetical protein
+EPNDHBCI_00271	gene
+EPNDHBCI_00272	CDS	hypothetical protein
+EPNDHBCI_00272	gene
+EPNDHBCI_00273	CDS	hypothetical protein
+EPNDHBCI_00273	gene
+EPNDHBCI_00274	CDS	hypothetical protein
+EPNDHBCI_00274	gene
+EPNDHBCI_00275	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+EPNDHBCI_00275	gene	rsmG
+EPNDHBCI_00276	CDS	hypothetical protein
+EPNDHBCI_00276	gene
+EPNDHBCI_00277	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+EPNDHBCI_00277	gene	proA
+EPNDHBCI_00278	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+EPNDHBCI_00278	gene	brnQ
+EPNDHBCI_00279	CDS	corA	Cobalt/magnesium transport protein CorA
+EPNDHBCI_00279	gene	corA
+EPNDHBCI_00280	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+EPNDHBCI_00280	gene	recQ
+EPNDHBCI_00281	CDS	hypothetical protein
+EPNDHBCI_00281	gene
+EPNDHBCI_00282	CDS	hypothetical protein
+EPNDHBCI_00282	gene
+EPNDHBCI_00283	CDS	btuB_1	Vitamin B12 transporter BtuB
+EPNDHBCI_00283	gene	btuB_1
+EPNDHBCI_00284	CDS	prn_1	Pertactin autotransporter
+EPNDHBCI_00284	gene	prn_1
+EPNDHBCI_00285	CDS	hypothetical protein
+EPNDHBCI_00285	gene
+EPNDHBCI_00286	CDS	exbB_1	Biopolymer transport protein ExbB
+EPNDHBCI_00286	gene	exbB_1
+EPNDHBCI_00287	CDS	hypothetical protein
+EPNDHBCI_00287	gene
+EPNDHBCI_00288	CDS	hypothetical protein
+EPNDHBCI_00288	gene
+EPNDHBCI_00289	CDS	hypothetical protein
+EPNDHBCI_00289	gene
+EPNDHBCI_00290	CDS	sepF_1	Cell division protein SepF
+EPNDHBCI_00290	gene	sepF_1
+EPNDHBCI_00291	CDS	sepF_2	Cell division protein SepF
+EPNDHBCI_00291	gene	sepF_2
+EPNDHBCI_00292	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+EPNDHBCI_00292	gene	proC
+EPNDHBCI_00293	CDS	hypothetical protein
+EPNDHBCI_00293	gene
+EPNDHBCI_00294	CDS	divIVA	Septum site-determining protein DivIVA
+EPNDHBCI_00294	gene	divIVA
+EPNDHBCI_00295	CDS	hypothetical protein
+EPNDHBCI_00295	gene
+EPNDHBCI_00296	CDS	hypothetical protein
+EPNDHBCI_00296	gene
+EPNDHBCI_00297	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+EPNDHBCI_00297	gene	pbuO
+EPNDHBCI_00298	CDS	hypothetical protein
+EPNDHBCI_00298	gene
+EPNDHBCI_00299	CDS	hypothetical protein
+EPNDHBCI_00299	gene
+EPNDHBCI_00300	CDS	hypothetical protein
+EPNDHBCI_00300	gene
+EPNDHBCI_00301	CDS	hypothetical protein
+EPNDHBCI_00301	gene
+EPNDHBCI_00302	CDS	hypothetical protein
+EPNDHBCI_00302	gene
+EPNDHBCI_00303	tRNA	tRNA-Leu(tag)
+EPNDHBCI_00303	gene
+EPNDHBCI_00304	CDS	mscL	Large-conductance mechanosensitive channel
+EPNDHBCI_00304	gene	mscL
+EPNDHBCI_00305	CDS	hypothetical protein
+EPNDHBCI_00305	gene
+EPNDHBCI_00306	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+EPNDHBCI_00306	gene	ulaF
+EPNDHBCI_00307	CDS	hypothetical protein
+EPNDHBCI_00307	gene
+EPNDHBCI_00308	CDS	hypothetical protein
+EPNDHBCI_00308	gene
+EPNDHBCI_00309	CDS	hypothetical protein
+EPNDHBCI_00309	gene
+EPNDHBCI_00310	CDS	hypothetical protein
+EPNDHBCI_00310	gene
+EPNDHBCI_00311	CDS	hypothetical protein
+EPNDHBCI_00311	gene
+EPNDHBCI_00312	CDS	hypothetical protein
+EPNDHBCI_00312	gene
+EPNDHBCI_00313	CDS	hypothetical protein
+EPNDHBCI_00313	gene
+EPNDHBCI_00314	CDS	omp-alpha_1	Outer membrane protein alpha
+EPNDHBCI_00314	gene	omp-alpha_1
+EPNDHBCI_00315	CDS	yvgN	1.1.1.-	Glyoxal reductase
+EPNDHBCI_00315	gene	yvgN
+EPNDHBCI_00316	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+EPNDHBCI_00316	gene	bshA
+EPNDHBCI_00317	CDS	icaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+EPNDHBCI_00317	gene	icaB
+EPNDHBCI_00318	CDS	hypothetical protein
+EPNDHBCI_00318	gene
+EPNDHBCI_00319	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+EPNDHBCI_00319	gene	eptC_1
+EPNDHBCI_00320	CDS	hypothetical protein
+EPNDHBCI_00320	gene
+EPNDHBCI_00321	CDS	epsJ_1	2.4.-.-	putative glycosyltransferase EpsJ
+EPNDHBCI_00321	gene	epsJ_1
+EPNDHBCI_00322	CDS	hypothetical protein
+EPNDHBCI_00322	gene
+EPNDHBCI_00323	CDS	hypothetical protein
+EPNDHBCI_00323	gene
+EPNDHBCI_00324	CDS	nadD	2.7.7.18	putative nicotinate-nucleotide adenylyltransferase
+EPNDHBCI_00324	gene	nadD
+EPNDHBCI_00325	CDS	hypothetical protein
+EPNDHBCI_00325	gene
+EPNDHBCI_00326	CDS	yvhJ	Putative transcriptional regulator YvhJ
+EPNDHBCI_00326	gene	yvhJ
+EPNDHBCI_00327	CDS	rsfS	Ribosomal silencing factor RsfS
+EPNDHBCI_00327	gene	rsfS
+EPNDHBCI_00328	CDS	cvfB	Conserved virulence factor B
+EPNDHBCI_00328	gene	cvfB
+EPNDHBCI_00329	CDS	lexA_2	3.4.21.88	LexA repressor
+EPNDHBCI_00329	gene	lexA_2
+EPNDHBCI_00330	CDS	yneA	Cell division suppressor protein YneA
+EPNDHBCI_00330	gene	yneA
+EPNDHBCI_00331	CDS	xerD	Tyrosine recombinase XerD
+EPNDHBCI_00331	gene	xerD
+EPNDHBCI_00332	CDS	mtaD	3.5.4.28	5-methylthioadenosine/S-adenosylhomocysteine deaminase
+EPNDHBCI_00332	gene	mtaD
+EPNDHBCI_00333	CDS	ahcY	3.3.1.1	Adenosylhomocysteinase
+EPNDHBCI_00333	gene	ahcY
+EPNDHBCI_00334	CDS	mtnA	5.3.1.23	Methylthioribose-1-phosphate isomerase
+EPNDHBCI_00334	gene	mtnA
+EPNDHBCI_00335	CDS	2.4.2.44	S-methyl-5'-thioinosine phosphorylase
+EPNDHBCI_00335	gene
+EPNDHBCI_00336	CDS	hslO	33 kDa chaperonin
+EPNDHBCI_00336	gene	hslO
+EPNDHBCI_00337	CDS	rpe	5.1.3.1	Ribulose-phosphate 3-epimerase
+EPNDHBCI_00337	gene	rpe
+EPNDHBCI_00338	CDS	rsgA	3.6.1.-	Small ribosomal subunit biogenesis GTPase RsgA
+EPNDHBCI_00338	gene	rsgA
+EPNDHBCI_00339	CDS	prkC	2.7.11.1	Serine/threonine-protein kinase PrkC
+EPNDHBCI_00339	gene	prkC
+EPNDHBCI_00340	CDS	stp	3.1.3.16	Serine/threonine phosphatase stp
+EPNDHBCI_00340	gene	stp
+EPNDHBCI_00341	CDS	rlmN	2.1.1.192	putative dual-specificity RNA methyltransferase RlmN
+EPNDHBCI_00341	gene	rlmN
+EPNDHBCI_00342	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+EPNDHBCI_00342	gene	lpxB
+EPNDHBCI_00343	CDS	hypothetical protein
+EPNDHBCI_00343	gene
+EPNDHBCI_00344	CDS	sstT	Serine/threonine transporter SstT
+EPNDHBCI_00344	gene	sstT
+EPNDHBCI_00345	CDS	recO	DNA repair protein RecO
+EPNDHBCI_00345	gene	recO
+EPNDHBCI_00346	CDS	corC	Magnesium and cobalt efflux protein CorC
+EPNDHBCI_00346	gene	corC
+EPNDHBCI_00347	CDS	era	GTPase Era
+EPNDHBCI_00347	gene	era
+EPNDHBCI_00348	CDS	cdd	3.5.4.5	Cytidine deaminase
+EPNDHBCI_00348	gene	cdd
+EPNDHBCI_00349	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+EPNDHBCI_00349	gene	ybeY
+EPNDHBCI_00350	CDS	PhoH-like protein
+EPNDHBCI_00350	gene
+EPNDHBCI_00351	CDS	hypothetical protein
+EPNDHBCI_00351	gene
+EPNDHBCI_00352	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+EPNDHBCI_00352	gene	nadE
+EPNDHBCI_00353	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+EPNDHBCI_00353	gene	cshA
+EPNDHBCI_00354	tRNA	tRNA-Val(tac)
+EPNDHBCI_00354	gene
+EPNDHBCI_00355	tRNA	tRNA-Glu(ttc)
+EPNDHBCI_00355	gene
+EPNDHBCI_00356	tRNA	tRNA-Asn(gtt)
+EPNDHBCI_00356	gene
+EPNDHBCI_00357	CDS	hypothetical protein
+EPNDHBCI_00357	gene
+EPNDHBCI_00358	CDS	hisC	2.6.1.9	Histidinol-phosphate aminotransferase
+EPNDHBCI_00358	gene	hisC
+EPNDHBCI_00359	CDS	tarD	2.7.7.39	Glycerol-3-phosphate cytidylyltransferase
+EPNDHBCI_00359	gene	tarD
+EPNDHBCI_00360	CDS	epsJ_2	2.4.-.-	putative glycosyltransferase EpsJ
+EPNDHBCI_00360	gene	epsJ_2
+EPNDHBCI_00361	CDS	hypothetical protein
+EPNDHBCI_00361	gene
+EPNDHBCI_00362	CDS	hypothetical protein
+EPNDHBCI_00362	gene
+EPNDHBCI_00363	CDS	hypothetical protein
+EPNDHBCI_00363	gene
+EPNDHBCI_00364	CDS	hypothetical protein
+EPNDHBCI_00364	gene
+EPNDHBCI_00365	CDS	hypothetical protein
+EPNDHBCI_00365	gene
+EPNDHBCI_00366	CDS	hypothetical protein
+EPNDHBCI_00366	gene
+EPNDHBCI_00367	CDS	flr	Flavoredoxin
+EPNDHBCI_00367	gene	flr
+EPNDHBCI_00368	CDS	hypothetical protein
+EPNDHBCI_00368	gene
+EPNDHBCI_00369	CDS	hypothetical protein
+EPNDHBCI_00369	gene
+EPNDHBCI_00370	CDS	perR_1	Peroxide operon regulator
+EPNDHBCI_00370	gene	perR_1
+EPNDHBCI_00371	CDS	hypothetical protein
+EPNDHBCI_00371	gene
+EPNDHBCI_00372	CDS	phnV_1	Putative 2-aminoethylphosphonate transport system permease protein PhnV
+EPNDHBCI_00372	gene	phnV_1
+EPNDHBCI_00373	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+EPNDHBCI_00373	gene	potA_1
+EPNDHBCI_00374	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+EPNDHBCI_00374	gene	bcp
+EPNDHBCI_00375	CDS	hypothetical protein
+EPNDHBCI_00375	gene
+EPNDHBCI_00376	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+EPNDHBCI_00376	gene	csoR_2
+EPNDHBCI_00377	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+EPNDHBCI_00377	gene	copA
+EPNDHBCI_00378	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+EPNDHBCI_00378	gene	fic
+EPNDHBCI_00379	CDS	hypothetical protein
+EPNDHBCI_00379	gene
+EPNDHBCI_00380	CDS	hypothetical protein
+EPNDHBCI_00380	gene
+EPNDHBCI_00381	CDS	mdtN	Multidrug resistance protein MdtN
+EPNDHBCI_00381	gene	mdtN
+EPNDHBCI_00382	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+EPNDHBCI_00382	gene	ybhF
+EPNDHBCI_00383	CDS	ybhS	Inner membrane transport permease YbhS
+EPNDHBCI_00383	gene	ybhS
+EPNDHBCI_00384	CDS	hypothetical protein
+EPNDHBCI_00384	gene
+EPNDHBCI_00385	CDS	hypothetical protein
+EPNDHBCI_00385	gene
+EPNDHBCI_00386	tRNA	tRNA-Val(tac)
+EPNDHBCI_00386	gene
+EPNDHBCI_00387	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+EPNDHBCI_00387	gene	serC
+EPNDHBCI_00388	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+EPNDHBCI_00388	gene	serA
+EPNDHBCI_00389	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+EPNDHBCI_00389	gene	pspA
+EPNDHBCI_00390	CDS	hypothetical protein
+EPNDHBCI_00390	gene
+EPNDHBCI_00391	CDS	yofA	HTH-type transcriptional regulator YofA
+EPNDHBCI_00391	gene	yofA
+EPNDHBCI_00392	CDS	hypothetical protein
+EPNDHBCI_00392	gene
+EPNDHBCI_00393	CDS	hypothetical protein
+EPNDHBCI_00393	gene
+EPNDHBCI_00394	CDS	hypothetical protein
+EPNDHBCI_00394	gene
+EPNDHBCI_00395	CDS	ftsY	Signal recognition particle receptor FtsY
+EPNDHBCI_00395	gene	ftsY
+EPNDHBCI_00396	CDS	smc_1	Chromosome partition protein Smc
+EPNDHBCI_00396	gene	smc_1
+EPNDHBCI_00397	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+EPNDHBCI_00397	gene	ogt
+EPNDHBCI_00398	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+EPNDHBCI_00398	gene
+EPNDHBCI_00399	CDS	mdtA	Multidrug resistance protein MdtA
+EPNDHBCI_00399	gene	mdtA
+EPNDHBCI_00400	CDS	hypothetical protein
+EPNDHBCI_00400	gene
+EPNDHBCI_00401	CDS	ideR	Iron-dependent repressor IdeR
+EPNDHBCI_00401	gene	ideR
+EPNDHBCI_00402	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+EPNDHBCI_00402	gene	metQ_1
+EPNDHBCI_00403	CDS	hypothetical protein
+EPNDHBCI_00403	gene
+EPNDHBCI_00404	CDS	hypothetical protein
+EPNDHBCI_00404	gene
+EPNDHBCI_00405	CDS	hypothetical protein
+EPNDHBCI_00405	gene
+EPNDHBCI_00406	CDS	hypothetical protein
+EPNDHBCI_00406	gene
+EPNDHBCI_00407	CDS	hypothetical protein
+EPNDHBCI_00407	gene
+EPNDHBCI_00408	CDS	hypothetical protein
+EPNDHBCI_00408	gene
+EPNDHBCI_00409	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+EPNDHBCI_00409	gene	rpoC
+EPNDHBCI_00410	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+EPNDHBCI_00410	gene	rpoB
+EPNDHBCI_00411	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+EPNDHBCI_00411	gene	fabF
+EPNDHBCI_00412	CDS	acpP	Acyl carrier protein
+EPNDHBCI_00412	gene	acpP
+EPNDHBCI_00413	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+EPNDHBCI_00413	gene	fabG
+EPNDHBCI_00414	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+EPNDHBCI_00414	gene	fabD
+EPNDHBCI_00415	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+EPNDHBCI_00415	gene	fabH
+EPNDHBCI_00416	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+EPNDHBCI_00416	gene	plsX
+EPNDHBCI_00417	CDS	fapR	Transcription factor FapR
+EPNDHBCI_00417	gene	fapR
+EPNDHBCI_00418	CDS	hypothetical protein
+EPNDHBCI_00418	gene
+EPNDHBCI_00419	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+EPNDHBCI_00419	gene	pyrE_2
+EPNDHBCI_00420	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+EPNDHBCI_00420	gene	pyrF
+EPNDHBCI_00421	CDS	hypothetical protein
+EPNDHBCI_00421	gene
+EPNDHBCI_00422	CDS	hypothetical protein
+EPNDHBCI_00422	gene
+EPNDHBCI_00423	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+EPNDHBCI_00423	gene	pgaB
+EPNDHBCI_00424	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+EPNDHBCI_00424	gene	cwlC
+EPNDHBCI_00425	CDS	hypothetical protein
+EPNDHBCI_00425	gene
+EPNDHBCI_00426	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+EPNDHBCI_00426	gene	cobN
+EPNDHBCI_00427	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+EPNDHBCI_00427	gene	mftC
+EPNDHBCI_00428	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+EPNDHBCI_00428	gene	bchI_1
+EPNDHBCI_00429	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+EPNDHBCI_00429	gene	bchI_2
+EPNDHBCI_00430	CDS	hypothetical protein
+EPNDHBCI_00430	gene
+EPNDHBCI_00431	CDS	ykoD	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+EPNDHBCI_00431	gene	ykoD
+EPNDHBCI_00432	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+EPNDHBCI_00432	gene	ykoC
+EPNDHBCI_00433	CDS	hypothetical protein
+EPNDHBCI_00433	gene
+EPNDHBCI_00434	CDS	hypothetical protein
+EPNDHBCI_00434	gene
+EPNDHBCI_00435	CDS	hypothetical protein
+EPNDHBCI_00435	gene
+EPNDHBCI_00436	CDS	hypothetical protein
+EPNDHBCI_00436	gene
+EPNDHBCI_00437	CDS	hypothetical protein
+EPNDHBCI_00437	gene
+EPNDHBCI_00438	CDS	hypothetical protein
+EPNDHBCI_00438	gene
+EPNDHBCI_00439	CDS	hypothetical protein
+EPNDHBCI_00439	gene
+EPNDHBCI_00440	CDS	hypothetical protein
+EPNDHBCI_00440	gene
+EPNDHBCI_00441	CDS	hypothetical protein
+EPNDHBCI_00441	gene
+EPNDHBCI_00442	CDS	hypothetical protein
+EPNDHBCI_00442	gene
+EPNDHBCI_00443	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+EPNDHBCI_00443	gene	braC
+EPNDHBCI_00444	CDS	hypothetical protein
+EPNDHBCI_00444	gene
+EPNDHBCI_00445	CDS	26 kDa periplasmic immunogenic protein
+EPNDHBCI_00445	gene
+EPNDHBCI_00446	CDS	rpmG2	50S ribosomal protein L33 2
+EPNDHBCI_00446	gene	rpmG2
+EPNDHBCI_00447	CDS	secE	Protein translocase subunit SecE
+EPNDHBCI_00447	gene	secE
+EPNDHBCI_00448	CDS	nusG	Transcription termination/antitermination protein NusG
+EPNDHBCI_00448	gene	nusG
+EPNDHBCI_00449	CDS	rplK	50S ribosomal protein L11
+EPNDHBCI_00449	gene	rplK
+EPNDHBCI_00450	CDS	rplA	50S ribosomal protein L1
+EPNDHBCI_00450	gene	rplA
+EPNDHBCI_00451	CDS	rplJ	50S ribosomal protein L10
+EPNDHBCI_00451	gene	rplJ
+EPNDHBCI_00452	CDS	rplL	50S ribosomal protein L7/L12
+EPNDHBCI_00452	gene	rplL
+EPNDHBCI_00453	CDS	cirA_2	Colicin I receptor
+EPNDHBCI_00453	gene	cirA_2
+EPNDHBCI_00454	CDS	hypothetical protein
+EPNDHBCI_00454	gene
+EPNDHBCI_00455	CDS	hypothetical protein
+EPNDHBCI_00455	gene
+EPNDHBCI_00456	CDS	relG	3.1.-.-	Toxin RelG
+EPNDHBCI_00456	gene	relG
+EPNDHBCI_00457	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+EPNDHBCI_00457	gene	fhs
+EPNDHBCI_00458	CDS	folD	Bifunctional protein FolD protein
+EPNDHBCI_00458	gene	folD
+EPNDHBCI_00459	CDS	mscS	Small-conductance mechanosensitive channel
+EPNDHBCI_00459	gene	mscS
+EPNDHBCI_00460	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+EPNDHBCI_00460	gene	ecfA1_1
+EPNDHBCI_00461	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+EPNDHBCI_00461	gene	ecfA2_1
+EPNDHBCI_00462	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+EPNDHBCI_00462	gene	ecfT_1
+EPNDHBCI_00463	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+EPNDHBCI_00463	gene	queF
+EPNDHBCI_00464	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+EPNDHBCI_00464	gene	ppx_1
+EPNDHBCI_00465	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+EPNDHBCI_00465	gene	gppA
+EPNDHBCI_00466	CDS	ppk	2.7.4.1	Polyphosphate kinase
+EPNDHBCI_00466	gene	ppk
+EPNDHBCI_00467	CDS	yocH_1	Cell wall-binding protein YocH
+EPNDHBCI_00467	gene	yocH_1
+EPNDHBCI_00468	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+EPNDHBCI_00468	gene	lspA
+EPNDHBCI_00469	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+EPNDHBCI_00469	gene	potA_2
+EPNDHBCI_00470	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+EPNDHBCI_00470	gene	potB
+EPNDHBCI_00471	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+EPNDHBCI_00471	gene	ydcV
+EPNDHBCI_00472	CDS	inhA	4.2.1.103	Isonitrile hydratase
+EPNDHBCI_00472	gene	inhA
+EPNDHBCI_00473	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+EPNDHBCI_00473	gene	potD
+EPNDHBCI_00474	CDS	hypothetical protein
+EPNDHBCI_00474	gene
+EPNDHBCI_00475	CDS	btuB_2	Vitamin B12 transporter BtuB
+EPNDHBCI_00475	gene	btuB_2
+EPNDHBCI_00476	CDS	hypothetical protein
+EPNDHBCI_00476	gene
+EPNDHBCI_00477	CDS	uraA	Uracil permease
+EPNDHBCI_00477	gene	uraA
+EPNDHBCI_00478	CDS	hypothetical protein
+EPNDHBCI_00478	gene
+EPNDHBCI_00479	CDS	hypothetical protein
+EPNDHBCI_00479	gene
+EPNDHBCI_00480	CDS	hypothetical protein
+EPNDHBCI_00480	gene
+EPNDHBCI_00481	CDS	hypothetical protein
+EPNDHBCI_00481	gene
+EPNDHBCI_00482	CDS	yhfQ_1	Putative ABC transporter substrate-binding lipoprotein YhfQ
+EPNDHBCI_00482	gene	yhfQ_1
+EPNDHBCI_00483	CDS	prfB	Peptide chain release factor 2
+EPNDHBCI_00483	gene	prfB
+EPNDHBCI_00484	CDS	hypothetical protein
+EPNDHBCI_00484	gene
+EPNDHBCI_00485	CDS	hypothetical protein
+EPNDHBCI_00485	gene
+EPNDHBCI_00486	CDS	tktA	2.2.1.1	Transketolase 1
+EPNDHBCI_00486	gene	tktA
+EPNDHBCI_00487	CDS	dxs	2.2.1.7	1-deoxy-D-xylulose-5-phosphate synthase
+EPNDHBCI_00487	gene	dxs
+EPNDHBCI_00488	CDS	ftsE	Cell division ATP-binding protein FtsE
+EPNDHBCI_00488	gene	ftsE
+EPNDHBCI_00489	CDS	ftsX	Cell division protein FtsX
+EPNDHBCI_00489	gene	ftsX
+EPNDHBCI_00490	CDS	envC	Murein hydrolase activator EnvC
+EPNDHBCI_00490	gene	envC
+EPNDHBCI_00491	CDS	ctpB	3.4.21.102	Carboxy-terminal processing protease CtpB
+EPNDHBCI_00491	gene	ctpB
+EPNDHBCI_00492	CDS	obg	3.6.5.-	GTPase Obg
+EPNDHBCI_00492	gene	obg
+EPNDHBCI_00493	CDS	yhbY	RNA-binding protein YhbY
+EPNDHBCI_00493	gene	yhbY
+EPNDHBCI_00494	CDS	proB	2.7.2.11	Glutamate 5-kinase
+EPNDHBCI_00494	gene	proB
+EPNDHBCI_00495	CDS	slpA	S-layer protein SlpA
+EPNDHBCI_00495	gene	slpA
+EPNDHBCI_00496	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+EPNDHBCI_00496	gene	esiB_1
+EPNDHBCI_00497	CDS	zupT	Zinc transporter ZupT
+EPNDHBCI_00497	gene	zupT
+EPNDHBCI_00498	CDS	hypothetical protein
+EPNDHBCI_00498	gene
+EPNDHBCI_00499	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+EPNDHBCI_00499	gene	argS
+EPNDHBCI_00500	CDS	pyrG	6.3.4.2	CTP synthase
+EPNDHBCI_00500	gene	pyrG
+EPNDHBCI_00501	CDS	hypothetical protein
+EPNDHBCI_00501	gene
+EPNDHBCI_00502	CDS	hypothetical protein
+EPNDHBCI_00502	gene
+EPNDHBCI_00503	CDS	hypothetical protein
+EPNDHBCI_00503	gene
+EPNDHBCI_00504	CDS	hypothetical protein
+EPNDHBCI_00504	gene
+EPNDHBCI_00505	CDS	hypothetical protein
+EPNDHBCI_00505	gene
+EPNDHBCI_00506	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+EPNDHBCI_00506	gene	rnpA
+EPNDHBCI_00507	CDS	yidD	Putative membrane protein insertion efficiency factor
+EPNDHBCI_00507	gene	yidD
+EPNDHBCI_00508	CDS	yidC	Membrane protein insertase YidC
+EPNDHBCI_00508	gene	yidC
+EPNDHBCI_00509	CDS	hypothetical protein
+EPNDHBCI_00509	gene
+EPNDHBCI_00510	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+EPNDHBCI_00510	gene	tagO
+EPNDHBCI_00511	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+EPNDHBCI_00511	gene	mnaA
+EPNDHBCI_00512	CDS	hypothetical protein
+EPNDHBCI_00512	gene
+EPNDHBCI_00513	CDS	hypothetical protein
+EPNDHBCI_00513	gene
+EPNDHBCI_00514	CDS	atpB	ATP synthase subunit a
+EPNDHBCI_00514	gene	atpB
+EPNDHBCI_00515	CDS	atpE	ATP synthase subunit c
+EPNDHBCI_00515	gene	atpE
+EPNDHBCI_00516	CDS	atpF	ATP synthase subunit b
+EPNDHBCI_00516	gene	atpF
+EPNDHBCI_00517	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+EPNDHBCI_00517	gene	atpH
+EPNDHBCI_00518	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+EPNDHBCI_00518	gene	atpA
+EPNDHBCI_00519	CDS	atpG	ATP synthase gamma chain
+EPNDHBCI_00519	gene	atpG
+EPNDHBCI_00520	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+EPNDHBCI_00520	gene	atpD
+EPNDHBCI_00521	CDS	atpC	ATP synthase epsilon chain
+EPNDHBCI_00521	gene	atpC
+EPNDHBCI_00522	CDS	hmuU_1	Hemin transport system permease protein HmuU
+EPNDHBCI_00522	gene	hmuU_1
+EPNDHBCI_00523	CDS	fepC_1	Ferric enterobactin transport ATP-binding protein FepC
+EPNDHBCI_00523	gene	fepC_1
+EPNDHBCI_00524	CDS	nucA	3.1.30.-	Nuclease
+EPNDHBCI_00524	gene	nucA
+EPNDHBCI_00525	CDS	hypothetical protein
+EPNDHBCI_00525	gene
+EPNDHBCI_00526	CDS	hypothetical protein
+EPNDHBCI_00526	gene
+EPNDHBCI_00527	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+EPNDHBCI_00527	gene	cysS
+EPNDHBCI_00528	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+EPNDHBCI_00528	gene	mrnC
+EPNDHBCI_00529	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+EPNDHBCI_00529	gene
+EPNDHBCI_00530	CDS	hypothetical protein
+EPNDHBCI_00530	gene
+EPNDHBCI_00531	CDS	secG	putative protein-export membrane protein SecG
+EPNDHBCI_00531	gene	secG
+EPNDHBCI_00532	CDS	rnr	3.1.13.1	Ribonuclease R
+EPNDHBCI_00532	gene	rnr
+EPNDHBCI_00533	CDS	rpmE2	50S ribosomal protein L31 type B
+EPNDHBCI_00533	gene	rpmE2
+EPNDHBCI_00534	CDS	trxA_2	Thioredoxin
+EPNDHBCI_00534	gene	trxA_2
+EPNDHBCI_00535	CDS	rng	3.1.26.-	Ribonuclease G
+EPNDHBCI_00535	gene	rng
+EPNDHBCI_00536	CDS	hypothetical protein
+EPNDHBCI_00536	gene
+EPNDHBCI_00537	CDS	hypothetical protein
+EPNDHBCI_00537	gene
+EPNDHBCI_00538	CDS	mrdB	2.4.1.129	Peptidoglycan glycosyltransferase MrdB
+EPNDHBCI_00538	gene	mrdB
+EPNDHBCI_00539	CDS	minD	Septum site-determining protein MinD
+EPNDHBCI_00539	gene	minD
+EPNDHBCI_00540	CDS	mrdA	3.4.16.4	Peptidoglycan D,D-transpeptidase MrdA
+EPNDHBCI_00540	gene	mrdA
+EPNDHBCI_00541	CDS	hypothetical protein
+EPNDHBCI_00541	gene
+EPNDHBCI_00542	CDS	mreC	Cell shape-determining protein MreC
+EPNDHBCI_00542	gene	mreC
+EPNDHBCI_00543	CDS	mreB_1	Rod shape-determining protein MreB
+EPNDHBCI_00543	gene	mreB_1
+EPNDHBCI_00544	CDS	hypothetical protein
+EPNDHBCI_00544	gene
+EPNDHBCI_00545	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+EPNDHBCI_00545	gene	polC_3
+EPNDHBCI_00546	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+EPNDHBCI_00546	gene	queG
+EPNDHBCI_00547	CDS	2.7.1.176	Toxin zeta
+EPNDHBCI_00547	gene
+EPNDHBCI_00548	CDS	hypothetical protein
+EPNDHBCI_00548	gene
+EPNDHBCI_00549	CDS	hypothetical protein
+EPNDHBCI_00549	gene
+EPNDHBCI_00550	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+EPNDHBCI_00550	gene	sdhB
+EPNDHBCI_00551	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+EPNDHBCI_00551	gene	sdhA
+EPNDHBCI_00552	tRNA	tRNA-Pro(cgg)
+EPNDHBCI_00552	gene
+EPNDHBCI_00553	tRNA	tRNA-Gly(tcc)
+EPNDHBCI_00553	gene
+EPNDHBCI_00554	CDS	hypothetical protein
+EPNDHBCI_00554	gene
+EPNDHBCI_00555	CDS	hypothetical protein
+EPNDHBCI_00555	gene
+EPNDHBCI_00556	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+EPNDHBCI_00556	gene
+EPNDHBCI_00557	CDS	hypothetical protein
+EPNDHBCI_00557	gene
+EPNDHBCI_00558	CDS	hypothetical protein
+EPNDHBCI_00558	gene
+EPNDHBCI_00559	CDS	hypothetical protein
+EPNDHBCI_00559	gene
+EPNDHBCI_00560	CDS	ata_1	Adhesin Ata autotransporter
+EPNDHBCI_00560	gene	ata_1
+EPNDHBCI_00561	CDS	hypothetical protein
+EPNDHBCI_00561	gene
+EPNDHBCI_00562	CDS	yttP	putative HTH-type transcriptional regulator YttP
+EPNDHBCI_00562	gene	yttP
+EPNDHBCI_00563	CDS	hypothetical protein
+EPNDHBCI_00563	gene
+EPNDHBCI_00564	CDS	hypothetical protein
+EPNDHBCI_00564	gene
+EPNDHBCI_00565	CDS	hypothetical protein
+EPNDHBCI_00565	gene
+EPNDHBCI_00566	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+EPNDHBCI_00566	gene	tatD
+EPNDHBCI_00567	CDS	hypothetical protein
+EPNDHBCI_00567	gene
+EPNDHBCI_00568	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+EPNDHBCI_00568	gene	aldA
+EPNDHBCI_00569	CDS	hypothetical protein
+EPNDHBCI_00569	gene
+EPNDHBCI_00570	CDS	tetA	Tetracycline resistance protein, class B
+EPNDHBCI_00570	gene	tetA
+EPNDHBCI_00571	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+EPNDHBCI_00571	gene	menH
+EPNDHBCI_00572	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+EPNDHBCI_00572	gene	dgt
+EPNDHBCI_00573	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+EPNDHBCI_00573	gene	mltG
+EPNDHBCI_00574	CDS	yfiC_2	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+EPNDHBCI_00574	gene	yfiC_2
+EPNDHBCI_00575	CDS	ydcP	3.4.-.-	putative protease YdcP
+EPNDHBCI_00575	gene	ydcP
+EPNDHBCI_00576	CDS	hypothetical protein
+EPNDHBCI_00576	gene
+EPNDHBCI_00577	CDS	hypothetical protein
+EPNDHBCI_00577	gene
+EPNDHBCI_00578	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+EPNDHBCI_00578	gene	pncB2
+EPNDHBCI_00579	CDS	hypothetical protein
+EPNDHBCI_00579	gene
+EPNDHBCI_00580	CDS	hypothetical protein
+EPNDHBCI_00580	gene
+EPNDHBCI_00581	CDS	fliU	Flagellar biosynthetic protein FliU
+EPNDHBCI_00581	gene	fliU
+EPNDHBCI_00582	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+EPNDHBCI_00582	gene	yfkJ
+EPNDHBCI_00583	CDS	hypothetical protein
+EPNDHBCI_00583	gene
+EPNDHBCI_00584	CDS	hypothetical protein
+EPNDHBCI_00584	gene
+EPNDHBCI_00585	CDS	hypothetical protein
+EPNDHBCI_00585	gene
+EPNDHBCI_00586	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+EPNDHBCI_00586	gene	ldhB_1
+EPNDHBCI_00587	CDS	hypothetical protein
+EPNDHBCI_00587	gene
+EPNDHBCI_00588	CDS	hypothetical protein
+EPNDHBCI_00588	gene
+EPNDHBCI_00589	CDS	hypothetical protein
+EPNDHBCI_00589	gene
+EPNDHBCI_00590	CDS	hypothetical protein
+EPNDHBCI_00590	gene
+EPNDHBCI_00591	CDS	ygaZ	Inner membrane protein YgaZ
+EPNDHBCI_00591	gene	ygaZ
+EPNDHBCI_00592	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+EPNDHBCI_00592	gene	rclA
+EPNDHBCI_00593	CDS	hypothetical protein
+EPNDHBCI_00593	gene
+EPNDHBCI_00594	CDS	hypothetical protein
+EPNDHBCI_00594	gene
+EPNDHBCI_00595	CDS	hypothetical protein
+EPNDHBCI_00595	gene
+EPNDHBCI_00596	CDS	hypothetical protein
+EPNDHBCI_00596	gene
+EPNDHBCI_00597	CDS	hypothetical protein
+EPNDHBCI_00597	gene
+EPNDHBCI_00598	CDS	hypothetical protein
+EPNDHBCI_00598	gene
+EPNDHBCI_00599	CDS	hypothetical protein
+EPNDHBCI_00599	gene
+EPNDHBCI_00600	CDS	cmk	2.7.4.25	Cytidylate kinase
+EPNDHBCI_00600	gene	cmk
+EPNDHBCI_00601	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+EPNDHBCI_00601	gene	plsC
+EPNDHBCI_00602	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+EPNDHBCI_00602	gene	ispH
+EPNDHBCI_00603	CDS	bioY_1	Biotin transporter BioY
+EPNDHBCI_00603	gene	bioY_1
+EPNDHBCI_00604	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+EPNDHBCI_00604	gene	sodA
+EPNDHBCI_00605	tRNA	tRNA-Thr(cgt)
+EPNDHBCI_00605	gene
+EPNDHBCI_00606	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+EPNDHBCI_00606	gene	ydfG
+EPNDHBCI_00607	CDS	hypothetical protein
+EPNDHBCI_00607	gene
+EPNDHBCI_00608	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+EPNDHBCI_00608	gene	patB
+EPNDHBCI_00609	CDS	hypothetical protein
+EPNDHBCI_00609	gene
+EPNDHBCI_00610	CDS	glnH_1	ABC transporter glutamine-binding protein GlnH
+EPNDHBCI_00610	gene	glnH_1
+EPNDHBCI_00611	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+EPNDHBCI_00611	gene	glnQ_2
+EPNDHBCI_00612	CDS	glnP_2	Glutamine transport system permease protein GlnP
+EPNDHBCI_00612	gene	glnP_2
+EPNDHBCI_00613	CDS	glnM_1	putative glutamine ABC transporter permease protein GlnM
+EPNDHBCI_00613	gene	glnM_1
+EPNDHBCI_00614	CDS	hypothetical protein
+EPNDHBCI_00614	gene
+EPNDHBCI_00615	CDS	mreB_2	Rod shape-determining protein MreB
+EPNDHBCI_00615	gene	mreB_2
+EPNDHBCI_00616	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+EPNDHBCI_00616	gene	murAA
+EPNDHBCI_00617	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+EPNDHBCI_00617	gene	guaB_1
+EPNDHBCI_00618	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+EPNDHBCI_00618	gene	rlmH
+EPNDHBCI_00619	CDS	htrA	Putative serine protease HtrA
+EPNDHBCI_00619	gene	htrA
+EPNDHBCI_00620	CDS	rny	3.1.-.-	Ribonuclease Y
+EPNDHBCI_00620	gene	rny
+EPNDHBCI_00621	CDS	hypothetical protein
+EPNDHBCI_00621	gene
+EPNDHBCI_00622	CDS	hypothetical protein
+EPNDHBCI_00622	gene
+EPNDHBCI_00623	CDS	hypothetical protein
+EPNDHBCI_00623	gene
+EPNDHBCI_00624	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+EPNDHBCI_00624	gene	rpfG
+EPNDHBCI_00625	CDS	hypothetical protein
+EPNDHBCI_00625	gene
+EPNDHBCI_00626	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+EPNDHBCI_00626	gene	pth
+EPNDHBCI_00627	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+EPNDHBCI_00627	gene	prs
+EPNDHBCI_00628	CDS	glmU	Bifunctional protein GlmU
+EPNDHBCI_00628	gene	glmU
+EPNDHBCI_00629	CDS	yocH_2	Cell wall-binding protein YocH
+EPNDHBCI_00629	gene	yocH_2
+EPNDHBCI_00630	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+EPNDHBCI_00630	gene	trpS
+EPNDHBCI_00631	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+EPNDHBCI_00631	gene	glmS
+EPNDHBCI_00632	CDS	hypothetical protein
+EPNDHBCI_00632	gene
+EPNDHBCI_00633	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+EPNDHBCI_00633	gene	sppA
+EPNDHBCI_00634	tRNA	tRNA-Glu(ctc)
+EPNDHBCI_00634	gene
+EPNDHBCI_00635	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+EPNDHBCI_00635	gene	coaX
+EPNDHBCI_00636	CDS	bioY_2	Biotin transporter BioY
+EPNDHBCI_00636	gene	bioY_2
+EPNDHBCI_00637	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+EPNDHBCI_00637	gene	birA
+EPNDHBCI_00638	CDS	adh_1	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+EPNDHBCI_00638	gene	adh_1
+EPNDHBCI_00639	CDS	modB	Molybdenum transport system permease protein ModB
+EPNDHBCI_00639	gene	modB
+EPNDHBCI_00640	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+EPNDHBCI_00640	gene	ugpC
+EPNDHBCI_00641	CDS	futA1_2	Iron uptake protein A1
+EPNDHBCI_00641	gene	futA1_2
+EPNDHBCI_00642	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+EPNDHBCI_00642	gene	gndA
+EPNDHBCI_00643	CDS	hypothetical protein
+EPNDHBCI_00643	gene
+EPNDHBCI_00644	CDS	adh_2	1.1.1.1	Alcohol dehydrogenase
+EPNDHBCI_00644	gene	adh_2
+EPNDHBCI_00645	CDS	opuCB	Carnitine transport permease protein OpuCB
+EPNDHBCI_00645	gene	opuCB
+EPNDHBCI_00646	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+EPNDHBCI_00646	gene	opuBA_1
+EPNDHBCI_00647	CDS	hypothetical protein
+EPNDHBCI_00647	gene
+EPNDHBCI_00648	CDS	hypothetical protein
+EPNDHBCI_00648	gene
+EPNDHBCI_00649	CDS	prfC	Peptide chain release factor 3
+EPNDHBCI_00649	gene	prfC
+EPNDHBCI_00650	CDS	hypothetical protein
+EPNDHBCI_00650	gene
+EPNDHBCI_00651	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+EPNDHBCI_00651	gene	carD
+EPNDHBCI_00652	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+EPNDHBCI_00652	gene	carE
+EPNDHBCI_00653	CDS	dat	2.6.1.21	D-alanine aminotransferase
+EPNDHBCI_00653	gene	dat
+EPNDHBCI_00654	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+EPNDHBCI_00654	gene	ruvC
+EPNDHBCI_00655	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+EPNDHBCI_00655	gene	ruvA
+EPNDHBCI_00656	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+EPNDHBCI_00656	gene	ruvB
+EPNDHBCI_00657	CDS	hypothetical protein
+EPNDHBCI_00657	gene
+EPNDHBCI_00658	CDS	lytB	Amidase enhancer
+EPNDHBCI_00658	gene	lytB
+EPNDHBCI_00659	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+EPNDHBCI_00659	gene	queA
+EPNDHBCI_00660	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+EPNDHBCI_00660	gene	tgt
+EPNDHBCI_00661	CDS	hypothetical protein
+EPNDHBCI_00661	gene
+EPNDHBCI_00662	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+EPNDHBCI_00662	gene	ygfA
+EPNDHBCI_00663	CDS	hypothetical protein
+EPNDHBCI_00663	gene
+EPNDHBCI_00664	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+EPNDHBCI_00664	gene	abgB
+EPNDHBCI_00665	CDS	xanP	Xanthine permease XanP
+EPNDHBCI_00665	gene	xanP
+EPNDHBCI_00666	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+EPNDHBCI_00666	gene	xpt
+EPNDHBCI_00667	CDS	btaE	Autotransporter adhesin BtaE
+EPNDHBCI_00667	gene	btaE
+EPNDHBCI_00668	CDS	omp-alpha_2	Outer membrane protein alpha
+EPNDHBCI_00668	gene	omp-alpha_2
+EPNDHBCI_00669	CDS	hypothetical protein
+EPNDHBCI_00669	gene
+EPNDHBCI_00670	CDS	hypothetical protein
+EPNDHBCI_00670	gene
+EPNDHBCI_00671	CDS	hypothetical protein
+EPNDHBCI_00671	gene
+EPNDHBCI_00672	CDS	hypothetical protein
+EPNDHBCI_00672	gene
+EPNDHBCI_00673	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+EPNDHBCI_00673	gene	ftsW
+EPNDHBCI_00674	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+EPNDHBCI_00674	gene	trmB
+EPNDHBCI_00675	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+EPNDHBCI_00675	gene	eptC_2
+EPNDHBCI_00676	CDS	hypothetical protein
+EPNDHBCI_00676	gene
+EPNDHBCI_00677	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+EPNDHBCI_00677	gene	glmM
+EPNDHBCI_00678	CDS	hypothetical protein
+EPNDHBCI_00678	gene
+EPNDHBCI_00679	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+EPNDHBCI_00679	gene	nfrA1
+EPNDHBCI_00680	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+EPNDHBCI_00680	gene	yabJ
+EPNDHBCI_00681	CDS	hypothetical protein
+EPNDHBCI_00681	gene
+EPNDHBCI_00682	CDS	hypothetical protein
+EPNDHBCI_00682	gene
+EPNDHBCI_00683	CDS	hypothetical protein
+EPNDHBCI_00683	gene
+EPNDHBCI_00684	CDS	hypothetical protein
+EPNDHBCI_00684	gene
+EPNDHBCI_00685	CDS	bioY_3	Biotin transporter BioY
+EPNDHBCI_00685	gene	bioY_3
+EPNDHBCI_00686	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+EPNDHBCI_00686	gene	bioD1
+EPNDHBCI_00687	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+EPNDHBCI_00687	gene	bioA
+EPNDHBCI_00688	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+EPNDHBCI_00688	gene	madA
+EPNDHBCI_00689	CDS	appA	Oligopeptide-binding protein AppA
+EPNDHBCI_00689	gene	appA
+EPNDHBCI_00690	CDS	hypothetical protein
+EPNDHBCI_00690	gene
+EPNDHBCI_00691	CDS	hypothetical protein
+EPNDHBCI_00691	gene
+EPNDHBCI_00692	CDS	hypothetical protein
+EPNDHBCI_00692	gene
+EPNDHBCI_00693	CDS	hypothetical protein
+EPNDHBCI_00693	gene
+EPNDHBCI_00694	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+EPNDHBCI_00694	gene	cpdA_1
+EPNDHBCI_00695	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+EPNDHBCI_00695	gene	mleN_1
+EPNDHBCI_00696	CDS	hypothetical protein
+EPNDHBCI_00696	gene
+EPNDHBCI_00697	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+EPNDHBCI_00697	gene	fprA1
+EPNDHBCI_00698	CDS	yhjX	putative MFS-type transporter YhjX
+EPNDHBCI_00698	gene	yhjX
+EPNDHBCI_00699	CDS	aspC	2.6.1.1	Aspartate aminotransferase
+EPNDHBCI_00699	gene	aspC
+EPNDHBCI_00700	CDS	alsT_3	Amino-acid carrier protein AlsT
+EPNDHBCI_00700	gene	alsT_3
+EPNDHBCI_00701	CDS	hypothetical protein
+EPNDHBCI_00701	gene
+EPNDHBCI_00702	CDS	rpsD	30S ribosomal protein S4
+EPNDHBCI_00702	gene	rpsD
+EPNDHBCI_00703	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+EPNDHBCI_00703	gene	speF_3
+EPNDHBCI_00704	CDS	scpA_1	Segregation and condensation protein A
+EPNDHBCI_00704	gene	scpA_1
+EPNDHBCI_00705	CDS	scpB	Segregation and condensation protein B
+EPNDHBCI_00705	gene	scpB
+EPNDHBCI_00706	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+EPNDHBCI_00706	gene	rluB
+EPNDHBCI_00707	CDS	tmk	2.7.4.9	Thymidylate kinase
+EPNDHBCI_00707	gene	tmk
+EPNDHBCI_00708	CDS	ribD	Riboflavin biosynthesis protein RibD
+EPNDHBCI_00708	gene	ribD
+EPNDHBCI_00709	CDS	ribE	2.5.1.9	Riboflavin synthase
+EPNDHBCI_00709	gene	ribE
+EPNDHBCI_00710	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+EPNDHBCI_00710	gene	ribBA
+EPNDHBCI_00711	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+EPNDHBCI_00711	gene	ribH
+EPNDHBCI_00712	CDS	hypothetical protein
+EPNDHBCI_00712	gene
+EPNDHBCI_00713	CDS	folP	2.5.1.15	Dihydropteroate synthase
+EPNDHBCI_00713	gene	folP
+EPNDHBCI_00714	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+EPNDHBCI_00714	gene	folB
+EPNDHBCI_00715	CDS	sulD	Bifunctional folate synthesis protein
+EPNDHBCI_00715	gene	sulD
+EPNDHBCI_00716	CDS	hypothetical protein
+EPNDHBCI_00716	gene
+EPNDHBCI_00717	CDS	hypothetical protein
+EPNDHBCI_00717	gene
+EPNDHBCI_00718	CDS	glnA	6.3.1.2	Glutamine synthetase
+EPNDHBCI_00718	gene	glnA
+EPNDHBCI_00719	CDS	hypothetical protein
+EPNDHBCI_00719	gene
+EPNDHBCI_00720	CDS	rpsU	30S ribosomal protein S21
+EPNDHBCI_00720	gene	rpsU
+EPNDHBCI_00721	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+EPNDHBCI_00721	gene
+EPNDHBCI_00722	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+EPNDHBCI_00722	gene	mtaB
+EPNDHBCI_00723	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+EPNDHBCI_00723	gene	act
+EPNDHBCI_00724	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+EPNDHBCI_00724	gene	dut
+EPNDHBCI_00725	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+EPNDHBCI_00725	gene	pnp
+EPNDHBCI_00726	CDS	rpsO	30S ribosomal protein S15
+EPNDHBCI_00726	gene	rpsO
+EPNDHBCI_00727	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+EPNDHBCI_00727	gene	yxdL
+EPNDHBCI_00728	CDS	hypothetical protein
+EPNDHBCI_00728	gene
+EPNDHBCI_00729	CDS	hypothetical protein
+EPNDHBCI_00729	gene
+EPNDHBCI_00730	CDS	hypothetical protein
+EPNDHBCI_00730	gene
+EPNDHBCI_00731	CDS	immR	HTH-type transcriptional regulator ImmR
+EPNDHBCI_00731	gene	immR
+EPNDHBCI_00732	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+EPNDHBCI_00732	gene	ileS
+EPNDHBCI_00733	CDS	hypothetical protein
+EPNDHBCI_00733	gene
+EPNDHBCI_00734	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+EPNDHBCI_00734	gene	deoD
+EPNDHBCI_00735	CDS	hypothetical protein
+EPNDHBCI_00735	gene
+EPNDHBCI_00736	CDS	hypothetical protein
+EPNDHBCI_00736	gene
+EPNDHBCI_00737	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+EPNDHBCI_00737	gene	purE_2
+EPNDHBCI_00738	CDS	hypothetical protein
+EPNDHBCI_00738	gene
+EPNDHBCI_00739	CDS	hypothetical protein
+EPNDHBCI_00739	gene
+EPNDHBCI_00740	CDS	hypothetical protein
+EPNDHBCI_00740	gene
+EPNDHBCI_00741	CDS	hypothetical protein
+EPNDHBCI_00741	gene
+EPNDHBCI_00742	CDS	hypothetical protein
+EPNDHBCI_00742	gene
+EPNDHBCI_00743	CDS	hypothetical protein
+EPNDHBCI_00743	gene
+EPNDHBCI_00744	CDS	exbB_2	Biopolymer transport protein ExbB
+EPNDHBCI_00744	gene	exbB_2
+EPNDHBCI_00745	CDS	exbD	Biopolymer transport protein ExbD
+EPNDHBCI_00745	gene	exbD
+EPNDHBCI_00746	CDS	hypothetical protein
+EPNDHBCI_00746	gene
+EPNDHBCI_00747	CDS	cbiL	2.1.1.151	Cobalt-precorrin-2 C(20)-methyltransferase
+EPNDHBCI_00747	gene	cbiL
+EPNDHBCI_00748	CDS	cbiA	6.3.5.11	Cobyrinate a,c-diamide synthase
+EPNDHBCI_00748	gene	cbiA
+EPNDHBCI_00749	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+EPNDHBCI_00749	gene	cobO
+EPNDHBCI_00750	CDS	hypothetical protein
+EPNDHBCI_00750	gene
+EPNDHBCI_00751	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+EPNDHBCI_00751	gene	sdcS_1
+EPNDHBCI_00752	CDS	hypothetical protein
+EPNDHBCI_00752	gene
+EPNDHBCI_00753	CDS	hypothetical protein
+EPNDHBCI_00753	gene
+EPNDHBCI_00754	CDS	hypothetical protein
+EPNDHBCI_00754	gene
+EPNDHBCI_00755	CDS	putative transporter
+EPNDHBCI_00755	gene
+EPNDHBCI_00756	CDS	hypothetical protein
+EPNDHBCI_00756	gene
+EPNDHBCI_00757	CDS	hypothetical protein
+EPNDHBCI_00757	gene
+EPNDHBCI_00758	CDS	Virulence protein
+EPNDHBCI_00758	gene
+EPNDHBCI_00759	CDS	hypothetical protein
+EPNDHBCI_00759	gene
+EPNDHBCI_00760	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+EPNDHBCI_00760	gene	dnaC
+EPNDHBCI_00761	CDS	hypothetical protein
+EPNDHBCI_00761	gene
+EPNDHBCI_00762	CDS	hypothetical protein
+EPNDHBCI_00762	gene
+EPNDHBCI_00763	CDS	hypothetical protein
+EPNDHBCI_00763	gene
+EPNDHBCI_00764	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+EPNDHBCI_00764	gene	glyQ
+EPNDHBCI_00765	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+EPNDHBCI_00765	gene	glyS
+EPNDHBCI_00766	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+EPNDHBCI_00766	gene	ynhG
+EPNDHBCI_00767	CDS	hypothetical protein
+EPNDHBCI_00767	gene
+EPNDHBCI_00768	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+EPNDHBCI_00768	gene	cobB
+EPNDHBCI_00769	CDS	rluD	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+EPNDHBCI_00769	gene	rluD
+EPNDHBCI_00770	CDS	hypothetical protein
+EPNDHBCI_00770	gene
+EPNDHBCI_00771	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+EPNDHBCI_00771	gene	cpdA_2
+EPNDHBCI_00772	CDS	hypothetical protein
+EPNDHBCI_00772	gene
+EPNDHBCI_00773	CDS	hypothetical protein
+EPNDHBCI_00773	gene
+EPNDHBCI_00774	CDS	hypothetical protein
+EPNDHBCI_00774	gene
+EPNDHBCI_00775	CDS	hypothetical protein
+EPNDHBCI_00775	gene
+EPNDHBCI_00776	CDS	hypothetical protein
+EPNDHBCI_00776	gene
+EPNDHBCI_00777	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+EPNDHBCI_00777	gene	draG
+EPNDHBCI_00778	CDS	hypothetical protein
+EPNDHBCI_00778	gene
+EPNDHBCI_00779	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+EPNDHBCI_00779	gene	gabR
+EPNDHBCI_00780	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+EPNDHBCI_00780	gene	lpxA
+EPNDHBCI_00781	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+EPNDHBCI_00781	gene	fabZ
+EPNDHBCI_00782	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+EPNDHBCI_00782	gene	lpxC
+EPNDHBCI_00783	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+EPNDHBCI_00783	gene	lysA
+EPNDHBCI_00784	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+EPNDHBCI_00784	gene	dapH
+EPNDHBCI_00785	CDS	1.13.12.16	Nitronate monooxygenase
+EPNDHBCI_00785	gene
+EPNDHBCI_00786	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+EPNDHBCI_00786	gene	gap1
+EPNDHBCI_00787	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+EPNDHBCI_00787	gene	pgk
+EPNDHBCI_00788	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+EPNDHBCI_00788	gene	tpiA
+EPNDHBCI_00789	CDS	eno	4.2.1.11	Enolase
+EPNDHBCI_00789	gene	eno
+EPNDHBCI_00790	CDS	arlR	Response regulator ArlR
+EPNDHBCI_00790	gene	arlR
+EPNDHBCI_00791	CDS	rnmV	3.1.26.8	Ribonuclease M5
+EPNDHBCI_00791	gene	rnmV
+EPNDHBCI_00792	CDS	hypothetical protein
+EPNDHBCI_00792	gene
+EPNDHBCI_00793	CDS	smc_2	Chromosome partition protein Smc
+EPNDHBCI_00793	gene	smc_2
+EPNDHBCI_00794	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+EPNDHBCI_00794	gene	yqgF
+EPNDHBCI_00795	tRNA	tRNA-Pro(tgg)
+EPNDHBCI_00795	gene
+EPNDHBCI_00796	tRNA	tRNA-Arg(tct)
+EPNDHBCI_00796	gene
+EPNDHBCI_00797	CDS	sigA	RNA polymerase sigma factor SigA
+EPNDHBCI_00797	gene	sigA
+EPNDHBCI_00798	CDS	rplS	50S ribosomal protein L19
+EPNDHBCI_00798	gene	rplS
+EPNDHBCI_00799	CDS	hypothetical protein
+EPNDHBCI_00799	gene
+EPNDHBCI_00800	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+EPNDHBCI_00800	gene	trmL
+EPNDHBCI_00801	CDS	hypothetical protein
+EPNDHBCI_00801	gene
+EPNDHBCI_00802	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+EPNDHBCI_00802	gene	murB_1
+EPNDHBCI_00803	CDS	groS	10 kDa chaperonin
+EPNDHBCI_00803	gene	groS
+EPNDHBCI_00804	CDS	groL	60 kDa chaperonin
+EPNDHBCI_00804	gene	groL
+EPNDHBCI_00805	CDS	hypothetical protein
+EPNDHBCI_00805	gene
+EPNDHBCI_00806	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+EPNDHBCI_00806	gene	sufS
+EPNDHBCI_00807	CDS	sufD	FeS cluster assembly protein SufD
+EPNDHBCI_00807	gene	sufD
+EPNDHBCI_00808	CDS	sufB	FeS cluster assembly protein SufB
+EPNDHBCI_00808	gene	sufB
+EPNDHBCI_00809	CDS	sufC	Vegetative protein 296
+EPNDHBCI_00809	gene	sufC
+EPNDHBCI_00810	CDS	glnH_2	Glutamine-binding periplasmic protein
+EPNDHBCI_00810	gene	glnH_2
+EPNDHBCI_00811	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+EPNDHBCI_00811	gene	hypE
+EPNDHBCI_00812	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+EPNDHBCI_00812	gene	hypD
+EPNDHBCI_00813	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+EPNDHBCI_00813	gene	hypC
+EPNDHBCI_00814	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+EPNDHBCI_00814	gene	hypF
+EPNDHBCI_00815	CDS	ata_2	Adhesin Ata autotransporter
+EPNDHBCI_00815	gene	ata_2
+EPNDHBCI_00816	CDS	trkA	Trk system potassium uptake protein TrkA
+EPNDHBCI_00816	gene	trkA
+EPNDHBCI_00817	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+EPNDHBCI_00817	gene	ddpC
+EPNDHBCI_00818	CDS	nikA	Nickel-binding periplasmic protein
+EPNDHBCI_00818	gene	nikA
+EPNDHBCI_00819	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+EPNDHBCI_00819	gene	oppD_1
+EPNDHBCI_00820	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+EPNDHBCI_00820	gene	oppF_1
+EPNDHBCI_00821	CDS	mdtK	Multidrug resistance protein MdtK
+EPNDHBCI_00821	gene	mdtK
+EPNDHBCI_00822	CDS	hypothetical protein
+EPNDHBCI_00822	gene
+EPNDHBCI_00823	CDS	hypothetical protein
+EPNDHBCI_00823	gene
+EPNDHBCI_00824	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+EPNDHBCI_00824	gene	bcrC
+EPNDHBCI_00825	CDS	hypothetical protein
+EPNDHBCI_00825	gene
+EPNDHBCI_00826	CDS	hypothetical protein
+EPNDHBCI_00826	gene
+EPNDHBCI_00827	CDS	hypothetical protein
+EPNDHBCI_00827	gene
+EPNDHBCI_00828	CDS	gspE	Putative type II secretion system protein E
+EPNDHBCI_00828	gene	gspE
+EPNDHBCI_00829	CDS	pilT	Twitching mobility protein
+EPNDHBCI_00829	gene	pilT
+EPNDHBCI_00830	CDS	gspF	Putative type II secretion system protein F
+EPNDHBCI_00830	gene	gspF
+EPNDHBCI_00831	CDS	hypothetical protein
+EPNDHBCI_00831	gene
+EPNDHBCI_00832	CDS	pheA	P-protein
+EPNDHBCI_00832	gene	pheA
+EPNDHBCI_00833	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+EPNDHBCI_00833	gene	metQ_2
+EPNDHBCI_00834	CDS	hypothetical protein
+EPNDHBCI_00834	gene
+EPNDHBCI_00835	CDS	bacA	Vitamin B12 transport ATP-binding protein BacA
+EPNDHBCI_00835	gene	bacA
+EPNDHBCI_00836	CDS	rplGA	putative ribosomal protein YlxQ
+EPNDHBCI_00836	gene	rplGA
+EPNDHBCI_00837	CDS	hypothetical protein
+EPNDHBCI_00837	gene
+EPNDHBCI_00838	CDS	nusA	Transcription termination/antitermination protein NusA
+EPNDHBCI_00838	gene	nusA
+EPNDHBCI_00839	CDS	rimP	Ribosome maturation factor RimP
+EPNDHBCI_00839	gene	rimP
+EPNDHBCI_00840	CDS	hypothetical protein
+EPNDHBCI_00840	gene
+EPNDHBCI_00841	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+EPNDHBCI_00841	gene	slt
+EPNDHBCI_00842	CDS	coaE	2.7.1.24	Dephospho-CoA kinase
+EPNDHBCI_00842	gene	coaE
+EPNDHBCI_00843	CDS	polA	2.7.7.7	DNA polymerase I
+EPNDHBCI_00843	gene	polA
+EPNDHBCI_00844	CDS	hypothetical protein
+EPNDHBCI_00844	gene
+EPNDHBCI_00845	CDS	hypothetical protein
+EPNDHBCI_00845	gene
+EPNDHBCI_00846	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+EPNDHBCI_00846	gene	recD2
+EPNDHBCI_00847	CDS	nikB_1	Nickel transport system permease protein NikB
+EPNDHBCI_00847	gene	nikB_1
+EPNDHBCI_00848	CDS	gsiB	Glutathione-binding protein GsiB
+EPNDHBCI_00848	gene	gsiB
+EPNDHBCI_00849	CDS	fcuA_2	Ferrichrome receptor FcuA
+EPNDHBCI_00849	gene	fcuA_2
+EPNDHBCI_00850	CDS	bioB	2.8.1.6	Biotin synthase
+EPNDHBCI_00850	gene	bioB
+EPNDHBCI_00851	CDS	hypothetical protein
+EPNDHBCI_00851	gene
+EPNDHBCI_00852	CDS	18 kDa heat shock protein
+EPNDHBCI_00852	gene
+EPNDHBCI_00853	CDS	hypothetical protein
+EPNDHBCI_00853	gene
+EPNDHBCI_00854	CDS	2.4.-.-	putative glycosyltransferase
+EPNDHBCI_00854	gene
+EPNDHBCI_00855	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+EPNDHBCI_00855	gene	mtnW
+EPNDHBCI_00856	CDS	hypothetical protein
+EPNDHBCI_00856	gene
+EPNDHBCI_00857	CDS	engB	putative GTP-binding protein EngB
+EPNDHBCI_00857	gene	engB
+EPNDHBCI_00858	CDS	lon1	3.4.21.53	Lon protease 1
+EPNDHBCI_00858	gene	lon1
+EPNDHBCI_00859	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+EPNDHBCI_00859	gene	clpX
+EPNDHBCI_00860	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+EPNDHBCI_00860	gene	clpP
+EPNDHBCI_00861	CDS	tig	5.2.1.8	Trigger factor
+EPNDHBCI_00861	gene	tig
+EPNDHBCI_00862	CDS	hypothetical protein
+EPNDHBCI_00862	gene
+EPNDHBCI_00863	CDS	hypothetical protein
+EPNDHBCI_00863	gene
+EPNDHBCI_00864	CDS	greA	Transcription elongation factor GreA
+EPNDHBCI_00864	gene	greA
+EPNDHBCI_00865	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+EPNDHBCI_00865	gene	lysS
+EPNDHBCI_00866	CDS	hypothetical protein
+EPNDHBCI_00866	gene
+EPNDHBCI_00867	CDS	hypothetical protein
+EPNDHBCI_00867	gene
+EPNDHBCI_00868	CDS	S-adenosyl-L-methionine-binding protein
+EPNDHBCI_00868	gene
+EPNDHBCI_00869	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+EPNDHBCI_00869	gene	apeB
+EPNDHBCI_00870	CDS	hypothetical protein
+EPNDHBCI_00870	gene
+EPNDHBCI_00871	CDS	hypothetical protein
+EPNDHBCI_00871	gene
+EPNDHBCI_00872	CDS	hypothetical protein
+EPNDHBCI_00872	gene
+EPNDHBCI_00873	CDS	hypothetical protein
+EPNDHBCI_00873	gene
+EPNDHBCI_00874	CDS	hypothetical protein
+EPNDHBCI_00874	gene
+EPNDHBCI_00875	CDS	hypothetical protein
+EPNDHBCI_00875	gene
+EPNDHBCI_00876	CDS	hypothetical protein
+EPNDHBCI_00876	gene
+EPNDHBCI_00877	CDS	hypothetical protein
+EPNDHBCI_00877	gene
+EPNDHBCI_00878	CDS	pepT	3.4.11.4	Peptidase T
+EPNDHBCI_00878	gene	pepT
+EPNDHBCI_00879	CDS	dinB	2.7.7.7	DNA polymerase IV
+EPNDHBCI_00879	gene	dinB
+EPNDHBCI_00880	CDS	hypothetical protein
+EPNDHBCI_00880	gene
+EPNDHBCI_00881	CDS	sdpR	Transcriptional repressor SdpR
+EPNDHBCI_00881	gene	sdpR
+EPNDHBCI_00882	CDS	hypothetical protein
+EPNDHBCI_00882	gene
+EPNDHBCI_00883	CDS	spoVD	Stage V sporulation protein D
+EPNDHBCI_00883	gene	spoVD
+EPNDHBCI_00884	CDS	cca	2.7.7.72	CCA-adding enzyme
+EPNDHBCI_00884	gene	cca
+EPNDHBCI_00885	CDS	1.1.1.38	NAD-dependent malic enzyme
+EPNDHBCI_00885	gene
+EPNDHBCI_00886	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+EPNDHBCI_00886	gene
+EPNDHBCI_00887	CDS	hypothetical protein
+EPNDHBCI_00887	gene
+EPNDHBCI_00888	CDS	rpsI	30S ribosomal protein S9
+EPNDHBCI_00888	gene	rpsI
+EPNDHBCI_00889	CDS	murD	6.3.2.9	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+EPNDHBCI_00889	gene	murD
+EPNDHBCI_00890	CDS	murG	2.4.1.227	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+EPNDHBCI_00890	gene	murG
+EPNDHBCI_00891	CDS	murC	6.3.2.8	UDP-N-acetylmuramate--L-alanine ligase
+EPNDHBCI_00891	gene	murC
+EPNDHBCI_00892	CDS	ddlB	6.3.2.4	D-alanine--D-alanine ligase B
+EPNDHBCI_00892	gene	ddlB
+EPNDHBCI_00893	CDS	divIB	Cell division protein DivIB
+EPNDHBCI_00893	gene	divIB
+EPNDHBCI_00894	CDS	ftsZ	Cell division protein FtsZ
+EPNDHBCI_00894	gene	ftsZ
+EPNDHBCI_00895	CDS	nrdR	Transcriptional repressor NrdR
+EPNDHBCI_00895	gene	nrdR
+EPNDHBCI_00896	CDS	gmhA1	5.3.1.28	Phosphoheptose isomerase 1
+EPNDHBCI_00896	gene	gmhA1
+EPNDHBCI_00897	CDS	gmhB	3.1.3.82	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+EPNDHBCI_00897	gene	gmhB
+EPNDHBCI_00898	CDS	hypothetical protein
+EPNDHBCI_00898	gene
+EPNDHBCI_00899	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+EPNDHBCI_00899	gene	gcdB_1
+EPNDHBCI_00900	CDS	hypothetical protein
+EPNDHBCI_00900	gene
+EPNDHBCI_00901	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+EPNDHBCI_00901	gene	apeA
+EPNDHBCI_00902	CDS	yrrB	TPR repeat-containing protein YrrB
+EPNDHBCI_00902	gene	yrrB
+EPNDHBCI_00903	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+EPNDHBCI_00903	gene	siaM
+EPNDHBCI_00904	CDS	hypothetical protein
+EPNDHBCI_00904	gene
+EPNDHBCI_00905	CDS	hycG	Formate hydrogenlyase subunit 7
+EPNDHBCI_00905	gene	hycG
+EPNDHBCI_00906	CDS	hycD	Formate hydrogenlyase subunit 4
+EPNDHBCI_00906	gene	hycD
+EPNDHBCI_00907	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+EPNDHBCI_00907	gene	mnhA1
+EPNDHBCI_00908	CDS	putative ABC transporter ATP-binding protein
+EPNDHBCI_00908	gene
+EPNDHBCI_00909	CDS	hypothetical protein
+EPNDHBCI_00909	gene
+EPNDHBCI_00910	CDS	trxB	1.8.1.9	Thioredoxin reductase
+EPNDHBCI_00910	gene	trxB
+EPNDHBCI_00911	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+EPNDHBCI_00911	gene	ahpC
+EPNDHBCI_00912	CDS	hypothetical protein
+EPNDHBCI_00912	gene
+EPNDHBCI_00913	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+EPNDHBCI_00913	gene
+EPNDHBCI_00914	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+EPNDHBCI_00914	gene	lpxD
+EPNDHBCI_00915	CDS	hypothetical protein
+EPNDHBCI_00915	gene
+EPNDHBCI_00916	CDS	hypothetical protein
+EPNDHBCI_00916	gene
+EPNDHBCI_00917	CDS	hypothetical protein
+EPNDHBCI_00917	gene
+EPNDHBCI_00918	CDS	hypothetical protein
+EPNDHBCI_00918	gene
+EPNDHBCI_00919	CDS	bamA	Outer membrane protein assembly factor BamA
+EPNDHBCI_00919	gene	bamA
+EPNDHBCI_00920	CDS	hypothetical protein
+EPNDHBCI_00920	gene
+EPNDHBCI_00921	CDS	fliA	RNA polymerase sigma factor FliA
+EPNDHBCI_00921	gene	fliA
+EPNDHBCI_00922	CDS	prn_2	Pertactin autotransporter
+EPNDHBCI_00922	gene	prn_2
+EPNDHBCI_00923	CDS	hypothetical protein
+EPNDHBCI_00923	gene
+EPNDHBCI_00924	CDS	hypothetical protein
+EPNDHBCI_00924	gene
+EPNDHBCI_00925	CDS	hypothetical protein
+EPNDHBCI_00925	gene
+EPNDHBCI_00926	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+EPNDHBCI_00926	gene	fumC
+EPNDHBCI_00927	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+EPNDHBCI_00927	gene	murB_2
+EPNDHBCI_00928	CDS	hypothetical protein
+EPNDHBCI_00928	gene
+EPNDHBCI_00929	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+EPNDHBCI_00929	gene	miaB
+EPNDHBCI_00930	CDS	mutS	DNA mismatch repair protein MutS
+EPNDHBCI_00930	gene	mutS
+EPNDHBCI_00931	CDS	recF_2	DNA replication and repair protein RecF
+EPNDHBCI_00931	gene	recF_2
+EPNDHBCI_00932	CDS	hypothetical protein
+EPNDHBCI_00932	gene
+EPNDHBCI_00933	CDS	rpsB	30S ribosomal protein S2
+EPNDHBCI_00933	gene	rpsB
+EPNDHBCI_00934	CDS	tsf	Elongation factor Ts
+EPNDHBCI_00934	gene	tsf
+EPNDHBCI_00935	CDS	pyrH	2.7.4.22	Uridylate kinase
+EPNDHBCI_00935	gene	pyrH
+EPNDHBCI_00936	CDS	frr	Ribosome-recycling factor
+EPNDHBCI_00936	gene	frr
+EPNDHBCI_00937	CDS	hypothetical protein
+EPNDHBCI_00937	gene
+EPNDHBCI_00938	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+EPNDHBCI_00938	gene	uppS
+EPNDHBCI_00939	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+EPNDHBCI_00939	gene	cdsA
+EPNDHBCI_00940	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+EPNDHBCI_00940	gene	dxr
+EPNDHBCI_00941	CDS	Putative universal stress protein
+EPNDHBCI_00941	gene
+EPNDHBCI_00942	CDS	rnj	3.1.-.-	Ribonuclease J
+EPNDHBCI_00942	gene	rnj
+EPNDHBCI_00943	CDS	hypothetical protein
+EPNDHBCI_00943	gene
+EPNDHBCI_00944	CDS	hypothetical protein
+EPNDHBCI_00944	gene
+EPNDHBCI_00945	CDS	hypothetical protein
+EPNDHBCI_00945	gene
+EPNDHBCI_00946	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+EPNDHBCI_00946	gene	folE
+EPNDHBCI_00947	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+EPNDHBCI_00947	gene	queE
+EPNDHBCI_00948	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+EPNDHBCI_00948	gene	queD
+EPNDHBCI_00949	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+EPNDHBCI_00949	gene	queC
+EPNDHBCI_00950	CDS	hypothetical protein
+EPNDHBCI_00950	gene
+EPNDHBCI_00951	tRNA	tRNA-Ala(cgc)
+EPNDHBCI_00951	gene
+EPNDHBCI_00952	CDS	mutB_1	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+EPNDHBCI_00952	gene	mutB_1
+EPNDHBCI_00953	CDS	scpA_2	5.4.99.2	Methylmalonyl-CoA mutase
+EPNDHBCI_00953	gene	scpA_2
+EPNDHBCI_00954	CDS	mutB_2	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+EPNDHBCI_00954	gene	mutB_2
+EPNDHBCI_00955	CDS	argK	3.6.5.-	GTPase ArgK
+EPNDHBCI_00955	gene	argK
+EPNDHBCI_00956	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+EPNDHBCI_00956	gene	msrA
+EPNDHBCI_00957	CDS	argG_1	6.3.4.5	Argininosuccinate synthase
+EPNDHBCI_00957	gene	argG_1
+EPNDHBCI_00958	CDS	argG_2	6.3.4.5	Argininosuccinate synthase
+EPNDHBCI_00958	gene	argG_2
+EPNDHBCI_00959	CDS	argH	4.3.2.1	Argininosuccinate lyase
+EPNDHBCI_00959	gene	argH
+EPNDHBCI_00960	CDS	hypothetical protein
+EPNDHBCI_00960	gene
+EPNDHBCI_00961	CDS	hypothetical protein
+EPNDHBCI_00961	gene
+EPNDHBCI_00962	CDS	hypothetical protein
+EPNDHBCI_00962	gene
+EPNDHBCI_00963	CDS	ffh	Signal recognition particle protein
+EPNDHBCI_00963	gene	ffh
+EPNDHBCI_00964	CDS	rpsP	30S ribosomal protein S16
+EPNDHBCI_00964	gene	rpsP
+EPNDHBCI_00965	CDS	hypothetical protein
+EPNDHBCI_00965	gene
+EPNDHBCI_00966	CDS	por	1.2.7.1	Pyruvate synthase
+EPNDHBCI_00966	gene	por
+EPNDHBCI_00967	CDS	gltC_2	HTH-type transcriptional regulator GltC
+EPNDHBCI_00967	gene	gltC_2
+EPNDHBCI_00968	CDS	hypothetical protein
+EPNDHBCI_00968	gene
+EPNDHBCI_00969	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+EPNDHBCI_00969	gene	cdaA
+EPNDHBCI_00970	CDS	cdaR	CdaA regulatory protein CdaR
+EPNDHBCI_00970	gene	cdaR
+EPNDHBCI_00971	CDS	cirA_3	Colicin I receptor
+EPNDHBCI_00971	gene	cirA_3
+EPNDHBCI_00972	CDS	hypothetical protein
+EPNDHBCI_00972	gene
+EPNDHBCI_00973	CDS	hypothetical protein
+EPNDHBCI_00973	gene
+EPNDHBCI_00974	CDS	rnjA	3.1.-.-	Ribonuclease J1
+EPNDHBCI_00974	gene	rnjA
+EPNDHBCI_00975	CDS	hypothetical protein
+EPNDHBCI_00975	gene
+EPNDHBCI_00976	CDS	hypothetical protein
+EPNDHBCI_00976	gene
+EPNDHBCI_00977	CDS	hypothetical protein
+EPNDHBCI_00977	gene
+EPNDHBCI_00978	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+EPNDHBCI_00978	gene	mutX
+EPNDHBCI_00979	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+EPNDHBCI_00979	gene	mutY
+EPNDHBCI_00980	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+EPNDHBCI_00980	gene	cpdA_3
+EPNDHBCI_00981	CDS	hypothetical protein
+EPNDHBCI_00981	gene
+EPNDHBCI_00982	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+EPNDHBCI_00982	gene	gyrA
+EPNDHBCI_00983	CDS	cirA_4	Colicin I receptor
+EPNDHBCI_00983	gene	cirA_4
+EPNDHBCI_00984	CDS	hypothetical protein
+EPNDHBCI_00984	gene
+EPNDHBCI_00985	CDS	futA1_3	Iron uptake protein A1
+EPNDHBCI_00985	gene	futA1_3
+EPNDHBCI_00986	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+EPNDHBCI_00986	gene	potA_3
+EPNDHBCI_00987	CDS	phnV_2	Putative 2-aminoethylphosphonate transport system permease protein PhnV
+EPNDHBCI_00987	gene	phnV_2
+EPNDHBCI_00988	CDS	ddpD	putative D,D-dipeptide transport ATP-binding protein DdpD
+EPNDHBCI_00988	gene	ddpD
+EPNDHBCI_00989	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+EPNDHBCI_00989	gene	oppF_2
+EPNDHBCI_00990	CDS	fcuA_3	Ferrichrome receptor FcuA
+EPNDHBCI_00990	gene	fcuA_3
+EPNDHBCI_00991	CDS	fcuA_4	Ferrichrome receptor FcuA
+EPNDHBCI_00991	gene	fcuA_4
+EPNDHBCI_00992	CDS	bepF	Efflux pump periplasmic linker BepF
+EPNDHBCI_00992	gene	bepF
+EPNDHBCI_00993	CDS	bepE	Efflux pump membrane transporter BepE
+EPNDHBCI_00993	gene	bepE
+EPNDHBCI_00994	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+EPNDHBCI_00994	gene	ppaC
+EPNDHBCI_00995	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+EPNDHBCI_00995	gene	pcrA
+EPNDHBCI_00996	CDS	hypothetical protein
+EPNDHBCI_00996	gene
+EPNDHBCI_00997	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+EPNDHBCI_00997	gene	gluD
+EPNDHBCI_00998	CDS	hypothetical protein
+EPNDHBCI_00998	gene
+EPNDHBCI_00999	CDS	hypothetical protein
+EPNDHBCI_00999	gene
+EPNDHBCI_01000	CDS	hypothetical protein
+EPNDHBCI_01000	gene
+EPNDHBCI_01001	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+EPNDHBCI_01001	gene	rluC
+EPNDHBCI_01002	CDS	hypothetical protein
+EPNDHBCI_01002	gene
+EPNDHBCI_01003	CDS	Nucleoid-associated protein
+EPNDHBCI_01003	gene
+EPNDHBCI_01004	CDS	recR	Recombination protein RecR
+EPNDHBCI_01004	gene	recR
+EPNDHBCI_01005	CDS	hypothetical protein
+EPNDHBCI_01005	gene
+EPNDHBCI_01006	CDS	dnaJ_2	Chaperone protein DnaJ
+EPNDHBCI_01006	gene	dnaJ_2
+EPNDHBCI_01007	CDS	dnaK	Chaperone protein DnaK
+EPNDHBCI_01007	gene	dnaK
+EPNDHBCI_01008	CDS	grpE	Protein GrpE
+EPNDHBCI_01008	gene	grpE
+EPNDHBCI_01009	CDS	hrcA	Heat-inducible transcription repressor HrcA
+EPNDHBCI_01009	gene	hrcA
+EPNDHBCI_01010	CDS	hypothetical protein
+EPNDHBCI_01010	gene
+EPNDHBCI_01011	CDS	uvrB	UvrABC system protein B
+EPNDHBCI_01011	gene	uvrB
+EPNDHBCI_01012	CDS	hypothetical protein
+EPNDHBCI_01012	gene
+EPNDHBCI_01013	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+EPNDHBCI_01013	gene	gatB
+EPNDHBCI_01014	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+EPNDHBCI_01014	gene	gatA
+EPNDHBCI_01015	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+EPNDHBCI_01015	gene	gatC
+EPNDHBCI_01016	CDS	ligA	6.5.1.2	DNA ligase
+EPNDHBCI_01016	gene	ligA
+EPNDHBCI_01017	CDS	hypothetical protein
+EPNDHBCI_01017	gene
+EPNDHBCI_01018	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+EPNDHBCI_01018	gene	esiB_2
+EPNDHBCI_01019	CDS	yigZ	IMPACT family member YigZ
+EPNDHBCI_01019	gene	yigZ
+EPNDHBCI_01020	CDS	alsT_4	Amino-acid carrier protein AlsT
+EPNDHBCI_01020	gene	alsT_4
+EPNDHBCI_01021	CDS	orr	5.1.1.12	Ornithine racemase
+EPNDHBCI_01021	gene	orr
+EPNDHBCI_01022	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+EPNDHBCI_01022	gene	frp
+EPNDHBCI_01023	CDS	hypothetical protein
+EPNDHBCI_01023	gene
+EPNDHBCI_01024	CDS	hypothetical protein
+EPNDHBCI_01024	gene
+EPNDHBCI_01025	CDS	hypothetical protein
+EPNDHBCI_01025	gene
+EPNDHBCI_01026	CDS	cirA_5	Colicin I receptor
+EPNDHBCI_01026	gene	cirA_5
+EPNDHBCI_01027	CDS	fepC_2	Ferric enterobactin transport ATP-binding protein FepC
+EPNDHBCI_01027	gene	fepC_2
+EPNDHBCI_01028	CDS	hmuU_2	Hemin transport system permease protein HmuU
+EPNDHBCI_01028	gene	hmuU_2
+EPNDHBCI_01029	CDS	hypothetical protein
+EPNDHBCI_01029	gene
+EPNDHBCI_01030	CDS	hypothetical protein
+EPNDHBCI_01030	gene
+EPNDHBCI_01031	CDS	tuf1	Elongation factor Tu
+EPNDHBCI_01031	gene	tuf1
+EPNDHBCI_01032	CDS	lepA	3.6.5.-	Elongation factor 4
+EPNDHBCI_01032	gene	lepA
+EPNDHBCI_01033	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+EPNDHBCI_01033	gene	hemN
+EPNDHBCI_01034	CDS	alr	5.1.1.1	Alanine racemase
+EPNDHBCI_01034	gene	alr
+EPNDHBCI_01035	tRNA	tRNA-Arg(ccg)
+EPNDHBCI_01035	gene
+EPNDHBCI_01036	tRNA	tRNA-Lys(ctt)
+EPNDHBCI_01036	gene
+EPNDHBCI_01037	CDS	thrC	4.2.3.1	Threonine synthase
+EPNDHBCI_01037	gene	thrC
+EPNDHBCI_01038	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+EPNDHBCI_01038	gene	ydjZ_1
+EPNDHBCI_01039	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+EPNDHBCI_01039	gene	tabA
+EPNDHBCI_01040	CDS	hypothetical protein
+EPNDHBCI_01040	gene
+EPNDHBCI_01041	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+EPNDHBCI_01041	gene	ddpA_1
+EPNDHBCI_01042	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+EPNDHBCI_01042	gene	tyrS
+EPNDHBCI_01043	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+EPNDHBCI_01043	gene	gloA
+EPNDHBCI_01044	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+EPNDHBCI_01044	gene	tcdA
+EPNDHBCI_01045	CDS	hypothetical protein
+EPNDHBCI_01045	gene
+EPNDHBCI_01046	CDS	hypothetical protein
+EPNDHBCI_01046	gene
+EPNDHBCI_01047	CDS	hypothetical protein
+EPNDHBCI_01047	gene
+EPNDHBCI_01048	CDS	asd	1.2.1.11	Aspartate-semialdehyde dehydrogenase
+EPNDHBCI_01048	gene	asd
+EPNDHBCI_01049	CDS	dapB	1.17.1.8	4-hydroxy-tetrahydrodipicolinate reductase
+EPNDHBCI_01049	gene	dapB
+EPNDHBCI_01050	CDS	recN	DNA repair protein RecN
+EPNDHBCI_01050	gene	recN
+EPNDHBCI_01051	CDS	argR	Arginine repressor
+EPNDHBCI_01051	gene	argR
+EPNDHBCI_01052	CDS	nadK	2.7.1.23	NAD kinase
+EPNDHBCI_01052	gene	nadK
+EPNDHBCI_01053	CDS	tlyA	Hemolysin A
+EPNDHBCI_01053	gene	tlyA
+EPNDHBCI_01054	CDS	2.5.1.10	Farnesyl diphosphate synthase
+EPNDHBCI_01054	gene
+EPNDHBCI_01055	CDS	hypothetical protein
+EPNDHBCI_01055	gene
+EPNDHBCI_01056	CDS	hypothetical protein
+EPNDHBCI_01056	gene
+EPNDHBCI_01057	CDS	mdtE	Multidrug resistance protein MdtE
+EPNDHBCI_01057	gene	mdtE
+EPNDHBCI_01058	CDS	hypothetical protein
+EPNDHBCI_01058	gene
+EPNDHBCI_01059	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+EPNDHBCI_01059	gene	truA_1
+EPNDHBCI_01060	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+EPNDHBCI_01060	gene	ecfT_2
+EPNDHBCI_01061	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+EPNDHBCI_01061	gene	ecfA2_2
+EPNDHBCI_01062	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+EPNDHBCI_01062	gene	ecfA1_2
+EPNDHBCI_01063	CDS	hypothetical protein
+EPNDHBCI_01063	gene
+EPNDHBCI_01064	CDS	yvqK	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+EPNDHBCI_01064	gene	yvqK
+EPNDHBCI_01065	CDS	ndkA	2.7.4.6	Nucleoside diphosphate kinase
+EPNDHBCI_01065	gene	ndkA
+EPNDHBCI_01066	CDS	htpX_1	3.4.24.-	Protease HtpX 
+EPNDHBCI_01066	gene	htpX_1
+EPNDHBCI_01067	tRNA	tRNA-Pro(ggg)
+EPNDHBCI_01067	gene
+EPNDHBCI_01068	CDS	thrB	2.7.1.39	Homoserine kinase
+EPNDHBCI_01068	gene	thrB
+EPNDHBCI_01069	CDS	hom	1.1.1.3	Homoserine dehydrogenase
+EPNDHBCI_01069	gene	hom
+EPNDHBCI_01070	CDS	hypothetical protein
+EPNDHBCI_01070	gene
+EPNDHBCI_01071	CDS	fepB	Ferrienterobactin-binding periplasmic protein
+EPNDHBCI_01071	gene	fepB
+EPNDHBCI_01072	CDS	fcuA_5	Ferrichrome receptor FcuA
+EPNDHBCI_01072	gene	fcuA_5
+EPNDHBCI_01073	CDS	hadI_2	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+EPNDHBCI_01073	gene	hadI_2
+EPNDHBCI_01074	CDS	hypothetical protein
+EPNDHBCI_01074	gene
+EPNDHBCI_01075	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+EPNDHBCI_01075	gene	arnT_1
+EPNDHBCI_01076	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+EPNDHBCI_01076	gene	arnT_2
+EPNDHBCI_01077	CDS	hypothetical protein
+EPNDHBCI_01077	gene
+EPNDHBCI_01078	CDS	hypothetical protein
+EPNDHBCI_01078	gene
+EPNDHBCI_01079	CDS	hypothetical protein
+EPNDHBCI_01079	gene
+EPNDHBCI_01080	CDS	rpsR	30S ribosomal protein S18
+EPNDHBCI_01080	gene	rpsR
+EPNDHBCI_01081	CDS	ssb	Single-stranded DNA-binding protein
+EPNDHBCI_01081	gene	ssb
+EPNDHBCI_01082	CDS	hypothetical protein
+EPNDHBCI_01082	gene
+EPNDHBCI_01083	CDS	rpmB	50S ribosomal protein L28
+EPNDHBCI_01083	gene	rpmB
+EPNDHBCI_01084	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+EPNDHBCI_01084	gene	recG
+EPNDHBCI_01085	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+EPNDHBCI_01085	gene	guaB_2
+EPNDHBCI_01086	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+EPNDHBCI_01086	gene	tagA
+EPNDHBCI_01087	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+EPNDHBCI_01087	gene	psd
+EPNDHBCI_01088	CDS	hypothetical protein
+EPNDHBCI_01088	gene
+EPNDHBCI_01089	CDS	hypothetical protein
+EPNDHBCI_01089	gene
+EPNDHBCI_01090	CDS	hypothetical protein
+EPNDHBCI_01090	gene
+EPNDHBCI_01091	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+EPNDHBCI_01091	gene	pfkA
+EPNDHBCI_01092	CDS	gumD	2.7.8.31	UDP-glucose:undecaprenyl-phosphate glucose-1-phosphate transferase
+EPNDHBCI_01092	gene	gumD
+EPNDHBCI_01093	CDS	epsF	2.4.-.-	Putative glycosyltransferase EpsF
+EPNDHBCI_01093	gene	epsF
+EPNDHBCI_01094	CDS	hypothetical protein
+EPNDHBCI_01094	gene
+EPNDHBCI_01095	CDS	hypothetical protein
+EPNDHBCI_01095	gene
+EPNDHBCI_01096	CDS	hypothetical protein
+EPNDHBCI_01096	gene
+EPNDHBCI_01097	CDS	fieF	Ferrous-iron efflux pump FieF
+EPNDHBCI_01097	gene	fieF
+EPNDHBCI_01098	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+EPNDHBCI_01098	gene	pgdS
+EPNDHBCI_01099	CDS	3.5.1.111	2-oxoglutaramate amidase
+EPNDHBCI_01099	gene
+EPNDHBCI_01100	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+EPNDHBCI_01100	gene	alaS
+EPNDHBCI_01101	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+EPNDHBCI_01101	gene	ftnA
+EPNDHBCI_01102	CDS	hypothetical protein
+EPNDHBCI_01102	gene
+EPNDHBCI_01103	CDS	hypothetical protein
+EPNDHBCI_01103	gene
+EPNDHBCI_01104	CDS	hypothetical protein
+EPNDHBCI_01104	gene
+EPNDHBCI_01105	CDS	hypothetical protein
+EPNDHBCI_01105	gene
+EPNDHBCI_01106	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+EPNDHBCI_01106	gene	yknY
+EPNDHBCI_01107	CDS	macB	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+EPNDHBCI_01107	gene	macB
+EPNDHBCI_01108	CDS	hypothetical protein
+EPNDHBCI_01108	gene
+EPNDHBCI_01109	CDS	hypothetical protein
+EPNDHBCI_01109	gene
+EPNDHBCI_01110	CDS	btuB_3	Vitamin B12 transporter BtuB
+EPNDHBCI_01110	gene	btuB_3
+EPNDHBCI_01111	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+EPNDHBCI_01111	gene	oppF_3
+EPNDHBCI_01112	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+EPNDHBCI_01112	gene	oppD_2
+EPNDHBCI_01113	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+EPNDHBCI_01113	gene	ddpA_2
+EPNDHBCI_01114	CDS	gsiD	Glutathione transport system permease protein GsiD
+EPNDHBCI_01114	gene	gsiD
+EPNDHBCI_01115	CDS	pyrC	3.5.2.3	Dihydroorotase
+EPNDHBCI_01115	gene	pyrC
+EPNDHBCI_01116	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+EPNDHBCI_01116	gene	pyrB
+EPNDHBCI_01117	CDS	recF_3	DNA replication and repair protein RecF
+EPNDHBCI_01117	gene	recF_3
+EPNDHBCI_01118	CDS	ybaK	4.2.-.-	Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+EPNDHBCI_01118	gene	ybaK
+EPNDHBCI_01119	tRNA	tRNA-Leu(taa)
+EPNDHBCI_01119	gene
+EPNDHBCI_01120	tRNA	tRNA-Cys(gca)
+EPNDHBCI_01120	gene
+EPNDHBCI_01121	tRNA	tRNA-Gly(gcc)
+EPNDHBCI_01121	gene
+EPNDHBCI_01122	tRNA	tRNA-Asp(gtc)
+EPNDHBCI_01122	gene
+EPNDHBCI_01123	tRNA	tRNA-Val(gac)
+EPNDHBCI_01123	gene
+EPNDHBCI_01124	CDS	hypothetical protein
+EPNDHBCI_01124	gene
+EPNDHBCI_01125	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+EPNDHBCI_01125	gene	upp
+EPNDHBCI_01126	CDS	hypothetical protein
+EPNDHBCI_01126	gene
+EPNDHBCI_01127	CDS	typA	GTP-binding protein TypA/BipA
+EPNDHBCI_01127	gene	typA
+EPNDHBCI_01128	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+EPNDHBCI_01128	gene	teaD
+EPNDHBCI_01129	CDS	Putative universal stress protein
+EPNDHBCI_01129	gene
+EPNDHBCI_01130	CDS	Putative universal stress protein
+EPNDHBCI_01130	gene
+EPNDHBCI_01131	CDS	hypothetical protein
+EPNDHBCI_01131	gene
+EPNDHBCI_01132	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+EPNDHBCI_01132	gene	mleN_2
+EPNDHBCI_01133	CDS	mntP	putative manganese efflux pump MntP
+EPNDHBCI_01133	gene	mntP
+EPNDHBCI_01134	CDS	hypothetical protein
+EPNDHBCI_01134	gene
+EPNDHBCI_01135	CDS	hypothetical protein
+EPNDHBCI_01135	gene
+EPNDHBCI_01136	CDS	murE	6.3.2.13	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase
+EPNDHBCI_01136	gene	murE
+EPNDHBCI_01137	CDS	ftsL_1	Cell division protein FtsL
+EPNDHBCI_01137	gene	ftsL_1
+EPNDHBCI_01138	CDS	rsmH	2.1.1.199	Ribosomal RNA small subunit methyltransferase H
+EPNDHBCI_01138	gene	rsmH
+EPNDHBCI_01139	CDS	mraZ	Transcriptional regulator MraZ
+EPNDHBCI_01139	gene	mraZ
+EPNDHBCI_01140	CDS	gltX	6.1.1.17	Glutamate--tRNA ligase
+EPNDHBCI_01140	gene	gltX
+EPNDHBCI_01141	CDS	hypothetical protein
+EPNDHBCI_01141	gene
+EPNDHBCI_01142	CDS	hypothetical protein
+EPNDHBCI_01142	gene
+EPNDHBCI_01143	CDS	hypothetical protein
+EPNDHBCI_01143	gene
+EPNDHBCI_01144	CDS	hypothetical protein
+EPNDHBCI_01144	gene
+EPNDHBCI_01145	CDS	hypothetical protein
+EPNDHBCI_01145	gene
+EPNDHBCI_01146	CDS	hypothetical protein
+EPNDHBCI_01146	gene
+EPNDHBCI_01147	CDS	comEA	ComE operon protein 1
+EPNDHBCI_01147	gene	comEA
+EPNDHBCI_01148	CDS	hypothetical protein
+EPNDHBCI_01148	gene
+EPNDHBCI_01149	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+EPNDHBCI_01149	gene	coaD
+EPNDHBCI_01150	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+EPNDHBCI_01150	gene	rsmD
+EPNDHBCI_01151	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+EPNDHBCI_01151	gene	gpsA
+EPNDHBCI_01152	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+EPNDHBCI_01152	gene	plsY
+EPNDHBCI_01153	CDS	der	GTPase Der
+EPNDHBCI_01153	gene	der
+EPNDHBCI_01154	CDS	hypothetical protein
+EPNDHBCI_01154	gene
+EPNDHBCI_01155	CDS	Barstar
+EPNDHBCI_01155	gene
+EPNDHBCI_01156	CDS	3.1.27.-	Ribonuclease
+EPNDHBCI_01156	gene
+EPNDHBCI_01157	CDS	gltC_3	HTH-type transcriptional regulator GltC
+EPNDHBCI_01157	gene	gltC_3
+EPNDHBCI_01158	CDS	tal	2.2.1.2	Transaldolase
+EPNDHBCI_01158	gene	tal
+EPNDHBCI_01159	CDS	hypothetical protein
+EPNDHBCI_01159	gene
+EPNDHBCI_01160	CDS	hypothetical protein
+EPNDHBCI_01160	gene
+EPNDHBCI_01161	CDS	hypothetical protein
+EPNDHBCI_01161	gene
+EPNDHBCI_01162	CDS	yijE	putative cystine transporter YijE
+EPNDHBCI_01162	gene	yijE
+EPNDHBCI_01163	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+EPNDHBCI_01163	gene	yidA_1
+EPNDHBCI_01164	CDS	5.1.3.2	UDP-glucose 4-epimerase
+EPNDHBCI_01164	gene
+EPNDHBCI_01165	CDS	srrA	Transcriptional regulatory protein SrrA
+EPNDHBCI_01165	gene	srrA
+EPNDHBCI_01166	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+EPNDHBCI_01166	gene	exoA
+EPNDHBCI_01167	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+EPNDHBCI_01167	gene	nifD_1
+EPNDHBCI_01168	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+EPNDHBCI_01168	gene	nifD_2
+EPNDHBCI_01169	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+EPNDHBCI_01169	gene	nifH1
+EPNDHBCI_01170	CDS	hypothetical protein
+EPNDHBCI_01170	gene
+EPNDHBCI_01171	CDS	Heme uptake protein MmpL11
+EPNDHBCI_01171	gene
+EPNDHBCI_01172	CDS	hypothetical protein
+EPNDHBCI_01172	gene
+EPNDHBCI_01173	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+EPNDHBCI_01173	gene	cadA
+EPNDHBCI_01174	CDS	hypothetical protein
+EPNDHBCI_01174	gene
+EPNDHBCI_01175	CDS	hypothetical protein
+EPNDHBCI_01175	gene
+EPNDHBCI_01176	CDS	hypothetical protein
+EPNDHBCI_01176	gene
+EPNDHBCI_01177	CDS	gsiC	Glutathione transport system permease protein GsiC
+EPNDHBCI_01177	gene	gsiC
+EPNDHBCI_01178	CDS	hypothetical protein
+EPNDHBCI_01178	gene
+EPNDHBCI_01179	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+EPNDHBCI_01179	gene	livF
+EPNDHBCI_01180	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+EPNDHBCI_01180	gene	opuBA_2
+EPNDHBCI_01181	CDS	hypothetical protein
+EPNDHBCI_01181	gene
+EPNDHBCI_01182	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+EPNDHBCI_01182	gene	kdsD
+EPNDHBCI_01183	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+EPNDHBCI_01183	gene	kdsA
+EPNDHBCI_01184	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+EPNDHBCI_01184	gene	kdsB
+EPNDHBCI_01185	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+EPNDHBCI_01185	gene	lpxK
+EPNDHBCI_01186	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+EPNDHBCI_01186	gene	waaA
+EPNDHBCI_01187	CDS	hypothetical protein
+EPNDHBCI_01187	gene
+EPNDHBCI_01188	CDS	hypothetical protein
+EPNDHBCI_01188	gene
+EPNDHBCI_01189	CDS	hypothetical protein
+EPNDHBCI_01189	gene
+EPNDHBCI_01190	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+EPNDHBCI_01190	gene	dctM
+EPNDHBCI_01191	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+EPNDHBCI_01191	gene	dagK
+EPNDHBCI_01192	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+EPNDHBCI_01192	gene	pitA
+EPNDHBCI_01193	CDS	hypothetical protein
+EPNDHBCI_01193	gene
+EPNDHBCI_01194	CDS	rbr	Rubrerythrin
+EPNDHBCI_01194	gene	rbr
+EPNDHBCI_01195	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+EPNDHBCI_01195	gene	fpgS
+EPNDHBCI_01196	CDS	valS	6.1.1.9	Valine--tRNA ligase
+EPNDHBCI_01196	gene	valS
+EPNDHBCI_01197	CDS	3.6.-.-	putative GTPase
+EPNDHBCI_01197	gene
+EPNDHBCI_01198	CDS	scpA_3	5.4.99.2	Methylmalonyl-CoA mutase
+EPNDHBCI_01198	gene	scpA_3
+EPNDHBCI_01199	CDS	mutB_3	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+EPNDHBCI_01199	gene	mutB_3
+EPNDHBCI_01200	CDS	cat1	2.8.3.-	Succinyl-CoA:coenzyme A transferase
+EPNDHBCI_01200	gene	cat1
+EPNDHBCI_01201	CDS	hypothetical protein
+EPNDHBCI_01201	gene
+EPNDHBCI_01202	CDS	exbB_3	Biopolymer transport protein ExbB
+EPNDHBCI_01202	gene	exbB_3
+EPNDHBCI_01203	CDS	apbE	2.7.1.180	FAD:protein FMN transferase
+EPNDHBCI_01203	gene	apbE
+EPNDHBCI_01204	CDS	hypothetical protein
+EPNDHBCI_01204	gene
+EPNDHBCI_01205	CDS	hypothetical protein
+EPNDHBCI_01205	gene
+EPNDHBCI_01206	CDS	hypothetical protein
+EPNDHBCI_01206	gene
+EPNDHBCI_01207	CDS	hypothetical protein
+EPNDHBCI_01207	gene
+EPNDHBCI_01208	CDS	hypothetical protein
+EPNDHBCI_01208	gene
+EPNDHBCI_01209	CDS	mta	HTH-type transcriptional activator mta
+EPNDHBCI_01209	gene	mta
+EPNDHBCI_01210	CDS	hypothetical protein
+EPNDHBCI_01210	gene
+EPNDHBCI_01211	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+EPNDHBCI_01211	gene	yfbR
+EPNDHBCI_01212	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+EPNDHBCI_01212	gene	thiD
+EPNDHBCI_01213	CDS	hypothetical protein
+EPNDHBCI_01213	gene
+EPNDHBCI_01214	CDS	hypothetical protein
+EPNDHBCI_01214	gene
+EPNDHBCI_01215	CDS	hypothetical protein
+EPNDHBCI_01215	gene
+EPNDHBCI_01216	CDS	hypothetical protein
+EPNDHBCI_01216	gene
+EPNDHBCI_01217	CDS	gmk	2.7.4.8	Guanylate kinase
+EPNDHBCI_01217	gene	gmk
+EPNDHBCI_01218	CDS	rpoZ	2.7.7.6	DNA-directed RNA polymerase subunit omega
+EPNDHBCI_01218	gene	rpoZ
+EPNDHBCI_01219	CDS	coaBC	Coenzyme A biosynthesis bifunctional protein CoaBC
+EPNDHBCI_01219	gene	coaBC
+EPNDHBCI_01220	CDS	metK	2.5.1.6	S-adenosylmethionine synthase
+EPNDHBCI_01220	gene	metK
+EPNDHBCI_01221	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+EPNDHBCI_01221	gene	gcdB_2
+EPNDHBCI_01222	CDS	hypothetical protein
+EPNDHBCI_01222	gene
+EPNDHBCI_01223	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+EPNDHBCI_01223	gene	sdcS_2
+EPNDHBCI_01224	CDS	panT	Pantothenic acid transporter PanT
+EPNDHBCI_01224	gene	panT
+EPNDHBCI_01225	CDS	hypothetical protein
+EPNDHBCI_01225	gene
+EPNDHBCI_01226	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+EPNDHBCI_01226	gene	bepA
+EPNDHBCI_01227	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+EPNDHBCI_01227	gene	dacB
+EPNDHBCI_01228	CDS	ftsL_2	Cell division protein FtsL
+EPNDHBCI_01228	gene	ftsL_2
+EPNDHBCI_01229	CDS	yugI	General stress protein 13
+EPNDHBCI_01229	gene	yugI
+EPNDHBCI_01230	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+EPNDHBCI_01230	gene	pilQ
+EPNDHBCI_01231	CDS	hypothetical protein
+EPNDHBCI_01231	gene
+EPNDHBCI_01232	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+EPNDHBCI_01232	gene	pgi
+EPNDHBCI_01233	CDS	hypothetical protein
+EPNDHBCI_01233	gene
+EPNDHBCI_01234	CDS	hypothetical protein
+EPNDHBCI_01234	gene
+EPNDHBCI_01235	CDS	ytrE	ABC transporter ATP-binding protein YtrE
+EPNDHBCI_01235	gene	ytrE
+EPNDHBCI_01236	CDS	hypothetical protein
+EPNDHBCI_01236	gene
+EPNDHBCI_01237	CDS	hypothetical protein
+EPNDHBCI_01237	gene
+EPNDHBCI_01238	CDS	hypothetical protein
+EPNDHBCI_01238	gene
+EPNDHBCI_01239	CDS	hypothetical protein
+EPNDHBCI_01239	gene
+EPNDHBCI_01240	CDS	fecE	Fe(3+) dicitrate transport ATP-binding protein FecE
+EPNDHBCI_01240	gene	fecE
+EPNDHBCI_01241	CDS	hmuU_3	Hemin transport system permease protein HmuU
+EPNDHBCI_01241	gene	hmuU_3
+EPNDHBCI_01242	CDS	yhfQ_2	Putative ABC transporter substrate-binding lipoprotein YhfQ
+EPNDHBCI_01242	gene	yhfQ_2
+EPNDHBCI_01243	CDS	hypothetical protein
+EPNDHBCI_01243	gene
+EPNDHBCI_01244	CDS	tpd	34 kDa membrane antigen
+EPNDHBCI_01244	gene	tpd
+EPNDHBCI_01245	CDS	efeU	Ferrous iron permease EfeU
+EPNDHBCI_01245	gene	efeU
+EPNDHBCI_01246	CDS	hypothetical protein
+EPNDHBCI_01246	gene
+EPNDHBCI_01247	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+EPNDHBCI_01247	gene	cobT_1
+EPNDHBCI_01248	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+EPNDHBCI_01248	gene	cobT_2
+EPNDHBCI_01249	CDS	hypothetical protein
+EPNDHBCI_01249	gene
+EPNDHBCI_01250	CDS	hypothetical protein
+EPNDHBCI_01250	gene
+EPNDHBCI_01251	CDS	butA	1.1.1.304	Diacetyl reductase [(S)-acetoin forming]
+EPNDHBCI_01251	gene	butA
+EPNDHBCI_01252	CDS	hypothetical protein
+EPNDHBCI_01252	gene
+EPNDHBCI_01253	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+EPNDHBCI_01253	gene	ghrB
+EPNDHBCI_01254	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+EPNDHBCI_01254	gene	lysN
+EPNDHBCI_01255	CDS	hypothetical protein
+EPNDHBCI_01255	gene
+EPNDHBCI_01256	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+EPNDHBCI_01256	gene	mkl
+EPNDHBCI_01257	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+EPNDHBCI_01257	gene	mlaE
+EPNDHBCI_01258	CDS	hypothetical protein
+EPNDHBCI_01258	gene
+EPNDHBCI_01259	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+EPNDHBCI_01259	gene	znuB
+EPNDHBCI_01260	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+EPNDHBCI_01260	gene	znuC_2
+EPNDHBCI_01261	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+EPNDHBCI_01261	gene	znuA
+EPNDHBCI_01262	CDS	hypothetical protein
+EPNDHBCI_01262	gene
+EPNDHBCI_01263	CDS	perR_2	Transcriptional regulator PerR
+EPNDHBCI_01263	gene	perR_2
+EPNDHBCI_01264	CDS	udp	2.4.2.3	Uridine phosphorylase
+EPNDHBCI_01264	gene	udp
+EPNDHBCI_01265	CDS	nfo	3.1.21.2	putative endonuclease 4
+EPNDHBCI_01265	gene	nfo
+EPNDHBCI_01266	CDS	hypothetical protein
+EPNDHBCI_01266	gene
+EPNDHBCI_01267	CDS	sbcD	Nuclease SbcCD subunit D
+EPNDHBCI_01267	gene	sbcD
+EPNDHBCI_01268	tRNA	tRNA-Cys(gca)
+EPNDHBCI_01268	gene
+EPNDHBCI_01269	CDS	hypothetical protein
+EPNDHBCI_01269	gene
+EPNDHBCI_01270	CDS	tufA	Elongation factor Tu-A
+EPNDHBCI_01270	gene	tufA
+EPNDHBCI_01271	tRNA	tRNA-Met(cat)
+EPNDHBCI_01271	gene
+EPNDHBCI_01272	tRNA	tRNA-Thr(ggt)
+EPNDHBCI_01272	gene
+EPNDHBCI_01273	tRNA	tRNA-Met(cat)
+EPNDHBCI_01273	gene
+EPNDHBCI_01274	tRNA	tRNA-Tyr(gta)
+EPNDHBCI_01274	gene
+EPNDHBCI_01275	tRNA	tRNA-Thr(tgt)
+EPNDHBCI_01275	gene
+EPNDHBCI_01276	CDS	hypothetical protein
+EPNDHBCI_01276	gene
+EPNDHBCI_01277	CDS	hypothetical protein
+EPNDHBCI_01277	gene
+EPNDHBCI_01278	CDS	hypothetical protein
+EPNDHBCI_01278	gene
+EPNDHBCI_01279	CDS	vanW	Vancomycin B-type resistance protein VanW
+EPNDHBCI_01279	gene	vanW
+EPNDHBCI_01280	CDS	hypothetical protein
+EPNDHBCI_01280	gene
+EPNDHBCI_01281	CDS	hypothetical protein
+EPNDHBCI_01281	gene
+EPNDHBCI_01282	CDS	hypothetical protein
+EPNDHBCI_01282	gene
+EPNDHBCI_01283	CDS	tfdR	HTH-type transcriptional regulator TdfR
+EPNDHBCI_01283	gene	tfdR
+EPNDHBCI_01284	CDS	eptC_3	2.7.-.-	Phosphoethanolamine transferase EptC
+EPNDHBCI_01284	gene	eptC_3
+EPNDHBCI_01285	CDS	hypothetical protein
+EPNDHBCI_01285	gene
+EPNDHBCI_01286	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+EPNDHBCI_01286	gene	nrdZ
+EPNDHBCI_01287	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+EPNDHBCI_01287	gene	ldhB_2
+EPNDHBCI_01288	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+EPNDHBCI_01288	gene	purA
+EPNDHBCI_01289	tRNA	tRNA-Gly(ccc)
+EPNDHBCI_01289	gene
+EPNDHBCI_01290	CDS	hypothetical protein
+EPNDHBCI_01290	gene
+EPNDHBCI_01291	CDS	yjiG	Inner membrane protein YjiG
+EPNDHBCI_01291	gene	yjiG
+EPNDHBCI_01292	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+EPNDHBCI_01292	gene	yxeP
+EPNDHBCI_01293	CDS	hypothetical protein
+EPNDHBCI_01293	gene
+EPNDHBCI_01294	CDS	dppB	Dipeptide transport system permease protein DppB
+EPNDHBCI_01294	gene	dppB
+EPNDHBCI_01295	CDS	oppC	Oligopeptide transport system permease protein OppC
+EPNDHBCI_01295	gene	oppC
+EPNDHBCI_01296	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+EPNDHBCI_01296	gene	oppD_3
+EPNDHBCI_01297	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+EPNDHBCI_01297	gene	nikE
+EPNDHBCI_01298	CDS	regX3	Sensory transduction protein regX3
+EPNDHBCI_01298	gene	regX3
+EPNDHBCI_01299	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+EPNDHBCI_01299	gene	tag
+EPNDHBCI_01300	CDS	hypothetical protein
+EPNDHBCI_01300	gene
+EPNDHBCI_01301	CDS	Leu/Ile/Val-binding protein 
+EPNDHBCI_01301	gene
+EPNDHBCI_01302	CDS	ansB	3.5.1.1	L-asparaginase 2
+EPNDHBCI_01302	gene	ansB
+EPNDHBCI_01303	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+EPNDHBCI_01303	gene	yrrK
+EPNDHBCI_01304	CDS	hypothetical protein
+EPNDHBCI_01304	gene
+EPNDHBCI_01305	CDS	yhaO	putative metallophosphoesterase YhaO
+EPNDHBCI_01305	gene	yhaO
+EPNDHBCI_01306	CDS	hypothetical protein
+EPNDHBCI_01306	gene
+EPNDHBCI_01307	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+EPNDHBCI_01307	gene	trmFO
+EPNDHBCI_01308	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+EPNDHBCI_01308	gene	hslV
+EPNDHBCI_01309	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+EPNDHBCI_01309	gene	clpY
+EPNDHBCI_01310	CDS	eatA	3.4.21.-	Serine protease EatA
+EPNDHBCI_01310	gene	eatA
+EPNDHBCI_01311	CDS	hypothetical protein
+EPNDHBCI_01311	gene
+EPNDHBCI_01312	CDS	hycE	Formate hydrogenlyase subunit 5
+EPNDHBCI_01312	gene	hycE
+EPNDHBCI_01313	CDS	nuoI	1.6.5.11	NADH-quinone oxidoreductase subunit I
+EPNDHBCI_01313	gene	nuoI
+EPNDHBCI_01314	CDS	hypA	hydrogenase nickel incorporation protein HypA
+EPNDHBCI_01314	gene	hypA
+EPNDHBCI_01315	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+EPNDHBCI_01315	gene	hypB
+EPNDHBCI_01316	CDS	hypothetical protein
+EPNDHBCI_01316	gene
+EPNDHBCI_01317	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+EPNDHBCI_01317	gene	bioF
+EPNDHBCI_01318	CDS	hypothetical protein
+EPNDHBCI_01318	gene
+EPNDHBCI_01319	CDS	hypothetical protein
+EPNDHBCI_01319	gene
+EPNDHBCI_01320	CDS	3.4.11.-	putative aminopeptidase
+EPNDHBCI_01320	gene
+EPNDHBCI_01321	tmRNA	ssrA	transfer-messenger RNA, SsrA
+EPNDHBCI_01321	gene	ssrA
+EPNDHBCI_01322	CDS	trxA_3	Thioredoxin
+EPNDHBCI_01322	gene	trxA_3
+EPNDHBCI_01323	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+EPNDHBCI_01323	gene	thiM
+EPNDHBCI_01324	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+EPNDHBCI_01324	gene	thiE
+EPNDHBCI_01325	CDS	fhaC	Filamentous hemagglutinin transporter protein FhaC
+EPNDHBCI_01325	gene	fhaC
+EPNDHBCI_01326	CDS	hypothetical protein
+EPNDHBCI_01326	gene
+EPNDHBCI_01327	CDS	hypothetical protein
+EPNDHBCI_01327	gene
+EPNDHBCI_01328	CDS	hypothetical protein
+EPNDHBCI_01328	gene
+EPNDHBCI_01329	CDS	pilE	Fimbrial protein
+EPNDHBCI_01329	gene	pilE
+EPNDHBCI_01330	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+EPNDHBCI_01330	gene	trpB
+EPNDHBCI_01331	CDS	trpA	4.2.1.20	Tryptophan synthase alpha chain
+EPNDHBCI_01331	gene	trpA
+EPNDHBCI_01332	CDS	rplM	50S ribosomal protein L13
+EPNDHBCI_01332	gene	rplM
+EPNDHBCI_01333	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+EPNDHBCI_01333	gene	ftsH
+EPNDHBCI_01334	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+EPNDHBCI_01334	gene	hpt
+EPNDHBCI_01335	CDS	hypothetical protein
+EPNDHBCI_01335	gene
+EPNDHBCI_01336	CDS	hypothetical protein
+EPNDHBCI_01336	gene
+EPNDHBCI_01337	CDS	hypothetical protein
+EPNDHBCI_01337	gene
+EPNDHBCI_01338	CDS	hypothetical protein
+EPNDHBCI_01338	gene
+EPNDHBCI_01339	tRNA	tRNA-Ala(ggc)
+EPNDHBCI_01339	gene
+EPNDHBCI_01340	CDS	fcuA_6	Ferrichrome receptor FcuA
+EPNDHBCI_01340	gene	fcuA_6
+EPNDHBCI_01341	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+EPNDHBCI_01341	gene	nrnA
+EPNDHBCI_01342	CDS	rbfA	Ribosome-binding factor A
+EPNDHBCI_01342	gene	rbfA
+EPNDHBCI_01343	CDS	infB	Translation initiation factor IF-2
+EPNDHBCI_01343	gene	infB
+EPNDHBCI_01344	CDS	hypothetical protein
+EPNDHBCI_01344	gene
+EPNDHBCI_01345	CDS	rd	1.-.-.-	Rubredoxin
+EPNDHBCI_01345	gene	rd
+EPNDHBCI_01346	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+EPNDHBCI_01346	gene	dfx
+EPNDHBCI_01347	CDS	cfiA	6.4.1.7	2-oxoglutarate carboxylase large subunit
+EPNDHBCI_01347	gene	cfiA
+EPNDHBCI_01348	tRNA	tRNA-Gly(gcc)
+EPNDHBCI_01348	gene
+EPNDHBCI_01349	tRNA	tRNA-Asn(gtt)
+EPNDHBCI_01349	gene
+EPNDHBCI_01350	tRNA	tRNA-Gln(ctg)
+EPNDHBCI_01350	gene
+EPNDHBCI_01351	tRNA	tRNA-Lys(ttt)
+EPNDHBCI_01351	gene
+EPNDHBCI_01352	tRNA	tRNA-Glu(ttc)
+EPNDHBCI_01352	gene
+EPNDHBCI_01353	tRNA	tRNA-Val(tac)
+EPNDHBCI_01353	gene
+EPNDHBCI_01354	tRNA	tRNA-Asp(gtc)
+EPNDHBCI_01354	gene
+EPNDHBCI_01355	tRNA	tRNA-Phe(gaa)
+EPNDHBCI_01355	gene
+EPNDHBCI_01356	tRNA	tRNA-Leu(gag)
+EPNDHBCI_01356	gene
+EPNDHBCI_01357	tRNA	tRNA-Leu(cag)
+EPNDHBCI_01357	gene
+EPNDHBCI_01358	CDS	ktrB	Ktr system potassium uptake protein B
+EPNDHBCI_01358	gene	ktrB
+EPNDHBCI_01359	CDS	ktrA	Ktr system potassium uptake protein A
+EPNDHBCI_01359	gene	ktrA
+EPNDHBCI_01360	CDS	3.1.-.-	Putative esterase
+EPNDHBCI_01360	gene
+EPNDHBCI_01361	CDS	hypothetical protein
+EPNDHBCI_01361	gene
+EPNDHBCI_01362	CDS	patA	2.6.1.-	Putative N-acetyl-LL-diaminopimelate aminotransferase
+EPNDHBCI_01362	gene	patA
+EPNDHBCI_01363	CDS	Flavodoxin
+EPNDHBCI_01363	gene
+EPNDHBCI_01364	CDS	Flavodoxin
+EPNDHBCI_01364	gene
+EPNDHBCI_01365	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+EPNDHBCI_01365	gene	thrZ
+EPNDHBCI_01366	CDS	hypothetical protein
+EPNDHBCI_01366	gene
+EPNDHBCI_01367	CDS	hypothetical protein
+EPNDHBCI_01367	gene
+EPNDHBCI_01368	CDS	hypothetical protein
+EPNDHBCI_01368	gene
+EPNDHBCI_01369	CDS	rodA	putative FtsW-like protein
+EPNDHBCI_01369	gene	rodA
+EPNDHBCI_01370	CDS	sdcS_3	Sodium-dependent dicarboxylate transporter SdcS
+EPNDHBCI_01370	gene	sdcS_3
+EPNDHBCI_01371	CDS	hypothetical protein
+EPNDHBCI_01371	gene
+EPNDHBCI_01372	CDS	hypothetical protein
+EPNDHBCI_01372	gene
+EPNDHBCI_01373	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+EPNDHBCI_01373	gene	tsaB
+EPNDHBCI_01374	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+EPNDHBCI_01374	gene	tsaE
+EPNDHBCI_01375	CDS	hypothetical protein
+EPNDHBCI_01375	gene
+EPNDHBCI_01376	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+EPNDHBCI_01376	gene	gpmA
+EPNDHBCI_01377	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+EPNDHBCI_01377	gene	thiL
+EPNDHBCI_01378	CDS	hypothetical protein
+EPNDHBCI_01378	gene
+EPNDHBCI_01379	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+EPNDHBCI_01379	gene	ydjZ_2
+EPNDHBCI_01380	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+EPNDHBCI_01380	gene	btuR
+EPNDHBCI_01381	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+EPNDHBCI_01381	gene	menI
+EPNDHBCI_01382	CDS	hypothetical protein
+EPNDHBCI_01382	gene
+EPNDHBCI_01383	CDS	phoR	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+EPNDHBCI_01383	gene	phoR
+EPNDHBCI_01384	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+EPNDHBCI_01384	gene	rlmCD
+EPNDHBCI_01385	CDS	hypothetical protein
+EPNDHBCI_01385	gene
+EPNDHBCI_01386	CDS	hypothetical protein
+EPNDHBCI_01386	gene
+EPNDHBCI_01387	CDS	cirA_6	Colicin I receptor
+EPNDHBCI_01387	gene	cirA_6
+EPNDHBCI_01388	CDS	rimM	Ribosome maturation factor RimM
+EPNDHBCI_01388	gene	rimM
+EPNDHBCI_01389	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+EPNDHBCI_01389	gene	trmD
+EPNDHBCI_01390	CDS	hypothetical protein
+EPNDHBCI_01390	gene
+EPNDHBCI_01391	CDS	putative transcriptional regulatory protein/MSMEI_2866
+EPNDHBCI_01391	gene
+EPNDHBCI_01392	CDS	hypothetical protein
+EPNDHBCI_01392	gene
+EPNDHBCI_01393	CDS	rnfC	Electron transport complex subunit RnfC
+EPNDHBCI_01393	gene	rnfC
+EPNDHBCI_01394	CDS	rsxD	Electron transport complex subunit RsxD
+EPNDHBCI_01394	gene	rsxD
+EPNDHBCI_01395	CDS	rnfG	Electron transport complex subunit RnfG
+EPNDHBCI_01395	gene	rnfG
+EPNDHBCI_01396	CDS	hypothetical protein
+EPNDHBCI_01396	gene
+EPNDHBCI_01397	CDS	whiA	Putative sporulation transcription regulator WhiA
+EPNDHBCI_01397	gene	whiA
+EPNDHBCI_01398	CDS	Gluconeogenesis factor
+EPNDHBCI_01398	gene
+EPNDHBCI_01399	CDS	yvcJ	Nucleotide-binding protein YvcJ
+EPNDHBCI_01399	gene	yvcJ
+EPNDHBCI_01400	CDS	cirA_7	Colicin I receptor
+EPNDHBCI_01400	gene	cirA_7
+EPNDHBCI_01401	CDS	hypothetical protein
+EPNDHBCI_01401	gene
+EPNDHBCI_01402	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+EPNDHBCI_01402	gene	ispE
+EPNDHBCI_01403	CDS	hypothetical protein
+EPNDHBCI_01403	gene
+EPNDHBCI_01404	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+EPNDHBCI_01404	gene	rsmJ
+EPNDHBCI_01405	CDS	mutL	DNA mismatch repair protein MutL
+EPNDHBCI_01405	gene	mutL
+EPNDHBCI_01406	CDS	hypothetical protein
+EPNDHBCI_01406	gene
+EPNDHBCI_01407	CDS	hypothetical protein
+EPNDHBCI_01407	gene
+EPNDHBCI_01408	CDS	hypothetical protein
+EPNDHBCI_01408	gene
+EPNDHBCI_01409	CDS	hypothetical protein
+EPNDHBCI_01409	gene
+EPNDHBCI_01410	CDS	hypothetical protein
+EPNDHBCI_01410	gene
+EPNDHBCI_01411	CDS	hypothetical protein
+EPNDHBCI_01411	gene
+EPNDHBCI_01412	CDS	tolC	Outer membrane protein TolC
+EPNDHBCI_01412	gene	tolC
+EPNDHBCI_01413	CDS	hypothetical protein
+EPNDHBCI_01413	gene
+EPNDHBCI_01414	CDS	yoeB	3.1.-.-	Toxin YoeB
+EPNDHBCI_01414	gene	yoeB
+EPNDHBCI_01415	CDS	hypothetical protein
+EPNDHBCI_01415	gene
+EPNDHBCI_01416	CDS	hypothetical protein
+EPNDHBCI_01416	gene
+EPNDHBCI_01417	CDS	hypothetical protein
+EPNDHBCI_01417	gene
+EPNDHBCI_01418	CDS	serS	6.1.1.11	Serine--tRNA ligase
+EPNDHBCI_01418	gene	serS
+EPNDHBCI_01419	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+EPNDHBCI_01419	gene	rsmA
+EPNDHBCI_01420	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+EPNDHBCI_01420	gene	lptB
+EPNDHBCI_01421	CDS	lptD	LPS-assembly protein LptD
+EPNDHBCI_01421	gene	lptD
+EPNDHBCI_01422	CDS	hypothetical protein
+EPNDHBCI_01422	gene
+EPNDHBCI_01423	CDS	lpxL	2.3.1.241	Lipid A biosynthesis lauroyltransferase
+EPNDHBCI_01423	gene	lpxL
+EPNDHBCI_01424	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+EPNDHBCI_01424	gene	addB
+EPNDHBCI_01425	CDS	hypothetical protein
+EPNDHBCI_01425	gene
+EPNDHBCI_01426	CDS	htpX_2	3.4.24.-	Protease HtpX
+EPNDHBCI_01426	gene	htpX_2
+EPNDHBCI_01427	CDS	hypothetical protein
+EPNDHBCI_01427	gene
+EPNDHBCI_01428	CDS	hypothetical protein
+EPNDHBCI_01428	gene
+EPNDHBCI_01429	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+EPNDHBCI_01429	gene	mnmE
+EPNDHBCI_01430	CDS	hypothetical protein
+EPNDHBCI_01430	gene
+EPNDHBCI_01431	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+EPNDHBCI_01431	gene	gdpP
+EPNDHBCI_01432	CDS	rplI	50S ribosomal protein L9
+EPNDHBCI_01432	gene	rplI
+EPNDHBCI_01433	CDS	hypothetical protein
+EPNDHBCI_01433	gene
+EPNDHBCI_01434	CDS	fepC_3	Ferric enterobactin transport ATP-binding protein FepC
+EPNDHBCI_01434	gene	fepC_3
+EPNDHBCI_01435	CDS	yfmC	Fe(3+)-citrate-binding protein YfmC
+EPNDHBCI_01435	gene	yfmC
+EPNDHBCI_01436	CDS	hypothetical protein
+EPNDHBCI_01436	gene
+EPNDHBCI_01437	CDS	hypothetical protein
+EPNDHBCI_01437	gene
+EPNDHBCI_01438	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+EPNDHBCI_01438	gene	pdtaR
+EPNDHBCI_01439	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+EPNDHBCI_01439	gene	pdtaS
+EPNDHBCI_01440	CDS	hypothetical protein
+EPNDHBCI_01440	gene
+EPNDHBCI_01441	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+EPNDHBCI_01441	gene	korA
+EPNDHBCI_01442	CDS	hypothetical protein
+EPNDHBCI_01442	gene
+EPNDHBCI_01443	CDS	hypothetical protein
+EPNDHBCI_01443	gene
+EPNDHBCI_01444	CDS	hypothetical protein
+EPNDHBCI_01444	gene
+EPNDHBCI_01445	CDS	sdcS_4	Sodium-dependent dicarboxylate transporter SdcS
+EPNDHBCI_01445	gene	sdcS_4
+EPNDHBCI_01446	CDS	proS	6.1.1.15	Proline--tRNA ligase
+EPNDHBCI_01446	gene	proS
+EPNDHBCI_01447	CDS	hypothetical protein
+EPNDHBCI_01447	gene
+EPNDHBCI_01448	CDS	hypothetical protein
+EPNDHBCI_01448	gene
+EPNDHBCI_01449	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+EPNDHBCI_01449	gene	pncA
+EPNDHBCI_01450	CDS	rpsG	30S ribosomal protein S7
+EPNDHBCI_01450	gene	rpsG
+EPNDHBCI_01451	CDS	fusA	Elongation factor G
+EPNDHBCI_01451	gene	fusA
+EPNDHBCI_01452	CDS	uvrC	UvrABC system protein C
+EPNDHBCI_01452	gene	uvrC
+EPNDHBCI_01453	CDS	yicL	putative inner membrane transporter YicL
+EPNDHBCI_01453	gene	yicL
+EPNDHBCI_01454	CDS	dcd	3.5.4.13	dCTP deaminase
+EPNDHBCI_01454	gene	dcd
+EPNDHBCI_01455	CDS	hypothetical protein
+EPNDHBCI_01455	gene
+EPNDHBCI_01456	CDS	uvrA	UvrABC system protein A
+EPNDHBCI_01456	gene	uvrA
+EPNDHBCI_01457	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+EPNDHBCI_01457	gene	cbiT
+EPNDHBCI_01458	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+EPNDHBCI_01458	gene	cbiE
+EPNDHBCI_01459	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+EPNDHBCI_01459	gene	cbiD
+EPNDHBCI_01460	CDS	hypothetical protein
+EPNDHBCI_01460	gene
+EPNDHBCI_01461	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+EPNDHBCI_01461	gene	addA
+EPNDHBCI_01462	CDS	hypothetical protein
+EPNDHBCI_01462	gene
+EPNDHBCI_01463	CDS	mraY	2.7.8.13	Phospho-N-acetylmuramoyl-pentapeptide-transferase
+EPNDHBCI_01463	gene	mraY
+EPNDHBCI_01464	CDS	murF	6.3.2.10	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+EPNDHBCI_01464	gene	murF
+EPNDHBCI_01465	CDS	glnM_2	putative glutamine ABC transporter permease protein GlnM
+EPNDHBCI_01465	gene	glnM_2
+EPNDHBCI_01466	CDS	occP	Octopine permease ATP-binding protein P
+EPNDHBCI_01466	gene	occP
+EPNDHBCI_01467	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+EPNDHBCI_01467	gene	loiP
+EPNDHBCI_01468	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+EPNDHBCI_01468	gene	rasP
+EPNDHBCI_01469	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+EPNDHBCI_01469	gene	ispG
+EPNDHBCI_01470	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+EPNDHBCI_01470	gene	guaB_3
+EPNDHBCI_01471	CDS	hypothetical protein
+EPNDHBCI_01471	gene
+EPNDHBCI_01472	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+EPNDHBCI_01472	gene	thyA1
+EPNDHBCI_01473	CDS	dfrA	1.5.1.3	Dihydrofolate reductase
+EPNDHBCI_01473	gene	dfrA
+EPNDHBCI_01474	CDS	hypothetical protein
+EPNDHBCI_01474	gene
+EPNDHBCI_01475	CDS	hypothetical protein
+EPNDHBCI_01475	gene
+EPNDHBCI_01476	CDS	hypothetical protein
+EPNDHBCI_01476	gene
+EPNDHBCI_01477	CDS	hypothetical protein
+EPNDHBCI_01477	gene
+EPNDHBCI_01478	CDS	hypothetical protein
+EPNDHBCI_01478	gene
+EPNDHBCI_01479	CDS	hypothetical protein
+EPNDHBCI_01479	gene
+EPNDHBCI_01480	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+EPNDHBCI_01480	gene	yheS
+EPNDHBCI_01481	CDS	hypothetical protein
+EPNDHBCI_01481	gene
+EPNDHBCI_01482	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+EPNDHBCI_01482	gene	cshE
+EPNDHBCI_01483	CDS	hypothetical protein
+EPNDHBCI_01483	gene
+EPNDHBCI_01484	CDS	6.2.1.3	Long-chain-fatty-acid--CoA ligase FadD15
+EPNDHBCI_01484	gene
+EPNDHBCI_01485	CDS	pheS	6.1.1.20	Phenylalanine--tRNA ligase alpha subunit
+EPNDHBCI_01485	gene	pheS
+EPNDHBCI_01486	CDS	3.5.1.111	2-oxoglutaramate amidase
+EPNDHBCI_01486	gene
+EPNDHBCI_01487	CDS	cirA_8	Colicin I receptor
+EPNDHBCI_01487	gene	cirA_8
+EPNDHBCI_01488	CDS	glnS	6.1.1.18	Glutamine--tRNA ligase
+EPNDHBCI_01488	gene	glnS
+EPNDHBCI_01489	CDS	hypothetical protein
+EPNDHBCI_01489	gene
+EPNDHBCI_01490	CDS	hypothetical protein
+EPNDHBCI_01490	gene
+EPNDHBCI_01491	CDS	hypothetical protein
+EPNDHBCI_01491	gene
+EPNDHBCI_01492	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+EPNDHBCI_01492	gene	truA_2
+EPNDHBCI_01493	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+EPNDHBCI_01493	gene	yidA_2
+EPNDHBCI_01494	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+EPNDHBCI_01494	gene	truB
+EPNDHBCI_01495	CDS	ribF	Riboflavin biosynthesis protein RibF
+EPNDHBCI_01495	gene	ribF
+EPNDHBCI_01496	CDS	hypothetical protein
+EPNDHBCI_01496	gene
+EPNDHBCI_01497	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+EPNDHBCI_01497	gene	ppx_2
+EPNDHBCI_01498	CDS	acrR	HTH-type transcriptional regulator AcrR
+EPNDHBCI_01498	gene	acrR
+EPNDHBCI_01499	CDS	hypothetical protein
+EPNDHBCI_01499	gene
+EPNDHBCI_01500	CDS	ywlF	5.3.1.-	Putative sugar phosphate isomerase YwlF
+EPNDHBCI_01500	gene	ywlF
+EPNDHBCI_01501	CDS	ywlC	2.7.7.87	Threonylcarbamoyl-AMP synthase
+EPNDHBCI_01501	gene	ywlC
+EPNDHBCI_01502	CDS	tsaD	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+EPNDHBCI_01502	gene	tsaD
+EPNDHBCI_01503	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+EPNDHBCI_01503	gene	livH
+EPNDHBCI_01504	CDS	hypothetical protein
+EPNDHBCI_01504	gene
+EPNDHBCI_01505	CDS	comM	Competence protein ComM
+EPNDHBCI_01505	gene	comM
+EPNDHBCI_01506	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+EPNDHBCI_01506	gene	miaA
+EPNDHBCI_01507	CDS	hfq	RNA-binding protein Hfq
+EPNDHBCI_01507	gene	hfq
+EPNDHBCI_01508	CDS	hypothetical protein
+EPNDHBCI_01508	gene
+EPNDHBCI_01509	CDS	hypothetical protein
+EPNDHBCI_01509	gene
+EPNDHBCI_01510	CDS	artP	Arginine-binding extracellular protein ArtP
+EPNDHBCI_01510	gene	artP
+EPNDHBCI_01511	CDS	nikB_2	Nickel transport system permease protein NikB
+EPNDHBCI_01511	gene	nikB_2

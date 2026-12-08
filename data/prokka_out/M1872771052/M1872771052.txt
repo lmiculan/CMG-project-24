@@ -1,0 +1,7 @@
+organism: Genus species strain 
+contigs: 47
+bases: 1402068
+gene: 1386
+rRNA: 4
+CDS: 1345
+tRNA: 37

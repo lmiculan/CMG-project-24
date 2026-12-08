@@ -1,0 +1,3273 @@
+locus_tag	ftype	gene	EC_number	product
+KEDHDOMB_00001	CDS	gspE	Putative type II secretion system protein E
+KEDHDOMB_00001	gene	gspE
+KEDHDOMB_00002	CDS	pilT	Twitching mobility protein
+KEDHDOMB_00002	gene	pilT
+KEDHDOMB_00003	CDS	gspF	Putative type II secretion system protein F
+KEDHDOMB_00003	gene	gspF
+KEDHDOMB_00004	CDS	hypothetical protein
+KEDHDOMB_00004	gene
+KEDHDOMB_00005	CDS	pheA	P-protein
+KEDHDOMB_00005	gene	pheA
+KEDHDOMB_00006	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+KEDHDOMB_00006	gene	metQ_1
+KEDHDOMB_00007	tRNA	tRNA-Ala(cgc)
+KEDHDOMB_00007	gene
+KEDHDOMB_00008	CDS	hypothetical protein
+KEDHDOMB_00008	gene
+KEDHDOMB_00009	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+KEDHDOMB_00009	gene	queC
+KEDHDOMB_00010	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+KEDHDOMB_00010	gene	queD
+KEDHDOMB_00011	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+KEDHDOMB_00011	gene	queE
+KEDHDOMB_00012	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+KEDHDOMB_00012	gene	folE
+KEDHDOMB_00013	CDS	hypothetical protein
+KEDHDOMB_00013	gene
+KEDHDOMB_00014	CDS	hypothetical protein
+KEDHDOMB_00014	gene
+KEDHDOMB_00015	CDS	hypothetical protein
+KEDHDOMB_00015	gene
+KEDHDOMB_00016	CDS	rnj	3.1.-.-	Ribonuclease J
+KEDHDOMB_00016	gene	rnj
+KEDHDOMB_00017	CDS	Putative universal stress protein
+KEDHDOMB_00017	gene
+KEDHDOMB_00018	CDS	hypothetical protein
+KEDHDOMB_00018	gene
+KEDHDOMB_00019	CDS	hypothetical protein
+KEDHDOMB_00019	gene
+KEDHDOMB_00020	CDS	hypothetical protein
+KEDHDOMB_00020	gene
+KEDHDOMB_00021	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+KEDHDOMB_00021	gene	thiD
+KEDHDOMB_00022	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+KEDHDOMB_00022	gene	yfbR
+KEDHDOMB_00023	CDS	hypothetical protein
+KEDHDOMB_00023	gene
+KEDHDOMB_00024	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+KEDHDOMB_00024	gene	rlmCD
+KEDHDOMB_00025	CDS	hypothetical protein
+KEDHDOMB_00025	gene
+KEDHDOMB_00026	CDS	hypothetical protein
+KEDHDOMB_00026	gene
+KEDHDOMB_00027	CDS	hypothetical protein
+KEDHDOMB_00027	gene
+KEDHDOMB_00028	CDS	ftsH3	3.4.24.-	ATP-dependent zinc metalloprotease FtsH 3
+KEDHDOMB_00028	gene	ftsH3
+KEDHDOMB_00029	CDS	hypothetical protein
+KEDHDOMB_00029	gene
+KEDHDOMB_00030	CDS	hypothetical protein
+KEDHDOMB_00030	gene
+KEDHDOMB_00031	CDS	hypothetical protein
+KEDHDOMB_00031	gene
+KEDHDOMB_00032	CDS	hypothetical protein
+KEDHDOMB_00032	gene
+KEDHDOMB_00033	CDS	hypothetical protein
+KEDHDOMB_00033	gene
+KEDHDOMB_00034	CDS	hopD2	3.1.3.48	Effector protein hopD2
+KEDHDOMB_00034	gene	hopD2
+KEDHDOMB_00035	CDS	mepA	Multidrug export protein MepA
+KEDHDOMB_00035	gene	mepA
+KEDHDOMB_00036	CDS	hypothetical protein
+KEDHDOMB_00036	gene
+KEDHDOMB_00037	CDS	5.3.2.-	putative tautomerase
+KEDHDOMB_00037	gene
+KEDHDOMB_00038	CDS	1.18.1.2	Ferredoxin--NADP reductase
+KEDHDOMB_00038	gene
+KEDHDOMB_00039	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+KEDHDOMB_00039	gene	purB
+KEDHDOMB_00040	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+KEDHDOMB_00040	gene	purA
+KEDHDOMB_00041	tRNA	tRNA-Gly(ccc)
+KEDHDOMB_00041	gene
+KEDHDOMB_00042	CDS	hypothetical protein
+KEDHDOMB_00042	gene
+KEDHDOMB_00043	CDS	yjiG	Inner membrane protein YjiG
+KEDHDOMB_00043	gene	yjiG
+KEDHDOMB_00044	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+KEDHDOMB_00044	gene	yxeP
+KEDHDOMB_00045	CDS	hsdR	3.1.21.3	Type-1 restriction enzyme R protein
+KEDHDOMB_00045	gene	hsdR
+KEDHDOMB_00046	CDS	hypothetical protein
+KEDHDOMB_00046	gene
+KEDHDOMB_00047	CDS	clpB	Chaperone protein ClpB
+KEDHDOMB_00047	gene	clpB
+KEDHDOMB_00048	CDS	radA	3.6.4.-	DNA repair protein RadA
+KEDHDOMB_00048	gene	radA
+KEDHDOMB_00049	CDS	yacL	3.1.-.-	putative PIN and TRAM-domain containing protein YacL
+KEDHDOMB_00049	gene	yacL
+KEDHDOMB_00050	CDS	ispDF	Bifunctional enzyme IspD/IspF
+KEDHDOMB_00050	gene	ispDF
+KEDHDOMB_00051	CDS	gltX_1	6.1.1.17	Glutamate--tRNA ligase
+KEDHDOMB_00051	gene	gltX_1
+KEDHDOMB_00052	CDS	glnP_1	Glutamine transport system permease protein GlnP
+KEDHDOMB_00052	gene	glnP_1
+KEDHDOMB_00053	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+KEDHDOMB_00053	gene	glnQ_1
+KEDHDOMB_00054	CDS	cspC	Cold shock protein CspC
+KEDHDOMB_00054	gene	cspC
+KEDHDOMB_00055	CDS	yvyD	Ribosome hibernation promotion factor
+KEDHDOMB_00055	gene	yvyD
+KEDHDOMB_00056	CDS	secA	Protein translocase subunit SecA
+KEDHDOMB_00056	gene	secA
+KEDHDOMB_00057	CDS	prfB	Peptide chain release factor 2
+KEDHDOMB_00057	gene	prfB
+KEDHDOMB_00058	CDS	hypothetical protein
+KEDHDOMB_00058	gene
+KEDHDOMB_00059	CDS	hypothetical protein
+KEDHDOMB_00059	gene
+KEDHDOMB_00060	CDS	tktA	2.2.1.1	Transketolase 1
+KEDHDOMB_00060	gene	tktA
+KEDHDOMB_00061	CDS	dxs	2.2.1.7	1-deoxy-D-xylulose-5-phosphate synthase
+KEDHDOMB_00061	gene	dxs
+KEDHDOMB_00062	CDS	ftsE	Cell division ATP-binding protein FtsE
+KEDHDOMB_00062	gene	ftsE
+KEDHDOMB_00063	CDS	ftsX	Cell division protein FtsX
+KEDHDOMB_00063	gene	ftsX
+KEDHDOMB_00064	CDS	envC	Murein hydrolase activator EnvC
+KEDHDOMB_00064	gene	envC
+KEDHDOMB_00065	CDS	ctpB	3.4.21.102	Carboxy-terminal processing protease CtpB
+KEDHDOMB_00065	gene	ctpB
+KEDHDOMB_00066	CDS	obg	3.6.5.-	GTPase Obg
+KEDHDOMB_00066	gene	obg
+KEDHDOMB_00067	CDS	yhbY	RNA-binding protein YhbY
+KEDHDOMB_00067	gene	yhbY
+KEDHDOMB_00068	CDS	proB	2.7.2.11	Glutamate 5-kinase
+KEDHDOMB_00068	gene	proB
+KEDHDOMB_00069	CDS	nadD	2.7.7.18	putative nicotinate-nucleotide adenylyltransferase
+KEDHDOMB_00069	gene	nadD
+KEDHDOMB_00070	CDS	hypothetical protein
+KEDHDOMB_00070	gene
+KEDHDOMB_00071	CDS	yvhJ	Putative transcriptional regulator YvhJ
+KEDHDOMB_00071	gene	yvhJ
+KEDHDOMB_00072	CDS	rsfS	Ribosomal silencing factor RsfS
+KEDHDOMB_00072	gene	rsfS
+KEDHDOMB_00073	CDS	cvfB	Conserved virulence factor B
+KEDHDOMB_00073	gene	cvfB
+KEDHDOMB_00074	CDS	lexA	3.4.21.88	LexA repressor
+KEDHDOMB_00074	gene	lexA
+KEDHDOMB_00075	CDS	yneA	Cell division suppressor protein YneA
+KEDHDOMB_00075	gene	yneA
+KEDHDOMB_00076	CDS	xerD	Tyrosine recombinase XerD
+KEDHDOMB_00076	gene	xerD
+KEDHDOMB_00077	CDS	mtaD	3.5.4.28	5-methylthioadenosine/S-adenosylhomocysteine deaminase
+KEDHDOMB_00077	gene	mtaD
+KEDHDOMB_00078	CDS	ahcY	3.3.1.1	Adenosylhomocysteinase
+KEDHDOMB_00078	gene	ahcY
+KEDHDOMB_00079	CDS	mtnA	5.3.1.23	Methylthioribose-1-phosphate isomerase
+KEDHDOMB_00079	gene	mtnA
+KEDHDOMB_00080	CDS	2.4.2.44	S-methyl-5'-thioinosine phosphorylase
+KEDHDOMB_00080	gene
+KEDHDOMB_00081	CDS	hslO	33 kDa chaperonin
+KEDHDOMB_00081	gene	hslO
+KEDHDOMB_00082	CDS	rpe	5.1.3.1	Ribulose-phosphate 3-epimerase
+KEDHDOMB_00082	gene	rpe
+KEDHDOMB_00083	CDS	rsgA	3.6.1.-	Small ribosomal subunit biogenesis GTPase RsgA
+KEDHDOMB_00083	gene	rsgA
+KEDHDOMB_00084	CDS	prkC	2.7.11.1	Serine/threonine-protein kinase PrkC
+KEDHDOMB_00084	gene	prkC
+KEDHDOMB_00085	CDS	stp	3.1.3.16	Serine/threonine phosphatase stp
+KEDHDOMB_00085	gene	stp
+KEDHDOMB_00086	CDS	rlmN	2.1.1.192	putative dual-specificity RNA methyltransferase RlmN
+KEDHDOMB_00086	gene	rlmN
+KEDHDOMB_00087	CDS	rsmB	2.1.1.176	Ribosomal RNA small subunit methyltransferase B
+KEDHDOMB_00087	gene	rsmB
+KEDHDOMB_00088	CDS	fmt	2.1.2.9	Methionyl-tRNA formyltransferase
+KEDHDOMB_00088	gene	fmt
+KEDHDOMB_00089	CDS	def	3.5.1.88	Peptide deformylase
+KEDHDOMB_00089	gene	def
+KEDHDOMB_00090	CDS	priA	3.6.4.-	Primosomal protein N'
+KEDHDOMB_00090	gene	priA
+KEDHDOMB_00091	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+KEDHDOMB_00091	gene
+KEDHDOMB_00092	CDS	cobN_1	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+KEDHDOMB_00092	gene	cobN_1
+KEDHDOMB_00093	CDS	cobN_2	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+KEDHDOMB_00093	gene	cobN_2
+KEDHDOMB_00094	CDS	yfiY_1	putative siderophore-binding lipoprotein YfiY
+KEDHDOMB_00094	gene	yfiY_1
+KEDHDOMB_00095	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+KEDHDOMB_00095	gene	nifD_1
+KEDHDOMB_00096	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+KEDHDOMB_00096	gene	nifD_2
+KEDHDOMB_00097	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+KEDHDOMB_00097	gene	nifH1
+KEDHDOMB_00098	CDS	hypothetical protein
+KEDHDOMB_00098	gene
+KEDHDOMB_00099	CDS	hypothetical protein
+KEDHDOMB_00099	gene
+KEDHDOMB_00100	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+KEDHDOMB_00100	gene	ygfA
+KEDHDOMB_00101	CDS	hypothetical protein
+KEDHDOMB_00101	gene
+KEDHDOMB_00102	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+KEDHDOMB_00102	gene	tgt
+KEDHDOMB_00103	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+KEDHDOMB_00103	gene	queA
+KEDHDOMB_00104	CDS	lytB	Amidase enhancer
+KEDHDOMB_00104	gene	lytB
+KEDHDOMB_00105	CDS	hypothetical protein
+KEDHDOMB_00105	gene
+KEDHDOMB_00106	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+KEDHDOMB_00106	gene	ruvB
+KEDHDOMB_00107	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+KEDHDOMB_00107	gene	ruvA
+KEDHDOMB_00108	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+KEDHDOMB_00108	gene	ruvC
+KEDHDOMB_00109	CDS	dat	2.6.1.21	D-alanine aminotransferase
+KEDHDOMB_00109	gene	dat
+KEDHDOMB_00110	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+KEDHDOMB_00110	gene	carE
+KEDHDOMB_00111	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+KEDHDOMB_00111	gene	carD
+KEDHDOMB_00112	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+KEDHDOMB_00112	gene	dnaE
+KEDHDOMB_00113	CDS	hypothetical protein
+KEDHDOMB_00113	gene
+KEDHDOMB_00114	CDS	hypothetical protein
+KEDHDOMB_00114	gene
+KEDHDOMB_00115	CDS	hypothetical protein
+KEDHDOMB_00115	gene
+KEDHDOMB_00116	CDS	hypothetical protein
+KEDHDOMB_00116	gene
+KEDHDOMB_00117	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+KEDHDOMB_00117	gene	ftsW
+KEDHDOMB_00118	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+KEDHDOMB_00118	gene	trmB
+KEDHDOMB_00119	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+KEDHDOMB_00119	gene	eptC_1
+KEDHDOMB_00120	CDS	hypothetical protein
+KEDHDOMB_00120	gene
+KEDHDOMB_00121	CDS	hypothetical protein
+KEDHDOMB_00121	gene
+KEDHDOMB_00122	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+KEDHDOMB_00122	gene	exoA
+KEDHDOMB_00123	CDS	srrA	Transcriptional regulatory protein SrrA
+KEDHDOMB_00123	gene	srrA
+KEDHDOMB_00124	CDS	hypothetical protein
+KEDHDOMB_00124	gene
+KEDHDOMB_00125	CDS	fieF	Ferrous-iron efflux pump FieF
+KEDHDOMB_00125	gene	fieF
+KEDHDOMB_00126	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+KEDHDOMB_00126	gene	pgdS
+KEDHDOMB_00127	CDS	3.5.1.111	2-oxoglutaramate amidase
+KEDHDOMB_00127	gene
+KEDHDOMB_00128	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+KEDHDOMB_00128	gene	alaS
+KEDHDOMB_00129	CDS	hypothetical protein
+KEDHDOMB_00129	gene
+KEDHDOMB_00130	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+KEDHDOMB_00130	gene	yrrK
+KEDHDOMB_00131	CDS	hypothetical protein
+KEDHDOMB_00131	gene
+KEDHDOMB_00132	CDS	yhaO	putative metallophosphoesterase YhaO
+KEDHDOMB_00132	gene	yhaO
+KEDHDOMB_00133	CDS	recF_1	DNA replication and repair protein RecF
+KEDHDOMB_00133	gene	recF_1
+KEDHDOMB_00134	CDS	hypothetical protein
+KEDHDOMB_00134	gene
+KEDHDOMB_00135	CDS	rpsB	30S ribosomal protein S2
+KEDHDOMB_00135	gene	rpsB
+KEDHDOMB_00136	CDS	tsf	Elongation factor Ts
+KEDHDOMB_00136	gene	tsf
+KEDHDOMB_00137	CDS	pyrH	2.7.4.22	Uridylate kinase
+KEDHDOMB_00137	gene	pyrH
+KEDHDOMB_00138	CDS	frr	Ribosome-recycling factor
+KEDHDOMB_00138	gene	frr
+KEDHDOMB_00139	CDS	hypothetical protein
+KEDHDOMB_00139	gene
+KEDHDOMB_00140	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+KEDHDOMB_00140	gene	uppS
+KEDHDOMB_00141	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+KEDHDOMB_00141	gene	cdsA
+KEDHDOMB_00142	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+KEDHDOMB_00142	gene	dxr
+KEDHDOMB_00143	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+KEDHDOMB_00143	gene	rasP
+KEDHDOMB_00144	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+KEDHDOMB_00144	gene	ispG
+KEDHDOMB_00145	CDS	proS	6.1.1.15	Proline--tRNA ligase
+KEDHDOMB_00145	gene	proS
+KEDHDOMB_00146	CDS	hypothetical protein
+KEDHDOMB_00146	gene
+KEDHDOMB_00147	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+KEDHDOMB_00147	gene	recD2
+KEDHDOMB_00148	CDS	hypothetical protein
+KEDHDOMB_00148	gene
+KEDHDOMB_00149	CDS	hypothetical protein
+KEDHDOMB_00149	gene
+KEDHDOMB_00150	CDS	polA	2.7.7.7	DNA polymerase I
+KEDHDOMB_00150	gene	polA
+KEDHDOMB_00151	CDS	coaE	2.7.1.24	Dephospho-CoA kinase
+KEDHDOMB_00151	gene	coaE
+KEDHDOMB_00152	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+KEDHDOMB_00152	gene	slt
+KEDHDOMB_00153	CDS	hypothetical protein
+KEDHDOMB_00153	gene
+KEDHDOMB_00154	CDS	rimP	Ribosome maturation factor RimP
+KEDHDOMB_00154	gene	rimP
+KEDHDOMB_00155	CDS	nusA	Transcription termination/antitermination protein NusA
+KEDHDOMB_00155	gene	nusA
+KEDHDOMB_00156	CDS	hypothetical protein
+KEDHDOMB_00156	gene
+KEDHDOMB_00157	CDS	rplGA	putative ribosomal protein YlxQ
+KEDHDOMB_00157	gene	rplGA
+KEDHDOMB_00158	CDS	hypothetical protein
+KEDHDOMB_00158	gene
+KEDHDOMB_00159	CDS	groS	10 kDa chaperonin
+KEDHDOMB_00159	gene	groS
+KEDHDOMB_00160	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+KEDHDOMB_00160	gene	murB_1
+KEDHDOMB_00161	CDS	hypothetical protein
+KEDHDOMB_00161	gene
+KEDHDOMB_00162	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+KEDHDOMB_00162	gene	trmL
+KEDHDOMB_00163	CDS	hypothetical protein
+KEDHDOMB_00163	gene
+KEDHDOMB_00164	CDS	rplS	50S ribosomal protein L19
+KEDHDOMB_00164	gene	rplS
+KEDHDOMB_00165	CDS	sigA_1	RNA polymerase sigma factor SigA
+KEDHDOMB_00165	gene	sigA_1
+KEDHDOMB_00166	tRNA	tRNA-Arg(tct)
+KEDHDOMB_00166	gene
+KEDHDOMB_00167	tRNA	tRNA-Pro(tgg)
+KEDHDOMB_00167	gene
+KEDHDOMB_00168	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+KEDHDOMB_00168	gene	yqgF
+KEDHDOMB_00169	CDS	smc_1	Chromosome partition protein Smc
+KEDHDOMB_00169	gene	smc_1
+KEDHDOMB_00170	CDS	hypothetical protein
+KEDHDOMB_00170	gene
+KEDHDOMB_00171	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+KEDHDOMB_00171	gene	lptB
+KEDHDOMB_00172	CDS	lptD_1	LPS-assembly protein LptD
+KEDHDOMB_00172	gene	lptD_1
+KEDHDOMB_00173	CDS	hypothetical protein
+KEDHDOMB_00173	gene
+KEDHDOMB_00174	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+KEDHDOMB_00174	gene
+KEDHDOMB_00175	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+KEDHDOMB_00175	gene	kdsC
+KEDHDOMB_00176	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+KEDHDOMB_00176	gene	kdsD
+KEDHDOMB_00177	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+KEDHDOMB_00177	gene	kdsA
+KEDHDOMB_00178	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+KEDHDOMB_00178	gene	kdsB
+KEDHDOMB_00179	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+KEDHDOMB_00179	gene	lpxK
+KEDHDOMB_00180	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+KEDHDOMB_00180	gene	waaA
+KEDHDOMB_00181	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+KEDHDOMB_00181	gene
+KEDHDOMB_00182	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+KEDHDOMB_00182	gene	lpxB
+KEDHDOMB_00183	CDS	hypothetical protein
+KEDHDOMB_00183	gene
+KEDHDOMB_00184	CDS	sstT	Serine/threonine transporter SstT
+KEDHDOMB_00184	gene	sstT
+KEDHDOMB_00185	CDS	recO	DNA repair protein RecO
+KEDHDOMB_00185	gene	recO
+KEDHDOMB_00186	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+KEDHDOMB_00186	gene	corC_1
+KEDHDOMB_00187	CDS	era	GTPase Era
+KEDHDOMB_00187	gene	era
+KEDHDOMB_00188	CDS	cdd	3.5.4.5	Cytidine deaminase
+KEDHDOMB_00188	gene	cdd
+KEDHDOMB_00189	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+KEDHDOMB_00189	gene	ybeY
+KEDHDOMB_00190	CDS	PhoH-like protein
+KEDHDOMB_00190	gene
+KEDHDOMB_00191	CDS	hypothetical protein
+KEDHDOMB_00191	gene
+KEDHDOMB_00192	CDS	gmhA1	5.3.1.28	Phosphoheptose isomerase 1
+KEDHDOMB_00192	gene	gmhA1
+KEDHDOMB_00193	CDS	nrdR	Transcriptional repressor NrdR
+KEDHDOMB_00193	gene	nrdR
+KEDHDOMB_00194	CDS	ftsZ	Cell division protein FtsZ
+KEDHDOMB_00194	gene	ftsZ
+KEDHDOMB_00195	CDS	divIB	Cell division protein DivIB
+KEDHDOMB_00195	gene	divIB
+KEDHDOMB_00196	CDS	ddl	6.3.2.4	D-alanine--D-alanine ligase
+KEDHDOMB_00196	gene	ddl
+KEDHDOMB_00197	CDS	ddlB	6.3.2.4	D-alanine--D-alanine ligase B
+KEDHDOMB_00197	gene	ddlB
+KEDHDOMB_00198	CDS	murC	6.3.2.8	UDP-N-acetylmuramate--L-alanine ligase
+KEDHDOMB_00198	gene	murC
+KEDHDOMB_00199	CDS	murG	2.4.1.227	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+KEDHDOMB_00199	gene	murG
+KEDHDOMB_00200	CDS	murD	6.3.2.9	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+KEDHDOMB_00200	gene	murD
+KEDHDOMB_00201	CDS	mraY	2.7.8.13	Phospho-N-acetylmuramoyl-pentapeptide-transferase
+KEDHDOMB_00201	gene	mraY
+KEDHDOMB_00202	CDS	murF	6.3.2.10	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+KEDHDOMB_00202	gene	murF
+KEDHDOMB_00203	CDS	murE	6.3.2.13	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase
+KEDHDOMB_00203	gene	murE
+KEDHDOMB_00204	CDS	ftsL_1	Cell division protein FtsL
+KEDHDOMB_00204	gene	ftsL_1
+KEDHDOMB_00205	CDS	rsmH	2.1.1.199	Ribosomal RNA small subunit methyltransferase H
+KEDHDOMB_00205	gene	rsmH
+KEDHDOMB_00206	CDS	mraZ	Transcriptional regulator MraZ
+KEDHDOMB_00206	gene	mraZ
+KEDHDOMB_00207	CDS	gltX_2	6.1.1.17	Glutamate--tRNA ligase
+KEDHDOMB_00207	gene	gltX_2
+KEDHDOMB_00208	CDS	hypothetical protein
+KEDHDOMB_00208	gene
+KEDHDOMB_00209	CDS	lysC	2.7.2.4	Aspartokinase
+KEDHDOMB_00209	gene	lysC
+KEDHDOMB_00210	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+KEDHDOMB_00210	gene	cobO
+KEDHDOMB_00211	CDS	cbiA	6.3.5.11	Cobyrinate a,c-diamide synthase
+KEDHDOMB_00211	gene	cbiA
+KEDHDOMB_00212	CDS	cbiL	2.1.1.151	Cobalt-precorrin-2 C(20)-methyltransferase
+KEDHDOMB_00212	gene	cbiL
+KEDHDOMB_00213	CDS	hypothetical protein
+KEDHDOMB_00213	gene
+KEDHDOMB_00214	CDS	exbD	Biopolymer transport protein ExbD
+KEDHDOMB_00214	gene	exbD
+KEDHDOMB_00215	CDS	exbB_1	Biopolymer transport protein ExbB
+KEDHDOMB_00215	gene	exbB_1
+KEDHDOMB_00216	CDS	hypothetical protein
+KEDHDOMB_00216	gene
+KEDHDOMB_00217	CDS	hypothetical protein
+KEDHDOMB_00217	gene
+KEDHDOMB_00218	CDS	hypothetical protein
+KEDHDOMB_00218	gene
+KEDHDOMB_00219	CDS	hypothetical protein
+KEDHDOMB_00219	gene
+KEDHDOMB_00220	CDS	hypothetical protein
+KEDHDOMB_00220	gene
+KEDHDOMB_00221	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+KEDHDOMB_00221	gene	korA
+KEDHDOMB_00222	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+KEDHDOMB_00222	gene	korB
+KEDHDOMB_00223	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+KEDHDOMB_00223	gene	esiB_1
+KEDHDOMB_00224	CDS	yigZ	IMPACT family member YigZ
+KEDHDOMB_00224	gene	yigZ
+KEDHDOMB_00225	CDS	alsT_1	Amino-acid carrier protein AlsT
+KEDHDOMB_00225	gene	alsT_1
+KEDHDOMB_00226	CDS	orr	5.1.1.12	Ornithine racemase
+KEDHDOMB_00226	gene	orr
+KEDHDOMB_00227	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+KEDHDOMB_00227	gene	frp
+KEDHDOMB_00228	CDS	hypothetical protein
+KEDHDOMB_00228	gene
+KEDHDOMB_00229	CDS	hypothetical protein
+KEDHDOMB_00229	gene
+KEDHDOMB_00230	CDS	acrR	HTH-type transcriptional regulator AcrR
+KEDHDOMB_00230	gene	acrR
+KEDHDOMB_00231	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+KEDHDOMB_00231	gene	corC_2
+KEDHDOMB_00232	CDS	hypothetical protein
+KEDHDOMB_00232	gene
+KEDHDOMB_00233	CDS	yfiY_2	putative siderophore-binding lipoprotein YfiY
+KEDHDOMB_00233	gene	yfiY_2
+KEDHDOMB_00234	CDS	hypothetical protein
+KEDHDOMB_00234	gene
+KEDHDOMB_00235	CDS	hypothetical protein
+KEDHDOMB_00235	gene
+KEDHDOMB_00236	CDS	hypothetical protein
+KEDHDOMB_00236	gene
+KEDHDOMB_00237	CDS	hypothetical protein
+KEDHDOMB_00237	gene
+KEDHDOMB_00238	CDS	uraA	Uracil permease
+KEDHDOMB_00238	gene	uraA
+KEDHDOMB_00239	CDS	hypothetical protein
+KEDHDOMB_00239	gene
+KEDHDOMB_00240	CDS	btuB_1	Vitamin B12 transporter BtuB
+KEDHDOMB_00240	gene	btuB_1
+KEDHDOMB_00241	CDS	hypothetical protein
+KEDHDOMB_00241	gene
+KEDHDOMB_00242	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+KEDHDOMB_00242	gene	potD
+KEDHDOMB_00243	CDS	inhA	4.2.1.103	Isonitrile hydratase
+KEDHDOMB_00243	gene	inhA
+KEDHDOMB_00244	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+KEDHDOMB_00244	gene	ydcV
+KEDHDOMB_00245	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+KEDHDOMB_00245	gene	potB
+KEDHDOMB_00246	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+KEDHDOMB_00246	gene	potA_1
+KEDHDOMB_00247	CDS	hypothetical protein
+KEDHDOMB_00247	gene
+KEDHDOMB_00248	CDS	eatA	3.4.21.-	Serine protease EatA
+KEDHDOMB_00248	gene	eatA
+KEDHDOMB_00249	CDS	cirA_1	Colicin I receptor
+KEDHDOMB_00249	gene	cirA_1
+KEDHDOMB_00250	CDS	hypothetical protein
+KEDHDOMB_00250	gene
+KEDHDOMB_00251	CDS	hypothetical protein
+KEDHDOMB_00251	gene
+KEDHDOMB_00252	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+KEDHDOMB_00252	gene	siaM
+KEDHDOMB_00253	CDS	yrrB_1	TPR repeat-containing protein YrrB
+KEDHDOMB_00253	gene	yrrB_1
+KEDHDOMB_00254	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+KEDHDOMB_00254	gene	apeA
+KEDHDOMB_00255	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+KEDHDOMB_00255	gene	gcdB_1
+KEDHDOMB_00256	CDS	hypothetical protein
+KEDHDOMB_00256	gene
+KEDHDOMB_00257	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+KEDHDOMB_00257	gene	msrAB_1
+KEDHDOMB_00258	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+KEDHDOMB_00258	gene	msrAB_2
+KEDHDOMB_00259	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+KEDHDOMB_00259	gene	dsbD
+KEDHDOMB_00260	CDS	hypothetical protein
+KEDHDOMB_00260	gene
+KEDHDOMB_00261	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+KEDHDOMB_00261	gene	gcdB_2
+KEDHDOMB_00262	CDS	hypothetical protein
+KEDHDOMB_00262	gene
+KEDHDOMB_00263	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+KEDHDOMB_00263	gene	sdcS_1
+KEDHDOMB_00264	CDS	gcdB_3	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+KEDHDOMB_00264	gene	gcdB_3
+KEDHDOMB_00265	CDS	hypothetical protein
+KEDHDOMB_00265	gene
+KEDHDOMB_00266	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+KEDHDOMB_00266	gene	pncB2
+KEDHDOMB_00267	CDS	hypothetical protein
+KEDHDOMB_00267	gene
+KEDHDOMB_00268	CDS	hypothetical protein
+KEDHDOMB_00268	gene
+KEDHDOMB_00269	CDS	ydcP	3.4.-.-	putative protease YdcP
+KEDHDOMB_00269	gene	ydcP
+KEDHDOMB_00270	CDS	yfiC_1	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+KEDHDOMB_00270	gene	yfiC_1
+KEDHDOMB_00271	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+KEDHDOMB_00271	gene	mltG
+KEDHDOMB_00272	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+KEDHDOMB_00272	gene	flK
+KEDHDOMB_00273	CDS	hypothetical protein
+KEDHDOMB_00273	gene
+KEDHDOMB_00274	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+KEDHDOMB_00274	gene	pbuO
+KEDHDOMB_00275	CDS	hypothetical protein
+KEDHDOMB_00275	gene
+KEDHDOMB_00276	CDS	hypothetical protein
+KEDHDOMB_00276	gene
+KEDHDOMB_00277	CDS	slpA_1	S-layer protein SlpA
+KEDHDOMB_00277	gene	slpA_1
+KEDHDOMB_00278	CDS	slpA_2	S-layer protein SlpA
+KEDHDOMB_00278	gene	slpA_2
+KEDHDOMB_00279	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+KEDHDOMB_00279	gene	ispE
+KEDHDOMB_00280	CDS	hypothetical protein
+KEDHDOMB_00280	gene
+KEDHDOMB_00281	CDS	hypothetical protein
+KEDHDOMB_00281	gene
+KEDHDOMB_00282	CDS	hypothetical protein
+KEDHDOMB_00282	gene
+KEDHDOMB_00283	CDS	pyrG	6.3.4.2	CTP synthase
+KEDHDOMB_00283	gene	pyrG
+KEDHDOMB_00284	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+KEDHDOMB_00284	gene	argS
+KEDHDOMB_00285	CDS	hypothetical protein
+KEDHDOMB_00285	gene
+KEDHDOMB_00286	CDS	zupT	Zinc transporter ZupT
+KEDHDOMB_00286	gene	zupT
+KEDHDOMB_00287	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+KEDHDOMB_00287	gene	esiB_2
+KEDHDOMB_00288	CDS	dnaA	Chromosomal replication initiator protein DnaA
+KEDHDOMB_00288	gene	dnaA
+KEDHDOMB_00289	tRNA	tRNA-Trp(cca)
+KEDHDOMB_00289	gene
+KEDHDOMB_00290	tRNA	tRNA-Arg(acg)
+KEDHDOMB_00290	gene
+KEDHDOMB_00291	CDS	hypothetical protein
+KEDHDOMB_00291	gene
+KEDHDOMB_00292	CDS	hypothetical protein
+KEDHDOMB_00292	gene
+KEDHDOMB_00293	CDS	hypothetical protein
+KEDHDOMB_00293	gene
+KEDHDOMB_00294	CDS	yeeO	putative FMN/FAD exporter YeeO
+KEDHDOMB_00294	gene	yeeO
+KEDHDOMB_00295	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+KEDHDOMB_00295	gene	yfkO
+KEDHDOMB_00296	CDS	hypothetical protein
+KEDHDOMB_00296	gene
+KEDHDOMB_00297	CDS	Oxalate-binding protein
+KEDHDOMB_00297	gene
+KEDHDOMB_00298	CDS	fbiB	6.3.2.31	Coenzyme F420:L-glutamate ligase
+KEDHDOMB_00298	gene	fbiB
+KEDHDOMB_00299	CDS	yhaI	Inner membrane protein YhaI
+KEDHDOMB_00299	gene	yhaI
+KEDHDOMB_00300	CDS	dnaJ_1	Chaperone protein DnaJ
+KEDHDOMB_00300	gene	dnaJ_1
+KEDHDOMB_00301	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+KEDHDOMB_00301	gene	tcyL_1
+KEDHDOMB_00302	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+KEDHDOMB_00302	gene	tcyL_2
+KEDHDOMB_00303	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+KEDHDOMB_00303	gene	tcyC
+KEDHDOMB_00304	CDS	hypothetical protein
+KEDHDOMB_00304	gene
+KEDHDOMB_00305	CDS	odh	1.5.1.28	Opine dehydrogenase
+KEDHDOMB_00305	gene	odh
+KEDHDOMB_00306	CDS	hypothetical protein
+KEDHDOMB_00306	gene
+KEDHDOMB_00307	CDS	yfdC	Inner membrane protein YfdC
+KEDHDOMB_00307	gene	yfdC
+KEDHDOMB_00308	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+KEDHDOMB_00308	gene	deoC
+KEDHDOMB_00309	CDS	mntB_1	Manganese transport system membrane protein MntB
+KEDHDOMB_00309	gene	mntB_1
+KEDHDOMB_00310	CDS	mntB_2	Manganese transport system membrane protein MntB
+KEDHDOMB_00310	gene	mntB_2
+KEDHDOMB_00311	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+KEDHDOMB_00311	gene	znuC_1
+KEDHDOMB_00312	CDS	troA	Periplasmic zinc-binding protein TroA
+KEDHDOMB_00312	gene	troA
+KEDHDOMB_00313	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+KEDHDOMB_00313	gene	lcfB
+KEDHDOMB_00314	CDS	hypothetical protein
+KEDHDOMB_00314	gene
+KEDHDOMB_00315	CDS	gmhB	3.1.3.82	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+KEDHDOMB_00315	gene	gmhB
+KEDHDOMB_00316	CDS	rfaC	2.-.-.-	Lipopolysaccharide heptosyltransferase 1
+KEDHDOMB_00316	gene	rfaC
+KEDHDOMB_00317	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+KEDHDOMB_00317	gene
+KEDHDOMB_00318	CDS	3.5.1.-	Carbohydrate deacetylase
+KEDHDOMB_00318	gene
+KEDHDOMB_00319	CDS	hypothetical protein
+KEDHDOMB_00319	gene
+KEDHDOMB_00320	CDS	hom	1.1.1.3	Homoserine dehydrogenase
+KEDHDOMB_00320	gene	hom
+KEDHDOMB_00321	CDS	thrB	2.7.1.39	Homoserine kinase
+KEDHDOMB_00321	gene	thrB
+KEDHDOMB_00322	tRNA	tRNA-Pro(ggg)
+KEDHDOMB_00322	gene
+KEDHDOMB_00323	CDS	htpX_1	3.4.24.-	Protease HtpX 
+KEDHDOMB_00323	gene	htpX_1
+KEDHDOMB_00324	CDS	ndkA	2.7.4.6	Nucleoside diphosphate kinase
+KEDHDOMB_00324	gene	ndkA
+KEDHDOMB_00325	CDS	yvqK	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+KEDHDOMB_00325	gene	yvqK
+KEDHDOMB_00326	CDS	mutS2	3.1.-.-	Endonuclease MutS2
+KEDHDOMB_00326	gene	mutS2
+KEDHDOMB_00327	CDS	hypothetical protein
+KEDHDOMB_00327	gene
+KEDHDOMB_00328	CDS	DegV domain-containing protein
+KEDHDOMB_00328	gene
+KEDHDOMB_00329	CDS	hypothetical protein
+KEDHDOMB_00329	gene
+KEDHDOMB_00330	CDS	hypothetical protein
+KEDHDOMB_00330	gene
+KEDHDOMB_00331	CDS	cobU	2.7.1.156	Bifunctional adenosylcobalamin biosynthesis protein CobU
+KEDHDOMB_00331	gene	cobU
+KEDHDOMB_00332	CDS	cobQ	Cobyric acid synthase
+KEDHDOMB_00332	gene	cobQ
+KEDHDOMB_00333	CDS	cobD_1	Cobalamin biosynthesis protein CobD
+KEDHDOMB_00333	gene	cobD_1
+KEDHDOMB_00334	CDS	cobS	2.7.8.26	Adenosylcobinamide-GDP ribazoletransferase
+KEDHDOMB_00334	gene	cobS
+KEDHDOMB_00335	CDS	pduX	2.7.1.177	L-threonine kinase
+KEDHDOMB_00335	gene	pduX
+KEDHDOMB_00336	CDS	cobD_2	4.1.1.81	Threonine-phosphate decarboxylase
+KEDHDOMB_00336	gene	cobD_2
+KEDHDOMB_00337	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+KEDHDOMB_00337	gene	pspA
+KEDHDOMB_00338	CDS	ypdF	3.4.11.-	Aminopeptidase YpdF
+KEDHDOMB_00338	gene	ypdF
+KEDHDOMB_00339	CDS	efp	Elongation factor P
+KEDHDOMB_00339	gene	efp
+KEDHDOMB_00340	CDS	Alkaline shock protein 23
+KEDHDOMB_00340	gene
+KEDHDOMB_00341	CDS	hypothetical protein
+KEDHDOMB_00341	gene
+KEDHDOMB_00342	CDS	nusB	N utilization substance protein B 
+KEDHDOMB_00342	gene	nusB
+KEDHDOMB_00343	CDS	nfo	3.1.21.2	putative endonuclease 4
+KEDHDOMB_00343	gene	nfo
+KEDHDOMB_00344	CDS	hypothetical protein
+KEDHDOMB_00344	gene
+KEDHDOMB_00345	CDS	hypothetical protein
+KEDHDOMB_00345	gene
+KEDHDOMB_00346	CDS	tal	2.2.1.2	Transaldolase
+KEDHDOMB_00346	gene	tal
+KEDHDOMB_00347	CDS	gltC_1	HTH-type transcriptional regulator GltC
+KEDHDOMB_00347	gene	gltC_1
+KEDHDOMB_00348	CDS	3.1.27.-	Ribonuclease
+KEDHDOMB_00348	gene
+KEDHDOMB_00349	CDS	Barstar
+KEDHDOMB_00349	gene
+KEDHDOMB_00350	CDS	hypothetical protein
+KEDHDOMB_00350	gene
+KEDHDOMB_00351	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+KEDHDOMB_00351	gene	madA
+KEDHDOMB_00352	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+KEDHDOMB_00352	gene	bioA
+KEDHDOMB_00353	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+KEDHDOMB_00353	gene	bioD1
+KEDHDOMB_00354	CDS	bioY_1	Biotin transporter BioY
+KEDHDOMB_00354	gene	bioY_1
+KEDHDOMB_00355	CDS	hypothetical protein
+KEDHDOMB_00355	gene
+KEDHDOMB_00356	CDS	hypothetical protein
+KEDHDOMB_00356	gene
+KEDHDOMB_00357	CDS	hypothetical protein
+KEDHDOMB_00357	gene
+KEDHDOMB_00358	CDS	hypothetical protein
+KEDHDOMB_00358	gene
+KEDHDOMB_00359	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+KEDHDOMB_00359	gene	yabJ
+KEDHDOMB_00360	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+KEDHDOMB_00360	gene	nfrA1
+KEDHDOMB_00361	CDS	hypothetical protein
+KEDHDOMB_00361	gene
+KEDHDOMB_00362	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+KEDHDOMB_00362	gene	glmM
+KEDHDOMB_00363	CDS	cdaR	CdaA regulatory protein CdaR
+KEDHDOMB_00363	gene	cdaR
+KEDHDOMB_00364	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+KEDHDOMB_00364	gene	cdaA
+KEDHDOMB_00365	CDS	hypothetical protein
+KEDHDOMB_00365	gene
+KEDHDOMB_00366	CDS	gltC_2	HTH-type transcriptional regulator GltC
+KEDHDOMB_00366	gene	gltC_2
+KEDHDOMB_00367	CDS	algC	5.4.2.2	Phosphomannomutase/phosphoglucomutase
+KEDHDOMB_00367	gene	algC
+KEDHDOMB_00368	CDS	hypothetical protein
+KEDHDOMB_00368	gene
+KEDHDOMB_00369	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+KEDHDOMB_00369	gene	thrZ
+KEDHDOMB_00370	CDS	hypothetical protein
+KEDHDOMB_00370	gene
+KEDHDOMB_00371	CDS	infC	Translation initiation factor IF-3
+KEDHDOMB_00371	gene	infC
+KEDHDOMB_00372	CDS	rpmI	50S ribosomal protein L35
+KEDHDOMB_00372	gene	rpmI
+KEDHDOMB_00373	CDS	rplT	50S ribosomal protein L20
+KEDHDOMB_00373	gene	rplT
+KEDHDOMB_00374	CDS	fba	4.1.2.13	Fructose-bisphosphate aldolase
+KEDHDOMB_00374	gene	fba
+KEDHDOMB_00375	CDS	hypothetical protein
+KEDHDOMB_00375	gene
+KEDHDOMB_00376	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+KEDHDOMB_00376	gene	cbiD
+KEDHDOMB_00377	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+KEDHDOMB_00377	gene	cbiE
+KEDHDOMB_00378	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+KEDHDOMB_00378	gene	cbiT
+KEDHDOMB_00379	CDS	cbiF	2.1.1.271	Cobalt-precorrin-4 C(11)-methyltransferase
+KEDHDOMB_00379	gene	cbiF
+KEDHDOMB_00380	CDS	cbiG	3.7.1.12	Cobalt-precorrin-5A hydrolase
+KEDHDOMB_00380	gene	cbiG
+KEDHDOMB_00381	CDS	cbiH	2.1.1.-	putative cobalt-factor III C(17)-methyltransferase
+KEDHDOMB_00381	gene	cbiH
+KEDHDOMB_00382	CDS	cbiJ	1.3.1.106	Cobalt-precorrin-6A reductase
+KEDHDOMB_00382	gene	cbiJ
+KEDHDOMB_00383	CDS	cbiC	5.4.99.60	Cobalt-precorrin-8 methylmutase
+KEDHDOMB_00383	gene	cbiC
+KEDHDOMB_00384	CDS	hmuU_1	Hemin transport system permease protein HmuU
+KEDHDOMB_00384	gene	hmuU_1
+KEDHDOMB_00385	CDS	yusV	putative siderophore transport system ATP-binding protein YusV
+KEDHDOMB_00385	gene	yusV
+KEDHDOMB_00386	CDS	isdE	High-affinity heme uptake system protein IsdE
+KEDHDOMB_00386	gene	isdE
+KEDHDOMB_00387	CDS	cbiK	4.99.1.3	Sirohydrochlorin cobaltochelatase
+KEDHDOMB_00387	gene	cbiK
+KEDHDOMB_00388	CDS	mreB	Rod shape-determining protein MreB
+KEDHDOMB_00388	gene	mreB
+KEDHDOMB_00389	CDS	mreC	Cell shape-determining protein MreC
+KEDHDOMB_00389	gene	mreC
+KEDHDOMB_00390	CDS	hypothetical protein
+KEDHDOMB_00390	gene
+KEDHDOMB_00391	CDS	hypothetical protein
+KEDHDOMB_00391	gene
+KEDHDOMB_00392	CDS	fecB	Fe(3+) dicitrate-binding periplasmic protein
+KEDHDOMB_00392	gene	fecB
+KEDHDOMB_00393	CDS	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+KEDHDOMB_00393	gene
+KEDHDOMB_00394	CDS	hypothetical protein
+KEDHDOMB_00394	gene
+KEDHDOMB_00395	CDS	yicL	putative inner membrane transporter YicL
+KEDHDOMB_00395	gene	yicL
+KEDHDOMB_00396	CDS	lepA	3.6.5.-	Elongation factor 4
+KEDHDOMB_00396	gene	lepA
+KEDHDOMB_00397	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+KEDHDOMB_00397	gene	hemN
+KEDHDOMB_00398	CDS	alr	5.1.1.1	Alanine racemase
+KEDHDOMB_00398	gene	alr
+KEDHDOMB_00399	tRNA	tRNA-Arg(ccg)
+KEDHDOMB_00399	gene
+KEDHDOMB_00400	tRNA	tRNA-Lys(ctt)
+KEDHDOMB_00400	gene
+KEDHDOMB_00401	CDS	thrC	4.2.3.1	Threonine synthase
+KEDHDOMB_00401	gene	thrC
+KEDHDOMB_00402	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+KEDHDOMB_00402	gene	ydjZ_1
+KEDHDOMB_00403	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+KEDHDOMB_00403	gene	tabA
+KEDHDOMB_00404	CDS	bepF	Efflux pump periplasmic linker BepF
+KEDHDOMB_00404	gene	bepF
+KEDHDOMB_00405	CDS	bepE	Efflux pump membrane transporter BepE
+KEDHDOMB_00405	gene	bepE
+KEDHDOMB_00406	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+KEDHDOMB_00406	gene	ppaC
+KEDHDOMB_00407	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+KEDHDOMB_00407	gene	pcrA
+KEDHDOMB_00408	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+KEDHDOMB_00408	gene	pilQ
+KEDHDOMB_00409	CDS	hypothetical protein
+KEDHDOMB_00409	gene
+KEDHDOMB_00410	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+KEDHDOMB_00410	gene	pgi
+KEDHDOMB_00411	CDS	lptD_2	LPS-assembly protein LptD
+KEDHDOMB_00411	gene	lptD_2
+KEDHDOMB_00412	CDS	hypothetical protein
+KEDHDOMB_00412	gene
+KEDHDOMB_00413	CDS	hypothetical protein
+KEDHDOMB_00413	gene
+KEDHDOMB_00414	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+KEDHDOMB_00414	gene
+KEDHDOMB_00415	CDS	hypothetical protein
+KEDHDOMB_00415	gene
+KEDHDOMB_00416	CDS	hypothetical protein
+KEDHDOMB_00416	gene
+KEDHDOMB_00417	tRNA	tRNA-Gly(tcc)
+KEDHDOMB_00417	gene
+KEDHDOMB_00418	tRNA	tRNA-Pro(cgg)
+KEDHDOMB_00418	gene
+KEDHDOMB_00419	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+KEDHDOMB_00419	gene	sdhA
+KEDHDOMB_00420	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+KEDHDOMB_00420	gene	sdhB
+KEDHDOMB_00421	CDS	hypothetical protein
+KEDHDOMB_00421	gene
+KEDHDOMB_00422	CDS	hypothetical protein
+KEDHDOMB_00422	gene
+KEDHDOMB_00423	CDS	2.7.1.176	Toxin zeta
+KEDHDOMB_00423	gene
+KEDHDOMB_00424	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+KEDHDOMB_00424	gene	queG
+KEDHDOMB_00425	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+KEDHDOMB_00425	gene	polC_1
+KEDHDOMB_00426	CDS	vanW	Vancomycin B-type resistance protein VanW
+KEDHDOMB_00426	gene	vanW
+KEDHDOMB_00427	CDS	hypothetical protein
+KEDHDOMB_00427	gene
+KEDHDOMB_00428	CDS	comM	Competence protein ComM
+KEDHDOMB_00428	gene	comM
+KEDHDOMB_00429	CDS	dprA	DNA processing protein DprA
+KEDHDOMB_00429	gene	dprA
+KEDHDOMB_00430	CDS	topA	5.99.1.2	DNA topoisomerase 1
+KEDHDOMB_00430	gene	topA
+KEDHDOMB_00431	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+KEDHDOMB_00431	gene	trmFO
+KEDHDOMB_00432	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+KEDHDOMB_00432	gene	hslV
+KEDHDOMB_00433	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+KEDHDOMB_00433	gene	clpY
+KEDHDOMB_00434	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+KEDHDOMB_00434	gene	birA
+KEDHDOMB_00435	CDS	bioY_2	Biotin transporter BioY
+KEDHDOMB_00435	gene	bioY_2
+KEDHDOMB_00436	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+KEDHDOMB_00436	gene	coaX
+KEDHDOMB_00437	tRNA	tRNA-Glu(ctc)
+KEDHDOMB_00437	gene
+KEDHDOMB_00438	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+KEDHDOMB_00438	gene	sppA
+KEDHDOMB_00439	CDS	hypothetical protein
+KEDHDOMB_00439	gene
+KEDHDOMB_00440	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+KEDHDOMB_00440	gene	glmS
+KEDHDOMB_00441	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+KEDHDOMB_00441	gene	trpS
+KEDHDOMB_00442	CDS	yocH_1	Cell wall-binding protein YocH
+KEDHDOMB_00442	gene	yocH_1
+KEDHDOMB_00443	CDS	glmU	Bifunctional protein GlmU
+KEDHDOMB_00443	gene	glmU
+KEDHDOMB_00444	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+KEDHDOMB_00444	gene	prs
+KEDHDOMB_00445	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+KEDHDOMB_00445	gene	pth
+KEDHDOMB_00446	CDS	hypothetical protein
+KEDHDOMB_00446	gene
+KEDHDOMB_00447	CDS	hypothetical protein
+KEDHDOMB_00447	gene
+KEDHDOMB_00448	CDS	hypothetical protein
+KEDHDOMB_00448	gene
+KEDHDOMB_00449	CDS	hypothetical protein
+KEDHDOMB_00449	gene
+KEDHDOMB_00450	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+KEDHDOMB_00450	gene	tatD
+KEDHDOMB_00451	CDS	hypothetical protein
+KEDHDOMB_00451	gene
+KEDHDOMB_00452	CDS	3.4.21.-	putative peptidase
+KEDHDOMB_00452	gene
+KEDHDOMB_00453	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+KEDHDOMB_00453	gene	aldA
+KEDHDOMB_00454	CDS	hypothetical protein
+KEDHDOMB_00454	gene
+KEDHDOMB_00455	CDS	bmr3	Multidrug resistance protein 3
+KEDHDOMB_00455	gene	bmr3
+KEDHDOMB_00456	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+KEDHDOMB_00456	gene	menH
+KEDHDOMB_00457	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+KEDHDOMB_00457	gene	dgt
+KEDHDOMB_00458	CDS	regX3_1	Sensory transduction protein regX3
+KEDHDOMB_00458	gene	regX3_1
+KEDHDOMB_00459	CDS	baeS	2.7.13.3	Signal transduction histidine-protein kinase BaeS
+KEDHDOMB_00459	gene	baeS
+KEDHDOMB_00460	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+KEDHDOMB_00460	gene	arnT_1
+KEDHDOMB_00461	CDS	galE1	5.1.3.2	UDP-glucose 4-epimerase
+KEDHDOMB_00461	gene	galE1
+KEDHDOMB_00462	CDS	cynR	HTH-type transcriptional regulator CynR
+KEDHDOMB_00462	gene	cynR
+KEDHDOMB_00463	CDS	hypothetical protein
+KEDHDOMB_00463	gene
+KEDHDOMB_00464	CDS	hypothetical protein
+KEDHDOMB_00464	gene
+KEDHDOMB_00465	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+KEDHDOMB_00465	gene	sdcS_2
+KEDHDOMB_00466	CDS	hypothetical protein
+KEDHDOMB_00466	gene
+KEDHDOMB_00467	CDS	dnaK	Chaperone protein DnaK
+KEDHDOMB_00467	gene	dnaK
+KEDHDOMB_00468	CDS	dnaJ_2	Chaperone protein DnaJ
+KEDHDOMB_00468	gene	dnaJ_2
+KEDHDOMB_00469	CDS	hypothetical protein
+KEDHDOMB_00469	gene
+KEDHDOMB_00470	CDS	recR	Recombination protein RecR
+KEDHDOMB_00470	gene	recR
+KEDHDOMB_00471	CDS	Nucleoid-associated protein
+KEDHDOMB_00471	gene
+KEDHDOMB_00472	CDS	dnaX_1	2.7.7.7	DNA polymerase III subunit tau
+KEDHDOMB_00472	gene	dnaX_1
+KEDHDOMB_00473	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+KEDHDOMB_00473	gene	fumC
+KEDHDOMB_00474	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+KEDHDOMB_00474	gene	murB_2
+KEDHDOMB_00475	CDS	hypothetical protein
+KEDHDOMB_00475	gene
+KEDHDOMB_00476	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+KEDHDOMB_00476	gene	miaB
+KEDHDOMB_00477	CDS	mutS	DNA mismatch repair protein MutS
+KEDHDOMB_00477	gene	mutS
+KEDHDOMB_00478	CDS	mutL	DNA mismatch repair protein MutL
+KEDHDOMB_00478	gene	mutL
+KEDHDOMB_00479	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+KEDHDOMB_00479	gene	rsmJ
+KEDHDOMB_00480	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+KEDHDOMB_00480	gene	miaA
+KEDHDOMB_00481	CDS	hfq	RNA-binding protein Hfq
+KEDHDOMB_00481	gene	hfq
+KEDHDOMB_00482	CDS	hypothetical protein
+KEDHDOMB_00482	gene
+KEDHDOMB_00483	tRNA	tRNA-Val(gac)
+KEDHDOMB_00483	gene
+KEDHDOMB_00484	tRNA	tRNA-Asp(gtc)
+KEDHDOMB_00484	gene
+KEDHDOMB_00485	tRNA	tRNA-Gly(gcc)
+KEDHDOMB_00485	gene
+KEDHDOMB_00486	tRNA	tRNA-Cys(gca)
+KEDHDOMB_00486	gene
+KEDHDOMB_00487	tRNA	tRNA-Leu(taa)
+KEDHDOMB_00487	gene
+KEDHDOMB_00488	CDS	hypothetical protein
+KEDHDOMB_00488	gene
+KEDHDOMB_00489	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+KEDHDOMB_00489	gene	sufU
+KEDHDOMB_00490	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+KEDHDOMB_00490	gene	sufS
+KEDHDOMB_00491	CDS	sufD	FeS cluster assembly protein SufD
+KEDHDOMB_00491	gene	sufD
+KEDHDOMB_00492	CDS	sufB	FeS cluster assembly protein SufB
+KEDHDOMB_00492	gene	sufB
+KEDHDOMB_00493	CDS	sufC	Vegetative protein 296
+KEDHDOMB_00493	gene	sufC
+KEDHDOMB_00494	CDS	artP_1	Arginine-binding extracellular protein ArtP
+KEDHDOMB_00494	gene	artP_1
+KEDHDOMB_00495	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+KEDHDOMB_00495	gene	hypE
+KEDHDOMB_00496	CDS	hypD	Hydrogenase expression/formation protein HypD
+KEDHDOMB_00496	gene	hypD
+KEDHDOMB_00497	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+KEDHDOMB_00497	gene	hypC
+KEDHDOMB_00498	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+KEDHDOMB_00498	gene	hypF
+KEDHDOMB_00499	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+KEDHDOMB_00499	gene	hypB
+KEDHDOMB_00500	CDS	hypA	hydrogenase nickel incorporation protein HypA
+KEDHDOMB_00500	gene	hypA
+KEDHDOMB_00501	CDS	nuoI	1.6.5.11	NADH-quinone oxidoreductase subunit I
+KEDHDOMB_00501	gene	nuoI
+KEDHDOMB_00502	CDS	hycE	Formate hydrogenlyase subunit 5
+KEDHDOMB_00502	gene	hycE
+KEDHDOMB_00503	CDS	hypothetical protein
+KEDHDOMB_00503	gene
+KEDHDOMB_00504	CDS	hycG	Formate hydrogenlyase subunit 7
+KEDHDOMB_00504	gene	hycG
+KEDHDOMB_00505	CDS	hycD	Formate hydrogenlyase subunit 4
+KEDHDOMB_00505	gene	hycD
+KEDHDOMB_00506	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+KEDHDOMB_00506	gene	mnhA1
+KEDHDOMB_00507	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+KEDHDOMB_00507	gene	lpxA
+KEDHDOMB_00508	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+KEDHDOMB_00508	gene	gabR
+KEDHDOMB_00509	CDS	hypothetical protein
+KEDHDOMB_00509	gene
+KEDHDOMB_00510	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+KEDHDOMB_00510	gene	draG
+KEDHDOMB_00511	CDS	hypothetical protein
+KEDHDOMB_00511	gene
+KEDHDOMB_00512	CDS	hypothetical protein
+KEDHDOMB_00512	gene
+KEDHDOMB_00513	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+KEDHDOMB_00513	gene	gyrA
+KEDHDOMB_00514	CDS	hypothetical protein
+KEDHDOMB_00514	gene
+KEDHDOMB_00515	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+KEDHDOMB_00515	gene	cpdA_1
+KEDHDOMB_00516	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+KEDHDOMB_00516	gene	mutY
+KEDHDOMB_00517	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+KEDHDOMB_00517	gene	mutX
+KEDHDOMB_00518	CDS	hypothetical protein
+KEDHDOMB_00518	gene
+KEDHDOMB_00519	CDS	hypothetical protein
+KEDHDOMB_00519	gene
+KEDHDOMB_00520	CDS	hypothetical protein
+KEDHDOMB_00520	gene
+KEDHDOMB_00521	CDS	hypothetical protein
+KEDHDOMB_00521	gene
+KEDHDOMB_00522	CDS	hypothetical protein
+KEDHDOMB_00522	gene
+KEDHDOMB_00523	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+KEDHDOMB_00523	gene	bcrC
+KEDHDOMB_00524	CDS	hypothetical protein
+KEDHDOMB_00524	gene
+KEDHDOMB_00525	CDS	hypothetical protein
+KEDHDOMB_00525	gene
+KEDHDOMB_00526	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+KEDHDOMB_00526	gene	oppF_1
+KEDHDOMB_00527	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+KEDHDOMB_00527	gene	oppD_1
+KEDHDOMB_00528	CDS	hypothetical protein
+KEDHDOMB_00528	gene
+KEDHDOMB_00529	tRNA	tRNA-Cys(gca)
+KEDHDOMB_00529	gene
+KEDHDOMB_00530	CDS	ansA	3.5.1.1	L-asparaginase
+KEDHDOMB_00530	gene	ansA
+KEDHDOMB_00531	CDS	Leu/Ile/Val-binding protein 
+KEDHDOMB_00531	gene
+KEDHDOMB_00532	CDS	hypothetical protein
+KEDHDOMB_00532	gene
+KEDHDOMB_00533	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+KEDHDOMB_00533	gene	tag
+KEDHDOMB_00534	CDS	hypothetical protein
+KEDHDOMB_00534	gene
+KEDHDOMB_00535	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+KEDHDOMB_00535	gene	mnmA
+KEDHDOMB_00536	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+KEDHDOMB_00536	gene	fabM
+KEDHDOMB_00537	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+KEDHDOMB_00537	gene	dcuB
+KEDHDOMB_00538	CDS	pbpF_1	Penicillin-binding protein 1F
+KEDHDOMB_00538	gene	pbpF_1
+KEDHDOMB_00539	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+KEDHDOMB_00539	gene	gyrB
+KEDHDOMB_00540	CDS	rpsJ	30S ribosomal protein S10
+KEDHDOMB_00540	gene	rpsJ
+KEDHDOMB_00541	CDS	rplC	50S ribosomal protein L3
+KEDHDOMB_00541	gene	rplC
+KEDHDOMB_00542	CDS	rplD	50S ribosomal protein L4
+KEDHDOMB_00542	gene	rplD
+KEDHDOMB_00543	CDS	rplW	50S ribosomal protein L23
+KEDHDOMB_00543	gene	rplW
+KEDHDOMB_00544	CDS	rplB	50S ribosomal protein L2
+KEDHDOMB_00544	gene	rplB
+KEDHDOMB_00545	CDS	rpsS	30S ribosomal protein S19
+KEDHDOMB_00545	gene	rpsS
+KEDHDOMB_00546	CDS	rplV	50S ribosomal protein L22
+KEDHDOMB_00546	gene	rplV
+KEDHDOMB_00547	CDS	rpsC	30S ribosomal protein S3
+KEDHDOMB_00547	gene	rpsC
+KEDHDOMB_00548	CDS	rplP	50S ribosomal protein L16
+KEDHDOMB_00548	gene	rplP
+KEDHDOMB_00549	CDS	hypothetical protein
+KEDHDOMB_00549	gene
+KEDHDOMB_00550	CDS	hypothetical protein
+KEDHDOMB_00550	gene
+KEDHDOMB_00551	CDS	hypothetical protein
+KEDHDOMB_00551	gene
+KEDHDOMB_00552	CDS	hypothetical protein
+KEDHDOMB_00552	gene
+KEDHDOMB_00553	CDS	hypothetical protein
+KEDHDOMB_00553	gene
+KEDHDOMB_00554	CDS	putative transporter
+KEDHDOMB_00554	gene
+KEDHDOMB_00555	CDS	hypothetical protein
+KEDHDOMB_00555	gene
+KEDHDOMB_00556	CDS	hypothetical protein
+KEDHDOMB_00556	gene
+KEDHDOMB_00557	CDS	Virulence protein
+KEDHDOMB_00557	gene
+KEDHDOMB_00558	CDS	hypothetical protein
+KEDHDOMB_00558	gene
+KEDHDOMB_00559	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+KEDHDOMB_00559	gene	dnaC
+KEDHDOMB_00560	CDS	lon2	3.4.21.53	Lon protease 2
+KEDHDOMB_00560	gene	lon2
+KEDHDOMB_00561	CDS	hypothetical protein
+KEDHDOMB_00561	gene
+KEDHDOMB_00562	CDS	hypothetical protein
+KEDHDOMB_00562	gene
+KEDHDOMB_00563	CDS	hypothetical protein
+KEDHDOMB_00563	gene
+KEDHDOMB_00564	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+KEDHDOMB_00564	gene	bioF
+KEDHDOMB_00565	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+KEDHDOMB_00565	gene	bioW
+KEDHDOMB_00566	CDS	rplI	50S ribosomal protein L9
+KEDHDOMB_00566	gene	rplI
+KEDHDOMB_00567	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+KEDHDOMB_00567	gene	gdpP
+KEDHDOMB_00568	CDS	hypothetical protein
+KEDHDOMB_00568	gene
+KEDHDOMB_00569	CDS	rnjA	3.1.-.-	Ribonuclease J1
+KEDHDOMB_00569	gene	rnjA
+KEDHDOMB_00570	CDS	xseA	3.1.11.6	Exodeoxyribonuclease 7 large subunit
+KEDHDOMB_00570	gene	xseA
+KEDHDOMB_00571	CDS	xseB	3.1.11.6	Exodeoxyribonuclease 7 small subunit
+KEDHDOMB_00571	gene	xseB
+KEDHDOMB_00572	CDS	2.5.1.10	Farnesyl diphosphate synthase
+KEDHDOMB_00572	gene
+KEDHDOMB_00573	CDS	tlyA	Hemolysin A
+KEDHDOMB_00573	gene	tlyA
+KEDHDOMB_00574	CDS	nadK	2.7.1.23	NAD kinase
+KEDHDOMB_00574	gene	nadK
+KEDHDOMB_00575	CDS	argR	Arginine repressor
+KEDHDOMB_00575	gene	argR
+KEDHDOMB_00576	CDS	recN	DNA repair protein RecN
+KEDHDOMB_00576	gene	recN
+KEDHDOMB_00577	CDS	dapB	1.17.1.8	4-hydroxy-tetrahydrodipicolinate reductase
+KEDHDOMB_00577	gene	dapB
+KEDHDOMB_00578	CDS	asd	1.2.1.11	Aspartate-semialdehyde dehydrogenase
+KEDHDOMB_00578	gene	asd
+KEDHDOMB_00579	CDS	dapA	4.3.3.7	4-hydroxy-tetrahydrodipicolinate synthase
+KEDHDOMB_00579	gene	dapA
+KEDHDOMB_00580	CDS	hypothetical protein
+KEDHDOMB_00580	gene
+KEDHDOMB_00581	CDS	dapF	5.1.1.7	Diaminopimelate epimerase
+KEDHDOMB_00581	gene	dapF
+KEDHDOMB_00582	CDS	hypothetical protein
+KEDHDOMB_00582	gene
+KEDHDOMB_00583	CDS	hypothetical protein
+KEDHDOMB_00583	gene
+KEDHDOMB_00584	CDS	gmk	2.7.4.8	Guanylate kinase
+KEDHDOMB_00584	gene	gmk
+KEDHDOMB_00585	CDS	rpoZ	2.7.7.6	DNA-directed RNA polymerase subunit omega
+KEDHDOMB_00585	gene	rpoZ
+KEDHDOMB_00586	CDS	coaBC	Coenzyme A biosynthesis bifunctional protein CoaBC
+KEDHDOMB_00586	gene	coaBC
+KEDHDOMB_00587	CDS	metK	2.5.1.6	S-adenosylmethionine synthase
+KEDHDOMB_00587	gene	metK
+KEDHDOMB_00588	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+KEDHDOMB_00588	gene	thyA1
+KEDHDOMB_00589	CDS	folA	1.5.1.3	Dihydrofolate reductase
+KEDHDOMB_00589	gene	folA
+KEDHDOMB_00590	CDS	hypothetical protein
+KEDHDOMB_00590	gene
+KEDHDOMB_00591	CDS	hypothetical protein
+KEDHDOMB_00591	gene
+KEDHDOMB_00592	CDS	hypothetical protein
+KEDHDOMB_00592	gene
+KEDHDOMB_00593	CDS	hypothetical protein
+KEDHDOMB_00593	gene
+KEDHDOMB_00594	CDS	hypothetical protein
+KEDHDOMB_00594	gene
+KEDHDOMB_00595	CDS	aroL	2.7.1.71	Shikimate kinase 2
+KEDHDOMB_00595	gene	aroL
+KEDHDOMB_00596	CDS	hypothetical protein
+KEDHDOMB_00596	gene
+KEDHDOMB_00597	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+KEDHDOMB_00597	gene	pfkA
+KEDHDOMB_00598	CDS	gumD	2.7.8.31	UDP-glucose:undecaprenyl-phosphate glucose-1-phosphate transferase
+KEDHDOMB_00598	gene	gumD
+KEDHDOMB_00599	CDS	epsF	2.4.-.-	Putative glycosyltransferase EpsF
+KEDHDOMB_00599	gene	epsF
+KEDHDOMB_00600	CDS	hypothetical protein
+KEDHDOMB_00600	gene
+KEDHDOMB_00601	CDS	hisC	2.6.1.9	Histidinol-phosphate aminotransferase
+KEDHDOMB_00601	gene	hisC
+KEDHDOMB_00602	CDS	tarD	2.7.7.39	Glycerol-3-phosphate cytidylyltransferase
+KEDHDOMB_00602	gene	tarD
+KEDHDOMB_00603	CDS	epsJ_1	2.4.-.-	putative glycosyltransferase EpsJ
+KEDHDOMB_00603	gene	epsJ_1
+KEDHDOMB_00604	CDS	hypothetical protein
+KEDHDOMB_00604	gene
+KEDHDOMB_00605	CDS	hypothetical protein
+KEDHDOMB_00605	gene
+KEDHDOMB_00606	CDS	hypothetical protein
+KEDHDOMB_00606	gene
+KEDHDOMB_00607	CDS	hypothetical protein
+KEDHDOMB_00607	gene
+KEDHDOMB_00608	CDS	hypothetical protein
+KEDHDOMB_00608	gene
+KEDHDOMB_00609	CDS	hypothetical protein
+KEDHDOMB_00609	gene
+KEDHDOMB_00610	CDS	ytrE	ABC transporter ATP-binding protein YtrE
+KEDHDOMB_00610	gene	ytrE
+KEDHDOMB_00611	CDS	hypothetical protein
+KEDHDOMB_00611	gene
+KEDHDOMB_00612	CDS	hypothetical protein
+KEDHDOMB_00612	gene
+KEDHDOMB_00613	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+KEDHDOMB_00613	gene	mnmE
+KEDHDOMB_00614	CDS	udp	2.4.2.3	Uridine phosphorylase
+KEDHDOMB_00614	gene	udp
+KEDHDOMB_00615	CDS	perR_1	Transcriptional regulator PerR
+KEDHDOMB_00615	gene	perR_1
+KEDHDOMB_00616	CDS	hypothetical protein
+KEDHDOMB_00616	gene
+KEDHDOMB_00617	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+KEDHDOMB_00617	gene	znuA
+KEDHDOMB_00618	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+KEDHDOMB_00618	gene	znuC_2
+KEDHDOMB_00619	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+KEDHDOMB_00619	gene	znuB
+KEDHDOMB_00620	CDS	hypothetical protein
+KEDHDOMB_00620	gene
+KEDHDOMB_00621	CDS	mleA	4.1.1.101	Malolactic enzyme
+KEDHDOMB_00621	gene	mleA
+KEDHDOMB_00622	CDS	hypothetical protein
+KEDHDOMB_00622	gene
+KEDHDOMB_00623	CDS	hypothetical protein
+KEDHDOMB_00623	gene
+KEDHDOMB_00624	CDS	hypothetical protein
+KEDHDOMB_00624	gene
+KEDHDOMB_00625	CDS	hypothetical protein
+KEDHDOMB_00625	gene
+KEDHDOMB_00626	CDS	hypothetical protein
+KEDHDOMB_00626	gene
+KEDHDOMB_00627	CDS	hypothetical protein
+KEDHDOMB_00627	gene
+KEDHDOMB_00628	CDS	hypothetical protein
+KEDHDOMB_00628	gene
+KEDHDOMB_00629	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+KEDHDOMB_00629	gene	murAA
+KEDHDOMB_00630	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+KEDHDOMB_00630	gene	guaB_1
+KEDHDOMB_00631	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+KEDHDOMB_00631	gene	rlmH
+KEDHDOMB_00632	CDS	htrA	Putative serine protease HtrA
+KEDHDOMB_00632	gene	htrA
+KEDHDOMB_00633	CDS	rny	3.1.-.-	Ribonuclease Y
+KEDHDOMB_00633	gene	rny
+KEDHDOMB_00634	CDS	hypothetical protein
+KEDHDOMB_00634	gene
+KEDHDOMB_00635	CDS	hypothetical protein
+KEDHDOMB_00635	gene
+KEDHDOMB_00636	CDS	hypothetical protein
+KEDHDOMB_00636	gene
+KEDHDOMB_00637	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+KEDHDOMB_00637	gene	rpfG
+KEDHDOMB_00638	CDS	hypothetical protein
+KEDHDOMB_00638	gene
+KEDHDOMB_00639	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+KEDHDOMB_00639	gene	bacC
+KEDHDOMB_00640	CDS	hypothetical protein
+KEDHDOMB_00640	gene
+KEDHDOMB_00641	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+KEDHDOMB_00641	gene	ghrB
+KEDHDOMB_00642	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+KEDHDOMB_00642	gene	lysN
+KEDHDOMB_00643	CDS	ribF	Riboflavin biosynthesis protein RibF
+KEDHDOMB_00643	gene	ribF
+KEDHDOMB_00644	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+KEDHDOMB_00644	gene	truB
+KEDHDOMB_00645	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+KEDHDOMB_00645	gene	nrnA
+KEDHDOMB_00646	CDS	rbfA	Ribosome-binding factor A
+KEDHDOMB_00646	gene	rbfA
+KEDHDOMB_00647	CDS	hypothetical protein
+KEDHDOMB_00647	gene
+KEDHDOMB_00648	CDS	hypothetical protein
+KEDHDOMB_00648	gene
+KEDHDOMB_00649	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+KEDHDOMB_00649	gene	msrA
+KEDHDOMB_00650	CDS	argK	3.6.5.-	GTPase ArgK
+KEDHDOMB_00650	gene	argK
+KEDHDOMB_00651	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+KEDHDOMB_00651	gene	mutB_1
+KEDHDOMB_00652	CDS	scpA_1	5.4.99.2	Methylmalonyl-CoA mutase
+KEDHDOMB_00652	gene	scpA_1
+KEDHDOMB_00653	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+KEDHDOMB_00653	gene	mutB_2
+KEDHDOMB_00654	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+KEDHDOMB_00654	gene	gcdC
+KEDHDOMB_00655	CDS	hypothetical protein
+KEDHDOMB_00655	gene
+KEDHDOMB_00656	CDS	pccB	6.4.1.3	Propionyl-CoA carboxylase beta chain
+KEDHDOMB_00656	gene	pccB
+KEDHDOMB_00657	CDS	hypothetical protein
+KEDHDOMB_00657	gene
+KEDHDOMB_00658	CDS	3.6.-.-	putative GTPase
+KEDHDOMB_00658	gene
+KEDHDOMB_00659	CDS	scpA_2	5.4.99.2	Methylmalonyl-CoA mutase
+KEDHDOMB_00659	gene	scpA_2
+KEDHDOMB_00660	CDS	mutB_3	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+KEDHDOMB_00660	gene	mutB_3
+KEDHDOMB_00661	CDS	cat1	2.8.3.-	Succinyl-CoA:coenzyme A transferase
+KEDHDOMB_00661	gene	cat1
+KEDHDOMB_00662	CDS	tig	5.2.1.8	Trigger factor
+KEDHDOMB_00662	gene	tig
+KEDHDOMB_00663	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+KEDHDOMB_00663	gene	dagK
+KEDHDOMB_00664	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+KEDHDOMB_00664	gene	dctM
+KEDHDOMB_00665	CDS	hypothetical protein
+KEDHDOMB_00665	gene
+KEDHDOMB_00666	CDS	hypothetical protein
+KEDHDOMB_00666	gene
+KEDHDOMB_00667	CDS	dcd	3.5.4.13	dCTP deaminase
+KEDHDOMB_00667	gene	dcd
+KEDHDOMB_00668	CDS	hypothetical protein
+KEDHDOMB_00668	gene
+KEDHDOMB_00669	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+KEDHDOMB_00669	gene	speE
+KEDHDOMB_00670	CDS	prfC	Peptide chain release factor 3
+KEDHDOMB_00670	gene	prfC
+KEDHDOMB_00671	CDS	hypothetical protein
+KEDHDOMB_00671	gene
+KEDHDOMB_00672	CDS	hypothetical protein
+KEDHDOMB_00672	gene
+KEDHDOMB_00673	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+KEDHDOMB_00673	gene	opuBA_1
+KEDHDOMB_00674	CDS	opuCB	Carnitine transport permease protein OpuCB
+KEDHDOMB_00674	gene	opuCB
+KEDHDOMB_00675	CDS	adh_1	1.1.1.1	Alcohol dehydrogenase
+KEDHDOMB_00675	gene	adh_1
+KEDHDOMB_00676	CDS	hypothetical protein
+KEDHDOMB_00676	gene
+KEDHDOMB_00677	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+KEDHDOMB_00677	gene	gndA
+KEDHDOMB_00678	CDS	hypothetical protein
+KEDHDOMB_00678	gene
+KEDHDOMB_00679	CDS	hypothetical protein
+KEDHDOMB_00679	gene
+KEDHDOMB_00680	CDS	hypothetical protein
+KEDHDOMB_00680	gene
+KEDHDOMB_00681	CDS	trxA_1	Thioredoxin
+KEDHDOMB_00681	gene	trxA_1
+KEDHDOMB_00682	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+KEDHDOMB_00682	gene	yddA
+KEDHDOMB_00683	CDS	hypothetical protein
+KEDHDOMB_00683	gene
+KEDHDOMB_00684	CDS	hypothetical protein
+KEDHDOMB_00684	gene
+KEDHDOMB_00685	CDS	recF_2	DNA replication and repair protein RecF
+KEDHDOMB_00685	gene	recF_2
+KEDHDOMB_00686	CDS	hypothetical protein
+KEDHDOMB_00686	gene
+KEDHDOMB_00687	CDS	hypothetical protein
+KEDHDOMB_00687	gene
+KEDHDOMB_00688	CDS	hypothetical protein
+KEDHDOMB_00688	gene
+KEDHDOMB_00689	CDS	hypothetical protein
+KEDHDOMB_00689	gene
+KEDHDOMB_00690	CDS	hypothetical protein
+KEDHDOMB_00690	gene
+KEDHDOMB_00691	CDS	hypothetical protein
+KEDHDOMB_00691	gene
+KEDHDOMB_00692	CDS	hypothetical protein
+KEDHDOMB_00692	gene
+KEDHDOMB_00693	CDS	nagZ	3.2.1.52	Beta-hexosaminidase
+KEDHDOMB_00693	gene	nagZ
+KEDHDOMB_00694	CDS	hypothetical protein
+KEDHDOMB_00694	gene
+KEDHDOMB_00695	CDS	hypothetical protein
+KEDHDOMB_00695	gene
+KEDHDOMB_00696	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+KEDHDOMB_00696	gene	apbE_1
+KEDHDOMB_00697	CDS	exbB_2	Biopolymer transport protein ExbB
+KEDHDOMB_00697	gene	exbB_2
+KEDHDOMB_00698	CDS	hypothetical protein
+KEDHDOMB_00698	gene
+KEDHDOMB_00699	CDS	hypothetical protein
+KEDHDOMB_00699	gene
+KEDHDOMB_00700	CDS	efeU	Ferrous iron permease EfeU
+KEDHDOMB_00700	gene	efeU
+KEDHDOMB_00701	CDS	tpd	34 kDa membrane antigen
+KEDHDOMB_00701	gene	tpd
+KEDHDOMB_00702	CDS	hypothetical protein
+KEDHDOMB_00702	gene
+KEDHDOMB_00703	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+KEDHDOMB_00703	gene	macB_1
+KEDHDOMB_00704	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+KEDHDOMB_00704	gene	macB_2
+KEDHDOMB_00705	CDS	yknY_1	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+KEDHDOMB_00705	gene	yknY_1
+KEDHDOMB_00706	CDS	hypothetical protein
+KEDHDOMB_00706	gene
+KEDHDOMB_00707	CDS	hypothetical protein
+KEDHDOMB_00707	gene
+KEDHDOMB_00708	CDS	hypothetical protein
+KEDHDOMB_00708	gene
+KEDHDOMB_00709	CDS	hypothetical protein
+KEDHDOMB_00709	gene
+KEDHDOMB_00710	CDS	scpA_3	Segregation and condensation protein A
+KEDHDOMB_00710	gene	scpA_3
+KEDHDOMB_00711	CDS	scpB	Segregation and condensation protein B
+KEDHDOMB_00711	gene	scpB
+KEDHDOMB_00712	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+KEDHDOMB_00712	gene	rluB
+KEDHDOMB_00713	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+KEDHDOMB_00713	gene	mnmC
+KEDHDOMB_00714	CDS	cmk	2.7.4.25	Cytidylate kinase
+KEDHDOMB_00714	gene	cmk
+KEDHDOMB_00715	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+KEDHDOMB_00715	gene	plsC
+KEDHDOMB_00716	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+KEDHDOMB_00716	gene	ispH
+KEDHDOMB_00717	CDS	bioY_3	Biotin transporter BioY
+KEDHDOMB_00717	gene	bioY_3
+KEDHDOMB_00718	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+KEDHDOMB_00718	gene	sodA
+KEDHDOMB_00719	tRNA	tRNA-Thr(cgt)
+KEDHDOMB_00719	gene
+KEDHDOMB_00720	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+KEDHDOMB_00720	gene	ydfG
+KEDHDOMB_00721	CDS	yrrB_2	TPR repeat-containing protein YrrB
+KEDHDOMB_00721	gene	yrrB_2
+KEDHDOMB_00722	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+KEDHDOMB_00722	gene	patB
+KEDHDOMB_00723	CDS	hypothetical protein
+KEDHDOMB_00723	gene
+KEDHDOMB_00724	CDS	glnH_1	ABC transporter glutamine-binding protein GlnH
+KEDHDOMB_00724	gene	glnH_1
+KEDHDOMB_00725	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+KEDHDOMB_00725	gene	glnQ_2
+KEDHDOMB_00726	CDS	glnP_2	Glutamine transport system permease protein GlnP
+KEDHDOMB_00726	gene	glnP_2
+KEDHDOMB_00727	CDS	hypothetical protein
+KEDHDOMB_00727	gene
+KEDHDOMB_00728	CDS	hypothetical protein
+KEDHDOMB_00728	gene
+KEDHDOMB_00729	CDS	rbr	Rubrerythrin
+KEDHDOMB_00729	gene	rbr
+KEDHDOMB_00730	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+KEDHDOMB_00730	gene	fpgS
+KEDHDOMB_00731	CDS	valS	6.1.1.9	Valine--tRNA ligase
+KEDHDOMB_00731	gene	valS
+KEDHDOMB_00732	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+KEDHDOMB_00732	gene	ydjZ_2
+KEDHDOMB_00733	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+KEDHDOMB_00733	gene	btuR
+KEDHDOMB_00734	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+KEDHDOMB_00734	gene	menI
+KEDHDOMB_00735	CDS	rnc	3.1.26.3	Ribonuclease 3
+KEDHDOMB_00735	gene	rnc
+KEDHDOMB_00736	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+KEDHDOMB_00736	gene	fabF
+KEDHDOMB_00737	CDS	acpP	Acyl carrier protein
+KEDHDOMB_00737	gene	acpP
+KEDHDOMB_00738	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+KEDHDOMB_00738	gene	fabG
+KEDHDOMB_00739	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+KEDHDOMB_00739	gene	fabD
+KEDHDOMB_00740	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+KEDHDOMB_00740	gene	fabH
+KEDHDOMB_00741	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+KEDHDOMB_00741	gene	plsX
+KEDHDOMB_00742	CDS	fcuA_1	Ferrichrome receptor FcuA
+KEDHDOMB_00742	gene	fcuA_1
+KEDHDOMB_00743	CDS	fcuA_2	Ferrichrome receptor FcuA
+KEDHDOMB_00743	gene	fcuA_2
+KEDHDOMB_00744	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+KEDHDOMB_00744	gene	oppF_2
+KEDHDOMB_00745	CDS	ddpD	putative D,D-dipeptide transport ATP-binding protein DdpD
+KEDHDOMB_00745	gene	ddpD
+KEDHDOMB_00746	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+KEDHDOMB_00746	gene	gsiD_1
+KEDHDOMB_00747	CDS	nikB_1	Nickel transport system permease protein NikB
+KEDHDOMB_00747	gene	nikB_1
+KEDHDOMB_00748	CDS	gsiB	Glutathione-binding protein GsiB
+KEDHDOMB_00748	gene	gsiB
+KEDHDOMB_00749	CDS	fcuA_3	Ferrichrome receptor FcuA
+KEDHDOMB_00749	gene	fcuA_3
+KEDHDOMB_00750	CDS	bioB	2.8.1.6	Biotin synthase
+KEDHDOMB_00750	gene	bioB
+KEDHDOMB_00751	CDS	hypothetical protein
+KEDHDOMB_00751	gene
+KEDHDOMB_00752	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+KEDHDOMB_00752	gene	ldhB_1
+KEDHDOMB_00753	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+KEDHDOMB_00753	gene	cfiB
+KEDHDOMB_00754	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+KEDHDOMB_00754	gene	dfx
+KEDHDOMB_00755	CDS	rd	1.-.-.-	Rubredoxin
+KEDHDOMB_00755	gene	rd
+KEDHDOMB_00756	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+KEDHDOMB_00756	gene	rpoB
+KEDHDOMB_00757	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+KEDHDOMB_00757	gene	rpoC
+KEDHDOMB_00758	CDS	putative ABC transporter ATP-binding protein
+KEDHDOMB_00758	gene
+KEDHDOMB_00759	CDS	hypothetical protein
+KEDHDOMB_00759	gene
+KEDHDOMB_00760	CDS	trxB	1.8.1.9	Thioredoxin reductase
+KEDHDOMB_00760	gene	trxB
+KEDHDOMB_00761	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+KEDHDOMB_00761	gene	ahpC
+KEDHDOMB_00762	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+KEDHDOMB_00762	gene	addB
+KEDHDOMB_00763	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+KEDHDOMB_00763	gene	addA
+KEDHDOMB_00764	CDS	hypothetical protein
+KEDHDOMB_00764	gene
+KEDHDOMB_00765	CDS	3.5.1.111	2-oxoglutaramate amidase
+KEDHDOMB_00765	gene
+KEDHDOMB_00766	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+KEDHDOMB_00766	gene	proA
+KEDHDOMB_00767	CDS	hypothetical protein
+KEDHDOMB_00767	gene
+KEDHDOMB_00768	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+KEDHDOMB_00768	gene	rsmG
+KEDHDOMB_00769	CDS	hypothetical protein
+KEDHDOMB_00769	gene
+KEDHDOMB_00770	CDS	hypothetical protein
+KEDHDOMB_00770	gene
+KEDHDOMB_00771	CDS	hypothetical protein
+KEDHDOMB_00771	gene
+KEDHDOMB_00772	CDS	hypothetical protein
+KEDHDOMB_00772	gene
+KEDHDOMB_00773	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+KEDHDOMB_00773	gene
+KEDHDOMB_00774	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+KEDHDOMB_00774	gene	mggB
+KEDHDOMB_00775	CDS	hypothetical protein
+KEDHDOMB_00775	gene
+KEDHDOMB_00776	CDS	hypothetical protein
+KEDHDOMB_00776	gene
+KEDHDOMB_00777	CDS	hypothetical protein
+KEDHDOMB_00777	gene
+KEDHDOMB_00778	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+KEDHDOMB_00778	gene	mnmG
+KEDHDOMB_00779	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+KEDHDOMB_00779	gene	rclA
+KEDHDOMB_00780	CDS	ygaZ	Inner membrane protein YgaZ
+KEDHDOMB_00780	gene	ygaZ
+KEDHDOMB_00781	CDS	hypothetical protein
+KEDHDOMB_00781	gene
+KEDHDOMB_00782	CDS	hypothetical protein
+KEDHDOMB_00782	gene
+KEDHDOMB_00783	CDS	fyuA	Pesticin receptor
+KEDHDOMB_00783	gene	fyuA
+KEDHDOMB_00784	CDS	nikA_1	Nickel-binding periplasmic protein
+KEDHDOMB_00784	gene	nikA_1
+KEDHDOMB_00785	CDS	cmoM	2.1.1.-	tRNA 5-carboxymethoxyuridine methyltransferase
+KEDHDOMB_00785	gene	cmoM
+KEDHDOMB_00786	CDS	nikB_2	Nickel transport system permease protein NikB
+KEDHDOMB_00786	gene	nikB_2
+KEDHDOMB_00787	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+KEDHDOMB_00787	gene	gsiD_2
+KEDHDOMB_00788	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+KEDHDOMB_00788	gene	oppF_3
+KEDHDOMB_00789	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+KEDHDOMB_00789	gene	nikE
+KEDHDOMB_00790	CDS	hypothetical protein
+KEDHDOMB_00790	gene
+KEDHDOMB_00791	tRNA	tRNA-Ser(gct)
+KEDHDOMB_00791	gene
+KEDHDOMB_00792	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+KEDHDOMB_00792	gene	ddh
+KEDHDOMB_00793	CDS	hypothetical protein
+KEDHDOMB_00793	gene
+KEDHDOMB_00794	CDS	comEC	ComE operon protein 3
+KEDHDOMB_00794	gene	comEC
+KEDHDOMB_00795	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+KEDHDOMB_00795	gene	nnr
+KEDHDOMB_00796	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+KEDHDOMB_00796	gene	acpS
+KEDHDOMB_00797	CDS	rpsT	30S ribosomal protein S20
+KEDHDOMB_00797	gene	rpsT
+KEDHDOMB_00798	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+KEDHDOMB_00798	gene	purD
+KEDHDOMB_00799	CDS	purH	Bifunctional purine biosynthesis protein PurH
+KEDHDOMB_00799	gene	purH
+KEDHDOMB_00800	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+KEDHDOMB_00800	gene	purN
+KEDHDOMB_00801	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+KEDHDOMB_00801	gene	purM
+KEDHDOMB_00802	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+KEDHDOMB_00802	gene	purF_1
+KEDHDOMB_00803	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+KEDHDOMB_00803	gene	purC
+KEDHDOMB_00804	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+KEDHDOMB_00804	gene	purE_1
+KEDHDOMB_00805	CDS	hypothetical protein
+KEDHDOMB_00805	gene
+KEDHDOMB_00806	CDS	hypothetical protein
+KEDHDOMB_00806	gene
+KEDHDOMB_00807	CDS	hypothetical protein
+KEDHDOMB_00807	gene
+KEDHDOMB_00808	CDS	hypothetical protein
+KEDHDOMB_00808	gene
+KEDHDOMB_00809	CDS	hypothetical protein
+KEDHDOMB_00809	gene
+KEDHDOMB_00810	CDS	hypothetical protein
+KEDHDOMB_00810	gene
+KEDHDOMB_00811	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+KEDHDOMB_00811	gene	pyrE_1
+KEDHDOMB_00812	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+KEDHDOMB_00812	gene	guaA
+KEDHDOMB_00813	CDS	ydiO	2.1.1.37	putative BsuMI modification methylase subunit YdiO
+KEDHDOMB_00813	gene	ydiO
+KEDHDOMB_00814	CDS	hypothetical protein
+KEDHDOMB_00814	gene
+KEDHDOMB_00815	CDS	hypothetical protein
+KEDHDOMB_00815	gene
+KEDHDOMB_00816	CDS	hypothetical protein
+KEDHDOMB_00816	gene
+KEDHDOMB_00817	CDS	recJ	3.1.-.-	Single-stranded-DNA-specific exonuclease RecJ
+KEDHDOMB_00817	gene	recJ
+KEDHDOMB_00818	CDS	relA	2.7.6.5	GTP pyrophosphokinase
+KEDHDOMB_00818	gene	relA
+KEDHDOMB_00819	CDS	dtd	3.1.1.96	D-aminoacyl-tRNA deacylase
+KEDHDOMB_00819	gene	dtd
+KEDHDOMB_00820	CDS	3.-.-.-	putative metallo-hydrolase
+KEDHDOMB_00820	gene
+KEDHDOMB_00821	CDS	hypothetical protein
+KEDHDOMB_00821	gene
+KEDHDOMB_00822	CDS	fur	Ferric uptake regulation protein
+KEDHDOMB_00822	gene	fur
+KEDHDOMB_00823	CDS	hisS	6.1.1.21	Histidine--tRNA ligase
+KEDHDOMB_00823	gene	hisS
+KEDHDOMB_00824	CDS	aspS	6.1.1.12	Aspartate--tRNA ligase
+KEDHDOMB_00824	gene	aspS
+KEDHDOMB_00825	CDS	putative AAA domain-containing protein
+KEDHDOMB_00825	gene
+KEDHDOMB_00826	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+KEDHDOMB_00826	gene	gtaB
+KEDHDOMB_00827	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+KEDHDOMB_00827	gene	galE
+KEDHDOMB_00828	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+KEDHDOMB_00828	gene	pgcA
+KEDHDOMB_00829	CDS	glnQ_3	Glutamine transport ATP-binding protein GlnQ
+KEDHDOMB_00829	gene	glnQ_3
+KEDHDOMB_00830	CDS	glnP_3	Glutamine transport system permease protein GlnP
+KEDHDOMB_00830	gene	glnP_3
+KEDHDOMB_00831	CDS	fliY_1	L-cystine-binding protein FliY
+KEDHDOMB_00831	gene	fliY_1
+KEDHDOMB_00832	CDS	artP_2	Arginine-binding extracellular protein ArtP
+KEDHDOMB_00832	gene	artP_2
+KEDHDOMB_00833	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+KEDHDOMB_00833	gene	rsuA
+KEDHDOMB_00834	CDS	regX3_2	Sensory transduction protein regX3
+KEDHDOMB_00834	gene	regX3_2
+KEDHDOMB_00835	CDS	hypothetical protein
+KEDHDOMB_00835	gene
+KEDHDOMB_00836	CDS	hypothetical protein
+KEDHDOMB_00836	gene
+KEDHDOMB_00837	CDS	hypothetical protein
+KEDHDOMB_00837	gene
+KEDHDOMB_00838	CDS	hypothetical protein
+KEDHDOMB_00838	gene
+KEDHDOMB_00839	CDS	rpsQ	30S ribosomal protein S17
+KEDHDOMB_00839	gene	rpsQ
+KEDHDOMB_00840	CDS	rplN	50S ribosomal protein L14
+KEDHDOMB_00840	gene	rplN
+KEDHDOMB_00841	CDS	rplX	50S ribosomal protein L24
+KEDHDOMB_00841	gene	rplX
+KEDHDOMB_00842	CDS	rplE	50S ribosomal protein L5
+KEDHDOMB_00842	gene	rplE
+KEDHDOMB_00843	CDS	rpsN2	Alternate 30S ribosomal protein S14
+KEDHDOMB_00843	gene	rpsN2
+KEDHDOMB_00844	CDS	rpsH	30S ribosomal protein S8
+KEDHDOMB_00844	gene	rpsH
+KEDHDOMB_00845	CDS	rplF	50S ribosomal protein L6
+KEDHDOMB_00845	gene	rplF
+KEDHDOMB_00846	CDS	rplR	50S ribosomal protein L18
+KEDHDOMB_00846	gene	rplR
+KEDHDOMB_00847	CDS	rpsE	30S ribosomal protein S5
+KEDHDOMB_00847	gene	rpsE
+KEDHDOMB_00848	CDS	rpmD	50S ribosomal protein L30
+KEDHDOMB_00848	gene	rpmD
+KEDHDOMB_00849	CDS	rplO	50S ribosomal protein L15
+KEDHDOMB_00849	gene	rplO
+KEDHDOMB_00850	CDS	secY	Protein translocase subunit SecY
+KEDHDOMB_00850	gene	secY
+KEDHDOMB_00851	CDS	adk	2.7.4.3	Adenylate kinase
+KEDHDOMB_00851	gene	adk
+KEDHDOMB_00852	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+KEDHDOMB_00852	gene	map
+KEDHDOMB_00853	CDS	infA	Translation initiation factor IF-1
+KEDHDOMB_00853	gene	infA
+KEDHDOMB_00854	CDS	rpsM	30S ribosomal protein S13
+KEDHDOMB_00854	gene	rpsM
+KEDHDOMB_00855	CDS	rpsK	30S ribosomal protein S11
+KEDHDOMB_00855	gene	rpsK
+KEDHDOMB_00856	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+KEDHDOMB_00856	gene	rpoA
+KEDHDOMB_00857	CDS	rplQ	50S ribosomal protein L17
+KEDHDOMB_00857	gene	rplQ
+KEDHDOMB_00858	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+KEDHDOMB_00858	gene	polC_2
+KEDHDOMB_00859	CDS	ribN	Riboflavin transporter
+KEDHDOMB_00859	gene	ribN
+KEDHDOMB_00860	CDS	hypothetical protein
+KEDHDOMB_00860	gene
+KEDHDOMB_00861	CDS	hypothetical protein
+KEDHDOMB_00861	gene
+KEDHDOMB_00862	CDS	hypothetical protein
+KEDHDOMB_00862	gene
+KEDHDOMB_00863	CDS	hypothetical protein
+KEDHDOMB_00863	gene
+KEDHDOMB_00864	CDS	trkA	Trk system potassium uptake protein TrkA
+KEDHDOMB_00864	gene	trkA
+KEDHDOMB_00865	CDS	trkH	Trk system potassium uptake protein TrkH
+KEDHDOMB_00865	gene	trkH
+KEDHDOMB_00866	CDS	htpX_2	3.4.24.-	Protease HtpX
+KEDHDOMB_00866	gene	htpX_2
+KEDHDOMB_00867	CDS	hypothetical protein
+KEDHDOMB_00867	gene
+KEDHDOMB_00868	CDS	hypothetical protein
+KEDHDOMB_00868	gene
+KEDHDOMB_00869	CDS	hypothetical protein
+KEDHDOMB_00869	gene
+KEDHDOMB_00870	CDS	hypothetical protein
+KEDHDOMB_00870	gene
+KEDHDOMB_00871	CDS	perR_2	Peroxide operon regulator
+KEDHDOMB_00871	gene	perR_2
+KEDHDOMB_00872	CDS	hypothetical protein
+KEDHDOMB_00872	gene
+KEDHDOMB_00873	CDS	atpC	ATP synthase epsilon chain
+KEDHDOMB_00873	gene	atpC
+KEDHDOMB_00874	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+KEDHDOMB_00874	gene	atpD
+KEDHDOMB_00875	CDS	atpG	ATP synthase gamma chain
+KEDHDOMB_00875	gene	atpG
+KEDHDOMB_00876	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+KEDHDOMB_00876	gene	atpA
+KEDHDOMB_00877	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+KEDHDOMB_00877	gene	atpH
+KEDHDOMB_00878	CDS	atpF	ATP synthase subunit b
+KEDHDOMB_00878	gene	atpF
+KEDHDOMB_00879	CDS	atpE	ATP synthase subunit c
+KEDHDOMB_00879	gene	atpE
+KEDHDOMB_00880	CDS	atpB	ATP synthase subunit a
+KEDHDOMB_00880	gene	atpB
+KEDHDOMB_00881	CDS	hypothetical protein
+KEDHDOMB_00881	gene
+KEDHDOMB_00882	CDS	hypothetical protein
+KEDHDOMB_00882	gene
+KEDHDOMB_00883	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+KEDHDOMB_00883	gene	mnaA
+KEDHDOMB_00884	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+KEDHDOMB_00884	gene	tagO
+KEDHDOMB_00885	CDS	hypothetical protein
+KEDHDOMB_00885	gene
+KEDHDOMB_00886	CDS	yidC2	Membrane protein insertase YidC 2
+KEDHDOMB_00886	gene	yidC2
+KEDHDOMB_00887	CDS	yidD	Putative membrane protein insertion efficiency factor
+KEDHDOMB_00887	gene	yidD
+KEDHDOMB_00888	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+KEDHDOMB_00888	gene	rnpA
+KEDHDOMB_00889	CDS	rpmH	50S ribosomal protein L34
+KEDHDOMB_00889	gene	rpmH
+KEDHDOMB_00890	CDS	hypothetical protein
+KEDHDOMB_00890	gene
+KEDHDOMB_00891	CDS	hypothetical protein
+KEDHDOMB_00891	gene
+KEDHDOMB_00892	CDS	epsJ_2	2.4.-.-	putative glycosyltransferase EpsJ
+KEDHDOMB_00892	gene	epsJ_2
+KEDHDOMB_00893	CDS	hypothetical protein
+KEDHDOMB_00893	gene
+KEDHDOMB_00894	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+KEDHDOMB_00894	gene	eptC_2
+KEDHDOMB_00895	CDS	hypothetical protein
+KEDHDOMB_00895	gene
+KEDHDOMB_00896	CDS	icaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+KEDHDOMB_00896	gene	icaB
+KEDHDOMB_00897	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+KEDHDOMB_00897	gene	bshA
+KEDHDOMB_00898	CDS	yvgN	1.1.1.-	Glyoxal reductase
+KEDHDOMB_00898	gene	yvgN
+KEDHDOMB_00899	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+KEDHDOMB_00899	gene	xpt
+KEDHDOMB_00900	CDS	xanQ	Xanthine permease XanQ
+KEDHDOMB_00900	gene	xanQ
+KEDHDOMB_00901	CDS	hypothetical protein
+KEDHDOMB_00901	gene
+KEDHDOMB_00902	CDS	hypothetical protein
+KEDHDOMB_00902	gene
+KEDHDOMB_00903	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+KEDHDOMB_00903	gene	pyrB
+KEDHDOMB_00904	CDS	pyrC	3.5.2.3	Dihydroorotase
+KEDHDOMB_00904	gene	pyrC
+KEDHDOMB_00905	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+KEDHDOMB_00905	gene	carA
+KEDHDOMB_00906	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+KEDHDOMB_00906	gene	carB
+KEDHDOMB_00907	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+KEDHDOMB_00907	gene	pyrK
+KEDHDOMB_00908	CDS	pyrDB	1.3.1.14	Dihydroorotate dehydrogenase B (NAD(+)), catalytic subunit
+KEDHDOMB_00908	gene	pyrDB
+KEDHDOMB_00909	CDS	dnaX_2	2.7.7.7	DNA polymerase III subunit gamma/tau
+KEDHDOMB_00909	gene	dnaX_2
+KEDHDOMB_00910	CDS	hypothetical protein
+KEDHDOMB_00910	gene
+KEDHDOMB_00911	CDS	yfiC_2	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+KEDHDOMB_00911	gene	yfiC_2
+KEDHDOMB_00912	CDS	csy3	CRISPR-associated protein Csy3
+KEDHDOMB_00912	gene	csy3
+KEDHDOMB_00913	CDS	cas6f	3.1.-.-	CRISPR-associated endonuclease Cas6/Csy4
+KEDHDOMB_00913	gene	cas6f
+KEDHDOMB_00914	CDS	CRISPR-associated protein Cas10/Csm1
+KEDHDOMB_00914	gene
+KEDHDOMB_00915	CDS	csm2	CRISPR type III-associated protein Csm2
+KEDHDOMB_00915	gene	csm2
+KEDHDOMB_00916	CDS	csm3	CRISPR type III-associated RAMP protein Csm3
+KEDHDOMB_00916	gene	csm3
+KEDHDOMB_00917	CDS	csm4	CRISPR type III-associated RAMP protein Csm4
+KEDHDOMB_00917	gene	csm4
+KEDHDOMB_00918	CDS	hypothetical protein
+KEDHDOMB_00918	gene
+KEDHDOMB_00919	CDS	cas6	3.1.-.-	CRISPR-associated endoribonuclease Cas6
+KEDHDOMB_00919	gene	cas6
+KEDHDOMB_00920	CDS	csm6	CRISPR-associated protein Csm6
+KEDHDOMB_00920	gene	csm6
+KEDHDOMB_00921	CDS	cas1_1	3.1.-.-	CRISPR-associated endonuclease Cas1
+KEDHDOMB_00921	gene	cas1_1
+KEDHDOMB_00922	CDS	cas2_1	3.1.-.-	CRISPR-associated endoribonuclease Cas2
+KEDHDOMB_00922	gene	cas2_1
+KEDHDOMB_00923	CDS	hypothetical protein
+KEDHDOMB_00923	gene
+KEDHDOMB_00924	CDS	hypothetical protein
+KEDHDOMB_00924	gene
+KEDHDOMB_00925	CDS	ybhR	Inner membrane transport permease YbhR
+KEDHDOMB_00925	gene	ybhR
+KEDHDOMB_00926	CDS	ybhS	Inner membrane transport permease YbhS
+KEDHDOMB_00926	gene	ybhS
+KEDHDOMB_00927	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+KEDHDOMB_00927	gene	ybhF
+KEDHDOMB_00928	CDS	mdtN	Multidrug resistance protein MdtN
+KEDHDOMB_00928	gene	mdtN
+KEDHDOMB_00929	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+KEDHDOMB_00929	gene	fic
+KEDHDOMB_00930	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+KEDHDOMB_00930	gene	copA
+KEDHDOMB_00931	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+KEDHDOMB_00931	gene	csoR_1
+KEDHDOMB_00932	CDS	hypothetical protein
+KEDHDOMB_00932	gene
+KEDHDOMB_00933	CDS	hypothetical protein
+KEDHDOMB_00933	gene
+KEDHDOMB_00934	CDS	ywlF	5.3.1.-	Putative sugar phosphate isomerase YwlF
+KEDHDOMB_00934	gene	ywlF
+KEDHDOMB_00935	CDS	ywlC	2.7.7.87	Threonylcarbamoyl-AMP synthase
+KEDHDOMB_00935	gene	ywlC
+KEDHDOMB_00936	CDS	prmC	2.1.1.297	Release factor glutamine methyltransferase
+KEDHDOMB_00936	gene	prmC
+KEDHDOMB_00937	CDS	prfA	Peptide chain release factor 1
+KEDHDOMB_00937	gene	prfA
+KEDHDOMB_00938	CDS	rpmE2	50S ribosomal protein L31 type B
+KEDHDOMB_00938	gene	rpmE2
+KEDHDOMB_00939	CDS	trxA_2	Thioredoxin
+KEDHDOMB_00939	gene	trxA_2
+KEDHDOMB_00940	CDS	rng	3.1.26.-	Ribonuclease G
+KEDHDOMB_00940	gene	rng
+KEDHDOMB_00941	CDS	hypothetical protein
+KEDHDOMB_00941	gene
+KEDHDOMB_00942	CDS	hypothetical protein
+KEDHDOMB_00942	gene
+KEDHDOMB_00943	CDS	mrdB	2.4.1.129	Peptidoglycan glycosyltransferase MrdB
+KEDHDOMB_00943	gene	mrdB
+KEDHDOMB_00944	CDS	minD	Septum site-determining protein MinD
+KEDHDOMB_00944	gene	minD
+KEDHDOMB_00945	CDS	hypothetical protein
+KEDHDOMB_00945	gene
+KEDHDOMB_00946	CDS	hypothetical protein
+KEDHDOMB_00946	gene
+KEDHDOMB_00947	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+KEDHDOMB_00947	gene	gppA
+KEDHDOMB_00948	CDS	ppk	2.7.4.1	Polyphosphate kinase
+KEDHDOMB_00948	gene	ppk
+KEDHDOMB_00949	CDS	yocH_2	Cell wall-binding protein YocH
+KEDHDOMB_00949	gene	yocH_2
+KEDHDOMB_00950	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+KEDHDOMB_00950	gene	lspA
+KEDHDOMB_00951	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+KEDHDOMB_00951	gene	rluD_1
+KEDHDOMB_00952	CDS	3.4.11.-	putative aminopeptidase
+KEDHDOMB_00952	gene
+KEDHDOMB_00953	tmRNA	ssrA	transfer-messenger RNA, SsrA
+KEDHDOMB_00953	gene	ssrA
+KEDHDOMB_00954	CDS	trxA_3	Thioredoxin
+KEDHDOMB_00954	gene	trxA_3
+KEDHDOMB_00955	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+KEDHDOMB_00955	gene	thiM
+KEDHDOMB_00956	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+KEDHDOMB_00956	gene	thiE
+KEDHDOMB_00957	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+KEDHDOMB_00957	gene	soj
+KEDHDOMB_00958	CDS	sglT	Sodium/glucose cotransporter
+KEDHDOMB_00958	gene	sglT
+KEDHDOMB_00959	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+KEDHDOMB_00959	gene	gph
+KEDHDOMB_00960	CDS	rarA	Replication-associated recombination protein A
+KEDHDOMB_00960	gene	rarA
+KEDHDOMB_00961	CDS	GTP cyclohydrolase 1 type 2 
+KEDHDOMB_00961	gene
+KEDHDOMB_00962	CDS	arfA	Peptidoglycan-binding protein ArfA
+KEDHDOMB_00962	gene	arfA
+KEDHDOMB_00963	CDS	hypothetical protein
+KEDHDOMB_00963	gene
+KEDHDOMB_00964	CDS	hypothetical protein
+KEDHDOMB_00964	gene
+KEDHDOMB_00965	CDS	hypothetical protein
+KEDHDOMB_00965	gene
+KEDHDOMB_00966	CDS	hypothetical protein
+KEDHDOMB_00966	gene
+KEDHDOMB_00967	CDS	recF_3	DNA replication and repair protein RecF
+KEDHDOMB_00967	gene	recF_3
+KEDHDOMB_00968	CDS	hypothetical protein
+KEDHDOMB_00968	gene
+KEDHDOMB_00969	CDS	hypothetical protein
+KEDHDOMB_00969	gene
+KEDHDOMB_00970	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+KEDHDOMB_00970	gene	cshE
+KEDHDOMB_00971	CDS	hypothetical protein
+KEDHDOMB_00971	gene
+KEDHDOMB_00972	CDS	panT	Pantothenic acid transporter PanT
+KEDHDOMB_00972	gene	panT
+KEDHDOMB_00973	CDS	hypothetical protein
+KEDHDOMB_00973	gene
+KEDHDOMB_00974	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+KEDHDOMB_00974	gene	bepA
+KEDHDOMB_00975	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+KEDHDOMB_00975	gene	dacB
+KEDHDOMB_00976	CDS	ftsL_2	Cell division protein FtsL
+KEDHDOMB_00976	gene	ftsL_2
+KEDHDOMB_00977	CDS	yugI	General stress protein 13
+KEDHDOMB_00977	gene	yugI
+KEDHDOMB_00978	CDS	ppx	3.6.1.11	Exopolyphosphatase
+KEDHDOMB_00978	gene	ppx
+KEDHDOMB_00979	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+KEDHDOMB_00979	gene	tilS
+KEDHDOMB_00980	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+KEDHDOMB_00980	gene	hpt
+KEDHDOMB_00981	CDS	rnmV	3.1.26.8	Ribonuclease M5
+KEDHDOMB_00981	gene	rnmV
+KEDHDOMB_00982	CDS	arlR	Response regulator ArlR
+KEDHDOMB_00982	gene	arlR
+KEDHDOMB_00983	CDS	eno	4.2.1.11	Enolase
+KEDHDOMB_00983	gene	eno
+KEDHDOMB_00984	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+KEDHDOMB_00984	gene	tpiA
+KEDHDOMB_00985	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+KEDHDOMB_00985	gene	pgk
+KEDHDOMB_00986	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+KEDHDOMB_00986	gene	gap1
+KEDHDOMB_00987	CDS	1.13.12.16	Nitronate monooxygenase
+KEDHDOMB_00987	gene
+KEDHDOMB_00988	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+KEDHDOMB_00988	gene	dapH
+KEDHDOMB_00989	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+KEDHDOMB_00989	gene	lysA
+KEDHDOMB_00990	CDS	glnH_2	Glutamine-binding periplasmic protein
+KEDHDOMB_00990	gene	glnH_2
+KEDHDOMB_00991	CDS	hypothetical protein
+KEDHDOMB_00991	gene
+KEDHDOMB_00992	CDS	hypothetical protein
+KEDHDOMB_00992	gene
+KEDHDOMB_00993	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+KEDHDOMB_00993	gene	guaB_2
+KEDHDOMB_00994	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+KEDHDOMB_00994	gene	livH
+KEDHDOMB_00995	CDS	hypothetical protein
+KEDHDOMB_00995	gene
+KEDHDOMB_00996	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+KEDHDOMB_00996	gene	opuBA_2
+KEDHDOMB_00997	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+KEDHDOMB_00997	gene	livF
+KEDHDOMB_00998	CDS	hypothetical protein
+KEDHDOMB_00998	gene
+KEDHDOMB_00999	CDS	metG	6.1.1.10	Methionine--tRNA ligase
+KEDHDOMB_00999	gene	metG
+KEDHDOMB_01000	CDS	dtd3	3.1.1.96	D-aminoacyl-tRNA deacylase
+KEDHDOMB_01000	gene	dtd3
+KEDHDOMB_01001	CDS	hypothetical protein
+KEDHDOMB_01001	gene
+KEDHDOMB_01002	CDS	glpX	3.1.3.11	Fructose-1,6-bisphosphatase class 2
+KEDHDOMB_01002	gene	glpX
+KEDHDOMB_01003	CDS	sipT	3.4.21.89	Signal peptidase I T
+KEDHDOMB_01003	gene	sipT
+KEDHDOMB_01004	CDS	dapL	2.6.1.83	LL-diaminopimelate aminotransferase
+KEDHDOMB_01004	gene	dapL
+KEDHDOMB_01005	CDS	ychF	Ribosome-binding ATPase YchF
+KEDHDOMB_01005	gene	ychF
+KEDHDOMB_01006	CDS	sfsA	Sugar fermentation stimulation protein A
+KEDHDOMB_01006	gene	sfsA
+KEDHDOMB_01007	CDS	lgt	2.4.99.-	Prolipoprotein diacylglyceryl transferase
+KEDHDOMB_01007	gene	lgt
+KEDHDOMB_01008	CDS	uvrC	UvrABC system protein C
+KEDHDOMB_01008	gene	uvrC
+KEDHDOMB_01009	CDS	uvrA	UvrABC system protein A
+KEDHDOMB_01009	gene	uvrA
+KEDHDOMB_01010	CDS	uvrB	UvrABC system protein B
+KEDHDOMB_01010	gene	uvrB
+KEDHDOMB_01011	CDS	hypothetical protein
+KEDHDOMB_01011	gene
+KEDHDOMB_01012	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+KEDHDOMB_01012	gene	gatB
+KEDHDOMB_01013	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+KEDHDOMB_01013	gene	gatA
+KEDHDOMB_01014	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+KEDHDOMB_01014	gene	gatC
+KEDHDOMB_01015	CDS	hypothetical protein
+KEDHDOMB_01015	gene
+KEDHDOMB_01016	CDS	hypothetical protein
+KEDHDOMB_01016	gene
+KEDHDOMB_01017	CDS	hypothetical protein
+KEDHDOMB_01017	gene
+KEDHDOMB_01018	CDS	hypothetical protein
+KEDHDOMB_01018	gene
+KEDHDOMB_01019	CDS	trpA	4.2.1.20	Tryptophan synthase alpha chain
+KEDHDOMB_01019	gene	trpA
+KEDHDOMB_01020	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+KEDHDOMB_01020	gene	trpB
+KEDHDOMB_01021	CDS	pilE	Fimbrial protein
+KEDHDOMB_01021	gene	pilE
+KEDHDOMB_01022	CDS	hypothetical protein
+KEDHDOMB_01022	gene
+KEDHDOMB_01023	CDS	glnA	6.3.1.2	Glutamine synthetase
+KEDHDOMB_01023	gene	glnA
+KEDHDOMB_01024	CDS	hypothetical protein
+KEDHDOMB_01024	gene
+KEDHDOMB_01025	CDS	hypothetical protein
+KEDHDOMB_01025	gene
+KEDHDOMB_01026	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+KEDHDOMB_01026	gene	loiP
+KEDHDOMB_01027	CDS	occP	Octopine permease ATP-binding protein P
+KEDHDOMB_01027	gene	occP
+KEDHDOMB_01028	CDS	artQ	Arginine transport system permease protein ArtQ
+KEDHDOMB_01028	gene	artQ
+KEDHDOMB_01029	CDS	fliY_2	L-cystine-binding protein FliY
+KEDHDOMB_01029	gene	fliY_2
+KEDHDOMB_01030	CDS	hypothetical protein
+KEDHDOMB_01030	gene
+KEDHDOMB_01031	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+KEDHDOMB_01031	gene	cpdA_2
+KEDHDOMB_01032	CDS	hypothetical protein
+KEDHDOMB_01032	gene
+KEDHDOMB_01033	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+KEDHDOMB_01033	gene	rluD_2
+KEDHDOMB_01034	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+KEDHDOMB_01034	gene	cobB
+KEDHDOMB_01035	CDS	hypothetical protein
+KEDHDOMB_01035	gene
+KEDHDOMB_01036	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+KEDHDOMB_01036	gene	ynhG
+KEDHDOMB_01037	CDS	hypothetical protein
+KEDHDOMB_01037	gene
+KEDHDOMB_01038	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+KEDHDOMB_01038	gene	ileS
+KEDHDOMB_01039	CDS	hypothetical protein
+KEDHDOMB_01039	gene
+KEDHDOMB_01040	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+KEDHDOMB_01040	gene	deoD
+KEDHDOMB_01041	CDS	hypothetical protein
+KEDHDOMB_01041	gene
+KEDHDOMB_01042	CDS	hypothetical protein
+KEDHDOMB_01042	gene
+KEDHDOMB_01043	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+KEDHDOMB_01043	gene	purE_2
+KEDHDOMB_01044	CDS	hypothetical protein
+KEDHDOMB_01044	gene
+KEDHDOMB_01045	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+KEDHDOMB_01045	gene	lpxC
+KEDHDOMB_01046	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+KEDHDOMB_01046	gene	fabZ
+KEDHDOMB_01047	CDS	hypothetical protein
+KEDHDOMB_01047	gene
+KEDHDOMB_01048	CDS	ddpF	putative D,D-dipeptide transport ATP-binding protein DdpF
+KEDHDOMB_01048	gene	ddpF
+KEDHDOMB_01049	CDS	gsiA	3.6.3.-	Glutathione import ATP-binding protein GsiA
+KEDHDOMB_01049	gene	gsiA
+KEDHDOMB_01050	CDS	dppC	Dipeptide transport system permease protein DppC
+KEDHDOMB_01050	gene	dppC
+KEDHDOMB_01051	CDS	dppB	Dipeptide transport system permease protein DppB
+KEDHDOMB_01051	gene	dppB
+KEDHDOMB_01052	CDS	appA	Oligopeptide-binding protein AppA
+KEDHDOMB_01052	gene	appA
+KEDHDOMB_01053	CDS	slpA_3	S-layer protein SlpA
+KEDHDOMB_01053	gene	slpA_3
+KEDHDOMB_01054	CDS	hypothetical protein
+KEDHDOMB_01054	gene
+KEDHDOMB_01055	CDS	hypothetical protein
+KEDHDOMB_01055	gene
+KEDHDOMB_01056	CDS	gltP	Proton/glutamate-aspartate symporter
+KEDHDOMB_01056	gene	gltP
+KEDHDOMB_01057	CDS	rhaS	HTH-type transcriptional activator RhaS
+KEDHDOMB_01057	gene	rhaS
+KEDHDOMB_01058	CDS	mrgA	Metalloregulation DNA-binding stress protein
+KEDHDOMB_01058	gene	mrgA
+KEDHDOMB_01059	CDS	hypothetical protein
+KEDHDOMB_01059	gene
+KEDHDOMB_01060	CDS	hypothetical protein
+KEDHDOMB_01060	gene
+KEDHDOMB_01061	CDS	cstA	Carbon starvation protein A
+KEDHDOMB_01061	gene	cstA
+KEDHDOMB_01062	CDS	hypothetical protein
+KEDHDOMB_01062	gene
+KEDHDOMB_01063	CDS	hypothetical protein
+KEDHDOMB_01063	gene
+KEDHDOMB_01064	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+KEDHDOMB_01064	gene	polC_3
+KEDHDOMB_01065	CDS	hypothetical protein
+KEDHDOMB_01065	gene
+KEDHDOMB_01066	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+KEDHDOMB_01066	gene	bcp
+KEDHDOMB_01067	CDS	hypothetical protein
+KEDHDOMB_01067	gene
+KEDHDOMB_01068	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+KEDHDOMB_01068	gene	potA_2
+KEDHDOMB_01069	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+KEDHDOMB_01069	gene	ydcU
+KEDHDOMB_01070	CDS	futA1_1	Iron uptake protein A1
+KEDHDOMB_01070	gene	futA1_1
+KEDHDOMB_01071	CDS	pbpF_2	Penicillin-binding protein 1F
+KEDHDOMB_01071	gene	pbpF_2
+KEDHDOMB_01072	CDS	hypothetical protein
+KEDHDOMB_01072	gene
+KEDHDOMB_01073	CDS	hypothetical protein
+KEDHDOMB_01073	gene
+KEDHDOMB_01074	CDS	hypothetical protein
+KEDHDOMB_01074	gene
+KEDHDOMB_01075	CDS	hypothetical protein
+KEDHDOMB_01075	gene
+KEDHDOMB_01076	CDS	hypothetical protein
+KEDHDOMB_01076	gene
+KEDHDOMB_01077	CDS	hypothetical protein
+KEDHDOMB_01077	gene
+KEDHDOMB_01078	CDS	hypothetical protein
+KEDHDOMB_01078	gene
+KEDHDOMB_01079	CDS	hypothetical protein
+KEDHDOMB_01079	gene
+KEDHDOMB_01080	CDS	hypothetical protein
+KEDHDOMB_01080	gene
+KEDHDOMB_01081	CDS	hypothetical protein
+KEDHDOMB_01081	gene
+KEDHDOMB_01082	CDS	hypothetical protein
+KEDHDOMB_01082	gene
+KEDHDOMB_01083	CDS	hypothetical protein
+KEDHDOMB_01083	gene
+KEDHDOMB_01084	CDS	hypothetical protein
+KEDHDOMB_01084	gene
+KEDHDOMB_01085	CDS	hypothetical protein
+KEDHDOMB_01085	gene
+KEDHDOMB_01086	CDS	hypothetical protein
+KEDHDOMB_01086	gene
+KEDHDOMB_01087	CDS	hypothetical protein
+KEDHDOMB_01087	gene
+KEDHDOMB_01088	CDS	fliA	RNA polymerase sigma factor FliA
+KEDHDOMB_01088	gene	fliA
+KEDHDOMB_01089	CDS	hypothetical protein
+KEDHDOMB_01089	gene
+KEDHDOMB_01090	CDS	bamA	Outer membrane protein assembly factor BamA
+KEDHDOMB_01090	gene	bamA
+KEDHDOMB_01091	CDS	hypothetical protein
+KEDHDOMB_01091	gene
+KEDHDOMB_01092	CDS	hypothetical protein
+KEDHDOMB_01092	gene
+KEDHDOMB_01093	CDS	hypothetical protein
+KEDHDOMB_01093	gene
+KEDHDOMB_01094	CDS	hypothetical protein
+KEDHDOMB_01094	gene
+KEDHDOMB_01095	CDS	putative transporter
+KEDHDOMB_01095	gene
+KEDHDOMB_01096	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+KEDHDOMB_01096	gene	ppsA
+KEDHDOMB_01097	CDS	ccpN	Transcriptional repressor CcpN
+KEDHDOMB_01097	gene	ccpN
+KEDHDOMB_01098	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+KEDHDOMB_01098	gene	yqfL
+KEDHDOMB_01099	CDS	nikB_3	Nickel transport system permease protein NikB
+KEDHDOMB_01099	gene	nikB_3
+KEDHDOMB_01100	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+KEDHDOMB_01100	gene	ddpC
+KEDHDOMB_01101	CDS	nikA_2	Nickel-binding periplasmic protein
+KEDHDOMB_01101	gene	nikA_2
+KEDHDOMB_01102	CDS	greA	Transcription elongation factor GreA
+KEDHDOMB_01102	gene	greA
+KEDHDOMB_01103	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+KEDHDOMB_01103	gene	lysS
+KEDHDOMB_01104	CDS	hypothetical protein
+KEDHDOMB_01104	gene
+KEDHDOMB_01105	CDS	hypothetical protein
+KEDHDOMB_01105	gene
+KEDHDOMB_01106	CDS	hypothetical protein
+KEDHDOMB_01106	gene
+KEDHDOMB_01107	CDS	hypothetical protein
+KEDHDOMB_01107	gene
+KEDHDOMB_01108	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+KEDHDOMB_01108	gene	apeB
+KEDHDOMB_01109	CDS	hypothetical protein
+KEDHDOMB_01109	gene
+KEDHDOMB_01110	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+KEDHDOMB_01110	gene	truA_1
+KEDHDOMB_01111	CDS	hypothetical protein
+KEDHDOMB_01111	gene
+KEDHDOMB_01112	CDS	hypothetical protein
+KEDHDOMB_01112	gene
+KEDHDOMB_01113	CDS	hypothetical protein
+KEDHDOMB_01113	gene
+KEDHDOMB_01114	CDS	hypothetical protein
+KEDHDOMB_01114	gene
+KEDHDOMB_01115	CDS	hypothetical protein
+KEDHDOMB_01115	gene
+KEDHDOMB_01116	CDS	hypothetical protein
+KEDHDOMB_01116	gene
+KEDHDOMB_01117	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+KEDHDOMB_01117	gene	clcA
+KEDHDOMB_01118	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+KEDHDOMB_01118	gene	fchA
+KEDHDOMB_01119	CDS	hypothetical protein
+KEDHDOMB_01119	gene
+KEDHDOMB_01120	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+KEDHDOMB_01120	gene	serA
+KEDHDOMB_01121	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+KEDHDOMB_01121	gene	serC
+KEDHDOMB_01122	tRNA	tRNA-Val(tac)
+KEDHDOMB_01122	gene
+KEDHDOMB_01123	CDS	hypothetical protein
+KEDHDOMB_01123	gene
+KEDHDOMB_01124	CDS	hypothetical protein
+KEDHDOMB_01124	gene
+KEDHDOMB_01125	tRNA	tRNA-Asn(gtt)
+KEDHDOMB_01125	gene
+KEDHDOMB_01126	tRNA	tRNA-Glu(ttc)
+KEDHDOMB_01126	gene
+KEDHDOMB_01127	tRNA	tRNA-Val(tac)
+KEDHDOMB_01127	gene
+KEDHDOMB_01128	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+KEDHDOMB_01128	gene	cshA
+KEDHDOMB_01129	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+KEDHDOMB_01129	gene	nadE
+KEDHDOMB_01130	CDS	lon1	3.4.21.53	Lon protease 1
+KEDHDOMB_01130	gene	lon1
+KEDHDOMB_01131	CDS	engB	putative GTP-binding protein EngB
+KEDHDOMB_01131	gene	engB
+KEDHDOMB_01132	CDS	hypothetical protein
+KEDHDOMB_01132	gene
+KEDHDOMB_01133	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+KEDHDOMB_01133	gene	mtnW
+KEDHDOMB_01134	CDS	2.4.-.-	putative glycosyltransferase
+KEDHDOMB_01134	gene
+KEDHDOMB_01135	CDS	hypothetical protein
+KEDHDOMB_01135	gene
+KEDHDOMB_01136	CDS	hypothetical protein
+KEDHDOMB_01136	gene
+KEDHDOMB_01137	CDS	hypothetical protein
+KEDHDOMB_01137	gene
+KEDHDOMB_01138	CDS	hypothetical protein
+KEDHDOMB_01138	gene
+KEDHDOMB_01139	CDS	hypothetical protein
+KEDHDOMB_01139	gene
+KEDHDOMB_01140	CDS	hypothetical protein
+KEDHDOMB_01140	gene
+KEDHDOMB_01141	CDS	slmA	Nucleoid occlusion factor SlmA
+KEDHDOMB_01141	gene	slmA
+KEDHDOMB_01142	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+KEDHDOMB_01142	gene	ddpA_1
+KEDHDOMB_01143	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+KEDHDOMB_01143	gene	tyrS
+KEDHDOMB_01144	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+KEDHDOMB_01144	gene	gloA
+KEDHDOMB_01145	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+KEDHDOMB_01145	gene	tcdA
+KEDHDOMB_01146	CDS	hypothetical protein
+KEDHDOMB_01146	gene
+KEDHDOMB_01147	CDS	hypothetical protein
+KEDHDOMB_01147	gene
+KEDHDOMB_01148	CDS	hypothetical protein
+KEDHDOMB_01148	gene
+KEDHDOMB_01149	CDS	hypothetical protein
+KEDHDOMB_01149	gene
+KEDHDOMB_01150	CDS	hypothetical protein
+KEDHDOMB_01150	gene
+KEDHDOMB_01151	CDS	potE_1	Putrescine transporter PotE
+KEDHDOMB_01151	gene	potE_1
+KEDHDOMB_01152	CDS	hypothetical protein
+KEDHDOMB_01152	gene
+KEDHDOMB_01153	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+KEDHDOMB_01153	gene	upp
+KEDHDOMB_01154	CDS	hypothetical protein
+KEDHDOMB_01154	gene
+KEDHDOMB_01155	CDS	typA	GTP-binding protein TypA/BipA
+KEDHDOMB_01155	gene	typA
+KEDHDOMB_01156	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+KEDHDOMB_01156	gene	teaD
+KEDHDOMB_01157	CDS	Putative universal stress protein
+KEDHDOMB_01157	gene
+KEDHDOMB_01158	CDS	Putative universal stress protein
+KEDHDOMB_01158	gene
+KEDHDOMB_01159	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+KEDHDOMB_01159	gene	cnrA
+KEDHDOMB_01160	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+KEDHDOMB_01160	gene
+KEDHDOMB_01161	CDS	ecfA1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+KEDHDOMB_01161	gene	ecfA1
+KEDHDOMB_01162	CDS	ecfA2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+KEDHDOMB_01162	gene	ecfA2
+KEDHDOMB_01163	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+KEDHDOMB_01163	gene	ecfT_1
+KEDHDOMB_01164	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+KEDHDOMB_01164	gene	truA_2
+KEDHDOMB_01165	CDS	hypothetical protein
+KEDHDOMB_01165	gene
+KEDHDOMB_01166	CDS	mdtE	Multidrug resistance protein MdtE
+KEDHDOMB_01166	gene	mdtE
+KEDHDOMB_01167	CDS	hypothetical protein
+KEDHDOMB_01167	gene
+KEDHDOMB_01168	CDS	hypothetical protein
+KEDHDOMB_01168	gene
+KEDHDOMB_01169	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+KEDHDOMB_01169	gene	ogt
+KEDHDOMB_01170	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+KEDHDOMB_01170	gene
+KEDHDOMB_01171	CDS	mexA	Multidrug resistance protein MexA
+KEDHDOMB_01171	gene	mexA
+KEDHDOMB_01172	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+KEDHDOMB_01172	gene	fprA1
+KEDHDOMB_01173	CDS	hypothetical protein
+KEDHDOMB_01173	gene
+KEDHDOMB_01174	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+KEDHDOMB_01174	gene	mleN_1
+KEDHDOMB_01175	CDS	hypothetical protein
+KEDHDOMB_01175	gene
+KEDHDOMB_01176	CDS	hypothetical protein
+KEDHDOMB_01176	gene
+KEDHDOMB_01177	CDS	sdpR	Transcriptional repressor SdpR
+KEDHDOMB_01177	gene	sdpR
+KEDHDOMB_01178	CDS	hypothetical protein
+KEDHDOMB_01178	gene
+KEDHDOMB_01179	CDS	hypothetical protein
+KEDHDOMB_01179	gene
+KEDHDOMB_01180	CDS	hypothetical protein
+KEDHDOMB_01180	gene
+KEDHDOMB_01181	CDS	hypothetical protein
+KEDHDOMB_01181	gene
+KEDHDOMB_01182	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+KEDHDOMB_01182	gene	cadA
+KEDHDOMB_01183	CDS	hypothetical protein
+KEDHDOMB_01183	gene
+KEDHDOMB_01184	CDS	ziaR	Transcriptional repressor SmtB 
+KEDHDOMB_01184	gene	ziaR
+KEDHDOMB_01185	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+KEDHDOMB_01185	gene	ribBA
+KEDHDOMB_01186	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+KEDHDOMB_01186	gene	ribH
+KEDHDOMB_01187	CDS	hypothetical protein
+KEDHDOMB_01187	gene
+KEDHDOMB_01188	CDS	hypothetical protein
+KEDHDOMB_01188	gene
+KEDHDOMB_01189	CDS	folP	2.5.1.15	Dihydropteroate synthase
+KEDHDOMB_01189	gene	folP
+KEDHDOMB_01190	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+KEDHDOMB_01190	gene	folB
+KEDHDOMB_01191	CDS	sulD	Bifunctional folate synthesis protein
+KEDHDOMB_01191	gene	sulD
+KEDHDOMB_01192	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+KEDHDOMB_01192	gene	mfd
+KEDHDOMB_01193	CDS	hypothetical protein
+KEDHDOMB_01193	gene
+KEDHDOMB_01194	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+KEDHDOMB_01194	gene	hemL
+KEDHDOMB_01195	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+KEDHDOMB_01195	gene	hemB
+KEDHDOMB_01196	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+KEDHDOMB_01196	gene	nasF
+KEDHDOMB_01197	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+KEDHDOMB_01197	gene	hemC
+KEDHDOMB_01198	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+KEDHDOMB_01198	gene	hemA
+KEDHDOMB_01199	CDS	cysG	Siroheme synthase
+KEDHDOMB_01199	gene	cysG
+KEDHDOMB_01200	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+KEDHDOMB_01200	gene	csoR_2
+KEDHDOMB_01201	CDS	nudF	3.6.1.13	ADP-ribose pyrophosphatase
+KEDHDOMB_01201	gene	nudF
+KEDHDOMB_01202	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+KEDHDOMB_01202	gene	dut
+KEDHDOMB_01203	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+KEDHDOMB_01203	gene	pnp
+KEDHDOMB_01204	CDS	rpsO	30S ribosomal protein S15
+KEDHDOMB_01204	gene	rpsO
+KEDHDOMB_01205	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+KEDHDOMB_01205	gene	yxdL
+KEDHDOMB_01206	CDS	hypothetical protein
+KEDHDOMB_01206	gene
+KEDHDOMB_01207	CDS	hypothetical protein
+KEDHDOMB_01207	gene
+KEDHDOMB_01208	CDS	hypothetical protein
+KEDHDOMB_01208	gene
+KEDHDOMB_01209	CDS	hypothetical protein
+KEDHDOMB_01209	gene
+KEDHDOMB_01210	CDS	hypothetical protein
+KEDHDOMB_01210	gene
+KEDHDOMB_01211	CDS	hypothetical protein
+KEDHDOMB_01211	gene
+KEDHDOMB_01212	tRNA	tRNA-Arg(cct)
+KEDHDOMB_01212	gene
+KEDHDOMB_01213	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+KEDHDOMB_01213	gene	aroB
+KEDHDOMB_01214	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+KEDHDOMB_01214	gene	tyrA
+KEDHDOMB_01215	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+KEDHDOMB_01215	gene	cysS
+KEDHDOMB_01216	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+KEDHDOMB_01216	gene	mrnC
+KEDHDOMB_01217	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+KEDHDOMB_01217	gene
+KEDHDOMB_01218	CDS	hypothetical protein
+KEDHDOMB_01218	gene
+KEDHDOMB_01219	CDS	secG	putative protein-export membrane protein SecG
+KEDHDOMB_01219	gene	secG
+KEDHDOMB_01220	CDS	rnr	3.1.13.1	Ribonuclease R
+KEDHDOMB_01220	gene	rnr
+KEDHDOMB_01221	CDS	smpB	SsrA-binding protein
+KEDHDOMB_01221	gene	smpB
+KEDHDOMB_01222	CDS	hypothetical protein
+KEDHDOMB_01222	gene
+KEDHDOMB_01223	CDS	cwlD	3.5.1.28	Germination-specific N-acetylmuramoyl-L-alanine amidase
+KEDHDOMB_01223	gene	cwlD
+KEDHDOMB_01224	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+KEDHDOMB_01224	gene	pgaB
+KEDHDOMB_01225	CDS	hypothetical protein
+KEDHDOMB_01225	gene
+KEDHDOMB_01226	CDS	hypothetical protein
+KEDHDOMB_01226	gene
+KEDHDOMB_01227	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+KEDHDOMB_01227	gene	pyrF
+KEDHDOMB_01228	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+KEDHDOMB_01228	gene	pyrE_2
+KEDHDOMB_01229	CDS	hypothetical protein
+KEDHDOMB_01229	gene
+KEDHDOMB_01230	CDS	spoVB	Stage V sporulation protein B
+KEDHDOMB_01230	gene	spoVB
+KEDHDOMB_01231	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+KEDHDOMB_01231	gene	mazG
+KEDHDOMB_01232	CDS	hup	DNA-binding protein HU
+KEDHDOMB_01232	gene	hup
+KEDHDOMB_01233	CDS	speF	4.1.1.17	Inducible ornithine decarboxylase
+KEDHDOMB_01233	gene	speF
+KEDHDOMB_01234	CDS	potE_2	Putrescine transporter PotE
+KEDHDOMB_01234	gene	potE_2
+KEDHDOMB_01235	CDS	odcI	4.1.1.17	Inducible ornithine decarboxylase
+KEDHDOMB_01235	gene	odcI
+KEDHDOMB_01236	CDS	adh_2	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+KEDHDOMB_01236	gene	adh_2
+KEDHDOMB_01237	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+KEDHDOMB_01237	gene	ldhB_2
+KEDHDOMB_01238	CDS	hypothetical protein
+KEDHDOMB_01238	gene
+KEDHDOMB_01239	CDS	putative transcriptional regulatory protein
+KEDHDOMB_01239	gene
+KEDHDOMB_01240	CDS	hypothetical protein
+KEDHDOMB_01240	gene
+KEDHDOMB_01241	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+KEDHDOMB_01241	gene	trmD
+KEDHDOMB_01242	CDS	rimM	Ribosome maturation factor RimM
+KEDHDOMB_01242	gene	rimM
+KEDHDOMB_01243	CDS	hypothetical protein
+KEDHDOMB_01243	gene
+KEDHDOMB_01244	CDS	hypothetical protein
+KEDHDOMB_01244	gene
+KEDHDOMB_01245	tRNA	tRNA-Met(cat)
+KEDHDOMB_01245	gene
+KEDHDOMB_01246	tRNA	tRNA-Thr(ggt)
+KEDHDOMB_01246	gene
+KEDHDOMB_01247	tRNA	tRNA-Met(cat)
+KEDHDOMB_01247	gene
+KEDHDOMB_01248	tRNA	tRNA-Tyr(gta)
+KEDHDOMB_01248	gene
+KEDHDOMB_01249	tRNA	tRNA-Thr(tgt)
+KEDHDOMB_01249	gene
+KEDHDOMB_01250	CDS	hypothetical protein
+KEDHDOMB_01250	gene
+KEDHDOMB_01251	CDS	hypothetical protein
+KEDHDOMB_01251	gene
+KEDHDOMB_01252	CDS	whiA	Putative sporulation transcription regulator WhiA
+KEDHDOMB_01252	gene	whiA
+KEDHDOMB_01253	CDS	Gluconeogenesis factor
+KEDHDOMB_01253	gene
+KEDHDOMB_01254	CDS	yvcJ	Nucleotide-binding protein YvcJ
+KEDHDOMB_01254	gene	yvcJ
+KEDHDOMB_01255	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+KEDHDOMB_01255	gene	yidA_1
+KEDHDOMB_01256	CDS	hypothetical protein
+KEDHDOMB_01256	gene
+KEDHDOMB_01257	CDS	comEA	ComE operon protein 1
+KEDHDOMB_01257	gene	comEA
+KEDHDOMB_01258	CDS	hypothetical protein
+KEDHDOMB_01258	gene
+KEDHDOMB_01259	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+KEDHDOMB_01259	gene	coaD
+KEDHDOMB_01260	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+KEDHDOMB_01260	gene	rsmD
+KEDHDOMB_01261	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+KEDHDOMB_01261	gene	gpsA
+KEDHDOMB_01262	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+KEDHDOMB_01262	gene	plsY
+KEDHDOMB_01263	CDS	der	GTPase Der
+KEDHDOMB_01263	gene	der
+KEDHDOMB_01264	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+KEDHDOMB_01264	gene	ftnA
+KEDHDOMB_01265	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+KEDHDOMB_01265	gene	gluD
+KEDHDOMB_01266	CDS	hypothetical protein
+KEDHDOMB_01266	gene
+KEDHDOMB_01267	CDS	hypothetical protein
+KEDHDOMB_01267	gene
+KEDHDOMB_01268	CDS	hypothetical protein
+KEDHDOMB_01268	gene
+KEDHDOMB_01269	CDS	rluC_1	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+KEDHDOMB_01269	gene	rluC_1
+KEDHDOMB_01270	CDS	hypothetical protein
+KEDHDOMB_01270	gene
+KEDHDOMB_01271	CDS	hypothetical protein
+KEDHDOMB_01271	gene
+KEDHDOMB_01272	CDS	spoVD	Stage V sporulation protein D
+KEDHDOMB_01272	gene	spoVD
+KEDHDOMB_01273	CDS	cca	2.7.7.72	CCA-adding enzyme
+KEDHDOMB_01273	gene	cca
+KEDHDOMB_01274	CDS	1.1.1.38	NAD-dependent malic enzyme
+KEDHDOMB_01274	gene
+KEDHDOMB_01275	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+KEDHDOMB_01275	gene
+KEDHDOMB_01276	CDS	hypothetical protein
+KEDHDOMB_01276	gene
+KEDHDOMB_01277	CDS	3.1.3.5	5'-nucleotidase
+KEDHDOMB_01277	gene
+KEDHDOMB_01278	CDS	hypothetical protein
+KEDHDOMB_01278	gene
+KEDHDOMB_01279	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+KEDHDOMB_01279	gene	pspE
+KEDHDOMB_01280	CDS	hypothetical protein
+KEDHDOMB_01280	gene
+KEDHDOMB_01281	CDS	chrA1	Chromate transport protein
+KEDHDOMB_01281	gene	chrA1
+KEDHDOMB_01282	CDS	srpC	putative chromate transport protein
+KEDHDOMB_01282	gene	srpC
+KEDHDOMB_01283	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+KEDHDOMB_01283	gene	citC
+KEDHDOMB_01284	CDS	hypothetical protein
+KEDHDOMB_01284	gene
+KEDHDOMB_01285	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+KEDHDOMB_01285	gene	polC_4
+KEDHDOMB_01286	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+KEDHDOMB_01286	gene	glyQ
+KEDHDOMB_01287	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+KEDHDOMB_01287	gene	glyS
+KEDHDOMB_01288	CDS	aspC	2.6.1.1	Aspartate aminotransferase
+KEDHDOMB_01288	gene	aspC
+KEDHDOMB_01289	CDS	yhjX	putative MFS-type transporter YhjX
+KEDHDOMB_01289	gene	yhjX
+KEDHDOMB_01290	CDS	cirA_2	Colicin I receptor
+KEDHDOMB_01290	gene	cirA_2
+KEDHDOMB_01291	CDS	btuB_2	Vitamin B12 transporter BtuB
+KEDHDOMB_01291	gene	btuB_2
+KEDHDOMB_01292	CDS	tolC	Outer membrane protein TolC
+KEDHDOMB_01292	gene	tolC
+KEDHDOMB_01293	CDS	hypothetical protein
+KEDHDOMB_01293	gene
+KEDHDOMB_01294	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+KEDHDOMB_01294	gene	mkl
+KEDHDOMB_01295	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+KEDHDOMB_01295	gene	mlaE
+KEDHDOMB_01296	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+KEDHDOMB_01296	gene	spoIVB
+KEDHDOMB_01297	CDS	hypothetical protein
+KEDHDOMB_01297	gene
+KEDHDOMB_01298	CDS	pheS	6.1.1.20	Phenylalanine--tRNA ligase alpha subunit
+KEDHDOMB_01298	gene	pheS
+KEDHDOMB_01299	CDS	1.3.99.-	putative acyl-CoA dehydrogenase fadE25
+KEDHDOMB_01299	gene
+KEDHDOMB_01300	CDS	macB_3	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+KEDHDOMB_01300	gene	macB_3
+KEDHDOMB_01301	CDS	yknY_2	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+KEDHDOMB_01301	gene	yknY_2
+KEDHDOMB_01302	CDS	GTP cyclohydrolase 1 type 2 
+KEDHDOMB_01302	gene
+KEDHDOMB_01303	CDS	trmK	2.1.1.217	tRNA (adenine(22)-N(1))-methyltransferase
+KEDHDOMB_01303	gene	trmK
+KEDHDOMB_01304	tRNA	tRNA-Met(cat)
+KEDHDOMB_01304	gene
+KEDHDOMB_01305	CDS	sigA_2	RNA polymerase sigma factor SigA
+KEDHDOMB_01305	gene	sigA_2
+KEDHDOMB_01306	CDS	dnaG	2.7.7.-	DNA primase
+KEDHDOMB_01306	gene	dnaG
+KEDHDOMB_01307	CDS	hypothetical protein
+KEDHDOMB_01307	gene
+KEDHDOMB_01308	CDS	uppP	3.6.1.27	Undecaprenyl-diphosphatase
+KEDHDOMB_01308	gene	uppP
+KEDHDOMB_01309	CDS	hypothetical protein
+KEDHDOMB_01309	gene
+KEDHDOMB_01310	CDS	hypothetical protein
+KEDHDOMB_01310	gene
+KEDHDOMB_01311	CDS	hypothetical protein
+KEDHDOMB_01311	gene
+KEDHDOMB_01312	CDS	hypothetical protein
+KEDHDOMB_01312	gene
+KEDHDOMB_01313	CDS	hypothetical protein
+KEDHDOMB_01313	gene
+KEDHDOMB_01314	CDS	hypothetical protein
+KEDHDOMB_01314	gene
+KEDHDOMB_01315	CDS	2.1.1.72	putative type I restriction enzymeP M protein
+KEDHDOMB_01315	gene
+KEDHDOMB_01316	CDS	hypothetical protein
+KEDHDOMB_01316	gene
+KEDHDOMB_01317	CDS	hmuU_2	Hemin transport system permease protein HmuU
+KEDHDOMB_01317	gene	hmuU_2
+KEDHDOMB_01318	CDS	fecE	Fe(3+) dicitrate transport ATP-binding protein FecE
+KEDHDOMB_01318	gene	fecE
+KEDHDOMB_01319	CDS	hmuU_3	Hemin transport system permease protein HmuU
+KEDHDOMB_01319	gene	hmuU_3
+KEDHDOMB_01320	CDS	yhfQ	Putative ABC transporter substrate-binding lipoprotein YhfQ
+KEDHDOMB_01320	gene	yhfQ
+KEDHDOMB_01321	CDS	fcuA_4	Ferrichrome receptor FcuA
+KEDHDOMB_01321	gene	fcuA_4
+KEDHDOMB_01322	tRNA	tRNA-Ala(ggc)
+KEDHDOMB_01322	gene
+KEDHDOMB_01323	CDS	hypothetical protein
+KEDHDOMB_01323	gene
+KEDHDOMB_01324	CDS	hypothetical protein
+KEDHDOMB_01324	gene
+KEDHDOMB_01325	CDS	hypothetical protein
+KEDHDOMB_01325	gene
+KEDHDOMB_01326	CDS	hypothetical protein
+KEDHDOMB_01326	gene
+KEDHDOMB_01327	CDS	hypothetical protein
+KEDHDOMB_01327	gene
+KEDHDOMB_01328	CDS	slpA_4	S-layer protein SlpA
+KEDHDOMB_01328	gene	slpA_4
+KEDHDOMB_01329	CDS	rpmG2	50S ribosomal protein L33 2
+KEDHDOMB_01329	gene	rpmG2
+KEDHDOMB_01330	CDS	secE	Protein translocase subunit SecE
+KEDHDOMB_01330	gene	secE
+KEDHDOMB_01331	CDS	nusG	Transcription termination/antitermination protein NusG
+KEDHDOMB_01331	gene	nusG
+KEDHDOMB_01332	CDS	rplK	50S ribosomal protein L11
+KEDHDOMB_01332	gene	rplK
+KEDHDOMB_01333	CDS	rplA	50S ribosomal protein L1
+KEDHDOMB_01333	gene	rplA
+KEDHDOMB_01334	CDS	rplJ	50S ribosomal protein L10
+KEDHDOMB_01334	gene	rplJ
+KEDHDOMB_01335	CDS	rplL	50S ribosomal protein L7/L12
+KEDHDOMB_01335	gene	rplL
+KEDHDOMB_01336	CDS	btuB_3	Vitamin B12 transporter BtuB
+KEDHDOMB_01336	gene	btuB_3
+KEDHDOMB_01337	CDS	cirA_3	Colicin I receptor
+KEDHDOMB_01337	gene	cirA_3
+KEDHDOMB_01338	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+KEDHDOMB_01338	gene	mleN_2
+KEDHDOMB_01339	CDS	mntP	putative manganese efflux pump MntP
+KEDHDOMB_01339	gene	mntP
+KEDHDOMB_01340	CDS	hypothetical protein
+KEDHDOMB_01340	gene
+KEDHDOMB_01341	CDS	hypothetical protein
+KEDHDOMB_01341	gene
+KEDHDOMB_01342	CDS	cirA_4	Colicin I receptor
+KEDHDOMB_01342	gene	cirA_4
+KEDHDOMB_01343	CDS	hypothetical protein
+KEDHDOMB_01343	gene
+KEDHDOMB_01344	CDS	fhuC	3.6.3.34	Iron(3+)-hydroxamate import ATP-binding protein FhuC
+KEDHDOMB_01344	gene	fhuC
+KEDHDOMB_01345	CDS	hypothetical protein
+KEDHDOMB_01345	gene
+KEDHDOMB_01346	CDS	hypothetical protein
+KEDHDOMB_01346	gene
+KEDHDOMB_01347	CDS	oppF_4	Oligopeptide transport ATP-binding protein OppF
+KEDHDOMB_01347	gene	oppF_4
+KEDHDOMB_01348	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+KEDHDOMB_01348	gene	oppD_2
+KEDHDOMB_01349	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+KEDHDOMB_01349	gene	ddpA_2
+KEDHDOMB_01350	CDS	gsiD_3	Glutathione transport system permease protein GsiD
+KEDHDOMB_01350	gene	gsiD_3
+KEDHDOMB_01351	CDS	3.1.-.-	Putative esterase
+KEDHDOMB_01351	gene
+KEDHDOMB_01352	CDS	ktrA	Ktr system potassium uptake protein A
+KEDHDOMB_01352	gene	ktrA
+KEDHDOMB_01353	CDS	ktrB	Ktr system potassium uptake protein B
+KEDHDOMB_01353	gene	ktrB
+KEDHDOMB_01354	tRNA	tRNA-Leu(cag)
+KEDHDOMB_01354	gene
+KEDHDOMB_01355	tRNA	tRNA-Leu(gag)
+KEDHDOMB_01355	gene
+KEDHDOMB_01356	tRNA	tRNA-Phe(gaa)
+KEDHDOMB_01356	gene
+KEDHDOMB_01357	tRNA	tRNA-Asp(gtc)
+KEDHDOMB_01357	gene
+KEDHDOMB_01358	tRNA	tRNA-Val(tac)
+KEDHDOMB_01358	gene
+KEDHDOMB_01359	tRNA	tRNA-Glu(ttc)
+KEDHDOMB_01359	gene
+KEDHDOMB_01360	tRNA	tRNA-Lys(ttt)
+KEDHDOMB_01360	gene
+KEDHDOMB_01361	tRNA	tRNA-Gln(ctg)
+KEDHDOMB_01361	gene
+KEDHDOMB_01362	tRNA	tRNA-Asn(gtt)
+KEDHDOMB_01362	gene
+KEDHDOMB_01363	tRNA	tRNA-Gly(gcc)
+KEDHDOMB_01363	gene
+KEDHDOMB_01364	CDS	hypothetical protein
+KEDHDOMB_01364	gene
+KEDHDOMB_01365	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+KEDHDOMB_01365	gene	cobT_1
+KEDHDOMB_01366	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+KEDHDOMB_01366	gene	cobT_2
+KEDHDOMB_01367	CDS	hypothetical protein
+KEDHDOMB_01367	gene
+KEDHDOMB_01368	CDS	tsaD	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+KEDHDOMB_01368	gene	tsaD
+KEDHDOMB_01369	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+KEDHDOMB_01369	gene	pdtaS
+KEDHDOMB_01370	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+KEDHDOMB_01370	gene	pdtaR
+KEDHDOMB_01371	CDS	hypothetical protein
+KEDHDOMB_01371	gene
+KEDHDOMB_01372	CDS	hrcA	Heat-inducible transcription repressor HrcA
+KEDHDOMB_01372	gene	hrcA
+KEDHDOMB_01373	CDS	grpE	Protein GrpE
+KEDHDOMB_01373	gene	grpE
+KEDHDOMB_01374	CDS	hldE	Bifunctional protein HldE
+KEDHDOMB_01374	gene	hldE
+KEDHDOMB_01375	CDS	hypothetical protein
+KEDHDOMB_01375	gene
+KEDHDOMB_01376	CDS	rnhA	3.1.26.4	Ribonuclease H
+KEDHDOMB_01376	gene	rnhA
+KEDHDOMB_01377	CDS	metI	D-methionine transport system permease protein MetI
+KEDHDOMB_01377	gene	metI
+KEDHDOMB_01378	CDS	metN	3.6.3.-	Methionine import ATP-binding protein MetN
+KEDHDOMB_01378	gene	metN
+KEDHDOMB_01379	CDS	hypothetical protein
+KEDHDOMB_01379	gene
+KEDHDOMB_01380	CDS	hypothetical protein
+KEDHDOMB_01380	gene
+KEDHDOMB_01381	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+KEDHDOMB_01381	gene	arnT_2
+KEDHDOMB_01382	CDS	hypothetical protein
+KEDHDOMB_01382	gene
+KEDHDOMB_01383	CDS	hypothetical protein
+KEDHDOMB_01383	gene
+KEDHDOMB_01384	CDS	hypothetical protein
+KEDHDOMB_01384	gene
+KEDHDOMB_01385	CDS	rpsR	30S ribosomal protein S18
+KEDHDOMB_01385	gene	rpsR
+KEDHDOMB_01386	CDS	ssb	Single-stranded DNA-binding protein
+KEDHDOMB_01386	gene	ssb
+KEDHDOMB_01387	CDS	hypothetical protein
+KEDHDOMB_01387	gene
+KEDHDOMB_01388	CDS	tadA	3.5.4.33	tRNA-specific adenosine deaminase
+KEDHDOMB_01388	gene	tadA
+KEDHDOMB_01389	tRNA	tRNA-Ser(cga)
+KEDHDOMB_01389	gene
+KEDHDOMB_01390	CDS	hypothetical protein
+KEDHDOMB_01390	gene
+KEDHDOMB_01391	CDS	rpmA	50S ribosomal protein L27
+KEDHDOMB_01391	gene	rpmA
+KEDHDOMB_01392	CDS	hypothetical protein
+KEDHDOMB_01392	gene
+KEDHDOMB_01393	CDS	rplU	50S ribosomal protein L21
+KEDHDOMB_01393	gene	rplU
+KEDHDOMB_01394	CDS	speH	4.1.1.50	S-adenosylmethionine decarboxylase proenzyme
+KEDHDOMB_01394	gene	speH
+KEDHDOMB_01395	CDS	pheT	6.1.1.20	Phenylalanine--tRNA ligase beta subunit
+KEDHDOMB_01395	gene	pheT
+KEDHDOMB_01396	CDS	hypothetical protein
+KEDHDOMB_01396	gene
+KEDHDOMB_01397	CDS	gltC_3	HTH-type transcriptional regulator GltC
+KEDHDOMB_01397	gene	gltC_3
+KEDHDOMB_01398	CDS	hypothetical protein
+KEDHDOMB_01398	gene
+KEDHDOMB_01399	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+KEDHDOMB_01399	gene	bchI_1
+KEDHDOMB_01400	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+KEDHDOMB_01400	gene	bchI_2
+KEDHDOMB_01401	CDS	hypothetical protein
+KEDHDOMB_01401	gene
+KEDHDOMB_01402	CDS	ykoD	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+KEDHDOMB_01402	gene	ykoD
+KEDHDOMB_01403	CDS	hypothetical protein
+KEDHDOMB_01403	gene
+KEDHDOMB_01404	CDS	hypothetical protein
+KEDHDOMB_01404	gene
+KEDHDOMB_01405	CDS	hypothetical protein
+KEDHDOMB_01405	gene
+KEDHDOMB_01406	CDS	sepF_1	Cell division protein SepF
+KEDHDOMB_01406	gene	sepF_1
+KEDHDOMB_01407	CDS	sepF_2	Cell division protein SepF
+KEDHDOMB_01407	gene	sepF_2
+KEDHDOMB_01408	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+KEDHDOMB_01408	gene	proC
+KEDHDOMB_01409	CDS	hypothetical protein
+KEDHDOMB_01409	gene
+KEDHDOMB_01410	CDS	divIVA	Septum site-determining protein DivIVA
+KEDHDOMB_01410	gene	divIVA
+KEDHDOMB_01411	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+KEDHDOMB_01411	gene	rebM
+KEDHDOMB_01412	CDS	omp-alpha	Outer membrane protein alpha
+KEDHDOMB_01412	gene	omp-alpha
+KEDHDOMB_01413	CDS	hypothetical protein
+KEDHDOMB_01413	gene
+KEDHDOMB_01414	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+KEDHDOMB_01414	gene	ulaF
+KEDHDOMB_01415	CDS	hypothetical protein
+KEDHDOMB_01415	gene
+KEDHDOMB_01416	CDS	hypothetical protein
+KEDHDOMB_01416	gene
+KEDHDOMB_01417	CDS	mscL	Large-conductance mechanosensitive channel
+KEDHDOMB_01417	gene	mscL
+KEDHDOMB_01418	tRNA	tRNA-Leu(tag)
+KEDHDOMB_01418	gene
+KEDHDOMB_01419	CDS	hypothetical protein
+KEDHDOMB_01419	gene
+KEDHDOMB_01420	CDS	yofA	HTH-type transcriptional regulator YofA
+KEDHDOMB_01420	gene	yofA
+KEDHDOMB_01421	CDS	hypothetical protein
+KEDHDOMB_01421	gene
+KEDHDOMB_01422	CDS	ftsY	Signal recognition particle receptor FtsY
+KEDHDOMB_01422	gene	ftsY
+KEDHDOMB_01423	CDS	smc_2	Chromosome partition protein Smc
+KEDHDOMB_01423	gene	smc_2
+KEDHDOMB_01424	CDS	hypothetical protein
+KEDHDOMB_01424	gene
+KEDHDOMB_01425	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+KEDHDOMB_01425	gene	metQ_2
+KEDHDOMB_01426	CDS	ideR	Iron-dependent repressor IdeR
+KEDHDOMB_01426	gene	ideR
+KEDHDOMB_01427	CDS	alsT_2	Amino-acid carrier protein AlsT
+KEDHDOMB_01427	gene	alsT_2
+KEDHDOMB_01428	CDS	dpnA	2.1.1.72	Modification methylase DpnIIB
+KEDHDOMB_01428	gene	dpnA
+KEDHDOMB_01429	CDS	dpnM	2.1.1.72	Modification methylase DpnIIA
+KEDHDOMB_01429	gene	dpnM
+KEDHDOMB_01430	CDS	modB	Molybdenum transport system permease protein ModB
+KEDHDOMB_01430	gene	modB
+KEDHDOMB_01431	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+KEDHDOMB_01431	gene	potA_3
+KEDHDOMB_01432	CDS	hypothetical protein
+KEDHDOMB_01432	gene
+KEDHDOMB_01433	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+KEDHDOMB_01433	gene	purF_2
+KEDHDOMB_01434	CDS	hypothetical protein
+KEDHDOMB_01434	gene
+KEDHDOMB_01435	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+KEDHDOMB_01435	gene	ugtP
+KEDHDOMB_01436	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+KEDHDOMB_01436	gene	recQ
+KEDHDOMB_01437	CDS	corA	Cobalt/magnesium transport protein CorA
+KEDHDOMB_01437	gene	corA
+KEDHDOMB_01438	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+KEDHDOMB_01438	gene	brnQ
+KEDHDOMB_01439	CDS	hypothetical protein
+KEDHDOMB_01439	gene
+KEDHDOMB_01440	CDS	hypothetical protein
+KEDHDOMB_01440	gene
+KEDHDOMB_01441	CDS	hypothetical protein
+KEDHDOMB_01441	gene
+KEDHDOMB_01442	CDS	hypothetical protein
+KEDHDOMB_01442	gene
+KEDHDOMB_01443	CDS	hypothetical protein
+KEDHDOMB_01443	gene
+KEDHDOMB_01444	CDS	hypothetical protein
+KEDHDOMB_01444	gene
+KEDHDOMB_01445	CDS	pncC	3.5.1.42	Nicotinamide-nucleotide amidohydrolase PncC
+KEDHDOMB_01445	gene	pncC
+KEDHDOMB_01446	CDS	recA	Protein RecA
+KEDHDOMB_01446	gene	recA
+KEDHDOMB_01447	CDS	recX	Regulatory protein RecX
+KEDHDOMB_01447	gene	recX
+KEDHDOMB_01448	CDS	ctsR	Transcriptional regulator CtsR
+KEDHDOMB_01448	gene	ctsR
+KEDHDOMB_01449	CDS	mcsA	Protein-arginine kinase activator protein
+KEDHDOMB_01449	gene	mcsA
+KEDHDOMB_01450	CDS	hypothetical protein
+KEDHDOMB_01450	gene
+KEDHDOMB_01451	CDS	phoR	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+KEDHDOMB_01451	gene	phoR
+KEDHDOMB_01452	CDS	hypothetical protein
+KEDHDOMB_01452	gene
+KEDHDOMB_01453	CDS	hypothetical protein
+KEDHDOMB_01453	gene
+KEDHDOMB_01454	CDS	ettA	Energy-dependent translational throttle protein EttA
+KEDHDOMB_01454	gene	ettA
+KEDHDOMB_01455	CDS	hypothetical protein
+KEDHDOMB_01455	gene
+KEDHDOMB_01456	CDS	cas2_2	3.1.-.-	CRISPR-associated endoribonuclease Cas2
+KEDHDOMB_01456	gene	cas2_2
+KEDHDOMB_01457	CDS	cas1_2	3.1.-.-	CRISPR-associated endonuclease Cas1
+KEDHDOMB_01457	gene	cas1_2
+KEDHDOMB_01458	CDS	cas9	3.1.-.-	CRISPR-associated endonuclease Cas9
+KEDHDOMB_01458	gene	cas9
+KEDHDOMB_01459	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+KEDHDOMB_01459	gene	lpxD
+KEDHDOMB_01460	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+KEDHDOMB_01460	gene
+KEDHDOMB_01461	CDS	hypothetical protein
+KEDHDOMB_01461	gene
+KEDHDOMB_01462	CDS	hypothetical protein
+KEDHDOMB_01462	gene
+KEDHDOMB_01463	CDS	udk	2.7.1.48	Uridine kinase
+KEDHDOMB_01463	gene	udk
+KEDHDOMB_01464	CDS	hypothetical protein
+KEDHDOMB_01464	gene
+KEDHDOMB_01465	CDS	rluC_2	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+KEDHDOMB_01465	gene	rluC_2
+KEDHDOMB_01466	CDS	yijE	putative cystine transporter YijE
+KEDHDOMB_01466	gene	yijE
+KEDHDOMB_01467	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+KEDHDOMB_01467	gene	yidA_2
+KEDHDOMB_01468	CDS	hypothetical protein
+KEDHDOMB_01468	gene
+KEDHDOMB_01469	CDS	cirA_5	Colicin I receptor
+KEDHDOMB_01469	gene	cirA_5
+KEDHDOMB_01470	CDS	hypothetical protein
+KEDHDOMB_01470	gene
+KEDHDOMB_01471	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+KEDHDOMB_01471	gene	nrdG
+KEDHDOMB_01472	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+KEDHDOMB_01472	gene	nrdD
+KEDHDOMB_01473	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+KEDHDOMB_01473	gene	ykoC
+KEDHDOMB_01474	CDS	hypothetical protein
+KEDHDOMB_01474	gene
+KEDHDOMB_01475	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+KEDHDOMB_01475	gene
+KEDHDOMB_01476	CDS	por	1.2.7.1	Pyruvate synthase
+KEDHDOMB_01476	gene	por
+KEDHDOMB_01477	CDS	relG	3.1.-.-	Toxin RelG
+KEDHDOMB_01477	gene	relG
+KEDHDOMB_01478	CDS	hypothetical protein
+KEDHDOMB_01478	gene
+KEDHDOMB_01479	CDS	ehaG	Autotransporter adhesin EhaG
+KEDHDOMB_01479	gene	ehaG
+KEDHDOMB_01480	CDS	ahpF	1.6.99.3	NADH dehydrogenase
+KEDHDOMB_01480	gene	ahpF
+KEDHDOMB_01481	CDS	nth	4.2.99.18	Endonuclease III
+KEDHDOMB_01481	gene	nth
+KEDHDOMB_01482	CDS	hypothetical protein
+KEDHDOMB_01482	gene
+KEDHDOMB_01483	CDS	pncA	3.5.1.19	Nicotinamidase
+KEDHDOMB_01483	gene	pncA
+KEDHDOMB_01484	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+KEDHDOMB_01484	gene	thiL
+KEDHDOMB_01485	CDS	hypothetical protein
+KEDHDOMB_01485	gene
+KEDHDOMB_01486	CDS	sbcD	Nuclease SbcCD subunit D
+KEDHDOMB_01486	gene	sbcD
+KEDHDOMB_01487	CDS	hypothetical protein
+KEDHDOMB_01487	gene
+KEDHDOMB_01488	CDS	glnS	6.1.1.18	Glutamine--tRNA ligase
+KEDHDOMB_01488	gene	glnS
+KEDHDOMB_01489	CDS	hypothetical protein
+KEDHDOMB_01489	gene
+KEDHDOMB_01490	CDS	Flavodoxin
+KEDHDOMB_01490	gene
+KEDHDOMB_01491	CDS	Flavodoxin
+KEDHDOMB_01491	gene
+KEDHDOMB_01492	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+KEDHDOMB_01492	gene	hadI
+KEDHDOMB_01493	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+KEDHDOMB_01493	gene	frdB
+KEDHDOMB_01494	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+KEDHDOMB_01494	gene	apbE_2
+KEDHDOMB_01495	CDS	hypothetical protein
+KEDHDOMB_01495	gene
+KEDHDOMB_01496	CDS	hypothetical protein
+KEDHDOMB_01496	gene
+KEDHDOMB_01497	CDS	hypothetical protein
+KEDHDOMB_01497	gene
+KEDHDOMB_01498	CDS	hypothetical protein
+KEDHDOMB_01498	gene
+KEDHDOMB_01499	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+KEDHDOMB_01499	gene	psd
+KEDHDOMB_01500	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+KEDHDOMB_01500	gene	tagA
+KEDHDOMB_01501	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+KEDHDOMB_01501	gene	guaB_3
+KEDHDOMB_01502	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+KEDHDOMB_01502	gene	recG
+KEDHDOMB_01503	CDS	hypothetical protein
+KEDHDOMB_01503	gene
+KEDHDOMB_01504	CDS	hypothetical protein
+KEDHDOMB_01504	gene
+KEDHDOMB_01505	CDS	hypothetical protein
+KEDHDOMB_01505	gene
+KEDHDOMB_01506	CDS	hypothetical protein
+KEDHDOMB_01506	gene
+KEDHDOMB_01507	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+KEDHDOMB_01507	gene	dus
+KEDHDOMB_01508	CDS	hypothetical protein
+KEDHDOMB_01508	gene
+KEDHDOMB_01509	CDS	hypothetical protein
+KEDHDOMB_01509	gene
+KEDHDOMB_01510	CDS	hypothetical protein
+KEDHDOMB_01510	gene
+KEDHDOMB_01511	CDS	exbB_3	Biopolymer transport protein ExbB
+KEDHDOMB_01511	gene	exbB_3
+KEDHDOMB_01512	CDS	rpsI	30S ribosomal protein S9
+KEDHDOMB_01512	gene	rpsI
+KEDHDOMB_01513	CDS	rplM	50S ribosomal protein L13
+KEDHDOMB_01513	gene	rplM
+KEDHDOMB_01514	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+KEDHDOMB_01514	gene	ftsH
+KEDHDOMB_01515	CDS	hypothetical protein
+KEDHDOMB_01515	gene
+KEDHDOMB_01516	CDS	hypothetical protein
+KEDHDOMB_01516	gene
+KEDHDOMB_01517	CDS	hypothetical protein
+KEDHDOMB_01517	gene
+KEDHDOMB_01518	CDS	hypothetical protein
+KEDHDOMB_01518	gene
+KEDHDOMB_01519	CDS	hypothetical protein
+KEDHDOMB_01519	gene
+KEDHDOMB_01520	CDS	hypothetical protein
+KEDHDOMB_01520	gene
+KEDHDOMB_01521	CDS	hypothetical protein
+KEDHDOMB_01521	gene
+KEDHDOMB_01522	CDS	hypothetical protein
+KEDHDOMB_01522	gene
+KEDHDOMB_01523	CDS	hypothetical protein
+KEDHDOMB_01523	gene
+KEDHDOMB_01524	tRNA	tRNA-Leu(caa)
+KEDHDOMB_01524	gene
+KEDHDOMB_01525	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+KEDHDOMB_01525	gene	surE
+KEDHDOMB_01526	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+KEDHDOMB_01526	gene
+KEDHDOMB_01527	CDS	hypothetical protein
+KEDHDOMB_01527	gene
+KEDHDOMB_01528	CDS	hypothetical protein
+KEDHDOMB_01528	gene
+KEDHDOMB_01529	CDS	fliU	Flagellar biosynthetic protein FliU
+KEDHDOMB_01529	gene	fliU
+KEDHDOMB_01530	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+KEDHDOMB_01530	gene	yfkJ
+KEDHDOMB_01531	CDS	hypothetical protein
+KEDHDOMB_01531	gene
+KEDHDOMB_01532	CDS	futA1_2	Iron uptake protein A1
+KEDHDOMB_01532	gene	futA1_2
+KEDHDOMB_01533	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+KEDHDOMB_01533	gene	ugpC
+KEDHDOMB_01534	CDS	cysW	Sulfate transport system permease protein CysW
+KEDHDOMB_01534	gene	cysW
+KEDHDOMB_01535	CDS	hypothetical protein
+KEDHDOMB_01535	gene
+KEDHDOMB_01536	CDS	hypothetical protein
+KEDHDOMB_01536	gene
+KEDHDOMB_01537	CDS	hypothetical protein
+KEDHDOMB_01537	gene
+KEDHDOMB_01538	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+KEDHDOMB_01538	gene	fhs
+KEDHDOMB_01539	CDS	folD	Bifunctional protein FolD protein
+KEDHDOMB_01539	gene	folD
+KEDHDOMB_01540	CDS	mscS	Small-conductance mechanosensitive channel
+KEDHDOMB_01540	gene	mscS
+KEDHDOMB_01541	CDS	hypothetical protein
+KEDHDOMB_01541	gene
+KEDHDOMB_01542	CDS	hypothetical protein
+KEDHDOMB_01542	gene
+KEDHDOMB_01543	CDS	hypothetical protein
+KEDHDOMB_01543	gene
+KEDHDOMB_01544	CDS	hypothetical protein
+KEDHDOMB_01544	gene
+KEDHDOMB_01545	CDS	ffh	Signal recognition particle protein
+KEDHDOMB_01545	gene	ffh
+KEDHDOMB_01546	CDS	hypothetical protein
+KEDHDOMB_01546	gene
+KEDHDOMB_01547	CDS	cas1_3	3.1.-.-	CRISPR-associated endonuclease Cas1
+KEDHDOMB_01547	gene	cas1_3
+KEDHDOMB_01548	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+KEDHDOMB_01548	gene	clpP
+KEDHDOMB_01549	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+KEDHDOMB_01549	gene	clpX
+KEDHDOMB_01550	CDS	hypothetical protein
+KEDHDOMB_01550	gene
+KEDHDOMB_01551	CDS	hypothetical protein
+KEDHDOMB_01551	gene
+KEDHDOMB_01552	CDS	pepT	3.4.11.4	Peptidase T
+KEDHDOMB_01552	gene	pepT
+KEDHDOMB_01553	CDS	dinB	2.7.7.7	DNA polymerase IV
+KEDHDOMB_01553	gene	dinB
+KEDHDOMB_01554	CDS	argH	4.3.2.1	Argininosuccinate lyase
+KEDHDOMB_01554	gene	argH
+KEDHDOMB_01555	CDS	argG	6.3.4.5	Argininosuccinate synthase
+KEDHDOMB_01555	gene	argG
+KEDHDOMB_01556	CDS	leuS	6.1.1.4	Leucine--tRNA ligase
+KEDHDOMB_01556	gene	leuS
+KEDHDOMB_01557	CDS	hypothetical protein
+KEDHDOMB_01557	gene
+KEDHDOMB_01558	CDS	hypothetical protein
+KEDHDOMB_01558	gene
+KEDHDOMB_01559	CDS	hypothetical protein
+KEDHDOMB_01559	gene
+KEDHDOMB_01560	CDS	hypothetical protein
+KEDHDOMB_01560	gene
+KEDHDOMB_01561	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+KEDHDOMB_01561	gene	rsmA
+KEDHDOMB_01562	CDS	serS	6.1.1.11	Serine--tRNA ligase
+KEDHDOMB_01562	gene	serS
+KEDHDOMB_01563	CDS	hypothetical protein
+KEDHDOMB_01563	gene
+KEDHDOMB_01564	CDS	noc	Nucleoid occlusion protein
+KEDHDOMB_01564	gene	noc
+KEDHDOMB_01565	CDS	hypothetical protein
+KEDHDOMB_01565	gene
+KEDHDOMB_01566	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+KEDHDOMB_01566	gene	mepM
+KEDHDOMB_01567	CDS	hypothetical protein
+KEDHDOMB_01567	gene
+KEDHDOMB_01568	CDS	26 kDa periplasmic immunogenic protein
+KEDHDOMB_01568	gene
+KEDHDOMB_01569	CDS	hypothetical protein
+KEDHDOMB_01569	gene
+KEDHDOMB_01570	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+KEDHDOMB_01570	gene	braC
+KEDHDOMB_01571	CDS	hypothetical protein
+KEDHDOMB_01571	gene
+KEDHDOMB_01572	CDS	alsT_3	Amino-acid carrier protein AlsT
+KEDHDOMB_01572	gene	alsT_3
+KEDHDOMB_01573	CDS	hypothetical protein
+KEDHDOMB_01573	gene
+KEDHDOMB_01574	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+KEDHDOMB_01574	gene	glnM
+KEDHDOMB_01575	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+KEDHDOMB_01575	gene	nfrA2
+KEDHDOMB_01576	CDS	tcyJ	L-cystine-binding protein TcyJ
+KEDHDOMB_01576	gene	tcyJ
+KEDHDOMB_01577	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+KEDHDOMB_01577	gene	tsaB
+KEDHDOMB_01578	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+KEDHDOMB_01578	gene	tsaE
+KEDHDOMB_01579	CDS	hypothetical protein
+KEDHDOMB_01579	gene
+KEDHDOMB_01580	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+KEDHDOMB_01580	gene	gpmA
+KEDHDOMB_01581	CDS	rpsL	30S ribosomal protein S12
+KEDHDOMB_01581	gene	rpsL
+KEDHDOMB_01582	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+KEDHDOMB_01582	gene	rplGB
+KEDHDOMB_01583	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+KEDHDOMB_01583	gene	fas6
+KEDHDOMB_01584	CDS	hypothetical protein
+KEDHDOMB_01584	gene
+KEDHDOMB_01585	CDS	purQ	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurQ
+KEDHDOMB_01585	gene	purQ
+KEDHDOMB_01586	CDS	hypothetical protein
+KEDHDOMB_01586	gene
+KEDHDOMB_01587	CDS	hypothetical protein
+KEDHDOMB_01587	gene
+KEDHDOMB_01588	CDS	hypothetical protein
+KEDHDOMB_01588	gene
+KEDHDOMB_01589	CDS	rimO	2.8.4.4	Ribosomal protein S12 methylthiotransferase RimO
+KEDHDOMB_01589	gene	rimO
+KEDHDOMB_01590	CDS	ribE	2.5.1.9	Riboflavin synthase
+KEDHDOMB_01590	gene	ribE
+KEDHDOMB_01591	CDS	ribD	Riboflavin biosynthesis protein RibD
+KEDHDOMB_01591	gene	ribD
+KEDHDOMB_01592	CDS	tmk	2.7.4.9	Thymidylate kinase
+KEDHDOMB_01592	gene	tmk
+KEDHDOMB_01593	CDS	eptC_3	2.7.-.-	Phosphoethanolamine transferase EptC
+KEDHDOMB_01593	gene	eptC_3
+KEDHDOMB_01594	CDS	tfdR	HTH-type transcriptional regulator TdfR
+KEDHDOMB_01594	gene	tfdR
+KEDHDOMB_01595	CDS	hypothetical protein
+KEDHDOMB_01595	gene
+KEDHDOMB_01596	CDS	hypothetical protein
+KEDHDOMB_01596	gene
+KEDHDOMB_01597	CDS	hypothetical protein
+KEDHDOMB_01597	gene
+KEDHDOMB_01598	CDS	hypothetical protein
+KEDHDOMB_01598	gene
+KEDHDOMB_01599	tRNA	tRNA-Ser(tga)
+KEDHDOMB_01599	gene
+KEDHDOMB_01600	CDS	hypothetical protein
+KEDHDOMB_01600	gene
+KEDHDOMB_01601	tRNA	tRNA-Ser(gga)
+KEDHDOMB_01601	gene
+KEDHDOMB_01602	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+KEDHDOMB_01602	gene	pitA
+KEDHDOMB_01603	CDS	rbgA	Ribosome biogenesis GTPase A
+KEDHDOMB_01603	gene	rbgA
+KEDHDOMB_01604	CDS	hypothetical protein
+KEDHDOMB_01604	gene
+KEDHDOMB_01605	CDS	hypothetical protein
+KEDHDOMB_01605	gene
+KEDHDOMB_01606	CDS	patA	2.6.1.-	Putative N-acetyl-LL-diaminopimelate aminotransferase
+KEDHDOMB_01606	gene	patA
+KEDHDOMB_01607	CDS	hypothetical protein
+KEDHDOMB_01607	gene
+KEDHDOMB_01608	CDS	hypothetical protein
+KEDHDOMB_01608	gene
+KEDHDOMB_01609	CDS	hypothetical protein
+KEDHDOMB_01609	gene
+KEDHDOMB_01610	CDS	hypothetical protein
+KEDHDOMB_01610	gene
+KEDHDOMB_01611	CDS	hypothetical protein
+KEDHDOMB_01611	gene
+KEDHDOMB_01612	CDS	rpsD	30S ribosomal protein S4
+KEDHDOMB_01612	gene	rpsD
+KEDHDOMB_01613	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+KEDHDOMB_01613	gene	mtaB
+KEDHDOMB_01614	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+KEDHDOMB_01614	gene
+KEDHDOMB_01615	CDS	rpsU	30S ribosomal protein S21
+KEDHDOMB_01615	gene	rpsU
+KEDHDOMB_01616	CDS	hypothetical protein
+KEDHDOMB_01616	gene
+KEDHDOMB_01617	rRNA	5S ribosomal RNA
+KEDHDOMB_01617	gene
+KEDHDOMB_01618	CDS	hypothetical protein
+KEDHDOMB_01618	gene
+KEDHDOMB_01619	CDS	csy1	CRISPR-associated protein Csy1
+KEDHDOMB_01619	gene	csy1
+KEDHDOMB_01620	CDS	hypothetical protein
+KEDHDOMB_01620	gene
+KEDHDOMB_01621	CDS	hypothetical protein
+KEDHDOMB_01621	gene
+KEDHDOMB_01622	CDS	hypothetical protein
+KEDHDOMB_01622	gene
+KEDHDOMB_01623	CDS	hypothetical protein
+KEDHDOMB_01623	gene
+KEDHDOMB_01624	CDS	hypothetical protein
+KEDHDOMB_01624	gene
+KEDHDOMB_01625	CDS	hypothetical protein
+KEDHDOMB_01625	gene
+KEDHDOMB_01626	CDS	macA	Macrolide export protein MacA
+KEDHDOMB_01626	gene	macA
+KEDHDOMB_01627	CDS	glyA	2.1.2.1	Serine hydroxymethyltransferase
+KEDHDOMB_01627	gene	glyA
+KEDHDOMB_01628	CDS	flr	Flavoredoxin
+KEDHDOMB_01628	gene	flr
+KEDHDOMB_01629	CDS	hypothetical protein
+KEDHDOMB_01629	gene
+KEDHDOMB_01630	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+KEDHDOMB_01630	gene	ecfT_2
+KEDHDOMB_01631	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+KEDHDOMB_01631	gene	queF
+KEDHDOMB_01632	CDS	rpmB	50S ribosomal protein L28
+KEDHDOMB_01632	gene	rpmB
+KEDHDOMB_01633	CDS	hypothetical protein
+KEDHDOMB_01633	gene
+KEDHDOMB_01634	CDS	hypothetical protein
+KEDHDOMB_01634	gene
+KEDHDOMB_01635	CDS	hypothetical protein
+KEDHDOMB_01635	gene
+KEDHDOMB_01636	CDS	hypothetical protein
+KEDHDOMB_01636	gene

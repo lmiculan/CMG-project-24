@@ -1,0 +1,2215 @@
+locus_tag	ftype	gene	EC_number	product
+DEMOMHJM_00001	CDS	hypothetical protein
+DEMOMHJM_00001	gene
+DEMOMHJM_00002	CDS	hypothetical protein
+DEMOMHJM_00002	gene
+DEMOMHJM_00003	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+DEMOMHJM_00003	gene	yknY
+DEMOMHJM_00004	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+DEMOMHJM_00004	gene	macB_1
+DEMOMHJM_00005	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+DEMOMHJM_00005	gene	macB_2
+DEMOMHJM_00006	CDS	hypothetical protein
+DEMOMHJM_00006	gene
+DEMOMHJM_00007	CDS	tpd	34 kDa membrane antigen
+DEMOMHJM_00007	gene	tpd
+DEMOMHJM_00008	CDS	efeU	Ferrous iron permease EfeU
+DEMOMHJM_00008	gene	efeU
+DEMOMHJM_00009	CDS	hypothetical protein
+DEMOMHJM_00009	gene
+DEMOMHJM_00010	CDS	hypothetical protein
+DEMOMHJM_00010	gene
+DEMOMHJM_00011	CDS	exbB_1	Biopolymer transport protein ExbB
+DEMOMHJM_00011	gene	exbB_1
+DEMOMHJM_00012	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+DEMOMHJM_00012	gene	apbE_1
+DEMOMHJM_00013	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+DEMOMHJM_00013	gene	clcA
+DEMOMHJM_00014	CDS	hypothetical protein
+DEMOMHJM_00014	gene
+DEMOMHJM_00015	CDS	hypothetical protein
+DEMOMHJM_00015	gene
+DEMOMHJM_00016	CDS	hypothetical protein
+DEMOMHJM_00016	gene
+DEMOMHJM_00017	CDS	hypothetical protein
+DEMOMHJM_00017	gene
+DEMOMHJM_00018	CDS	hypothetical protein
+DEMOMHJM_00018	gene
+DEMOMHJM_00019	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+DEMOMHJM_00019	gene	sdcS_1
+DEMOMHJM_00020	CDS	hypothetical protein
+DEMOMHJM_00020	gene
+DEMOMHJM_00021	CDS	hypothetical protein
+DEMOMHJM_00021	gene
+DEMOMHJM_00022	CDS	cynR	HTH-type transcriptional regulator CynR
+DEMOMHJM_00022	gene	cynR
+DEMOMHJM_00023	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+DEMOMHJM_00023	gene	brnQ
+DEMOMHJM_00024	CDS	corA	Cobalt/magnesium transport protein CorA
+DEMOMHJM_00024	gene	corA
+DEMOMHJM_00025	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+DEMOMHJM_00025	gene	recQ
+DEMOMHJM_00026	CDS	hypothetical protein
+DEMOMHJM_00026	gene
+DEMOMHJM_00027	CDS	hypothetical protein
+DEMOMHJM_00027	gene
+DEMOMHJM_00028	CDS	hypothetical protein
+DEMOMHJM_00028	gene
+DEMOMHJM_00029	CDS	hypothetical protein
+DEMOMHJM_00029	gene
+DEMOMHJM_00030	CDS	hypothetical protein
+DEMOMHJM_00030	gene
+DEMOMHJM_00031	CDS	hypothetical protein
+DEMOMHJM_00031	gene
+DEMOMHJM_00032	CDS	pheA	P-protein
+DEMOMHJM_00032	gene	pheA
+DEMOMHJM_00033	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+DEMOMHJM_00033	gene	metQ_1
+DEMOMHJM_00034	tRNA	tRNA-Ala(cgc)
+DEMOMHJM_00034	gene
+DEMOMHJM_00035	CDS	hypothetical protein
+DEMOMHJM_00035	gene
+DEMOMHJM_00036	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+DEMOMHJM_00036	gene	queC
+DEMOMHJM_00037	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+DEMOMHJM_00037	gene	queD
+DEMOMHJM_00038	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+DEMOMHJM_00038	gene	queE
+DEMOMHJM_00039	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+DEMOMHJM_00039	gene	folE
+DEMOMHJM_00040	CDS	hypothetical protein
+DEMOMHJM_00040	gene
+DEMOMHJM_00041	CDS	hypothetical protein
+DEMOMHJM_00041	gene
+DEMOMHJM_00042	CDS	hypothetical protein
+DEMOMHJM_00042	gene
+DEMOMHJM_00043	CDS	rnj	3.1.-.-	Ribonuclease J
+DEMOMHJM_00043	gene	rnj
+DEMOMHJM_00044	CDS	Putative universal stress protein
+DEMOMHJM_00044	gene
+DEMOMHJM_00045	CDS	hypothetical protein
+DEMOMHJM_00045	gene
+DEMOMHJM_00046	CDS	hypothetical protein
+DEMOMHJM_00046	gene
+DEMOMHJM_00047	CDS	hypothetical protein
+DEMOMHJM_00047	gene
+DEMOMHJM_00048	CDS	hypothetical protein
+DEMOMHJM_00048	gene
+DEMOMHJM_00049	CDS	hypothetical protein
+DEMOMHJM_00049	gene
+DEMOMHJM_00050	CDS	hypothetical protein
+DEMOMHJM_00050	gene
+DEMOMHJM_00051	CDS	hypothetical protein
+DEMOMHJM_00051	gene
+DEMOMHJM_00052	CDS	hypothetical protein
+DEMOMHJM_00052	gene
+DEMOMHJM_00053	CDS	hypothetical protein
+DEMOMHJM_00053	gene
+DEMOMHJM_00054	CDS	hypothetical protein
+DEMOMHJM_00054	gene
+DEMOMHJM_00055	CDS	hypothetical protein
+DEMOMHJM_00055	gene
+DEMOMHJM_00056	CDS	nfo	3.1.21.2	putative endonuclease 4
+DEMOMHJM_00056	gene	nfo
+DEMOMHJM_00057	CDS	hypothetical protein
+DEMOMHJM_00057	gene
+DEMOMHJM_00058	CDS	sbcD	Nuclease SbcCD subunit D
+DEMOMHJM_00058	gene	sbcD
+DEMOMHJM_00059	CDS	sbcC	Nuclease SbcCD subunit C
+DEMOMHJM_00059	gene	sbcC
+DEMOMHJM_00060	CDS	slmA	Nucleoid occlusion factor SlmA
+DEMOMHJM_00060	gene	slmA
+DEMOMHJM_00061	CDS	ddpA	putative D,D-dipeptide-binding periplasmic protein DdpA
+DEMOMHJM_00061	gene	ddpA
+DEMOMHJM_00062	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+DEMOMHJM_00062	gene	tyrS
+DEMOMHJM_00063	tRNA	tRNA-Leu(cag)
+DEMOMHJM_00063	gene
+DEMOMHJM_00064	tRNA	tRNA-Leu(gag)
+DEMOMHJM_00064	gene
+DEMOMHJM_00065	tRNA	tRNA-Phe(gaa)
+DEMOMHJM_00065	gene
+DEMOMHJM_00066	tRNA	tRNA-Asp(gtc)
+DEMOMHJM_00066	gene
+DEMOMHJM_00067	tRNA	tRNA-Val(tac)
+DEMOMHJM_00067	gene
+DEMOMHJM_00068	tRNA	tRNA-Glu(ttc)
+DEMOMHJM_00068	gene
+DEMOMHJM_00069	tRNA	tRNA-Lys(ttt)
+DEMOMHJM_00069	gene
+DEMOMHJM_00070	tRNA	tRNA-Gln(ctg)
+DEMOMHJM_00070	gene
+DEMOMHJM_00071	tRNA	tRNA-Asn(gtt)
+DEMOMHJM_00071	gene
+DEMOMHJM_00072	tRNA	tRNA-Gly(gcc)
+DEMOMHJM_00072	gene
+DEMOMHJM_00073	CDS	hypothetical protein
+DEMOMHJM_00073	gene
+DEMOMHJM_00074	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+DEMOMHJM_00074	gene	cobT_1
+DEMOMHJM_00075	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+DEMOMHJM_00075	gene	cobT_2
+DEMOMHJM_00076	CDS	hypothetical protein
+DEMOMHJM_00076	gene
+DEMOMHJM_00077	CDS	hypothetical protein
+DEMOMHJM_00077	gene
+DEMOMHJM_00078	CDS	hypothetical protein
+DEMOMHJM_00078	gene
+DEMOMHJM_00079	CDS	groL	60 kDa chaperonin
+DEMOMHJM_00079	gene	groL
+DEMOMHJM_00080	CDS	groS	10 kDa chaperonin
+DEMOMHJM_00080	gene	groS
+DEMOMHJM_00081	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+DEMOMHJM_00081	gene	murB_1
+DEMOMHJM_00082	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+DEMOMHJM_00082	gene	carE
+DEMOMHJM_00083	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+DEMOMHJM_00083	gene	carD
+DEMOMHJM_00084	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+DEMOMHJM_00084	gene	dnaE
+DEMOMHJM_00085	CDS	hypothetical protein
+DEMOMHJM_00085	gene
+DEMOMHJM_00086	CDS	hypothetical protein
+DEMOMHJM_00086	gene
+DEMOMHJM_00087	CDS	hypothetical protein
+DEMOMHJM_00087	gene
+DEMOMHJM_00088	CDS	hypothetical protein
+DEMOMHJM_00088	gene
+DEMOMHJM_00089	CDS	ftsW_1	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+DEMOMHJM_00089	gene	ftsW_1
+DEMOMHJM_00090	CDS	ftsW_2	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+DEMOMHJM_00090	gene	ftsW_2
+DEMOMHJM_00091	CDS	hypothetical protein
+DEMOMHJM_00091	gene
+DEMOMHJM_00092	CDS	alsT_1	Amino-acid carrier protein AlsT
+DEMOMHJM_00092	gene	alsT_1
+DEMOMHJM_00093	CDS	hypothetical protein
+DEMOMHJM_00093	gene
+DEMOMHJM_00094	CDS	gltP	Proton/glutamate-aspartate symporter
+DEMOMHJM_00094	gene	gltP
+DEMOMHJM_00095	CDS	rhaS	HTH-type transcriptional activator RhaS
+DEMOMHJM_00095	gene	rhaS
+DEMOMHJM_00096	CDS	mrgA	Metalloregulation DNA-binding stress protein
+DEMOMHJM_00096	gene	mrgA
+DEMOMHJM_00097	CDS	hypothetical protein
+DEMOMHJM_00097	gene
+DEMOMHJM_00098	CDS	hypothetical protein
+DEMOMHJM_00098	gene
+DEMOMHJM_00099	CDS	cstA	Carbon starvation protein A
+DEMOMHJM_00099	gene	cstA
+DEMOMHJM_00100	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+DEMOMHJM_00100	gene	dxr
+DEMOMHJM_00101	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+DEMOMHJM_00101	gene	cdsA
+DEMOMHJM_00102	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+DEMOMHJM_00102	gene	uppS
+DEMOMHJM_00103	CDS	hypothetical protein
+DEMOMHJM_00103	gene
+DEMOMHJM_00104	CDS	frr	Ribosome-recycling factor
+DEMOMHJM_00104	gene	frr
+DEMOMHJM_00105	CDS	pyrH	2.7.4.22	Uridylate kinase
+DEMOMHJM_00105	gene	pyrH
+DEMOMHJM_00106	CDS	tsf	Elongation factor Ts
+DEMOMHJM_00106	gene	tsf
+DEMOMHJM_00107	CDS	rpsB	30S ribosomal protein S2
+DEMOMHJM_00107	gene	rpsB
+DEMOMHJM_00108	CDS	hypothetical protein
+DEMOMHJM_00108	gene
+DEMOMHJM_00109	CDS	recF_1	DNA replication and repair protein RecF
+DEMOMHJM_00109	gene	recF_1
+DEMOMHJM_00110	CDS	hypothetical protein
+DEMOMHJM_00110	gene
+DEMOMHJM_00111	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+DEMOMHJM_00111	gene	gpmA
+DEMOMHJM_00112	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+DEMOMHJM_00112	gene	thiL
+DEMOMHJM_00113	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+DEMOMHJM_00113	gene	pncA
+DEMOMHJM_00114	CDS	hypothetical protein
+DEMOMHJM_00114	gene
+DEMOMHJM_00115	CDS	nth	4.2.99.18	Endonuclease III
+DEMOMHJM_00115	gene	nth
+DEMOMHJM_00116	CDS	ahpF	1.8.1.-	Alkyl hydroperoxide reductase subunit F
+DEMOMHJM_00116	gene	ahpF
+DEMOMHJM_00117	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+DEMOMHJM_00117	gene	thrZ
+DEMOMHJM_00118	CDS	yfiY	putative siderophore-binding lipoprotein YfiY
+DEMOMHJM_00118	gene	yfiY
+DEMOMHJM_00119	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+DEMOMHJM_00119	gene	nifD_1
+DEMOMHJM_00120	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+DEMOMHJM_00120	gene	nifD_2
+DEMOMHJM_00121	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+DEMOMHJM_00121	gene	nifH1
+DEMOMHJM_00122	CDS	hypothetical protein
+DEMOMHJM_00122	gene
+DEMOMHJM_00123	CDS	hypothetical protein
+DEMOMHJM_00123	gene
+DEMOMHJM_00124	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+DEMOMHJM_00124	gene	ygfA
+DEMOMHJM_00125	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+DEMOMHJM_00125	gene	purB
+DEMOMHJM_00126	CDS	1.18.1.2	Ferredoxin--NADP reductase
+DEMOMHJM_00126	gene
+DEMOMHJM_00127	CDS	5.3.2.-	putative tautomerase
+DEMOMHJM_00127	gene
+DEMOMHJM_00128	CDS	mepA	Multidrug export protein MepA
+DEMOMHJM_00128	gene	mepA
+DEMOMHJM_00129	CDS	hopD2	3.1.3.48	Effector protein hopD2
+DEMOMHJM_00129	gene	hopD2
+DEMOMHJM_00130	CDS	hypothetical protein
+DEMOMHJM_00130	gene
+DEMOMHJM_00131	CDS	hypothetical protein
+DEMOMHJM_00131	gene
+DEMOMHJM_00132	CDS	hypothetical protein
+DEMOMHJM_00132	gene
+DEMOMHJM_00133	CDS	hypothetical protein
+DEMOMHJM_00133	gene
+DEMOMHJM_00134	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+DEMOMHJM_00134	gene	deoD
+DEMOMHJM_00135	CDS	hypothetical protein
+DEMOMHJM_00135	gene
+DEMOMHJM_00136	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+DEMOMHJM_00136	gene	ileS
+DEMOMHJM_00137	CDS	hypothetical protein
+DEMOMHJM_00137	gene
+DEMOMHJM_00138	CDS	18 kDa heat shock protein
+DEMOMHJM_00138	gene
+DEMOMHJM_00139	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+DEMOMHJM_00139	gene	coaE_1
+DEMOMHJM_00140	CDS	hypothetical protein
+DEMOMHJM_00140	gene
+DEMOMHJM_00141	CDS	hypothetical protein
+DEMOMHJM_00141	gene
+DEMOMHJM_00142	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+DEMOMHJM_00142	gene	speF_1
+DEMOMHJM_00143	CDS	potE_1	Putrescine transporter PotE
+DEMOMHJM_00143	gene	potE_1
+DEMOMHJM_00144	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+DEMOMHJM_00144	gene	speF_2
+DEMOMHJM_00145	CDS	hup	DNA-binding protein HU
+DEMOMHJM_00145	gene	hup
+DEMOMHJM_00146	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+DEMOMHJM_00146	gene	mazG
+DEMOMHJM_00147	CDS	fcuA_1	Ferrichrome receptor FcuA
+DEMOMHJM_00147	gene	fcuA_1
+DEMOMHJM_00148	CDS	btuF	Vitamin B12-binding protein
+DEMOMHJM_00148	gene	btuF
+DEMOMHJM_00149	CDS	hmuU_1	Hemin transport system permease protein HmuU
+DEMOMHJM_00149	gene	hmuU_1
+DEMOMHJM_00150	CDS	fhuC_1	3.6.3.34	Iron(3+)-hydroxamate import ATP-binding protein FhuC
+DEMOMHJM_00150	gene	fhuC_1
+DEMOMHJM_00151	CDS	pyrG	6.3.4.2	CTP synthase
+DEMOMHJM_00151	gene	pyrG
+DEMOMHJM_00152	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+DEMOMHJM_00152	gene	argS
+DEMOMHJM_00153	CDS	hypothetical protein
+DEMOMHJM_00153	gene
+DEMOMHJM_00154	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+DEMOMHJM_00154	gene	hslV
+DEMOMHJM_00155	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+DEMOMHJM_00155	gene	clpY
+DEMOMHJM_00156	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+DEMOMHJM_00156	gene	birA
+DEMOMHJM_00157	CDS	bioY_1	Biotin transporter BioY
+DEMOMHJM_00157	gene	bioY_1
+DEMOMHJM_00158	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+DEMOMHJM_00158	gene	coaX
+DEMOMHJM_00159	tRNA	tRNA-Glu(ctc)
+DEMOMHJM_00159	gene
+DEMOMHJM_00160	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+DEMOMHJM_00160	gene	sppA
+DEMOMHJM_00161	CDS	hypothetical protein
+DEMOMHJM_00161	gene
+DEMOMHJM_00162	CDS	hypothetical protein
+DEMOMHJM_00162	gene
+DEMOMHJM_00163	CDS	hypothetical protein
+DEMOMHJM_00163	gene
+DEMOMHJM_00164	CDS	hypothetical protein
+DEMOMHJM_00164	gene
+DEMOMHJM_00165	CDS	hypothetical protein
+DEMOMHJM_00165	gene
+DEMOMHJM_00166	CDS	lyc	3.2.1.17	Autolytic lysozyme
+DEMOMHJM_00166	gene	lyc
+DEMOMHJM_00167	CDS	hypothetical protein
+DEMOMHJM_00167	gene
+DEMOMHJM_00168	CDS	hypothetical protein
+DEMOMHJM_00168	gene
+DEMOMHJM_00169	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+DEMOMHJM_00169	gene	yidA_1
+DEMOMHJM_00170	CDS	hypothetical protein
+DEMOMHJM_00170	gene
+DEMOMHJM_00171	CDS	cirA_1	Colicin I receptor
+DEMOMHJM_00171	gene	cirA_1
+DEMOMHJM_00172	CDS	hypothetical protein
+DEMOMHJM_00172	gene
+DEMOMHJM_00173	CDS	fhuC_2	3.6.3.34	Iron(3+)-hydroxamate import ATP-binding protein FhuC
+DEMOMHJM_00173	gene	fhuC_2
+DEMOMHJM_00174	CDS	hmuU_2	Hemin transport system permease protein HmuU
+DEMOMHJM_00174	gene	hmuU_2
+DEMOMHJM_00175	CDS	hypothetical protein
+DEMOMHJM_00175	gene
+DEMOMHJM_00176	CDS	tuf	Elongation factor Tu
+DEMOMHJM_00176	gene	tuf
+DEMOMHJM_00177	CDS	hypothetical protein
+DEMOMHJM_00177	gene
+DEMOMHJM_00178	CDS	pbpF_1	Penicillin-binding protein 1F
+DEMOMHJM_00178	gene	pbpF_1
+DEMOMHJM_00179	CDS	futA1	Iron uptake protein A1
+DEMOMHJM_00179	gene	futA1
+DEMOMHJM_00180	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+DEMOMHJM_00180	gene	ydcU
+DEMOMHJM_00181	CDS	hypothetical protein
+DEMOMHJM_00181	gene
+DEMOMHJM_00182	CDS	comEC_1	ComE operon protein 3
+DEMOMHJM_00182	gene	comEC_1
+DEMOMHJM_00183	CDS	comEA	ComE operon protein 1
+DEMOMHJM_00183	gene	comEA
+DEMOMHJM_00184	CDS	hypothetical protein
+DEMOMHJM_00184	gene
+DEMOMHJM_00185	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+DEMOMHJM_00185	gene	coaD
+DEMOMHJM_00186	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+DEMOMHJM_00186	gene	rsmD
+DEMOMHJM_00187	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+DEMOMHJM_00187	gene	gpsA
+DEMOMHJM_00188	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+DEMOMHJM_00188	gene	plsY
+DEMOMHJM_00189	CDS	der	GTPase Der
+DEMOMHJM_00189	gene	der
+DEMOMHJM_00190	CDS	hypothetical protein
+DEMOMHJM_00190	gene
+DEMOMHJM_00191	CDS	ffh	Signal recognition particle protein
+DEMOMHJM_00191	gene	ffh
+DEMOMHJM_00192	CDS	rpsP	30S ribosomal protein S16
+DEMOMHJM_00192	gene	rpsP
+DEMOMHJM_00193	CDS	hypothetical protein
+DEMOMHJM_00193	gene
+DEMOMHJM_00194	CDS	hypothetical protein
+DEMOMHJM_00194	gene
+DEMOMHJM_00195	CDS	rimM	Ribosome maturation factor RimM
+DEMOMHJM_00195	gene	rimM
+DEMOMHJM_00196	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+DEMOMHJM_00196	gene	trmD
+DEMOMHJM_00197	CDS	hypothetical protein
+DEMOMHJM_00197	gene
+DEMOMHJM_00198	CDS	putative transcriptional regulatory protein/MSMEI_2866
+DEMOMHJM_00198	gene
+DEMOMHJM_00199	CDS	hypothetical protein
+DEMOMHJM_00199	gene
+DEMOMHJM_00200	CDS	ldhB	1.1.1.27	L-lactate dehydrogenase 2
+DEMOMHJM_00200	gene	ldhB
+DEMOMHJM_00201	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+DEMOMHJM_00201	gene	bshA
+DEMOMHJM_00202	CDS	icaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+DEMOMHJM_00202	gene	icaB
+DEMOMHJM_00203	CDS	hypothetical protein
+DEMOMHJM_00203	gene
+DEMOMHJM_00204	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+DEMOMHJM_00204	gene	eptC_1
+DEMOMHJM_00205	CDS	hypothetical protein
+DEMOMHJM_00205	gene
+DEMOMHJM_00206	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+DEMOMHJM_00206	gene	lptB
+DEMOMHJM_00207	CDS	hypothetical protein
+DEMOMHJM_00207	gene
+DEMOMHJM_00208	CDS	smc_1	Chromosome partition protein Smc
+DEMOMHJM_00208	gene	smc_1
+DEMOMHJM_00209	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+DEMOMHJM_00209	gene	yqgF
+DEMOMHJM_00210	tRNA	tRNA-Pro(tgg)
+DEMOMHJM_00210	gene
+DEMOMHJM_00211	tRNA	tRNA-Arg(tct)
+DEMOMHJM_00211	gene
+DEMOMHJM_00212	CDS	sigA_1	RNA polymerase sigma factor SigA
+DEMOMHJM_00212	gene	sigA_1
+DEMOMHJM_00213	CDS	rplS	50S ribosomal protein L19
+DEMOMHJM_00213	gene	rplS
+DEMOMHJM_00214	CDS	hypothetical protein
+DEMOMHJM_00214	gene
+DEMOMHJM_00215	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+DEMOMHJM_00215	gene	trmL
+DEMOMHJM_00216	CDS	hypothetical protein
+DEMOMHJM_00216	gene
+DEMOMHJM_00217	CDS	glnP_1	Glutamine transport system permease protein GlnP
+DEMOMHJM_00217	gene	glnP_1
+DEMOMHJM_00218	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+DEMOMHJM_00218	gene	glnM
+DEMOMHJM_00219	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+DEMOMHJM_00219	gene	nfrA2
+DEMOMHJM_00220	CDS	tcyK	L-cystine-binding protein TcyK
+DEMOMHJM_00220	gene	tcyK
+DEMOMHJM_00221	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+DEMOMHJM_00221	gene	dus
+DEMOMHJM_00222	CDS	hypothetical protein
+DEMOMHJM_00222	gene
+DEMOMHJM_00223	CDS	bepE	Efflux pump membrane transporter BepE
+DEMOMHJM_00223	gene	bepE
+DEMOMHJM_00224	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+DEMOMHJM_00224	gene	ppaC
+DEMOMHJM_00225	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+DEMOMHJM_00225	gene	pcrA
+DEMOMHJM_00226	CDS	hypothetical protein
+DEMOMHJM_00226	gene
+DEMOMHJM_00227	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+DEMOMHJM_00227	gene	pyrE_1
+DEMOMHJM_00228	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+DEMOMHJM_00228	gene	pyrF
+DEMOMHJM_00229	CDS	hypothetical protein
+DEMOMHJM_00229	gene
+DEMOMHJM_00230	CDS	hypothetical protein
+DEMOMHJM_00230	gene
+DEMOMHJM_00231	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+DEMOMHJM_00231	gene	pgaB
+DEMOMHJM_00232	CDS	hypothetical protein
+DEMOMHJM_00232	gene
+DEMOMHJM_00233	CDS	hypothetical protein
+DEMOMHJM_00233	gene
+DEMOMHJM_00234	CDS	hypothetical protein
+DEMOMHJM_00234	gene
+DEMOMHJM_00235	CDS	fhaC	Filamentous hemagglutinin transporter protein FhaC
+DEMOMHJM_00235	gene	fhaC
+DEMOMHJM_00236	tRNA	tRNA-Ser(gga)
+DEMOMHJM_00236	gene
+DEMOMHJM_00237	CDS	hypothetical protein
+DEMOMHJM_00237	gene
+DEMOMHJM_00238	tRNA	tRNA-Ser(tga)
+DEMOMHJM_00238	gene
+DEMOMHJM_00239	CDS	hypothetical protein
+DEMOMHJM_00239	gene
+DEMOMHJM_00240	CDS	hypothetical protein
+DEMOMHJM_00240	gene
+DEMOMHJM_00241	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+DEMOMHJM_00241	gene	thyA1
+DEMOMHJM_00242	CDS	folA	1.5.1.3	Dihydrofolate reductase
+DEMOMHJM_00242	gene	folA
+DEMOMHJM_00243	CDS	hypothetical protein
+DEMOMHJM_00243	gene
+DEMOMHJM_00244	CDS	hypothetical protein
+DEMOMHJM_00244	gene
+DEMOMHJM_00245	CDS	hypothetical protein
+DEMOMHJM_00245	gene
+DEMOMHJM_00246	CDS	hypothetical protein
+DEMOMHJM_00246	gene
+DEMOMHJM_00247	CDS	hypothetical protein
+DEMOMHJM_00247	gene
+DEMOMHJM_00248	CDS	aroL	2.7.1.71	Shikimate kinase 2
+DEMOMHJM_00248	gene	aroL
+DEMOMHJM_00249	CDS	artJ	ABC transporter arginine-binding protein 1
+DEMOMHJM_00249	gene	artJ
+DEMOMHJM_00250	CDS	artP_1	Arginine-binding extracellular protein ArtP
+DEMOMHJM_00250	gene	artP_1
+DEMOMHJM_00251	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+DEMOMHJM_00251	gene	rsuA
+DEMOMHJM_00252	CDS	regX3	Sensory transduction protein regX3
+DEMOMHJM_00252	gene	regX3
+DEMOMHJM_00253	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+DEMOMHJM_00253	gene	nikE
+DEMOMHJM_00254	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+DEMOMHJM_00254	gene	oppD_1
+DEMOMHJM_00255	CDS	oppC	Oligopeptide transport system permease protein OppC
+DEMOMHJM_00255	gene	oppC
+DEMOMHJM_00256	CDS	dppB	Dipeptide transport system permease protein DppB
+DEMOMHJM_00256	gene	dppB
+DEMOMHJM_00257	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+DEMOMHJM_00257	gene	mleN_1
+DEMOMHJM_00258	CDS	cirA_2	Colicin I receptor
+DEMOMHJM_00258	gene	cirA_2
+DEMOMHJM_00259	CDS	3.5.1.111	2-oxoglutaramate amidase
+DEMOMHJM_00259	gene
+DEMOMHJM_00260	CDS	hypothetical protein
+DEMOMHJM_00260	gene
+DEMOMHJM_00261	CDS	addA_1	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+DEMOMHJM_00261	gene	addA_1
+DEMOMHJM_00262	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+DEMOMHJM_00262	gene	tabA
+DEMOMHJM_00263	CDS	ybaK	4.2.-.-	Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+DEMOMHJM_00263	gene	ybaK
+DEMOMHJM_00264	tRNA	tRNA-Leu(taa)
+DEMOMHJM_00264	gene
+DEMOMHJM_00265	tRNA	tRNA-Cys(gca)
+DEMOMHJM_00265	gene
+DEMOMHJM_00266	tRNA	tRNA-Gly(gcc)
+DEMOMHJM_00266	gene
+DEMOMHJM_00267	tRNA	tRNA-Asp(gtc)
+DEMOMHJM_00267	gene
+DEMOMHJM_00268	tRNA	tRNA-Val(gac)
+DEMOMHJM_00268	gene
+DEMOMHJM_00269	CDS	hypothetical protein
+DEMOMHJM_00269	gene
+DEMOMHJM_00270	CDS	hfq	RNA-binding protein Hfq
+DEMOMHJM_00270	gene	hfq
+DEMOMHJM_00271	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+DEMOMHJM_00271	gene	miaA
+DEMOMHJM_00272	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+DEMOMHJM_00272	gene	rsmJ
+DEMOMHJM_00273	CDS	mutL	DNA mismatch repair protein MutL
+DEMOMHJM_00273	gene	mutL
+DEMOMHJM_00274	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+DEMOMHJM_00274	gene	truA_1
+DEMOMHJM_00275	CDS	ecfT	Energy-coupling factor transporter transmembrane protein EcfT
+DEMOMHJM_00275	gene	ecfT
+DEMOMHJM_00276	CDS	ecfA2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+DEMOMHJM_00276	gene	ecfA2
+DEMOMHJM_00277	CDS	ecfA1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+DEMOMHJM_00277	gene	ecfA1
+DEMOMHJM_00278	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+DEMOMHJM_00278	gene
+DEMOMHJM_00279	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+DEMOMHJM_00279	gene	eptC_2
+DEMOMHJM_00280	CDS	proS	6.1.1.15	Proline--tRNA ligase
+DEMOMHJM_00280	gene	proS
+DEMOMHJM_00281	CDS	hypothetical protein
+DEMOMHJM_00281	gene
+DEMOMHJM_00282	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+DEMOMHJM_00282	gene	recD2
+DEMOMHJM_00283	CDS	hypothetical protein
+DEMOMHJM_00283	gene
+DEMOMHJM_00284	CDS	hypothetical protein
+DEMOMHJM_00284	gene
+DEMOMHJM_00285	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+DEMOMHJM_00285	gene	truB
+DEMOMHJM_00286	CDS	ribF	Riboflavin biosynthesis protein RibF
+DEMOMHJM_00286	gene	ribF
+DEMOMHJM_00287	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+DEMOMHJM_00287	gene	lysN
+DEMOMHJM_00288	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+DEMOMHJM_00288	gene	ghrB
+DEMOMHJM_00289	CDS	hypothetical protein
+DEMOMHJM_00289	gene
+DEMOMHJM_00290	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+DEMOMHJM_00290	gene	bacC
+DEMOMHJM_00291	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+DEMOMHJM_00291	gene	purM
+DEMOMHJM_00292	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+DEMOMHJM_00292	gene	purN
+DEMOMHJM_00293	CDS	purH	Bifunctional purine biosynthesis protein PurH
+DEMOMHJM_00293	gene	purH
+DEMOMHJM_00294	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+DEMOMHJM_00294	gene	purD
+DEMOMHJM_00295	CDS	rpsT	30S ribosomal protein S20
+DEMOMHJM_00295	gene	rpsT
+DEMOMHJM_00296	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+DEMOMHJM_00296	gene	acpS
+DEMOMHJM_00297	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+DEMOMHJM_00297	gene	gndA
+DEMOMHJM_00298	CDS	hypothetical protein
+DEMOMHJM_00298	gene
+DEMOMHJM_00299	CDS	yjmD	1.-.-.-	putative zinc-type alcohol dehydrogenase-like protein YjmD
+DEMOMHJM_00299	gene	yjmD
+DEMOMHJM_00300	CDS	opuCB	Carnitine transport permease protein OpuCB
+DEMOMHJM_00300	gene	opuCB
+DEMOMHJM_00301	CDS	opuBA	Choline transport ATP-binding protein OpuBA
+DEMOMHJM_00301	gene	opuBA
+DEMOMHJM_00302	CDS	hypothetical protein
+DEMOMHJM_00302	gene
+DEMOMHJM_00303	CDS	hypothetical protein
+DEMOMHJM_00303	gene
+DEMOMHJM_00304	CDS	prfC	Peptide chain release factor 3
+DEMOMHJM_00304	gene	prfC
+DEMOMHJM_00305	CDS	hypothetical protein
+DEMOMHJM_00305	gene
+DEMOMHJM_00306	CDS	hypothetical protein
+DEMOMHJM_00306	gene
+DEMOMHJM_00307	CDS	hypothetical protein
+DEMOMHJM_00307	gene
+DEMOMHJM_00308	CDS	hypothetical protein
+DEMOMHJM_00308	gene
+DEMOMHJM_00309	CDS	hypothetical protein
+DEMOMHJM_00309	gene
+DEMOMHJM_00310	CDS	hypothetical protein
+DEMOMHJM_00310	gene
+DEMOMHJM_00311	CDS	hypothetical protein
+DEMOMHJM_00311	gene
+DEMOMHJM_00312	CDS	hypothetical protein
+DEMOMHJM_00312	gene
+DEMOMHJM_00313	CDS	hypothetical protein
+DEMOMHJM_00313	gene
+DEMOMHJM_00314	CDS	glnH_1	Glutamine-binding periplasmic protein
+DEMOMHJM_00314	gene	glnH_1
+DEMOMHJM_00315	CDS	putative membrane protein
+DEMOMHJM_00315	gene
+DEMOMHJM_00316	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+DEMOMHJM_00316	gene	arnT_1
+DEMOMHJM_00317	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+DEMOMHJM_00317	gene	arnT_2
+DEMOMHJM_00318	CDS	hypothetical protein
+DEMOMHJM_00318	gene
+DEMOMHJM_00319	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+DEMOMHJM_00319	gene	potA_1
+DEMOMHJM_00320	CDS	phnV	Putative 2-aminoethylphosphonate transport system permease protein PhnV
+DEMOMHJM_00320	gene	phnV
+DEMOMHJM_00321	CDS	hypothetical protein
+DEMOMHJM_00321	gene
+DEMOMHJM_00322	CDS	hypothetical protein
+DEMOMHJM_00322	gene
+DEMOMHJM_00323	CDS	hypothetical protein
+DEMOMHJM_00323	gene
+DEMOMHJM_00324	CDS	hypothetical protein
+DEMOMHJM_00324	gene
+DEMOMHJM_00325	CDS	rpmH	50S ribosomal protein L34
+DEMOMHJM_00325	gene	rpmH
+DEMOMHJM_00326	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+DEMOMHJM_00326	gene	rnpA
+DEMOMHJM_00327	CDS	yidD	Putative membrane protein insertion efficiency factor
+DEMOMHJM_00327	gene	yidD
+DEMOMHJM_00328	CDS	yidC	Membrane protein insertase YidC
+DEMOMHJM_00328	gene	yidC
+DEMOMHJM_00329	CDS	hypothetical protein
+DEMOMHJM_00329	gene
+DEMOMHJM_00330	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+DEMOMHJM_00330	gene	tagO
+DEMOMHJM_00331	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+DEMOMHJM_00331	gene	mnaA
+DEMOMHJM_00332	CDS	bacA	Vitamin B12 transport ATP-binding protein BacA
+DEMOMHJM_00332	gene	bacA
+DEMOMHJM_00333	CDS	hypothetical protein
+DEMOMHJM_00333	gene
+DEMOMHJM_00334	CDS	hypothetical protein
+DEMOMHJM_00334	gene
+DEMOMHJM_00335	CDS	hypothetical protein
+DEMOMHJM_00335	gene
+DEMOMHJM_00336	CDS	hypothetical protein
+DEMOMHJM_00336	gene
+DEMOMHJM_00337	CDS	hypothetical protein
+DEMOMHJM_00337	gene
+DEMOMHJM_00338	CDS	hypothetical protein
+DEMOMHJM_00338	gene
+DEMOMHJM_00339	CDS	hypothetical protein
+DEMOMHJM_00339	gene
+DEMOMHJM_00340	CDS	hypothetical protein
+DEMOMHJM_00340	gene
+DEMOMHJM_00341	CDS	hypothetical protein
+DEMOMHJM_00341	gene
+DEMOMHJM_00342	CDS	hypothetical protein
+DEMOMHJM_00342	gene
+DEMOMHJM_00343	CDS	hypothetical protein
+DEMOMHJM_00343	gene
+DEMOMHJM_00344	CDS	sepF_1	Cell division protein SepF
+DEMOMHJM_00344	gene	sepF_1
+DEMOMHJM_00345	CDS	sepF_2	Cell division protein SepF
+DEMOMHJM_00345	gene	sepF_2
+DEMOMHJM_00346	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+DEMOMHJM_00346	gene	proC
+DEMOMHJM_00347	CDS	hypothetical protein
+DEMOMHJM_00347	gene
+DEMOMHJM_00348	CDS	divIVA	Septum site-determining protein DivIVA
+DEMOMHJM_00348	gene	divIVA
+DEMOMHJM_00349	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+DEMOMHJM_00349	gene	rebM
+DEMOMHJM_00350	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+DEMOMHJM_00350	gene	lysA
+DEMOMHJM_00351	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+DEMOMHJM_00351	gene	dapH
+DEMOMHJM_00352	CDS	1.13.12.16	Nitronate monooxygenase
+DEMOMHJM_00352	gene
+DEMOMHJM_00353	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+DEMOMHJM_00353	gene	gap1
+DEMOMHJM_00354	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+DEMOMHJM_00354	gene	teaD
+DEMOMHJM_00355	CDS	typA	GTP-binding protein TypA/BipA
+DEMOMHJM_00355	gene	typA
+DEMOMHJM_00356	CDS	hypothetical protein
+DEMOMHJM_00356	gene
+DEMOMHJM_00357	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+DEMOMHJM_00357	gene	upp
+DEMOMHJM_00358	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+DEMOMHJM_00358	gene	tag
+DEMOMHJM_00359	CDS	hypothetical protein
+DEMOMHJM_00359	gene
+DEMOMHJM_00360	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+DEMOMHJM_00360	gene	mnmA
+DEMOMHJM_00361	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+DEMOMHJM_00361	gene	fabM
+DEMOMHJM_00362	CDS	cbiJ	1.3.1.106	Cobalt-precorrin-6A reductase
+DEMOMHJM_00362	gene	cbiJ
+DEMOMHJM_00363	CDS	cbiH	2.1.1.-	putative cobalt-factor III C(17)-methyltransferase
+DEMOMHJM_00363	gene	cbiH
+DEMOMHJM_00364	CDS	cbiG	3.7.1.12	Cobalt-precorrin-5A hydrolase
+DEMOMHJM_00364	gene	cbiG
+DEMOMHJM_00365	CDS	cbiF	2.1.1.271	Cobalt-precorrin-4 C(11)-methyltransferase
+DEMOMHJM_00365	gene	cbiF
+DEMOMHJM_00366	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+DEMOMHJM_00366	gene	cbiT
+DEMOMHJM_00367	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+DEMOMHJM_00367	gene	cbiE
+DEMOMHJM_00368	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+DEMOMHJM_00368	gene	cbiD
+DEMOMHJM_00369	CDS	hypothetical protein
+DEMOMHJM_00369	gene
+DEMOMHJM_00370	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+DEMOMHJM_00370	gene	cshE
+DEMOMHJM_00371	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+DEMOMHJM_00371	gene	amaA
+DEMOMHJM_00372	tRNA	tRNA-Leu(caa)
+DEMOMHJM_00372	gene
+DEMOMHJM_00373	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+DEMOMHJM_00373	gene	surE
+DEMOMHJM_00374	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+DEMOMHJM_00374	gene	proA
+DEMOMHJM_00375	CDS	hypothetical protein
+DEMOMHJM_00375	gene
+DEMOMHJM_00376	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+DEMOMHJM_00376	gene	rsmG
+DEMOMHJM_00377	CDS	hypothetical protein
+DEMOMHJM_00377	gene
+DEMOMHJM_00378	CDS	hypothetical protein
+DEMOMHJM_00378	gene
+DEMOMHJM_00379	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+DEMOMHJM_00379	gene	rsmA
+DEMOMHJM_00380	CDS	serS	6.1.1.11	Serine--tRNA ligase
+DEMOMHJM_00380	gene	serS
+DEMOMHJM_00381	CDS	hypothetical protein
+DEMOMHJM_00381	gene
+DEMOMHJM_00382	CDS	hypothetical protein
+DEMOMHJM_00382	gene
+DEMOMHJM_00383	CDS	hypothetical protein
+DEMOMHJM_00383	gene
+DEMOMHJM_00384	CDS	Virulence protein
+DEMOMHJM_00384	gene
+DEMOMHJM_00385	CDS	hypothetical protein
+DEMOMHJM_00385	gene
+DEMOMHJM_00386	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+DEMOMHJM_00386	gene	dnaC
+DEMOMHJM_00387	CDS	lon2	3.4.21.53	Lon protease 2
+DEMOMHJM_00387	gene	lon2
+DEMOMHJM_00388	CDS	hypothetical protein
+DEMOMHJM_00388	gene
+DEMOMHJM_00389	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+DEMOMHJM_00389	gene	fchA
+DEMOMHJM_00390	tRNA	tRNA-His(gtg)
+DEMOMHJM_00390	gene
+DEMOMHJM_00391	tRNA	tRNA-Gln(ttg)
+DEMOMHJM_00391	gene
+DEMOMHJM_00392	CDS	fcuA_2	Ferrichrome receptor FcuA
+DEMOMHJM_00392	gene	fcuA_2
+DEMOMHJM_00393	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+DEMOMHJM_00393	gene	tgt
+DEMOMHJM_00394	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+DEMOMHJM_00394	gene	queA
+DEMOMHJM_00395	CDS	lytB	Amidase enhancer
+DEMOMHJM_00395	gene	lytB
+DEMOMHJM_00396	CDS	hypothetical protein
+DEMOMHJM_00396	gene
+DEMOMHJM_00397	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+DEMOMHJM_00397	gene	ruvB
+DEMOMHJM_00398	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+DEMOMHJM_00398	gene	waaA
+DEMOMHJM_00399	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+DEMOMHJM_00399	gene
+DEMOMHJM_00400	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+DEMOMHJM_00400	gene	lpxB
+DEMOMHJM_00401	CDS	hypothetical protein
+DEMOMHJM_00401	gene
+DEMOMHJM_00402	CDS	hypothetical protein
+DEMOMHJM_00402	gene
+DEMOMHJM_00403	CDS	norM	Multidrug resistance protein NorM
+DEMOMHJM_00403	gene	norM
+DEMOMHJM_00404	CDS	3.1.3.5	5'-nucleotidase
+DEMOMHJM_00404	gene
+DEMOMHJM_00405	CDS	hypothetical protein
+DEMOMHJM_00405	gene
+DEMOMHJM_00406	CDS	phoR	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+DEMOMHJM_00406	gene	phoR
+DEMOMHJM_00407	CDS	hypothetical protein
+DEMOMHJM_00407	gene
+DEMOMHJM_00408	CDS	hypothetical protein
+DEMOMHJM_00408	gene
+DEMOMHJM_00409	CDS	ybiT	putative ABC transporter ATP-binding protein YbiT
+DEMOMHJM_00409	gene	ybiT
+DEMOMHJM_00410	CDS	hypothetical protein
+DEMOMHJM_00410	gene
+DEMOMHJM_00411	CDS	ltrA	Group II intron-encoded protein LtrA
+DEMOMHJM_00411	gene	ltrA
+DEMOMHJM_00412	CDS	hypothetical protein
+DEMOMHJM_00412	gene
+DEMOMHJM_00413	CDS	hypothetical protein
+DEMOMHJM_00413	gene
+DEMOMHJM_00414	CDS	hypothetical protein
+DEMOMHJM_00414	gene
+DEMOMHJM_00415	CDS	hypothetical protein
+DEMOMHJM_00415	gene
+DEMOMHJM_00416	CDS	hypothetical protein
+DEMOMHJM_00416	gene
+DEMOMHJM_00417	CDS	hypothetical protein
+DEMOMHJM_00417	gene
+DEMOMHJM_00418	CDS	hypothetical protein
+DEMOMHJM_00418	gene
+DEMOMHJM_00419	CDS	hypothetical protein
+DEMOMHJM_00419	gene
+DEMOMHJM_00420	CDS	hypothetical protein
+DEMOMHJM_00420	gene
+DEMOMHJM_00421	CDS	pepT	3.4.11.4	Peptidase T
+DEMOMHJM_00421	gene	pepT
+DEMOMHJM_00422	CDS	hypothetical protein
+DEMOMHJM_00422	gene
+DEMOMHJM_00423	CDS	hypothetical protein
+DEMOMHJM_00423	gene
+DEMOMHJM_00424	CDS	bioY_2	Biotin transporter BioY
+DEMOMHJM_00424	gene	bioY_2
+DEMOMHJM_00425	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+DEMOMHJM_00425	gene	bioD1
+DEMOMHJM_00426	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+DEMOMHJM_00426	gene	bioA
+DEMOMHJM_00427	CDS	flK_1	3.1.2.29	Fluoroacetyl-CoA thioesterase
+DEMOMHJM_00427	gene	flK_1
+DEMOMHJM_00428	CDS	hypothetical protein
+DEMOMHJM_00428	gene
+DEMOMHJM_00429	CDS	btuB_1	Vitamin B12 transporter BtuB
+DEMOMHJM_00429	gene	btuB_1
+DEMOMHJM_00430	CDS	hypothetical protein
+DEMOMHJM_00430	gene
+DEMOMHJM_00431	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+DEMOMHJM_00431	gene	potD
+DEMOMHJM_00432	CDS	hypothetical protein
+DEMOMHJM_00432	gene
+DEMOMHJM_00433	CDS	hypothetical protein
+DEMOMHJM_00433	gene
+DEMOMHJM_00434	CDS	hypothetical protein
+DEMOMHJM_00434	gene
+DEMOMHJM_00435	CDS	hypothetical protein
+DEMOMHJM_00435	gene
+DEMOMHJM_00436	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+DEMOMHJM_00436	gene	nadE
+DEMOMHJM_00437	CDS	xerD	Tyrosine recombinase XerD
+DEMOMHJM_00437	gene	xerD
+DEMOMHJM_00438	CDS	hypothetical protein
+DEMOMHJM_00438	gene
+DEMOMHJM_00439	CDS	lexA	3.4.21.88	LexA repressor
+DEMOMHJM_00439	gene	lexA
+DEMOMHJM_00440	CDS	hypothetical protein
+DEMOMHJM_00440	gene
+DEMOMHJM_00441	CDS	hypothetical protein
+DEMOMHJM_00441	gene
+DEMOMHJM_00442	CDS	hypothetical protein
+DEMOMHJM_00442	gene
+DEMOMHJM_00443	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DEMOMHJM_00443	gene	cpdA_1
+DEMOMHJM_00444	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+DEMOMHJM_00444	gene	mleN_2
+DEMOMHJM_00445	CDS	hypothetical protein
+DEMOMHJM_00445	gene
+DEMOMHJM_00446	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+DEMOMHJM_00446	gene	hypD
+DEMOMHJM_00447	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+DEMOMHJM_00447	gene	hypE
+DEMOMHJM_00448	CDS	artP_2	Arginine-binding extracellular protein ArtP
+DEMOMHJM_00448	gene	artP_2
+DEMOMHJM_00449	CDS	sufC	Vegetative protein 296
+DEMOMHJM_00449	gene	sufC
+DEMOMHJM_00450	CDS	hypothetical protein
+DEMOMHJM_00450	gene
+DEMOMHJM_00451	CDS	hypothetical protein
+DEMOMHJM_00451	gene
+DEMOMHJM_00452	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+DEMOMHJM_00452	gene	pyrE_2
+DEMOMHJM_00453	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+DEMOMHJM_00453	gene	guaA
+DEMOMHJM_00454	CDS	hypothetical protein
+DEMOMHJM_00454	gene
+DEMOMHJM_00455	CDS	2.4.-.-	putative glycosyltransferase
+DEMOMHJM_00455	gene
+DEMOMHJM_00456	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+DEMOMHJM_00456	gene	mtnW
+DEMOMHJM_00457	CDS	hypothetical protein
+DEMOMHJM_00457	gene
+DEMOMHJM_00458	CDS	btuB_2	Vitamin B12 transporter BtuB
+DEMOMHJM_00458	gene	btuB_2
+DEMOMHJM_00459	CDS	cirA_3	Colicin I receptor
+DEMOMHJM_00459	gene	cirA_3
+DEMOMHJM_00460	CDS	hypothetical protein
+DEMOMHJM_00460	gene
+DEMOMHJM_00461	CDS	hypothetical protein
+DEMOMHJM_00461	gene
+DEMOMHJM_00462	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+DEMOMHJM_00462	gene	abgB
+DEMOMHJM_00463	CDS	atpG	ATP synthase gamma chain
+DEMOMHJM_00463	gene	atpG
+DEMOMHJM_00464	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+DEMOMHJM_00464	gene	atpD
+DEMOMHJM_00465	CDS	atpC	ATP synthase epsilon chain
+DEMOMHJM_00465	gene	atpC
+DEMOMHJM_00466	CDS	hypothetical protein
+DEMOMHJM_00466	gene
+DEMOMHJM_00467	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+DEMOMHJM_00467	gene	msrAB_1
+DEMOMHJM_00468	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+DEMOMHJM_00468	gene	msrAB_2
+DEMOMHJM_00469	CDS	hypothetical protein
+DEMOMHJM_00469	gene
+DEMOMHJM_00470	CDS	gcdB	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+DEMOMHJM_00470	gene	gcdB
+DEMOMHJM_00471	CDS	hypothetical protein
+DEMOMHJM_00471	gene
+DEMOMHJM_00472	CDS	hypothetical protein
+DEMOMHJM_00472	gene
+DEMOMHJM_00473	CDS	hypothetical protein
+DEMOMHJM_00473	gene
+DEMOMHJM_00474	CDS	addA_2	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+DEMOMHJM_00474	gene	addA_2
+DEMOMHJM_00475	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+DEMOMHJM_00475	gene	addB
+DEMOMHJM_00476	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+DEMOMHJM_00476	gene	glyQ
+DEMOMHJM_00477	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+DEMOMHJM_00477	gene	glyS
+DEMOMHJM_00478	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+DEMOMHJM_00478	gene	ynhG
+DEMOMHJM_00479	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+DEMOMHJM_00479	gene	oppF_1
+DEMOMHJM_00480	CDS	fcuA_3	Ferrichrome receptor FcuA
+DEMOMHJM_00480	gene	fcuA_3
+DEMOMHJM_00481	tRNA	tRNA-Ala(ggc)
+DEMOMHJM_00481	gene
+DEMOMHJM_00482	CDS	hypothetical protein
+DEMOMHJM_00482	gene
+DEMOMHJM_00483	CDS	hypothetical protein
+DEMOMHJM_00483	gene
+DEMOMHJM_00484	CDS	recF_2	DNA replication and repair protein RecF
+DEMOMHJM_00484	gene	recF_2
+DEMOMHJM_00485	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+DEMOMHJM_00485	gene	pyrB
+DEMOMHJM_00486	CDS	pyrC	3.5.2.3	Dihydroorotase
+DEMOMHJM_00486	gene	pyrC
+DEMOMHJM_00487	CDS	hypothetical protein
+DEMOMHJM_00487	gene
+DEMOMHJM_00488	CDS	hypothetical protein
+DEMOMHJM_00488	gene
+DEMOMHJM_00489	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+DEMOMHJM_00489	gene	purE_1
+DEMOMHJM_00490	CDS	hypothetical protein
+DEMOMHJM_00490	gene
+DEMOMHJM_00491	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+DEMOMHJM_00491	gene	lpxC
+DEMOMHJM_00492	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+DEMOMHJM_00492	gene	fabZ
+DEMOMHJM_00493	CDS	rpsC	30S ribosomal protein S3
+DEMOMHJM_00493	gene	rpsC
+DEMOMHJM_00494	CDS	rplV	50S ribosomal protein L22
+DEMOMHJM_00494	gene	rplV
+DEMOMHJM_00495	CDS	rpsS	30S ribosomal protein S19
+DEMOMHJM_00495	gene	rpsS
+DEMOMHJM_00496	CDS	rplB	50S ribosomal protein L2
+DEMOMHJM_00496	gene	rplB
+DEMOMHJM_00497	CDS	rplW	50S ribosomal protein L23
+DEMOMHJM_00497	gene	rplW
+DEMOMHJM_00498	CDS	rplD	50S ribosomal protein L4
+DEMOMHJM_00498	gene	rplD
+DEMOMHJM_00499	CDS	rplC	50S ribosomal protein L3
+DEMOMHJM_00499	gene	rplC
+DEMOMHJM_00500	CDS	rpsJ	30S ribosomal protein S10
+DEMOMHJM_00500	gene	rpsJ
+DEMOMHJM_00501	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+DEMOMHJM_00501	gene	fabF
+DEMOMHJM_00502	CDS	acpP	Acyl carrier protein
+DEMOMHJM_00502	gene	acpP
+DEMOMHJM_00503	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+DEMOMHJM_00503	gene	fabG
+DEMOMHJM_00504	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+DEMOMHJM_00504	gene	fabD
+DEMOMHJM_00505	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+DEMOMHJM_00505	gene	fabH
+DEMOMHJM_00506	CDS	trkA	Trk system potassium uptake protein TrkA
+DEMOMHJM_00506	gene	trkA
+DEMOMHJM_00507	CDS	hypothetical protein
+DEMOMHJM_00507	gene
+DEMOMHJM_00508	CDS	hypothetical protein
+DEMOMHJM_00508	gene
+DEMOMHJM_00509	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+DEMOMHJM_00509	gene	sdhB
+DEMOMHJM_00510	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+DEMOMHJM_00510	gene	sdhA
+DEMOMHJM_00511	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+DEMOMHJM_00511	gene	cadA
+DEMOMHJM_00512	CDS	hypothetical protein
+DEMOMHJM_00512	gene
+DEMOMHJM_00513	CDS	smtB	HTH-type transcriptional repressor SmtB
+DEMOMHJM_00513	gene	smtB
+DEMOMHJM_00514	CDS	hypothetical protein
+DEMOMHJM_00514	gene
+DEMOMHJM_00515	CDS	gsiB	Glutathione-binding protein GsiB
+DEMOMHJM_00515	gene	gsiB
+DEMOMHJM_00516	CDS	nikB	Nickel transport system permease protein NikB
+DEMOMHJM_00516	gene	nikB
+DEMOMHJM_00517	CDS	gsiD	Glutathione transport system permease protein GsiD
+DEMOMHJM_00517	gene	gsiD
+DEMOMHJM_00518	CDS	hypothetical protein
+DEMOMHJM_00518	gene
+DEMOMHJM_00519	CDS	hypothetical protein
+DEMOMHJM_00519	gene
+DEMOMHJM_00520	CDS	hypothetical protein
+DEMOMHJM_00520	gene
+DEMOMHJM_00521	CDS	cirA_4	Colicin I receptor
+DEMOMHJM_00521	gene	cirA_4
+DEMOMHJM_00522	CDS	hypothetical protein
+DEMOMHJM_00522	gene
+DEMOMHJM_00523	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+DEMOMHJM_00523	gene	menH
+DEMOMHJM_00524	CDS	tetA	Tetracycline resistance protein, class B
+DEMOMHJM_00524	gene	tetA
+DEMOMHJM_00525	CDS	hypothetical protein
+DEMOMHJM_00525	gene
+DEMOMHJM_00526	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+DEMOMHJM_00526	gene	aldA
+DEMOMHJM_00527	CDS	hypothetical protein
+DEMOMHJM_00527	gene
+DEMOMHJM_00528	CDS	3.4.21.-	putative peptidase
+DEMOMHJM_00528	gene
+DEMOMHJM_00529	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+DEMOMHJM_00529	gene	tatD
+DEMOMHJM_00530	CDS	hypothetical protein
+DEMOMHJM_00530	gene
+DEMOMHJM_00531	CDS	hypothetical protein
+DEMOMHJM_00531	gene
+DEMOMHJM_00532	CDS	hypothetical protein
+DEMOMHJM_00532	gene
+DEMOMHJM_00533	CDS	hypothetical protein
+DEMOMHJM_00533	gene
+DEMOMHJM_00534	CDS	hypothetical protein
+DEMOMHJM_00534	gene
+DEMOMHJM_00535	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+DEMOMHJM_00535	gene	sdcS_2
+DEMOMHJM_00536	CDS	hypothetical protein
+DEMOMHJM_00536	gene
+DEMOMHJM_00537	CDS	hypothetical protein
+DEMOMHJM_00537	gene
+DEMOMHJM_00538	CDS	hypothetical protein
+DEMOMHJM_00538	gene
+DEMOMHJM_00539	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+DEMOMHJM_00539	gene	lpxD
+DEMOMHJM_00540	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+DEMOMHJM_00540	gene
+DEMOMHJM_00541	CDS	hypothetical protein
+DEMOMHJM_00541	gene
+DEMOMHJM_00542	CDS	htrA	Putative serine protease HtrA
+DEMOMHJM_00542	gene	htrA
+DEMOMHJM_00543	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+DEMOMHJM_00543	gene	rlmH
+DEMOMHJM_00544	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+DEMOMHJM_00544	gene	guaB_1
+DEMOMHJM_00545	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+DEMOMHJM_00545	gene	murAA
+DEMOMHJM_00546	CDS	hypothetical protein
+DEMOMHJM_00546	gene
+DEMOMHJM_00547	CDS	tsaD	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+DEMOMHJM_00547	gene	tsaD
+DEMOMHJM_00548	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+DEMOMHJM_00548	gene	pdtaS
+DEMOMHJM_00549	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+DEMOMHJM_00549	gene	pdtaR
+DEMOMHJM_00550	CDS	hypothetical protein
+DEMOMHJM_00550	gene
+DEMOMHJM_00551	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+DEMOMHJM_00551	gene	carA
+DEMOMHJM_00552	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+DEMOMHJM_00552	gene	carB
+DEMOMHJM_00553	CDS	hypothetical protein
+DEMOMHJM_00553	gene
+DEMOMHJM_00554	CDS	argH	4.3.2.1	Argininosuccinate lyase
+DEMOMHJM_00554	gene	argH
+DEMOMHJM_00555	CDS	argG	6.3.4.5	Argininosuccinate synthase
+DEMOMHJM_00555	gene	argG
+DEMOMHJM_00556	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+DEMOMHJM_00556	gene	polC_1
+DEMOMHJM_00557	CDS	por	1.2.7.1	Pyruvate synthase
+DEMOMHJM_00557	gene	por
+DEMOMHJM_00558	CDS	hypothetical protein
+DEMOMHJM_00558	gene
+DEMOMHJM_00559	CDS	cirA_5	Colicin I receptor
+DEMOMHJM_00559	gene	cirA_5
+DEMOMHJM_00560	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+DEMOMHJM_00560	gene	hemL
+DEMOMHJM_00561	CDS	hypothetical protein
+DEMOMHJM_00561	gene
+DEMOMHJM_00562	CDS	hypothetical protein
+DEMOMHJM_00562	gene
+DEMOMHJM_00563	CDS	hypothetical protein
+DEMOMHJM_00563	gene
+DEMOMHJM_00564	CDS	rimP	Ribosome maturation factor RimP
+DEMOMHJM_00564	gene	rimP
+DEMOMHJM_00565	CDS	hypothetical protein
+DEMOMHJM_00565	gene
+DEMOMHJM_00566	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+DEMOMHJM_00566	gene	slt
+DEMOMHJM_00567	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+DEMOMHJM_00567	gene	coaE_2
+DEMOMHJM_00568	CDS	polA	2.7.7.7	DNA polymerase I
+DEMOMHJM_00568	gene	polA
+DEMOMHJM_00569	CDS	uvrA	UvrABC system protein A
+DEMOMHJM_00569	gene	uvrA
+DEMOMHJM_00570	CDS	uvrC	UvrABC system protein C
+DEMOMHJM_00570	gene	uvrC
+DEMOMHJM_00571	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+DEMOMHJM_00571	gene	ispE
+DEMOMHJM_00572	CDS	hypothetical protein
+DEMOMHJM_00572	gene
+DEMOMHJM_00573	CDS	hypothetical protein
+DEMOMHJM_00573	gene
+DEMOMHJM_00574	CDS	hypothetical protein
+DEMOMHJM_00574	gene
+DEMOMHJM_00575	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+DEMOMHJM_00575	gene	lysS
+DEMOMHJM_00576	CDS	hypothetical protein
+DEMOMHJM_00576	gene
+DEMOMHJM_00577	CDS	hypothetical protein
+DEMOMHJM_00577	gene
+DEMOMHJM_00578	CDS	hypothetical protein
+DEMOMHJM_00578	gene
+DEMOMHJM_00579	CDS	S-adenosyl-L-methionine-binding protein
+DEMOMHJM_00579	gene
+DEMOMHJM_00580	CDS	tfdS	HTH-type transcriptional regulator TfdS
+DEMOMHJM_00580	gene	tfdS
+DEMOMHJM_00581	CDS	hypothetical protein
+DEMOMHJM_00581	gene
+DEMOMHJM_00582	CDS	hypothetical protein
+DEMOMHJM_00582	gene
+DEMOMHJM_00583	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+DEMOMHJM_00583	gene	msrA
+DEMOMHJM_00584	CDS	argK	3.6.5.-	GTPase ArgK
+DEMOMHJM_00584	gene	argK
+DEMOMHJM_00585	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+DEMOMHJM_00585	gene	nnr
+DEMOMHJM_00586	CDS	comEC_2	ComE operon protein 3
+DEMOMHJM_00586	gene	comEC_2
+DEMOMHJM_00587	CDS	hypothetical protein
+DEMOMHJM_00587	gene
+DEMOMHJM_00588	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+DEMOMHJM_00588	gene	ddh
+DEMOMHJM_00589	tRNA	tRNA-Ser(gct)
+DEMOMHJM_00589	gene
+DEMOMHJM_00590	CDS	hypothetical protein
+DEMOMHJM_00590	gene
+DEMOMHJM_00591	CDS	sstT	Serine/threonine transporter SstT
+DEMOMHJM_00591	gene	sstT
+DEMOMHJM_00592	CDS	recO	DNA repair protein RecO
+DEMOMHJM_00592	gene	recO
+DEMOMHJM_00593	CDS	corC	Magnesium and cobalt efflux protein CorC
+DEMOMHJM_00593	gene	corC
+DEMOMHJM_00594	CDS	era	GTPase Era
+DEMOMHJM_00594	gene	era
+DEMOMHJM_00595	CDS	hypothetical protein
+DEMOMHJM_00595	gene
+DEMOMHJM_00596	CDS	hypothetical protein
+DEMOMHJM_00596	gene
+DEMOMHJM_00597	CDS	hypothetical protein
+DEMOMHJM_00597	gene
+DEMOMHJM_00598	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+DEMOMHJM_00598	gene	yfkJ
+DEMOMHJM_00599	CDS	fliU	Flagellar biosynthetic protein FliU
+DEMOMHJM_00599	gene	fliU
+DEMOMHJM_00600	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+DEMOMHJM_00600	gene	ribH
+DEMOMHJM_00601	CDS	hypothetical protein
+DEMOMHJM_00601	gene
+DEMOMHJM_00602	CDS	folP	2.5.1.15	Dihydropteroate synthase
+DEMOMHJM_00602	gene	folP
+DEMOMHJM_00603	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+DEMOMHJM_00603	gene	folB
+DEMOMHJM_00604	CDS	sulD	Bifunctional folate synthesis protein
+DEMOMHJM_00604	gene	sulD
+DEMOMHJM_00605	tRNA	tRNA-Asn(gtt)
+DEMOMHJM_00605	gene
+DEMOMHJM_00606	CDS	hypothetical protein
+DEMOMHJM_00606	gene
+DEMOMHJM_00607	CDS	hypothetical protein
+DEMOMHJM_00607	gene
+DEMOMHJM_00608	tRNA	tRNA-Val(tac)
+DEMOMHJM_00608	gene
+DEMOMHJM_00609	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+DEMOMHJM_00609	gene	serC
+DEMOMHJM_00610	CDS	hypothetical protein
+DEMOMHJM_00610	gene
+DEMOMHJM_00611	CDS	hypothetical protein
+DEMOMHJM_00611	gene
+DEMOMHJM_00612	CDS	hypothetical protein
+DEMOMHJM_00612	gene
+DEMOMHJM_00613	CDS	hypothetical protein
+DEMOMHJM_00613	gene
+DEMOMHJM_00614	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+DEMOMHJM_00614	gene	fas6
+DEMOMHJM_00615	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+DEMOMHJM_00615	gene	rplGB
+DEMOMHJM_00616	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+DEMOMHJM_00616	gene	mfd
+DEMOMHJM_00617	CDS	hypothetical protein
+DEMOMHJM_00617	gene
+DEMOMHJM_00618	CDS	hrcA	Heat-inducible transcription repressor HrcA
+DEMOMHJM_00618	gene	hrcA
+DEMOMHJM_00619	CDS	grpE	Protein GrpE
+DEMOMHJM_00619	gene	grpE
+DEMOMHJM_00620	CDS	dnaK	Chaperone protein DnaK
+DEMOMHJM_00620	gene	dnaK
+DEMOMHJM_00621	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+DEMOMHJM_00621	gene	gloA
+DEMOMHJM_00622	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+DEMOMHJM_00622	gene	tcdA
+DEMOMHJM_00623	CDS	hypothetical protein
+DEMOMHJM_00623	gene
+DEMOMHJM_00624	CDS	hypothetical protein
+DEMOMHJM_00624	gene
+DEMOMHJM_00625	CDS	hypothetical protein
+DEMOMHJM_00625	gene
+DEMOMHJM_00626	CDS	hypothetical protein
+DEMOMHJM_00626	gene
+DEMOMHJM_00627	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+DEMOMHJM_00627	gene	mlaE
+DEMOMHJM_00628	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+DEMOMHJM_00628	gene	mkl
+DEMOMHJM_00629	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+DEMOMHJM_00629	gene	rpoC
+DEMOMHJM_00630	CDS	hypothetical protein
+DEMOMHJM_00630	gene
+DEMOMHJM_00631	CDS	hypothetical protein
+DEMOMHJM_00631	gene
+DEMOMHJM_00632	CDS	smc_2	Chromosome partition protein Smc
+DEMOMHJM_00632	gene	smc_2
+DEMOMHJM_00633	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+DEMOMHJM_00633	gene	copA
+DEMOMHJM_00634	CDS	rplK	50S ribosomal protein L11
+DEMOMHJM_00634	gene	rplK
+DEMOMHJM_00635	CDS	nusG	Transcription termination/antitermination protein NusG
+DEMOMHJM_00635	gene	nusG
+DEMOMHJM_00636	CDS	secE	Protein translocase subunit SecE
+DEMOMHJM_00636	gene	secE
+DEMOMHJM_00637	CDS	rpmG2	50S ribosomal protein L33 2
+DEMOMHJM_00637	gene	rpmG2
+DEMOMHJM_00638	CDS	26 kDa periplasmic immunogenic protein
+DEMOMHJM_00638	gene
+DEMOMHJM_00639	CDS	hypothetical protein
+DEMOMHJM_00639	gene
+DEMOMHJM_00640	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+DEMOMHJM_00640	gene	ugtP
+DEMOMHJM_00641	CDS	hypothetical protein
+DEMOMHJM_00641	gene
+DEMOMHJM_00642	CDS	purF	2.4.2.14	Amidophosphoribosyltransferase
+DEMOMHJM_00642	gene	purF
+DEMOMHJM_00643	CDS	hypothetical protein
+DEMOMHJM_00643	gene
+DEMOMHJM_00644	CDS	hypothetical protein
+DEMOMHJM_00644	gene
+DEMOMHJM_00645	CDS	hypothetical protein
+DEMOMHJM_00645	gene
+DEMOMHJM_00646	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+DEMOMHJM_00646	gene	thiD
+DEMOMHJM_00647	CDS	yfbR_1	3.1.3.89	5'-deoxynucleotidase YfbR
+DEMOMHJM_00647	gene	yfbR_1
+DEMOMHJM_00648	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+DEMOMHJM_00648	gene	glnQ_1
+DEMOMHJM_00649	CDS	glnH_2	ABC transporter glutamine-binding protein GlnH
+DEMOMHJM_00649	gene	glnH_2
+DEMOMHJM_00650	CDS	hypothetical protein
+DEMOMHJM_00650	gene
+DEMOMHJM_00651	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+DEMOMHJM_00651	gene	patB
+DEMOMHJM_00652	CDS	hypothetical protein
+DEMOMHJM_00652	gene
+DEMOMHJM_00653	CDS	hypothetical protein
+DEMOMHJM_00653	gene
+DEMOMHJM_00654	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+DEMOMHJM_00654	gene	loiP
+DEMOMHJM_00655	CDS	occP	Octopine permease ATP-binding protein P
+DEMOMHJM_00655	gene	occP
+DEMOMHJM_00656	CDS	artQ	Arginine transport system permease protein ArtQ
+DEMOMHJM_00656	gene	artQ
+DEMOMHJM_00657	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+DEMOMHJM_00657	gene	mnmG
+DEMOMHJM_00658	CDS	hypothetical protein
+DEMOMHJM_00658	gene
+DEMOMHJM_00659	CDS	hypothetical protein
+DEMOMHJM_00659	gene
+DEMOMHJM_00660	CDS	hypothetical protein
+DEMOMHJM_00660	gene
+DEMOMHJM_00661	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+DEMOMHJM_00661	gene	tpiA
+DEMOMHJM_00662	CDS	eno	4.2.1.11	Enolase
+DEMOMHJM_00662	gene	eno
+DEMOMHJM_00663	CDS	arlR	Response regulator ArlR
+DEMOMHJM_00663	gene	arlR
+DEMOMHJM_00664	CDS	hypothetical protein
+DEMOMHJM_00664	gene
+DEMOMHJM_00665	CDS	hypothetical protein
+DEMOMHJM_00665	gene
+DEMOMHJM_00666	CDS	hypothetical protein
+DEMOMHJM_00666	gene
+DEMOMHJM_00667	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+DEMOMHJM_00667	gene	ulaF
+DEMOMHJM_00668	CDS	hypothetical protein
+DEMOMHJM_00668	gene
+DEMOMHJM_00669	tRNA	tRNA-Arg(cct)
+DEMOMHJM_00669	gene
+DEMOMHJM_00670	CDS	hypothetical protein
+DEMOMHJM_00670	gene
+DEMOMHJM_00671	CDS	hypothetical protein
+DEMOMHJM_00671	gene
+DEMOMHJM_00672	CDS	hypothetical protein
+DEMOMHJM_00672	gene
+DEMOMHJM_00673	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+DEMOMHJM_00673	gene	gyrA
+DEMOMHJM_00674	CDS	hypothetical protein
+DEMOMHJM_00674	gene
+DEMOMHJM_00675	CDS	fliA	RNA polymerase sigma factor FliA
+DEMOMHJM_00675	gene	fliA
+DEMOMHJM_00676	CDS	hypothetical protein
+DEMOMHJM_00676	gene
+DEMOMHJM_00677	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+DEMOMHJM_00677	gene	znuB
+DEMOMHJM_00678	CDS	znuC	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+DEMOMHJM_00678	gene	znuC
+DEMOMHJM_00679	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+DEMOMHJM_00679	gene	znuA
+DEMOMHJM_00680	CDS	hypothetical protein
+DEMOMHJM_00680	gene
+DEMOMHJM_00681	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+DEMOMHJM_00681	gene	pbuO
+DEMOMHJM_00682	CDS	hypothetical protein
+DEMOMHJM_00682	gene
+DEMOMHJM_00683	CDS	hypothetical protein
+DEMOMHJM_00683	gene
+DEMOMHJM_00684	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+DEMOMHJM_00684	gene	cobN
+DEMOMHJM_00685	CDS	hypothetical protein
+DEMOMHJM_00685	gene
+DEMOMHJM_00686	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+DEMOMHJM_00686	gene	mftC
+DEMOMHJM_00687	CDS	hypothetical protein
+DEMOMHJM_00687	gene
+DEMOMHJM_00688	CDS	hypothetical protein
+DEMOMHJM_00688	gene
+DEMOMHJM_00689	CDS	hypothetical protein
+DEMOMHJM_00689	gene
+DEMOMHJM_00690	CDS	hypothetical protein
+DEMOMHJM_00690	gene
+DEMOMHJM_00691	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+DEMOMHJM_00691	gene	ybiH
+DEMOMHJM_00692	CDS	hypothetical protein
+DEMOMHJM_00692	gene
+DEMOMHJM_00693	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+DEMOMHJM_00693	gene	polC_2
+DEMOMHJM_00694	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+DEMOMHJM_00694	gene	gyrB
+DEMOMHJM_00695	CDS	pbpF_2	Penicillin-binding protein 1F
+DEMOMHJM_00695	gene	pbpF_2
+DEMOMHJM_00696	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+DEMOMHJM_00696	gene	rclA
+DEMOMHJM_00697	CDS	ygaZ	Inner membrane protein YgaZ
+DEMOMHJM_00697	gene	ygaZ
+DEMOMHJM_00698	CDS	hypothetical protein
+DEMOMHJM_00698	gene
+DEMOMHJM_00699	CDS	hypothetical protein
+DEMOMHJM_00699	gene
+DEMOMHJM_00700	CDS	hypothetical protein
+DEMOMHJM_00700	gene
+DEMOMHJM_00701	CDS	rpsU	30S ribosomal protein S21
+DEMOMHJM_00701	gene	rpsU
+DEMOMHJM_00702	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+DEMOMHJM_00702	gene
+DEMOMHJM_00703	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+DEMOMHJM_00703	gene	mtaB
+DEMOMHJM_00704	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+DEMOMHJM_00704	gene	act
+DEMOMHJM_00705	CDS	alsT_2	Amino-acid carrier protein AlsT
+DEMOMHJM_00705	gene	alsT_2
+DEMOMHJM_00706	CDS	hypothetical protein
+DEMOMHJM_00706	gene
+DEMOMHJM_00707	CDS	alsT_3	Amino-acid carrier protein AlsT
+DEMOMHJM_00707	gene	alsT_3
+DEMOMHJM_00708	CDS	trxA_1	Thioredoxin
+DEMOMHJM_00708	gene	trxA_1
+DEMOMHJM_00709	CDS	hypothetical protein
+DEMOMHJM_00709	gene
+DEMOMHJM_00710	CDS	greA	Transcription elongation factor GreA
+DEMOMHJM_00710	gene	greA
+DEMOMHJM_00711	CDS	potE_2	Putrescine transporter PotE
+DEMOMHJM_00711	gene	potE_2
+DEMOMHJM_00712	CDS	hypothetical protein
+DEMOMHJM_00712	gene
+DEMOMHJM_00713	CDS	perR	Peroxide operon regulator
+DEMOMHJM_00713	gene	perR
+DEMOMHJM_00714	CDS	hypothetical protein
+DEMOMHJM_00714	gene
+DEMOMHJM_00715	CDS	hypothetical protein
+DEMOMHJM_00715	gene
+DEMOMHJM_00716	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+DEMOMHJM_00716	gene	oppF_2
+DEMOMHJM_00717	CDS	hypothetical protein
+DEMOMHJM_00717	gene
+DEMOMHJM_00718	CDS	hypothetical protein
+DEMOMHJM_00718	gene
+DEMOMHJM_00719	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+DEMOMHJM_00719	gene	bcrC
+DEMOMHJM_00720	CDS	hypothetical protein
+DEMOMHJM_00720	gene
+DEMOMHJM_00721	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+DEMOMHJM_00721	gene
+DEMOMHJM_00722	CDS	hypothetical protein
+DEMOMHJM_00722	gene
+DEMOMHJM_00723	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+DEMOMHJM_00723	gene	mutX
+DEMOMHJM_00724	CDS	hypothetical protein
+DEMOMHJM_00724	gene
+DEMOMHJM_00725	CDS	hypothetical protein
+DEMOMHJM_00725	gene
+DEMOMHJM_00726	CDS	hypothetical protein
+DEMOMHJM_00726	gene
+DEMOMHJM_00727	CDS	hypothetical protein
+DEMOMHJM_00727	gene
+DEMOMHJM_00728	CDS	hypothetical protein
+DEMOMHJM_00728	gene
+DEMOMHJM_00729	CDS	hypothetical protein
+DEMOMHJM_00729	gene
+DEMOMHJM_00730	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+DEMOMHJM_00730	gene
+DEMOMHJM_00731	CDS	hypothetical protein
+DEMOMHJM_00731	gene
+DEMOMHJM_00732	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+DEMOMHJM_00732	gene	gluD
+DEMOMHJM_00733	CDS	hypothetical protein
+DEMOMHJM_00733	gene
+DEMOMHJM_00734	CDS	hypothetical protein
+DEMOMHJM_00734	gene
+DEMOMHJM_00735	CDS	trxA_2	Thioredoxin
+DEMOMHJM_00735	gene	trxA_2
+DEMOMHJM_00736	tmRNA	ssrA	transfer-messenger RNA, SsrA
+DEMOMHJM_00736	gene	ssrA
+DEMOMHJM_00737	CDS	3.4.11.-	putative aminopeptidase
+DEMOMHJM_00737	gene
+DEMOMHJM_00738	CDS	rluD	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+DEMOMHJM_00738	gene	rluD
+DEMOMHJM_00739	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+DEMOMHJM_00739	gene	lspA
+DEMOMHJM_00740	CDS	tolC	Outer membrane protein TolC
+DEMOMHJM_00740	gene	tolC
+DEMOMHJM_00741	CDS	alsT_4	Amino-acid carrier protein AlsT
+DEMOMHJM_00741	gene	alsT_4
+DEMOMHJM_00742	CDS	ideR	Iron-dependent repressor IdeR
+DEMOMHJM_00742	gene	ideR
+DEMOMHJM_00743	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+DEMOMHJM_00743	gene	metQ_2
+DEMOMHJM_00744	CDS	hypothetical protein
+DEMOMHJM_00744	gene
+DEMOMHJM_00745	CDS	hypothetical protein
+DEMOMHJM_00745	gene
+DEMOMHJM_00746	CDS	alr	5.1.1.1	Alanine racemase
+DEMOMHJM_00746	gene	alr
+DEMOMHJM_00747	tRNA	tRNA-Arg(ccg)
+DEMOMHJM_00747	gene
+DEMOMHJM_00748	tRNA	tRNA-Lys(ctt)
+DEMOMHJM_00748	gene
+DEMOMHJM_00749	CDS	thrC	4.2.3.1	Threonine synthase
+DEMOMHJM_00749	gene	thrC
+DEMOMHJM_00750	CDS	hypothetical protein
+DEMOMHJM_00750	gene
+DEMOMHJM_00751	CDS	flK_2	3.1.2.29	Fluoroacetyl-CoA thioesterase
+DEMOMHJM_00751	gene	flK_2
+DEMOMHJM_00752	CDS	hypothetical protein
+DEMOMHJM_00752	gene
+DEMOMHJM_00753	CDS	hypothetical protein
+DEMOMHJM_00753	gene
+DEMOMHJM_00754	CDS	hypothetical protein
+DEMOMHJM_00754	gene
+DEMOMHJM_00755	CDS	irtA	3.6.3.-	Iron import ATP-binding/permease protein IrtA
+DEMOMHJM_00755	gene	irtA
+DEMOMHJM_00756	CDS	hypothetical protein
+DEMOMHJM_00756	gene
+DEMOMHJM_00757	CDS	hypothetical protein
+DEMOMHJM_00757	gene
+DEMOMHJM_00758	CDS	purQ	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurQ
+DEMOMHJM_00758	gene	purQ
+DEMOMHJM_00759	CDS	trmK	2.1.1.217	tRNA (adenine(22)-N(1))-methyltransferase
+DEMOMHJM_00759	gene	trmK
+DEMOMHJM_00760	tRNA	tRNA-Met(cat)
+DEMOMHJM_00760	gene
+DEMOMHJM_00761	CDS	sigA_2	RNA polymerase sigma factor SigA
+DEMOMHJM_00761	gene	sigA_2
+DEMOMHJM_00762	CDS	dnaG	2.7.7.-	DNA primase
+DEMOMHJM_00762	gene	dnaG
+DEMOMHJM_00763	CDS	hypothetical protein
+DEMOMHJM_00763	gene
+DEMOMHJM_00764	CDS	hypothetical protein
+DEMOMHJM_00764	gene
+DEMOMHJM_00765	CDS	hypothetical protein
+DEMOMHJM_00765	gene
+DEMOMHJM_00766	CDS	hypothetical protein
+DEMOMHJM_00766	gene
+DEMOMHJM_00767	CDS	hypothetical protein
+DEMOMHJM_00767	gene
+DEMOMHJM_00768	CDS	ssb	Single-stranded DNA-binding protein
+DEMOMHJM_00768	gene	ssb
+DEMOMHJM_00769	CDS	hypothetical protein
+DEMOMHJM_00769	gene
+DEMOMHJM_00770	CDS	hypothetical protein
+DEMOMHJM_00770	gene
+DEMOMHJM_00771	CDS	hypothetical protein
+DEMOMHJM_00771	gene
+DEMOMHJM_00772	CDS	hypothetical protein
+DEMOMHJM_00772	gene
+DEMOMHJM_00773	CDS	hypothetical protein
+DEMOMHJM_00773	gene
+DEMOMHJM_00774	CDS	hypothetical protein
+DEMOMHJM_00774	gene
+DEMOMHJM_00775	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+DEMOMHJM_00775	gene	exoA
+DEMOMHJM_00776	CDS	srrA	Transcriptional regulatory protein SrrA
+DEMOMHJM_00776	gene	srrA
+DEMOMHJM_00777	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+DEMOMHJM_00777	gene	ftsH
+DEMOMHJM_00778	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+DEMOMHJM_00778	gene	hpt
+DEMOMHJM_00779	CDS	hypothetical protein
+DEMOMHJM_00779	gene
+DEMOMHJM_00780	CDS	putative transporter
+DEMOMHJM_00780	gene
+DEMOMHJM_00781	CDS	hypothetical protein
+DEMOMHJM_00781	gene
+DEMOMHJM_00782	CDS	hypothetical protein
+DEMOMHJM_00782	gene
+DEMOMHJM_00783	CDS	hypothetical protein
+DEMOMHJM_00783	gene
+DEMOMHJM_00784	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+DEMOMHJM_00784	gene	psd
+DEMOMHJM_00785	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+DEMOMHJM_00785	gene	tagA
+DEMOMHJM_00786	CDS	hypothetical protein
+DEMOMHJM_00786	gene
+DEMOMHJM_00787	CDS	mdtE	Multidrug resistance protein MdtE
+DEMOMHJM_00787	gene	mdtE
+DEMOMHJM_00788	CDS	hypothetical protein
+DEMOMHJM_00788	gene
+DEMOMHJM_00789	CDS	hypothetical protein
+DEMOMHJM_00789	gene
+DEMOMHJM_00790	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+DEMOMHJM_00790	gene	mnmE
+DEMOMHJM_00791	CDS	hypothetical protein
+DEMOMHJM_00791	gene
+DEMOMHJM_00792	CDS	hypothetical protein
+DEMOMHJM_00792	gene
+DEMOMHJM_00793	CDS	hypothetical protein
+DEMOMHJM_00793	gene
+DEMOMHJM_00794	CDS	ykoD	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+DEMOMHJM_00794	gene	ykoD
+DEMOMHJM_00795	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+DEMOMHJM_00795	gene	ykoC
+DEMOMHJM_00796	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+DEMOMHJM_00796	gene	korA
+DEMOMHJM_00797	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+DEMOMHJM_00797	gene	korB
+DEMOMHJM_00798	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+DEMOMHJM_00798	gene	kdsB
+DEMOMHJM_00799	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+DEMOMHJM_00799	gene	kdsA
+DEMOMHJM_00800	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+DEMOMHJM_00800	gene	kdsD
+DEMOMHJM_00801	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+DEMOMHJM_00801	gene	bioF
+DEMOMHJM_00802	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+DEMOMHJM_00802	gene	bioW
+DEMOMHJM_00803	CDS	rplI	50S ribosomal protein L9
+DEMOMHJM_00803	gene	rplI
+DEMOMHJM_00804	CDS	hypothetical protein
+DEMOMHJM_00804	gene
+DEMOMHJM_00805	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+DEMOMHJM_00805	gene	ahpC
+DEMOMHJM_00806	CDS	hypothetical protein
+DEMOMHJM_00806	gene
+DEMOMHJM_00807	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+DEMOMHJM_00807	gene	pgdS
+DEMOMHJM_00808	CDS	fieF	Ferrous-iron efflux pump FieF
+DEMOMHJM_00808	gene	fieF
+DEMOMHJM_00809	CDS	hypothetical protein
+DEMOMHJM_00809	gene
+DEMOMHJM_00810	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+DEMOMHJM_00810	gene	siaM
+DEMOMHJM_00811	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+DEMOMHJM_00811	gene	trpB
+DEMOMHJM_00812	CDS	xcpT	Type II secretion system protein G
+DEMOMHJM_00812	gene	xcpT
+DEMOMHJM_00813	CDS	hypothetical protein
+DEMOMHJM_00813	gene
+DEMOMHJM_00814	CDS	gltC	HTH-type transcriptional regulator GltC
+DEMOMHJM_00814	gene	gltC
+DEMOMHJM_00815	CDS	hypothetical protein
+DEMOMHJM_00815	gene
+DEMOMHJM_00816	CDS	hypothetical protein
+DEMOMHJM_00816	gene
+DEMOMHJM_00817	CDS	rplGA	putative ribosomal protein YlxQ
+DEMOMHJM_00817	gene	rplGA
+DEMOMHJM_00818	CDS	hypothetical protein
+DEMOMHJM_00818	gene
+DEMOMHJM_00819	CDS	hypothetical protein
+DEMOMHJM_00819	gene
+DEMOMHJM_00820	CDS	rplO	50S ribosomal protein L15
+DEMOMHJM_00820	gene	rplO
+DEMOMHJM_00821	CDS	rpmD	50S ribosomal protein L30
+DEMOMHJM_00821	gene	rpmD
+DEMOMHJM_00822	CDS	rpsE	30S ribosomal protein S5
+DEMOMHJM_00822	gene	rpsE
+DEMOMHJM_00823	CDS	rplR	50S ribosomal protein L18
+DEMOMHJM_00823	gene	rplR
+DEMOMHJM_00824	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+DEMOMHJM_00824	gene	pncB2
+DEMOMHJM_00825	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+DEMOMHJM_00825	gene	frp
+DEMOMHJM_00826	CDS	orr	5.1.1.12	Ornithine racemase
+DEMOMHJM_00826	gene	orr
+DEMOMHJM_00827	CDS	alsT_5	Amino-acid carrier protein AlsT
+DEMOMHJM_00827	gene	alsT_5
+DEMOMHJM_00828	tRNA	tRNA-Cys(gca)
+DEMOMHJM_00828	gene
+DEMOMHJM_00829	CDS	ansB	3.5.1.1	L-asparaginase 2
+DEMOMHJM_00829	gene	ansB
+DEMOMHJM_00830	CDS	hypothetical protein
+DEMOMHJM_00830	gene
+DEMOMHJM_00831	CDS	hypothetical protein
+DEMOMHJM_00831	gene
+DEMOMHJM_00832	tRNA	tRNA-Thr(tgt)
+DEMOMHJM_00832	gene
+DEMOMHJM_00833	tRNA	tRNA-Tyr(gta)
+DEMOMHJM_00833	gene
+DEMOMHJM_00834	tRNA	tRNA-Met(cat)
+DEMOMHJM_00834	gene
+DEMOMHJM_00835	tRNA	tRNA-Thr(ggt)
+DEMOMHJM_00835	gene
+DEMOMHJM_00836	tRNA	tRNA-Met(cat)
+DEMOMHJM_00836	gene
+DEMOMHJM_00837	CDS	tufA	Elongation factor Tu-A
+DEMOMHJM_00837	gene	tufA
+DEMOMHJM_00838	CDS	hypothetical protein
+DEMOMHJM_00838	gene
+DEMOMHJM_00839	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+DEMOMHJM_00839	gene	rpfG
+DEMOMHJM_00840	CDS	hypothetical protein
+DEMOMHJM_00840	gene
+DEMOMHJM_00841	CDS	slpA	S-layer protein SlpA
+DEMOMHJM_00841	gene	slpA
+DEMOMHJM_00842	CDS	hypothetical protein
+DEMOMHJM_00842	gene
+DEMOMHJM_00843	CDS	topA	5.99.1.2	DNA topoisomerase 1
+DEMOMHJM_00843	gene	topA
+DEMOMHJM_00844	CDS	hypothetical protein
+DEMOMHJM_00844	gene
+DEMOMHJM_00845	CDS	spoVD	Stage V sporulation protein D
+DEMOMHJM_00845	gene	spoVD
+DEMOMHJM_00846	CDS	hypothetical protein
+DEMOMHJM_00846	gene
+DEMOMHJM_00847	CDS	hycG	Formate hydrogenlyase subunit 7
+DEMOMHJM_00847	gene	hycG
+DEMOMHJM_00848	CDS	ndhA	1.6.5.11	NAD(P)H-quinone oxidoreductase subunit 1, chloroplastic
+DEMOMHJM_00848	gene	ndhA
+DEMOMHJM_00849	CDS	hyfC	1.-.-.-	Hydrogenase-4 component C
+DEMOMHJM_00849	gene	hyfC
+DEMOMHJM_00850	CDS	hypothetical protein
+DEMOMHJM_00850	gene
+DEMOMHJM_00851	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+DEMOMHJM_00851	gene	soj
+DEMOMHJM_00852	CDS	parB	putative chromosome-partitioning protein ParB
+DEMOMHJM_00852	gene	parB
+DEMOMHJM_00853	CDS	hypothetical protein
+DEMOMHJM_00853	gene
+DEMOMHJM_00854	CDS	hypothetical protein
+DEMOMHJM_00854	gene
+DEMOMHJM_00855	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+DEMOMHJM_00855	gene	draG
+DEMOMHJM_00856	CDS	hypothetical protein
+DEMOMHJM_00856	gene
+DEMOMHJM_00857	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+DEMOMHJM_00857	gene	potA_2
+DEMOMHJM_00858	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+DEMOMHJM_00858	gene	potB
+DEMOMHJM_00859	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+DEMOMHJM_00859	gene	ydcV
+DEMOMHJM_00860	CDS	hypothetical protein
+DEMOMHJM_00860	gene
+DEMOMHJM_00861	CDS	hypothetical protein
+DEMOMHJM_00861	gene
+DEMOMHJM_00862	CDS	hypothetical protein
+DEMOMHJM_00862	gene
+DEMOMHJM_00863	CDS	hypothetical protein
+DEMOMHJM_00863	gene
+DEMOMHJM_00864	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+DEMOMHJM_00864	gene	guaB_2
+DEMOMHJM_00865	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+DEMOMHJM_00865	gene	livH
+DEMOMHJM_00866	CDS	hypothetical protein
+DEMOMHJM_00866	gene
+DEMOMHJM_00867	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+DEMOMHJM_00867	gene	deoC
+DEMOMHJM_00868	CDS	yfdC	Inner membrane protein YfdC
+DEMOMHJM_00868	gene	yfdC
+DEMOMHJM_00869	CDS	hypothetical protein
+DEMOMHJM_00869	gene
+DEMOMHJM_00870	CDS	hypothetical protein
+DEMOMHJM_00870	gene
+DEMOMHJM_00871	CDS	hypothetical protein
+DEMOMHJM_00871	gene
+DEMOMHJM_00872	CDS	ydcP	3.4.-.-	putative protease YdcP
+DEMOMHJM_00872	gene	ydcP
+DEMOMHJM_00873	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+DEMOMHJM_00873	gene	yfiC
+DEMOMHJM_00874	CDS	rpmB	50S ribosomal protein L28
+DEMOMHJM_00874	gene	rpmB
+DEMOMHJM_00875	CDS	hypothetical protein
+DEMOMHJM_00875	gene
+DEMOMHJM_00876	CDS	hypothetical protein
+DEMOMHJM_00876	gene
+DEMOMHJM_00877	CDS	murI	5.1.1.3	Glutamate racemase
+DEMOMHJM_00877	gene	murI
+DEMOMHJM_00878	CDS	3.1.27.-	Ribonuclease
+DEMOMHJM_00878	gene
+DEMOMHJM_00879	CDS	Barstar
+DEMOMHJM_00879	gene
+DEMOMHJM_00880	CDS	hypothetical protein
+DEMOMHJM_00880	gene
+DEMOMHJM_00881	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+DEMOMHJM_00881	gene	madA
+DEMOMHJM_00882	CDS	glmU	Bifunctional protein GlmU
+DEMOMHJM_00882	gene	glmU
+DEMOMHJM_00883	CDS	yocH	Cell wall-binding protein YocH
+DEMOMHJM_00883	gene	yocH
+DEMOMHJM_00884	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+DEMOMHJM_00884	gene	recG
+DEMOMHJM_00885	CDS	uvrB	UvrABC system protein B
+DEMOMHJM_00885	gene	uvrB
+DEMOMHJM_00886	CDS	hypothetical protein
+DEMOMHJM_00886	gene
+DEMOMHJM_00887	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+DEMOMHJM_00887	gene	yrrK
+DEMOMHJM_00888	CDS	hypothetical protein
+DEMOMHJM_00888	gene
+DEMOMHJM_00889	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+DEMOMHJM_00889	gene	alaS
+DEMOMHJM_00890	CDS	yugI	General stress protein 13
+DEMOMHJM_00890	gene	yugI
+DEMOMHJM_00891	CDS	ppx	3.6.1.11	Exopolyphosphatase
+DEMOMHJM_00891	gene	ppx
+DEMOMHJM_00892	CDS	hypothetical protein
+DEMOMHJM_00892	gene
+DEMOMHJM_00893	CDS	rbr	Rubrerythrin
+DEMOMHJM_00893	gene	rbr
+DEMOMHJM_00894	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+DEMOMHJM_00894	gene	fpgS
+DEMOMHJM_00895	CDS	exbB_2	Biopolymer transport protein ExbB
+DEMOMHJM_00895	gene	exbB_2
+DEMOMHJM_00896	CDS	exbD	Biopolymer transport protein ExbD
+DEMOMHJM_00896	gene	exbD
+DEMOMHJM_00897	CDS	hypothetical protein
+DEMOMHJM_00897	gene
+DEMOMHJM_00898	CDS	hypothetical protein
+DEMOMHJM_00898	gene
+DEMOMHJM_00899	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+DEMOMHJM_00899	gene	dctM
+DEMOMHJM_00900	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+DEMOMHJM_00900	gene	yxeP
+DEMOMHJM_00901	CDS	yjiG	Inner membrane protein YjiG
+DEMOMHJM_00901	gene	yjiG
+DEMOMHJM_00902	CDS	hypothetical protein
+DEMOMHJM_00902	gene
+DEMOMHJM_00903	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+DEMOMHJM_00903	gene	cobB
+DEMOMHJM_00904	CDS	dnaX	2.7.7.7	DNA polymerase III subunit tau
+DEMOMHJM_00904	gene	dnaX
+DEMOMHJM_00905	CDS	Nucleoid-associated protein
+DEMOMHJM_00905	gene
+DEMOMHJM_00906	tRNA	tRNA-Leu(tag)
+DEMOMHJM_00906	gene
+DEMOMHJM_00907	CDS	hypothetical protein
+DEMOMHJM_00907	gene
+DEMOMHJM_00908	CDS	hypothetical protein
+DEMOMHJM_00908	gene
+DEMOMHJM_00909	CDS	prn	Pertactin autotransporter
+DEMOMHJM_00909	gene	prn
+DEMOMHJM_00910	CDS	hypothetical protein
+DEMOMHJM_00910	gene
+DEMOMHJM_00911	CDS	putative transporter
+DEMOMHJM_00911	gene
+DEMOMHJM_00912	CDS	hypothetical protein
+DEMOMHJM_00912	gene
+DEMOMHJM_00913	CDS	hypothetical protein
+DEMOMHJM_00913	gene
+DEMOMHJM_00914	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+DEMOMHJM_00914	gene	ftnA
+DEMOMHJM_00915	CDS	hypothetical protein
+DEMOMHJM_00915	gene
+DEMOMHJM_00916	CDS	rnjA	3.1.-.-	Ribonuclease J1
+DEMOMHJM_00916	gene	rnjA
+DEMOMHJM_00917	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+DEMOMHJM_00917	gene	frdB
+DEMOMHJM_00918	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+DEMOMHJM_00918	gene	apbE_2
+DEMOMHJM_00919	CDS	hypothetical protein
+DEMOMHJM_00919	gene
+DEMOMHJM_00920	CDS	hypothetical protein
+DEMOMHJM_00920	gene
+DEMOMHJM_00921	CDS	hypothetical protein
+DEMOMHJM_00921	gene
+DEMOMHJM_00922	CDS	secG	putative protein-export membrane protein SecG
+DEMOMHJM_00922	gene	secG
+DEMOMHJM_00923	CDS	hypothetical protein
+DEMOMHJM_00923	gene
+DEMOMHJM_00924	CDS	hypothetical protein
+DEMOMHJM_00924	gene
+DEMOMHJM_00925	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DEMOMHJM_00925	gene	cpdA_2
+DEMOMHJM_00926	CDS	hypothetical protein
+DEMOMHJM_00926	gene
+DEMOMHJM_00927	CDS	yfiH	Laccase domain protein YfiH
+DEMOMHJM_00927	gene	yfiH
+DEMOMHJM_00928	CDS	valS	6.1.1.9	Valine--tRNA ligase
+DEMOMHJM_00928	gene	valS
+DEMOMHJM_00929	CDS	bamA	Outer membrane protein assembly factor BamA
+DEMOMHJM_00929	gene	bamA
+DEMOMHJM_00930	CDS	ybhS	Inner membrane transport permease YbhS
+DEMOMHJM_00930	gene	ybhS
+DEMOMHJM_00931	CDS	ybhR	Inner membrane transport permease YbhR
+DEMOMHJM_00931	gene	ybhR
+DEMOMHJM_00932	CDS	yttP	putative HTH-type transcriptional regulator YttP
+DEMOMHJM_00932	gene	yttP
+DEMOMHJM_00933	CDS	hypothetical protein
+DEMOMHJM_00933	gene
+DEMOMHJM_00934	CDS	hypothetical protein
+DEMOMHJM_00934	gene
+DEMOMHJM_00935	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+DEMOMHJM_00935	gene	murB_2
+DEMOMHJM_00936	CDS	hypothetical protein
+DEMOMHJM_00936	gene
+DEMOMHJM_00937	CDS	hypothetical protein
+DEMOMHJM_00937	gene
+DEMOMHJM_00938	CDS	hypothetical protein
+DEMOMHJM_00938	gene
+DEMOMHJM_00939	CDS	clpC	ATP-dependent Clp protease ATP-binding subunit ClpC
+DEMOMHJM_00939	gene	clpC
+DEMOMHJM_00940	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+DEMOMHJM_00940	gene	ispG
+DEMOMHJM_00941	CDS	3.4.24.-	Putative zinc metalloprotease
+DEMOMHJM_00941	gene
+DEMOMHJM_00942	CDS	hypothetical protein
+DEMOMHJM_00942	gene
+DEMOMHJM_00943	CDS	hypothetical protein
+DEMOMHJM_00943	gene
+DEMOMHJM_00944	CDS	xerC	Tyrosine recombinase XerC
+DEMOMHJM_00944	gene	xerC
+DEMOMHJM_00945	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+DEMOMHJM_00945	gene	truA_2
+DEMOMHJM_00946	CDS	hypothetical protein
+DEMOMHJM_00946	gene
+DEMOMHJM_00947	CDS	hypothetical protein
+DEMOMHJM_00947	gene
+DEMOMHJM_00948	CDS	hypothetical protein
+DEMOMHJM_00948	gene
+DEMOMHJM_00949	CDS	hypothetical protein
+DEMOMHJM_00949	gene
+DEMOMHJM_00950	CDS	hypothetical protein
+DEMOMHJM_00950	gene
+DEMOMHJM_00951	CDS	hypothetical protein
+DEMOMHJM_00951	gene
+DEMOMHJM_00952	CDS	hypothetical protein
+DEMOMHJM_00952	gene
+DEMOMHJM_00953	CDS	hypothetical protein
+DEMOMHJM_00953	gene
+DEMOMHJM_00954	CDS	hypothetical protein
+DEMOMHJM_00954	gene
+DEMOMHJM_00955	CDS	hypothetical protein
+DEMOMHJM_00955	gene
+DEMOMHJM_00956	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+DEMOMHJM_00956	gene	plsC
+DEMOMHJM_00957	CDS	cmk	2.7.4.25	Cytidylate kinase
+DEMOMHJM_00957	gene	cmk
+DEMOMHJM_00958	CDS	hypothetical protein
+DEMOMHJM_00958	gene
+DEMOMHJM_00959	CDS	odh	1.5.1.28	Opine dehydrogenase
+DEMOMHJM_00959	gene	odh
+DEMOMHJM_00960	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+DEMOMHJM_00960	gene	miaB
+DEMOMHJM_00961	CDS	sfmM2	2.1.1.304	L-tyrosine C(3)-methyltransferase
+DEMOMHJM_00961	gene	sfmM2
+DEMOMHJM_00962	CDS	hypothetical protein
+DEMOMHJM_00962	gene
+DEMOMHJM_00963	CDS	hypothetical protein
+DEMOMHJM_00963	gene
+DEMOMHJM_00964	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+DEMOMHJM_00964	gene	citC
+DEMOMHJM_00965	CDS	rpsF	30S ribosomal protein S6
+DEMOMHJM_00965	gene	rpsF
+DEMOMHJM_00966	CDS	putative ABC transporter ATP-binding protein
+DEMOMHJM_00966	gene
+DEMOMHJM_00967	CDS	rpsD	30S ribosomal protein S4
+DEMOMHJM_00967	gene	rpsD
+DEMOMHJM_00968	CDS	hypothetical protein
+DEMOMHJM_00968	gene
+DEMOMHJM_00969	CDS	hypothetical protein
+DEMOMHJM_00969	gene
+DEMOMHJM_00970	CDS	pilT	Twitching mobility protein
+DEMOMHJM_00970	gene	pilT
+DEMOMHJM_00971	CDS	gspE	Putative type II secretion system protein E
+DEMOMHJM_00971	gene	gspE
+DEMOMHJM_00972	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+DEMOMHJM_00972	gene	dfx
+DEMOMHJM_00973	CDS	rd	1.-.-.-	Rubredoxin
+DEMOMHJM_00973	gene	rd
+DEMOMHJM_00974	CDS	hypothetical protein
+DEMOMHJM_00974	gene
+DEMOMHJM_00975	CDS	hypothetical protein
+DEMOMHJM_00975	gene
+DEMOMHJM_00976	CDS	ntrC	Nitrogen assimilation regulatory protein
+DEMOMHJM_00976	gene	ntrC
+DEMOMHJM_00977	CDS	hypothetical protein
+DEMOMHJM_00977	gene
+DEMOMHJM_00978	CDS	hypothetical protein
+DEMOMHJM_00978	gene
+DEMOMHJM_00979	CDS	hypothetical protein
+DEMOMHJM_00979	gene
+DEMOMHJM_00980	CDS	hypothetical protein
+DEMOMHJM_00980	gene
+DEMOMHJM_00981	CDS	hypothetical protein
+DEMOMHJM_00981	gene
+DEMOMHJM_00982	CDS	esiB	Secretory immunoglobulin A-binding protein EsiB
+DEMOMHJM_00982	gene	esiB
+DEMOMHJM_00983	CDS	hypothetical protein
+DEMOMHJM_00983	gene
+DEMOMHJM_00984	CDS	hypothetical protein
+DEMOMHJM_00984	gene
+DEMOMHJM_00985	CDS	hypothetical protein
+DEMOMHJM_00985	gene
+DEMOMHJM_00986	CDS	hypothetical protein
+DEMOMHJM_00986	gene
+DEMOMHJM_00987	CDS	hypothetical protein
+DEMOMHJM_00987	gene
+DEMOMHJM_00988	CDS	hypothetical protein
+DEMOMHJM_00988	gene
+DEMOMHJM_00989	CDS	hypothetical protein
+DEMOMHJM_00989	gene
+DEMOMHJM_00990	CDS	hypothetical protein
+DEMOMHJM_00990	gene
+DEMOMHJM_00991	CDS	hypothetical protein
+DEMOMHJM_00991	gene
+DEMOMHJM_00992	CDS	rpsR	30S ribosomal protein S18
+DEMOMHJM_00992	gene	rpsR
+DEMOMHJM_00993	CDS	tig	5.2.1.8	Trigger factor
+DEMOMHJM_00993	gene	tig
+DEMOMHJM_00994	CDS	hypothetical protein
+DEMOMHJM_00994	gene
+DEMOMHJM_00995	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+DEMOMHJM_00995	gene
+DEMOMHJM_00996	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+DEMOMHJM_00996	gene	kdsC
+DEMOMHJM_00997	CDS	lepA	3.6.5.-	Elongation factor 4
+DEMOMHJM_00997	gene	lepA
+DEMOMHJM_00998	CDS	ccpN_1	Transcriptional repressor CcpN
+DEMOMHJM_00998	gene	ccpN_1
+DEMOMHJM_00999	CDS	ccpN_2	Transcriptional repressor CcpN
+DEMOMHJM_00999	gene	ccpN_2
+DEMOMHJM_01000	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+DEMOMHJM_01000	gene	yqfL
+DEMOMHJM_01001	CDS	uraA	Uracil permease
+DEMOMHJM_01001	gene	uraA
+DEMOMHJM_01002	CDS	hypothetical protein
+DEMOMHJM_01002	gene
+DEMOMHJM_01003	CDS	hypothetical protein
+DEMOMHJM_01003	gene
+DEMOMHJM_01004	CDS	hypothetical protein
+DEMOMHJM_01004	gene
+DEMOMHJM_01005	CDS	hypothetical protein
+DEMOMHJM_01005	gene
+DEMOMHJM_01006	CDS	yfbR_2	3.1.3.89	5'-deoxynucleotidase YfbR
+DEMOMHJM_01006	gene	yfbR_2
+DEMOMHJM_01007	CDS	hypothetical protein
+DEMOMHJM_01007	gene
+DEMOMHJM_01008	CDS	5.1.3.2	UDP-glucose 4-epimerase
+DEMOMHJM_01008	gene
+DEMOMHJM_01009	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+DEMOMHJM_01009	gene	yidA_2
+DEMOMHJM_01010	CDS	cdd	3.5.4.5	Cytidine deaminase
+DEMOMHJM_01010	gene	cdd
+DEMOMHJM_01011	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+DEMOMHJM_01011	gene	ybeY
+DEMOMHJM_01012	CDS	PhoH-like protein
+DEMOMHJM_01012	gene
+DEMOMHJM_01013	CDS	hypothetical protein
+DEMOMHJM_01013	gene
+DEMOMHJM_01014	CDS	acrR	HTH-type transcriptional regulator AcrR
+DEMOMHJM_01014	gene	acrR
+DEMOMHJM_01015	CDS	hypothetical protein
+DEMOMHJM_01015	gene
+DEMOMHJM_01016	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+DEMOMHJM_01016	gene	ogt
+DEMOMHJM_01017	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+DEMOMHJM_01017	gene
+DEMOMHJM_01018	CDS	mdtA	Multidrug resistance protein MdtA
+DEMOMHJM_01018	gene	mdtA
+DEMOMHJM_01019	CDS	hypothetical protein
+DEMOMHJM_01019	gene
+DEMOMHJM_01020	CDS	hypothetical protein
+DEMOMHJM_01020	gene
+DEMOMHJM_01021	CDS	bchD	6.6.1.1	Magnesium-chelatase 60 kDa subunit
+DEMOMHJM_01021	gene	bchD
+DEMOMHJM_01022	CDS	glnP_2	Glutamine transport system permease protein GlnP
+DEMOMHJM_01022	gene	glnP_2
+DEMOMHJM_01023	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+DEMOMHJM_01023	gene	glnQ_2
+DEMOMHJM_01024	CDS	hypothetical protein
+DEMOMHJM_01024	gene
+DEMOMHJM_01025	CDS	yhfQ	Putative ABC transporter substrate-binding lipoprotein YhfQ
+DEMOMHJM_01025	gene	yhfQ
+DEMOMHJM_01026	CDS	hypothetical protein
+DEMOMHJM_01026	gene
+DEMOMHJM_01027	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+DEMOMHJM_01027	gene	gph
+DEMOMHJM_01028	CDS	dprA	DNA processing protein DprA
+DEMOMHJM_01028	gene	dprA
+DEMOMHJM_01029	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+DEMOMHJM_01029	gene	ruvA
+DEMOMHJM_01030	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+DEMOMHJM_01030	gene	ruvC
+DEMOMHJM_01031	CDS	dat	2.6.1.21	D-alanine aminotransferase
+DEMOMHJM_01031	gene	dat
+DEMOMHJM_01032	CDS	cbiC	5.4.99.60	Cobalt-precorrin-8 methylmutase
+DEMOMHJM_01032	gene	cbiC
+DEMOMHJM_01033	CDS	hmuU_3	Hemin transport system permease protein HmuU
+DEMOMHJM_01033	gene	hmuU_3
+DEMOMHJM_01034	CDS	hypothetical protein
+DEMOMHJM_01034	gene
+DEMOMHJM_01035	CDS	bioY_3	Biotin transporter BioY
+DEMOMHJM_01035	gene	bioY_3
+DEMOMHJM_01036	CDS	rpsA	30S ribosomal protein S1
+DEMOMHJM_01036	gene	rpsA
+DEMOMHJM_01037	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+DEMOMHJM_01037	gene	speE
+DEMOMHJM_01038	CDS	hypothetical protein
+DEMOMHJM_01038	gene
+DEMOMHJM_01039	CDS	hypothetical protein
+DEMOMHJM_01039	gene
+DEMOMHJM_01040	CDS	hypothetical protein
+DEMOMHJM_01040	gene
+DEMOMHJM_01041	CDS	gsiC	Glutathione transport system permease protein GsiC
+DEMOMHJM_01041	gene	gsiC
+DEMOMHJM_01042	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+DEMOMHJM_01042	gene	ddpC
+DEMOMHJM_01043	CDS	hypothetical protein
+DEMOMHJM_01043	gene
+DEMOMHJM_01044	CDS	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+DEMOMHJM_01044	gene
+DEMOMHJM_01045	CDS	hypothetical protein
+DEMOMHJM_01045	gene
+DEMOMHJM_01046	CDS	hypothetical protein
+DEMOMHJM_01046	gene
+DEMOMHJM_01047	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+DEMOMHJM_01047	gene	pspE
+DEMOMHJM_01048	CDS	hypothetical protein
+DEMOMHJM_01048	gene
+DEMOMHJM_01049	CDS	hypothetical protein
+DEMOMHJM_01049	gene
+DEMOMHJM_01050	CDS	hypothetical protein
+DEMOMHJM_01050	gene
+DEMOMHJM_01051	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+DEMOMHJM_01051	gene	plsX
+DEMOMHJM_01052	CDS	cirA_6	Colicin I receptor
+DEMOMHJM_01052	gene	cirA_6
+DEMOMHJM_01053	CDS	hypothetical protein
+DEMOMHJM_01053	gene
+DEMOMHJM_01054	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+DEMOMHJM_01054	gene	pgi
+DEMOMHJM_01055	CDS	hypothetical protein
+DEMOMHJM_01055	gene
+DEMOMHJM_01056	CDS	ribE	2.5.1.9	Riboflavin synthase
+DEMOMHJM_01056	gene	ribE
+DEMOMHJM_01057	CDS	aspS	6.1.1.23	Aspartate--tRNA(Asp/Asn) ligase
+DEMOMHJM_01057	gene	aspS
+DEMOMHJM_01058	tRNA	tRNA-Val(tac)
+DEMOMHJM_01058	gene
+DEMOMHJM_01059	CDS	hypothetical protein
+DEMOMHJM_01059	gene
+DEMOMHJM_01060	CDS	hypothetical protein
+DEMOMHJM_01060	gene
+DEMOMHJM_01061	CDS	appA	Oligopeptide-binding protein AppA
+DEMOMHJM_01061	gene	appA
+DEMOMHJM_01062	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+DEMOMHJM_01062	gene	oppD_2
+DEMOMHJM_01063	CDS	hypothetical protein
+DEMOMHJM_01063	gene
+DEMOMHJM_01064	CDS	hypothetical protein
+DEMOMHJM_01064	gene
+DEMOMHJM_01065	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+DEMOMHJM_01065	gene	menI
+DEMOMHJM_01066	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+DEMOMHJM_01066	gene	btuR
+DEMOMHJM_01067	CDS	hypothetical protein
+DEMOMHJM_01067	gene
+DEMOMHJM_01068	CDS	cysG	Siroheme synthase
+DEMOMHJM_01068	gene	cysG
+DEMOMHJM_01069	CDS	tyrB	2.6.1.57	Aromatic-amino-acid aminotransferase
+DEMOMHJM_01069	gene	tyrB
+DEMOMHJM_01070	CDS	yfkN	Trifunctional nucleotide phosphoesterase protein YfkN
+DEMOMHJM_01070	gene	yfkN
+DEMOMHJM_01071	CDS	hypothetical protein
+DEMOMHJM_01071	gene
+DEMOMHJM_01072	CDS	hypothetical protein
+DEMOMHJM_01072	gene
+DEMOMHJM_01073	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+DEMOMHJM_01073	gene	oppF_3
+DEMOMHJM_01074	CDS	hypothetical protein
+DEMOMHJM_01074	gene
+DEMOMHJM_01075	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+DEMOMHJM_01075	gene	gatB
+DEMOMHJM_01076	CDS	Leu/Ile/Val-binding protein 
+DEMOMHJM_01076	gene
+DEMOMHJM_01077	CDS	hypothetical protein
+DEMOMHJM_01077	gene
+DEMOMHJM_01078	CDS	hypothetical protein
+DEMOMHJM_01078	gene
+DEMOMHJM_01079	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+DEMOMHJM_01079	gene	dacB
+DEMOMHJM_01080	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+DEMOMHJM_01080	gene	purE_2
+DEMOMHJM_01081	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+DEMOMHJM_01081	gene	purC
+DEMOMHJM_01082	CDS	hypothetical protein
+DEMOMHJM_01082	gene
+DEMOMHJM_01083	rRNA	5S ribosomal RNA (partial)
+DEMOMHJM_01083	gene
+DEMOMHJM_01084	CDS	hypothetical protein
+DEMOMHJM_01084	gene
+DEMOMHJM_01085	CDS	3.5.1.111	2-oxoglutaramate amidase
+DEMOMHJM_01085	gene
+DEMOMHJM_01086	CDS	hypothetical protein
+DEMOMHJM_01086	gene
+DEMOMHJM_01087	CDS	exbB_3	Biopolymer transport protein ExbB
+DEMOMHJM_01087	gene	exbB_3
+DEMOMHJM_01088	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+DEMOMHJM_01088	gene	rluC
+DEMOMHJM_01089	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+DEMOMHJM_01089	gene	gtaB
+DEMOMHJM_01090	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+DEMOMHJM_01090	gene	galE
+DEMOMHJM_01091	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+DEMOMHJM_01091	gene	clpP
+DEMOMHJM_01092	CDS	hypothetical protein
+DEMOMHJM_01092	gene
+DEMOMHJM_01093	CDS	tal	2.2.1.2	Transaldolase
+DEMOMHJM_01093	gene	tal
+DEMOMHJM_01094	CDS	hypothetical protein
+DEMOMHJM_01094	gene
+DEMOMHJM_01095	CDS	hypothetical protein
+DEMOMHJM_01095	gene
+DEMOMHJM_01096	CDS	hypothetical protein
+DEMOMHJM_01096	gene
+DEMOMHJM_01097	CDS	hypothetical protein
+DEMOMHJM_01097	gene
+DEMOMHJM_01098	CDS	scpB	Segregation and condensation protein B
+DEMOMHJM_01098	gene	scpB
+DEMOMHJM_01099	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+DEMOMHJM_01099	gene	rluB
+DEMOMHJM_01100	CDS	opuCA	Glycine betaine/carnitine/choline transport ATP-binding protein OpuCA
+DEMOMHJM_01100	gene	opuCA
+DEMOMHJM_01101	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+DEMOMHJM_01101	gene	livF
+DEMOMHJM_01102	CDS	fbiB	6.3.2.31	Coenzyme F420:L-glutamate ligase
+DEMOMHJM_01102	gene	fbiB
+DEMOMHJM_01103	CDS	hypothetical protein
+DEMOMHJM_01103	gene
+DEMOMHJM_01104	CDS	ypdA	2.7.13.3	Sensor histidine kinase YpdA
+DEMOMHJM_01104	gene	ypdA
+DEMOMHJM_01105	CDS	hypothetical protein
+DEMOMHJM_01105	gene
+DEMOMHJM_01106	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+DEMOMHJM_01106	gene	cpdA_3
+DEMOMHJM_01107	CDS	udp	2.4.2.3	Uridine phosphorylase
+DEMOMHJM_01107	gene	udp

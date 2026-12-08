@@ -1,0 +1,2463 @@
+locus_tag	ftype	gene	EC_number	product
+EDHADIDF_00001	CDS	hypothetical protein
+EDHADIDF_00001	gene
+EDHADIDF_00002	CDS	comM	Competence protein ComM
+EDHADIDF_00002	gene	comM
+EDHADIDF_00003	CDS	dprA	DNA processing protein DprA
+EDHADIDF_00003	gene	dprA
+EDHADIDF_00004	CDS	topA	5.99.1.2	DNA topoisomerase 1
+EDHADIDF_00004	gene	topA
+EDHADIDF_00005	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+EDHADIDF_00005	gene	trmFO
+EDHADIDF_00006	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+EDHADIDF_00006	gene	hslV
+EDHADIDF_00007	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+EDHADIDF_00007	gene	clpY
+EDHADIDF_00008	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+EDHADIDF_00008	gene	birA
+EDHADIDF_00009	CDS	bioY_1	Biotin transporter BioY
+EDHADIDF_00009	gene	bioY_1
+EDHADIDF_00010	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+EDHADIDF_00010	gene	coaX
+EDHADIDF_00011	tRNA	tRNA-Glu(ctc)
+EDHADIDF_00011	gene
+EDHADIDF_00012	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+EDHADIDF_00012	gene	sppA
+EDHADIDF_00013	CDS	hypothetical protein
+EDHADIDF_00013	gene
+EDHADIDF_00014	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+EDHADIDF_00014	gene	glmS
+EDHADIDF_00015	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+EDHADIDF_00015	gene	trpS
+EDHADIDF_00016	CDS	yocH_1	Cell wall-binding protein YocH
+EDHADIDF_00016	gene	yocH_1
+EDHADIDF_00017	CDS	glmU	Bifunctional protein GlmU
+EDHADIDF_00017	gene	glmU
+EDHADIDF_00018	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+EDHADIDF_00018	gene	prs
+EDHADIDF_00019	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+EDHADIDF_00019	gene	pth
+EDHADIDF_00020	CDS	tmk	2.7.4.9	Thymidylate kinase
+EDHADIDF_00020	gene	tmk
+EDHADIDF_00021	CDS	ribD	Riboflavin biosynthesis protein RibD
+EDHADIDF_00021	gene	ribD
+EDHADIDF_00022	CDS	ribE	2.5.1.9	Riboflavin synthase
+EDHADIDF_00022	gene	ribE
+EDHADIDF_00023	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+EDHADIDF_00023	gene	ribBA
+EDHADIDF_00024	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+EDHADIDF_00024	gene	ribH
+EDHADIDF_00025	CDS	hypothetical protein
+EDHADIDF_00025	gene
+EDHADIDF_00026	CDS	folP	2.5.1.15	Dihydropteroate synthase
+EDHADIDF_00026	gene	folP
+EDHADIDF_00027	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+EDHADIDF_00027	gene	folB
+EDHADIDF_00028	CDS	sulD	Bifunctional folate synthesis protein
+EDHADIDF_00028	gene	sulD
+EDHADIDF_00029	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+EDHADIDF_00029	gene	mfd
+EDHADIDF_00030	CDS	spoVB	Stage V sporulation protein B
+EDHADIDF_00030	gene	spoVB
+EDHADIDF_00031	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+EDHADIDF_00031	gene	mazG
+EDHADIDF_00032	CDS	hup	DNA-binding protein HU
+EDHADIDF_00032	gene	hup
+EDHADIDF_00033	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+EDHADIDF_00033	gene	speF_1
+EDHADIDF_00034	CDS	potE_1	Putrescine transporter PotE
+EDHADIDF_00034	gene	potE_1
+EDHADIDF_00035	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+EDHADIDF_00035	gene	speF_2
+EDHADIDF_00036	CDS	gltC_1	HTH-type transcriptional regulator GltC
+EDHADIDF_00036	gene	gltC_1
+EDHADIDF_00037	CDS	hypothetical protein
+EDHADIDF_00037	gene
+EDHADIDF_00038	CDS	norM	Multidrug resistance protein NorM
+EDHADIDF_00038	gene	norM
+EDHADIDF_00039	CDS	3.1.3.5	5'-nucleotidase
+EDHADIDF_00039	gene
+EDHADIDF_00040	CDS	hypothetical protein
+EDHADIDF_00040	gene
+EDHADIDF_00041	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+EDHADIDF_00041	gene	pspE
+EDHADIDF_00042	CDS	hypothetical protein
+EDHADIDF_00042	gene
+EDHADIDF_00043	CDS	chrA1	Chromate transport protein
+EDHADIDF_00043	gene	chrA1
+EDHADIDF_00044	CDS	srpC	putative chromate transport protein
+EDHADIDF_00044	gene	srpC
+EDHADIDF_00045	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+EDHADIDF_00045	gene	citC
+EDHADIDF_00046	CDS	rpsF	30S ribosomal protein S6
+EDHADIDF_00046	gene	rpsF
+EDHADIDF_00047	CDS	ssb	Single-stranded DNA-binding protein
+EDHADIDF_00047	gene	ssb
+EDHADIDF_00048	CDS	rpsR	30S ribosomal protein S18
+EDHADIDF_00048	gene	rpsR
+EDHADIDF_00049	CDS	hypothetical protein
+EDHADIDF_00049	gene
+EDHADIDF_00050	CDS	hypothetical protein
+EDHADIDF_00050	gene
+EDHADIDF_00051	CDS	hypothetical protein
+EDHADIDF_00051	gene
+EDHADIDF_00052	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+EDHADIDF_00052	gene	arnT_1
+EDHADIDF_00053	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+EDHADIDF_00053	gene	arnT_2
+EDHADIDF_00054	CDS	putative membrane protein
+EDHADIDF_00054	gene
+EDHADIDF_00055	CDS	glnH_1	Glutamine-binding periplasmic protein
+EDHADIDF_00055	gene	glnH_1
+EDHADIDF_00056	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+EDHADIDF_00056	gene	lysA
+EDHADIDF_00057	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+EDHADIDF_00057	gene	dapH
+EDHADIDF_00058	CDS	1.13.12.16	Nitronate monooxygenase
+EDHADIDF_00058	gene
+EDHADIDF_00059	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+EDHADIDF_00059	gene	gap1
+EDHADIDF_00060	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+EDHADIDF_00060	gene	pgk
+EDHADIDF_00061	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+EDHADIDF_00061	gene	tpiA
+EDHADIDF_00062	CDS	eno	4.2.1.11	Enolase
+EDHADIDF_00062	gene	eno
+EDHADIDF_00063	CDS	arlR	Response regulator ArlR
+EDHADIDF_00063	gene	arlR
+EDHADIDF_00064	CDS	rnmV	3.1.26.8	Ribonuclease M5
+EDHADIDF_00064	gene	rnmV
+EDHADIDF_00065	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+EDHADIDF_00065	gene	rsmA
+EDHADIDF_00066	CDS	serS	6.1.1.11	Serine--tRNA ligase
+EDHADIDF_00066	gene	serS
+EDHADIDF_00067	CDS	hypothetical protein
+EDHADIDF_00067	gene
+EDHADIDF_00068	CDS	hypothetical protein
+EDHADIDF_00068	gene
+EDHADIDF_00069	CDS	hypothetical protein
+EDHADIDF_00069	gene
+EDHADIDF_00070	CDS	hypothetical protein
+EDHADIDF_00070	gene
+EDHADIDF_00071	CDS	hypothetical protein
+EDHADIDF_00071	gene
+EDHADIDF_00072	CDS	fieF	Ferrous-iron efflux pump FieF
+EDHADIDF_00072	gene	fieF
+EDHADIDF_00073	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+EDHADIDF_00073	gene	pgdS
+EDHADIDF_00074	CDS	3.5.1.111	2-oxoglutaramate amidase
+EDHADIDF_00074	gene
+EDHADIDF_00075	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+EDHADIDF_00075	gene	alaS
+EDHADIDF_00076	CDS	hypothetical protein
+EDHADIDF_00076	gene
+EDHADIDF_00077	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+EDHADIDF_00077	gene	yrrK
+EDHADIDF_00078	CDS	hypothetical protein
+EDHADIDF_00078	gene
+EDHADIDF_00079	CDS	yhaO	putative metallophosphoesterase YhaO
+EDHADIDF_00079	gene	yhaO
+EDHADIDF_00080	CDS	recF_1	DNA replication and repair protein RecF
+EDHADIDF_00080	gene	recF_1
+EDHADIDF_00081	CDS	hypothetical protein
+EDHADIDF_00081	gene
+EDHADIDF_00082	CDS	rpsB	30S ribosomal protein S2
+EDHADIDF_00082	gene	rpsB
+EDHADIDF_00083	CDS	tsf	Elongation factor Ts
+EDHADIDF_00083	gene	tsf
+EDHADIDF_00084	CDS	pyrH	2.7.4.22	Uridylate kinase
+EDHADIDF_00084	gene	pyrH
+EDHADIDF_00085	CDS	frr	Ribosome-recycling factor
+EDHADIDF_00085	gene	frr
+EDHADIDF_00086	CDS	hypothetical protein
+EDHADIDF_00086	gene
+EDHADIDF_00087	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+EDHADIDF_00087	gene	uppS
+EDHADIDF_00088	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+EDHADIDF_00088	gene	cdsA
+EDHADIDF_00089	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+EDHADIDF_00089	gene	dxr
+EDHADIDF_00090	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+EDHADIDF_00090	gene	rasP
+EDHADIDF_00091	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+EDHADIDF_00091	gene	ispG
+EDHADIDF_00092	CDS	proS	6.1.1.15	Proline--tRNA ligase
+EDHADIDF_00092	gene	proS
+EDHADIDF_00093	CDS	hypothetical protein
+EDHADIDF_00093	gene
+EDHADIDF_00094	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+EDHADIDF_00094	gene	recD2
+EDHADIDF_00095	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+EDHADIDF_00095	gene	yqfL
+EDHADIDF_00096	CDS	ccpN	Transcriptional repressor CcpN
+EDHADIDF_00096	gene	ccpN
+EDHADIDF_00097	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+EDHADIDF_00097	gene	ppsA
+EDHADIDF_00098	CDS	putative transporter
+EDHADIDF_00098	gene
+EDHADIDF_00099	tRNA	tRNA-Gln(ttg)
+EDHADIDF_00099	gene
+EDHADIDF_00100	tRNA	tRNA-His(gtg)
+EDHADIDF_00100	gene
+EDHADIDF_00101	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+EDHADIDF_00101	gene	fchA
+EDHADIDF_00102	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+EDHADIDF_00102	gene	clcA
+EDHADIDF_00103	CDS	hypothetical protein
+EDHADIDF_00103	gene
+EDHADIDF_00104	CDS	hypothetical protein
+EDHADIDF_00104	gene
+EDHADIDF_00105	CDS	hypothetical protein
+EDHADIDF_00105	gene
+EDHADIDF_00106	CDS	hypothetical protein
+EDHADIDF_00106	gene
+EDHADIDF_00107	CDS	hypothetical protein
+EDHADIDF_00107	gene
+EDHADIDF_00108	CDS	alsT_1	Amino-acid carrier protein AlsT
+EDHADIDF_00108	gene	alsT_1
+EDHADIDF_00109	CDS	ideR	Iron-dependent repressor IdeR
+EDHADIDF_00109	gene	ideR
+EDHADIDF_00110	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+EDHADIDF_00110	gene	metQ_1
+EDHADIDF_00111	CDS	hypothetical protein
+EDHADIDF_00111	gene
+EDHADIDF_00112	CDS	hypothetical protein
+EDHADIDF_00112	gene
+EDHADIDF_00113	CDS	hypothetical protein
+EDHADIDF_00113	gene
+EDHADIDF_00114	CDS	hypothetical protein
+EDHADIDF_00114	gene
+EDHADIDF_00115	CDS	hypothetical protein
+EDHADIDF_00115	gene
+EDHADIDF_00116	CDS	hypothetical protein
+EDHADIDF_00116	gene
+EDHADIDF_00117	CDS	hypothetical protein
+EDHADIDF_00117	gene
+EDHADIDF_00118	CDS	hypothetical protein
+EDHADIDF_00118	gene
+EDHADIDF_00119	CDS	hypothetical protein
+EDHADIDF_00119	gene
+EDHADIDF_00120	CDS	hypothetical protein
+EDHADIDF_00120	gene
+EDHADIDF_00121	CDS	hypothetical protein
+EDHADIDF_00121	gene
+EDHADIDF_00122	CDS	hypothetical protein
+EDHADIDF_00122	gene
+EDHADIDF_00123	CDS	hypothetical protein
+EDHADIDF_00123	gene
+EDHADIDF_00124	CDS	shlB	Hemolysin transporter protein ShlB
+EDHADIDF_00124	gene	shlB
+EDHADIDF_00125	CDS	hypothetical protein
+EDHADIDF_00125	gene
+EDHADIDF_00126	CDS	hypothetical protein
+EDHADIDF_00126	gene
+EDHADIDF_00127	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+EDHADIDF_00127	gene	rpoC
+EDHADIDF_00128	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+EDHADIDF_00128	gene	rpoB
+EDHADIDF_00129	CDS	rd	1.-.-.-	Rubredoxin
+EDHADIDF_00129	gene	rd
+EDHADIDF_00130	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+EDHADIDF_00130	gene	dfx
+EDHADIDF_00131	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+EDHADIDF_00131	gene	cfiB
+EDHADIDF_00132	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+EDHADIDF_00132	gene	ldhB_1
+EDHADIDF_00133	CDS	hypothetical protein
+EDHADIDF_00133	gene
+EDHADIDF_00134	CDS	hypothetical protein
+EDHADIDF_00134	gene
+EDHADIDF_00135	CDS	hypothetical protein
+EDHADIDF_00135	gene
+EDHADIDF_00136	CDS	hypothetical protein
+EDHADIDF_00136	gene
+EDHADIDF_00137	CDS	ygaZ	Inner membrane protein YgaZ
+EDHADIDF_00137	gene	ygaZ
+EDHADIDF_00138	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+EDHADIDF_00138	gene	rclA
+EDHADIDF_00139	CDS	hypothetical protein
+EDHADIDF_00139	gene
+EDHADIDF_00140	CDS	hypothetical protein
+EDHADIDF_00140	gene
+EDHADIDF_00141	CDS	hypothetical protein
+EDHADIDF_00141	gene
+EDHADIDF_00142	CDS	hypothetical protein
+EDHADIDF_00142	gene
+EDHADIDF_00143	CDS	hypothetical protein
+EDHADIDF_00143	gene
+EDHADIDF_00144	CDS	hypothetical protein
+EDHADIDF_00144	gene
+EDHADIDF_00145	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+EDHADIDF_00145	gene	yxeP
+EDHADIDF_00146	CDS	yjiG	Inner membrane protein YjiG
+EDHADIDF_00146	gene	yjiG
+EDHADIDF_00147	CDS	hypothetical protein
+EDHADIDF_00147	gene
+EDHADIDF_00148	tRNA	tRNA-Gly(ccc)
+EDHADIDF_00148	gene
+EDHADIDF_00149	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+EDHADIDF_00149	gene	purA
+EDHADIDF_00150	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+EDHADIDF_00150	gene	purB
+EDHADIDF_00151	CDS	1.18.1.2	Ferredoxin--NADP reductase
+EDHADIDF_00151	gene
+EDHADIDF_00152	CDS	5.3.2.-	putative tautomerase
+EDHADIDF_00152	gene
+EDHADIDF_00153	CDS	hypothetical protein
+EDHADIDF_00153	gene
+EDHADIDF_00154	CDS	mepA	Multidrug export protein MepA
+EDHADIDF_00154	gene	mepA
+EDHADIDF_00155	CDS	hopD2	3.1.3.48	Effector protein hopD2
+EDHADIDF_00155	gene	hopD2
+EDHADIDF_00156	CDS	hypothetical protein
+EDHADIDF_00156	gene
+EDHADIDF_00157	CDS	hypothetical protein
+EDHADIDF_00157	gene
+EDHADIDF_00158	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+EDHADIDF_00158	gene	hemB
+EDHADIDF_00159	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+EDHADIDF_00159	gene	nasF
+EDHADIDF_00160	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+EDHADIDF_00160	gene	hemC
+EDHADIDF_00161	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+EDHADIDF_00161	gene	hemA
+EDHADIDF_00162	CDS	sirC	1.3.1.76	Precorrin-2 dehydrogenase
+EDHADIDF_00162	gene	sirC
+EDHADIDF_00163	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+EDHADIDF_00163	gene	csoR_1
+EDHADIDF_00164	CDS	rnhB	3.1.26.4	Ribonuclease HII
+EDHADIDF_00164	gene	rnhB
+EDHADIDF_00165	CDS	rbgA	Ribosome biogenesis GTPase A
+EDHADIDF_00165	gene	rbgA
+EDHADIDF_00166	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+EDHADIDF_00166	gene	pitA
+EDHADIDF_00167	CDS	hypothetical protein
+EDHADIDF_00167	gene
+EDHADIDF_00168	CDS	rbr	Rubrerythrin
+EDHADIDF_00168	gene	rbr
+EDHADIDF_00169	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+EDHADIDF_00169	gene	fpgS
+EDHADIDF_00170	CDS	valS	6.1.1.9	Valine--tRNA ligase
+EDHADIDF_00170	gene	valS
+EDHADIDF_00171	CDS	ydjZ	TVP38/TMEM64 family inner membrane protein YdjZ
+EDHADIDF_00171	gene	ydjZ
+EDHADIDF_00172	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+EDHADIDF_00172	gene	cobO
+EDHADIDF_00173	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+EDHADIDF_00173	gene	menI
+EDHADIDF_00174	CDS	rnc	3.1.26.3	Ribonuclease 3
+EDHADIDF_00174	gene	rnc
+EDHADIDF_00175	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+EDHADIDF_00175	gene	fabF
+EDHADIDF_00176	CDS	acpP	Acyl carrier protein
+EDHADIDF_00176	gene	acpP
+EDHADIDF_00177	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+EDHADIDF_00177	gene	fabG
+EDHADIDF_00178	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+EDHADIDF_00178	gene	fabD
+EDHADIDF_00179	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+EDHADIDF_00179	gene	fabH
+EDHADIDF_00180	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+EDHADIDF_00180	gene	plsX
+EDHADIDF_00181	CDS	fapR	Transcription factor FapR
+EDHADIDF_00181	gene	fapR
+EDHADIDF_00182	CDS	hypothetical protein
+EDHADIDF_00182	gene
+EDHADIDF_00183	CDS	pyrE	2.4.2.10	Orotate phosphoribosyltransferase
+EDHADIDF_00183	gene	pyrE
+EDHADIDF_00184	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+EDHADIDF_00184	gene	pyrF
+EDHADIDF_00185	CDS	hypothetical protein
+EDHADIDF_00185	gene
+EDHADIDF_00186	CDS	hypothetical protein
+EDHADIDF_00186	gene
+EDHADIDF_00187	CDS	pgaB_1	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+EDHADIDF_00187	gene	pgaB_1
+EDHADIDF_00188	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+EDHADIDF_00188	gene	cwlC
+EDHADIDF_00189	CDS	hypothetical protein
+EDHADIDF_00189	gene
+EDHADIDF_00190	CDS	smpB	SsrA-binding protein
+EDHADIDF_00190	gene	smpB
+EDHADIDF_00191	CDS	rnr	3.1.13.1	Ribonuclease R
+EDHADIDF_00191	gene	rnr
+EDHADIDF_00192	CDS	secG	putative protein-export membrane protein SecG
+EDHADIDF_00192	gene	secG
+EDHADIDF_00193	CDS	hypothetical protein
+EDHADIDF_00193	gene
+EDHADIDF_00194	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+EDHADIDF_00194	gene
+EDHADIDF_00195	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+EDHADIDF_00195	gene	mrnC
+EDHADIDF_00196	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+EDHADIDF_00196	gene	cysS
+EDHADIDF_00197	CDS	hypothetical protein
+EDHADIDF_00197	gene
+EDHADIDF_00198	CDS	hypothetical protein
+EDHADIDF_00198	gene
+EDHADIDF_00199	CDS	sspA	3.4.21.19	Glutamyl endopeptidase
+EDHADIDF_00199	gene	sspA
+EDHADIDF_00200	CDS	fepC_1	Ferric enterobactin transport ATP-binding protein FepC
+EDHADIDF_00200	gene	fepC_1
+EDHADIDF_00201	CDS	hmuU_1	Hemin transport system permease protein HmuU
+EDHADIDF_00201	gene	hmuU_1
+EDHADIDF_00202	CDS	btuC	Vitamin B12 import system permease protein BtuC
+EDHADIDF_00202	gene	btuC
+EDHADIDF_00203	CDS	btuF	Vitamin B12-binding protein
+EDHADIDF_00203	gene	btuF
+EDHADIDF_00204	CDS	isdE	High-affinity heme uptake system protein IsdE
+EDHADIDF_00204	gene	isdE
+EDHADIDF_00205	CDS	hypothetical protein
+EDHADIDF_00205	gene
+EDHADIDF_00206	CDS	hypothetical protein
+EDHADIDF_00206	gene
+EDHADIDF_00207	CDS	hypothetical protein
+EDHADIDF_00207	gene
+EDHADIDF_00208	CDS	hypothetical protein
+EDHADIDF_00208	gene
+EDHADIDF_00209	CDS	hypothetical protein
+EDHADIDF_00209	gene
+EDHADIDF_00210	CDS	hypothetical protein
+EDHADIDF_00210	gene
+EDHADIDF_00211	CDS	hypothetical protein
+EDHADIDF_00211	gene
+EDHADIDF_00212	CDS	hypothetical protein
+EDHADIDF_00212	gene
+EDHADIDF_00213	CDS	hypothetical protein
+EDHADIDF_00213	gene
+EDHADIDF_00214	CDS	hypothetical protein
+EDHADIDF_00214	gene
+EDHADIDF_00215	CDS	hypothetical protein
+EDHADIDF_00215	gene
+EDHADIDF_00216	CDS	hypothetical protein
+EDHADIDF_00216	gene
+EDHADIDF_00217	CDS	hypothetical protein
+EDHADIDF_00217	gene
+EDHADIDF_00218	CDS	hypothetical protein
+EDHADIDF_00218	gene
+EDHADIDF_00219	CDS	hypothetical protein
+EDHADIDF_00219	gene
+EDHADIDF_00220	CDS	hypothetical protein
+EDHADIDF_00220	gene
+EDHADIDF_00221	CDS	hypothetical protein
+EDHADIDF_00221	gene
+EDHADIDF_00222	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+EDHADIDF_00222	gene
+EDHADIDF_00223	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+EDHADIDF_00223	gene	mggB
+EDHADIDF_00224	CDS	hypothetical protein
+EDHADIDF_00224	gene
+EDHADIDF_00225	CDS	hypothetical protein
+EDHADIDF_00225	gene
+EDHADIDF_00226	CDS	hypothetical protein
+EDHADIDF_00226	gene
+EDHADIDF_00227	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+EDHADIDF_00227	gene	mnmG
+EDHADIDF_00228	CDS	hypothetical protein
+EDHADIDF_00228	gene
+EDHADIDF_00229	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+EDHADIDF_00229	gene	lcfB
+EDHADIDF_00230	CDS	troA	Periplasmic zinc-binding protein TroA
+EDHADIDF_00230	gene	troA
+EDHADIDF_00231	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+EDHADIDF_00231	gene	znuC_1
+EDHADIDF_00232	CDS	mntB_1	Manganese transport system membrane protein MntB
+EDHADIDF_00232	gene	mntB_1
+EDHADIDF_00233	CDS	mntB_2	Manganese transport system membrane protein MntB
+EDHADIDF_00233	gene	mntB_2
+EDHADIDF_00234	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+EDHADIDF_00234	gene	deoC
+EDHADIDF_00235	CDS	yfdC	Inner membrane protein YfdC
+EDHADIDF_00235	gene	yfdC
+EDHADIDF_00236	CDS	hypothetical protein
+EDHADIDF_00236	gene
+EDHADIDF_00237	CDS	hypothetical protein
+EDHADIDF_00237	gene
+EDHADIDF_00238	CDS	odh	1.5.1.28	Opine dehydrogenase
+EDHADIDF_00238	gene	odh
+EDHADIDF_00239	CDS	hypothetical protein
+EDHADIDF_00239	gene
+EDHADIDF_00240	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+EDHADIDF_00240	gene	tcyC
+EDHADIDF_00241	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+EDHADIDF_00241	gene	tcyL_1
+EDHADIDF_00242	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+EDHADIDF_00242	gene	tcyL_2
+EDHADIDF_00243	CDS	dnaJ	Chaperone protein DnaJ
+EDHADIDF_00243	gene	dnaJ
+EDHADIDF_00244	CDS	yhaI	Inner membrane protein YhaI
+EDHADIDF_00244	gene	yhaI
+EDHADIDF_00245	CDS	hypothetical protein
+EDHADIDF_00245	gene
+EDHADIDF_00246	CDS	hypothetical protein
+EDHADIDF_00246	gene
+EDHADIDF_00247	CDS	hypothetical protein
+EDHADIDF_00247	gene
+EDHADIDF_00248	CDS	hypothetical protein
+EDHADIDF_00248	gene
+EDHADIDF_00249	CDS	hypothetical protein
+EDHADIDF_00249	gene
+EDHADIDF_00250	CDS	hypothetical protein
+EDHADIDF_00250	gene
+EDHADIDF_00251	CDS	hypothetical protein
+EDHADIDF_00251	gene
+EDHADIDF_00252	CDS	hypothetical protein
+EDHADIDF_00252	gene
+EDHADIDF_00253	CDS	fbiB_1	6.3.2.31	Coenzyme F420:L-glutamate ligase
+EDHADIDF_00253	gene	fbiB_1
+EDHADIDF_00254	CDS	fbiB_2	6.3.2.31	Coenzyme F420:L-glutamate ligase
+EDHADIDF_00254	gene	fbiB_2
+EDHADIDF_00255	CDS	Oxalate-binding protein
+EDHADIDF_00255	gene
+EDHADIDF_00256	CDS	hypothetical protein
+EDHADIDF_00256	gene
+EDHADIDF_00257	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+EDHADIDF_00257	gene	yfkO
+EDHADIDF_00258	CDS	yeeO	putative FMN/FAD exporter YeeO
+EDHADIDF_00258	gene	yeeO
+EDHADIDF_00259	CDS	hypothetical protein
+EDHADIDF_00259	gene
+EDHADIDF_00260	CDS	hypothetical protein
+EDHADIDF_00260	gene
+EDHADIDF_00261	CDS	hypothetical protein
+EDHADIDF_00261	gene
+EDHADIDF_00262	tRNA	tRNA-Arg(acg)
+EDHADIDF_00262	gene
+EDHADIDF_00263	tRNA	tRNA-Trp(cca)
+EDHADIDF_00263	gene
+EDHADIDF_00264	CDS	dnaA	Chromosomal replication initiator protein DnaA
+EDHADIDF_00264	gene	dnaA
+EDHADIDF_00265	CDS	dnaN	2.7.7.7	DNA polymerase III subunit beta
+EDHADIDF_00265	gene	dnaN
+EDHADIDF_00266	CDS	hypothetical protein
+EDHADIDF_00266	gene
+EDHADIDF_00267	CDS	recF_2	DNA replication and repair protein RecF
+EDHADIDF_00267	gene	recF_2
+EDHADIDF_00268	CDS	hypothetical protein
+EDHADIDF_00268	gene
+EDHADIDF_00269	CDS	hypothetical protein
+EDHADIDF_00269	gene
+EDHADIDF_00270	CDS	hypothetical protein
+EDHADIDF_00270	gene
+EDHADIDF_00271	CDS	arfA	Peptidoglycan-binding protein ArfA
+EDHADIDF_00271	gene	arfA
+EDHADIDF_00272	CDS	GTP cyclohydrolase 1 type 2 
+EDHADIDF_00272	gene
+EDHADIDF_00273	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+EDHADIDF_00273	gene	gph
+EDHADIDF_00274	CDS	sglT	Sodium/glucose cotransporter
+EDHADIDF_00274	gene	sglT
+EDHADIDF_00275	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+EDHADIDF_00275	gene	soj
+EDHADIDF_00276	CDS	parB	putative chromosome-partitioning protein ParB
+EDHADIDF_00276	gene	parB
+EDHADIDF_00277	CDS	hypothetical protein
+EDHADIDF_00277	gene
+EDHADIDF_00278	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+EDHADIDF_00278	gene	mepM
+EDHADIDF_00279	CDS	hypothetical protein
+EDHADIDF_00279	gene
+EDHADIDF_00280	CDS	hypothetical protein
+EDHADIDF_00280	gene
+EDHADIDF_00281	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+EDHADIDF_00281	gene	loiP
+EDHADIDF_00282	CDS	occP	Octopine permease ATP-binding protein P
+EDHADIDF_00282	gene	occP
+EDHADIDF_00283	CDS	artQ	Arginine transport system permease protein ArtQ
+EDHADIDF_00283	gene	artQ
+EDHADIDF_00284	CDS	fliY_1	L-cystine-binding protein FliY
+EDHADIDF_00284	gene	fliY_1
+EDHADIDF_00285	CDS	hypothetical protein
+EDHADIDF_00285	gene
+EDHADIDF_00286	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+EDHADIDF_00286	gene	cpdA_1
+EDHADIDF_00287	CDS	hypothetical protein
+EDHADIDF_00287	gene
+EDHADIDF_00288	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+EDHADIDF_00288	gene	rluD_1
+EDHADIDF_00289	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+EDHADIDF_00289	gene	cobB
+EDHADIDF_00290	CDS	hypothetical protein
+EDHADIDF_00290	gene
+EDHADIDF_00291	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+EDHADIDF_00291	gene	ynhG
+EDHADIDF_00292	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+EDHADIDF_00292	gene	glyS
+EDHADIDF_00293	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+EDHADIDF_00293	gene	glyQ
+EDHADIDF_00294	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+EDHADIDF_00294	gene	polC_1
+EDHADIDF_00295	CDS	hypothetical protein
+EDHADIDF_00295	gene
+EDHADIDF_00296	CDS	hypothetical protein
+EDHADIDF_00296	gene
+EDHADIDF_00297	CDS	hypothetical protein
+EDHADIDF_00297	gene
+EDHADIDF_00298	CDS	hypothetical protein
+EDHADIDF_00298	gene
+EDHADIDF_00299	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+EDHADIDF_00299	gene	sufU
+EDHADIDF_00300	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+EDHADIDF_00300	gene	sufS
+EDHADIDF_00301	CDS	sufD	FeS cluster assembly protein SufD
+EDHADIDF_00301	gene	sufD
+EDHADIDF_00302	CDS	sufB	FeS cluster assembly protein SufB
+EDHADIDF_00302	gene	sufB
+EDHADIDF_00303	CDS	sufC	Vegetative protein 296
+EDHADIDF_00303	gene	sufC
+EDHADIDF_00304	CDS	glnH_2	Glutamine-binding periplasmic protein
+EDHADIDF_00304	gene	glnH_2
+EDHADIDF_00305	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+EDHADIDF_00305	gene	hypE
+EDHADIDF_00306	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+EDHADIDF_00306	gene	hypD
+EDHADIDF_00307	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+EDHADIDF_00307	gene	hypC
+EDHADIDF_00308	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+EDHADIDF_00308	gene	hypF
+EDHADIDF_00309	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+EDHADIDF_00309	gene	hypB
+EDHADIDF_00310	CDS	hypA	hydrogenase nickel incorporation protein HypA
+EDHADIDF_00310	gene	hypA
+EDHADIDF_00311	CDS	ndhI	1.6.5.-	NAD(P)H-quinone oxidoreductase subunit I
+EDHADIDF_00311	gene	ndhI
+EDHADIDF_00312	CDS	hycE	Formate hydrogenlyase subunit 5
+EDHADIDF_00312	gene	hycE
+EDHADIDF_00313	CDS	hypothetical protein
+EDHADIDF_00313	gene
+EDHADIDF_00314	CDS	hycG	Formate hydrogenlyase subunit 7
+EDHADIDF_00314	gene	hycG
+EDHADIDF_00315	CDS	hycD	Formate hydrogenlyase subunit 4
+EDHADIDF_00315	gene	hycD
+EDHADIDF_00316	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+EDHADIDF_00316	gene	mnhA1
+EDHADIDF_00317	CDS	putative ABC transporter ATP-binding protein
+EDHADIDF_00317	gene
+EDHADIDF_00318	CDS	hypothetical protein
+EDHADIDF_00318	gene
+EDHADIDF_00319	CDS	trxB	1.8.1.9	Thioredoxin reductase
+EDHADIDF_00319	gene	trxB
+EDHADIDF_00320	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+EDHADIDF_00320	gene	ahpC
+EDHADIDF_00321	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+EDHADIDF_00321	gene	addB
+EDHADIDF_00322	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+EDHADIDF_00322	gene	addA
+EDHADIDF_00323	CDS	hypothetical protein
+EDHADIDF_00323	gene
+EDHADIDF_00324	CDS	3.5.1.111	2-oxoglutaramate amidase
+EDHADIDF_00324	gene
+EDHADIDF_00325	CDS	hxuC	Heme/hemopexin utilization protein C
+EDHADIDF_00325	gene	hxuC
+EDHADIDF_00326	CDS	hypothetical protein
+EDHADIDF_00326	gene
+EDHADIDF_00327	CDS	hypothetical protein
+EDHADIDF_00327	gene
+EDHADIDF_00328	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+EDHADIDF_00328	gene	yknY
+EDHADIDF_00329	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+EDHADIDF_00329	gene	macB_1
+EDHADIDF_00330	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+EDHADIDF_00330	gene	macB_2
+EDHADIDF_00331	CDS	hypothetical protein
+EDHADIDF_00331	gene
+EDHADIDF_00332	CDS	tpd	34 kDa membrane antigen
+EDHADIDF_00332	gene	tpd
+EDHADIDF_00333	CDS	efeU	Ferrous iron permease EfeU
+EDHADIDF_00333	gene	efeU
+EDHADIDF_00334	CDS	hypothetical protein
+EDHADIDF_00334	gene
+EDHADIDF_00335	CDS	hypothetical protein
+EDHADIDF_00335	gene
+EDHADIDF_00336	CDS	exbB_1	Biopolymer transport protein ExbB
+EDHADIDF_00336	gene	exbB_1
+EDHADIDF_00337	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+EDHADIDF_00337	gene	apbE_1
+EDHADIDF_00338	CDS	hypothetical protein
+EDHADIDF_00338	gene
+EDHADIDF_00339	CDS	hypothetical protein
+EDHADIDF_00339	gene
+EDHADIDF_00340	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+EDHADIDF_00340	gene	frdA
+EDHADIDF_00341	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+EDHADIDF_00341	gene	frdB
+EDHADIDF_00342	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+EDHADIDF_00342	gene	apbE_2
+EDHADIDF_00343	CDS	hypothetical protein
+EDHADIDF_00343	gene
+EDHADIDF_00344	CDS	hypothetical protein
+EDHADIDF_00344	gene
+EDHADIDF_00345	tRNA	tRNA-Ser(gga)
+EDHADIDF_00345	gene
+EDHADIDF_00346	CDS	hypothetical protein
+EDHADIDF_00346	gene
+EDHADIDF_00347	tRNA	tRNA-Ser(tga)
+EDHADIDF_00347	gene
+EDHADIDF_00348	CDS	hypothetical protein
+EDHADIDF_00348	gene
+EDHADIDF_00349	CDS	hypothetical protein
+EDHADIDF_00349	gene
+EDHADIDF_00350	CDS	ribN	Riboflavin transporter
+EDHADIDF_00350	gene	ribN
+EDHADIDF_00351	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+EDHADIDF_00351	gene	polC_2
+EDHADIDF_00352	CDS	rplQ	50S ribosomal protein L17
+EDHADIDF_00352	gene	rplQ
+EDHADIDF_00353	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+EDHADIDF_00353	gene	rpoA
+EDHADIDF_00354	CDS	rpsK	30S ribosomal protein S11
+EDHADIDF_00354	gene	rpsK
+EDHADIDF_00355	CDS	rpsM	30S ribosomal protein S13
+EDHADIDF_00355	gene	rpsM
+EDHADIDF_00356	CDS	infA	Translation initiation factor IF-1
+EDHADIDF_00356	gene	infA
+EDHADIDF_00357	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+EDHADIDF_00357	gene	map
+EDHADIDF_00358	CDS	adk	2.7.4.3	Adenylate kinase
+EDHADIDF_00358	gene	adk
+EDHADIDF_00359	CDS	secY	Protein translocase subunit SecY
+EDHADIDF_00359	gene	secY
+EDHADIDF_00360	CDS	rplO	50S ribosomal protein L15
+EDHADIDF_00360	gene	rplO
+EDHADIDF_00361	CDS	rpmD	50S ribosomal protein L30
+EDHADIDF_00361	gene	rpmD
+EDHADIDF_00362	CDS	rpsE	30S ribosomal protein S5
+EDHADIDF_00362	gene	rpsE
+EDHADIDF_00363	CDS	rplR	50S ribosomal protein L18
+EDHADIDF_00363	gene	rplR
+EDHADIDF_00364	CDS	rplF	50S ribosomal protein L6
+EDHADIDF_00364	gene	rplF
+EDHADIDF_00365	CDS	rpsH	30S ribosomal protein S8
+EDHADIDF_00365	gene	rpsH
+EDHADIDF_00366	CDS	rpsN2	Alternate 30S ribosomal protein S14
+EDHADIDF_00366	gene	rpsN2
+EDHADIDF_00367	CDS	rplE	50S ribosomal protein L5
+EDHADIDF_00367	gene	rplE
+EDHADIDF_00368	CDS	rplX	50S ribosomal protein L24
+EDHADIDF_00368	gene	rplX
+EDHADIDF_00369	CDS	rplN	50S ribosomal protein L14
+EDHADIDF_00369	gene	rplN
+EDHADIDF_00370	CDS	rpsQ	30S ribosomal protein S17
+EDHADIDF_00370	gene	rpsQ
+EDHADIDF_00371	CDS	rpmC	50S ribosomal protein L29
+EDHADIDF_00371	gene	rpmC
+EDHADIDF_00372	CDS	rplP	50S ribosomal protein L16
+EDHADIDF_00372	gene	rplP
+EDHADIDF_00373	CDS	rpsC	30S ribosomal protein S3
+EDHADIDF_00373	gene	rpsC
+EDHADIDF_00374	CDS	rplV	50S ribosomal protein L22
+EDHADIDF_00374	gene	rplV
+EDHADIDF_00375	CDS	rpsS	30S ribosomal protein S19
+EDHADIDF_00375	gene	rpsS
+EDHADIDF_00376	CDS	rplB	50S ribosomal protein L2
+EDHADIDF_00376	gene	rplB
+EDHADIDF_00377	CDS	rplW	50S ribosomal protein L23
+EDHADIDF_00377	gene	rplW
+EDHADIDF_00378	CDS	rplD	50S ribosomal protein L4
+EDHADIDF_00378	gene	rplD
+EDHADIDF_00379	CDS	rplC	50S ribosomal protein L3
+EDHADIDF_00379	gene	rplC
+EDHADIDF_00380	CDS	rpsJ	30S ribosomal protein S10
+EDHADIDF_00380	gene	rpsJ
+EDHADIDF_00381	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+EDHADIDF_00381	gene	gyrB
+EDHADIDF_00382	CDS	pbpF_1	Penicillin-binding protein 1F
+EDHADIDF_00382	gene	pbpF_1
+EDHADIDF_00383	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+EDHADIDF_00383	gene	dcuB
+EDHADIDF_00384	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+EDHADIDF_00384	gene	fabM
+EDHADIDF_00385	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+EDHADIDF_00385	gene	mnmA
+EDHADIDF_00386	CDS	hypothetical protein
+EDHADIDF_00386	gene
+EDHADIDF_00387	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+EDHADIDF_00387	gene	tag
+EDHADIDF_00388	CDS	hypothetical protein
+EDHADIDF_00388	gene
+EDHADIDF_00389	CDS	Leu/Ile/Val-binding protein 
+EDHADIDF_00389	gene
+EDHADIDF_00390	CDS	ansB	3.5.1.1	L-asparaginase 2
+EDHADIDF_00390	gene	ansB
+EDHADIDF_00391	tRNA	tRNA-Cys(gca)
+EDHADIDF_00391	gene
+EDHADIDF_00392	CDS	hypothetical protein
+EDHADIDF_00392	gene
+EDHADIDF_00393	CDS	tuf1	Elongation factor Tu
+EDHADIDF_00393	gene	tuf1
+EDHADIDF_00394	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+EDHADIDF_00394	gene	serC
+EDHADIDF_00395	tRNA	tRNA-Val(tac)
+EDHADIDF_00395	gene
+EDHADIDF_00396	CDS	hypothetical protein
+EDHADIDF_00396	gene
+EDHADIDF_00397	CDS	hypothetical protein
+EDHADIDF_00397	gene
+EDHADIDF_00398	tRNA	tRNA-Asn(gtt)
+EDHADIDF_00398	gene
+EDHADIDF_00399	tRNA	tRNA-Glu(ttc)
+EDHADIDF_00399	gene
+EDHADIDF_00400	tRNA	tRNA-Val(tac)
+EDHADIDF_00400	gene
+EDHADIDF_00401	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+EDHADIDF_00401	gene	cshA
+EDHADIDF_00402	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+EDHADIDF_00402	gene	nadE
+EDHADIDF_00403	CDS	hypothetical protein
+EDHADIDF_00403	gene
+EDHADIDF_00404	CDS	PhoH-like protein
+EDHADIDF_00404	gene
+EDHADIDF_00405	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+EDHADIDF_00405	gene	ybeY
+EDHADIDF_00406	CDS	cdd	3.5.4.5	Cytidine deaminase
+EDHADIDF_00406	gene	cdd
+EDHADIDF_00407	CDS	era	GTPase Era
+EDHADIDF_00407	gene	era
+EDHADIDF_00408	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+EDHADIDF_00408	gene	corC_1
+EDHADIDF_00409	CDS	recO	DNA repair protein RecO
+EDHADIDF_00409	gene	recO
+EDHADIDF_00410	CDS	sstT	Serine/threonine transporter SstT
+EDHADIDF_00410	gene	sstT
+EDHADIDF_00411	CDS	hypothetical protein
+EDHADIDF_00411	gene
+EDHADIDF_00412	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+EDHADIDF_00412	gene	lpxB
+EDHADIDF_00413	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+EDHADIDF_00413	gene
+EDHADIDF_00414	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+EDHADIDF_00414	gene	waaA
+EDHADIDF_00415	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+EDHADIDF_00415	gene	lpxK
+EDHADIDF_00416	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+EDHADIDF_00416	gene	kdsB
+EDHADIDF_00417	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+EDHADIDF_00417	gene	kdsA
+EDHADIDF_00418	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+EDHADIDF_00418	gene	kdsD
+EDHADIDF_00419	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+EDHADIDF_00419	gene	kdsC
+EDHADIDF_00420	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+EDHADIDF_00420	gene
+EDHADIDF_00421	CDS	hypothetical protein
+EDHADIDF_00421	gene
+EDHADIDF_00422	CDS	lptD_1	LPS-assembly protein LptD
+EDHADIDF_00422	gene	lptD_1
+EDHADIDF_00423	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+EDHADIDF_00423	gene	lptB
+EDHADIDF_00424	CDS	hypothetical protein
+EDHADIDF_00424	gene
+EDHADIDF_00425	CDS	smc_1	Chromosome partition protein Smc
+EDHADIDF_00425	gene	smc_1
+EDHADIDF_00426	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+EDHADIDF_00426	gene	yqgF
+EDHADIDF_00427	tRNA	tRNA-Pro(tgg)
+EDHADIDF_00427	gene
+EDHADIDF_00428	tRNA	tRNA-Arg(tct)
+EDHADIDF_00428	gene
+EDHADIDF_00429	CDS	sigA	RNA polymerase sigma factor SigA
+EDHADIDF_00429	gene	sigA
+EDHADIDF_00430	CDS	rplS	50S ribosomal protein L19
+EDHADIDF_00430	gene	rplS
+EDHADIDF_00431	CDS	hypothetical protein
+EDHADIDF_00431	gene
+EDHADIDF_00432	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+EDHADIDF_00432	gene	trmL
+EDHADIDF_00433	CDS	hypothetical protein
+EDHADIDF_00433	gene
+EDHADIDF_00434	CDS	murB	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+EDHADIDF_00434	gene	murB
+EDHADIDF_00435	CDS	groS	10 kDa chaperonin
+EDHADIDF_00435	gene	groS
+EDHADIDF_00436	CDS	groL	60 kDa chaperonin
+EDHADIDF_00436	gene	groL
+EDHADIDF_00437	CDS	hypothetical protein
+EDHADIDF_00437	gene
+EDHADIDF_00438	CDS	hypothetical protein
+EDHADIDF_00438	gene
+EDHADIDF_00439	CDS	hypothetical protein
+EDHADIDF_00439	gene
+EDHADIDF_00440	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+EDHADIDF_00440	gene	cobT_1
+EDHADIDF_00441	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+EDHADIDF_00441	gene	cobT_2
+EDHADIDF_00442	CDS	hypothetical protein
+EDHADIDF_00442	gene
+EDHADIDF_00443	tRNA	tRNA-Gly(gcc)
+EDHADIDF_00443	gene
+EDHADIDF_00444	tRNA	tRNA-Asn(gtt)
+EDHADIDF_00444	gene
+EDHADIDF_00445	tRNA	tRNA-Gln(ctg)
+EDHADIDF_00445	gene
+EDHADIDF_00446	tRNA	tRNA-Lys(ttt)
+EDHADIDF_00446	gene
+EDHADIDF_00447	tRNA	tRNA-Glu(ttc)
+EDHADIDF_00447	gene
+EDHADIDF_00448	tRNA	tRNA-Val(tac)
+EDHADIDF_00448	gene
+EDHADIDF_00449	tRNA	tRNA-Asp(gtc)
+EDHADIDF_00449	gene
+EDHADIDF_00450	tRNA	tRNA-Phe(gaa)
+EDHADIDF_00450	gene
+EDHADIDF_00451	tRNA	tRNA-Leu(gag)
+EDHADIDF_00451	gene
+EDHADIDF_00452	tRNA	tRNA-Leu(cag)
+EDHADIDF_00452	gene
+EDHADIDF_00453	CDS	ktrB	Ktr system potassium uptake protein B
+EDHADIDF_00453	gene	ktrB
+EDHADIDF_00454	CDS	ktrA	Ktr system potassium uptake protein A
+EDHADIDF_00454	gene	ktrA
+EDHADIDF_00455	CDS	3.1.-.-	Putative esterase
+EDHADIDF_00455	gene
+EDHADIDF_00456	CDS	murI	5.1.1.3	Glutamate racemase
+EDHADIDF_00456	gene	murI
+EDHADIDF_00457	CDS	hypothetical protein
+EDHADIDF_00457	gene
+EDHADIDF_00458	CDS	hypothetical protein
+EDHADIDF_00458	gene
+EDHADIDF_00459	CDS	hypothetical protein
+EDHADIDF_00459	gene
+EDHADIDF_00460	CDS	hypothetical protein
+EDHADIDF_00460	gene
+EDHADIDF_00461	CDS	hypothetical protein
+EDHADIDF_00461	gene
+EDHADIDF_00462	CDS	sdpR	Transcriptional repressor SdpR
+EDHADIDF_00462	gene	sdpR
+EDHADIDF_00463	CDS	hypothetical protein
+EDHADIDF_00463	gene
+EDHADIDF_00464	CDS	dinB	2.7.7.7	DNA polymerase IV
+EDHADIDF_00464	gene	dinB
+EDHADIDF_00465	CDS	pepT	3.4.11.4	Peptidase T
+EDHADIDF_00465	gene	pepT
+EDHADIDF_00466	CDS	hypothetical protein
+EDHADIDF_00466	gene
+EDHADIDF_00467	CDS	hypothetical protein
+EDHADIDF_00467	gene
+EDHADIDF_00468	CDS	hypothetical protein
+EDHADIDF_00468	gene
+EDHADIDF_00469	CDS	hypothetical protein
+EDHADIDF_00469	gene
+EDHADIDF_00470	CDS	hypothetical protein
+EDHADIDF_00470	gene
+EDHADIDF_00471	CDS	hypothetical protein
+EDHADIDF_00471	gene
+EDHADIDF_00472	CDS	hypothetical protein
+EDHADIDF_00472	gene
+EDHADIDF_00473	CDS	hypothetical protein
+EDHADIDF_00473	gene
+EDHADIDF_00474	CDS	hypothetical protein
+EDHADIDF_00474	gene
+EDHADIDF_00475	CDS	hypothetical protein
+EDHADIDF_00475	gene
+EDHADIDF_00476	CDS	hypothetical protein
+EDHADIDF_00476	gene
+EDHADIDF_00477	CDS	hypothetical protein
+EDHADIDF_00477	gene
+EDHADIDF_00478	CDS	hypothetical protein
+EDHADIDF_00478	gene
+EDHADIDF_00479	CDS	hypothetical protein
+EDHADIDF_00479	gene
+EDHADIDF_00480	CDS	hypothetical protein
+EDHADIDF_00480	gene
+EDHADIDF_00481	CDS	hypothetical protein
+EDHADIDF_00481	gene
+EDHADIDF_00482	CDS	hypothetical protein
+EDHADIDF_00482	gene
+EDHADIDF_00483	CDS	hypothetical protein
+EDHADIDF_00483	gene
+EDHADIDF_00484	CDS	hypothetical protein
+EDHADIDF_00484	gene
+EDHADIDF_00485	CDS	hypothetical protein
+EDHADIDF_00485	gene
+EDHADIDF_00486	CDS	hypothetical protein
+EDHADIDF_00486	gene
+EDHADIDF_00487	CDS	hypothetical protein
+EDHADIDF_00487	gene
+EDHADIDF_00488	CDS	hypothetical protein
+EDHADIDF_00488	gene
+EDHADIDF_00489	CDS	hypothetical protein
+EDHADIDF_00489	gene
+EDHADIDF_00490	CDS	hypothetical protein
+EDHADIDF_00490	gene
+EDHADIDF_00491	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+EDHADIDF_00491	gene	yddA
+EDHADIDF_00492	CDS	trxA_1	Thioredoxin
+EDHADIDF_00492	gene	trxA_1
+EDHADIDF_00493	CDS	hypothetical protein
+EDHADIDF_00493	gene
+EDHADIDF_00494	CDS	hypothetical protein
+EDHADIDF_00494	gene
+EDHADIDF_00495	CDS	hypothetical protein
+EDHADIDF_00495	gene
+EDHADIDF_00496	CDS	hypothetical protein
+EDHADIDF_00496	gene
+EDHADIDF_00497	CDS	yohK	Inner membrane protein YohK
+EDHADIDF_00497	gene	yohK
+EDHADIDF_00498	CDS	lrgA	Antiholin-like protein LrgA
+EDHADIDF_00498	gene	lrgA
+EDHADIDF_00499	CDS	cmk_1	2.7.4.25	Cytidylate kinase
+EDHADIDF_00499	gene	cmk_1
+EDHADIDF_00500	CDS	cirA_1	Colicin I receptor
+EDHADIDF_00500	gene	cirA_1
+EDHADIDF_00501	CDS	hypothetical protein
+EDHADIDF_00501	gene
+EDHADIDF_00502	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+EDHADIDF_00502	gene	nrdG
+EDHADIDF_00503	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+EDHADIDF_00503	gene	nrdD
+EDHADIDF_00504	CDS	pbpF_2	Penicillin-binding protein 1F
+EDHADIDF_00504	gene	pbpF_2
+EDHADIDF_00505	CDS	futA1_1	Iron uptake protein A1
+EDHADIDF_00505	gene	futA1_1
+EDHADIDF_00506	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+EDHADIDF_00506	gene	ydcU
+EDHADIDF_00507	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+EDHADIDF_00507	gene	potA_1
+EDHADIDF_00508	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+EDHADIDF_00508	gene	bcp
+EDHADIDF_00509	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+EDHADIDF_00509	gene	thiE
+EDHADIDF_00510	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+EDHADIDF_00510	gene	thiM
+EDHADIDF_00511	CDS	trxA_2	Thioredoxin
+EDHADIDF_00511	gene	trxA_2
+EDHADIDF_00512	tmRNA	ssrA	transfer-messenger RNA, SsrA
+EDHADIDF_00512	gene	ssrA
+EDHADIDF_00513	CDS	3.4.11.-	putative aminopeptidase
+EDHADIDF_00513	gene
+EDHADIDF_00514	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+EDHADIDF_00514	gene	rluD_2
+EDHADIDF_00515	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+EDHADIDF_00515	gene	lspA
+EDHADIDF_00516	CDS	yocH_2	Cell wall-binding protein YocH
+EDHADIDF_00516	gene	yocH_2
+EDHADIDF_00517	CDS	ppk	2.7.4.1	Polyphosphate kinase
+EDHADIDF_00517	gene	ppk
+EDHADIDF_00518	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+EDHADIDF_00518	gene	gppA
+EDHADIDF_00519	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+EDHADIDF_00519	gene	ppx_1
+EDHADIDF_00520	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+EDHADIDF_00520	gene	queF
+EDHADIDF_00521	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+EDHADIDF_00521	gene	ecfT_1
+EDHADIDF_00522	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+EDHADIDF_00522	gene	ecfA2_1
+EDHADIDF_00523	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+EDHADIDF_00523	gene	ecfA1_1
+EDHADIDF_00524	CDS	mscS	Small-conductance mechanosensitive channel
+EDHADIDF_00524	gene	mscS
+EDHADIDF_00525	CDS	folD	Bifunctional protein FolD protein
+EDHADIDF_00525	gene	folD
+EDHADIDF_00526	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+EDHADIDF_00526	gene	fhs
+EDHADIDF_00527	CDS	spoVD	Stage V sporulation protein D
+EDHADIDF_00527	gene	spoVD
+EDHADIDF_00528	CDS	cca	2.7.7.72	CCA-adding enzyme
+EDHADIDF_00528	gene	cca
+EDHADIDF_00529	CDS	1.1.1.38	NAD-dependent malic enzyme
+EDHADIDF_00529	gene
+EDHADIDF_00530	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+EDHADIDF_00530	gene
+EDHADIDF_00531	CDS	hypothetical protein
+EDHADIDF_00531	gene
+EDHADIDF_00532	CDS	rpsI	30S ribosomal protein S9
+EDHADIDF_00532	gene	rpsI
+EDHADIDF_00533	CDS	rplM	50S ribosomal protein L13
+EDHADIDF_00533	gene	rplM
+EDHADIDF_00534	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+EDHADIDF_00534	gene	ftsH
+EDHADIDF_00535	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+EDHADIDF_00535	gene	hpt
+EDHADIDF_00536	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+EDHADIDF_00536	gene	tilS
+EDHADIDF_00537	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+EDHADIDF_00537	gene	ppx_2
+EDHADIDF_00538	CDS	yugI	General stress protein 13
+EDHADIDF_00538	gene	yugI
+EDHADIDF_00539	CDS	ftsL	Cell division protein FtsL
+EDHADIDF_00539	gene	ftsL
+EDHADIDF_00540	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+EDHADIDF_00540	gene	dacB
+EDHADIDF_00541	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+EDHADIDF_00541	gene	bepA
+EDHADIDF_00542	CDS	hypothetical protein
+EDHADIDF_00542	gene
+EDHADIDF_00543	CDS	panT	Pantothenic acid transporter PanT
+EDHADIDF_00543	gene	panT
+EDHADIDF_00544	CDS	hypothetical protein
+EDHADIDF_00544	gene
+EDHADIDF_00545	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+EDHADIDF_00545	gene	cshE
+EDHADIDF_00546	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+EDHADIDF_00546	gene	amaA
+EDHADIDF_00547	CDS	phnV	Putative 2-aminoethylphosphonate transport system permease protein PhnV
+EDHADIDF_00547	gene	phnV
+EDHADIDF_00548	CDS	hypothetical protein
+EDHADIDF_00548	gene
+EDHADIDF_00549	CDS	radD	3.6.4.12	Putative DNA repair helicase RadD
+EDHADIDF_00549	gene	radD
+EDHADIDF_00550	CDS	hypothetical protein
+EDHADIDF_00550	gene
+EDHADIDF_00551	CDS	hypothetical protein
+EDHADIDF_00551	gene
+EDHADIDF_00552	CDS	hypothetical protein
+EDHADIDF_00552	gene
+EDHADIDF_00553	CDS	hypothetical protein
+EDHADIDF_00553	gene
+EDHADIDF_00554	CDS	hypothetical protein
+EDHADIDF_00554	gene
+EDHADIDF_00555	CDS	mleA	4.1.1.101	Malolactic enzyme
+EDHADIDF_00555	gene	mleA
+EDHADIDF_00556	CDS	hypothetical protein
+EDHADIDF_00556	gene
+EDHADIDF_00557	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+EDHADIDF_00557	gene	znuB
+EDHADIDF_00558	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+EDHADIDF_00558	gene	znuC_2
+EDHADIDF_00559	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+EDHADIDF_00559	gene	znuA
+EDHADIDF_00560	CDS	hypothetical protein
+EDHADIDF_00560	gene
+EDHADIDF_00561	CDS	perR_1	Transcriptional regulator PerR
+EDHADIDF_00561	gene	perR_1
+EDHADIDF_00562	CDS	udp	2.4.2.3	Uridine phosphorylase
+EDHADIDF_00562	gene	udp
+EDHADIDF_00563	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+EDHADIDF_00563	gene	mnmE
+EDHADIDF_00564	CDS	hypothetical protein
+EDHADIDF_00564	gene
+EDHADIDF_00565	CDS	hypothetical protein
+EDHADIDF_00565	gene
+EDHADIDF_00566	CDS	lolD	3.6.3.-	Lipoprotein-releasing system ATP-binding protein LolD
+EDHADIDF_00566	gene	lolD
+EDHADIDF_00567	CDS	hypothetical protein
+EDHADIDF_00567	gene
+EDHADIDF_00568	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+EDHADIDF_00568	gene	thyA1
+EDHADIDF_00569	CDS	folA	1.5.1.3	Dihydrofolate reductase
+EDHADIDF_00569	gene	folA
+EDHADIDF_00570	CDS	hypothetical protein
+EDHADIDF_00570	gene
+EDHADIDF_00571	CDS	hypothetical protein
+EDHADIDF_00571	gene
+EDHADIDF_00572	CDS	hypothetical protein
+EDHADIDF_00572	gene
+EDHADIDF_00573	CDS	hypothetical protein
+EDHADIDF_00573	gene
+EDHADIDF_00574	CDS	hypothetical protein
+EDHADIDF_00574	gene
+EDHADIDF_00575	CDS	aroL	2.7.1.71	Shikimate kinase 2
+EDHADIDF_00575	gene	aroL
+EDHADIDF_00576	CDS	hypothetical protein
+EDHADIDF_00576	gene
+EDHADIDF_00577	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+EDHADIDF_00577	gene	pfkA
+EDHADIDF_00578	CDS	glfT2	2.4.1.288	Galactofuranosyltransferase GlfT2
+EDHADIDF_00578	gene	glfT2
+EDHADIDF_00579	CDS	kpsM	Polysialic acid transport protein KpsM
+EDHADIDF_00579	gene	kpsM
+EDHADIDF_00580	CDS	tagH	3.6.3.40	Teichoic acids export ATP-binding protein TagH
+EDHADIDF_00580	gene	tagH
+EDHADIDF_00581	CDS	epsJ_1	2.4.-.-	putative glycosyltransferase EpsJ
+EDHADIDF_00581	gene	epsJ_1
+EDHADIDF_00582	CDS	epsJ_2	2.4.-.-	putative glycosyltransferase EpsJ
+EDHADIDF_00582	gene	epsJ_2
+EDHADIDF_00583	CDS	epsH_1	2.4.-.-	Putative glycosyltransferase EpsH
+EDHADIDF_00583	gene	epsH_1
+EDHADIDF_00584	CDS	epsJ_3	2.4.-.-	putative glycosyltransferase EpsJ
+EDHADIDF_00584	gene	epsJ_3
+EDHADIDF_00585	CDS	ugd	1.1.1.22	UDP-glucose 6-dehydrogenase
+EDHADIDF_00585	gene	ugd
+EDHADIDF_00586	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+EDHADIDF_00586	gene	hemL
+EDHADIDF_00587	CDS	hypothetical protein
+EDHADIDF_00587	gene
+EDHADIDF_00588	CDS	hypothetical protein
+EDHADIDF_00588	gene
+EDHADIDF_00589	CDS	hypothetical protein
+EDHADIDF_00589	gene
+EDHADIDF_00590	CDS	purF	2.4.2.14	Amidophosphoribosyltransferase
+EDHADIDF_00590	gene	purF
+EDHADIDF_00591	CDS	hypothetical protein
+EDHADIDF_00591	gene
+EDHADIDF_00592	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+EDHADIDF_00592	gene	ugtP
+EDHADIDF_00593	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+EDHADIDF_00593	gene	gtaB
+EDHADIDF_00594	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+EDHADIDF_00594	gene	galE
+EDHADIDF_00595	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+EDHADIDF_00595	gene	pgcA
+EDHADIDF_00596	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+EDHADIDF_00596	gene	glnQ_1
+EDHADIDF_00597	CDS	glnP_1	Glutamine transport system permease protein GlnP
+EDHADIDF_00597	gene	glnP_1
+EDHADIDF_00598	CDS	fliY_2	L-cystine-binding protein FliY
+EDHADIDF_00598	gene	fliY_2
+EDHADIDF_00599	CDS	artP	Arginine-binding extracellular protein ArtP
+EDHADIDF_00599	gene	artP
+EDHADIDF_00600	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+EDHADIDF_00600	gene	rsuA
+EDHADIDF_00601	CDS	regX3	Sensory transduction protein regX3
+EDHADIDF_00601	gene	regX3
+EDHADIDF_00602	CDS	hypothetical protein
+EDHADIDF_00602	gene
+EDHADIDF_00603	CDS	hypothetical protein
+EDHADIDF_00603	gene
+EDHADIDF_00604	CDS	hypothetical protein
+EDHADIDF_00604	gene
+EDHADIDF_00605	CDS	hypothetical protein
+EDHADIDF_00605	gene
+EDHADIDF_00606	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+EDHADIDF_00606	gene	cpdA_2
+EDHADIDF_00607	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+EDHADIDF_00607	gene	mleN_1
+EDHADIDF_00608	CDS	hypothetical protein
+EDHADIDF_00608	gene
+EDHADIDF_00609	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+EDHADIDF_00609	gene	fprA1
+EDHADIDF_00610	CDS	mexA	Multidrug resistance protein MexA
+EDHADIDF_00610	gene	mexA
+EDHADIDF_00611	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+EDHADIDF_00611	gene
+EDHADIDF_00612	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+EDHADIDF_00612	gene	ogt
+EDHADIDF_00613	CDS	smc_2	Chromosome partition protein Smc
+EDHADIDF_00613	gene	smc_2
+EDHADIDF_00614	CDS	ftsY	Signal recognition particle receptor FtsY
+EDHADIDF_00614	gene	ftsY
+EDHADIDF_00615	CDS	hypothetical protein
+EDHADIDF_00615	gene
+EDHADIDF_00616	CDS	hypothetical protein
+EDHADIDF_00616	gene
+EDHADIDF_00617	CDS	yofA	HTH-type transcriptional regulator YofA
+EDHADIDF_00617	gene	yofA
+EDHADIDF_00618	CDS	hypothetical protein
+EDHADIDF_00618	gene
+EDHADIDF_00619	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+EDHADIDF_00619	gene	pspA
+EDHADIDF_00620	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+EDHADIDF_00620	gene	serA
+EDHADIDF_00621	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+EDHADIDF_00621	gene	purC
+EDHADIDF_00622	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+EDHADIDF_00622	gene	purE_1
+EDHADIDF_00623	CDS	hypothetical protein
+EDHADIDF_00623	gene
+EDHADIDF_00624	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+EDHADIDF_00624	gene	dus
+EDHADIDF_00625	CDS	tcyJ	L-cystine-binding protein TcyJ
+EDHADIDF_00625	gene	tcyJ
+EDHADIDF_00626	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+EDHADIDF_00626	gene	nfrA2
+EDHADIDF_00627	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+EDHADIDF_00627	gene	glnM
+EDHADIDF_00628	CDS	glnP_2	Glutamine transport system permease protein GlnP
+EDHADIDF_00628	gene	glnP_2
+EDHADIDF_00629	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+EDHADIDF_00629	gene	glnQ_2
+EDHADIDF_00630	CDS	glnH_3	ABC transporter glutamine-binding protein GlnH
+EDHADIDF_00630	gene	glnH_3
+EDHADIDF_00631	CDS	hypothetical protein
+EDHADIDF_00631	gene
+EDHADIDF_00632	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+EDHADIDF_00632	gene	patB
+EDHADIDF_00633	CDS	hypothetical protein
+EDHADIDF_00633	gene
+EDHADIDF_00634	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+EDHADIDF_00634	gene	ydfG
+EDHADIDF_00635	tRNA	tRNA-Thr(cgt)
+EDHADIDF_00635	gene
+EDHADIDF_00636	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+EDHADIDF_00636	gene	sodA
+EDHADIDF_00637	CDS	bioY_2	Biotin transporter BioY
+EDHADIDF_00637	gene	bioY_2
+EDHADIDF_00638	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+EDHADIDF_00638	gene	ispH
+EDHADIDF_00639	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+EDHADIDF_00639	gene	plsC
+EDHADIDF_00640	CDS	cmk_2	2.7.4.25	Cytidylate kinase
+EDHADIDF_00640	gene	cmk_2
+EDHADIDF_00641	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+EDHADIDF_00641	gene	mnmC
+EDHADIDF_00642	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+EDHADIDF_00642	gene	rluB
+EDHADIDF_00643	CDS	scpB	Segregation and condensation protein B
+EDHADIDF_00643	gene	scpB
+EDHADIDF_00644	CDS	scpA_1	Segregation and condensation protein A
+EDHADIDF_00644	gene	scpA_1
+EDHADIDF_00645	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+EDHADIDF_00645	gene	speF_3
+EDHADIDF_00646	CDS	rpsD	30S ribosomal protein S4
+EDHADIDF_00646	gene	rpsD
+EDHADIDF_00647	CDS	hypothetical protein
+EDHADIDF_00647	gene
+EDHADIDF_00648	CDS	alsT_2	Amino-acid carrier protein AlsT
+EDHADIDF_00648	gene	alsT_2
+EDHADIDF_00649	CDS	tyrB	2.6.1.57	Aromatic-amino-acid aminotransferase
+EDHADIDF_00649	gene	tyrB
+EDHADIDF_00650	CDS	yhjX	putative MFS-type transporter YhjX
+EDHADIDF_00650	gene	yhjX
+EDHADIDF_00651	CDS	cirA_2	Colicin I receptor
+EDHADIDF_00651	gene	cirA_2
+EDHADIDF_00652	CDS	hypothetical protein
+EDHADIDF_00652	gene
+EDHADIDF_00653	CDS	btuB_1	Vitamin B12 transporter BtuB
+EDHADIDF_00653	gene	btuB_1
+EDHADIDF_00654	CDS	cirA_3	Colicin I receptor
+EDHADIDF_00654	gene	cirA_3
+EDHADIDF_00655	CDS	nikB	Nickel transport system permease protein NikB
+EDHADIDF_00655	gene	nikB
+EDHADIDF_00656	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+EDHADIDF_00656	gene	ddpC
+EDHADIDF_00657	CDS	nikA	Nickel-binding periplasmic protein
+EDHADIDF_00657	gene	nikA
+EDHADIDF_00658	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+EDHADIDF_00658	gene	oppD_1
+EDHADIDF_00659	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+EDHADIDF_00659	gene	oppF_1
+EDHADIDF_00660	CDS	mdtK	Multidrug resistance protein MdtK
+EDHADIDF_00660	gene	mdtK
+EDHADIDF_00661	CDS	hypothetical protein
+EDHADIDF_00661	gene
+EDHADIDF_00662	CDS	hypothetical protein
+EDHADIDF_00662	gene
+EDHADIDF_00663	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+EDHADIDF_00663	gene	bcrC
+EDHADIDF_00664	CDS	hypothetical protein
+EDHADIDF_00664	gene
+EDHADIDF_00665	CDS	hypothetical protein
+EDHADIDF_00665	gene
+EDHADIDF_00666	CDS	hypothetical protein
+EDHADIDF_00666	gene
+EDHADIDF_00667	CDS	hypothetical protein
+EDHADIDF_00667	gene
+EDHADIDF_00668	CDS	hypothetical protein
+EDHADIDF_00668	gene
+EDHADIDF_00669	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+EDHADIDF_00669	gene	mutX
+EDHADIDF_00670	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+EDHADIDF_00670	gene	mutY
+EDHADIDF_00671	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+EDHADIDF_00671	gene	cpdA_3
+EDHADIDF_00672	CDS	hypothetical protein
+EDHADIDF_00672	gene
+EDHADIDF_00673	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+EDHADIDF_00673	gene	gyrA
+EDHADIDF_00674	CDS	hypothetical protein
+EDHADIDF_00674	gene
+EDHADIDF_00675	CDS	hypothetical protein
+EDHADIDF_00675	gene
+EDHADIDF_00676	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+EDHADIDF_00676	gene	draG
+EDHADIDF_00677	CDS	hypothetical protein
+EDHADIDF_00677	gene
+EDHADIDF_00678	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+EDHADIDF_00678	gene	gabR
+EDHADIDF_00679	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+EDHADIDF_00679	gene	lpxA
+EDHADIDF_00680	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+EDHADIDF_00680	gene	fabZ
+EDHADIDF_00681	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+EDHADIDF_00681	gene	lpxC
+EDHADIDF_00682	CDS	hypothetical protein
+EDHADIDF_00682	gene
+EDHADIDF_00683	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+EDHADIDF_00683	gene	purE_2
+EDHADIDF_00684	CDS	hypothetical protein
+EDHADIDF_00684	gene
+EDHADIDF_00685	CDS	hypothetical protein
+EDHADIDF_00685	gene
+EDHADIDF_00686	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+EDHADIDF_00686	gene	deoD
+EDHADIDF_00687	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+EDHADIDF_00687	gene	dagK
+EDHADIDF_00688	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+EDHADIDF_00688	gene	dctM
+EDHADIDF_00689	CDS	hypothetical protein
+EDHADIDF_00689	gene
+EDHADIDF_00690	CDS	hypothetical protein
+EDHADIDF_00690	gene
+EDHADIDF_00691	CDS	dcd	3.5.4.13	dCTP deaminase
+EDHADIDF_00691	gene	dcd
+EDHADIDF_00692	CDS	hypothetical protein
+EDHADIDF_00692	gene
+EDHADIDF_00693	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+EDHADIDF_00693	gene	speE
+EDHADIDF_00694	CDS	prfC	Peptide chain release factor 3
+EDHADIDF_00694	gene	prfC
+EDHADIDF_00695	CDS	hypothetical protein
+EDHADIDF_00695	gene
+EDHADIDF_00696	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+EDHADIDF_00696	gene	opuBA_1
+EDHADIDF_00697	CDS	opuCB	Carnitine transport permease protein OpuCB
+EDHADIDF_00697	gene	opuCB
+EDHADIDF_00698	CDS	yjmD	1.-.-.-	putative zinc-type alcohol dehydrogenase-like protein YjmD
+EDHADIDF_00698	gene	yjmD
+EDHADIDF_00699	CDS	hypothetical protein
+EDHADIDF_00699	gene
+EDHADIDF_00700	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+EDHADIDF_00700	gene	gndA
+EDHADIDF_00701	CDS	futA1_2	Iron uptake protein A1
+EDHADIDF_00701	gene	futA1_2
+EDHADIDF_00702	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+EDHADIDF_00702	gene	ugpC
+EDHADIDF_00703	CDS	modB	Molybdenum transport system permease protein ModB
+EDHADIDF_00703	gene	modB
+EDHADIDF_00704	CDS	adh	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+EDHADIDF_00704	gene	adh
+EDHADIDF_00705	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+EDHADIDF_00705	gene	nrdZ
+EDHADIDF_00706	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+EDHADIDF_00706	gene	ldhB_2
+EDHADIDF_00707	CDS	hypothetical protein
+EDHADIDF_00707	gene
+EDHADIDF_00708	CDS	putative transcriptional regulatory protein/MSMEI_2866
+EDHADIDF_00708	gene
+EDHADIDF_00709	CDS	hypothetical protein
+EDHADIDF_00709	gene
+EDHADIDF_00710	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+EDHADIDF_00710	gene	trmD
+EDHADIDF_00711	CDS	rimM	Ribosome maturation factor RimM
+EDHADIDF_00711	gene	rimM
+EDHADIDF_00712	CDS	hypothetical protein
+EDHADIDF_00712	gene
+EDHADIDF_00713	CDS	hypothetical protein
+EDHADIDF_00713	gene
+EDHADIDF_00714	CDS	rpsP	30S ribosomal protein S16
+EDHADIDF_00714	gene	rpsP
+EDHADIDF_00715	CDS	ffh	Signal recognition particle protein
+EDHADIDF_00715	gene	ffh
+EDHADIDF_00716	CDS	hypothetical protein
+EDHADIDF_00716	gene
+EDHADIDF_00717	CDS	hypothetical protein
+EDHADIDF_00717	gene
+EDHADIDF_00718	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+EDHADIDF_00718	gene	queC
+EDHADIDF_00719	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+EDHADIDF_00719	gene	queD
+EDHADIDF_00720	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+EDHADIDF_00720	gene	queE
+EDHADIDF_00721	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+EDHADIDF_00721	gene	folE
+EDHADIDF_00722	CDS	hypothetical protein
+EDHADIDF_00722	gene
+EDHADIDF_00723	CDS	hypothetical protein
+EDHADIDF_00723	gene
+EDHADIDF_00724	CDS	hypothetical protein
+EDHADIDF_00724	gene
+EDHADIDF_00725	CDS	rnj	3.1.-.-	Ribonuclease J
+EDHADIDF_00725	gene	rnj
+EDHADIDF_00726	CDS	Putative universal stress protein
+EDHADIDF_00726	gene
+EDHADIDF_00727	CDS	hypothetical protein
+EDHADIDF_00727	gene
+EDHADIDF_00728	CDS	hypothetical protein
+EDHADIDF_00728	gene
+EDHADIDF_00729	CDS	hypothetical protein
+EDHADIDF_00729	gene
+EDHADIDF_00730	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+EDHADIDF_00730	gene	thiD
+EDHADIDF_00731	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+EDHADIDF_00731	gene	yfbR
+EDHADIDF_00732	CDS	hypothetical protein
+EDHADIDF_00732	gene
+EDHADIDF_00733	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+EDHADIDF_00733	gene	rlmCD
+EDHADIDF_00734	CDS	hypothetical protein
+EDHADIDF_00734	gene
+EDHADIDF_00735	CDS	hypothetical protein
+EDHADIDF_00735	gene
+EDHADIDF_00736	CDS	hypothetical protein
+EDHADIDF_00736	gene
+EDHADIDF_00737	CDS	mutL	DNA mismatch repair protein MutL
+EDHADIDF_00737	gene	mutL
+EDHADIDF_00738	CDS	hypothetical protein
+EDHADIDF_00738	gene
+EDHADIDF_00739	CDS	hypothetical protein
+EDHADIDF_00739	gene
+EDHADIDF_00740	CDS	hypothetical protein
+EDHADIDF_00740	gene
+EDHADIDF_00741	CDS	haeIIIM	2.1.1.37	Modification methylase HaeIII
+EDHADIDF_00741	gene	haeIIIM
+EDHADIDF_00742	CDS	vsr	3.1.-.-	Very short patch repair protein
+EDHADIDF_00742	gene	vsr
+EDHADIDF_00743	CDS	hypothetical protein
+EDHADIDF_00743	gene
+EDHADIDF_00744	CDS	hypothetical protein
+EDHADIDF_00744	gene
+EDHADIDF_00745	CDS	hypothetical protein
+EDHADIDF_00745	gene
+EDHADIDF_00746	CDS	hypothetical protein
+EDHADIDF_00746	gene
+EDHADIDF_00747	CDS	hypothetical protein
+EDHADIDF_00747	gene
+EDHADIDF_00748	CDS	hypothetical protein
+EDHADIDF_00748	gene
+EDHADIDF_00749	CDS	hypothetical protein
+EDHADIDF_00749	gene
+EDHADIDF_00750	CDS	hypothetical protein
+EDHADIDF_00750	gene
+EDHADIDF_00751	CDS	hypothetical protein
+EDHADIDF_00751	gene
+EDHADIDF_00752	CDS	hypothetical protein
+EDHADIDF_00752	gene
+EDHADIDF_00753	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+EDHADIDF_00753	gene	ispE
+EDHADIDF_00754	CDS	ubiE	2.1.1.163	Ubiquinone/menaquinone biosynthesis C-methyltransferase UbiE
+EDHADIDF_00754	gene	ubiE
+EDHADIDF_00755	CDS	slpA_1	S-layer protein SlpA
+EDHADIDF_00755	gene	slpA_1
+EDHADIDF_00756	CDS	hypothetical protein
+EDHADIDF_00756	gene
+EDHADIDF_00757	CDS	hypothetical protein
+EDHADIDF_00757	gene
+EDHADIDF_00758	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+EDHADIDF_00758	gene	pbuO
+EDHADIDF_00759	CDS	hypothetical protein
+EDHADIDF_00759	gene
+EDHADIDF_00760	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+EDHADIDF_00760	gene	flK
+EDHADIDF_00761	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+EDHADIDF_00761	gene	mltG
+EDHADIDF_00762	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+EDHADIDF_00762	gene	yfiC
+EDHADIDF_00763	CDS	ydcP	3.4.-.-	putative protease YdcP
+EDHADIDF_00763	gene	ydcP
+EDHADIDF_00764	CDS	hypothetical protein
+EDHADIDF_00764	gene
+EDHADIDF_00765	CDS	hypothetical protein
+EDHADIDF_00765	gene
+EDHADIDF_00766	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+EDHADIDF_00766	gene	pncB2
+EDHADIDF_00767	CDS	hypothetical protein
+EDHADIDF_00767	gene
+EDHADIDF_00768	CDS	hypothetical protein
+EDHADIDF_00768	gene
+EDHADIDF_00769	CDS	fliU	Flagellar biosynthetic protein FliU
+EDHADIDF_00769	gene	fliU
+EDHADIDF_00770	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+EDHADIDF_00770	gene	yfkJ
+EDHADIDF_00771	CDS	mdtB	Multidrug resistance protein MdtB
+EDHADIDF_00771	gene	mdtB
+EDHADIDF_00772	CDS	macA	Macrolide export protein MacA
+EDHADIDF_00772	gene	macA
+EDHADIDF_00773	CDS	pyk	2.7.1.40	Pyruvate kinase
+EDHADIDF_00773	gene	pyk
+EDHADIDF_00774	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+EDHADIDF_00774	gene	truA_1
+EDHADIDF_00775	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+EDHADIDF_00775	gene	ecfT_2
+EDHADIDF_00776	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+EDHADIDF_00776	gene	ecfA2_2
+EDHADIDF_00777	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+EDHADIDF_00777	gene	ecfA1_2
+EDHADIDF_00778	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+EDHADIDF_00778	gene
+EDHADIDF_00779	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+EDHADIDF_00779	gene	eptC_1
+EDHADIDF_00780	CDS	tfdR	HTH-type transcriptional regulator TdfR
+EDHADIDF_00780	gene	tfdR
+EDHADIDF_00781	CDS	hypothetical protein
+EDHADIDF_00781	gene
+EDHADIDF_00782	CDS	hypothetical protein
+EDHADIDF_00782	gene
+EDHADIDF_00783	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+EDHADIDF_00783	gene	msrA
+EDHADIDF_00784	CDS	argK	3.6.5.-	GTPase ArgK
+EDHADIDF_00784	gene	argK
+EDHADIDF_00785	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+EDHADIDF_00785	gene	mutB_1
+EDHADIDF_00786	CDS	scpA_2	5.4.99.2	Methylmalonyl-CoA mutase
+EDHADIDF_00786	gene	scpA_2
+EDHADIDF_00787	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+EDHADIDF_00787	gene	mutB_2
+EDHADIDF_00788	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+EDHADIDF_00788	gene	gcdC
+EDHADIDF_00789	CDS	hypothetical protein
+EDHADIDF_00789	gene
+EDHADIDF_00790	CDS	pccB	6.4.1.3	Propionyl-CoA carboxylase beta chain
+EDHADIDF_00790	gene	pccB
+EDHADIDF_00791	CDS	hypothetical protein
+EDHADIDF_00791	gene
+EDHADIDF_00792	CDS	3.6.-.-	putative GTPase
+EDHADIDF_00792	gene
+EDHADIDF_00793	CDS	scpA_3	5.4.99.2	Methylmalonyl-CoA mutase
+EDHADIDF_00793	gene	scpA_3
+EDHADIDF_00794	CDS	mutB_3	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+EDHADIDF_00794	gene	mutB_3
+EDHADIDF_00795	CDS	cat1	2.8.3.-	Succinyl-CoA:coenzyme A transferase
+EDHADIDF_00795	gene	cat1
+EDHADIDF_00796	CDS	hypothetical protein
+EDHADIDF_00796	gene
+EDHADIDF_00797	CDS	hypothetical protein
+EDHADIDF_00797	gene
+EDHADIDF_00798	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+EDHADIDF_00798	gene	rsmG
+EDHADIDF_00799	CDS	hypothetical protein
+EDHADIDF_00799	gene
+EDHADIDF_00800	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+EDHADIDF_00800	gene	proA
+EDHADIDF_00801	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+EDHADIDF_00801	gene	brnQ
+EDHADIDF_00802	CDS	corA	Cobalt/magnesium transport protein CorA
+EDHADIDF_00802	gene	corA
+EDHADIDF_00803	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+EDHADIDF_00803	gene	recQ
+EDHADIDF_00804	CDS	slpA_2	S-layer protein SlpA
+EDHADIDF_00804	gene	slpA_2
+EDHADIDF_00805	CDS	hypothetical protein
+EDHADIDF_00805	gene
+EDHADIDF_00806	CDS	hypothetical protein
+EDHADIDF_00806	gene
+EDHADIDF_00807	CDS	hypothetical protein
+EDHADIDF_00807	gene
+EDHADIDF_00808	CDS	rpmH	50S ribosomal protein L34
+EDHADIDF_00808	gene	rpmH
+EDHADIDF_00809	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+EDHADIDF_00809	gene	rnpA
+EDHADIDF_00810	CDS	yidD	Putative membrane protein insertion efficiency factor
+EDHADIDF_00810	gene	yidD
+EDHADIDF_00811	CDS	yidC	Membrane protein insertase YidC
+EDHADIDF_00811	gene	yidC
+EDHADIDF_00812	CDS	hypothetical protein
+EDHADIDF_00812	gene
+EDHADIDF_00813	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+EDHADIDF_00813	gene	tagO
+EDHADIDF_00814	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+EDHADIDF_00814	gene	mnaA
+EDHADIDF_00815	CDS	hypothetical protein
+EDHADIDF_00815	gene
+EDHADIDF_00816	CDS	hypothetical protein
+EDHADIDF_00816	gene
+EDHADIDF_00817	CDS	atpB	ATP synthase subunit a
+EDHADIDF_00817	gene	atpB
+EDHADIDF_00818	CDS	atpE	ATP synthase subunit c
+EDHADIDF_00818	gene	atpE
+EDHADIDF_00819	CDS	atpF	ATP synthase subunit b
+EDHADIDF_00819	gene	atpF
+EDHADIDF_00820	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+EDHADIDF_00820	gene	atpH
+EDHADIDF_00821	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+EDHADIDF_00821	gene	atpA
+EDHADIDF_00822	CDS	atpG	ATP synthase gamma chain
+EDHADIDF_00822	gene	atpG
+EDHADIDF_00823	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+EDHADIDF_00823	gene	atpD
+EDHADIDF_00824	CDS	atpC	ATP synthase epsilon chain
+EDHADIDF_00824	gene	atpC
+EDHADIDF_00825	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+EDHADIDF_00825	gene	braC
+EDHADIDF_00826	CDS	hypothetical protein
+EDHADIDF_00826	gene
+EDHADIDF_00827	CDS	26 kDa periplasmic immunogenic protein
+EDHADIDF_00827	gene
+EDHADIDF_00828	CDS	rpmG2	50S ribosomal protein L33 2
+EDHADIDF_00828	gene	rpmG2
+EDHADIDF_00829	CDS	secE	Protein translocase subunit SecE
+EDHADIDF_00829	gene	secE
+EDHADIDF_00830	CDS	nusG	Transcription termination/antitermination protein NusG
+EDHADIDF_00830	gene	nusG
+EDHADIDF_00831	CDS	rplK	50S ribosomal protein L11
+EDHADIDF_00831	gene	rplK
+EDHADIDF_00832	CDS	rplA	50S ribosomal protein L1
+EDHADIDF_00832	gene	rplA
+EDHADIDF_00833	CDS	rplJ	50S ribosomal protein L10
+EDHADIDF_00833	gene	rplJ
+EDHADIDF_00834	CDS	rplL	50S ribosomal protein L7/L12
+EDHADIDF_00834	gene	rplL
+EDHADIDF_00835	CDS	btuB_2	Vitamin B12 transporter BtuB
+EDHADIDF_00835	gene	btuB_2
+EDHADIDF_00836	CDS	hypothetical protein
+EDHADIDF_00836	gene
+EDHADIDF_00837	CDS	por	1.2.7.1	Pyruvate synthase
+EDHADIDF_00837	gene	por
+EDHADIDF_00838	CDS	gltC_2	HTH-type transcriptional regulator GltC
+EDHADIDF_00838	gene	gltC_2
+EDHADIDF_00839	CDS	hypothetical protein
+EDHADIDF_00839	gene
+EDHADIDF_00840	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+EDHADIDF_00840	gene	cdaA
+EDHADIDF_00841	CDS	cdaR	CdaA regulatory protein CdaR
+EDHADIDF_00841	gene	cdaR
+EDHADIDF_00842	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+EDHADIDF_00842	gene	glmM
+EDHADIDF_00843	CDS	hypothetical protein
+EDHADIDF_00843	gene
+EDHADIDF_00844	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+EDHADIDF_00844	gene	nfrA1
+EDHADIDF_00845	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+EDHADIDF_00845	gene	yabJ
+EDHADIDF_00846	CDS	hypothetical protein
+EDHADIDF_00846	gene
+EDHADIDF_00847	CDS	hypothetical protein
+EDHADIDF_00847	gene
+EDHADIDF_00848	CDS	hypothetical protein
+EDHADIDF_00848	gene
+EDHADIDF_00849	CDS	hypothetical protein
+EDHADIDF_00849	gene
+EDHADIDF_00850	CDS	bioY_3	Biotin transporter BioY
+EDHADIDF_00850	gene	bioY_3
+EDHADIDF_00851	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+EDHADIDF_00851	gene	bioD1
+EDHADIDF_00852	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+EDHADIDF_00852	gene	bioA
+EDHADIDF_00853	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+EDHADIDF_00853	gene	potA_2
+EDHADIDF_00854	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+EDHADIDF_00854	gene	potB
+EDHADIDF_00855	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+EDHADIDF_00855	gene	ydcV
+EDHADIDF_00856	CDS	inhA	4.2.1.103	Isonitrile hydratase
+EDHADIDF_00856	gene	inhA
+EDHADIDF_00857	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+EDHADIDF_00857	gene	potD
+EDHADIDF_00858	CDS	hypothetical protein
+EDHADIDF_00858	gene
+EDHADIDF_00859	CDS	btuB_3	Vitamin B12 transporter BtuB
+EDHADIDF_00859	gene	btuB_3
+EDHADIDF_00860	CDS	hypothetical protein
+EDHADIDF_00860	gene
+EDHADIDF_00861	CDS	uraA	Uracil permease
+EDHADIDF_00861	gene	uraA
+EDHADIDF_00862	CDS	hypothetical protein
+EDHADIDF_00862	gene
+EDHADIDF_00863	CDS	hypothetical protein
+EDHADIDF_00863	gene
+EDHADIDF_00864	CDS	hypothetical protein
+EDHADIDF_00864	gene
+EDHADIDF_00865	CDS	hypothetical protein
+EDHADIDF_00865	gene
+EDHADIDF_00866	CDS	yfiY	putative siderophore-binding lipoprotein YfiY
+EDHADIDF_00866	gene	yfiY
+EDHADIDF_00867	CDS	hypothetical protein
+EDHADIDF_00867	gene
+EDHADIDF_00868	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+EDHADIDF_00868	gene	corC_2
+EDHADIDF_00869	CDS	acrR	HTH-type transcriptional regulator AcrR
+EDHADIDF_00869	gene	acrR
+EDHADIDF_00870	CDS	hypothetical protein
+EDHADIDF_00870	gene
+EDHADIDF_00871	CDS	hypothetical protein
+EDHADIDF_00871	gene
+EDHADIDF_00872	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+EDHADIDF_00872	gene	frp
+EDHADIDF_00873	CDS	orr	5.1.1.12	Ornithine racemase
+EDHADIDF_00873	gene	orr
+EDHADIDF_00874	CDS	alsT_3	Amino-acid carrier protein AlsT
+EDHADIDF_00874	gene	alsT_3
+EDHADIDF_00875	CDS	yigZ	IMPACT family member YigZ
+EDHADIDF_00875	gene	yigZ
+EDHADIDF_00876	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+EDHADIDF_00876	gene	esiB_1
+EDHADIDF_00877	CDS	hypothetical protein
+EDHADIDF_00877	gene
+EDHADIDF_00878	CDS	hypothetical protein
+EDHADIDF_00878	gene
+EDHADIDF_00879	CDS	hypothetical protein
+EDHADIDF_00879	gene
+EDHADIDF_00880	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+EDHADIDF_00880	gene	ftnA
+EDHADIDF_00881	CDS	der	GTPase Der
+EDHADIDF_00881	gene	der
+EDHADIDF_00882	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+EDHADIDF_00882	gene	plsY
+EDHADIDF_00883	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+EDHADIDF_00883	gene	gpsA
+EDHADIDF_00884	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+EDHADIDF_00884	gene	rsmD
+EDHADIDF_00885	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+EDHADIDF_00885	gene	coaD
+EDHADIDF_00886	CDS	hypothetical protein
+EDHADIDF_00886	gene
+EDHADIDF_00887	CDS	comEA	ComE operon protein 1
+EDHADIDF_00887	gene	comEA
+EDHADIDF_00888	CDS	comEC	ComE operon protein 3
+EDHADIDF_00888	gene	comEC
+EDHADIDF_00889	CDS	hypothetical protein
+EDHADIDF_00889	gene
+EDHADIDF_00890	CDS	vanW	Vancomycin B-type resistance protein VanW
+EDHADIDF_00890	gene	vanW
+EDHADIDF_00891	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+EDHADIDF_00891	gene	polC_3
+EDHADIDF_00892	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+EDHADIDF_00892	gene	queG
+EDHADIDF_00893	CDS	2.7.1.176	Toxin zeta
+EDHADIDF_00893	gene
+EDHADIDF_00894	CDS	hypothetical protein
+EDHADIDF_00894	gene
+EDHADIDF_00895	CDS	hypothetical protein
+EDHADIDF_00895	gene
+EDHADIDF_00896	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+EDHADIDF_00896	gene	sdhB
+EDHADIDF_00897	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+EDHADIDF_00897	gene	sdhA
+EDHADIDF_00898	tRNA	tRNA-Pro(cgg)
+EDHADIDF_00898	gene
+EDHADIDF_00899	tRNA	tRNA-Gly(tcc)
+EDHADIDF_00899	gene
+EDHADIDF_00900	CDS	hypothetical protein
+EDHADIDF_00900	gene
+EDHADIDF_00901	CDS	hypothetical protein
+EDHADIDF_00901	gene
+EDHADIDF_00902	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+EDHADIDF_00902	gene
+EDHADIDF_00903	CDS	hypothetical protein
+EDHADIDF_00903	gene
+EDHADIDF_00904	CDS	hypothetical protein
+EDHADIDF_00904	gene
+EDHADIDF_00905	CDS	hypothetical protein
+EDHADIDF_00905	gene
+EDHADIDF_00906	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+EDHADIDF_00906	gene	gluD
+EDHADIDF_00907	CDS	hypothetical protein
+EDHADIDF_00907	gene
+EDHADIDF_00908	CDS	hypothetical protein
+EDHADIDF_00908	gene
+EDHADIDF_00909	CDS	hypothetical protein
+EDHADIDF_00909	gene
+EDHADIDF_00910	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+EDHADIDF_00910	gene	rluC
+EDHADIDF_00911	CDS	hypothetical protein
+EDHADIDF_00911	gene
+EDHADIDF_00912	CDS	hypothetical protein
+EDHADIDF_00912	gene
+EDHADIDF_00913	CDS	hypothetical protein
+EDHADIDF_00913	gene
+EDHADIDF_00914	CDS	hypothetical protein
+EDHADIDF_00914	gene
+EDHADIDF_00915	CDS	hypothetical protein
+EDHADIDF_00915	gene
+EDHADIDF_00916	CDS	hypothetical protein
+EDHADIDF_00916	gene
+EDHADIDF_00917	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+EDHADIDF_00917	gene	tcdA
+EDHADIDF_00918	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+EDHADIDF_00918	gene	gloA
+EDHADIDF_00919	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+EDHADIDF_00919	gene	tyrS
+EDHADIDF_00920	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+EDHADIDF_00920	gene	ddpA_1
+EDHADIDF_00921	CDS	slmA	Nucleoid occlusion factor SlmA
+EDHADIDF_00921	gene	slmA
+EDHADIDF_00922	CDS	sbcC	Nuclease SbcCD subunit C
+EDHADIDF_00922	gene	sbcC
+EDHADIDF_00923	CDS	sbcD	Nuclease SbcCD subunit D
+EDHADIDF_00923	gene	sbcD
+EDHADIDF_00924	CDS	hypothetical protein
+EDHADIDF_00924	gene
+EDHADIDF_00925	CDS	alsT_4	Amino-acid carrier protein AlsT
+EDHADIDF_00925	gene	alsT_4
+EDHADIDF_00926	CDS	hypothetical protein
+EDHADIDF_00926	gene
+EDHADIDF_00927	CDS	gltP	Proton/glutamate-aspartate symporter
+EDHADIDF_00927	gene	gltP
+EDHADIDF_00928	CDS	rhaS	HTH-type transcriptional activator RhaS
+EDHADIDF_00928	gene	rhaS
+EDHADIDF_00929	CDS	mrgA	Metalloregulation DNA-binding stress protein
+EDHADIDF_00929	gene	mrgA
+EDHADIDF_00930	CDS	hypothetical protein
+EDHADIDF_00930	gene
+EDHADIDF_00931	CDS	hypothetical protein
+EDHADIDF_00931	gene
+EDHADIDF_00932	CDS	cstA	Carbon starvation protein A
+EDHADIDF_00932	gene	cstA
+EDHADIDF_00933	CDS	hypothetical protein
+EDHADIDF_00933	gene
+EDHADIDF_00934	CDS	hypothetical protein
+EDHADIDF_00934	gene
+EDHADIDF_00935	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+EDHADIDF_00935	gene	polC_4
+EDHADIDF_00936	CDS	hypothetical protein
+EDHADIDF_00936	gene
+EDHADIDF_00937	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+EDHADIDF_00937	gene	ybiH
+EDHADIDF_00938	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+EDHADIDF_00938	gene	hadI
+EDHADIDF_00939	CDS	hypothetical protein
+EDHADIDF_00939	gene
+EDHADIDF_00940	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+EDHADIDF_00940	gene	fas6
+EDHADIDF_00941	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+EDHADIDF_00941	gene	rplGB
+EDHADIDF_00942	CDS	rpsL	30S ribosomal protein S12
+EDHADIDF_00942	gene	rpsL
+EDHADIDF_00943	CDS	rpsG	30S ribosomal protein S7
+EDHADIDF_00943	gene	rpsG
+EDHADIDF_00944	CDS	fusA	Elongation factor G
+EDHADIDF_00944	gene	fusA
+EDHADIDF_00945	CDS	hypothetical protein
+EDHADIDF_00945	gene
+EDHADIDF_00946	CDS	hypothetical protein
+EDHADIDF_00946	gene
+EDHADIDF_00947	CDS	yvgN	1.1.1.-	Glyoxal reductase
+EDHADIDF_00947	gene	yvgN
+EDHADIDF_00948	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+EDHADIDF_00948	gene	bshA
+EDHADIDF_00949	CDS	pgaB_2	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+EDHADIDF_00949	gene	pgaB_2
+EDHADIDF_00950	CDS	hypothetical protein
+EDHADIDF_00950	gene
+EDHADIDF_00951	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+EDHADIDF_00951	gene	eptC_2
+EDHADIDF_00952	CDS	hypothetical protein
+EDHADIDF_00952	gene
+EDHADIDF_00953	CDS	hypothetical protein
+EDHADIDF_00953	gene
+EDHADIDF_00954	CDS	hypothetical protein
+EDHADIDF_00954	gene
+EDHADIDF_00955	CDS	spsI	Bifunctional IPC transferase and DIPP synthase
+EDHADIDF_00955	gene	spsI
+EDHADIDF_00956	CDS	hypothetical protein
+EDHADIDF_00956	gene
+EDHADIDF_00957	CDS	epsH_2	2.4.-.-	Putative glycosyltransferase EpsH
+EDHADIDF_00957	gene	epsH_2
+EDHADIDF_00958	CDS	hypothetical protein
+EDHADIDF_00958	gene
+EDHADIDF_00959	CDS	hypothetical protein
+EDHADIDF_00959	gene
+EDHADIDF_00960	CDS	hypothetical protein
+EDHADIDF_00960	gene
+EDHADIDF_00961	CDS	hypothetical protein
+EDHADIDF_00961	gene
+EDHADIDF_00962	CDS	hypothetical protein
+EDHADIDF_00962	gene
+EDHADIDF_00963	CDS	hypothetical protein
+EDHADIDF_00963	gene
+EDHADIDF_00964	CDS	polA	2.7.7.7	DNA polymerase I
+EDHADIDF_00964	gene	polA
+EDHADIDF_00965	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+EDHADIDF_00965	gene	coaE_1
+EDHADIDF_00966	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+EDHADIDF_00966	gene	slt
+EDHADIDF_00967	CDS	hypothetical protein
+EDHADIDF_00967	gene
+EDHADIDF_00968	CDS	rimP	Ribosome maturation factor RimP
+EDHADIDF_00968	gene	rimP
+EDHADIDF_00969	CDS	nusA	Transcription termination/antitermination protein NusA
+EDHADIDF_00969	gene	nusA
+EDHADIDF_00970	CDS	hypothetical protein
+EDHADIDF_00970	gene
+EDHADIDF_00971	CDS	rplGA	putative ribosomal protein YlxQ
+EDHADIDF_00971	gene	rplGA
+EDHADIDF_00972	CDS	infB	Translation initiation factor IF-2
+EDHADIDF_00972	gene	infB
+EDHADIDF_00973	CDS	rbfA	Ribosome-binding factor A
+EDHADIDF_00973	gene	rbfA
+EDHADIDF_00974	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+EDHADIDF_00974	gene	nrnA
+EDHADIDF_00975	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+EDHADIDF_00975	gene	truB
+EDHADIDF_00976	CDS	ribF	Riboflavin biosynthesis protein RibF
+EDHADIDF_00976	gene	ribF
+EDHADIDF_00977	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+EDHADIDF_00977	gene	lysN
+EDHADIDF_00978	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+EDHADIDF_00978	gene	ghrB
+EDHADIDF_00979	CDS	hypothetical protein
+EDHADIDF_00979	gene
+EDHADIDF_00980	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+EDHADIDF_00980	gene	bacC
+EDHADIDF_00981	CDS	hypothetical protein
+EDHADIDF_00981	gene
+EDHADIDF_00982	tRNA	tRNA-Arg(cct)
+EDHADIDF_00982	gene
+EDHADIDF_00983	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+EDHADIDF_00983	gene	aroB
+EDHADIDF_00984	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+EDHADIDF_00984	gene	tyrA
+EDHADIDF_00985	CDS	trkA	Trk system potassium uptake protein TrkA
+EDHADIDF_00985	gene	trkA
+EDHADIDF_00986	CDS	trkH	Trk system potassium uptake protein TrkH
+EDHADIDF_00986	gene	trkH
+EDHADIDF_00987	CDS	htpX	3.4.24.-	Protease HtpX
+EDHADIDF_00987	gene	htpX
+EDHADIDF_00988	CDS	hypothetical protein
+EDHADIDF_00988	gene
+EDHADIDF_00989	CDS	hypothetical protein
+EDHADIDF_00989	gene
+EDHADIDF_00990	CDS	hypothetical protein
+EDHADIDF_00990	gene
+EDHADIDF_00991	CDS	perR_2	Peroxide operon regulator
+EDHADIDF_00991	gene	perR_2
+EDHADIDF_00992	CDS	hypothetical protein
+EDHADIDF_00992	gene
+EDHADIDF_00993	CDS	hypothetical protein
+EDHADIDF_00993	gene
+EDHADIDF_00994	CDS	hypothetical protein
+EDHADIDF_00994	gene
+EDHADIDF_00995	CDS	hypothetical protein
+EDHADIDF_00995	gene
+EDHADIDF_00996	CDS	hypothetical protein
+EDHADIDF_00996	gene
+EDHADIDF_00997	CDS	hypothetical protein
+EDHADIDF_00997	gene
+EDHADIDF_00998	CDS	hypothetical protein
+EDHADIDF_00998	gene
+EDHADIDF_00999	CDS	hypothetical protein
+EDHADIDF_00999	gene
+EDHADIDF_01000	CDS	patA	2.3.1.-	Peptidoglycan O-acetyltransferase
+EDHADIDF_01000	gene	patA
+EDHADIDF_01001	CDS	hmuV	3.6.3.-	Hemin import ATP-binding protein HmuV
+EDHADIDF_01001	gene	hmuV
+EDHADIDF_01002	CDS	hypothetical protein
+EDHADIDF_01002	gene
+EDHADIDF_01003	CDS	hypothetical protein
+EDHADIDF_01003	gene
+EDHADIDF_01004	CDS	hypothetical protein
+EDHADIDF_01004	gene
+EDHADIDF_01005	CDS	hypothetical protein
+EDHADIDF_01005	gene
+EDHADIDF_01006	CDS	hypothetical protein
+EDHADIDF_01006	gene
+EDHADIDF_01007	CDS	hypothetical protein
+EDHADIDF_01007	gene
+EDHADIDF_01008	CDS	pyrG	6.3.4.2	CTP synthase
+EDHADIDF_01008	gene	pyrG
+EDHADIDF_01009	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+EDHADIDF_01009	gene	argS
+EDHADIDF_01010	CDS	hypothetical protein
+EDHADIDF_01010	gene
+EDHADIDF_01011	CDS	zupT	Zinc transporter ZupT
+EDHADIDF_01011	gene	zupT
+EDHADIDF_01012	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+EDHADIDF_01012	gene	esiB_2
+EDHADIDF_01013	CDS	upaG	Autotransporter adhesin UpaG
+EDHADIDF_01013	gene	upaG
+EDHADIDF_01014	CDS	hypothetical protein
+EDHADIDF_01014	gene
+EDHADIDF_01015	CDS	tuf	Elongation factor Tu
+EDHADIDF_01015	gene	tuf
+EDHADIDF_01016	CDS	hypothetical protein
+EDHADIDF_01016	gene
+EDHADIDF_01017	CDS	hmuU_2	Hemin transport system permease protein HmuU
+EDHADIDF_01017	gene	hmuU_2
+EDHADIDF_01018	CDS	fepC_2	Ferric enterobactin transport ATP-binding protein FepC
+EDHADIDF_01018	gene	fepC_2
+EDHADIDF_01019	CDS	cirA_4	Colicin I receptor
+EDHADIDF_01019	gene	cirA_4
+EDHADIDF_01020	CDS	hypothetical protein
+EDHADIDF_01020	gene
+EDHADIDF_01021	CDS	cirA_5	Colicin I receptor
+EDHADIDF_01021	gene	cirA_5
+EDHADIDF_01022	CDS	hypothetical protein
+EDHADIDF_01022	gene
+EDHADIDF_01023	CDS	hypothetical protein
+EDHADIDF_01023	gene
+EDHADIDF_01024	CDS	rnjA	3.1.-.-	Ribonuclease J1
+EDHADIDF_01024	gene	rnjA
+EDHADIDF_01025	CDS	hypothetical protein
+EDHADIDF_01025	gene
+EDHADIDF_01026	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+EDHADIDF_01026	gene	gdpP
+EDHADIDF_01027	CDS	rplI	50S ribosomal protein L9
+EDHADIDF_01027	gene	rplI
+EDHADIDF_01028	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+EDHADIDF_01028	gene	bioW
+EDHADIDF_01029	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+EDHADIDF_01029	gene	ddpA_2
+EDHADIDF_01030	CDS	gsiD	Glutathione transport system permease protein GsiD
+EDHADIDF_01030	gene	gsiD
+EDHADIDF_01031	CDS	gsiC	Glutathione transport system permease protein GsiC
+EDHADIDF_01031	gene	gsiC
+EDHADIDF_01032	CDS	hypothetical protein
+EDHADIDF_01032	gene
+EDHADIDF_01033	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+EDHADIDF_01033	gene	livF
+EDHADIDF_01034	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+EDHADIDF_01034	gene	opuBA_2
+EDHADIDF_01035	CDS	hypothetical protein
+EDHADIDF_01035	gene
+EDHADIDF_01036	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+EDHADIDF_01036	gene	livH
+EDHADIDF_01037	CDS	guaB	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+EDHADIDF_01037	gene	guaB
+EDHADIDF_01038	CDS	slpA_3	S-layer protein SlpA
+EDHADIDF_01038	gene	slpA_3
+EDHADIDF_01039	CDS	slpA_4	S-layer protein SlpA
+EDHADIDF_01039	gene	slpA_4
+EDHADIDF_01040	CDS	hypothetical protein
+EDHADIDF_01040	gene
+EDHADIDF_01041	CDS	greA	Transcription elongation factor GreA
+EDHADIDF_01041	gene	greA
+EDHADIDF_01042	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+EDHADIDF_01042	gene	lysS
+EDHADIDF_01043	CDS	hypothetical protein
+EDHADIDF_01043	gene
+EDHADIDF_01044	CDS	hypothetical protein
+EDHADIDF_01044	gene
+EDHADIDF_01045	CDS	hypothetical protein
+EDHADIDF_01045	gene
+EDHADIDF_01046	CDS	S-adenosyl-L-methionine-binding protein
+EDHADIDF_01046	gene
+EDHADIDF_01047	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+EDHADIDF_01047	gene	apeB
+EDHADIDF_01048	CDS	hypothetical protein
+EDHADIDF_01048	gene
+EDHADIDF_01049	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+EDHADIDF_01049	gene	truA_2
+EDHADIDF_01050	CDS	yidA	3.1.3.23	Sugar phosphatase YidA
+EDHADIDF_01050	gene	yidA
+EDHADIDF_01051	CDS	yvcJ	Nucleotide-binding protein YvcJ
+EDHADIDF_01051	gene	yvcJ
+EDHADIDF_01052	CDS	Gluconeogenesis factor
+EDHADIDF_01052	gene
+EDHADIDF_01053	CDS	whiA	Putative sporulation transcription regulator WhiA
+EDHADIDF_01053	gene	whiA
+EDHADIDF_01054	CDS	hypothetical protein
+EDHADIDF_01054	gene
+EDHADIDF_01055	CDS	hypothetical protein
+EDHADIDF_01055	gene
+EDHADIDF_01056	tRNA	tRNA-Thr(tgt)
+EDHADIDF_01056	gene
+EDHADIDF_01057	tRNA	tRNA-Tyr(gta)
+EDHADIDF_01057	gene
+EDHADIDF_01058	tRNA	tRNA-Met(cat)
+EDHADIDF_01058	gene
+EDHADIDF_01059	tRNA	tRNA-Thr(ggt)
+EDHADIDF_01059	gene
+EDHADIDF_01060	tRNA	tRNA-Met(cat)
+EDHADIDF_01060	gene
+EDHADIDF_01061	CDS	epsH_3	2.4.-.-	Putative glycosyltransferase EpsH
+EDHADIDF_01061	gene	epsH_3
+EDHADIDF_01062	CDS	hypothetical protein
+EDHADIDF_01062	gene
+EDHADIDF_01063	CDS	sepF_1	Cell division protein SepF
+EDHADIDF_01063	gene	sepF_1
+EDHADIDF_01064	CDS	sepF_2	Cell division protein SepF
+EDHADIDF_01064	gene	sepF_2
+EDHADIDF_01065	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+EDHADIDF_01065	gene	proC
+EDHADIDF_01066	CDS	hypothetical protein
+EDHADIDF_01066	gene
+EDHADIDF_01067	CDS	divIVA	Septum site-determining protein DivIVA
+EDHADIDF_01067	gene	divIVA
+EDHADIDF_01068	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+EDHADIDF_01068	gene	rebM
+EDHADIDF_01069	CDS	argG	6.3.4.5	Argininosuccinate synthase
+EDHADIDF_01069	gene	argG
+EDHADIDF_01070	CDS	argH	4.3.2.1	Argininosuccinate lyase
+EDHADIDF_01070	gene	argH
+EDHADIDF_01071	CDS	3.5.1.111	2-oxoglutaramate amidase
+EDHADIDF_01071	gene
+EDHADIDF_01072	CDS	hypothetical protein
+EDHADIDF_01072	gene
+EDHADIDF_01073	CDS	hypothetical protein
+EDHADIDF_01073	gene
+EDHADIDF_01074	CDS	hypothetical protein
+EDHADIDF_01074	gene
+EDHADIDF_01075	CDS	hypothetical protein
+EDHADIDF_01075	gene
+EDHADIDF_01076	CDS	hypothetical protein
+EDHADIDF_01076	gene
+EDHADIDF_01077	CDS	hypothetical protein
+EDHADIDF_01077	gene
+EDHADIDF_01078	CDS	hypothetical protein
+EDHADIDF_01078	gene
+EDHADIDF_01079	CDS	hypothetical protein
+EDHADIDF_01079	gene
+EDHADIDF_01080	CDS	hypothetical protein
+EDHADIDF_01080	gene
+EDHADIDF_01081	CDS	2.4.-.-	putative glycosyltransferase
+EDHADIDF_01081	gene
+EDHADIDF_01082	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+EDHADIDF_01082	gene	mtnW
+EDHADIDF_01083	CDS	hypothetical protein
+EDHADIDF_01083	gene
+EDHADIDF_01084	CDS	engB	putative GTP-binding protein EngB
+EDHADIDF_01084	gene	engB
+EDHADIDF_01085	CDS	lon1	3.4.21.53	Lon protease 1
+EDHADIDF_01085	gene	lon1
+EDHADIDF_01086	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+EDHADIDF_01086	gene	clpX
+EDHADIDF_01087	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+EDHADIDF_01087	gene	clpP
+EDHADIDF_01088	CDS	tig	5.2.1.8	Trigger factor
+EDHADIDF_01088	gene	tig
+EDHADIDF_01089	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+EDHADIDF_01089	gene	bioF
+EDHADIDF_01090	CDS	hypothetical protein
+EDHADIDF_01090	gene
+EDHADIDF_01091	CDS	hypothetical protein
+EDHADIDF_01091	gene
+EDHADIDF_01092	CDS	lon2	3.4.21.53	Lon protease 2
+EDHADIDF_01092	gene	lon2
+EDHADIDF_01093	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+EDHADIDF_01093	gene	dnaC
+EDHADIDF_01094	CDS	hypothetical protein
+EDHADIDF_01094	gene
+EDHADIDF_01095	CDS	Virulence protein
+EDHADIDF_01095	gene
+EDHADIDF_01096	CDS	hypothetical protein
+EDHADIDF_01096	gene
+EDHADIDF_01097	CDS	hypothetical protein
+EDHADIDF_01097	gene
+EDHADIDF_01098	CDS	putative transporter
+EDHADIDF_01098	gene
+EDHADIDF_01099	CDS	hypothetical protein
+EDHADIDF_01099	gene
+EDHADIDF_01100	CDS	hypothetical protein
+EDHADIDF_01100	gene
+EDHADIDF_01101	CDS	hypothetical protein
+EDHADIDF_01101	gene
+EDHADIDF_01102	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+EDHADIDF_01102	gene	sdcS_1
+EDHADIDF_01103	CDS	omp-alpha	Outer membrane protein alpha
+EDHADIDF_01103	gene	omp-alpha
+EDHADIDF_01104	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+EDHADIDF_01104	gene	xpt
+EDHADIDF_01105	CDS	xanQ	Xanthine permease XanQ
+EDHADIDF_01105	gene	xanQ
+EDHADIDF_01106	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+EDHADIDF_01106	gene	abgB
+EDHADIDF_01107	CDS	hypothetical protein
+EDHADIDF_01107	gene
+EDHADIDF_01108	CDS	hypothetical protein
+EDHADIDF_01108	gene
+EDHADIDF_01109	CDS	cirA_6	Colicin I receptor
+EDHADIDF_01109	gene	cirA_6
+EDHADIDF_01110	CDS	hypothetical protein
+EDHADIDF_01110	gene
+EDHADIDF_01111	CDS	futA1_3	Iron uptake protein A1
+EDHADIDF_01111	gene	futA1_3
+EDHADIDF_01112	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+EDHADIDF_01112	gene	potA_3
+EDHADIDF_01113	CDS	hypothetical protein
+EDHADIDF_01113	gene
+EDHADIDF_01114	CDS	phoR	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+EDHADIDF_01114	gene	phoR
+EDHADIDF_01115	CDS	hypothetical protein
+EDHADIDF_01115	gene
+EDHADIDF_01116	CDS	hypothetical protein
+EDHADIDF_01116	gene
+EDHADIDF_01117	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+EDHADIDF_01117	gene	yheS
+EDHADIDF_01118	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+EDHADIDF_01118	gene	pilQ
+EDHADIDF_01119	CDS	hypothetical protein
+EDHADIDF_01119	gene
+EDHADIDF_01120	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+EDHADIDF_01120	gene	pgi
+EDHADIDF_01121	CDS	lptD_2	LPS-assembly protein LptD
+EDHADIDF_01121	gene	lptD_2
+EDHADIDF_01122	CDS	hypothetical protein
+EDHADIDF_01122	gene
+EDHADIDF_01123	CDS	hypothetical protein
+EDHADIDF_01123	gene
+EDHADIDF_01124	CDS	alsT_5	Amino-acid carrier protein AlsT
+EDHADIDF_01124	gene	alsT_5
+EDHADIDF_01125	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+EDHADIDF_01125	gene	sdcS_2
+EDHADIDF_01126	CDS	hypothetical protein
+EDHADIDF_01126	gene
+EDHADIDF_01127	CDS	hypothetical protein
+EDHADIDF_01127	gene
+EDHADIDF_01128	CDS	cynR	HTH-type transcriptional regulator CynR
+EDHADIDF_01128	gene	cynR
+EDHADIDF_01129	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+EDHADIDF_01129	gene	dgt
+EDHADIDF_01130	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+EDHADIDF_01130	gene	menH
+EDHADIDF_01131	CDS	tetA	Tetracycline resistance protein, class B
+EDHADIDF_01131	gene	tetA
+EDHADIDF_01132	CDS	hypothetical protein
+EDHADIDF_01132	gene
+EDHADIDF_01133	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+EDHADIDF_01133	gene	aldA
+EDHADIDF_01134	CDS	hypothetical protein
+EDHADIDF_01134	gene
+EDHADIDF_01135	CDS	hypothetical protein
+EDHADIDF_01135	gene
+EDHADIDF_01136	CDS	mdtN	Multidrug resistance protein MdtN
+EDHADIDF_01136	gene	mdtN
+EDHADIDF_01137	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+EDHADIDF_01137	gene	ybhF
+EDHADIDF_01138	CDS	ybhS	Inner membrane transport permease YbhS
+EDHADIDF_01138	gene	ybhS
+EDHADIDF_01139	CDS	ybhR	Inner membrane transport permease YbhR
+EDHADIDF_01139	gene	ybhR
+EDHADIDF_01140	CDS	yttP	putative HTH-type transcriptional regulator YttP
+EDHADIDF_01140	gene	yttP
+EDHADIDF_01141	CDS	hypothetical protein
+EDHADIDF_01141	gene
+EDHADIDF_01142	CDS	hypothetical protein
+EDHADIDF_01142	gene
+EDHADIDF_01143	CDS	hypothetical protein
+EDHADIDF_01143	gene
+EDHADIDF_01144	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+EDHADIDF_01144	gene	tatD
+EDHADIDF_01145	CDS	hypothetical protein
+EDHADIDF_01145	gene
+EDHADIDF_01146	CDS	hypothetical protein
+EDHADIDF_01146	gene
+EDHADIDF_01147	CDS	potE_2	Putrescine transporter PotE
+EDHADIDF_01147	gene	potE_2
+EDHADIDF_01148	CDS	hypothetical protein
+EDHADIDF_01148	gene
+EDHADIDF_01149	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+EDHADIDF_01149	gene	upp
+EDHADIDF_01150	CDS	hypothetical protein
+EDHADIDF_01150	gene
+EDHADIDF_01151	CDS	typA	GTP-binding protein TypA/BipA
+EDHADIDF_01151	gene	typA
+EDHADIDF_01152	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+EDHADIDF_01152	gene	teaD
+EDHADIDF_01153	CDS	Putative universal stress protein
+EDHADIDF_01153	gene
+EDHADIDF_01154	CDS	Putative universal stress protein
+EDHADIDF_01154	gene
+EDHADIDF_01155	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+EDHADIDF_01155	gene	cnrA
+EDHADIDF_01156	CDS	mdtE	Multidrug resistance protein MdtE
+EDHADIDF_01156	gene	mdtE
+EDHADIDF_01157	CDS	hypothetical protein
+EDHADIDF_01157	gene
+EDHADIDF_01158	CDS	btuB_4	Vitamin B12 transporter BtuB
+EDHADIDF_01158	gene	btuB_4
+EDHADIDF_01159	CDS	pfeA	Ferric enterobactin receptor
+EDHADIDF_01159	gene	pfeA
+EDHADIDF_01160	CDS	hypothetical protein
+EDHADIDF_01160	gene
+EDHADIDF_01161	CDS	hypothetical protein
+EDHADIDF_01161	gene
+EDHADIDF_01162	CDS	hypothetical protein
+EDHADIDF_01162	gene
+EDHADIDF_01163	tRNA	tRNA-Leu(tag)
+EDHADIDF_01163	gene
+EDHADIDF_01164	CDS	mscL	Large-conductance mechanosensitive channel
+EDHADIDF_01164	gene	mscL
+EDHADIDF_01165	CDS	hypothetical protein
+EDHADIDF_01165	gene
+EDHADIDF_01166	CDS	hypothetical protein
+EDHADIDF_01166	gene
+EDHADIDF_01167	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+EDHADIDF_01167	gene	ulaF
+EDHADIDF_01168	CDS	yadA	Adhesin YadA
+EDHADIDF_01168	gene	yadA
+EDHADIDF_01169	CDS	hypothetical protein
+EDHADIDF_01169	gene
+EDHADIDF_01170	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+EDHADIDF_01170	gene	siaM
+EDHADIDF_01171	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+EDHADIDF_01171	gene	apeA
+EDHADIDF_01172	CDS	hypothetical protein
+EDHADIDF_01172	gene
+EDHADIDF_01173	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+EDHADIDF_01173	gene	gcdB_1
+EDHADIDF_01174	CDS	hypothetical protein
+EDHADIDF_01174	gene
+EDHADIDF_01175	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+EDHADIDF_01175	gene	msrAB_1
+EDHADIDF_01176	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+EDHADIDF_01176	gene	msrAB_2
+EDHADIDF_01177	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+EDHADIDF_01177	gene	dsbD
+EDHADIDF_01178	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+EDHADIDF_01178	gene	gcdB_2
+EDHADIDF_01179	CDS	btuB_5	Vitamin B12 transporter BtuB
+EDHADIDF_01179	gene	btuB_5
+EDHADIDF_01180	CDS	hypothetical protein
+EDHADIDF_01180	gene
+EDHADIDF_01181	CDS	hypothetical protein
+EDHADIDF_01181	gene
+EDHADIDF_01182	CDS	18 kDa heat shock protein
+EDHADIDF_01182	gene
+EDHADIDF_01183	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+EDHADIDF_01183	gene	coaE_2
+EDHADIDF_01184	CDS	bioB	2.8.1.6	Biotin synthase
+EDHADIDF_01184	gene	bioB
+EDHADIDF_01185	tRNA	tRNA-Ala(ggc)
+EDHADIDF_01185	gene
+EDHADIDF_01186	CDS	hypothetical protein
+EDHADIDF_01186	gene
+EDHADIDF_01187	CDS	hypothetical protein
+EDHADIDF_01187	gene
+EDHADIDF_01188	CDS	cirA_7	Colicin I receptor
+EDHADIDF_01188	gene	cirA_7
+EDHADIDF_01189	CDS	hypothetical protein
+EDHADIDF_01189	gene
+EDHADIDF_01190	CDS	hypothetical protein
+EDHADIDF_01190	gene
+EDHADIDF_01191	CDS	hypothetical protein
+EDHADIDF_01191	gene
+EDHADIDF_01192	CDS	btuB_6	Vitamin B12 transporter BtuB
+EDHADIDF_01192	gene	btuB_6
+EDHADIDF_01193	CDS	hypothetical protein
+EDHADIDF_01193	gene
+EDHADIDF_01194	CDS	hypothetical protein
+EDHADIDF_01194	gene
+EDHADIDF_01195	CDS	exbB_2	Biopolymer transport protein ExbB
+EDHADIDF_01195	gene	exbB_2
+EDHADIDF_01196	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase
+EDHADIDF_01196	gene	purL
+EDHADIDF_01197	CDS	hypothetical protein
+EDHADIDF_01197	gene
+EDHADIDF_01198	CDS	hypothetical protein
+EDHADIDF_01198	gene
+EDHADIDF_01199	CDS	mntP	putative manganese efflux pump MntP
+EDHADIDF_01199	gene	mntP
+EDHADIDF_01200	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+EDHADIDF_01200	gene	mleN_2
+EDHADIDF_01201	CDS	hypothetical protein
+EDHADIDF_01201	gene
+EDHADIDF_01202	CDS	hypothetical protein
+EDHADIDF_01202	gene
+EDHADIDF_01203	CDS	hypothetical protein
+EDHADIDF_01203	gene
+EDHADIDF_01204	CDS	hypothetical protein
+EDHADIDF_01204	gene
+EDHADIDF_01205	CDS	gspE	Putative type II secretion system protein E
+EDHADIDF_01205	gene	gspE
+EDHADIDF_01206	CDS	pilT	Twitching mobility protein
+EDHADIDF_01206	gene	pilT
+EDHADIDF_01207	CDS	gspF	Putative type II secretion system protein F
+EDHADIDF_01207	gene	gspF
+EDHADIDF_01208	CDS	hypothetical protein
+EDHADIDF_01208	gene
+EDHADIDF_01209	CDS	pheA	P-protein
+EDHADIDF_01209	gene	pheA
+EDHADIDF_01210	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+EDHADIDF_01210	gene	metQ_2
+EDHADIDF_01211	CDS	hypothetical protein
+EDHADIDF_01211	gene
+EDHADIDF_01212	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+EDHADIDF_01212	gene	csoR_2
+EDHADIDF_01213	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+EDHADIDF_01213	gene	copA
+EDHADIDF_01214	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+EDHADIDF_01214	gene	fic
+EDHADIDF_01215	CDS	gltC_3	HTH-type transcriptional regulator GltC
+EDHADIDF_01215	gene	gltC_3
+EDHADIDF_01216	CDS	tal	2.2.1.2	Transaldolase
+EDHADIDF_01216	gene	tal
+EDHADIDF_01217	CDS	hypothetical protein
+EDHADIDF_01217	gene
+EDHADIDF_01218	CDS	hypothetical protein
+EDHADIDF_01218	gene
+EDHADIDF_01219	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+EDHADIDF_01219	gene	ileS
+EDHADIDF_01220	CDS	hypothetical protein
+EDHADIDF_01220	gene
+EDHADIDF_01221	CDS	nhhA	Autotransporter adhesin NhhA
+EDHADIDF_01221	gene	nhhA
+EDHADIDF_01222	CDS	hypothetical protein
+EDHADIDF_01222	gene
+EDHADIDF_01223	CDS	hypothetical protein
+EDHADIDF_01223	gene
+EDHADIDF_01224	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+EDHADIDF_01224	gene	cadA
+EDHADIDF_01225	CDS	hypothetical protein
+EDHADIDF_01225	gene
+EDHADIDF_01226	CDS	hypothetical protein
+EDHADIDF_01226	gene
+EDHADIDF_01227	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+EDHADIDF_01227	gene	korA
+EDHADIDF_01228	CDS	btuB_7	Vitamin B12 transporter BtuB
+EDHADIDF_01228	gene	btuB_7
+EDHADIDF_01229	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+EDHADIDF_01229	gene	oppF_2
+EDHADIDF_01230	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+EDHADIDF_01230	gene	oppD_2
+EDHADIDF_01231	CDS	Leu/Ile/Val-binding protein 
+EDHADIDF_01231	gene

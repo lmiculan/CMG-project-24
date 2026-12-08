@@ -1,0 +1,2575 @@
+locus_tag	ftype	gene	EC_number	product
+JNLDGHOO_00001	CDS	fusA	Elongation factor G
+JNLDGHOO_00001	gene	fusA
+JNLDGHOO_00002	CDS	rpsG	30S ribosomal protein S7
+JNLDGHOO_00002	gene	rpsG
+JNLDGHOO_00003	CDS	rpsL	30S ribosomal protein S12
+JNLDGHOO_00003	gene	rpsL
+JNLDGHOO_00004	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+JNLDGHOO_00004	gene	rplGB
+JNLDGHOO_00005	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+JNLDGHOO_00005	gene	fas6
+JNLDGHOO_00006	CDS	hypothetical protein
+JNLDGHOO_00006	gene
+JNLDGHOO_00007	CDS	hadI_1	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+JNLDGHOO_00007	gene	hadI_1
+JNLDGHOO_00008	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+JNLDGHOO_00008	gene	ybiH
+JNLDGHOO_00009	CDS	hypothetical protein
+JNLDGHOO_00009	gene
+JNLDGHOO_00010	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+JNLDGHOO_00010	gene	polC_1
+JNLDGHOO_00011	CDS	hypothetical protein
+JNLDGHOO_00011	gene
+JNLDGHOO_00012	CDS	hypothetical protein
+JNLDGHOO_00012	gene
+JNLDGHOO_00013	CDS	cstA	Carbon starvation protein A
+JNLDGHOO_00013	gene	cstA
+JNLDGHOO_00014	CDS	hypothetical protein
+JNLDGHOO_00014	gene
+JNLDGHOO_00015	CDS	hypothetical protein
+JNLDGHOO_00015	gene
+JNLDGHOO_00016	CDS	mrgA	Metalloregulation DNA-binding stress protein
+JNLDGHOO_00016	gene	mrgA
+JNLDGHOO_00017	CDS	melR	Melibiose operon regulatory protein
+JNLDGHOO_00017	gene	melR
+JNLDGHOO_00018	CDS	gltP	Proton/glutamate-aspartate symporter
+JNLDGHOO_00018	gene	gltP
+JNLDGHOO_00019	CDS	hypothetical protein
+JNLDGHOO_00019	gene
+JNLDGHOO_00020	CDS	alsT_1	Amino-acid carrier protein AlsT
+JNLDGHOO_00020	gene	alsT_1
+JNLDGHOO_00021	CDS	alsT_2	Amino-acid carrier protein AlsT
+JNLDGHOO_00021	gene	alsT_2
+JNLDGHOO_00022	CDS	hypothetical protein
+JNLDGHOO_00022	gene
+JNLDGHOO_00023	CDS	alsT_3	Amino-acid carrier protein AlsT
+JNLDGHOO_00023	gene	alsT_3
+JNLDGHOO_00024	CDS	ideR	Iron-dependent repressor IdeR
+JNLDGHOO_00024	gene	ideR
+JNLDGHOO_00025	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+JNLDGHOO_00025	gene	metQ_1
+JNLDGHOO_00026	CDS	hypothetical protein
+JNLDGHOO_00026	gene
+JNLDGHOO_00027	CDS	hypothetical protein
+JNLDGHOO_00027	gene
+JNLDGHOO_00028	CDS	hypothetical protein
+JNLDGHOO_00028	gene
+JNLDGHOO_00029	CDS	hypothetical protein
+JNLDGHOO_00029	gene
+JNLDGHOO_00030	CDS	hypothetical protein
+JNLDGHOO_00030	gene
+JNLDGHOO_00031	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+JNLDGHOO_00031	gene	rpoC
+JNLDGHOO_00032	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+JNLDGHOO_00032	gene	rpoB
+JNLDGHOO_00033	CDS	rd	1.-.-.-	Rubredoxin
+JNLDGHOO_00033	gene	rd
+JNLDGHOO_00034	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+JNLDGHOO_00034	gene	dfx
+JNLDGHOO_00035	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+JNLDGHOO_00035	gene	cfiB
+JNLDGHOO_00036	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+JNLDGHOO_00036	gene	ldhB_1
+JNLDGHOO_00037	CDS	hypothetical protein
+JNLDGHOO_00037	gene
+JNLDGHOO_00038	CDS	hypothetical protein
+JNLDGHOO_00038	gene
+JNLDGHOO_00039	CDS	hypothetical protein
+JNLDGHOO_00039	gene
+JNLDGHOO_00040	CDS	hypothetical protein
+JNLDGHOO_00040	gene
+JNLDGHOO_00041	CDS	ygaZ	Inner membrane protein YgaZ
+JNLDGHOO_00041	gene	ygaZ
+JNLDGHOO_00042	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+JNLDGHOO_00042	gene	rclA
+JNLDGHOO_00043	CDS	hypothetical protein
+JNLDGHOO_00043	gene
+JNLDGHOO_00044	CDS	hypothetical protein
+JNLDGHOO_00044	gene
+JNLDGHOO_00045	CDS	hypothetical protein
+JNLDGHOO_00045	gene
+JNLDGHOO_00046	CDS	hypothetical protein
+JNLDGHOO_00046	gene
+JNLDGHOO_00047	CDS	hypothetical protein
+JNLDGHOO_00047	gene
+JNLDGHOO_00048	CDS	hypothetical protein
+JNLDGHOO_00048	gene
+JNLDGHOO_00049	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+JNLDGHOO_00049	gene	yxeP
+JNLDGHOO_00050	CDS	yjiG	Inner membrane protein YjiG
+JNLDGHOO_00050	gene	yjiG
+JNLDGHOO_00051	CDS	hypothetical protein
+JNLDGHOO_00051	gene
+JNLDGHOO_00052	tRNA	tRNA-Gly(ccc)
+JNLDGHOO_00052	gene
+JNLDGHOO_00053	CDS	hypothetical protein
+JNLDGHOO_00053	gene
+JNLDGHOO_00054	CDS	haeIIIM	2.1.1.37	Modification methylase HaeIII
+JNLDGHOO_00054	gene	haeIIIM
+JNLDGHOO_00055	CDS	hypothetical protein
+JNLDGHOO_00055	gene
+JNLDGHOO_00056	CDS	bspRIM	2.1.1.37	Modification methylase BspRI
+JNLDGHOO_00056	gene	bspRIM
+JNLDGHOO_00057	CDS	vsr	3.1.-.-	Very short patch repair protein
+JNLDGHOO_00057	gene	vsr
+JNLDGHOO_00058	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+JNLDGHOO_00058	gene	purA
+JNLDGHOO_00059	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+JNLDGHOO_00059	gene	purB
+JNLDGHOO_00060	CDS	1.18.1.2	Ferredoxin--NADP reductase
+JNLDGHOO_00060	gene
+JNLDGHOO_00061	CDS	5.3.2.-	putative tautomerase
+JNLDGHOO_00061	gene
+JNLDGHOO_00062	CDS	mepA	Multidrug export protein MepA
+JNLDGHOO_00062	gene	mepA
+JNLDGHOO_00063	CDS	hypothetical protein
+JNLDGHOO_00063	gene
+JNLDGHOO_00064	CDS	hypothetical protein
+JNLDGHOO_00064	gene
+JNLDGHOO_00065	CDS	hypothetical protein
+JNLDGHOO_00065	gene
+JNLDGHOO_00066	CDS	hypothetical protein
+JNLDGHOO_00066	gene
+JNLDGHOO_00067	CDS	hopD2	3.1.3.48	Effector protein hopD2
+JNLDGHOO_00067	gene	hopD2
+JNLDGHOO_00068	CDS	hypothetical protein
+JNLDGHOO_00068	gene
+JNLDGHOO_00069	CDS	hypothetical protein
+JNLDGHOO_00069	gene
+JNLDGHOO_00070	CDS	hypothetical protein
+JNLDGHOO_00070	gene
+JNLDGHOO_00071	CDS	hypothetical protein
+JNLDGHOO_00071	gene
+JNLDGHOO_00072	CDS	hypothetical protein
+JNLDGHOO_00072	gene
+JNLDGHOO_00073	CDS	hypothetical protein
+JNLDGHOO_00073	gene
+JNLDGHOO_00074	CDS	hypothetical protein
+JNLDGHOO_00074	gene
+JNLDGHOO_00075	CDS	hypothetical protein
+JNLDGHOO_00075	gene
+JNLDGHOO_00076	CDS	rep	3.6.4.12	ATP-dependent DNA helicase Rep
+JNLDGHOO_00076	gene	rep
+JNLDGHOO_00077	CDS	hypothetical protein
+JNLDGHOO_00077	gene
+JNLDGHOO_00078	CDS	rlmCD_1	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+JNLDGHOO_00078	gene	rlmCD_1
+JNLDGHOO_00079	CDS	hypothetical protein
+JNLDGHOO_00079	gene
+JNLDGHOO_00080	CDS	hypothetical protein
+JNLDGHOO_00080	gene
+JNLDGHOO_00081	CDS	rlmCD_2	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+JNLDGHOO_00081	gene	rlmCD_2
+JNLDGHOO_00082	CDS	hypothetical protein
+JNLDGHOO_00082	gene
+JNLDGHOO_00083	CDS	hadI_2	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+JNLDGHOO_00083	gene	hadI_2
+JNLDGHOO_00084	CDS	fcuA_1	Ferrichrome receptor FcuA
+JNLDGHOO_00084	gene	fcuA_1
+JNLDGHOO_00085	CDS	hypothetical protein
+JNLDGHOO_00085	gene
+JNLDGHOO_00086	CDS	hypothetical protein
+JNLDGHOO_00086	gene
+JNLDGHOO_00087	CDS	hypothetical protein
+JNLDGHOO_00087	gene
+JNLDGHOO_00088	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+JNLDGHOO_00088	gene	yfbR
+JNLDGHOO_00089	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+JNLDGHOO_00089	gene	thiD
+JNLDGHOO_00090	CDS	hypothetical protein
+JNLDGHOO_00090	gene
+JNLDGHOO_00091	CDS	hypothetical protein
+JNLDGHOO_00091	gene
+JNLDGHOO_00092	CDS	hypothetical protein
+JNLDGHOO_00092	gene
+JNLDGHOO_00093	CDS	Putative universal stress protein
+JNLDGHOO_00093	gene
+JNLDGHOO_00094	CDS	rnj	3.1.-.-	Ribonuclease J
+JNLDGHOO_00094	gene	rnj
+JNLDGHOO_00095	CDS	hypothetical protein
+JNLDGHOO_00095	gene
+JNLDGHOO_00096	CDS	hypothetical protein
+JNLDGHOO_00096	gene
+JNLDGHOO_00097	CDS	hypothetical protein
+JNLDGHOO_00097	gene
+JNLDGHOO_00098	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+JNLDGHOO_00098	gene	folE
+JNLDGHOO_00099	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+JNLDGHOO_00099	gene	queE
+JNLDGHOO_00100	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+JNLDGHOO_00100	gene	queD
+JNLDGHOO_00101	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+JNLDGHOO_00101	gene	queC
+JNLDGHOO_00102	CDS	hypothetical protein
+JNLDGHOO_00102	gene
+JNLDGHOO_00103	tRNA	tRNA-Ala(cgc)
+JNLDGHOO_00103	gene
+JNLDGHOO_00104	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+JNLDGHOO_00104	gene	metQ_2
+JNLDGHOO_00105	CDS	pheA	P-protein
+JNLDGHOO_00105	gene	pheA
+JNLDGHOO_00106	CDS	hypothetical protein
+JNLDGHOO_00106	gene
+JNLDGHOO_00107	CDS	gspF	Putative type II secretion system protein F
+JNLDGHOO_00107	gene	gspF
+JNLDGHOO_00108	CDS	pilT	Twitching mobility protein
+JNLDGHOO_00108	gene	pilT
+JNLDGHOO_00109	CDS	gspE	Putative type II secretion system protein E
+JNLDGHOO_00109	gene	gspE
+JNLDGHOO_00110	CDS	hypothetical protein
+JNLDGHOO_00110	gene
+JNLDGHOO_00111	CDS	hypothetical protein
+JNLDGHOO_00111	gene
+JNLDGHOO_00112	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+JNLDGHOO_00112	gene	yfkJ
+JNLDGHOO_00113	CDS	fliU	Flagellar biosynthetic protein FliU
+JNLDGHOO_00113	gene	fliU
+JNLDGHOO_00114	CDS	hypothetical protein
+JNLDGHOO_00114	gene
+JNLDGHOO_00115	CDS	hypothetical protein
+JNLDGHOO_00115	gene
+JNLDGHOO_00116	CDS	hypothetical protein
+JNLDGHOO_00116	gene
+JNLDGHOO_00117	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+JNLDGHOO_00117	gene	pncB2
+JNLDGHOO_00118	CDS	hypothetical protein
+JNLDGHOO_00118	gene
+JNLDGHOO_00119	CDS	hypothetical protein
+JNLDGHOO_00119	gene
+JNLDGHOO_00120	CDS	ydcP	3.4.-.-	putative protease YdcP
+JNLDGHOO_00120	gene	ydcP
+JNLDGHOO_00121	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+JNLDGHOO_00121	gene	yfiC
+JNLDGHOO_00122	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+JNLDGHOO_00122	gene	mltG
+JNLDGHOO_00123	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+JNLDGHOO_00123	gene	flK
+JNLDGHOO_00124	CDS	hypothetical protein
+JNLDGHOO_00124	gene
+JNLDGHOO_00125	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+JNLDGHOO_00125	gene	pbuO
+JNLDGHOO_00126	CDS	hypothetical protein
+JNLDGHOO_00126	gene
+JNLDGHOO_00127	CDS	hypothetical protein
+JNLDGHOO_00127	gene
+JNLDGHOO_00128	CDS	hypothetical protein
+JNLDGHOO_00128	gene
+JNLDGHOO_00129	CDS	hypothetical protein
+JNLDGHOO_00129	gene
+JNLDGHOO_00130	tRNA	tRNA-Leu(tag)
+JNLDGHOO_00130	gene
+JNLDGHOO_00131	CDS	mscL	Large-conductance mechanosensitive channel
+JNLDGHOO_00131	gene	mscL
+JNLDGHOO_00132	CDS	hypothetical protein
+JNLDGHOO_00132	gene
+JNLDGHOO_00133	CDS	hypothetical protein
+JNLDGHOO_00133	gene
+JNLDGHOO_00134	CDS	hypothetical protein
+JNLDGHOO_00134	gene
+JNLDGHOO_00135	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+JNLDGHOO_00135	gene	ulaF
+JNLDGHOO_00136	CDS	hypothetical protein
+JNLDGHOO_00136	gene
+JNLDGHOO_00137	CDS	hypothetical protein
+JNLDGHOO_00137	gene
+JNLDGHOO_00138	CDS	hypothetical protein
+JNLDGHOO_00138	gene
+JNLDGHOO_00139	CDS	hypothetical protein
+JNLDGHOO_00139	gene
+JNLDGHOO_00140	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+JNLDGHOO_00140	gene	potA_1
+JNLDGHOO_00141	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+JNLDGHOO_00141	gene	potB
+JNLDGHOO_00142	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+JNLDGHOO_00142	gene	ydcV
+JNLDGHOO_00143	CDS	inhA	4.2.1.103	Isonitrile hydratase
+JNLDGHOO_00143	gene	inhA
+JNLDGHOO_00144	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+JNLDGHOO_00144	gene	potD
+JNLDGHOO_00145	CDS	hypothetical protein
+JNLDGHOO_00145	gene
+JNLDGHOO_00146	CDS	btuB_1	Vitamin B12 transporter BtuB
+JNLDGHOO_00146	gene	btuB_1
+JNLDGHOO_00147	CDS	hypothetical protein
+JNLDGHOO_00147	gene
+JNLDGHOO_00148	CDS	uraA	Uracil permease
+JNLDGHOO_00148	gene	uraA
+JNLDGHOO_00149	CDS	hypothetical protein
+JNLDGHOO_00149	gene
+JNLDGHOO_00150	CDS	hypothetical protein
+JNLDGHOO_00150	gene
+JNLDGHOO_00151	CDS	hypothetical protein
+JNLDGHOO_00151	gene
+JNLDGHOO_00152	CDS	hypothetical protein
+JNLDGHOO_00152	gene
+JNLDGHOO_00153	CDS	yfiY	putative siderophore-binding lipoprotein YfiY
+JNLDGHOO_00153	gene	yfiY
+JNLDGHOO_00154	CDS	hypothetical protein
+JNLDGHOO_00154	gene
+JNLDGHOO_00155	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+JNLDGHOO_00155	gene	corC_1
+JNLDGHOO_00156	CDS	acrR	HTH-type transcriptional regulator AcrR
+JNLDGHOO_00156	gene	acrR
+JNLDGHOO_00157	CDS	hypothetical protein
+JNLDGHOO_00157	gene
+JNLDGHOO_00158	CDS	hypothetical protein
+JNLDGHOO_00158	gene
+JNLDGHOO_00159	CDS	nfrA2_1	1.5.1.39	FMN reductase [NAD(P)H]
+JNLDGHOO_00159	gene	nfrA2_1
+JNLDGHOO_00160	CDS	orr	5.1.1.12	Ornithine racemase
+JNLDGHOO_00160	gene	orr
+JNLDGHOO_00161	CDS	alsT_4	Amino-acid carrier protein AlsT
+JNLDGHOO_00161	gene	alsT_4
+JNLDGHOO_00162	CDS	yigZ	IMPACT family member YigZ
+JNLDGHOO_00162	gene	yigZ
+JNLDGHOO_00163	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+JNLDGHOO_00163	gene	esiB_1
+JNLDGHOO_00164	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+JNLDGHOO_00164	gene	korB
+JNLDGHOO_00165	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+JNLDGHOO_00165	gene	korA
+JNLDGHOO_00166	CDS	omp-alpha_1	Outer membrane protein alpha
+JNLDGHOO_00166	gene	omp-alpha_1
+JNLDGHOO_00167	CDS	ftsY	Signal recognition particle receptor FtsY
+JNLDGHOO_00167	gene	ftsY
+JNLDGHOO_00168	CDS	smc_1	Chromosome partition protein Smc
+JNLDGHOO_00168	gene	smc_1
+JNLDGHOO_00169	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+JNLDGHOO_00169	gene	ogt
+JNLDGHOO_00170	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+JNLDGHOO_00170	gene
+JNLDGHOO_00171	CDS	mexA	Multidrug resistance protein MexA
+JNLDGHOO_00171	gene	mexA
+JNLDGHOO_00172	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+JNLDGHOO_00172	gene	fprA1
+JNLDGHOO_00173	CDS	hypothetical protein
+JNLDGHOO_00173	gene
+JNLDGHOO_00174	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+JNLDGHOO_00174	gene	mleN_1
+JNLDGHOO_00175	CDS	hypothetical protein
+JNLDGHOO_00175	gene
+JNLDGHOO_00176	CDS	hypothetical protein
+JNLDGHOO_00176	gene
+JNLDGHOO_00177	CDS	hypothetical protein
+JNLDGHOO_00177	gene
+JNLDGHOO_00178	CDS	hypothetical protein
+JNLDGHOO_00178	gene
+JNLDGHOO_00179	CDS	hypothetical protein
+JNLDGHOO_00179	gene
+JNLDGHOO_00180	CDS	hypothetical protein
+JNLDGHOO_00180	gene
+JNLDGHOO_00181	CDS	appA	Oligopeptide-binding protein AppA
+JNLDGHOO_00181	gene	appA
+JNLDGHOO_00182	CDS	dppB	Dipeptide transport system permease protein DppB
+JNLDGHOO_00182	gene	dppB
+JNLDGHOO_00183	CDS	oppC	Oligopeptide transport system permease protein OppC
+JNLDGHOO_00183	gene	oppC
+JNLDGHOO_00184	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+JNLDGHOO_00184	gene	oppD_1
+JNLDGHOO_00185	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+JNLDGHOO_00185	gene	nikE
+JNLDGHOO_00186	CDS	regX3	Sensory transduction protein regX3
+JNLDGHOO_00186	gene	regX3
+JNLDGHOO_00187	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+JNLDGHOO_00187	gene	rsuA
+JNLDGHOO_00188	CDS	artP_1	Arginine-binding extracellular protein ArtP
+JNLDGHOO_00188	gene	artP_1
+JNLDGHOO_00189	CDS	fliY_1	L-cystine-binding protein FliY
+JNLDGHOO_00189	gene	fliY_1
+JNLDGHOO_00190	CDS	glnP_1	Glutamine transport system permease protein GlnP
+JNLDGHOO_00190	gene	glnP_1
+JNLDGHOO_00191	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+JNLDGHOO_00191	gene	glnQ_1
+JNLDGHOO_00192	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+JNLDGHOO_00192	gene	pgcA
+JNLDGHOO_00193	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+JNLDGHOO_00193	gene	galE
+JNLDGHOO_00194	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+JNLDGHOO_00194	gene	gtaB
+JNLDGHOO_00195	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+JNLDGHOO_00195	gene	ugtP
+JNLDGHOO_00196	CDS	hypothetical protein
+JNLDGHOO_00196	gene
+JNLDGHOO_00197	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+JNLDGHOO_00197	gene	purF_1
+JNLDGHOO_00198	CDS	hypothetical protein
+JNLDGHOO_00198	gene
+JNLDGHOO_00199	CDS	hypothetical protein
+JNLDGHOO_00199	gene
+JNLDGHOO_00200	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+JNLDGHOO_00200	gene	hemL
+JNLDGHOO_00201	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+JNLDGHOO_00201	gene	hemB
+JNLDGHOO_00202	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+JNLDGHOO_00202	gene	nasF
+JNLDGHOO_00203	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+JNLDGHOO_00203	gene	hemC
+JNLDGHOO_00204	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+JNLDGHOO_00204	gene	hemA
+JNLDGHOO_00205	CDS	cysG	Siroheme synthase
+JNLDGHOO_00205	gene	cysG
+JNLDGHOO_00206	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+JNLDGHOO_00206	gene	csoR_1
+JNLDGHOO_00207	CDS	rnhB	3.1.26.4	Ribonuclease HII
+JNLDGHOO_00207	gene	rnhB
+JNLDGHOO_00208	CDS	rbgA	Ribosome biogenesis GTPase A
+JNLDGHOO_00208	gene	rbgA
+JNLDGHOO_00209	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+JNLDGHOO_00209	gene	pitA
+JNLDGHOO_00210	CDS	hypothetical protein
+JNLDGHOO_00210	gene
+JNLDGHOO_00211	CDS	rbr	Rubrerythrin
+JNLDGHOO_00211	gene	rbr
+JNLDGHOO_00212	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+JNLDGHOO_00212	gene	fpgS
+JNLDGHOO_00213	CDS	valS	6.1.1.9	Valine--tRNA ligase
+JNLDGHOO_00213	gene	valS
+JNLDGHOO_00214	CDS	ydjZ	TVP38/TMEM64 family inner membrane protein YdjZ
+JNLDGHOO_00214	gene	ydjZ
+JNLDGHOO_00215	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+JNLDGHOO_00215	gene	btuR
+JNLDGHOO_00216	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+JNLDGHOO_00216	gene	menI
+JNLDGHOO_00217	CDS	rnc	3.1.26.3	Ribonuclease 3
+JNLDGHOO_00217	gene	rnc
+JNLDGHOO_00218	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+JNLDGHOO_00218	gene	fabF
+JNLDGHOO_00219	CDS	acpP	Acyl carrier protein
+JNLDGHOO_00219	gene	acpP
+JNLDGHOO_00220	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+JNLDGHOO_00220	gene	fabG
+JNLDGHOO_00221	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+JNLDGHOO_00221	gene	fabD
+JNLDGHOO_00222	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+JNLDGHOO_00222	gene	fabH
+JNLDGHOO_00223	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+JNLDGHOO_00223	gene	plsX
+JNLDGHOO_00224	CDS	fapR	Transcription factor FapR
+JNLDGHOO_00224	gene	fapR
+JNLDGHOO_00225	CDS	hypothetical protein
+JNLDGHOO_00225	gene
+JNLDGHOO_00226	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+JNLDGHOO_00226	gene	pyrE_1
+JNLDGHOO_00227	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+JNLDGHOO_00227	gene	pyrF
+JNLDGHOO_00228	CDS	hypothetical protein
+JNLDGHOO_00228	gene
+JNLDGHOO_00229	CDS	hypothetical protein
+JNLDGHOO_00229	gene
+JNLDGHOO_00230	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+JNLDGHOO_00230	gene	pgaB
+JNLDGHOO_00231	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+JNLDGHOO_00231	gene	cwlC
+JNLDGHOO_00232	CDS	hypothetical protein
+JNLDGHOO_00232	gene
+JNLDGHOO_00233	CDS	smpB	SsrA-binding protein
+JNLDGHOO_00233	gene	smpB
+JNLDGHOO_00234	CDS	rnr	3.1.13.1	Ribonuclease R
+JNLDGHOO_00234	gene	rnr
+JNLDGHOO_00235	CDS	hypothetical protein
+JNLDGHOO_00235	gene
+JNLDGHOO_00236	CDS	secG	putative protein-export membrane protein SecG
+JNLDGHOO_00236	gene	secG
+JNLDGHOO_00237	CDS	hypothetical protein
+JNLDGHOO_00237	gene
+JNLDGHOO_00238	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+JNLDGHOO_00238	gene
+JNLDGHOO_00239	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+JNLDGHOO_00239	gene	mrnC
+JNLDGHOO_00240	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+JNLDGHOO_00240	gene	cysS
+JNLDGHOO_00241	CDS	hypothetical protein
+JNLDGHOO_00241	gene
+JNLDGHOO_00242	CDS	hypothetical protein
+JNLDGHOO_00242	gene
+JNLDGHOO_00243	CDS	hypothetical protein
+JNLDGHOO_00243	gene
+JNLDGHOO_00244	CDS	hypothetical protein
+JNLDGHOO_00244	gene
+JNLDGHOO_00245	CDS	hypothetical protein
+JNLDGHOO_00245	gene
+JNLDGHOO_00246	CDS	hypothetical protein
+JNLDGHOO_00246	gene
+JNLDGHOO_00247	CDS	hypothetical protein
+JNLDGHOO_00247	gene
+JNLDGHOO_00248	CDS	hypothetical protein
+JNLDGHOO_00248	gene
+JNLDGHOO_00249	CDS	hypothetical protein
+JNLDGHOO_00249	gene
+JNLDGHOO_00250	CDS	rsrIM	2.1.1.72	Modification methylase RsrI
+JNLDGHOO_00250	gene	rsrIM
+JNLDGHOO_00251	CDS	hypothetical protein
+JNLDGHOO_00251	gene
+JNLDGHOO_00252	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+JNLDGHOO_00252	gene	guaA
+JNLDGHOO_00253	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+JNLDGHOO_00253	gene	pyrE_2
+JNLDGHOO_00254	CDS	hypothetical protein
+JNLDGHOO_00254	gene
+JNLDGHOO_00255	CDS	hypothetical protein
+JNLDGHOO_00255	gene
+JNLDGHOO_00256	CDS	hypothetical protein
+JNLDGHOO_00256	gene
+JNLDGHOO_00257	tRNA	tRNA-Ser(gct)
+JNLDGHOO_00257	gene
+JNLDGHOO_00258	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+JNLDGHOO_00258	gene	ddh
+JNLDGHOO_00259	CDS	hypothetical protein
+JNLDGHOO_00259	gene
+JNLDGHOO_00260	CDS	comEC_1	ComE operon protein 3
+JNLDGHOO_00260	gene	comEC_1
+JNLDGHOO_00261	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+JNLDGHOO_00261	gene	nnr
+JNLDGHOO_00262	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+JNLDGHOO_00262	gene	acpS
+JNLDGHOO_00263	CDS	rpsT	30S ribosomal protein S20
+JNLDGHOO_00263	gene	rpsT
+JNLDGHOO_00264	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+JNLDGHOO_00264	gene	purD
+JNLDGHOO_00265	CDS	purH	Bifunctional purine biosynthesis protein PurH
+JNLDGHOO_00265	gene	purH
+JNLDGHOO_00266	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+JNLDGHOO_00266	gene	purN
+JNLDGHOO_00267	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+JNLDGHOO_00267	gene	purM
+JNLDGHOO_00268	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+JNLDGHOO_00268	gene	purF_2
+JNLDGHOO_00269	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+JNLDGHOO_00269	gene	purC
+JNLDGHOO_00270	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+JNLDGHOO_00270	gene	purE_1
+JNLDGHOO_00271	CDS	hypothetical protein
+JNLDGHOO_00271	gene
+JNLDGHOO_00272	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+JNLDGHOO_00272	gene	dus
+JNLDGHOO_00273	CDS	tcyK	L-cystine-binding protein TcyK
+JNLDGHOO_00273	gene	tcyK
+JNLDGHOO_00274	CDS	nfrA2_2	1.5.1.39	FMN reductase [NAD(P)H]
+JNLDGHOO_00274	gene	nfrA2_2
+JNLDGHOO_00275	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+JNLDGHOO_00275	gene	glnM
+JNLDGHOO_00276	CDS	glnP_2	Glutamine transport system permease protein GlnP
+JNLDGHOO_00276	gene	glnP_2
+JNLDGHOO_00277	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+JNLDGHOO_00277	gene	glnQ_2
+JNLDGHOO_00278	CDS	glnH_1	ABC transporter glutamine-binding protein GlnH
+JNLDGHOO_00278	gene	glnH_1
+JNLDGHOO_00279	CDS	hypothetical protein
+JNLDGHOO_00279	gene
+JNLDGHOO_00280	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+JNLDGHOO_00280	gene	patB
+JNLDGHOO_00281	CDS	hypothetical protein
+JNLDGHOO_00281	gene
+JNLDGHOO_00282	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+JNLDGHOO_00282	gene	ydfG
+JNLDGHOO_00283	tRNA	tRNA-Thr(cgt)
+JNLDGHOO_00283	gene
+JNLDGHOO_00284	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+JNLDGHOO_00284	gene	sodA
+JNLDGHOO_00285	CDS	bioY_1	Biotin transporter BioY
+JNLDGHOO_00285	gene	bioY_1
+JNLDGHOO_00286	CDS	rpsA	30S ribosomal protein S1
+JNLDGHOO_00286	gene	rpsA
+JNLDGHOO_00287	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+JNLDGHOO_00287	gene	plsC
+JNLDGHOO_00288	CDS	cmk_1	2.7.4.25	Cytidylate kinase
+JNLDGHOO_00288	gene	cmk_1
+JNLDGHOO_00289	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+JNLDGHOO_00289	gene	mnmC
+JNLDGHOO_00290	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+JNLDGHOO_00290	gene	rluB
+JNLDGHOO_00291	CDS	scpB	Segregation and condensation protein B
+JNLDGHOO_00291	gene	scpB
+JNLDGHOO_00292	CDS	scpA_1	Segregation and condensation protein A
+JNLDGHOO_00292	gene	scpA_1
+JNLDGHOO_00293	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+JNLDGHOO_00293	gene	speF_1
+JNLDGHOO_00294	CDS	rpsD	30S ribosomal protein S4
+JNLDGHOO_00294	gene	rpsD
+JNLDGHOO_00295	CDS	hypothetical protein
+JNLDGHOO_00295	gene
+JNLDGHOO_00296	CDS	alsT_5	Amino-acid carrier protein AlsT
+JNLDGHOO_00296	gene	alsT_5
+JNLDGHOO_00297	CDS	aspC	2.6.1.1	Aspartate aminotransferase
+JNLDGHOO_00297	gene	aspC
+JNLDGHOO_00298	CDS	yhjX	putative MFS-type transporter YhjX
+JNLDGHOO_00298	gene	yhjX
+JNLDGHOO_00299	CDS	btuB_2	Vitamin B12 transporter BtuB
+JNLDGHOO_00299	gene	btuB_2
+JNLDGHOO_00300	CDS	hypothetical protein
+JNLDGHOO_00300	gene
+JNLDGHOO_00301	CDS	cirA_1	Colicin I receptor
+JNLDGHOO_00301	gene	cirA_1
+JNLDGHOO_00302	CDS	btuB_3	Vitamin B12 transporter BtuB
+JNLDGHOO_00302	gene	btuB_3
+JNLDGHOO_00303	CDS	hypothetical protein
+JNLDGHOO_00303	gene
+JNLDGHOO_00304	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+JNLDGHOO_00304	gene	oppF_1
+JNLDGHOO_00305	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+JNLDGHOO_00305	gene	oppD_2
+JNLDGHOO_00306	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+JNLDGHOO_00306	gene	ddpA_1
+JNLDGHOO_00307	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+JNLDGHOO_00307	gene	gsiD_1
+JNLDGHOO_00308	CDS	gsiC	Glutathione transport system permease protein GsiC
+JNLDGHOO_00308	gene	gsiC
+JNLDGHOO_00309	CDS	hypothetical protein
+JNLDGHOO_00309	gene
+JNLDGHOO_00310	CDS	hypothetical protein
+JNLDGHOO_00310	gene
+JNLDGHOO_00311	CDS	hypothetical protein
+JNLDGHOO_00311	gene
+JNLDGHOO_00312	CDS	hypothetical protein
+JNLDGHOO_00312	gene
+JNLDGHOO_00313	CDS	hypothetical protein
+JNLDGHOO_00313	gene
+JNLDGHOO_00314	CDS	hypothetical protein
+JNLDGHOO_00314	gene
+JNLDGHOO_00315	CDS	hypothetical protein
+JNLDGHOO_00315	gene
+JNLDGHOO_00316	CDS	smc_2	Chromosome partition protein Smc
+JNLDGHOO_00316	gene	smc_2
+JNLDGHOO_00317	CDS	hypothetical protein
+JNLDGHOO_00317	gene
+JNLDGHOO_00318	CDS	hypothetical protein
+JNLDGHOO_00318	gene
+JNLDGHOO_00319	CDS	hypothetical protein
+JNLDGHOO_00319	gene
+JNLDGHOO_00320	CDS	hypothetical protein
+JNLDGHOO_00320	gene
+JNLDGHOO_00321	CDS	hypothetical protein
+JNLDGHOO_00321	gene
+JNLDGHOO_00322	CDS	hypothetical protein
+JNLDGHOO_00322	gene
+JNLDGHOO_00323	CDS	hypothetical protein
+JNLDGHOO_00323	gene
+JNLDGHOO_00324	CDS	hypothetical protein
+JNLDGHOO_00324	gene
+JNLDGHOO_00325	CDS	hypothetical protein
+JNLDGHOO_00325	gene
+JNLDGHOO_00326	CDS	hypothetical protein
+JNLDGHOO_00326	gene
+JNLDGHOO_00327	CDS	hypothetical protein
+JNLDGHOO_00327	gene
+JNLDGHOO_00328	CDS	hypothetical protein
+JNLDGHOO_00328	gene
+JNLDGHOO_00329	CDS	hypothetical protein
+JNLDGHOO_00329	gene
+JNLDGHOO_00330	CDS	hypothetical protein
+JNLDGHOO_00330	gene
+JNLDGHOO_00331	CDS	hypothetical protein
+JNLDGHOO_00331	gene
+JNLDGHOO_00332	CDS	hypothetical protein
+JNLDGHOO_00332	gene
+JNLDGHOO_00333	CDS	hypothetical protein
+JNLDGHOO_00333	gene
+JNLDGHOO_00334	CDS	PhoH-like protein
+JNLDGHOO_00334	gene
+JNLDGHOO_00335	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+JNLDGHOO_00335	gene	ybeY
+JNLDGHOO_00336	CDS	cdd	3.5.4.5	Cytidine deaminase
+JNLDGHOO_00336	gene	cdd
+JNLDGHOO_00337	CDS	era	GTPase Era
+JNLDGHOO_00337	gene	era
+JNLDGHOO_00338	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+JNLDGHOO_00338	gene	corC_2
+JNLDGHOO_00339	CDS	recO	DNA repair protein RecO
+JNLDGHOO_00339	gene	recO
+JNLDGHOO_00340	CDS	sstT	Serine/threonine transporter SstT
+JNLDGHOO_00340	gene	sstT
+JNLDGHOO_00341	CDS	hypothetical protein
+JNLDGHOO_00341	gene
+JNLDGHOO_00342	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+JNLDGHOO_00342	gene	lpxB
+JNLDGHOO_00343	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+JNLDGHOO_00343	gene
+JNLDGHOO_00344	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+JNLDGHOO_00344	gene	waaA
+JNLDGHOO_00345	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+JNLDGHOO_00345	gene	lpxK
+JNLDGHOO_00346	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+JNLDGHOO_00346	gene	kdsB
+JNLDGHOO_00347	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+JNLDGHOO_00347	gene	kdsA
+JNLDGHOO_00348	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+JNLDGHOO_00348	gene	kdsD
+JNLDGHOO_00349	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+JNLDGHOO_00349	gene	kdsC
+JNLDGHOO_00350	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+JNLDGHOO_00350	gene
+JNLDGHOO_00351	CDS	hypothetical protein
+JNLDGHOO_00351	gene
+JNLDGHOO_00352	CDS	lptD_1	LPS-assembly protein LptD
+JNLDGHOO_00352	gene	lptD_1
+JNLDGHOO_00353	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+JNLDGHOO_00353	gene	lptB
+JNLDGHOO_00354	CDS	hypothetical protein
+JNLDGHOO_00354	gene
+JNLDGHOO_00355	CDS	smc_3	Chromosome partition protein Smc
+JNLDGHOO_00355	gene	smc_3
+JNLDGHOO_00356	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+JNLDGHOO_00356	gene	yqgF
+JNLDGHOO_00357	tRNA	tRNA-Pro(tgg)
+JNLDGHOO_00357	gene
+JNLDGHOO_00358	tRNA	tRNA-Arg(tct)
+JNLDGHOO_00358	gene
+JNLDGHOO_00359	CDS	sigA	RNA polymerase sigma factor SigA
+JNLDGHOO_00359	gene	sigA
+JNLDGHOO_00360	CDS	rplS	50S ribosomal protein L19
+JNLDGHOO_00360	gene	rplS
+JNLDGHOO_00361	CDS	hypothetical protein
+JNLDGHOO_00361	gene
+JNLDGHOO_00362	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+JNLDGHOO_00362	gene	trmL
+JNLDGHOO_00363	CDS	hypothetical protein
+JNLDGHOO_00363	gene
+JNLDGHOO_00364	CDS	murB	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+JNLDGHOO_00364	gene	murB
+JNLDGHOO_00365	CDS	groS	10 kDa chaperonin
+JNLDGHOO_00365	gene	groS
+JNLDGHOO_00366	CDS	groL	60 kDa chaperonin
+JNLDGHOO_00366	gene	groL
+JNLDGHOO_00367	CDS	hypothetical protein
+JNLDGHOO_00367	gene
+JNLDGHOO_00368	CDS	hypothetical protein
+JNLDGHOO_00368	gene
+JNLDGHOO_00369	CDS	hypothetical protein
+JNLDGHOO_00369	gene
+JNLDGHOO_00370	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+JNLDGHOO_00370	gene	cobT_1
+JNLDGHOO_00371	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+JNLDGHOO_00371	gene	cobT_2
+JNLDGHOO_00372	CDS	hypothetical protein
+JNLDGHOO_00372	gene
+JNLDGHOO_00373	tRNA	tRNA-Gly(gcc)
+JNLDGHOO_00373	gene
+JNLDGHOO_00374	tRNA	tRNA-Asn(gtt)
+JNLDGHOO_00374	gene
+JNLDGHOO_00375	tRNA	tRNA-Gln(ctg)
+JNLDGHOO_00375	gene
+JNLDGHOO_00376	tRNA	tRNA-Lys(ttt)
+JNLDGHOO_00376	gene
+JNLDGHOO_00377	tRNA	tRNA-Glu(ttc)
+JNLDGHOO_00377	gene
+JNLDGHOO_00378	tRNA	tRNA-Val(tac)
+JNLDGHOO_00378	gene
+JNLDGHOO_00379	tRNA	tRNA-Asp(gtc)
+JNLDGHOO_00379	gene
+JNLDGHOO_00380	tRNA	tRNA-Phe(gaa)
+JNLDGHOO_00380	gene
+JNLDGHOO_00381	tRNA	tRNA-Leu(gag)
+JNLDGHOO_00381	gene
+JNLDGHOO_00382	tRNA	tRNA-Leu(cag)
+JNLDGHOO_00382	gene
+JNLDGHOO_00383	CDS	ktrB	Ktr system potassium uptake protein B
+JNLDGHOO_00383	gene	ktrB
+JNLDGHOO_00384	CDS	ktrA	Ktr system potassium uptake protein A
+JNLDGHOO_00384	gene	ktrA
+JNLDGHOO_00385	CDS	3.1.-.-	Putative esterase
+JNLDGHOO_00385	gene
+JNLDGHOO_00386	CDS	murI	5.1.1.3	Glutamate racemase
+JNLDGHOO_00386	gene	murI
+JNLDGHOO_00387	CDS	hypothetical protein
+JNLDGHOO_00387	gene
+JNLDGHOO_00388	CDS	hypothetical protein
+JNLDGHOO_00388	gene
+JNLDGHOO_00389	CDS	rpmB	50S ribosomal protein L28
+JNLDGHOO_00389	gene	rpmB
+JNLDGHOO_00390	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+JNLDGHOO_00390	gene	recG
+JNLDGHOO_00391	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+JNLDGHOO_00391	gene	guaB_1
+JNLDGHOO_00392	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+JNLDGHOO_00392	gene	tagA
+JNLDGHOO_00393	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+JNLDGHOO_00393	gene	psd
+JNLDGHOO_00394	CDS	hypothetical protein
+JNLDGHOO_00394	gene
+JNLDGHOO_00395	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+JNLDGHOO_00395	gene
+JNLDGHOO_00396	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+JNLDGHOO_00396	gene	surE
+JNLDGHOO_00397	tRNA	tRNA-Leu(caa)
+JNLDGHOO_00397	gene
+JNLDGHOO_00398	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+JNLDGHOO_00398	gene	amaA
+JNLDGHOO_00399	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+JNLDGHOO_00399	gene	cshE
+JNLDGHOO_00400	CDS	hypothetical protein
+JNLDGHOO_00400	gene
+JNLDGHOO_00401	CDS	panT	Pantothenic acid transporter PanT
+JNLDGHOO_00401	gene	panT
+JNLDGHOO_00402	CDS	hypothetical protein
+JNLDGHOO_00402	gene
+JNLDGHOO_00403	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+JNLDGHOO_00403	gene	bepA
+JNLDGHOO_00404	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+JNLDGHOO_00404	gene	dacB
+JNLDGHOO_00405	CDS	ftsL	Cell division protein FtsL
+JNLDGHOO_00405	gene	ftsL
+JNLDGHOO_00406	CDS	yugI	General stress protein 13
+JNLDGHOO_00406	gene	yugI
+JNLDGHOO_00407	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+JNLDGHOO_00407	gene	ppx_1
+JNLDGHOO_00408	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+JNLDGHOO_00408	gene	tilS
+JNLDGHOO_00409	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+JNLDGHOO_00409	gene	hpt
+JNLDGHOO_00410	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+JNLDGHOO_00410	gene	ftsH
+JNLDGHOO_00411	CDS	rplM	50S ribosomal protein L13
+JNLDGHOO_00411	gene	rplM
+JNLDGHOO_00412	CDS	rpsI	30S ribosomal protein S9
+JNLDGHOO_00412	gene	rpsI
+JNLDGHOO_00413	CDS	hypothetical protein
+JNLDGHOO_00413	gene
+JNLDGHOO_00414	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+JNLDGHOO_00414	gene
+JNLDGHOO_00415	CDS	1.1.1.38	NAD-dependent malic enzyme
+JNLDGHOO_00415	gene
+JNLDGHOO_00416	CDS	cca	2.7.7.72	CCA-adding enzyme
+JNLDGHOO_00416	gene	cca
+JNLDGHOO_00417	CDS	spoVD	Stage V sporulation protein D
+JNLDGHOO_00417	gene	spoVD
+JNLDGHOO_00418	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+JNLDGHOO_00418	gene	fhs
+JNLDGHOO_00419	CDS	folD	Bifunctional protein FolD protein
+JNLDGHOO_00419	gene	folD
+JNLDGHOO_00420	CDS	mscS	Small-conductance mechanosensitive channel
+JNLDGHOO_00420	gene	mscS
+JNLDGHOO_00421	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+JNLDGHOO_00421	gene	ecfA1_1
+JNLDGHOO_00422	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+JNLDGHOO_00422	gene	ecfA2_1
+JNLDGHOO_00423	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+JNLDGHOO_00423	gene	ecfT_1
+JNLDGHOO_00424	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+JNLDGHOO_00424	gene	queF
+JNLDGHOO_00425	CDS	hypothetical protein
+JNLDGHOO_00425	gene
+JNLDGHOO_00426	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+JNLDGHOO_00426	gene	ppx_2
+JNLDGHOO_00427	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+JNLDGHOO_00427	gene	gppA
+JNLDGHOO_00428	CDS	ppk	2.7.4.1	Polyphosphate kinase
+JNLDGHOO_00428	gene	ppk
+JNLDGHOO_00429	CDS	yocH_1	Cell wall-binding protein YocH
+JNLDGHOO_00429	gene	yocH_1
+JNLDGHOO_00430	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+JNLDGHOO_00430	gene	lspA
+JNLDGHOO_00431	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+JNLDGHOO_00431	gene	rluD_1
+JNLDGHOO_00432	CDS	3.4.11.-	putative aminopeptidase
+JNLDGHOO_00432	gene
+JNLDGHOO_00433	tmRNA	ssrA	transfer-messenger RNA, SsrA
+JNLDGHOO_00433	gene	ssrA
+JNLDGHOO_00434	CDS	trxA_1	Thioredoxin
+JNLDGHOO_00434	gene	trxA_1
+JNLDGHOO_00435	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+JNLDGHOO_00435	gene	thiM
+JNLDGHOO_00436	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+JNLDGHOO_00436	gene	thiE
+JNLDGHOO_00437	CDS	tuf	Elongation factor Tu
+JNLDGHOO_00437	gene	tuf
+JNLDGHOO_00438	CDS	hypothetical protein
+JNLDGHOO_00438	gene
+JNLDGHOO_00439	tRNA	tRNA-Cys(gca)
+JNLDGHOO_00439	gene
+JNLDGHOO_00440	CDS	ansA	3.5.1.1	putative L-asparaginase
+JNLDGHOO_00440	gene	ansA
+JNLDGHOO_00441	CDS	Leu/Ile/Val-binding protein 
+JNLDGHOO_00441	gene
+JNLDGHOO_00442	CDS	hypothetical protein
+JNLDGHOO_00442	gene
+JNLDGHOO_00443	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+JNLDGHOO_00443	gene	tag
+JNLDGHOO_00444	CDS	hypothetical protein
+JNLDGHOO_00444	gene
+JNLDGHOO_00445	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+JNLDGHOO_00445	gene	mnmA
+JNLDGHOO_00446	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+JNLDGHOO_00446	gene	fabM
+JNLDGHOO_00447	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+JNLDGHOO_00447	gene	dcuB
+JNLDGHOO_00448	CDS	pbpF_1	Penicillin-binding protein 1F
+JNLDGHOO_00448	gene	pbpF_1
+JNLDGHOO_00449	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+JNLDGHOO_00449	gene	gyrB
+JNLDGHOO_00450	CDS	rpsJ	30S ribosomal protein S10
+JNLDGHOO_00450	gene	rpsJ
+JNLDGHOO_00451	CDS	rplC	50S ribosomal protein L3
+JNLDGHOO_00451	gene	rplC
+JNLDGHOO_00452	CDS	rplD	50S ribosomal protein L4
+JNLDGHOO_00452	gene	rplD
+JNLDGHOO_00453	CDS	rplW	50S ribosomal protein L23
+JNLDGHOO_00453	gene	rplW
+JNLDGHOO_00454	CDS	rplB	50S ribosomal protein L2
+JNLDGHOO_00454	gene	rplB
+JNLDGHOO_00455	CDS	rpsS	30S ribosomal protein S19
+JNLDGHOO_00455	gene	rpsS
+JNLDGHOO_00456	CDS	rplV	50S ribosomal protein L22
+JNLDGHOO_00456	gene	rplV
+JNLDGHOO_00457	CDS	rpsC	30S ribosomal protein S3
+JNLDGHOO_00457	gene	rpsC
+JNLDGHOO_00458	CDS	rplP	50S ribosomal protein L16
+JNLDGHOO_00458	gene	rplP
+JNLDGHOO_00459	CDS	rpmC	50S ribosomal protein L29
+JNLDGHOO_00459	gene	rpmC
+JNLDGHOO_00460	CDS	rpsQ	30S ribosomal protein S17
+JNLDGHOO_00460	gene	rpsQ
+JNLDGHOO_00461	CDS	rplN	50S ribosomal protein L14
+JNLDGHOO_00461	gene	rplN
+JNLDGHOO_00462	CDS	rplX	50S ribosomal protein L24
+JNLDGHOO_00462	gene	rplX
+JNLDGHOO_00463	CDS	rplE	50S ribosomal protein L5
+JNLDGHOO_00463	gene	rplE
+JNLDGHOO_00464	CDS	rpsN2	Alternate 30S ribosomal protein S14
+JNLDGHOO_00464	gene	rpsN2
+JNLDGHOO_00465	CDS	rpsH	30S ribosomal protein S8
+JNLDGHOO_00465	gene	rpsH
+JNLDGHOO_00466	CDS	rplF	50S ribosomal protein L6
+JNLDGHOO_00466	gene	rplF
+JNLDGHOO_00467	CDS	rplR	50S ribosomal protein L18
+JNLDGHOO_00467	gene	rplR
+JNLDGHOO_00468	CDS	rpsE	30S ribosomal protein S5
+JNLDGHOO_00468	gene	rpsE
+JNLDGHOO_00469	CDS	rpmD	50S ribosomal protein L30
+JNLDGHOO_00469	gene	rpmD
+JNLDGHOO_00470	CDS	rplO	50S ribosomal protein L15
+JNLDGHOO_00470	gene	rplO
+JNLDGHOO_00471	CDS	secY	Protein translocase subunit SecY
+JNLDGHOO_00471	gene	secY
+JNLDGHOO_00472	CDS	adk	2.7.4.3	Adenylate kinase
+JNLDGHOO_00472	gene	adk
+JNLDGHOO_00473	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+JNLDGHOO_00473	gene	map
+JNLDGHOO_00474	CDS	infA	Translation initiation factor IF-1
+JNLDGHOO_00474	gene	infA
+JNLDGHOO_00475	CDS	rpsM	30S ribosomal protein S13
+JNLDGHOO_00475	gene	rpsM
+JNLDGHOO_00476	CDS	rpsK	30S ribosomal protein S11
+JNLDGHOO_00476	gene	rpsK
+JNLDGHOO_00477	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+JNLDGHOO_00477	gene	rpoA
+JNLDGHOO_00478	CDS	rplQ	50S ribosomal protein L17
+JNLDGHOO_00478	gene	rplQ
+JNLDGHOO_00479	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+JNLDGHOO_00479	gene	polC_2
+JNLDGHOO_00480	CDS	ribN	Riboflavin transporter
+JNLDGHOO_00480	gene	ribN
+JNLDGHOO_00481	CDS	hypothetical protein
+JNLDGHOO_00481	gene
+JNLDGHOO_00482	CDS	hypothetical protein
+JNLDGHOO_00482	gene
+JNLDGHOO_00483	tRNA	tRNA-Ser(tga)
+JNLDGHOO_00483	gene
+JNLDGHOO_00484	tRNA	tRNA-Ser(gga)
+JNLDGHOO_00484	gene
+JNLDGHOO_00485	CDS	fhaC	Filamentous hemagglutinin transporter protein FhaC
+JNLDGHOO_00485	gene	fhaC
+JNLDGHOO_00486	CDS	cdiA_1	3.1.-.-	DNase CdiA
+JNLDGHOO_00486	gene	cdiA_1
+JNLDGHOO_00487	CDS	hypothetical protein
+JNLDGHOO_00487	gene
+JNLDGHOO_00488	CDS	cdiA_2	Toxin CdiA
+JNLDGHOO_00488	gene	cdiA_2
+JNLDGHOO_00489	CDS	hypothetical protein
+JNLDGHOO_00489	gene
+JNLDGHOO_00490	CDS	hypothetical protein
+JNLDGHOO_00490	gene
+JNLDGHOO_00491	CDS	hypothetical protein
+JNLDGHOO_00491	gene
+JNLDGHOO_00492	CDS	hypothetical protein
+JNLDGHOO_00492	gene
+JNLDGHOO_00493	CDS	hypothetical protein
+JNLDGHOO_00493	gene
+JNLDGHOO_00494	CDS	hypothetical protein
+JNLDGHOO_00494	gene
+JNLDGHOO_00495	CDS	hypothetical protein
+JNLDGHOO_00495	gene
+JNLDGHOO_00496	CDS	cdiA_3	3.1.-.-	16S rRNA endonuclease CdiA
+JNLDGHOO_00496	gene	cdiA_3
+JNLDGHOO_00497	CDS	hypothetical protein
+JNLDGHOO_00497	gene
+JNLDGHOO_00498	CDS	hypothetical protein
+JNLDGHOO_00498	gene
+JNLDGHOO_00499	CDS	hypothetical protein
+JNLDGHOO_00499	gene
+JNLDGHOO_00500	CDS	hypothetical protein
+JNLDGHOO_00500	gene
+JNLDGHOO_00501	CDS	hypothetical protein
+JNLDGHOO_00501	gene
+JNLDGHOO_00502	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+JNLDGHOO_00502	gene	apbE_1
+JNLDGHOO_00503	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+JNLDGHOO_00503	gene	frdB
+JNLDGHOO_00504	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+JNLDGHOO_00504	gene	frdA
+JNLDGHOO_00505	CDS	hypothetical protein
+JNLDGHOO_00505	gene
+JNLDGHOO_00506	CDS	hypothetical protein
+JNLDGHOO_00506	gene
+JNLDGHOO_00507	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+JNLDGHOO_00507	gene	apbE_2
+JNLDGHOO_00508	CDS	exbB_1	Biopolymer transport protein ExbB
+JNLDGHOO_00508	gene	exbB_1
+JNLDGHOO_00509	CDS	exbD	Biopolymer transport protein ExbD
+JNLDGHOO_00509	gene	exbD
+JNLDGHOO_00510	CDS	hypothetical protein
+JNLDGHOO_00510	gene
+JNLDGHOO_00511	CDS	efeU	Ferrous iron permease EfeU
+JNLDGHOO_00511	gene	efeU
+JNLDGHOO_00512	CDS	tpd	34 kDa membrane antigen
+JNLDGHOO_00512	gene	tpd
+JNLDGHOO_00513	CDS	hypothetical protein
+JNLDGHOO_00513	gene
+JNLDGHOO_00514	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+JNLDGHOO_00514	gene	macB_1
+JNLDGHOO_00515	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+JNLDGHOO_00515	gene	macB_2
+JNLDGHOO_00516	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+JNLDGHOO_00516	gene	yknY
+JNLDGHOO_00517	CDS	hypothetical protein
+JNLDGHOO_00517	gene
+JNLDGHOO_00518	CDS	hypothetical protein
+JNLDGHOO_00518	gene
+JNLDGHOO_00519	CDS	hypothetical protein
+JNLDGHOO_00519	gene
+JNLDGHOO_00520	CDS	hypothetical protein
+JNLDGHOO_00520	gene
+JNLDGHOO_00521	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+JNLDGHOO_00521	gene	ftnA
+JNLDGHOO_00522	CDS	der	GTPase Der
+JNLDGHOO_00522	gene	der
+JNLDGHOO_00523	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+JNLDGHOO_00523	gene	plsY
+JNLDGHOO_00524	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+JNLDGHOO_00524	gene	gpsA
+JNLDGHOO_00525	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+JNLDGHOO_00525	gene	rsmD
+JNLDGHOO_00526	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+JNLDGHOO_00526	gene	coaD
+JNLDGHOO_00527	CDS	hypothetical protein
+JNLDGHOO_00527	gene
+JNLDGHOO_00528	CDS	comEA	ComE operon protein 1
+JNLDGHOO_00528	gene	comEA
+JNLDGHOO_00529	CDS	comEC_2	ComE operon protein 3
+JNLDGHOO_00529	gene	comEC_2
+JNLDGHOO_00530	CDS	hypothetical protein
+JNLDGHOO_00530	gene
+JNLDGHOO_00531	CDS	vanW	Vancomycin B-type resistance protein VanW
+JNLDGHOO_00531	gene	vanW
+JNLDGHOO_00532	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+JNLDGHOO_00532	gene	polC_3
+JNLDGHOO_00533	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+JNLDGHOO_00533	gene	queG
+JNLDGHOO_00534	CDS	2.7.1.176	Toxin zeta
+JNLDGHOO_00534	gene
+JNLDGHOO_00535	CDS	hypothetical protein
+JNLDGHOO_00535	gene
+JNLDGHOO_00536	CDS	hypothetical protein
+JNLDGHOO_00536	gene
+JNLDGHOO_00537	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+JNLDGHOO_00537	gene	sdhB
+JNLDGHOO_00538	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+JNLDGHOO_00538	gene	sdhA
+JNLDGHOO_00539	tRNA	tRNA-Pro(cgg)
+JNLDGHOO_00539	gene
+JNLDGHOO_00540	tRNA	tRNA-Gly(tcc)
+JNLDGHOO_00540	gene
+JNLDGHOO_00541	CDS	hypothetical protein
+JNLDGHOO_00541	gene
+JNLDGHOO_00542	CDS	hypothetical protein
+JNLDGHOO_00542	gene
+JNLDGHOO_00543	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+JNLDGHOO_00543	gene
+JNLDGHOO_00544	CDS	hypothetical protein
+JNLDGHOO_00544	gene
+JNLDGHOO_00545	CDS	hypothetical protein
+JNLDGHOO_00545	gene
+JNLDGHOO_00546	CDS	lptD_2	LPS-assembly protein LptD
+JNLDGHOO_00546	gene	lptD_2
+JNLDGHOO_00547	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+JNLDGHOO_00547	gene	pgi
+JNLDGHOO_00548	CDS	hypothetical protein
+JNLDGHOO_00548	gene
+JNLDGHOO_00549	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+JNLDGHOO_00549	gene	pilQ
+JNLDGHOO_00550	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+JNLDGHOO_00550	gene	yheS
+JNLDGHOO_00551	CDS	hypothetical protein
+JNLDGHOO_00551	gene
+JNLDGHOO_00552	CDS	hypothetical protein
+JNLDGHOO_00552	gene
+JNLDGHOO_00553	CDS	phoR	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+JNLDGHOO_00553	gene	phoR
+JNLDGHOO_00554	CDS	hypothetical protein
+JNLDGHOO_00554	gene
+JNLDGHOO_00555	tRNA	tRNA-Met(cat)
+JNLDGHOO_00555	gene
+JNLDGHOO_00556	tRNA	tRNA-Thr(ggt)
+JNLDGHOO_00556	gene
+JNLDGHOO_00557	tRNA	tRNA-Met(cat)
+JNLDGHOO_00557	gene
+JNLDGHOO_00558	tRNA	tRNA-Tyr(gta)
+JNLDGHOO_00558	gene
+JNLDGHOO_00559	tRNA	tRNA-Thr(tgt)
+JNLDGHOO_00559	gene
+JNLDGHOO_00560	CDS	hypothetical protein
+JNLDGHOO_00560	gene
+JNLDGHOO_00561	CDS	hypothetical protein
+JNLDGHOO_00561	gene
+JNLDGHOO_00562	CDS	whiA	Putative sporulation transcription regulator WhiA
+JNLDGHOO_00562	gene	whiA
+JNLDGHOO_00563	CDS	Gluconeogenesis factor
+JNLDGHOO_00563	gene
+JNLDGHOO_00564	CDS	yvcJ	Nucleotide-binding protein YvcJ
+JNLDGHOO_00564	gene	yvcJ
+JNLDGHOO_00565	CDS	yidA	3.1.3.23	Sugar phosphatase YidA
+JNLDGHOO_00565	gene	yidA
+JNLDGHOO_00566	CDS	hypothetical protein
+JNLDGHOO_00566	gene
+JNLDGHOO_00567	CDS	hypothetical protein
+JNLDGHOO_00567	gene
+JNLDGHOO_00568	CDS	lyc	3.2.1.17	Autolytic lysozyme
+JNLDGHOO_00568	gene	lyc
+JNLDGHOO_00569	CDS	hypothetical protein
+JNLDGHOO_00569	gene
+JNLDGHOO_00570	CDS	hypothetical protein
+JNLDGHOO_00570	gene
+JNLDGHOO_00571	CDS	hypothetical protein
+JNLDGHOO_00571	gene
+JNLDGHOO_00572	CDS	hypothetical protein
+JNLDGHOO_00572	gene
+JNLDGHOO_00573	CDS	hypothetical protein
+JNLDGHOO_00573	gene
+JNLDGHOO_00574	CDS	hypothetical protein
+JNLDGHOO_00574	gene
+JNLDGHOO_00575	CDS	hypothetical protein
+JNLDGHOO_00575	gene
+JNLDGHOO_00576	CDS	hypothetical protein
+JNLDGHOO_00576	gene
+JNLDGHOO_00577	CDS	hypothetical protein
+JNLDGHOO_00577	gene
+JNLDGHOO_00578	CDS	hypothetical protein
+JNLDGHOO_00578	gene
+JNLDGHOO_00579	CDS	hypothetical protein
+JNLDGHOO_00579	gene
+JNLDGHOO_00580	CDS	hypothetical protein
+JNLDGHOO_00580	gene
+JNLDGHOO_00581	CDS	hypothetical protein
+JNLDGHOO_00581	gene
+JNLDGHOO_00582	CDS	hypothetical protein
+JNLDGHOO_00582	gene
+JNLDGHOO_00583	CDS	hypothetical protein
+JNLDGHOO_00583	gene
+JNLDGHOO_00584	CDS	hypothetical protein
+JNLDGHOO_00584	gene
+JNLDGHOO_00585	CDS	hypothetical protein
+JNLDGHOO_00585	gene
+JNLDGHOO_00586	CDS	hypothetical protein
+JNLDGHOO_00586	gene
+JNLDGHOO_00587	CDS	hypothetical protein
+JNLDGHOO_00587	gene
+JNLDGHOO_00588	CDS	hypothetical protein
+JNLDGHOO_00588	gene
+JNLDGHOO_00589	CDS	hypothetical protein
+JNLDGHOO_00589	gene
+JNLDGHOO_00590	CDS	hypothetical protein
+JNLDGHOO_00590	gene
+JNLDGHOO_00591	CDS	hypothetical protein
+JNLDGHOO_00591	gene
+JNLDGHOO_00592	CDS	radD	3.6.4.12	Putative DNA repair helicase RadD
+JNLDGHOO_00592	gene	radD
+JNLDGHOO_00593	CDS	hypothetical protein
+JNLDGHOO_00593	gene
+JNLDGHOO_00594	CDS	hypothetical protein
+JNLDGHOO_00594	gene
+JNLDGHOO_00595	CDS	recF_1	DNA replication and repair protein RecF
+JNLDGHOO_00595	gene	recF_1
+JNLDGHOO_00596	CDS	hypothetical protein
+JNLDGHOO_00596	gene
+JNLDGHOO_00597	CDS	hypothetical protein
+JNLDGHOO_00597	gene
+JNLDGHOO_00598	CDS	hypothetical protein
+JNLDGHOO_00598	gene
+JNLDGHOO_00599	CDS	hypothetical protein
+JNLDGHOO_00599	gene
+JNLDGHOO_00600	CDS	hypothetical protein
+JNLDGHOO_00600	gene
+JNLDGHOO_00601	CDS	hypothetical protein
+JNLDGHOO_00601	gene
+JNLDGHOO_00602	CDS	lexA	3.4.21.88	LexA repressor
+JNLDGHOO_00602	gene	lexA
+JNLDGHOO_00603	CDS	hypothetical protein
+JNLDGHOO_00603	gene
+JNLDGHOO_00604	CDS	hypothetical protein
+JNLDGHOO_00604	gene
+JNLDGHOO_00605	CDS	xerC	Tyrosine recombinase XerC
+JNLDGHOO_00605	gene	xerC
+JNLDGHOO_00606	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+JNLDGHOO_00606	gene	truA_1
+JNLDGHOO_00607	CDS	hypothetical protein
+JNLDGHOO_00607	gene
+JNLDGHOO_00608	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+JNLDGHOO_00608	gene	apeB
+JNLDGHOO_00609	CDS	S-adenosyl-L-methionine-binding protein
+JNLDGHOO_00609	gene
+JNLDGHOO_00610	CDS	hypothetical protein
+JNLDGHOO_00610	gene
+JNLDGHOO_00611	CDS	hypothetical protein
+JNLDGHOO_00611	gene
+JNLDGHOO_00612	CDS	hypothetical protein
+JNLDGHOO_00612	gene
+JNLDGHOO_00613	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+JNLDGHOO_00613	gene	lysS
+JNLDGHOO_00614	CDS	greA	Transcription elongation factor GreA
+JNLDGHOO_00614	gene	greA
+JNLDGHOO_00615	CDS	potE_1	Putrescine transporter PotE
+JNLDGHOO_00615	gene	potE_1
+JNLDGHOO_00616	CDS	hypothetical protein
+JNLDGHOO_00616	gene
+JNLDGHOO_00617	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+JNLDGHOO_00617	gene	upp
+JNLDGHOO_00618	CDS	hypothetical protein
+JNLDGHOO_00618	gene
+JNLDGHOO_00619	CDS	typA	GTP-binding protein TypA/BipA
+JNLDGHOO_00619	gene	typA
+JNLDGHOO_00620	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+JNLDGHOO_00620	gene	teaD
+JNLDGHOO_00621	CDS	Putative universal stress protein
+JNLDGHOO_00621	gene
+JNLDGHOO_00622	CDS	Putative universal stress protein
+JNLDGHOO_00622	gene
+JNLDGHOO_00623	CDS	swrC	Swarming motility protein SwrC
+JNLDGHOO_00623	gene	swrC
+JNLDGHOO_00624	CDS	mdtE	Multidrug resistance protein MdtE
+JNLDGHOO_00624	gene	mdtE
+JNLDGHOO_00625	CDS	hypothetical protein
+JNLDGHOO_00625	gene
+JNLDGHOO_00626	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+JNLDGHOO_00626	gene	truA_2
+JNLDGHOO_00627	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+JNLDGHOO_00627	gene	ecfT_2
+JNLDGHOO_00628	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+JNLDGHOO_00628	gene	ecfA2_2
+JNLDGHOO_00629	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+JNLDGHOO_00629	gene	ecfA1_2
+JNLDGHOO_00630	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+JNLDGHOO_00630	gene
+JNLDGHOO_00631	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+JNLDGHOO_00631	gene	eptC_1
+JNLDGHOO_00632	CDS	tfdR	HTH-type transcriptional regulator TdfR
+JNLDGHOO_00632	gene	tfdR
+JNLDGHOO_00633	CDS	hypothetical protein
+JNLDGHOO_00633	gene
+JNLDGHOO_00634	CDS	hypothetical protein
+JNLDGHOO_00634	gene
+JNLDGHOO_00635	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+JNLDGHOO_00635	gene	msrA
+JNLDGHOO_00636	CDS	argK	3.6.5.-	GTPase ArgK
+JNLDGHOO_00636	gene	argK
+JNLDGHOO_00637	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+JNLDGHOO_00637	gene	mutB_1
+JNLDGHOO_00638	CDS	scpA_2	5.4.99.2	Methylmalonyl-CoA mutase
+JNLDGHOO_00638	gene	scpA_2
+JNLDGHOO_00639	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+JNLDGHOO_00639	gene	mutB_2
+JNLDGHOO_00640	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+JNLDGHOO_00640	gene	gcdC
+JNLDGHOO_00641	CDS	hypothetical protein
+JNLDGHOO_00641	gene
+JNLDGHOO_00642	CDS	pccB	6.4.1.3	Propionyl-CoA carboxylase beta chain
+JNLDGHOO_00642	gene	pccB
+JNLDGHOO_00643	CDS	hypothetical protein
+JNLDGHOO_00643	gene
+JNLDGHOO_00644	CDS	3.6.-.-	putative GTPase
+JNLDGHOO_00644	gene
+JNLDGHOO_00645	CDS	scpA_3	5.4.99.2	Methylmalonyl-CoA mutase
+JNLDGHOO_00645	gene	scpA_3
+JNLDGHOO_00646	CDS	mutB_3	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+JNLDGHOO_00646	gene	mutB_3
+JNLDGHOO_00647	CDS	cat1	2.8.3.-	Succinyl-CoA:coenzyme A transferase
+JNLDGHOO_00647	gene	cat1
+JNLDGHOO_00648	CDS	hypothetical protein
+JNLDGHOO_00648	gene
+JNLDGHOO_00649	CDS	hypothetical protein
+JNLDGHOO_00649	gene
+JNLDGHOO_00650	CDS	hypothetical protein
+JNLDGHOO_00650	gene
+JNLDGHOO_00651	CDS	hypothetical protein
+JNLDGHOO_00651	gene
+JNLDGHOO_00652	CDS	cirA_2	Colicin I receptor
+JNLDGHOO_00652	gene	cirA_2
+JNLDGHOO_00653	CDS	hypothetical protein
+JNLDGHOO_00653	gene
+JNLDGHOO_00654	CDS	hypothetical protein
+JNLDGHOO_00654	gene
+JNLDGHOO_00655	tRNA	tRNA-Ala(ggc)
+JNLDGHOO_00655	gene
+JNLDGHOO_00656	CDS	fcuA_2	Ferrichrome receptor FcuA
+JNLDGHOO_00656	gene	fcuA_2
+JNLDGHOO_00657	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+JNLDGHOO_00657	gene	oppF_2
+JNLDGHOO_00658	CDS	ddpD	putative D,D-dipeptide transport ATP-binding protein DdpD
+JNLDGHOO_00658	gene	ddpD
+JNLDGHOO_00659	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+JNLDGHOO_00659	gene	gsiD_2
+JNLDGHOO_00660	CDS	nikB_1	Nickel transport system permease protein NikB
+JNLDGHOO_00660	gene	nikB_1
+JNLDGHOO_00661	CDS	gsiB	Glutathione-binding protein GsiB
+JNLDGHOO_00661	gene	gsiB
+JNLDGHOO_00662	CDS	fcuA_3	Ferrichrome receptor FcuA
+JNLDGHOO_00662	gene	fcuA_3
+JNLDGHOO_00663	CDS	bioB	2.8.1.6	Biotin synthase
+JNLDGHOO_00663	gene	bioB
+JNLDGHOO_00664	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+JNLDGHOO_00664	gene	bioD1
+JNLDGHOO_00665	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+JNLDGHOO_00665	gene	bioA
+JNLDGHOO_00666	CDS	madA_1	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+JNLDGHOO_00666	gene	madA_1
+JNLDGHOO_00667	CDS	madA_2	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+JNLDGHOO_00667	gene	madA_2
+JNLDGHOO_00668	CDS	hypothetical protein
+JNLDGHOO_00668	gene
+JNLDGHOO_00669	CDS	Barstar
+JNLDGHOO_00669	gene
+JNLDGHOO_00670	CDS	3.1.27.-	Ribonuclease
+JNLDGHOO_00670	gene
+JNLDGHOO_00671	CDS	gltC_1	HTH-type transcriptional regulator GltC
+JNLDGHOO_00671	gene	gltC_1
+JNLDGHOO_00672	CDS	tal	2.2.1.2	Transaldolase
+JNLDGHOO_00672	gene	tal
+JNLDGHOO_00673	CDS	hypothetical protein
+JNLDGHOO_00673	gene
+JNLDGHOO_00674	CDS	hypothetical protein
+JNLDGHOO_00674	gene
+JNLDGHOO_00675	CDS	nfo	3.1.21.2	putative endonuclease 4
+JNLDGHOO_00675	gene	nfo
+JNLDGHOO_00676	CDS	hypothetical protein
+JNLDGHOO_00676	gene
+JNLDGHOO_00677	CDS	sbcD	Nuclease SbcCD subunit D
+JNLDGHOO_00677	gene	sbcD
+JNLDGHOO_00678	CDS	sbcC	Nuclease SbcCD subunit C
+JNLDGHOO_00678	gene	sbcC
+JNLDGHOO_00679	CDS	slmA	Nucleoid occlusion factor SlmA
+JNLDGHOO_00679	gene	slmA
+JNLDGHOO_00680	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+JNLDGHOO_00680	gene	ddpA_2
+JNLDGHOO_00681	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+JNLDGHOO_00681	gene	tyrS
+JNLDGHOO_00682	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+JNLDGHOO_00682	gene	gloA
+JNLDGHOO_00683	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+JNLDGHOO_00683	gene	tcdA
+JNLDGHOO_00684	CDS	hypothetical protein
+JNLDGHOO_00684	gene
+JNLDGHOO_00685	CDS	hypothetical protein
+JNLDGHOO_00685	gene
+JNLDGHOO_00686	CDS	hypothetical protein
+JNLDGHOO_00686	gene
+JNLDGHOO_00687	CDS	hypothetical protein
+JNLDGHOO_00687	gene
+JNLDGHOO_00688	CDS	hypothetical protein
+JNLDGHOO_00688	gene
+JNLDGHOO_00689	CDS	hypothetical protein
+JNLDGHOO_00689	gene
+JNLDGHOO_00690	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+JNLDGHOO_00690	gene	rluC
+JNLDGHOO_00691	CDS	hypothetical protein
+JNLDGHOO_00691	gene
+JNLDGHOO_00692	CDS	hypothetical protein
+JNLDGHOO_00692	gene
+JNLDGHOO_00693	CDS	hypothetical protein
+JNLDGHOO_00693	gene
+JNLDGHOO_00694	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+JNLDGHOO_00694	gene	gluD
+JNLDGHOO_00695	CDS	hypothetical protein
+JNLDGHOO_00695	gene
+JNLDGHOO_00696	CDS	hypothetical protein
+JNLDGHOO_00696	gene
+JNLDGHOO_00697	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+JNLDGHOO_00697	gene	purL
+JNLDGHOO_00698	CDS	hypothetical protein
+JNLDGHOO_00698	gene
+JNLDGHOO_00699	CDS	hypothetical protein
+JNLDGHOO_00699	gene
+JNLDGHOO_00700	CDS	mntP	putative manganese efflux pump MntP
+JNLDGHOO_00700	gene	mntP
+JNLDGHOO_00701	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+JNLDGHOO_00701	gene	mleN_2
+JNLDGHOO_00702	CDS	cirA_3	Colicin I receptor
+JNLDGHOO_00702	gene	cirA_3
+JNLDGHOO_00703	CDS	3.5.1.111	2-oxoglutaramate amidase
+JNLDGHOO_00703	gene
+JNLDGHOO_00704	CDS	hypothetical protein
+JNLDGHOO_00704	gene
+JNLDGHOO_00705	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+JNLDGHOO_00705	gene	addA
+JNLDGHOO_00706	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+JNLDGHOO_00706	gene	addB
+JNLDGHOO_00707	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+JNLDGHOO_00707	gene	ahpC
+JNLDGHOO_00708	CDS	trxB	1.8.1.9	Thioredoxin reductase
+JNLDGHOO_00708	gene	trxB
+JNLDGHOO_00709	CDS	hypothetical protein
+JNLDGHOO_00709	gene
+JNLDGHOO_00710	CDS	putative ABC transporter ATP-binding protein
+JNLDGHOO_00710	gene
+JNLDGHOO_00711	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+JNLDGHOO_00711	gene	mnhA1
+JNLDGHOO_00712	CDS	hycD	Formate hydrogenlyase subunit 4
+JNLDGHOO_00712	gene	hycD
+JNLDGHOO_00713	CDS	hycG	Formate hydrogenlyase subunit 7
+JNLDGHOO_00713	gene	hycG
+JNLDGHOO_00714	CDS	hypothetical protein
+JNLDGHOO_00714	gene
+JNLDGHOO_00715	CDS	hycE	Formate hydrogenlyase subunit 5
+JNLDGHOO_00715	gene	hycE
+JNLDGHOO_00716	CDS	ndhI	1.6.5.-	NAD(P)H-quinone oxidoreductase subunit I
+JNLDGHOO_00716	gene	ndhI
+JNLDGHOO_00717	CDS	hypA	hydrogenase nickel incorporation protein HypA
+JNLDGHOO_00717	gene	hypA
+JNLDGHOO_00718	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+JNLDGHOO_00718	gene	hypB
+JNLDGHOO_00719	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+JNLDGHOO_00719	gene	hypF
+JNLDGHOO_00720	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+JNLDGHOO_00720	gene	hypC
+JNLDGHOO_00721	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+JNLDGHOO_00721	gene	hypD
+JNLDGHOO_00722	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+JNLDGHOO_00722	gene	hypE
+JNLDGHOO_00723	CDS	artP_2	Arginine-binding extracellular protein ArtP
+JNLDGHOO_00723	gene	artP_2
+JNLDGHOO_00724	CDS	sufC	Vegetative protein 296
+JNLDGHOO_00724	gene	sufC
+JNLDGHOO_00725	CDS	sufB	FeS cluster assembly protein SufB
+JNLDGHOO_00725	gene	sufB
+JNLDGHOO_00726	CDS	sufD	FeS cluster assembly protein SufD
+JNLDGHOO_00726	gene	sufD
+JNLDGHOO_00727	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+JNLDGHOO_00727	gene	sufS
+JNLDGHOO_00728	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+JNLDGHOO_00728	gene	sufU
+JNLDGHOO_00729	CDS	hypothetical protein
+JNLDGHOO_00729	gene
+JNLDGHOO_00730	CDS	hypothetical protein
+JNLDGHOO_00730	gene
+JNLDGHOO_00731	CDS	hypothetical protein
+JNLDGHOO_00731	gene
+JNLDGHOO_00732	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+JNLDGHOO_00732	gene	polC_4
+JNLDGHOO_00733	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+JNLDGHOO_00733	gene	glyQ
+JNLDGHOO_00734	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+JNLDGHOO_00734	gene	glyS
+JNLDGHOO_00735	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+JNLDGHOO_00735	gene	ynhG
+JNLDGHOO_00736	CDS	hypothetical protein
+JNLDGHOO_00736	gene
+JNLDGHOO_00737	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+JNLDGHOO_00737	gene	cobB
+JNLDGHOO_00738	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+JNLDGHOO_00738	gene	rluD_2
+JNLDGHOO_00739	CDS	hypothetical protein
+JNLDGHOO_00739	gene
+JNLDGHOO_00740	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+JNLDGHOO_00740	gene	cpdA_1
+JNLDGHOO_00741	CDS	hypothetical protein
+JNLDGHOO_00741	gene
+JNLDGHOO_00742	CDS	fliY_2	L-cystine-binding protein FliY
+JNLDGHOO_00742	gene	fliY_2
+JNLDGHOO_00743	CDS	artQ	Arginine transport system permease protein ArtQ
+JNLDGHOO_00743	gene	artQ
+JNLDGHOO_00744	CDS	occP	Octopine permease ATP-binding protein P
+JNLDGHOO_00744	gene	occP
+JNLDGHOO_00745	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+JNLDGHOO_00745	gene	loiP
+JNLDGHOO_00746	CDS	hypothetical protein
+JNLDGHOO_00746	gene
+JNLDGHOO_00747	CDS	coaE	2.7.1.24	Dephospho-CoA kinase
+JNLDGHOO_00747	gene	coaE
+JNLDGHOO_00748	CDS	18 kDa heat shock protein
+JNLDGHOO_00748	gene
+JNLDGHOO_00749	CDS	hypothetical protein
+JNLDGHOO_00749	gene
+JNLDGHOO_00750	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+JNLDGHOO_00750	gene	ileS
+JNLDGHOO_00751	CDS	hypothetical protein
+JNLDGHOO_00751	gene
+JNLDGHOO_00752	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+JNLDGHOO_00752	gene	deoD
+JNLDGHOO_00753	CDS	hypothetical protein
+JNLDGHOO_00753	gene
+JNLDGHOO_00754	CDS	hypothetical protein
+JNLDGHOO_00754	gene
+JNLDGHOO_00755	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+JNLDGHOO_00755	gene	purE_2
+JNLDGHOO_00756	CDS	hypothetical protein
+JNLDGHOO_00756	gene
+JNLDGHOO_00757	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+JNLDGHOO_00757	gene	lpxC
+JNLDGHOO_00758	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+JNLDGHOO_00758	gene	fabZ
+JNLDGHOO_00759	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+JNLDGHOO_00759	gene	lpxA
+JNLDGHOO_00760	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+JNLDGHOO_00760	gene	gabR
+JNLDGHOO_00761	CDS	hypothetical protein
+JNLDGHOO_00761	gene
+JNLDGHOO_00762	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+JNLDGHOO_00762	gene	draG
+JNLDGHOO_00763	CDS	hypothetical protein
+JNLDGHOO_00763	gene
+JNLDGHOO_00764	CDS	hypothetical protein
+JNLDGHOO_00764	gene
+JNLDGHOO_00765	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+JNLDGHOO_00765	gene	gyrA
+JNLDGHOO_00766	CDS	hypothetical protein
+JNLDGHOO_00766	gene
+JNLDGHOO_00767	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+JNLDGHOO_00767	gene	cpdA_2
+JNLDGHOO_00768	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+JNLDGHOO_00768	gene	mutY
+JNLDGHOO_00769	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+JNLDGHOO_00769	gene	mutX
+JNLDGHOO_00770	CDS	hypothetical protein
+JNLDGHOO_00770	gene
+JNLDGHOO_00771	CDS	hypothetical protein
+JNLDGHOO_00771	gene
+JNLDGHOO_00772	CDS	hypothetical protein
+JNLDGHOO_00772	gene
+JNLDGHOO_00773	CDS	hypothetical protein
+JNLDGHOO_00773	gene
+JNLDGHOO_00774	CDS	hypothetical protein
+JNLDGHOO_00774	gene
+JNLDGHOO_00775	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+JNLDGHOO_00775	gene	bcrC
+JNLDGHOO_00776	CDS	hypothetical protein
+JNLDGHOO_00776	gene
+JNLDGHOO_00777	CDS	hypothetical protein
+JNLDGHOO_00777	gene
+JNLDGHOO_00778	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+JNLDGHOO_00778	gene	oppF_3
+JNLDGHOO_00779	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+JNLDGHOO_00779	gene	oppD_3
+JNLDGHOO_00780	CDS	nikA	Nickel-binding periplasmic protein
+JNLDGHOO_00780	gene	nikA
+JNLDGHOO_00781	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+JNLDGHOO_00781	gene	ddpC
+JNLDGHOO_00782	CDS	nikB_2	Nickel transport system permease protein NikB
+JNLDGHOO_00782	gene	nikB_2
+JNLDGHOO_00783	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+JNLDGHOO_00783	gene	yqfL
+JNLDGHOO_00784	CDS	ccpN	Transcriptional repressor CcpN
+JNLDGHOO_00784	gene	ccpN
+JNLDGHOO_00785	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+JNLDGHOO_00785	gene	ppsA
+JNLDGHOO_00786	CDS	putative transporter
+JNLDGHOO_00786	gene
+JNLDGHOO_00787	CDS	hypothetical protein
+JNLDGHOO_00787	gene
+JNLDGHOO_00788	CDS	fcuA_4	Ferrichrome receptor FcuA
+JNLDGHOO_00788	gene	fcuA_4
+JNLDGHOO_00789	tRNA	tRNA-Gln(ttg)
+JNLDGHOO_00789	gene
+JNLDGHOO_00790	tRNA	tRNA-His(gtg)
+JNLDGHOO_00790	gene
+JNLDGHOO_00791	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+JNLDGHOO_00791	gene	fchA
+JNLDGHOO_00792	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+JNLDGHOO_00792	gene	clcA
+JNLDGHOO_00793	CDS	hypothetical protein
+JNLDGHOO_00793	gene
+JNLDGHOO_00794	CDS	hypothetical protein
+JNLDGHOO_00794	gene
+JNLDGHOO_00795	CDS	hypothetical protein
+JNLDGHOO_00795	gene
+JNLDGHOO_00796	CDS	hypothetical protein
+JNLDGHOO_00796	gene
+JNLDGHOO_00797	CDS	hypothetical protein
+JNLDGHOO_00797	gene
+JNLDGHOO_00798	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+JNLDGHOO_00798	gene	sdcS_1
+JNLDGHOO_00799	CDS	hypothetical protein
+JNLDGHOO_00799	gene
+JNLDGHOO_00800	CDS	hypothetical protein
+JNLDGHOO_00800	gene
+JNLDGHOO_00801	CDS	cynR	HTH-type transcriptional regulator CynR
+JNLDGHOO_00801	gene	cynR
+JNLDGHOO_00802	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+JNLDGHOO_00802	gene	dgt
+JNLDGHOO_00803	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+JNLDGHOO_00803	gene	menH
+JNLDGHOO_00804	CDS	tetA	Tetracycline resistance protein, class B
+JNLDGHOO_00804	gene	tetA
+JNLDGHOO_00805	CDS	hypothetical protein
+JNLDGHOO_00805	gene
+JNLDGHOO_00806	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+JNLDGHOO_00806	gene	aldA
+JNLDGHOO_00807	CDS	3.4.21.-	putative peptidase
+JNLDGHOO_00807	gene
+JNLDGHOO_00808	CDS	hypothetical protein
+JNLDGHOO_00808	gene
+JNLDGHOO_00809	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+JNLDGHOO_00809	gene	tatD
+JNLDGHOO_00810	CDS	hypothetical protein
+JNLDGHOO_00810	gene
+JNLDGHOO_00811	CDS	hypothetical protein
+JNLDGHOO_00811	gene
+JNLDGHOO_00812	CDS	hypothetical protein
+JNLDGHOO_00812	gene
+JNLDGHOO_00813	CDS	yttP	putative HTH-type transcriptional regulator YttP
+JNLDGHOO_00813	gene	yttP
+JNLDGHOO_00814	CDS	ybhR	Inner membrane transport permease YbhR
+JNLDGHOO_00814	gene	ybhR
+JNLDGHOO_00815	CDS	ybhS	Inner membrane transport permease YbhS
+JNLDGHOO_00815	gene	ybhS
+JNLDGHOO_00816	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+JNLDGHOO_00816	gene	ybhF
+JNLDGHOO_00817	CDS	mdtN	Multidrug resistance protein MdtN
+JNLDGHOO_00817	gene	mdtN
+JNLDGHOO_00818	CDS	hypothetical protein
+JNLDGHOO_00818	gene
+JNLDGHOO_00819	CDS	hypothetical protein
+JNLDGHOO_00819	gene
+JNLDGHOO_00820	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+JNLDGHOO_00820	gene	copA
+JNLDGHOO_00821	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+JNLDGHOO_00821	gene	csoR_2
+JNLDGHOO_00822	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+JNLDGHOO_00822	gene	bcp
+JNLDGHOO_00823	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+JNLDGHOO_00823	gene	potA_2
+JNLDGHOO_00824	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+JNLDGHOO_00824	gene	ydcU
+JNLDGHOO_00825	CDS	futA1_1	Iron uptake protein A1
+JNLDGHOO_00825	gene	futA1_1
+JNLDGHOO_00826	CDS	pbpF_2	Penicillin-binding protein 1F
+JNLDGHOO_00826	gene	pbpF_2
+JNLDGHOO_00827	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+JNLDGHOO_00827	gene	nrdD
+JNLDGHOO_00828	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+JNLDGHOO_00828	gene	nrdG
+JNLDGHOO_00829	CDS	hypothetical protein
+JNLDGHOO_00829	gene
+JNLDGHOO_00830	CDS	cirA_4	Colicin I receptor
+JNLDGHOO_00830	gene	cirA_4
+JNLDGHOO_00831	CDS	hypothetical protein
+JNLDGHOO_00831	gene
+JNLDGHOO_00832	CDS	hypothetical protein
+JNLDGHOO_00832	gene
+JNLDGHOO_00833	CDS	hypothetical protein
+JNLDGHOO_00833	gene
+JNLDGHOO_00834	CDS	btuB_4	Vitamin B12 transporter BtuB
+JNLDGHOO_00834	gene	btuB_4
+JNLDGHOO_00835	CDS	prn_1	Pertactin autotransporter
+JNLDGHOO_00835	gene	prn_1
+JNLDGHOO_00836	CDS	hypothetical protein
+JNLDGHOO_00836	gene
+JNLDGHOO_00837	CDS	exbB_2	Biopolymer transport protein ExbB
+JNLDGHOO_00837	gene	exbB_2
+JNLDGHOO_00838	CDS	hypothetical protein
+JNLDGHOO_00838	gene
+JNLDGHOO_00839	CDS	hypothetical protein
+JNLDGHOO_00839	gene
+JNLDGHOO_00840	CDS	hypothetical protein
+JNLDGHOO_00840	gene
+JNLDGHOO_00841	CDS	sepF_1	Cell division protein SepF
+JNLDGHOO_00841	gene	sepF_1
+JNLDGHOO_00842	CDS	sepF_2	Cell division protein SepF
+JNLDGHOO_00842	gene	sepF_2
+JNLDGHOO_00843	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+JNLDGHOO_00843	gene	proC
+JNLDGHOO_00844	CDS	hypothetical protein
+JNLDGHOO_00844	gene
+JNLDGHOO_00845	CDS	divIVA	Septum site-determining protein DivIVA
+JNLDGHOO_00845	gene	divIVA
+JNLDGHOO_00846	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+JNLDGHOO_00846	gene	rebM
+JNLDGHOO_00847	CDS	argG	6.3.4.5	Argininosuccinate synthase
+JNLDGHOO_00847	gene	argG
+JNLDGHOO_00848	CDS	argH	4.3.2.1	Argininosuccinate lyase
+JNLDGHOO_00848	gene	argH
+JNLDGHOO_00849	CDS	hypothetical protein
+JNLDGHOO_00849	gene
+JNLDGHOO_00850	CDS	hypothetical protein
+JNLDGHOO_00850	gene
+JNLDGHOO_00851	CDS	hypothetical protein
+JNLDGHOO_00851	gene
+JNLDGHOO_00852	CDS	ffh	Signal recognition particle protein
+JNLDGHOO_00852	gene	ffh
+JNLDGHOO_00853	CDS	rpsP	30S ribosomal protein S16
+JNLDGHOO_00853	gene	rpsP
+JNLDGHOO_00854	CDS	hypothetical protein
+JNLDGHOO_00854	gene
+JNLDGHOO_00855	CDS	hypothetical protein
+JNLDGHOO_00855	gene
+JNLDGHOO_00856	CDS	rimM	Ribosome maturation factor RimM
+JNLDGHOO_00856	gene	rimM
+JNLDGHOO_00857	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+JNLDGHOO_00857	gene	trmD
+JNLDGHOO_00858	CDS	hypothetical protein
+JNLDGHOO_00858	gene
+JNLDGHOO_00859	CDS	putative transcriptional regulatory protein/MSMEI_2866
+JNLDGHOO_00859	gene
+JNLDGHOO_00860	CDS	hypothetical protein
+JNLDGHOO_00860	gene
+JNLDGHOO_00861	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+JNLDGHOO_00861	gene	ldhB_2
+JNLDGHOO_00862	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+JNLDGHOO_00862	gene	nrdZ
+JNLDGHOO_00863	CDS	adh_1	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+JNLDGHOO_00863	gene	adh_1
+JNLDGHOO_00864	CDS	modB	Molybdenum transport system permease protein ModB
+JNLDGHOO_00864	gene	modB
+JNLDGHOO_00865	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+JNLDGHOO_00865	gene	ugpC
+JNLDGHOO_00866	CDS	phnS	Putative 2-aminoethylphosphonate-binding periplasmic protein
+JNLDGHOO_00866	gene	phnS
+JNLDGHOO_00867	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+JNLDGHOO_00867	gene	gndA
+JNLDGHOO_00868	CDS	hypothetical protein
+JNLDGHOO_00868	gene
+JNLDGHOO_00869	CDS	adh_2	1.1.1.1	Alcohol dehydrogenase
+JNLDGHOO_00869	gene	adh_2
+JNLDGHOO_00870	CDS	opuCB	Carnitine transport permease protein OpuCB
+JNLDGHOO_00870	gene	opuCB
+JNLDGHOO_00871	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+JNLDGHOO_00871	gene	opuBA_1
+JNLDGHOO_00872	CDS	hypothetical protein
+JNLDGHOO_00872	gene
+JNLDGHOO_00873	CDS	prfC	Peptide chain release factor 3
+JNLDGHOO_00873	gene	prfC
+JNLDGHOO_00874	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+JNLDGHOO_00874	gene	speE
+JNLDGHOO_00875	CDS	hypothetical protein
+JNLDGHOO_00875	gene
+JNLDGHOO_00876	CDS	dcd	3.5.4.13	dCTP deaminase
+JNLDGHOO_00876	gene	dcd
+JNLDGHOO_00877	CDS	hypothetical protein
+JNLDGHOO_00877	gene
+JNLDGHOO_00878	CDS	hypothetical protein
+JNLDGHOO_00878	gene
+JNLDGHOO_00879	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+JNLDGHOO_00879	gene	dctM
+JNLDGHOO_00880	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+JNLDGHOO_00880	gene	dagK
+JNLDGHOO_00881	CDS	tig	5.2.1.8	Trigger factor
+JNLDGHOO_00881	gene	tig
+JNLDGHOO_00882	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+JNLDGHOO_00882	gene	clpP
+JNLDGHOO_00883	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+JNLDGHOO_00883	gene	clpX
+JNLDGHOO_00884	CDS	lon1	3.4.21.53	Lon protease 1
+JNLDGHOO_00884	gene	lon1
+JNLDGHOO_00885	CDS	engB	putative GTP-binding protein EngB
+JNLDGHOO_00885	gene	engB
+JNLDGHOO_00886	CDS	hypothetical protein
+JNLDGHOO_00886	gene
+JNLDGHOO_00887	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+JNLDGHOO_00887	gene	mtnW
+JNLDGHOO_00888	CDS	2.4.-.-	putative glycosyltransferase
+JNLDGHOO_00888	gene
+JNLDGHOO_00889	CDS	hypothetical protein
+JNLDGHOO_00889	gene
+JNLDGHOO_00890	CDS	hypothetical protein
+JNLDGHOO_00890	gene
+JNLDGHOO_00891	CDS	hypothetical protein
+JNLDGHOO_00891	gene
+JNLDGHOO_00892	CDS	hypothetical protein
+JNLDGHOO_00892	gene
+JNLDGHOO_00893	CDS	hypothetical protein
+JNLDGHOO_00893	gene
+JNLDGHOO_00894	CDS	hypothetical protein
+JNLDGHOO_00894	gene
+JNLDGHOO_00895	CDS	hypothetical protein
+JNLDGHOO_00895	gene
+JNLDGHOO_00896	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+JNLDGHOO_00896	gene	braC
+JNLDGHOO_00897	CDS	hypothetical protein
+JNLDGHOO_00897	gene
+JNLDGHOO_00898	CDS	26 kDa periplasmic immunogenic protein
+JNLDGHOO_00898	gene
+JNLDGHOO_00899	CDS	rpmG2	50S ribosomal protein L33 2
+JNLDGHOO_00899	gene	rpmG2
+JNLDGHOO_00900	CDS	secE	Protein translocase subunit SecE
+JNLDGHOO_00900	gene	secE
+JNLDGHOO_00901	CDS	nusG	Transcription termination/antitermination protein NusG
+JNLDGHOO_00901	gene	nusG
+JNLDGHOO_00902	CDS	rplK	50S ribosomal protein L11
+JNLDGHOO_00902	gene	rplK
+JNLDGHOO_00903	CDS	rplA	50S ribosomal protein L1
+JNLDGHOO_00903	gene	rplA
+JNLDGHOO_00904	CDS	rplJ	50S ribosomal protein L10
+JNLDGHOO_00904	gene	rplJ
+JNLDGHOO_00905	CDS	rplL	50S ribosomal protein L7/L12
+JNLDGHOO_00905	gene	rplL
+JNLDGHOO_00906	CDS	cirA_5	Colicin I receptor
+JNLDGHOO_00906	gene	cirA_5
+JNLDGHOO_00907	CDS	hypothetical protein
+JNLDGHOO_00907	gene
+JNLDGHOO_00908	CDS	por	1.2.7.1	Pyruvate synthase
+JNLDGHOO_00908	gene	por
+JNLDGHOO_00909	CDS	gltC_2	HTH-type transcriptional regulator GltC
+JNLDGHOO_00909	gene	gltC_2
+JNLDGHOO_00910	CDS	hypothetical protein
+JNLDGHOO_00910	gene
+JNLDGHOO_00911	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+JNLDGHOO_00911	gene	cdaA
+JNLDGHOO_00912	CDS	cdaR	CdaA regulatory protein CdaR
+JNLDGHOO_00912	gene	cdaR
+JNLDGHOO_00913	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+JNLDGHOO_00913	gene	glmM
+JNLDGHOO_00914	CDS	hypothetical protein
+JNLDGHOO_00914	gene
+JNLDGHOO_00915	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+JNLDGHOO_00915	gene	nfrA1
+JNLDGHOO_00916	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+JNLDGHOO_00916	gene	yabJ
+JNLDGHOO_00917	CDS	hypothetical protein
+JNLDGHOO_00917	gene
+JNLDGHOO_00918	CDS	hypothetical protein
+JNLDGHOO_00918	gene
+JNLDGHOO_00919	CDS	hypothetical protein
+JNLDGHOO_00919	gene
+JNLDGHOO_00920	CDS	hypothetical protein
+JNLDGHOO_00920	gene
+JNLDGHOO_00921	CDS	bioY_2	Biotin transporter BioY
+JNLDGHOO_00921	gene	bioY_2
+JNLDGHOO_00922	CDS	hypothetical protein
+JNLDGHOO_00922	gene
+JNLDGHOO_00923	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+JNLDGHOO_00923	gene	recD2
+JNLDGHOO_00924	CDS	hypothetical protein
+JNLDGHOO_00924	gene
+JNLDGHOO_00925	CDS	proS	6.1.1.15	Proline--tRNA ligase
+JNLDGHOO_00925	gene	proS
+JNLDGHOO_00926	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+JNLDGHOO_00926	gene	ispG
+JNLDGHOO_00927	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+JNLDGHOO_00927	gene	rasP
+JNLDGHOO_00928	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+JNLDGHOO_00928	gene	dxr
+JNLDGHOO_00929	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+JNLDGHOO_00929	gene	cdsA
+JNLDGHOO_00930	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+JNLDGHOO_00930	gene	uppS
+JNLDGHOO_00931	CDS	hypothetical protein
+JNLDGHOO_00931	gene
+JNLDGHOO_00932	CDS	frr	Ribosome-recycling factor
+JNLDGHOO_00932	gene	frr
+JNLDGHOO_00933	CDS	pyrH	2.7.4.22	Uridylate kinase
+JNLDGHOO_00933	gene	pyrH
+JNLDGHOO_00934	CDS	tsf	Elongation factor Ts
+JNLDGHOO_00934	gene	tsf
+JNLDGHOO_00935	CDS	rpsB	30S ribosomal protein S2
+JNLDGHOO_00935	gene	rpsB
+JNLDGHOO_00936	CDS	hypothetical protein
+JNLDGHOO_00936	gene
+JNLDGHOO_00937	CDS	recF_2	DNA replication and repair protein RecF
+JNLDGHOO_00937	gene	recF_2
+JNLDGHOO_00938	CDS	yhaO	putative metallophosphoesterase YhaO
+JNLDGHOO_00938	gene	yhaO
+JNLDGHOO_00939	CDS	hypothetical protein
+JNLDGHOO_00939	gene
+JNLDGHOO_00940	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+JNLDGHOO_00940	gene	yrrK
+JNLDGHOO_00941	CDS	hypothetical protein
+JNLDGHOO_00941	gene
+JNLDGHOO_00942	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+JNLDGHOO_00942	gene	alaS
+JNLDGHOO_00943	CDS	3.5.1.111	2-oxoglutaramate amidase
+JNLDGHOO_00943	gene
+JNLDGHOO_00944	CDS	3.5.1.111	2-oxoglutaramate amidase
+JNLDGHOO_00944	gene
+JNLDGHOO_00945	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+JNLDGHOO_00945	gene	pgdS
+JNLDGHOO_00946	CDS	fieF	Ferrous-iron efflux pump FieF
+JNLDGHOO_00946	gene	fieF
+JNLDGHOO_00947	CDS	hypothetical protein
+JNLDGHOO_00947	gene
+JNLDGHOO_00948	CDS	hypothetical protein
+JNLDGHOO_00948	gene
+JNLDGHOO_00949	CDS	hypothetical protein
+JNLDGHOO_00949	gene
+JNLDGHOO_00950	CDS	hypothetical protein
+JNLDGHOO_00950	gene
+JNLDGHOO_00951	CDS	hypothetical protein
+JNLDGHOO_00951	gene
+JNLDGHOO_00952	CDS	serS	6.1.1.11	Serine--tRNA ligase
+JNLDGHOO_00952	gene	serS
+JNLDGHOO_00953	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+JNLDGHOO_00953	gene	rsmA
+JNLDGHOO_00954	CDS	rnmV	3.1.26.8	Ribonuclease M5
+JNLDGHOO_00954	gene	rnmV
+JNLDGHOO_00955	CDS	arlR	Response regulator ArlR
+JNLDGHOO_00955	gene	arlR
+JNLDGHOO_00956	CDS	eno	4.2.1.11	Enolase
+JNLDGHOO_00956	gene	eno
+JNLDGHOO_00957	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+JNLDGHOO_00957	gene	tpiA
+JNLDGHOO_00958	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+JNLDGHOO_00958	gene	pgk
+JNLDGHOO_00959	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+JNLDGHOO_00959	gene	gap1
+JNLDGHOO_00960	CDS	1.13.12.16	Nitronate monooxygenase
+JNLDGHOO_00960	gene
+JNLDGHOO_00961	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+JNLDGHOO_00961	gene	dapH
+JNLDGHOO_00962	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+JNLDGHOO_00962	gene	lysA
+JNLDGHOO_00963	CDS	glnH_2	Glutamine-binding periplasmic protein
+JNLDGHOO_00963	gene	glnH_2
+JNLDGHOO_00964	CDS	putative membrane protein
+JNLDGHOO_00964	gene
+JNLDGHOO_00965	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+JNLDGHOO_00965	gene	arnT_1
+JNLDGHOO_00966	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+JNLDGHOO_00966	gene	arnT_2
+JNLDGHOO_00967	CDS	hypothetical protein
+JNLDGHOO_00967	gene
+JNLDGHOO_00968	CDS	hypothetical protein
+JNLDGHOO_00968	gene
+JNLDGHOO_00969	CDS	hypothetical protein
+JNLDGHOO_00969	gene
+JNLDGHOO_00970	CDS	rpsR	30S ribosomal protein S18
+JNLDGHOO_00970	gene	rpsR
+JNLDGHOO_00971	CDS	ssb	Single-stranded DNA-binding protein
+JNLDGHOO_00971	gene	ssb
+JNLDGHOO_00972	CDS	rpsF	30S ribosomal protein S6
+JNLDGHOO_00972	gene	rpsF
+JNLDGHOO_00973	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+JNLDGHOO_00973	gene	citC
+JNLDGHOO_00974	CDS	srpC	putative chromate transport protein
+JNLDGHOO_00974	gene	srpC
+JNLDGHOO_00975	CDS	chrA1	Chromate transport protein
+JNLDGHOO_00975	gene	chrA1
+JNLDGHOO_00976	CDS	hypothetical protein
+JNLDGHOO_00976	gene
+JNLDGHOO_00977	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+JNLDGHOO_00977	gene	pspE
+JNLDGHOO_00978	CDS	hypothetical protein
+JNLDGHOO_00978	gene
+JNLDGHOO_00979	CDS	3.1.3.5	5'-nucleotidase
+JNLDGHOO_00979	gene
+JNLDGHOO_00980	CDS	norM	Multidrug resistance protein NorM
+JNLDGHOO_00980	gene	norM
+JNLDGHOO_00981	CDS	hypothetical protein
+JNLDGHOO_00981	gene
+JNLDGHOO_00982	CDS	gltC_3	HTH-type transcriptional regulator GltC
+JNLDGHOO_00982	gene	gltC_3
+JNLDGHOO_00983	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+JNLDGHOO_00983	gene	speF_2
+JNLDGHOO_00984	CDS	potE_2	Putrescine transporter PotE
+JNLDGHOO_00984	gene	potE_2
+JNLDGHOO_00985	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+JNLDGHOO_00985	gene	speF_3
+JNLDGHOO_00986	CDS	hup	DNA-binding protein HU
+JNLDGHOO_00986	gene	hup
+JNLDGHOO_00987	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+JNLDGHOO_00987	gene	mazG
+JNLDGHOO_00988	CDS	spoVB	Stage V sporulation protein B
+JNLDGHOO_00988	gene	spoVB
+JNLDGHOO_00989	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+JNLDGHOO_00989	gene	mfd
+JNLDGHOO_00990	CDS	omp-alpha_2	Outer membrane protein alpha
+JNLDGHOO_00990	gene	omp-alpha_2
+JNLDGHOO_00991	CDS	yvgN	1.1.1.-	Glyoxal reductase
+JNLDGHOO_00991	gene	yvgN
+JNLDGHOO_00992	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+JNLDGHOO_00992	gene	bshA
+JNLDGHOO_00993	CDS	icaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+JNLDGHOO_00993	gene	icaB
+JNLDGHOO_00994	CDS	hypothetical protein
+JNLDGHOO_00994	gene
+JNLDGHOO_00995	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+JNLDGHOO_00995	gene	eptC_2
+JNLDGHOO_00996	CDS	hypothetical protein
+JNLDGHOO_00996	gene
+JNLDGHOO_00997	CDS	epsJ_1	2.4.-.-	putative glycosyltransferase EpsJ
+JNLDGHOO_00997	gene	epsJ_1
+JNLDGHOO_00998	CDS	hypothetical protein
+JNLDGHOO_00998	gene
+JNLDGHOO_00999	CDS	hypothetical protein
+JNLDGHOO_00999	gene
+JNLDGHOO_01000	CDS	hypothetical protein
+JNLDGHOO_01000	gene
+JNLDGHOO_01001	CDS	hypothetical protein
+JNLDGHOO_01001	gene
+JNLDGHOO_01002	tRNA	tRNA-Arg(cct)
+JNLDGHOO_01002	gene
+JNLDGHOO_01003	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+JNLDGHOO_01003	gene	aroB
+JNLDGHOO_01004	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+JNLDGHOO_01004	gene	tyrA
+JNLDGHOO_01005	CDS	hypothetical protein
+JNLDGHOO_01005	gene
+JNLDGHOO_01006	CDS	hypothetical protein
+JNLDGHOO_01006	gene
+JNLDGHOO_01007	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+JNLDGHOO_01007	gene	mnmG
+JNLDGHOO_01008	CDS	hypothetical protein
+JNLDGHOO_01008	gene
+JNLDGHOO_01009	CDS	hypothetical protein
+JNLDGHOO_01009	gene
+JNLDGHOO_01010	CDS	hypothetical protein
+JNLDGHOO_01010	gene
+JNLDGHOO_01011	CDS	hypothetical protein
+JNLDGHOO_01011	gene
+JNLDGHOO_01012	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+JNLDGHOO_01012	gene	lcfB
+JNLDGHOO_01013	CDS	troA	Periplasmic zinc-binding protein TroA
+JNLDGHOO_01013	gene	troA
+JNLDGHOO_01014	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+JNLDGHOO_01014	gene	znuC_1
+JNLDGHOO_01015	CDS	mntB_1	Manganese transport system membrane protein MntB
+JNLDGHOO_01015	gene	mntB_1
+JNLDGHOO_01016	CDS	mntB_2	Manganese transport system membrane protein MntB
+JNLDGHOO_01016	gene	mntB_2
+JNLDGHOO_01017	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+JNLDGHOO_01017	gene	deoC
+JNLDGHOO_01018	CDS	hypothetical protein
+JNLDGHOO_01018	gene
+JNLDGHOO_01019	CDS	hypothetical protein
+JNLDGHOO_01019	gene
+JNLDGHOO_01020	CDS	odh	1.5.1.28	Opine dehydrogenase
+JNLDGHOO_01020	gene	odh
+JNLDGHOO_01021	CDS	hypothetical protein
+JNLDGHOO_01021	gene
+JNLDGHOO_01022	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+JNLDGHOO_01022	gene	tcyC
+JNLDGHOO_01023	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+JNLDGHOO_01023	gene	tcyL_1
+JNLDGHOO_01024	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+JNLDGHOO_01024	gene	tcyL_2
+JNLDGHOO_01025	CDS	hypothetical protein
+JNLDGHOO_01025	gene
+JNLDGHOO_01026	CDS	hypothetical protein
+JNLDGHOO_01026	gene
+JNLDGHOO_01027	CDS	2.3.1.-	Acetyltransferase
+JNLDGHOO_01027	gene
+JNLDGHOO_01028	CDS	fbiB_1	6.3.2.31	Coenzyme F420:L-glutamate ligase
+JNLDGHOO_01028	gene	fbiB_1
+JNLDGHOO_01029	CDS	fbiB_2	6.3.2.31	Coenzyme F420:L-glutamate ligase
+JNLDGHOO_01029	gene	fbiB_2
+JNLDGHOO_01030	CDS	Oxalate-binding protein
+JNLDGHOO_01030	gene
+JNLDGHOO_01031	CDS	hypothetical protein
+JNLDGHOO_01031	gene
+JNLDGHOO_01032	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+JNLDGHOO_01032	gene	yfkO
+JNLDGHOO_01033	CDS	yeeO	putative FMN/FAD exporter YeeO
+JNLDGHOO_01033	gene	yeeO
+JNLDGHOO_01034	CDS	hypothetical protein
+JNLDGHOO_01034	gene
+JNLDGHOO_01035	CDS	hypothetical protein
+JNLDGHOO_01035	gene
+JNLDGHOO_01036	tRNA	tRNA-Arg(acg)
+JNLDGHOO_01036	gene
+JNLDGHOO_01037	tRNA	tRNA-Trp(cca)
+JNLDGHOO_01037	gene
+JNLDGHOO_01038	CDS	dnaA	Chromosomal replication initiator protein DnaA
+JNLDGHOO_01038	gene	dnaA
+JNLDGHOO_01039	CDS	dnaN	2.7.7.7	DNA polymerase III subunit beta
+JNLDGHOO_01039	gene	dnaN
+JNLDGHOO_01040	CDS	hypothetical protein
+JNLDGHOO_01040	gene
+JNLDGHOO_01041	CDS	recF_3	DNA replication and repair protein RecF
+JNLDGHOO_01041	gene	recF_3
+JNLDGHOO_01042	CDS	hypothetical protein
+JNLDGHOO_01042	gene
+JNLDGHOO_01043	CDS	hypothetical protein
+JNLDGHOO_01043	gene
+JNLDGHOO_01044	CDS	hypothetical protein
+JNLDGHOO_01044	gene
+JNLDGHOO_01045	CDS	hypothetical protein
+JNLDGHOO_01045	gene
+JNLDGHOO_01046	CDS	arfA	Peptidoglycan-binding protein ArfA
+JNLDGHOO_01046	gene	arfA
+JNLDGHOO_01047	CDS	GTP cyclohydrolase 1 type 2 
+JNLDGHOO_01047	gene
+JNLDGHOO_01048	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+JNLDGHOO_01048	gene	gph
+JNLDGHOO_01049	CDS	sglT	Sodium/glucose cotransporter
+JNLDGHOO_01049	gene	sglT
+JNLDGHOO_01050	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+JNLDGHOO_01050	gene	soj
+JNLDGHOO_01051	CDS	parB	putative chromosome-partitioning protein ParB
+JNLDGHOO_01051	gene	parB
+JNLDGHOO_01052	CDS	hypothetical protein
+JNLDGHOO_01052	gene
+JNLDGHOO_01053	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+JNLDGHOO_01053	gene	mepM
+JNLDGHOO_01054	CDS	hypothetical protein
+JNLDGHOO_01054	gene
+JNLDGHOO_01055	CDS	cmk_2	2.7.4.25	Cytidylate kinase
+JNLDGHOO_01055	gene	cmk_2
+JNLDGHOO_01056	CDS	lrgA	Antiholin-like protein LrgA
+JNLDGHOO_01056	gene	lrgA
+JNLDGHOO_01057	CDS	yohK	Inner membrane protein YohK
+JNLDGHOO_01057	gene	yohK
+JNLDGHOO_01058	CDS	hypothetical protein
+JNLDGHOO_01058	gene
+JNLDGHOO_01059	CDS	hypothetical protein
+JNLDGHOO_01059	gene
+JNLDGHOO_01060	CDS	hypothetical protein
+JNLDGHOO_01060	gene
+JNLDGHOO_01061	CDS	hypothetical protein
+JNLDGHOO_01061	gene
+JNLDGHOO_01062	CDS	trxA_2	Thioredoxin
+JNLDGHOO_01062	gene	trxA_2
+JNLDGHOO_01063	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+JNLDGHOO_01063	gene	yddA
+JNLDGHOO_01064	CDS	hypothetical protein
+JNLDGHOO_01064	gene
+JNLDGHOO_01065	CDS	hypothetical protein
+JNLDGHOO_01065	gene
+JNLDGHOO_01066	CDS	hypothetical protein
+JNLDGHOO_01066	gene
+JNLDGHOO_01067	CDS	hypothetical protein
+JNLDGHOO_01067	gene
+JNLDGHOO_01068	CDS	hypothetical protein
+JNLDGHOO_01068	gene
+JNLDGHOO_01069	CDS	hypothetical protein
+JNLDGHOO_01069	gene
+JNLDGHOO_01070	CDS	hypothetical protein
+JNLDGHOO_01070	gene
+JNLDGHOO_01071	CDS	hypothetical protein
+JNLDGHOO_01071	gene
+JNLDGHOO_01072	CDS	hypothetical protein
+JNLDGHOO_01072	gene
+JNLDGHOO_01073	CDS	hypothetical protein
+JNLDGHOO_01073	gene
+JNLDGHOO_01074	CDS	hypothetical protein
+JNLDGHOO_01074	gene
+JNLDGHOO_01075	CDS	hypothetical protein
+JNLDGHOO_01075	gene
+JNLDGHOO_01076	CDS	hypothetical protein
+JNLDGHOO_01076	gene
+JNLDGHOO_01077	CDS	hypothetical protein
+JNLDGHOO_01077	gene
+JNLDGHOO_01078	CDS	hypothetical protein
+JNLDGHOO_01078	gene
+JNLDGHOO_01079	CDS	hypothetical protein
+JNLDGHOO_01079	gene
+JNLDGHOO_01080	CDS	hypothetical protein
+JNLDGHOO_01080	gene
+JNLDGHOO_01081	CDS	hypothetical protein
+JNLDGHOO_01081	gene
+JNLDGHOO_01082	CDS	hypothetical protein
+JNLDGHOO_01082	gene
+JNLDGHOO_01083	CDS	hypothetical protein
+JNLDGHOO_01083	gene
+JNLDGHOO_01084	CDS	hypothetical protein
+JNLDGHOO_01084	gene
+JNLDGHOO_01085	CDS	hypothetical protein
+JNLDGHOO_01085	gene
+JNLDGHOO_01086	CDS	hypothetical protein
+JNLDGHOO_01086	gene
+JNLDGHOO_01087	CDS	hypothetical protein
+JNLDGHOO_01087	gene
+JNLDGHOO_01088	CDS	pepT	3.4.11.4	Peptidase T
+JNLDGHOO_01088	gene	pepT
+JNLDGHOO_01089	CDS	dinB	2.7.7.7	DNA polymerase IV
+JNLDGHOO_01089	gene	dinB
+JNLDGHOO_01090	CDS	hypothetical protein
+JNLDGHOO_01090	gene
+JNLDGHOO_01091	CDS	sdpR	Transcriptional repressor SdpR
+JNLDGHOO_01091	gene	sdpR
+JNLDGHOO_01092	CDS	hypothetical protein
+JNLDGHOO_01092	gene
+JNLDGHOO_01093	CDS	hypothetical protein
+JNLDGHOO_01093	gene
+JNLDGHOO_01094	CDS	hypothetical protein
+JNLDGHOO_01094	gene
+JNLDGHOO_01095	CDS	hypothetical protein
+JNLDGHOO_01095	gene
+JNLDGHOO_01096	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+JNLDGHOO_01096	gene	cadA
+JNLDGHOO_01097	CDS	hypothetical protein
+JNLDGHOO_01097	gene
+JNLDGHOO_01098	CDS	smtB	HTH-type transcriptional repressor SmtB
+JNLDGHOO_01098	gene	smtB
+JNLDGHOO_01099	CDS	hypothetical protein
+JNLDGHOO_01099	gene
+JNLDGHOO_01100	CDS	slpA_1	S-layer protein SlpA
+JNLDGHOO_01100	gene	slpA_1
+JNLDGHOO_01101	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+JNLDGHOO_01101	gene	ispE
+JNLDGHOO_01102	CDS	hypothetical protein
+JNLDGHOO_01102	gene
+JNLDGHOO_01103	CDS	hypothetical protein
+JNLDGHOO_01103	gene
+JNLDGHOO_01104	CDS	hypothetical protein
+JNLDGHOO_01104	gene
+JNLDGHOO_01105	CDS	fcuA_5	Ferrichrome receptor FcuA
+JNLDGHOO_01105	gene	fcuA_5
+JNLDGHOO_01106	CDS	btuF	Vitamin B12-binding protein
+JNLDGHOO_01106	gene	btuF
+JNLDGHOO_01107	CDS	hmuU	Hemin transport system permease protein HmuU
+JNLDGHOO_01107	gene	hmuU
+JNLDGHOO_01108	CDS	fhuC	3.6.3.34	Iron(3+)-hydroxamate import ATP-binding protein FhuC
+JNLDGHOO_01108	gene	fhuC
+JNLDGHOO_01109	CDS	pyrG	6.3.4.2	CTP synthase
+JNLDGHOO_01109	gene	pyrG
+JNLDGHOO_01110	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+JNLDGHOO_01110	gene	argS
+JNLDGHOO_01111	CDS	hypothetical protein
+JNLDGHOO_01111	gene
+JNLDGHOO_01112	CDS	zupT	Zinc transporter ZupT
+JNLDGHOO_01112	gene	zupT
+JNLDGHOO_01113	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+JNLDGHOO_01113	gene	esiB_2
+JNLDGHOO_01114	CDS	slpA_2	S-layer protein SlpA
+JNLDGHOO_01114	gene	slpA_2
+JNLDGHOO_01115	CDS	ata_1	Adhesin Ata autotransporter
+JNLDGHOO_01115	gene	ata_1
+JNLDGHOO_01116	CDS	trkA	Trk system potassium uptake protein TrkA
+JNLDGHOO_01116	gene	trkA
+JNLDGHOO_01117	CDS	trkH	Trk system potassium uptake protein TrkH
+JNLDGHOO_01117	gene	trkH
+JNLDGHOO_01118	CDS	htpX	3.4.24.-	Protease HtpX
+JNLDGHOO_01118	gene	htpX
+JNLDGHOO_01119	CDS	hypothetical protein
+JNLDGHOO_01119	gene
+JNLDGHOO_01120	CDS	hypothetical protein
+JNLDGHOO_01120	gene
+JNLDGHOO_01121	CDS	hypothetical protein
+JNLDGHOO_01121	gene
+JNLDGHOO_01122	CDS	perR_1	Peroxide operon regulator
+JNLDGHOO_01122	gene	perR_1
+JNLDGHOO_01123	CDS	hypothetical protein
+JNLDGHOO_01123	gene
+JNLDGHOO_01124	CDS	hypothetical protein
+JNLDGHOO_01124	gene
+JNLDGHOO_01125	CDS	flr	Flavoredoxin
+JNLDGHOO_01125	gene	flr
+JNLDGHOO_01126	CDS	hypothetical protein
+JNLDGHOO_01126	gene
+JNLDGHOO_01127	CDS	hypothetical protein
+JNLDGHOO_01127	gene
+JNLDGHOO_01128	CDS	hypothetical protein
+JNLDGHOO_01128	gene
+JNLDGHOO_01129	CDS	hypothetical protein
+JNLDGHOO_01129	gene
+JNLDGHOO_01130	CDS	hypothetical protein
+JNLDGHOO_01130	gene
+JNLDGHOO_01131	CDS	epsJ_2	2.4.-.-	putative glycosyltransferase EpsJ
+JNLDGHOO_01131	gene	epsJ_2
+JNLDGHOO_01132	CDS	tarD	2.7.7.39	Glycerol-3-phosphate cytidylyltransferase
+JNLDGHOO_01132	gene	tarD
+JNLDGHOO_01133	CDS	2.6.1.51	Serine-pyruvate aminotransferase
+JNLDGHOO_01133	gene
+JNLDGHOO_01134	CDS	hypothetical protein
+JNLDGHOO_01134	gene
+JNLDGHOO_01135	CDS	pgaC	2.4.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine synthase
+JNLDGHOO_01135	gene	pgaC
+JNLDGHOO_01136	CDS	fom3	2.1.1.308	2-hydroxyethylphosphonate methyltransferase
+JNLDGHOO_01136	gene	fom3
+JNLDGHOO_01137	CDS	gumD	2.7.8.31	UDP-glucose:undecaprenyl-phosphate glucose-1-phosphate transferase
+JNLDGHOO_01137	gene	gumD
+JNLDGHOO_01138	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+JNLDGHOO_01138	gene	fic
+JNLDGHOO_01139	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+JNLDGHOO_01139	gene	pfkA
+JNLDGHOO_01140	CDS	hypothetical protein
+JNLDGHOO_01140	gene
+JNLDGHOO_01141	CDS	aroL	2.7.1.71	Shikimate kinase 2
+JNLDGHOO_01141	gene	aroL
+JNLDGHOO_01142	CDS	hypothetical protein
+JNLDGHOO_01142	gene
+JNLDGHOO_01143	CDS	hypothetical protein
+JNLDGHOO_01143	gene
+JNLDGHOO_01144	CDS	hypothetical protein
+JNLDGHOO_01144	gene
+JNLDGHOO_01145	CDS	hypothetical protein
+JNLDGHOO_01145	gene
+JNLDGHOO_01146	CDS	hypothetical protein
+JNLDGHOO_01146	gene
+JNLDGHOO_01147	CDS	folA	1.5.1.3	Dihydrofolate reductase
+JNLDGHOO_01147	gene	folA
+JNLDGHOO_01148	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+JNLDGHOO_01148	gene	thyA1
+JNLDGHOO_01149	CDS	hypothetical protein
+JNLDGHOO_01149	gene
+JNLDGHOO_01150	CDS	ytrE	ABC transporter ATP-binding protein YtrE
+JNLDGHOO_01150	gene	ytrE
+JNLDGHOO_01151	CDS	hypothetical protein
+JNLDGHOO_01151	gene
+JNLDGHOO_01152	CDS	hypothetical protein
+JNLDGHOO_01152	gene
+JNLDGHOO_01153	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+JNLDGHOO_01153	gene	mnmE
+JNLDGHOO_01154	CDS	udp	2.4.2.3	Uridine phosphorylase
+JNLDGHOO_01154	gene	udp
+JNLDGHOO_01155	CDS	perR_2	Transcriptional regulator PerR
+JNLDGHOO_01155	gene	perR_2
+JNLDGHOO_01156	CDS	hypothetical protein
+JNLDGHOO_01156	gene
+JNLDGHOO_01157	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+JNLDGHOO_01157	gene	znuA
+JNLDGHOO_01158	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+JNLDGHOO_01158	gene	znuC_2
+JNLDGHOO_01159	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+JNLDGHOO_01159	gene	znuB
+JNLDGHOO_01160	CDS	hypothetical protein
+JNLDGHOO_01160	gene
+JNLDGHOO_01161	CDS	mleA	4.1.1.101	Malolactic enzyme
+JNLDGHOO_01161	gene	mleA
+JNLDGHOO_01162	CDS	hypothetical protein
+JNLDGHOO_01162	gene
+JNLDGHOO_01163	CDS	hypothetical protein
+JNLDGHOO_01163	gene
+JNLDGHOO_01164	CDS	hypothetical protein
+JNLDGHOO_01164	gene
+JNLDGHOO_01165	CDS	hypothetical protein
+JNLDGHOO_01165	gene
+JNLDGHOO_01166	CDS	hypothetical protein
+JNLDGHOO_01166	gene
+JNLDGHOO_01167	CDS	phnV	Putative 2-aminoethylphosphonate transport system permease protein PhnV
+JNLDGHOO_01167	gene	phnV
+JNLDGHOO_01168	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+JNLDGHOO_01168	gene	potA_3
+JNLDGHOO_01169	CDS	futA1_2	Iron uptake protein A1
+JNLDGHOO_01169	gene	futA1_2
+JNLDGHOO_01170	CDS	hypothetical protein
+JNLDGHOO_01170	gene
+JNLDGHOO_01171	CDS	cirA_6	Colicin I receptor
+JNLDGHOO_01171	gene	cirA_6
+JNLDGHOO_01172	CDS	hypothetical protein
+JNLDGHOO_01172	gene
+JNLDGHOO_01173	CDS	hypothetical protein
+JNLDGHOO_01173	gene
+JNLDGHOO_01174	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+JNLDGHOO_01174	gene	abgB
+JNLDGHOO_01175	CDS	xanQ	Xanthine permease XanQ
+JNLDGHOO_01175	gene	xanQ
+JNLDGHOO_01176	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+JNLDGHOO_01176	gene	xpt
+JNLDGHOO_01177	CDS	ata_2	Adhesin Ata autotransporter
+JNLDGHOO_01177	gene	ata_2
+JNLDGHOO_01178	CDS	hypothetical protein
+JNLDGHOO_01178	gene
+JNLDGHOO_01179	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+JNLDGHOO_01179	gene	recQ
+JNLDGHOO_01180	CDS	corA	Cobalt/magnesium transport protein CorA
+JNLDGHOO_01180	gene	corA
+JNLDGHOO_01181	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+JNLDGHOO_01181	gene	brnQ
+JNLDGHOO_01182	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+JNLDGHOO_01182	gene	proA
+JNLDGHOO_01183	CDS	hypothetical protein
+JNLDGHOO_01183	gene
+JNLDGHOO_01184	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+JNLDGHOO_01184	gene	rsmG
+JNLDGHOO_01185	CDS	hypothetical protein
+JNLDGHOO_01185	gene
+JNLDGHOO_01186	CDS	hypothetical protein
+JNLDGHOO_01186	gene
+JNLDGHOO_01187	CDS	hypothetical protein
+JNLDGHOO_01187	gene
+JNLDGHOO_01188	CDS	hypothetical protein
+JNLDGHOO_01188	gene
+JNLDGHOO_01189	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+JNLDGHOO_01189	gene
+JNLDGHOO_01190	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+JNLDGHOO_01190	gene	mggB
+JNLDGHOO_01191	CDS	hypothetical protein
+JNLDGHOO_01191	gene
+JNLDGHOO_01192	rRNA	5S ribosomal RNA
+JNLDGHOO_01192	gene
+JNLDGHOO_01193	CDS	hypothetical protein
+JNLDGHOO_01193	gene
+JNLDGHOO_01194	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+JNLDGHOO_01194	gene	sdcS_2
+JNLDGHOO_01195	CDS	hypothetical protein
+JNLDGHOO_01195	gene
+JNLDGHOO_01196	CDS	hypothetical protein
+JNLDGHOO_01196	gene
+JNLDGHOO_01197	CDS	hypothetical protein
+JNLDGHOO_01197	gene
+JNLDGHOO_01198	CDS	putative transporter
+JNLDGHOO_01198	gene
+JNLDGHOO_01199	CDS	hypothetical protein
+JNLDGHOO_01199	gene
+JNLDGHOO_01200	CDS	hypothetical protein
+JNLDGHOO_01200	gene
+JNLDGHOO_01201	CDS	Virulence protein
+JNLDGHOO_01201	gene
+JNLDGHOO_01202	CDS	hypothetical protein
+JNLDGHOO_01202	gene
+JNLDGHOO_01203	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+JNLDGHOO_01203	gene	dnaC
+JNLDGHOO_01204	CDS	lon2	3.4.21.53	Lon protease 2
+JNLDGHOO_01204	gene	lon2
+JNLDGHOO_01205	CDS	hypothetical protein
+JNLDGHOO_01205	gene
+JNLDGHOO_01206	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+JNLDGHOO_01206	gene	bioF
+JNLDGHOO_01207	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+JNLDGHOO_01207	gene	bioW
+JNLDGHOO_01208	CDS	rplI	50S ribosomal protein L9
+JNLDGHOO_01208	gene	rplI
+JNLDGHOO_01209	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+JNLDGHOO_01209	gene	gdpP
+JNLDGHOO_01210	CDS	hypothetical protein
+JNLDGHOO_01210	gene
+JNLDGHOO_01211	CDS	rnjA	3.1.-.-	Ribonuclease J1
+JNLDGHOO_01211	gene	rnjA
+JNLDGHOO_01212	CDS	hypothetical protein
+JNLDGHOO_01212	gene
+JNLDGHOO_01213	CDS	hypothetical protein
+JNLDGHOO_01213	gene
+JNLDGHOO_01214	CDS	btuB_5	Vitamin B12 transporter BtuB
+JNLDGHOO_01214	gene	btuB_5
+JNLDGHOO_01215	CDS	topA	5.99.1.2	DNA topoisomerase 1
+JNLDGHOO_01215	gene	topA
+JNLDGHOO_01216	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+JNLDGHOO_01216	gene	trmFO
+JNLDGHOO_01217	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+JNLDGHOO_01217	gene	hslV
+JNLDGHOO_01218	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+JNLDGHOO_01218	gene	clpY
+JNLDGHOO_01219	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+JNLDGHOO_01219	gene	birA
+JNLDGHOO_01220	CDS	bioY_3	Biotin transporter BioY
+JNLDGHOO_01220	gene	bioY_3
+JNLDGHOO_01221	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+JNLDGHOO_01221	gene	coaX
+JNLDGHOO_01222	tRNA	tRNA-Glu(ctc)
+JNLDGHOO_01222	gene
+JNLDGHOO_01223	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+JNLDGHOO_01223	gene	sppA
+JNLDGHOO_01224	CDS	hypothetical protein
+JNLDGHOO_01224	gene
+JNLDGHOO_01225	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+JNLDGHOO_01225	gene	glmS
+JNLDGHOO_01226	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+JNLDGHOO_01226	gene	trpS
+JNLDGHOO_01227	CDS	yocH_2	Cell wall-binding protein YocH
+JNLDGHOO_01227	gene	yocH_2
+JNLDGHOO_01228	CDS	glmU	Bifunctional protein GlmU
+JNLDGHOO_01228	gene	glmU
+JNLDGHOO_01229	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+JNLDGHOO_01229	gene	prs
+JNLDGHOO_01230	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+JNLDGHOO_01230	gene	pth
+JNLDGHOO_01231	CDS	tmk	2.7.4.9	Thymidylate kinase
+JNLDGHOO_01231	gene	tmk
+JNLDGHOO_01232	CDS	ribD	Riboflavin biosynthesis protein RibD
+JNLDGHOO_01232	gene	ribD
+JNLDGHOO_01233	CDS	ribE	2.5.1.9	Riboflavin synthase
+JNLDGHOO_01233	gene	ribE
+JNLDGHOO_01234	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+JNLDGHOO_01234	gene	ribBA
+JNLDGHOO_01235	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+JNLDGHOO_01235	gene	ribH
+JNLDGHOO_01236	CDS	hypothetical protein
+JNLDGHOO_01236	gene
+JNLDGHOO_01237	CDS	hypothetical protein
+JNLDGHOO_01237	gene
+JNLDGHOO_01238	CDS	folP	2.5.1.15	Dihydropteroate synthase
+JNLDGHOO_01238	gene	folP
+JNLDGHOO_01239	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+JNLDGHOO_01239	gene	folB
+JNLDGHOO_01240	CDS	sulD	Bifunctional folate synthesis protein
+JNLDGHOO_01240	gene	sulD
+JNLDGHOO_01241	CDS	omp-alpha_3	Outer membrane protein alpha
+JNLDGHOO_01241	gene	omp-alpha_3
+JNLDGHOO_01242	CDS	hypothetical protein
+JNLDGHOO_01242	gene
+JNLDGHOO_01243	CDS	hypothetical protein
+JNLDGHOO_01243	gene
+JNLDGHOO_01244	CDS	rpmH	50S ribosomal protein L34
+JNLDGHOO_01244	gene	rpmH
+JNLDGHOO_01245	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+JNLDGHOO_01245	gene	rnpA
+JNLDGHOO_01246	CDS	yidD	Putative membrane protein insertion efficiency factor
+JNLDGHOO_01246	gene	yidD
+JNLDGHOO_01247	CDS	yidC	Membrane protein insertase YidC
+JNLDGHOO_01247	gene	yidC
+JNLDGHOO_01248	CDS	hypothetical protein
+JNLDGHOO_01248	gene
+JNLDGHOO_01249	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+JNLDGHOO_01249	gene	tagO
+JNLDGHOO_01250	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+JNLDGHOO_01250	gene	mnaA
+JNLDGHOO_01251	CDS	hypothetical protein
+JNLDGHOO_01251	gene
+JNLDGHOO_01252	CDS	hypothetical protein
+JNLDGHOO_01252	gene
+JNLDGHOO_01253	CDS	atpB	ATP synthase subunit a
+JNLDGHOO_01253	gene	atpB
+JNLDGHOO_01254	CDS	atpE	ATP synthase subunit c
+JNLDGHOO_01254	gene	atpE
+JNLDGHOO_01255	CDS	atpF	ATP synthase subunit b
+JNLDGHOO_01255	gene	atpF
+JNLDGHOO_01256	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+JNLDGHOO_01256	gene	atpH
+JNLDGHOO_01257	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+JNLDGHOO_01257	gene	atpA
+JNLDGHOO_01258	CDS	atpG	ATP synthase gamma chain
+JNLDGHOO_01258	gene	atpG
+JNLDGHOO_01259	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+JNLDGHOO_01259	gene	atpD
+JNLDGHOO_01260	CDS	atpC	ATP synthase epsilon chain
+JNLDGHOO_01260	gene	atpC
+JNLDGHOO_01261	CDS	hypothetical protein
+JNLDGHOO_01261	gene
+JNLDGHOO_01262	CDS	hypothetical protein
+JNLDGHOO_01262	gene
+JNLDGHOO_01263	CDS	hypothetical protein
+JNLDGHOO_01263	gene
+JNLDGHOO_01264	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+JNLDGHOO_01264	gene	siaM
+JNLDGHOO_01265	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+JNLDGHOO_01265	gene	apeA
+JNLDGHOO_01266	CDS	gcdB	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+JNLDGHOO_01266	gene	gcdB
+JNLDGHOO_01267	CDS	hypothetical protein
+JNLDGHOO_01267	gene
+JNLDGHOO_01268	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+JNLDGHOO_01268	gene	msrAB_1
+JNLDGHOO_01269	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+JNLDGHOO_01269	gene	msrAB_2
+JNLDGHOO_01270	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+JNLDGHOO_01270	gene	dsbD
+JNLDGHOO_01271	CDS	hypothetical protein
+JNLDGHOO_01271	gene
+JNLDGHOO_01272	CDS	hypothetical protein
+JNLDGHOO_01272	gene
+JNLDGHOO_01273	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+JNLDGHOO_01273	gene	guaB_2
+JNLDGHOO_01274	CDS	hypothetical protein
+JNLDGHOO_01274	gene
+JNLDGHOO_01275	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+JNLDGHOO_01275	gene	livH
+JNLDGHOO_01276	CDS	hypothetical protein
+JNLDGHOO_01276	gene
+JNLDGHOO_01277	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+JNLDGHOO_01277	gene	opuBA_2
+JNLDGHOO_01278	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+JNLDGHOO_01278	gene	livF
+JNLDGHOO_01279	CDS	hypothetical protein
+JNLDGHOO_01279	gene
+JNLDGHOO_01280	CDS	prn_2	Pertactin autotransporter
+JNLDGHOO_01280	gene	prn_2
+JNLDGHOO_01281	CDS	hypothetical protein
+JNLDGHOO_01281	gene
+JNLDGHOO_01282	CDS	hypothetical protein
+JNLDGHOO_01282	gene
+JNLDGHOO_01283	CDS	hypothetical protein
+JNLDGHOO_01283	gene
+JNLDGHOO_01284	CDS	hypothetical protein
+JNLDGHOO_01284	gene
+JNLDGHOO_01285	CDS	hypothetical protein
+JNLDGHOO_01285	gene
+JNLDGHOO_01286	CDS	hypothetical protein
+JNLDGHOO_01286	gene
+JNLDGHOO_01287	CDS	slyA	Transcriptional regulator SlyA
+JNLDGHOO_01287	gene	slyA

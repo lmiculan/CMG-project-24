@@ -1,0 +1,2773 @@
+locus_tag	ftype	gene	EC_number	product
+OIKPLPPG_00001	CDS	rpsF	30S ribosomal protein S6
+OIKPLPPG_00001	gene	rpsF
+OIKPLPPG_00002	CDS	ssb_1	Single-stranded DNA-binding protein
+OIKPLPPG_00002	gene	ssb_1
+OIKPLPPG_00003	CDS	rpsR	30S ribosomal protein S18
+OIKPLPPG_00003	gene	rpsR
+OIKPLPPG_00004	CDS	hypothetical protein
+OIKPLPPG_00004	gene
+OIKPLPPG_00005	CDS	hypothetical protein
+OIKPLPPG_00005	gene
+OIKPLPPG_00006	CDS	hypothetical protein
+OIKPLPPG_00006	gene
+OIKPLPPG_00007	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+OIKPLPPG_00007	gene	arnT_1
+OIKPLPPG_00008	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+OIKPLPPG_00008	gene	arnT_2
+OIKPLPPG_00009	CDS	putative membrane protein
+OIKPLPPG_00009	gene
+OIKPLPPG_00010	CDS	glnH_1	Glutamine-binding periplasmic protein
+OIKPLPPG_00010	gene	glnH_1
+OIKPLPPG_00011	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+OIKPLPPG_00011	gene	lysA
+OIKPLPPG_00012	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+OIKPLPPG_00012	gene	dapH
+OIKPLPPG_00013	CDS	1.13.12.16	Nitronate monooxygenase
+OIKPLPPG_00013	gene
+OIKPLPPG_00014	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+OIKPLPPG_00014	gene	gap1
+OIKPLPPG_00015	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+OIKPLPPG_00015	gene	pgk
+OIKPLPPG_00016	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+OIKPLPPG_00016	gene	tpiA
+OIKPLPPG_00017	CDS	eno	4.2.1.11	Enolase
+OIKPLPPG_00017	gene	eno
+OIKPLPPG_00018	CDS	arlR	Response regulator ArlR
+OIKPLPPG_00018	gene	arlR
+OIKPLPPG_00019	CDS	rnmV	3.1.26.8	Ribonuclease M5
+OIKPLPPG_00019	gene	rnmV
+OIKPLPPG_00020	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+OIKPLPPG_00020	gene	rsmA
+OIKPLPPG_00021	CDS	serS	6.1.1.11	Serine--tRNA ligase
+OIKPLPPG_00021	gene	serS
+OIKPLPPG_00022	CDS	hypothetical protein
+OIKPLPPG_00022	gene
+OIKPLPPG_00023	CDS	hypothetical protein
+OIKPLPPG_00023	gene
+OIKPLPPG_00024	CDS	hypothetical protein
+OIKPLPPG_00024	gene
+OIKPLPPG_00025	CDS	hypothetical protein
+OIKPLPPG_00025	gene
+OIKPLPPG_00026	CDS	hypothetical protein
+OIKPLPPG_00026	gene
+OIKPLPPG_00027	CDS	fieF	Ferrous-iron efflux pump FieF
+OIKPLPPG_00027	gene	fieF
+OIKPLPPG_00028	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+OIKPLPPG_00028	gene	pgdS
+OIKPLPPG_00029	CDS	3.5.1.111	2-oxoglutaramate amidase
+OIKPLPPG_00029	gene
+OIKPLPPG_00030	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+OIKPLPPG_00030	gene	alaS
+OIKPLPPG_00031	CDS	hypothetical protein
+OIKPLPPG_00031	gene
+OIKPLPPG_00032	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+OIKPLPPG_00032	gene	yrrK
+OIKPLPPG_00033	CDS	hypothetical protein
+OIKPLPPG_00033	gene
+OIKPLPPG_00034	CDS	yhaO	putative metallophosphoesterase YhaO
+OIKPLPPG_00034	gene	yhaO
+OIKPLPPG_00035	CDS	recF	DNA replication and repair protein RecF
+OIKPLPPG_00035	gene	recF
+OIKPLPPG_00036	CDS	hypothetical protein
+OIKPLPPG_00036	gene
+OIKPLPPG_00037	CDS	rpsB	30S ribosomal protein S2
+OIKPLPPG_00037	gene	rpsB
+OIKPLPPG_00038	CDS	tsf	Elongation factor Ts
+OIKPLPPG_00038	gene	tsf
+OIKPLPPG_00039	CDS	pyrH	2.7.4.22	Uridylate kinase
+OIKPLPPG_00039	gene	pyrH
+OIKPLPPG_00040	CDS	frr	Ribosome-recycling factor
+OIKPLPPG_00040	gene	frr
+OIKPLPPG_00041	CDS	hypothetical protein
+OIKPLPPG_00041	gene
+OIKPLPPG_00042	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+OIKPLPPG_00042	gene	uppS
+OIKPLPPG_00043	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+OIKPLPPG_00043	gene	cdsA
+OIKPLPPG_00044	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+OIKPLPPG_00044	gene	dxr
+OIKPLPPG_00045	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+OIKPLPPG_00045	gene	rasP
+OIKPLPPG_00046	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+OIKPLPPG_00046	gene	ispG
+OIKPLPPG_00047	CDS	proS	6.1.1.15	Proline--tRNA ligase
+OIKPLPPG_00047	gene	proS
+OIKPLPPG_00048	CDS	hypothetical protein
+OIKPLPPG_00048	gene
+OIKPLPPG_00049	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+OIKPLPPG_00049	gene	recD2
+OIKPLPPG_00050	CDS	hypothetical protein
+OIKPLPPG_00050	gene
+OIKPLPPG_00051	CDS	hypothetical protein
+OIKPLPPG_00051	gene
+OIKPLPPG_00052	CDS	polA	2.7.7.7	DNA polymerase I
+OIKPLPPG_00052	gene	polA
+OIKPLPPG_00053	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+OIKPLPPG_00053	gene	coaE_1
+OIKPLPPG_00054	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+OIKPLPPG_00054	gene	slt
+OIKPLPPG_00055	CDS	hypothetical protein
+OIKPLPPG_00055	gene
+OIKPLPPG_00056	CDS	rimP	Ribosome maturation factor RimP
+OIKPLPPG_00056	gene	rimP
+OIKPLPPG_00057	CDS	nusA	Transcription termination/antitermination protein NusA
+OIKPLPPG_00057	gene	nusA
+OIKPLPPG_00058	CDS	hypothetical protein
+OIKPLPPG_00058	gene
+OIKPLPPG_00059	CDS	rplGA	putative ribosomal protein YlxQ
+OIKPLPPG_00059	gene	rplGA
+OIKPLPPG_00060	CDS	infB	Translation initiation factor IF-2
+OIKPLPPG_00060	gene	infB
+OIKPLPPG_00061	CDS	rbfA	Ribosome-binding factor A
+OIKPLPPG_00061	gene	rbfA
+OIKPLPPG_00062	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+OIKPLPPG_00062	gene	nrnA
+OIKPLPPG_00063	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+OIKPLPPG_00063	gene	truB
+OIKPLPPG_00064	CDS	ribF	Riboflavin biosynthesis protein RibF
+OIKPLPPG_00064	gene	ribF
+OIKPLPPG_00065	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+OIKPLPPG_00065	gene	lysN
+OIKPLPPG_00066	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+OIKPLPPG_00066	gene	ghrB
+OIKPLPPG_00067	CDS	hypothetical protein
+OIKPLPPG_00067	gene
+OIKPLPPG_00068	CDS	butA	1.1.1.304	Diacetyl reductase [(S)-acetoin forming]
+OIKPLPPG_00068	gene	butA
+OIKPLPPG_00069	CDS	hypothetical protein
+OIKPLPPG_00069	gene
+OIKPLPPG_00070	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+OIKPLPPG_00070	gene	rpfG
+OIKPLPPG_00071	CDS	hypothetical protein
+OIKPLPPG_00071	gene
+OIKPLPPG_00072	CDS	hypothetical protein
+OIKPLPPG_00072	gene
+OIKPLPPG_00073	CDS	hypothetical protein
+OIKPLPPG_00073	gene
+OIKPLPPG_00074	CDS	rny	3.1.-.-	Ribonuclease Y
+OIKPLPPG_00074	gene	rny
+OIKPLPPG_00075	CDS	htrA	Putative serine protease HtrA
+OIKPLPPG_00075	gene	htrA
+OIKPLPPG_00076	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+OIKPLPPG_00076	gene	rlmH
+OIKPLPPG_00077	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+OIKPLPPG_00077	gene	guaB_1
+OIKPLPPG_00078	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+OIKPLPPG_00078	gene	murAA
+OIKPLPPG_00079	CDS	mreB	Rod shape-determining protein MreB
+OIKPLPPG_00079	gene	mreB
+OIKPLPPG_00080	CDS	hypothetical protein
+OIKPLPPG_00080	gene
+OIKPLPPG_00081	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+OIKPLPPG_00081	gene	spoIVB
+OIKPLPPG_00082	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+OIKPLPPG_00082	gene	mlaE
+OIKPLPPG_00083	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+OIKPLPPG_00083	gene	mkl
+OIKPLPPG_00084	CDS	hypothetical protein
+OIKPLPPG_00084	gene
+OIKPLPPG_00085	CDS	tolC	Outer membrane protein TolC
+OIKPLPPG_00085	gene	tolC
+OIKPLPPG_00086	CDS	hypothetical protein
+OIKPLPPG_00086	gene
+OIKPLPPG_00087	CDS	fliA	RNA polymerase sigma factor FliA
+OIKPLPPG_00087	gene	fliA
+OIKPLPPG_00088	CDS	hypothetical protein
+OIKPLPPG_00088	gene
+OIKPLPPG_00089	CDS	bamA	Outer membrane protein assembly factor BamA
+OIKPLPPG_00089	gene	bamA
+OIKPLPPG_00090	CDS	hypothetical protein
+OIKPLPPG_00090	gene
+OIKPLPPG_00091	CDS	hypothetical protein
+OIKPLPPG_00091	gene
+OIKPLPPG_00092	CDS	hypothetical protein
+OIKPLPPG_00092	gene
+OIKPLPPG_00093	CDS	hypothetical protein
+OIKPLPPG_00093	gene
+OIKPLPPG_00094	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+OIKPLPPG_00094	gene	lpxD
+OIKPLPPG_00095	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+OIKPLPPG_00095	gene
+OIKPLPPG_00096	CDS	hypothetical protein
+OIKPLPPG_00096	gene
+OIKPLPPG_00097	CDS	hypothetical protein
+OIKPLPPG_00097	gene
+OIKPLPPG_00098	CDS	udk	2.7.1.48	Uridine kinase
+OIKPLPPG_00098	gene	udk
+OIKPLPPG_00099	CDS	ahpF	1.6.99.3	NADH dehydrogenase
+OIKPLPPG_00099	gene	ahpF
+OIKPLPPG_00100	CDS	nth	4.2.99.18	Endonuclease III
+OIKPLPPG_00100	gene	nth
+OIKPLPPG_00101	CDS	hypothetical protein
+OIKPLPPG_00101	gene
+OIKPLPPG_00102	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+OIKPLPPG_00102	gene	pncA
+OIKPLPPG_00103	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+OIKPLPPG_00103	gene	thiL
+OIKPLPPG_00104	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+OIKPLPPG_00104	gene	gpmA
+OIKPLPPG_00105	CDS	hypothetical protein
+OIKPLPPG_00105	gene
+OIKPLPPG_00106	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+OIKPLPPG_00106	gene	tsaE
+OIKPLPPG_00107	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+OIKPLPPG_00107	gene	tsaB
+OIKPLPPG_00108	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+OIKPLPPG_00108	gene	rimI
+OIKPLPPG_00109	CDS	tsaD	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+OIKPLPPG_00109	gene	tsaD
+OIKPLPPG_00110	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+OIKPLPPG_00110	gene	pdtaS
+OIKPLPPG_00111	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+OIKPLPPG_00111	gene	pdtaR
+OIKPLPPG_00112	CDS	hypothetical protein
+OIKPLPPG_00112	gene
+OIKPLPPG_00113	CDS	hrcA	Heat-inducible transcription repressor HrcA
+OIKPLPPG_00113	gene	hrcA
+OIKPLPPG_00114	CDS	grpE	Protein GrpE
+OIKPLPPG_00114	gene	grpE
+OIKPLPPG_00115	CDS	dnaK	Chaperone protein DnaK
+OIKPLPPG_00115	gene	dnaK
+OIKPLPPG_00116	CDS	dnaJ_1	Chaperone protein DnaJ
+OIKPLPPG_00116	gene	dnaJ_1
+OIKPLPPG_00117	CDS	hypothetical protein
+OIKPLPPG_00117	gene
+OIKPLPPG_00118	CDS	recR	Recombination protein RecR
+OIKPLPPG_00118	gene	recR
+OIKPLPPG_00119	CDS	Nucleoid-associated protein
+OIKPLPPG_00119	gene
+OIKPLPPG_00120	CDS	dnaX	2.7.7.7	DNA polymerase III subunit tau
+OIKPLPPG_00120	gene	dnaX
+OIKPLPPG_00121	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+OIKPLPPG_00121	gene	fumC
+OIKPLPPG_00122	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+OIKPLPPG_00122	gene	murB_1
+OIKPLPPG_00123	CDS	hypothetical protein
+OIKPLPPG_00123	gene
+OIKPLPPG_00124	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+OIKPLPPG_00124	gene	miaB
+OIKPLPPG_00125	CDS	mutS	DNA mismatch repair protein MutS
+OIKPLPPG_00125	gene	mutS
+OIKPLPPG_00126	CDS	mutL	DNA mismatch repair protein MutL
+OIKPLPPG_00126	gene	mutL
+OIKPLPPG_00127	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+OIKPLPPG_00127	gene	rsmJ
+OIKPLPPG_00128	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+OIKPLPPG_00128	gene	miaA
+OIKPLPPG_00129	CDS	hfq	RNA-binding protein Hfq
+OIKPLPPG_00129	gene	hfq
+OIKPLPPG_00130	CDS	hypothetical protein
+OIKPLPPG_00130	gene
+OIKPLPPG_00131	tRNA	tRNA-Val(gac)
+OIKPLPPG_00131	gene
+OIKPLPPG_00132	tRNA	tRNA-Asp(gtc)
+OIKPLPPG_00132	gene
+OIKPLPPG_00133	CDS	xerC	Tyrosine recombinase XerC
+OIKPLPPG_00133	gene	xerC
+OIKPLPPG_00134	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+OIKPLPPG_00134	gene	truA_1
+OIKPLPPG_00135	CDS	hypothetical protein
+OIKPLPPG_00135	gene
+OIKPLPPG_00136	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+OIKPLPPG_00136	gene	apeB
+OIKPLPPG_00137	CDS	S-adenosyl-L-methionine-binding protein
+OIKPLPPG_00137	gene
+OIKPLPPG_00138	CDS	hypothetical protein
+OIKPLPPG_00138	gene
+OIKPLPPG_00139	CDS	hypothetical protein
+OIKPLPPG_00139	gene
+OIKPLPPG_00140	CDS	hypothetical protein
+OIKPLPPG_00140	gene
+OIKPLPPG_00141	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+OIKPLPPG_00141	gene	lysS
+OIKPLPPG_00142	CDS	greA	Transcription elongation factor GreA
+OIKPLPPG_00142	gene	greA
+OIKPLPPG_00143	CDS	potE_1	Putrescine transporter PotE
+OIKPLPPG_00143	gene	potE_1
+OIKPLPPG_00144	CDS	hypothetical protein
+OIKPLPPG_00144	gene
+OIKPLPPG_00145	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+OIKPLPPG_00145	gene	upp
+OIKPLPPG_00146	CDS	hypothetical protein
+OIKPLPPG_00146	gene
+OIKPLPPG_00147	CDS	typA	GTP-binding protein TypA/BipA
+OIKPLPPG_00147	gene	typA
+OIKPLPPG_00148	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+OIKPLPPG_00148	gene	teaD
+OIKPLPPG_00149	CDS	Putative universal stress protein
+OIKPLPPG_00149	gene
+OIKPLPPG_00150	CDS	Putative universal stress protein
+OIKPLPPG_00150	gene
+OIKPLPPG_00151	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+OIKPLPPG_00151	gene	cnrA
+OIKPLPPG_00152	CDS	mdtE	Multidrug resistance protein MdtE
+OIKPLPPG_00152	gene	mdtE
+OIKPLPPG_00153	CDS	hypothetical protein
+OIKPLPPG_00153	gene
+OIKPLPPG_00154	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+OIKPLPPG_00154	gene	truA_2
+OIKPLPPG_00155	CDS	ecfT	Energy-coupling factor transporter transmembrane protein EcfT
+OIKPLPPG_00155	gene	ecfT
+OIKPLPPG_00156	CDS	ecfA2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+OIKPLPPG_00156	gene	ecfA2
+OIKPLPPG_00157	CDS	ecfA1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+OIKPLPPG_00157	gene	ecfA1
+OIKPLPPG_00158	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+OIKPLPPG_00158	gene
+OIKPLPPG_00159	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+OIKPLPPG_00159	gene	eptC_1
+OIKPLPPG_00160	CDS	tfdS	HTH-type transcriptional regulator TfdS
+OIKPLPPG_00160	gene	tfdS
+OIKPLPPG_00161	CDS	hypothetical protein
+OIKPLPPG_00161	gene
+OIKPLPPG_00162	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+OIKPLPPG_00162	gene	msrA
+OIKPLPPG_00163	CDS	argK	3.6.5.-	GTPase ArgK
+OIKPLPPG_00163	gene	argK
+OIKPLPPG_00164	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+OIKPLPPG_00164	gene	mutB_1
+OIKPLPPG_00165	CDS	scpA_1	5.4.99.2	Methylmalonyl-CoA mutase
+OIKPLPPG_00165	gene	scpA_1
+OIKPLPPG_00166	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+OIKPLPPG_00166	gene	mutB_2
+OIKPLPPG_00167	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+OIKPLPPG_00167	gene	gcdC
+OIKPLPPG_00168	CDS	hypothetical protein
+OIKPLPPG_00168	gene
+OIKPLPPG_00169	CDS	pccB	6.4.1.3	Propionyl-CoA carboxylase beta chain
+OIKPLPPG_00169	gene	pccB
+OIKPLPPG_00170	CDS	hypothetical protein
+OIKPLPPG_00170	gene
+OIKPLPPG_00171	CDS	3.6.-.-	putative GTPase
+OIKPLPPG_00171	gene
+OIKPLPPG_00172	CDS	scpA_2	5.4.99.2	Methylmalonyl-CoA mutase
+OIKPLPPG_00172	gene	scpA_2
+OIKPLPPG_00173	CDS	mutB_3	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+OIKPLPPG_00173	gene	mutB_3
+OIKPLPPG_00174	CDS	cat1	2.8.3.-	Succinyl-CoA:coenzyme A transferase
+OIKPLPPG_00174	gene	cat1
+OIKPLPPG_00175	CDS	hypothetical protein
+OIKPLPPG_00175	gene
+OIKPLPPG_00176	CDS	hypothetical protein
+OIKPLPPG_00176	gene
+OIKPLPPG_00177	CDS	hypothetical protein
+OIKPLPPG_00177	gene
+OIKPLPPG_00178	CDS	hypothetical protein
+OIKPLPPG_00178	gene
+OIKPLPPG_00179	CDS	cirA_1	Colicin I receptor
+OIKPLPPG_00179	gene	cirA_1
+OIKPLPPG_00180	CDS	hypothetical protein
+OIKPLPPG_00180	gene
+OIKPLPPG_00181	CDS	hypothetical protein
+OIKPLPPG_00181	gene
+OIKPLPPG_00182	tRNA	tRNA-Ala(ggc)
+OIKPLPPG_00182	gene
+OIKPLPPG_00183	CDS	bioB	2.8.1.6	Biotin synthase
+OIKPLPPG_00183	gene	bioB
+OIKPLPPG_00184	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+OIKPLPPG_00184	gene	coaE_2
+OIKPLPPG_00185	CDS	18 kDa heat shock protein
+OIKPLPPG_00185	gene
+OIKPLPPG_00186	CDS	hypothetical protein
+OIKPLPPG_00186	gene
+OIKPLPPG_00187	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+OIKPLPPG_00187	gene	ileS
+OIKPLPPG_00188	CDS	hypothetical protein
+OIKPLPPG_00188	gene
+OIKPLPPG_00189	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+OIKPLPPG_00189	gene	deoD
+OIKPLPPG_00190	CDS	hypothetical protein
+OIKPLPPG_00190	gene
+OIKPLPPG_00191	CDS	hypothetical protein
+OIKPLPPG_00191	gene
+OIKPLPPG_00192	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+OIKPLPPG_00192	gene	purE_1
+OIKPLPPG_00193	CDS	hypothetical protein
+OIKPLPPG_00193	gene
+OIKPLPPG_00194	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+OIKPLPPG_00194	gene	lpxC
+OIKPLPPG_00195	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+OIKPLPPG_00195	gene	fabZ
+OIKPLPPG_00196	CDS	hypothetical protein
+OIKPLPPG_00196	gene
+OIKPLPPG_00197	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+OIKPLPPG_00197	gene	lpxA
+OIKPLPPG_00198	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+OIKPLPPG_00198	gene	gabR
+OIKPLPPG_00199	CDS	hypothetical protein
+OIKPLPPG_00199	gene
+OIKPLPPG_00200	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+OIKPLPPG_00200	gene	draG
+OIKPLPPG_00201	CDS	hypothetical protein
+OIKPLPPG_00201	gene
+OIKPLPPG_00202	CDS	hypothetical protein
+OIKPLPPG_00202	gene
+OIKPLPPG_00203	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+OIKPLPPG_00203	gene	gyrA
+OIKPLPPG_00204	CDS	hypothetical protein
+OIKPLPPG_00204	gene
+OIKPLPPG_00205	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+OIKPLPPG_00205	gene	cpdA_1
+OIKPLPPG_00206	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+OIKPLPPG_00206	gene	mutY
+OIKPLPPG_00207	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+OIKPLPPG_00207	gene	mutX
+OIKPLPPG_00208	CDS	hypothetical protein
+OIKPLPPG_00208	gene
+OIKPLPPG_00209	CDS	hypothetical protein
+OIKPLPPG_00209	gene
+OIKPLPPG_00210	CDS	hypothetical protein
+OIKPLPPG_00210	gene
+OIKPLPPG_00211	CDS	hypothetical protein
+OIKPLPPG_00211	gene
+OIKPLPPG_00212	CDS	hypothetical protein
+OIKPLPPG_00212	gene
+OIKPLPPG_00213	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+OIKPLPPG_00213	gene	bcrC
+OIKPLPPG_00214	CDS	hypothetical protein
+OIKPLPPG_00214	gene
+OIKPLPPG_00215	CDS	hypothetical protein
+OIKPLPPG_00215	gene
+OIKPLPPG_00216	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+OIKPLPPG_00216	gene	oppF_1
+OIKPLPPG_00217	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+OIKPLPPG_00217	gene	oppD_1
+OIKPLPPG_00218	CDS	nikA_1	Nickel-binding periplasmic protein
+OIKPLPPG_00218	gene	nikA_1
+OIKPLPPG_00219	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+OIKPLPPG_00219	gene	ddpC
+OIKPLPPG_00220	CDS	nikB_1	Nickel transport system permease protein NikB
+OIKPLPPG_00220	gene	nikB_1
+OIKPLPPG_00221	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+OIKPLPPG_00221	gene	yqfL
+OIKPLPPG_00222	CDS	ccpN	Transcriptional repressor CcpN
+OIKPLPPG_00222	gene	ccpN
+OIKPLPPG_00223	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+OIKPLPPG_00223	gene	ppsA
+OIKPLPPG_00224	CDS	putative transporter
+OIKPLPPG_00224	gene
+OIKPLPPG_00225	tRNA	tRNA-Gln(ttg)
+OIKPLPPG_00225	gene
+OIKPLPPG_00226	tRNA	tRNA-His(gtg)
+OIKPLPPG_00226	gene
+OIKPLPPG_00227	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+OIKPLPPG_00227	gene	fchA
+OIKPLPPG_00228	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+OIKPLPPG_00228	gene	clcA
+OIKPLPPG_00229	CDS	hypothetical protein
+OIKPLPPG_00229	gene
+OIKPLPPG_00230	CDS	hypothetical protein
+OIKPLPPG_00230	gene
+OIKPLPPG_00231	CDS	hypothetical protein
+OIKPLPPG_00231	gene
+OIKPLPPG_00232	CDS	hypothetical protein
+OIKPLPPG_00232	gene
+OIKPLPPG_00233	CDS	hypothetical protein
+OIKPLPPG_00233	gene
+OIKPLPPG_00234	CDS	hypothetical protein
+OIKPLPPG_00234	gene
+OIKPLPPG_00235	CDS	alsT_1	Amino-acid carrier protein AlsT
+OIKPLPPG_00235	gene	alsT_1
+OIKPLPPG_00236	CDS	ideR	Iron-dependent repressor IdeR
+OIKPLPPG_00236	gene	ideR
+OIKPLPPG_00237	CDS	hypothetical protein
+OIKPLPPG_00237	gene
+OIKPLPPG_00238	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+OIKPLPPG_00238	gene	metQ_1
+OIKPLPPG_00239	CDS	hypothetical protein
+OIKPLPPG_00239	gene
+OIKPLPPG_00240	CDS	hypothetical protein
+OIKPLPPG_00240	gene
+OIKPLPPG_00241	CDS	hypothetical protein
+OIKPLPPG_00241	gene
+OIKPLPPG_00242	CDS	hypothetical protein
+OIKPLPPG_00242	gene
+OIKPLPPG_00243	CDS	hypothetical protein
+OIKPLPPG_00243	gene
+OIKPLPPG_00244	CDS	hypothetical protein
+OIKPLPPG_00244	gene
+OIKPLPPG_00245	CDS	hypothetical protein
+OIKPLPPG_00245	gene
+OIKPLPPG_00246	CDS	hypothetical protein
+OIKPLPPG_00246	gene
+OIKPLPPG_00247	CDS	hypothetical protein
+OIKPLPPG_00247	gene
+OIKPLPPG_00248	CDS	hypothetical protein
+OIKPLPPG_00248	gene
+OIKPLPPG_00249	CDS	hypothetical protein
+OIKPLPPG_00249	gene
+OIKPLPPG_00250	CDS	rapA	3.6.4.-	RNA polymerase-associated protein RapA
+OIKPLPPG_00250	gene	rapA
+OIKPLPPG_00251	CDS	hypothetical protein
+OIKPLPPG_00251	gene
+OIKPLPPG_00252	CDS	hopD2	3.1.3.48	Effector protein hopD2
+OIKPLPPG_00252	gene	hopD2
+OIKPLPPG_00253	CDS	hypothetical protein
+OIKPLPPG_00253	gene
+OIKPLPPG_00254	CDS	hypothetical protein
+OIKPLPPG_00254	gene
+OIKPLPPG_00255	CDS	hypothetical protein
+OIKPLPPG_00255	gene
+OIKPLPPG_00256	CDS	hypothetical protein
+OIKPLPPG_00256	gene
+OIKPLPPG_00257	CDS	hypothetical protein
+OIKPLPPG_00257	gene
+OIKPLPPG_00258	CDS	hypothetical protein
+OIKPLPPG_00258	gene
+OIKPLPPG_00259	CDS	hypothetical protein
+OIKPLPPG_00259	gene
+OIKPLPPG_00260	CDS	hypothetical protein
+OIKPLPPG_00260	gene
+OIKPLPPG_00261	CDS	2.1.1.72	Modification methylase Eco57IB
+OIKPLPPG_00261	gene
+OIKPLPPG_00262	CDS	3.1.21.4	Type IIS restriction enzyme Eco57I
+OIKPLPPG_00262	gene
+OIKPLPPG_00263	CDS	hypothetical protein
+OIKPLPPG_00263	gene
+OIKPLPPG_00264	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+OIKPLPPG_00264	gene	rlmCD
+OIKPLPPG_00265	CDS	hypothetical protein
+OIKPLPPG_00265	gene
+OIKPLPPG_00266	CDS	hadI_1	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+OIKPLPPG_00266	gene	hadI_1
+OIKPLPPG_00267	CDS	hypothetical protein
+OIKPLPPG_00267	gene
+OIKPLPPG_00268	CDS	fcuA_1	Ferrichrome receptor FcuA
+OIKPLPPG_00268	gene	fcuA_1
+OIKPLPPG_00269	CDS	hypothetical protein
+OIKPLPPG_00269	gene
+OIKPLPPG_00270	CDS	mta	HTH-type transcriptional activator mta
+OIKPLPPG_00270	gene	mta
+OIKPLPPG_00271	CDS	hypothetical protein
+OIKPLPPG_00271	gene
+OIKPLPPG_00272	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+OIKPLPPG_00272	gene	yfbR
+OIKPLPPG_00273	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+OIKPLPPG_00273	gene	thiD
+OIKPLPPG_00274	CDS	hypothetical protein
+OIKPLPPG_00274	gene
+OIKPLPPG_00275	CDS	hypothetical protein
+OIKPLPPG_00275	gene
+OIKPLPPG_00276	CDS	hypothetical protein
+OIKPLPPG_00276	gene
+OIKPLPPG_00277	CDS	Putative universal stress protein
+OIKPLPPG_00277	gene
+OIKPLPPG_00278	CDS	rnj	3.1.-.-	Ribonuclease J
+OIKPLPPG_00278	gene	rnj
+OIKPLPPG_00279	CDS	hypothetical protein
+OIKPLPPG_00279	gene
+OIKPLPPG_00280	CDS	hypothetical protein
+OIKPLPPG_00280	gene
+OIKPLPPG_00281	CDS	hypothetical protein
+OIKPLPPG_00281	gene
+OIKPLPPG_00282	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+OIKPLPPG_00282	gene	folE
+OIKPLPPG_00283	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+OIKPLPPG_00283	gene	queE
+OIKPLPPG_00284	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+OIKPLPPG_00284	gene	queD
+OIKPLPPG_00285	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+OIKPLPPG_00285	gene	queC
+OIKPLPPG_00286	CDS	hypothetical protein
+OIKPLPPG_00286	gene
+OIKPLPPG_00287	tRNA	tRNA-Ala(cgc)
+OIKPLPPG_00287	gene
+OIKPLPPG_00288	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+OIKPLPPG_00288	gene	metQ_2
+OIKPLPPG_00289	CDS	pheA	P-protein
+OIKPLPPG_00289	gene	pheA
+OIKPLPPG_00290	CDS	hypothetical protein
+OIKPLPPG_00290	gene
+OIKPLPPG_00291	CDS	gspF	Putative type II secretion system protein F
+OIKPLPPG_00291	gene	gspF
+OIKPLPPG_00292	CDS	pilT	Twitching mobility protein
+OIKPLPPG_00292	gene	pilT
+OIKPLPPG_00293	CDS	gspE	Putative type II secretion system protein E
+OIKPLPPG_00293	gene	gspE
+OIKPLPPG_00294	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+OIKPLPPG_00294	gene	yfkJ
+OIKPLPPG_00295	CDS	fliU	Flagellar biosynthetic protein FliU
+OIKPLPPG_00295	gene	fliU
+OIKPLPPG_00296	CDS	hypothetical protein
+OIKPLPPG_00296	gene
+OIKPLPPG_00297	CDS	hypothetical protein
+OIKPLPPG_00297	gene
+OIKPLPPG_00298	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+OIKPLPPG_00298	gene	pncB2
+OIKPLPPG_00299	CDS	hypothetical protein
+OIKPLPPG_00299	gene
+OIKPLPPG_00300	CDS	hypothetical protein
+OIKPLPPG_00300	gene
+OIKPLPPG_00301	CDS	ydcP	3.4.-.-	putative protease YdcP
+OIKPLPPG_00301	gene	ydcP
+OIKPLPPG_00302	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+OIKPLPPG_00302	gene	yfiC
+OIKPLPPG_00303	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+OIKPLPPG_00303	gene	mltG
+OIKPLPPG_00304	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+OIKPLPPG_00304	gene	flK
+OIKPLPPG_00305	CDS	hypothetical protein
+OIKPLPPG_00305	gene
+OIKPLPPG_00306	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+OIKPLPPG_00306	gene	pbuO
+OIKPLPPG_00307	CDS	hypothetical protein
+OIKPLPPG_00307	gene
+OIKPLPPG_00308	CDS	hypothetical protein
+OIKPLPPG_00308	gene
+OIKPLPPG_00309	CDS	slpA_1	S-layer protein SlpA
+OIKPLPPG_00309	gene	slpA_1
+OIKPLPPG_00310	CDS	hypothetical protein
+OIKPLPPG_00310	gene
+OIKPLPPG_00311	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+OIKPLPPG_00311	gene	ispE
+OIKPLPPG_00312	CDS	hypothetical protein
+OIKPLPPG_00312	gene
+OIKPLPPG_00313	CDS	hypothetical protein
+OIKPLPPG_00313	gene
+OIKPLPPG_00314	CDS	hypothetical protein
+OIKPLPPG_00314	gene
+OIKPLPPG_00315	tRNA	tRNA-Cys(gca)
+OIKPLPPG_00315	gene
+OIKPLPPG_00316	CDS	ansA	3.5.1.1	L-asparaginase
+OIKPLPPG_00316	gene	ansA
+OIKPLPPG_00317	CDS	Leu/Ile/Val-binding protein 
+OIKPLPPG_00317	gene
+OIKPLPPG_00318	CDS	hypothetical protein
+OIKPLPPG_00318	gene
+OIKPLPPG_00319	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+OIKPLPPG_00319	gene	tag
+OIKPLPPG_00320	CDS	hypothetical protein
+OIKPLPPG_00320	gene
+OIKPLPPG_00321	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+OIKPLPPG_00321	gene	mnmA
+OIKPLPPG_00322	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+OIKPLPPG_00322	gene	fabM
+OIKPLPPG_00323	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+OIKPLPPG_00323	gene	dcuB
+OIKPLPPG_00324	CDS	pbpF_1	Penicillin-binding protein 1F
+OIKPLPPG_00324	gene	pbpF_1
+OIKPLPPG_00325	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+OIKPLPPG_00325	gene	gyrB
+OIKPLPPG_00326	CDS	rpsJ	30S ribosomal protein S10
+OIKPLPPG_00326	gene	rpsJ
+OIKPLPPG_00327	CDS	rplC	50S ribosomal protein L3
+OIKPLPPG_00327	gene	rplC
+OIKPLPPG_00328	CDS	rplD	50S ribosomal protein L4
+OIKPLPPG_00328	gene	rplD
+OIKPLPPG_00329	CDS	rplW	50S ribosomal protein L23
+OIKPLPPG_00329	gene	rplW
+OIKPLPPG_00330	CDS	rplB	50S ribosomal protein L2
+OIKPLPPG_00330	gene	rplB
+OIKPLPPG_00331	CDS	rpsS	30S ribosomal protein S19
+OIKPLPPG_00331	gene	rpsS
+OIKPLPPG_00332	CDS	rplV	50S ribosomal protein L22
+OIKPLPPG_00332	gene	rplV
+OIKPLPPG_00333	CDS	rpsC	30S ribosomal protein S3
+OIKPLPPG_00333	gene	rpsC
+OIKPLPPG_00334	CDS	rplP	50S ribosomal protein L16
+OIKPLPPG_00334	gene	rplP
+OIKPLPPG_00335	CDS	rpmC	50S ribosomal protein L29
+OIKPLPPG_00335	gene	rpmC
+OIKPLPPG_00336	CDS	rpsQ	30S ribosomal protein S17
+OIKPLPPG_00336	gene	rpsQ
+OIKPLPPG_00337	CDS	rplN	50S ribosomal protein L14
+OIKPLPPG_00337	gene	rplN
+OIKPLPPG_00338	CDS	rplX	50S ribosomal protein L24
+OIKPLPPG_00338	gene	rplX
+OIKPLPPG_00339	CDS	rplE	50S ribosomal protein L5
+OIKPLPPG_00339	gene	rplE
+OIKPLPPG_00340	CDS	rpsN2	Alternate 30S ribosomal protein S14
+OIKPLPPG_00340	gene	rpsN2
+OIKPLPPG_00341	CDS	rpsH	30S ribosomal protein S8
+OIKPLPPG_00341	gene	rpsH
+OIKPLPPG_00342	CDS	rplF	50S ribosomal protein L6
+OIKPLPPG_00342	gene	rplF
+OIKPLPPG_00343	CDS	rplR	50S ribosomal protein L18
+OIKPLPPG_00343	gene	rplR
+OIKPLPPG_00344	CDS	rpsE	30S ribosomal protein S5
+OIKPLPPG_00344	gene	rpsE
+OIKPLPPG_00345	CDS	rpmD	50S ribosomal protein L30
+OIKPLPPG_00345	gene	rpmD
+OIKPLPPG_00346	CDS	rplO	50S ribosomal protein L15
+OIKPLPPG_00346	gene	rplO
+OIKPLPPG_00347	CDS	secY	Protein translocase subunit SecY
+OIKPLPPG_00347	gene	secY
+OIKPLPPG_00348	CDS	adk	2.7.4.3	Adenylate kinase
+OIKPLPPG_00348	gene	adk
+OIKPLPPG_00349	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+OIKPLPPG_00349	gene	map
+OIKPLPPG_00350	CDS	infA	Translation initiation factor IF-1
+OIKPLPPG_00350	gene	infA
+OIKPLPPG_00351	CDS	rpsM	30S ribosomal protein S13
+OIKPLPPG_00351	gene	rpsM
+OIKPLPPG_00352	CDS	rpsK	30S ribosomal protein S11
+OIKPLPPG_00352	gene	rpsK
+OIKPLPPG_00353	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+OIKPLPPG_00353	gene	rpoA
+OIKPLPPG_00354	CDS	rplQ	50S ribosomal protein L17
+OIKPLPPG_00354	gene	rplQ
+OIKPLPPG_00355	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+OIKPLPPG_00355	gene	polC_1
+OIKPLPPG_00356	CDS	ribN	Riboflavin transporter
+OIKPLPPG_00356	gene	ribN
+OIKPLPPG_00357	CDS	hypothetical protein
+OIKPLPPG_00357	gene
+OIKPLPPG_00358	CDS	hypothetical protein
+OIKPLPPG_00358	gene
+OIKPLPPG_00359	tRNA	tRNA-Ser(tga)
+OIKPLPPG_00359	gene
+OIKPLPPG_00360	tRNA	tRNA-Ser(gga)
+OIKPLPPG_00360	gene
+OIKPLPPG_00361	CDS	intQ	Putative defective protein IntQ
+OIKPLPPG_00361	gene	intQ
+OIKPLPPG_00362	CDS	hypothetical protein
+OIKPLPPG_00362	gene
+OIKPLPPG_00363	CDS	hypothetical protein
+OIKPLPPG_00363	gene
+OIKPLPPG_00364	CDS	hypothetical protein
+OIKPLPPG_00364	gene
+OIKPLPPG_00365	CDS	lexA	3.4.21.88	LexA repressor
+OIKPLPPG_00365	gene	lexA
+OIKPLPPG_00366	CDS	sutR	HTH-type transcriptional regulator SutR
+OIKPLPPG_00366	gene	sutR
+OIKPLPPG_00367	CDS	hypothetical protein
+OIKPLPPG_00367	gene
+OIKPLPPG_00368	CDS	hypothetical protein
+OIKPLPPG_00368	gene
+OIKPLPPG_00369	CDS	hypothetical protein
+OIKPLPPG_00369	gene
+OIKPLPPG_00370	CDS	hypothetical protein
+OIKPLPPG_00370	gene
+OIKPLPPG_00371	CDS	hypothetical protein
+OIKPLPPG_00371	gene
+OIKPLPPG_00372	CDS	hypothetical protein
+OIKPLPPG_00372	gene
+OIKPLPPG_00373	CDS	hypothetical protein
+OIKPLPPG_00373	gene
+OIKPLPPG_00374	CDS	hypothetical protein
+OIKPLPPG_00374	gene
+OIKPLPPG_00375	CDS	hypothetical protein
+OIKPLPPG_00375	gene
+OIKPLPPG_00376	CDS	Single-stranded DNA-binding protein
+OIKPLPPG_00376	gene
+OIKPLPPG_00377	CDS	radD_1	3.6.4.12	Putative DNA repair helicase RadD
+OIKPLPPG_00377	gene	radD_1
+OIKPLPPG_00378	CDS	hypothetical protein
+OIKPLPPG_00378	gene
+OIKPLPPG_00379	CDS	hypothetical protein
+OIKPLPPG_00379	gene
+OIKPLPPG_00380	CDS	hypothetical protein
+OIKPLPPG_00380	gene
+OIKPLPPG_00381	CDS	hypothetical protein
+OIKPLPPG_00381	gene
+OIKPLPPG_00382	CDS	hypothetical protein
+OIKPLPPG_00382	gene
+OIKPLPPG_00383	CDS	hypothetical protein
+OIKPLPPG_00383	gene
+OIKPLPPG_00384	CDS	hypothetical protein
+OIKPLPPG_00384	gene
+OIKPLPPG_00385	CDS	hypothetical protein
+OIKPLPPG_00385	gene
+OIKPLPPG_00386	CDS	hypothetical protein
+OIKPLPPG_00386	gene
+OIKPLPPG_00387	CDS	hypothetical protein
+OIKPLPPG_00387	gene
+OIKPLPPG_00388	CDS	hypothetical protein
+OIKPLPPG_00388	gene
+OIKPLPPG_00389	CDS	hypothetical protein
+OIKPLPPG_00389	gene
+OIKPLPPG_00390	CDS	hypothetical protein
+OIKPLPPG_00390	gene
+OIKPLPPG_00391	CDS	hypothetical protein
+OIKPLPPG_00391	gene
+OIKPLPPG_00392	CDS	hypothetical protein
+OIKPLPPG_00392	gene
+OIKPLPPG_00393	CDS	hypothetical protein
+OIKPLPPG_00393	gene
+OIKPLPPG_00394	CDS	hypothetical protein
+OIKPLPPG_00394	gene
+OIKPLPPG_00395	CDS	hypothetical protein
+OIKPLPPG_00395	gene
+OIKPLPPG_00396	CDS	hypothetical protein
+OIKPLPPG_00396	gene
+OIKPLPPG_00397	CDS	xkdM	Phage-like element PBSX protein XkdM
+OIKPLPPG_00397	gene	xkdM
+OIKPLPPG_00398	CDS	hypothetical protein
+OIKPLPPG_00398	gene
+OIKPLPPG_00399	CDS	hypothetical protein
+OIKPLPPG_00399	gene
+OIKPLPPG_00400	CDS	hypothetical protein
+OIKPLPPG_00400	gene
+OIKPLPPG_00401	CDS	hypothetical protein
+OIKPLPPG_00401	gene
+OIKPLPPG_00402	CDS	hypothetical protein
+OIKPLPPG_00402	gene
+OIKPLPPG_00403	CDS	hypothetical protein
+OIKPLPPG_00403	gene
+OIKPLPPG_00404	CDS	hypothetical protein
+OIKPLPPG_00404	gene
+OIKPLPPG_00405	CDS	hypothetical protein
+OIKPLPPG_00405	gene
+OIKPLPPG_00406	CDS	hypothetical protein
+OIKPLPPG_00406	gene
+OIKPLPPG_00407	CDS	hypothetical protein
+OIKPLPPG_00407	gene
+OIKPLPPG_00408	CDS	hypothetical protein
+OIKPLPPG_00408	gene
+OIKPLPPG_00409	CDS	hypothetical protein
+OIKPLPPG_00409	gene
+OIKPLPPG_00410	CDS	hypothetical protein
+OIKPLPPG_00410	gene
+OIKPLPPG_00411	CDS	hypothetical protein
+OIKPLPPG_00411	gene
+OIKPLPPG_00412	CDS	hypothetical protein
+OIKPLPPG_00412	gene
+OIKPLPPG_00413	CDS	hypothetical protein
+OIKPLPPG_00413	gene
+OIKPLPPG_00414	CDS	hypothetical protein
+OIKPLPPG_00414	gene
+OIKPLPPG_00415	CDS	yeeO	putative FMN/FAD exporter YeeO
+OIKPLPPG_00415	gene	yeeO
+OIKPLPPG_00416	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+OIKPLPPG_00416	gene	yfkO
+OIKPLPPG_00417	CDS	czcD	Cadmium, cobalt and zinc/H(+)-K(+) antiporter
+OIKPLPPG_00417	gene	czcD
+OIKPLPPG_00418	CDS	hypothetical protein
+OIKPLPPG_00418	gene
+OIKPLPPG_00419	CDS	ywqN	1.-.-.-	Putative NAD(P)H-dependent FMN-containing oxidoreductase YwqN
+OIKPLPPG_00419	gene	ywqN
+OIKPLPPG_00420	CDS	pnbA	3.1.1.-	Para-nitrobenzyl esterase
+OIKPLPPG_00420	gene	pnbA
+OIKPLPPG_00421	CDS	hypothetical protein
+OIKPLPPG_00421	gene
+OIKPLPPG_00422	CDS	cynR_1	HTH-type transcriptional regulator CynR
+OIKPLPPG_00422	gene	cynR_1
+OIKPLPPG_00423	CDS	yvgN_1	1.1.1.-	Glyoxal reductase
+OIKPLPPG_00423	gene	yvgN_1
+OIKPLPPG_00424	CDS	hypothetical protein
+OIKPLPPG_00424	gene
+OIKPLPPG_00425	CDS	Oxalate-binding protein
+OIKPLPPG_00425	gene
+OIKPLPPG_00426	CDS	fbiB	6.3.2.31	Coenzyme F420:L-glutamate ligase
+OIKPLPPG_00426	gene	fbiB
+OIKPLPPG_00427	CDS	yhaI	Inner membrane protein YhaI
+OIKPLPPG_00427	gene	yhaI
+OIKPLPPG_00428	CDS	hypothetical protein
+OIKPLPPG_00428	gene
+OIKPLPPG_00429	CDS	dnaJ_2	Chaperone protein DnaJ
+OIKPLPPG_00429	gene	dnaJ_2
+OIKPLPPG_00430	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+OIKPLPPG_00430	gene	tcyL_1
+OIKPLPPG_00431	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+OIKPLPPG_00431	gene	tcyL_2
+OIKPLPPG_00432	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+OIKPLPPG_00432	gene	tcyC
+OIKPLPPG_00433	CDS	hypothetical protein
+OIKPLPPG_00433	gene
+OIKPLPPG_00434	CDS	odh	1.5.1.28	Opine dehydrogenase
+OIKPLPPG_00434	gene	odh
+OIKPLPPG_00435	CDS	hypothetical protein
+OIKPLPPG_00435	gene
+OIKPLPPG_00436	CDS	yfdC	Inner membrane protein YfdC
+OIKPLPPG_00436	gene	yfdC
+OIKPLPPG_00437	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+OIKPLPPG_00437	gene	deoC
+OIKPLPPG_00438	CDS	mntB_1	Manganese transport system membrane protein MntB
+OIKPLPPG_00438	gene	mntB_1
+OIKPLPPG_00439	CDS	mntB_2	Manganese transport system membrane protein MntB
+OIKPLPPG_00439	gene	mntB_2
+OIKPLPPG_00440	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+OIKPLPPG_00440	gene	znuC_1
+OIKPLPPG_00441	CDS	troA	Periplasmic zinc-binding protein TroA
+OIKPLPPG_00441	gene	troA
+OIKPLPPG_00442	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+OIKPLPPG_00442	gene	lcfB
+OIKPLPPG_00443	CDS	hypothetical protein
+OIKPLPPG_00443	gene
+OIKPLPPG_00444	CDS	hypothetical protein
+OIKPLPPG_00444	gene
+OIKPLPPG_00445	CDS	fcuA_2	Ferrichrome receptor FcuA
+OIKPLPPG_00445	gene	fcuA_2
+OIKPLPPG_00446	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+OIKPLPPG_00446	gene	mnmG
+OIKPLPPG_00447	CDS	hypothetical protein
+OIKPLPPG_00447	gene
+OIKPLPPG_00448	CDS	hypothetical protein
+OIKPLPPG_00448	gene
+OIKPLPPG_00449	CDS	hypothetical protein
+OIKPLPPG_00449	gene
+OIKPLPPG_00450	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+OIKPLPPG_00450	gene	mggB
+OIKPLPPG_00451	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+OIKPLPPG_00451	gene
+OIKPLPPG_00452	CDS	hypothetical protein
+OIKPLPPG_00452	gene
+OIKPLPPG_00453	CDS	hypothetical protein
+OIKPLPPG_00453	gene
+OIKPLPPG_00454	CDS	hypothetical protein
+OIKPLPPG_00454	gene
+OIKPLPPG_00455	CDS	hypothetical protein
+OIKPLPPG_00455	gene
+OIKPLPPG_00456	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+OIKPLPPG_00456	gene	rsmG
+OIKPLPPG_00457	CDS	hypothetical protein
+OIKPLPPG_00457	gene
+OIKPLPPG_00458	CDS	hypothetical protein
+OIKPLPPG_00458	gene
+OIKPLPPG_00459	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+OIKPLPPG_00459	gene	proA
+OIKPLPPG_00460	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+OIKPLPPG_00460	gene	brnQ
+OIKPLPPG_00461	CDS	corA	Cobalt/magnesium transport protein CorA
+OIKPLPPG_00461	gene	corA
+OIKPLPPG_00462	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+OIKPLPPG_00462	gene	recQ
+OIKPLPPG_00463	CDS	btaE	Autotransporter adhesin BtaE
+OIKPLPPG_00463	gene	btaE
+OIKPLPPG_00464	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+OIKPLPPG_00464	gene	tyrA
+OIKPLPPG_00465	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+OIKPLPPG_00465	gene	aroB
+OIKPLPPG_00466	tRNA	tRNA-Arg(cct)
+OIKPLPPG_00466	gene
+OIKPLPPG_00467	CDS	hypothetical protein
+OIKPLPPG_00467	gene
+OIKPLPPG_00468	CDS	hypothetical protein
+OIKPLPPG_00468	gene
+OIKPLPPG_00469	CDS	hypothetical protein
+OIKPLPPG_00469	gene
+OIKPLPPG_00470	CDS	hypothetical protein
+OIKPLPPG_00470	gene
+OIKPLPPG_00471	CDS	epsJ	2.4.-.-	putative glycosyltransferase EpsJ
+OIKPLPPG_00471	gene	epsJ
+OIKPLPPG_00472	CDS	hypothetical protein
+OIKPLPPG_00472	gene
+OIKPLPPG_00473	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+OIKPLPPG_00473	gene	eptC_2
+OIKPLPPG_00474	CDS	hypothetical protein
+OIKPLPPG_00474	gene
+OIKPLPPG_00475	CDS	icaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+OIKPLPPG_00475	gene	icaB
+OIKPLPPG_00476	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+OIKPLPPG_00476	gene	bshA
+OIKPLPPG_00477	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+OIKPLPPG_00477	gene	fpgS
+OIKPLPPG_00478	CDS	rbr	Rubrerythrin
+OIKPLPPG_00478	gene	rbr
+OIKPLPPG_00479	CDS	hypothetical protein
+OIKPLPPG_00479	gene
+OIKPLPPG_00480	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+OIKPLPPG_00480	gene	pitA
+OIKPLPPG_00481	CDS	rbgA	Ribosome biogenesis GTPase A
+OIKPLPPG_00481	gene	rbgA
+OIKPLPPG_00482	CDS	rnhB	3.1.26.4	Ribonuclease HII
+OIKPLPPG_00482	gene	rnhB
+OIKPLPPG_00483	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+OIKPLPPG_00483	gene	csoR_1
+OIKPLPPG_00484	CDS	sirC	1.3.1.76	Precorrin-2 dehydrogenase
+OIKPLPPG_00484	gene	sirC
+OIKPLPPG_00485	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+OIKPLPPG_00485	gene	hemA
+OIKPLPPG_00486	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+OIKPLPPG_00486	gene	hemC
+OIKPLPPG_00487	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+OIKPLPPG_00487	gene	nasF
+OIKPLPPG_00488	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+OIKPLPPG_00488	gene	hemB
+OIKPLPPG_00489	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+OIKPLPPG_00489	gene	hemL
+OIKPLPPG_00490	CDS	hypothetical protein
+OIKPLPPG_00490	gene
+OIKPLPPG_00491	CDS	hypothetical protein
+OIKPLPPG_00491	gene
+OIKPLPPG_00492	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+OIKPLPPG_00492	gene	purF_1
+OIKPLPPG_00493	CDS	hypothetical protein
+OIKPLPPG_00493	gene
+OIKPLPPG_00494	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+OIKPLPPG_00494	gene	ugtP
+OIKPLPPG_00495	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+OIKPLPPG_00495	gene	gtaB
+OIKPLPPG_00496	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+OIKPLPPG_00496	gene	galE
+OIKPLPPG_00497	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+OIKPLPPG_00497	gene	pgcA
+OIKPLPPG_00498	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+OIKPLPPG_00498	gene	glnQ_1
+OIKPLPPG_00499	CDS	glnP_1	Glutamine transport system permease protein GlnP
+OIKPLPPG_00499	gene	glnP_1
+OIKPLPPG_00500	CDS	fliY_1	L-cystine-binding protein FliY
+OIKPLPPG_00500	gene	fliY_1
+OIKPLPPG_00501	CDS	artP_1	Arginine-binding extracellular protein ArtP
+OIKPLPPG_00501	gene	artP_1
+OIKPLPPG_00502	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+OIKPLPPG_00502	gene	rsuA
+OIKPLPPG_00503	CDS	regX3	Sensory transduction protein regX3
+OIKPLPPG_00503	gene	regX3
+OIKPLPPG_00504	CDS	nikE_1	3.6.3.24	Nickel import ATP-binding protein NikE
+OIKPLPPG_00504	gene	nikE_1
+OIKPLPPG_00505	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+OIKPLPPG_00505	gene	oppD_2
+OIKPLPPG_00506	CDS	oppC	Oligopeptide transport system permease protein OppC
+OIKPLPPG_00506	gene	oppC
+OIKPLPPG_00507	CDS	dppB	Dipeptide transport system permease protein DppB
+OIKPLPPG_00507	gene	dppB
+OIKPLPPG_00508	CDS	appA	Oligopeptide-binding protein AppA
+OIKPLPPG_00508	gene	appA
+OIKPLPPG_00509	CDS	hypothetical protein
+OIKPLPPG_00509	gene
+OIKPLPPG_00510	CDS	hypothetical protein
+OIKPLPPG_00510	gene
+OIKPLPPG_00511	CDS	hypothetical protein
+OIKPLPPG_00511	gene
+OIKPLPPG_00512	CDS	hypothetical protein
+OIKPLPPG_00512	gene
+OIKPLPPG_00513	CDS	hypothetical protein
+OIKPLPPG_00513	gene
+OIKPLPPG_00514	CDS	hypothetical protein
+OIKPLPPG_00514	gene
+OIKPLPPG_00515	CDS	hypothetical protein
+OIKPLPPG_00515	gene
+OIKPLPPG_00516	CDS	hypothetical protein
+OIKPLPPG_00516	gene
+OIKPLPPG_00517	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+OIKPLPPG_00517	gene	mleN_1
+OIKPLPPG_00518	CDS	hypothetical protein
+OIKPLPPG_00518	gene
+OIKPLPPG_00519	CDS	hypothetical protein
+OIKPLPPG_00519	gene
+OIKPLPPG_00520	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+OIKPLPPG_00520	gene	fprA1
+OIKPLPPG_00521	CDS	mexA	Multidrug resistance protein MexA
+OIKPLPPG_00521	gene	mexA
+OIKPLPPG_00522	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+OIKPLPPG_00522	gene
+OIKPLPPG_00523	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+OIKPLPPG_00523	gene	ogt
+OIKPLPPG_00524	CDS	smc_1	Chromosome partition protein Smc
+OIKPLPPG_00524	gene	smc_1
+OIKPLPPG_00525	CDS	ftsY	Signal recognition particle receptor FtsY
+OIKPLPPG_00525	gene	ftsY
+OIKPLPPG_00526	CDS	hypothetical protein
+OIKPLPPG_00526	gene
+OIKPLPPG_00527	CDS	hypothetical protein
+OIKPLPPG_00527	gene
+OIKPLPPG_00528	CDS	yofA	HTH-type transcriptional regulator YofA
+OIKPLPPG_00528	gene	yofA
+OIKPLPPG_00529	CDS	hypothetical protein
+OIKPLPPG_00529	gene
+OIKPLPPG_00530	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+OIKPLPPG_00530	gene	pspA
+OIKPLPPG_00531	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+OIKPLPPG_00531	gene	serA
+OIKPLPPG_00532	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+OIKPLPPG_00532	gene	serC
+OIKPLPPG_00533	rRNA	16S ribosomal RNA
+OIKPLPPG_00533	gene
+OIKPLPPG_00534	tRNA	tRNA-Ile(gat)
+OIKPLPPG_00534	gene
+OIKPLPPG_00535	tRNA	tRNA-Ala(tgc)
+OIKPLPPG_00535	gene
+OIKPLPPG_00536	rRNA	23S ribosomal RNA
+OIKPLPPG_00536	gene
+OIKPLPPG_00537	rRNA	5S ribosomal RNA
+OIKPLPPG_00537	gene
+OIKPLPPG_00538	CDS	yicL	putative inner membrane transporter YicL
+OIKPLPPG_00538	gene	yicL
+OIKPLPPG_00539	CDS	lepA	3.6.5.-	Elongation factor 4
+OIKPLPPG_00539	gene	lepA
+OIKPLPPG_00540	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+OIKPLPPG_00540	gene	hemN
+OIKPLPPG_00541	CDS	alr	5.1.1.1	Alanine racemase
+OIKPLPPG_00541	gene	alr
+OIKPLPPG_00542	tRNA	tRNA-Arg(ccg)
+OIKPLPPG_00542	gene
+OIKPLPPG_00543	tRNA	tRNA-Lys(ctt)
+OIKPLPPG_00543	gene
+OIKPLPPG_00544	CDS	thrC	4.2.3.1	Threonine synthase
+OIKPLPPG_00544	gene	thrC
+OIKPLPPG_00545	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+OIKPLPPG_00545	gene	ydjZ_1
+OIKPLPPG_00546	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+OIKPLPPG_00546	gene	tabA
+OIKPLPPG_00547	CDS	bepF	Efflux pump periplasmic linker BepF
+OIKPLPPG_00547	gene	bepF
+OIKPLPPG_00548	CDS	bepE	Efflux pump membrane transporter BepE
+OIKPLPPG_00548	gene	bepE
+OIKPLPPG_00549	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+OIKPLPPG_00549	gene	ppaC
+OIKPLPPG_00550	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+OIKPLPPG_00550	gene	pcrA
+OIKPLPPG_00551	CDS	ligA	6.5.1.2	DNA ligase
+OIKPLPPG_00551	gene	ligA
+OIKPLPPG_00552	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+OIKPLPPG_00552	gene	gatC
+OIKPLPPG_00553	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+OIKPLPPG_00553	gene	gatA
+OIKPLPPG_00554	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+OIKPLPPG_00554	gene	gatB
+OIKPLPPG_00555	CDS	hypothetical protein
+OIKPLPPG_00555	gene
+OIKPLPPG_00556	CDS	uvrB	UvrABC system protein B
+OIKPLPPG_00556	gene	uvrB
+OIKPLPPG_00557	CDS	uvrA	UvrABC system protein A
+OIKPLPPG_00557	gene	uvrA
+OIKPLPPG_00558	CDS	uvrC	UvrABC system protein C
+OIKPLPPG_00558	gene	uvrC
+OIKPLPPG_00559	CDS	hypothetical protein
+OIKPLPPG_00559	gene
+OIKPLPPG_00560	CDS	hypothetical protein
+OIKPLPPG_00560	gene
+OIKPLPPG_00561	CDS	hypothetical protein
+OIKPLPPG_00561	gene
+OIKPLPPG_00562	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+OIKPLPPG_00562	gene	yxdL
+OIKPLPPG_00563	CDS	rpsO	30S ribosomal protein S15
+OIKPLPPG_00563	gene	rpsO
+OIKPLPPG_00564	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+OIKPLPPG_00564	gene	pnp
+OIKPLPPG_00565	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+OIKPLPPG_00565	gene	dut
+OIKPLPPG_00566	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+OIKPLPPG_00566	gene	act
+OIKPLPPG_00567	CDS	hypothetical protein
+OIKPLPPG_00567	gene
+OIKPLPPG_00568	CDS	hypothetical protein
+OIKPLPPG_00568	gene
+OIKPLPPG_00569	CDS	hypothetical protein
+OIKPLPPG_00569	gene
+OIKPLPPG_00570	CDS	hypothetical protein
+OIKPLPPG_00570	gene
+OIKPLPPG_00571	CDS	hypothetical protein
+OIKPLPPG_00571	gene
+OIKPLPPG_00572	CDS	hypothetical protein
+OIKPLPPG_00572	gene
+OIKPLPPG_00573	CDS	hypothetical protein
+OIKPLPPG_00573	gene
+OIKPLPPG_00574	CDS	Int-Tn	Transposase from transposon Tn916
+OIKPLPPG_00574	gene	Int-Tn
+OIKPLPPG_00575	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+OIKPLPPG_00575	gene	mtaB
+OIKPLPPG_00576	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+OIKPLPPG_00576	gene
+OIKPLPPG_00577	CDS	rpsU	30S ribosomal protein S21
+OIKPLPPG_00577	gene	rpsU
+OIKPLPPG_00578	CDS	hypothetical protein
+OIKPLPPG_00578	gene
+OIKPLPPG_00579	CDS	glnA	6.3.1.2	Glutamine synthetase
+OIKPLPPG_00579	gene	glnA
+OIKPLPPG_00580	CDS	hypothetical protein
+OIKPLPPG_00580	gene
+OIKPLPPG_00581	CDS	pilE	Fimbrial protein
+OIKPLPPG_00581	gene	pilE
+OIKPLPPG_00582	CDS	hypothetical protein
+OIKPLPPG_00582	gene
+OIKPLPPG_00583	CDS	hypothetical protein
+OIKPLPPG_00583	gene
+OIKPLPPG_00584	CDS	hypothetical protein
+OIKPLPPG_00584	gene
+OIKPLPPG_00585	CDS	hypothetical protein
+OIKPLPPG_00585	gene
+OIKPLPPG_00586	CDS	hypothetical protein
+OIKPLPPG_00586	gene
+OIKPLPPG_00587	CDS	hypothetical protein
+OIKPLPPG_00587	gene
+OIKPLPPG_00588	CDS	hypothetical protein
+OIKPLPPG_00588	gene
+OIKPLPPG_00589	CDS	hypothetical protein
+OIKPLPPG_00589	gene
+OIKPLPPG_00590	CDS	hypothetical protein
+OIKPLPPG_00590	gene
+OIKPLPPG_00591	CDS	hypothetical protein
+OIKPLPPG_00591	gene
+OIKPLPPG_00592	CDS	hypothetical protein
+OIKPLPPG_00592	gene
+OIKPLPPG_00593	CDS	hypothetical protein
+OIKPLPPG_00593	gene
+OIKPLPPG_00594	CDS	hypothetical protein
+OIKPLPPG_00594	gene
+OIKPLPPG_00595	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+OIKPLPPG_00595	gene	yddA
+OIKPLPPG_00596	CDS	trxA	Thioredoxin
+OIKPLPPG_00596	gene	trxA
+OIKPLPPG_00597	CDS	hypothetical protein
+OIKPLPPG_00597	gene
+OIKPLPPG_00598	CDS	hypothetical protein
+OIKPLPPG_00598	gene
+OIKPLPPG_00599	CDS	hypothetical protein
+OIKPLPPG_00599	gene
+OIKPLPPG_00600	CDS	hypothetical protein
+OIKPLPPG_00600	gene
+OIKPLPPG_00601	CDS	cirA_2	Colicin I receptor
+OIKPLPPG_00601	gene	cirA_2
+OIKPLPPG_00602	CDS	hypothetical protein
+OIKPLPPG_00602	gene
+OIKPLPPG_00603	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+OIKPLPPG_00603	gene	nrdG
+OIKPLPPG_00604	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+OIKPLPPG_00604	gene	nrdD
+OIKPLPPG_00605	CDS	pbpF_2	Penicillin-binding protein 1F
+OIKPLPPG_00605	gene	pbpF_2
+OIKPLPPG_00606	CDS	futA1_1	Iron uptake protein A1
+OIKPLPPG_00606	gene	futA1_1
+OIKPLPPG_00607	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+OIKPLPPG_00607	gene	ydcU
+OIKPLPPG_00608	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+OIKPLPPG_00608	gene	potA_1
+OIKPLPPG_00609	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+OIKPLPPG_00609	gene	bcp
+OIKPLPPG_00610	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+OIKPLPPG_00610	gene	csoR_2
+OIKPLPPG_00611	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+OIKPLPPG_00611	gene	copA
+OIKPLPPG_00612	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+OIKPLPPG_00612	gene	fic
+OIKPLPPG_00613	CDS	mdtN	Multidrug resistance protein MdtN
+OIKPLPPG_00613	gene	mdtN
+OIKPLPPG_00614	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+OIKPLPPG_00614	gene	ybhF
+OIKPLPPG_00615	CDS	ybhS	Inner membrane transport permease YbhS
+OIKPLPPG_00615	gene	ybhS
+OIKPLPPG_00616	CDS	ybhR	Inner membrane transport permease YbhR
+OIKPLPPG_00616	gene	ybhR
+OIKPLPPG_00617	CDS	yttP	putative HTH-type transcriptional regulator YttP
+OIKPLPPG_00617	gene	yttP
+OIKPLPPG_00618	CDS	hypothetical protein
+OIKPLPPG_00618	gene
+OIKPLPPG_00619	CDS	hypothetical protein
+OIKPLPPG_00619	gene
+OIKPLPPG_00620	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+OIKPLPPG_00620	gene	tatD
+OIKPLPPG_00621	CDS	hypothetical protein
+OIKPLPPG_00621	gene
+OIKPLPPG_00622	CDS	3.4.21.-	putative peptidase
+OIKPLPPG_00622	gene
+OIKPLPPG_00623	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+OIKPLPPG_00623	gene	aldA
+OIKPLPPG_00624	CDS	hypothetical protein
+OIKPLPPG_00624	gene
+OIKPLPPG_00625	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+OIKPLPPG_00625	gene	speF_1
+OIKPLPPG_00626	CDS	potE_2	Putrescine transporter PotE
+OIKPLPPG_00626	gene	potE_2
+OIKPLPPG_00627	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+OIKPLPPG_00627	gene	speF_2
+OIKPLPPG_00628	CDS	hup	DNA-binding protein HU
+OIKPLPPG_00628	gene	hup
+OIKPLPPG_00629	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+OIKPLPPG_00629	gene	mazG
+OIKPLPPG_00630	CDS	spoVB	Stage V sporulation protein B
+OIKPLPPG_00630	gene	spoVB
+OIKPLPPG_00631	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+OIKPLPPG_00631	gene	mfd
+OIKPLPPG_00632	CDS	sulD	Bifunctional folate synthesis protein
+OIKPLPPG_00632	gene	sulD
+OIKPLPPG_00633	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+OIKPLPPG_00633	gene	folB
+OIKPLPPG_00634	CDS	folP	2.5.1.15	Dihydropteroate synthase
+OIKPLPPG_00634	gene	folP
+OIKPLPPG_00635	CDS	hypothetical protein
+OIKPLPPG_00635	gene
+OIKPLPPG_00636	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+OIKPLPPG_00636	gene	ribH
+OIKPLPPG_00637	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+OIKPLPPG_00637	gene	ribBA
+OIKPLPPG_00638	CDS	ribE	2.5.1.9	Riboflavin synthase
+OIKPLPPG_00638	gene	ribE
+OIKPLPPG_00639	CDS	ribD	Riboflavin biosynthesis protein RibD
+OIKPLPPG_00639	gene	ribD
+OIKPLPPG_00640	CDS	tmk	2.7.4.9	Thymidylate kinase
+OIKPLPPG_00640	gene	tmk
+OIKPLPPG_00641	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+OIKPLPPG_00641	gene	pth
+OIKPLPPG_00642	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+OIKPLPPG_00642	gene	prs
+OIKPLPPG_00643	CDS	glmU	Bifunctional protein GlmU
+OIKPLPPG_00643	gene	glmU
+OIKPLPPG_00644	CDS	yocH	Cell wall-binding protein YocH
+OIKPLPPG_00644	gene	yocH
+OIKPLPPG_00645	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+OIKPLPPG_00645	gene	trpS
+OIKPLPPG_00646	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+OIKPLPPG_00646	gene	glmS
+OIKPLPPG_00647	CDS	hypothetical protein
+OIKPLPPG_00647	gene
+OIKPLPPG_00648	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+OIKPLPPG_00648	gene	sppA
+OIKPLPPG_00649	tRNA	tRNA-Glu(ctc)
+OIKPLPPG_00649	gene
+OIKPLPPG_00650	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+OIKPLPPG_00650	gene	coaX
+OIKPLPPG_00651	CDS	bioY_1	Biotin transporter BioY
+OIKPLPPG_00651	gene	bioY_1
+OIKPLPPG_00652	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+OIKPLPPG_00652	gene	birA
+OIKPLPPG_00653	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+OIKPLPPG_00653	gene	clpY
+OIKPLPPG_00654	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+OIKPLPPG_00654	gene	hslV
+OIKPLPPG_00655	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+OIKPLPPG_00655	gene	trmFO
+OIKPLPPG_00656	CDS	topA	5.99.1.2	DNA topoisomerase 1
+OIKPLPPG_00656	gene	topA
+OIKPLPPG_00657	CDS	dprA	DNA processing protein DprA
+OIKPLPPG_00657	gene	dprA
+OIKPLPPG_00658	CDS	comM	Competence protein ComM
+OIKPLPPG_00658	gene	comM
+OIKPLPPG_00659	CDS	hypothetical protein
+OIKPLPPG_00659	gene
+OIKPLPPG_00660	CDS	hypothetical protein
+OIKPLPPG_00660	gene
+OIKPLPPG_00661	CDS	cas2	3.1.-.-	CRISPR-associated endoribonuclease Cas2
+OIKPLPPG_00661	gene	cas2
+OIKPLPPG_00662	tRNA	tRNA-Gly(gcc)
+OIKPLPPG_00662	gene
+OIKPLPPG_00663	CDS	hypothetical protein
+OIKPLPPG_00663	gene
+OIKPLPPG_00664	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+OIKPLPPG_00664	gene	cobT_1
+OIKPLPPG_00665	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+OIKPLPPG_00665	gene	cobT_2
+OIKPLPPG_00666	CDS	hypothetical protein
+OIKPLPPG_00666	gene
+OIKPLPPG_00667	CDS	hypothetical protein
+OIKPLPPG_00667	gene
+OIKPLPPG_00668	CDS	hypothetical protein
+OIKPLPPG_00668	gene
+OIKPLPPG_00669	CDS	groL	60 kDa chaperonin
+OIKPLPPG_00669	gene	groL
+OIKPLPPG_00670	CDS	groS	10 kDa chaperonin
+OIKPLPPG_00670	gene	groS
+OIKPLPPG_00671	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+OIKPLPPG_00671	gene	murB_2
+OIKPLPPG_00672	CDS	hypothetical protein
+OIKPLPPG_00672	gene
+OIKPLPPG_00673	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+OIKPLPPG_00673	gene	trmL
+OIKPLPPG_00674	CDS	hypothetical protein
+OIKPLPPG_00674	gene
+OIKPLPPG_00675	CDS	rplS	50S ribosomal protein L19
+OIKPLPPG_00675	gene	rplS
+OIKPLPPG_00676	CDS	sigA	RNA polymerase sigma factor SigA
+OIKPLPPG_00676	gene	sigA
+OIKPLPPG_00677	tRNA	tRNA-Arg(tct)
+OIKPLPPG_00677	gene
+OIKPLPPG_00678	tRNA	tRNA-Pro(tgg)
+OIKPLPPG_00678	gene
+OIKPLPPG_00679	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+OIKPLPPG_00679	gene	yqgF
+OIKPLPPG_00680	CDS	smc_2	Chromosome partition protein Smc
+OIKPLPPG_00680	gene	smc_2
+OIKPLPPG_00681	CDS	hypothetical protein
+OIKPLPPG_00681	gene
+OIKPLPPG_00682	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+OIKPLPPG_00682	gene	lptB
+OIKPLPPG_00683	CDS	lptD_1	LPS-assembly protein LptD
+OIKPLPPG_00683	gene	lptD_1
+OIKPLPPG_00684	CDS	hypothetical protein
+OIKPLPPG_00684	gene
+OIKPLPPG_00685	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+OIKPLPPG_00685	gene
+OIKPLPPG_00686	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+OIKPLPPG_00686	gene	kdsC
+OIKPLPPG_00687	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+OIKPLPPG_00687	gene	kdsD
+OIKPLPPG_00688	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+OIKPLPPG_00688	gene	kdsA
+OIKPLPPG_00689	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+OIKPLPPG_00689	gene	kdsB
+OIKPLPPG_00690	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+OIKPLPPG_00690	gene	lpxK
+OIKPLPPG_00691	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+OIKPLPPG_00691	gene	waaA
+OIKPLPPG_00692	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+OIKPLPPG_00692	gene
+OIKPLPPG_00693	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+OIKPLPPG_00693	gene	lpxB
+OIKPLPPG_00694	CDS	hypothetical protein
+OIKPLPPG_00694	gene
+OIKPLPPG_00695	CDS	sstT	Serine/threonine transporter SstT
+OIKPLPPG_00695	gene	sstT
+OIKPLPPG_00696	CDS	recO	DNA repair protein RecO
+OIKPLPPG_00696	gene	recO
+OIKPLPPG_00697	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+OIKPLPPG_00697	gene	corC_1
+OIKPLPPG_00698	CDS	era	GTPase Era
+OIKPLPPG_00698	gene	era
+OIKPLPPG_00699	CDS	cdd	3.5.4.5	Cytidine deaminase
+OIKPLPPG_00699	gene	cdd
+OIKPLPPG_00700	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+OIKPLPPG_00700	gene	ybeY
+OIKPLPPG_00701	CDS	PhoH-like protein
+OIKPLPPG_00701	gene
+OIKPLPPG_00702	CDS	hypothetical protein
+OIKPLPPG_00702	gene
+OIKPLPPG_00703	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+OIKPLPPG_00703	gene	nadE
+OIKPLPPG_00704	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+OIKPLPPG_00704	gene	cshA
+OIKPLPPG_00705	tRNA	tRNA-Val(tac)
+OIKPLPPG_00705	gene
+OIKPLPPG_00706	tRNA	tRNA-Glu(ttc)
+OIKPLPPG_00706	gene
+OIKPLPPG_00707	tRNA	tRNA-Asn(gtt)
+OIKPLPPG_00707	gene
+OIKPLPPG_00708	CDS	hypothetical protein
+OIKPLPPG_00708	gene
+OIKPLPPG_00709	CDS	hypothetical protein
+OIKPLPPG_00709	gene
+OIKPLPPG_00710	CDS	hypothetical protein
+OIKPLPPG_00710	gene
+OIKPLPPG_00711	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+OIKPLPPG_00711	gene	phoR_1
+OIKPLPPG_00712	CDS	hypothetical protein
+OIKPLPPG_00712	gene
+OIKPLPPG_00713	CDS	hypothetical protein
+OIKPLPPG_00713	gene
+OIKPLPPG_00714	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+OIKPLPPG_00714	gene	yheS
+OIKPLPPG_00715	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+OIKPLPPG_00715	gene	pilQ
+OIKPLPPG_00716	CDS	hypothetical protein
+OIKPLPPG_00716	gene
+OIKPLPPG_00717	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+OIKPLPPG_00717	gene	pgi
+OIKPLPPG_00718	CDS	lptD_2	LPS-assembly protein LptD
+OIKPLPPG_00718	gene	lptD_2
+OIKPLPPG_00719	CDS	hypothetical protein
+OIKPLPPG_00719	gene
+OIKPLPPG_00720	CDS	hypothetical protein
+OIKPLPPG_00720	gene
+OIKPLPPG_00721	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+OIKPLPPG_00721	gene
+OIKPLPPG_00722	CDS	hypothetical protein
+OIKPLPPG_00722	gene
+OIKPLPPG_00723	CDS	hypothetical protein
+OIKPLPPG_00723	gene
+OIKPLPPG_00724	tRNA	tRNA-Gly(tcc)
+OIKPLPPG_00724	gene
+OIKPLPPG_00725	tRNA	tRNA-Pro(cgg)
+OIKPLPPG_00725	gene
+OIKPLPPG_00726	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+OIKPLPPG_00726	gene	sdhA
+OIKPLPPG_00727	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+OIKPLPPG_00727	gene	sdhB
+OIKPLPPG_00728	CDS	hypothetical protein
+OIKPLPPG_00728	gene
+OIKPLPPG_00729	CDS	hypothetical protein
+OIKPLPPG_00729	gene
+OIKPLPPG_00730	CDS	2.7.1.176	Toxin zeta
+OIKPLPPG_00730	gene
+OIKPLPPG_00731	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+OIKPLPPG_00731	gene	queG
+OIKPLPPG_00732	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+OIKPLPPG_00732	gene	polC_2
+OIKPLPPG_00733	CDS	vanW	Vancomycin B-type resistance protein VanW
+OIKPLPPG_00733	gene	vanW
+OIKPLPPG_00734	CDS	hypothetical protein
+OIKPLPPG_00734	gene
+OIKPLPPG_00735	CDS	comEC_1	ComE operon protein 3
+OIKPLPPG_00735	gene	comEC_1
+OIKPLPPG_00736	CDS	comEA	ComE operon protein 1
+OIKPLPPG_00736	gene	comEA
+OIKPLPPG_00737	CDS	hypothetical protein
+OIKPLPPG_00737	gene
+OIKPLPPG_00738	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+OIKPLPPG_00738	gene	coaD
+OIKPLPPG_00739	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+OIKPLPPG_00739	gene	rsmD
+OIKPLPPG_00740	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+OIKPLPPG_00740	gene	gpsA
+OIKPLPPG_00741	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+OIKPLPPG_00741	gene	plsY
+OIKPLPPG_00742	CDS	der	GTPase Der
+OIKPLPPG_00742	gene	der
+OIKPLPPG_00743	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+OIKPLPPG_00743	gene	ftnA
+OIKPLPPG_00744	CDS	hypothetical protein
+OIKPLPPG_00744	gene
+OIKPLPPG_00745	CDS	hypothetical protein
+OIKPLPPG_00745	gene
+OIKPLPPG_00746	CDS	hypothetical protein
+OIKPLPPG_00746	gene
+OIKPLPPG_00747	CDS	hypothetical protein
+OIKPLPPG_00747	gene
+OIKPLPPG_00748	CDS	5.3.2.-	putative tautomerase
+OIKPLPPG_00748	gene
+OIKPLPPG_00749	CDS	hypothetical protein
+OIKPLPPG_00749	gene
+OIKPLPPG_00750	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+OIKPLPPG_00750	gene	purB
+OIKPLPPG_00751	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+OIKPLPPG_00751	gene	purA
+OIKPLPPG_00752	tRNA	tRNA-Gly(ccc)
+OIKPLPPG_00752	gene
+OIKPLPPG_00753	CDS	hypothetical protein
+OIKPLPPG_00753	gene
+OIKPLPPG_00754	CDS	yjiG	Inner membrane protein YjiG
+OIKPLPPG_00754	gene	yjiG
+OIKPLPPG_00755	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+OIKPLPPG_00755	gene	yxeP
+OIKPLPPG_00756	CDS	hypothetical protein
+OIKPLPPG_00756	gene
+OIKPLPPG_00757	CDS	hypothetical protein
+OIKPLPPG_00757	gene
+OIKPLPPG_00758	CDS	hypothetical protein
+OIKPLPPG_00758	gene
+OIKPLPPG_00759	CDS	hypothetical protein
+OIKPLPPG_00759	gene
+OIKPLPPG_00760	CDS	hypothetical protein
+OIKPLPPG_00760	gene
+OIKPLPPG_00761	CDS	hypothetical protein
+OIKPLPPG_00761	gene
+OIKPLPPG_00762	CDS	hypothetical protein
+OIKPLPPG_00762	gene
+OIKPLPPG_00763	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+OIKPLPPG_00763	gene	rclA
+OIKPLPPG_00764	CDS	hypothetical protein
+OIKPLPPG_00764	gene
+OIKPLPPG_00765	CDS	ygaZ	Inner membrane protein YgaZ
+OIKPLPPG_00765	gene	ygaZ
+OIKPLPPG_00766	CDS	hypothetical protein
+OIKPLPPG_00766	gene
+OIKPLPPG_00767	CDS	hypothetical protein
+OIKPLPPG_00767	gene
+OIKPLPPG_00768	CDS	fyuA	Pesticin receptor
+OIKPLPPG_00768	gene	fyuA
+OIKPLPPG_00769	CDS	nikA_2	Nickel-binding periplasmic protein
+OIKPLPPG_00769	gene	nikA_2
+OIKPLPPG_00770	CDS	cmoM	2.1.1.-	tRNA 5-carboxymethoxyuridine methyltransferase
+OIKPLPPG_00770	gene	cmoM
+OIKPLPPG_00771	CDS	nikB_2	Nickel transport system permease protein NikB
+OIKPLPPG_00771	gene	nikB_2
+OIKPLPPG_00772	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+OIKPLPPG_00772	gene	gsiD_1
+OIKPLPPG_00773	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+OIKPLPPG_00773	gene	oppD_3
+OIKPLPPG_00774	CDS	nikE_2	3.6.3.24	Nickel import ATP-binding protein NikE
+OIKPLPPG_00774	gene	nikE_2
+OIKPLPPG_00775	CDS	hypothetical protein
+OIKPLPPG_00775	gene
+OIKPLPPG_00776	CDS	hypothetical protein
+OIKPLPPG_00776	gene
+OIKPLPPG_00777	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+OIKPLPPG_00777	gene	ldhB_1
+OIKPLPPG_00778	CDS	hypothetical protein
+OIKPLPPG_00778	gene
+OIKPLPPG_00779	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+OIKPLPPG_00779	gene	cfiB
+OIKPLPPG_00780	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+OIKPLPPG_00780	gene	dfx
+OIKPLPPG_00781	CDS	rd	1.-.-.-	Rubredoxin
+OIKPLPPG_00781	gene	rd
+OIKPLPPG_00782	CDS	hypothetical protein
+OIKPLPPG_00782	gene
+OIKPLPPG_00783	CDS	hypothetical protein
+OIKPLPPG_00783	gene
+OIKPLPPG_00784	CDS	fusA	Elongation factor G
+OIKPLPPG_00784	gene	fusA
+OIKPLPPG_00785	CDS	rpsG	30S ribosomal protein S7
+OIKPLPPG_00785	gene	rpsG
+OIKPLPPG_00786	CDS	rpsL	30S ribosomal protein S12
+OIKPLPPG_00786	gene	rpsL
+OIKPLPPG_00787	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+OIKPLPPG_00787	gene	rplGB
+OIKPLPPG_00788	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+OIKPLPPG_00788	gene	fas6
+OIKPLPPG_00789	CDS	hypothetical protein
+OIKPLPPG_00789	gene
+OIKPLPPG_00790	CDS	hadI_2	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+OIKPLPPG_00790	gene	hadI_2
+OIKPLPPG_00791	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+OIKPLPPG_00791	gene	ybiH
+OIKPLPPG_00792	CDS	hypothetical protein
+OIKPLPPG_00792	gene
+OIKPLPPG_00793	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+OIKPLPPG_00793	gene	polC_3
+OIKPLPPG_00794	CDS	hypothetical protein
+OIKPLPPG_00794	gene
+OIKPLPPG_00795	CDS	hypothetical protein
+OIKPLPPG_00795	gene
+OIKPLPPG_00796	CDS	cstA	Carbon starvation protein A
+OIKPLPPG_00796	gene	cstA
+OIKPLPPG_00797	CDS	hypothetical protein
+OIKPLPPG_00797	gene
+OIKPLPPG_00798	CDS	hypothetical protein
+OIKPLPPG_00798	gene
+OIKPLPPG_00799	CDS	mrgA	Metalloregulation DNA-binding stress protein
+OIKPLPPG_00799	gene	mrgA
+OIKPLPPG_00800	CDS	melR	Melibiose operon regulatory protein
+OIKPLPPG_00800	gene	melR
+OIKPLPPG_00801	CDS	gltP	Proton/glutamate-aspartate symporter
+OIKPLPPG_00801	gene	gltP
+OIKPLPPG_00802	CDS	hypothetical protein
+OIKPLPPG_00802	gene
+OIKPLPPG_00803	CDS	alsT_2	Amino-acid carrier protein AlsT
+OIKPLPPG_00803	gene	alsT_2
+OIKPLPPG_00804	CDS	alsT_3	Amino-acid carrier protein AlsT
+OIKPLPPG_00804	gene	alsT_3
+OIKPLPPG_00805	CDS	hypothetical protein
+OIKPLPPG_00805	gene
+OIKPLPPG_00806	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+OIKPLPPG_00806	gene	sdcS_1
+OIKPLPPG_00807	CDS	hypothetical protein
+OIKPLPPG_00807	gene
+OIKPLPPG_00808	CDS	hypothetical protein
+OIKPLPPG_00808	gene
+OIKPLPPG_00809	CDS	cynR_2	HTH-type transcriptional regulator CynR
+OIKPLPPG_00809	gene	cynR_2
+OIKPLPPG_00810	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+OIKPLPPG_00810	gene	dgt
+OIKPLPPG_00811	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+OIKPLPPG_00811	gene	menH
+OIKPLPPG_00812	CDS	tetA	Tetracycline resistance protein, class B
+OIKPLPPG_00812	gene	tetA
+OIKPLPPG_00813	CDS	rpsA	30S ribosomal protein S1
+OIKPLPPG_00813	gene	rpsA
+OIKPLPPG_00814	CDS	bioY_2	Biotin transporter BioY
+OIKPLPPG_00814	gene	bioY_2
+OIKPLPPG_00815	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+OIKPLPPG_00815	gene	sodA
+OIKPLPPG_00816	tRNA	tRNA-Thr(cgt)
+OIKPLPPG_00816	gene
+OIKPLPPG_00817	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+OIKPLPPG_00817	gene	ydfG
+OIKPLPPG_00818	CDS	yrrB	TPR repeat-containing protein YrrB
+OIKPLPPG_00818	gene	yrrB
+OIKPLPPG_00819	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+OIKPLPPG_00819	gene	patB
+OIKPLPPG_00820	CDS	hypothetical protein
+OIKPLPPG_00820	gene
+OIKPLPPG_00821	CDS	glnH_2	ABC transporter glutamine-binding protein GlnH
+OIKPLPPG_00821	gene	glnH_2
+OIKPLPPG_00822	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+OIKPLPPG_00822	gene	glnQ_2
+OIKPLPPG_00823	CDS	glnP_2	Glutamine transport system permease protein GlnP
+OIKPLPPG_00823	gene	glnP_2
+OIKPLPPG_00824	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+OIKPLPPG_00824	gene	glnM
+OIKPLPPG_00825	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+OIKPLPPG_00825	gene	nfrA2
+OIKPLPPG_00826	CDS	tcyJ	L-cystine-binding protein TcyJ
+OIKPLPPG_00826	gene	tcyJ
+OIKPLPPG_00827	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+OIKPLPPG_00827	gene	dus
+OIKPLPPG_00828	CDS	hypothetical protein
+OIKPLPPG_00828	gene
+OIKPLPPG_00829	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+OIKPLPPG_00829	gene	purE_2
+OIKPLPPG_00830	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+OIKPLPPG_00830	gene	purC
+OIKPLPPG_00831	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+OIKPLPPG_00831	gene	purF_2
+OIKPLPPG_00832	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+OIKPLPPG_00832	gene	purM
+OIKPLPPG_00833	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+OIKPLPPG_00833	gene	purN
+OIKPLPPG_00834	CDS	purH	Bifunctional purine biosynthesis protein PurH
+OIKPLPPG_00834	gene	purH
+OIKPLPPG_00835	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+OIKPLPPG_00835	gene	purD
+OIKPLPPG_00836	CDS	rpsT	30S ribosomal protein S20
+OIKPLPPG_00836	gene	rpsT
+OIKPLPPG_00837	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+OIKPLPPG_00837	gene	acpS
+OIKPLPPG_00838	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+OIKPLPPG_00838	gene	nnr
+OIKPLPPG_00839	CDS	comEC_2	ComE operon protein 3
+OIKPLPPG_00839	gene	comEC_2
+OIKPLPPG_00840	CDS	hypothetical protein
+OIKPLPPG_00840	gene
+OIKPLPPG_00841	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+OIKPLPPG_00841	gene	ddh
+OIKPLPPG_00842	tRNA	tRNA-Ser(gct)
+OIKPLPPG_00842	gene
+OIKPLPPG_00843	CDS	hypothetical protein
+OIKPLPPG_00843	gene
+OIKPLPPG_00844	CDS	hypothetical protein
+OIKPLPPG_00844	gene
+OIKPLPPG_00845	CDS	hypothetical protein
+OIKPLPPG_00845	gene
+OIKPLPPG_00846	CDS	hypothetical protein
+OIKPLPPG_00846	gene
+OIKPLPPG_00847	CDS	hypothetical protein
+OIKPLPPG_00847	gene
+OIKPLPPG_00848	CDS	gltC_1	HTH-type transcriptional regulator GltC
+OIKPLPPG_00848	gene	gltC_1
+OIKPLPPG_00849	CDS	hypothetical protein
+OIKPLPPG_00849	gene
+OIKPLPPG_00850	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+OIKPLPPG_00850	gene	cdaA
+OIKPLPPG_00851	CDS	cdaR	CdaA regulatory protein CdaR
+OIKPLPPG_00851	gene	cdaR
+OIKPLPPG_00852	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+OIKPLPPG_00852	gene	glmM
+OIKPLPPG_00853	CDS	hypothetical protein
+OIKPLPPG_00853	gene
+OIKPLPPG_00854	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+OIKPLPPG_00854	gene	nfrA1
+OIKPLPPG_00855	CDS	hypothetical protein
+OIKPLPPG_00855	gene
+OIKPLPPG_00856	CDS	hypothetical protein
+OIKPLPPG_00856	gene
+OIKPLPPG_00857	CDS	hypothetical protein
+OIKPLPPG_00857	gene
+OIKPLPPG_00858	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+OIKPLPPG_00858	gene	yabJ
+OIKPLPPG_00859	CDS	hypothetical protein
+OIKPLPPG_00859	gene
+OIKPLPPG_00860	CDS	hypothetical protein
+OIKPLPPG_00860	gene
+OIKPLPPG_00861	CDS	hypothetical protein
+OIKPLPPG_00861	gene
+OIKPLPPG_00862	CDS	hypothetical protein
+OIKPLPPG_00862	gene
+OIKPLPPG_00863	CDS	bioY_3	Biotin transporter BioY
+OIKPLPPG_00863	gene	bioY_3
+OIKPLPPG_00864	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+OIKPLPPG_00864	gene	bioD1
+OIKPLPPG_00865	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+OIKPLPPG_00865	gene	bioA
+OIKPLPPG_00866	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+OIKPLPPG_00866	gene	madA
+OIKPLPPG_00867	CDS	hypothetical protein
+OIKPLPPG_00867	gene
+OIKPLPPG_00868	CDS	Barstar
+OIKPLPPG_00868	gene
+OIKPLPPG_00869	CDS	3.1.27.-	Ribonuclease
+OIKPLPPG_00869	gene
+OIKPLPPG_00870	CDS	gltC_2	HTH-type transcriptional regulator GltC
+OIKPLPPG_00870	gene	gltC_2
+OIKPLPPG_00871	CDS	tal	2.2.1.2	Transaldolase
+OIKPLPPG_00871	gene	tal
+OIKPLPPG_00872	CDS	hypothetical protein
+OIKPLPPG_00872	gene
+OIKPLPPG_00873	CDS	hypothetical protein
+OIKPLPPG_00873	gene
+OIKPLPPG_00874	CDS	nfo	3.1.21.2	putative endonuclease 4
+OIKPLPPG_00874	gene	nfo
+OIKPLPPG_00875	CDS	hypothetical protein
+OIKPLPPG_00875	gene
+OIKPLPPG_00876	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+OIKPLPPG_00876	gene	potA_2
+OIKPLPPG_00877	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+OIKPLPPG_00877	gene	potB
+OIKPLPPG_00878	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+OIKPLPPG_00878	gene	ydcV
+OIKPLPPG_00879	CDS	inhA	4.2.1.103	Isonitrile hydratase
+OIKPLPPG_00879	gene	inhA
+OIKPLPPG_00880	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+OIKPLPPG_00880	gene	potD
+OIKPLPPG_00881	CDS	hypothetical protein
+OIKPLPPG_00881	gene
+OIKPLPPG_00882	CDS	btuB_1	Vitamin B12 transporter BtuB
+OIKPLPPG_00882	gene	btuB_1
+OIKPLPPG_00883	CDS	hypothetical protein
+OIKPLPPG_00883	gene
+OIKPLPPG_00884	CDS	uraA	Uracil permease
+OIKPLPPG_00884	gene	uraA
+OIKPLPPG_00885	CDS	hypothetical protein
+OIKPLPPG_00885	gene
+OIKPLPPG_00886	CDS	hypothetical protein
+OIKPLPPG_00886	gene
+OIKPLPPG_00887	CDS	hypothetical protein
+OIKPLPPG_00887	gene
+OIKPLPPG_00888	CDS	hypothetical protein
+OIKPLPPG_00888	gene
+OIKPLPPG_00889	CDS	yfiY	putative siderophore-binding lipoprotein YfiY
+OIKPLPPG_00889	gene	yfiY
+OIKPLPPG_00890	CDS	hypothetical protein
+OIKPLPPG_00890	gene
+OIKPLPPG_00891	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+OIKPLPPG_00891	gene	corC_2
+OIKPLPPG_00892	CDS	acrR	HTH-type transcriptional regulator AcrR
+OIKPLPPG_00892	gene	acrR
+OIKPLPPG_00893	CDS	hypothetical protein
+OIKPLPPG_00893	gene
+OIKPLPPG_00894	CDS	hypothetical protein
+OIKPLPPG_00894	gene
+OIKPLPPG_00895	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+OIKPLPPG_00895	gene	frp
+OIKPLPPG_00896	CDS	orr	5.1.1.12	Ornithine racemase
+OIKPLPPG_00896	gene	orr
+OIKPLPPG_00897	CDS	alsT_4	Amino-acid carrier protein AlsT
+OIKPLPPG_00897	gene	alsT_4
+OIKPLPPG_00898	CDS	yigZ	IMPACT family member YigZ
+OIKPLPPG_00898	gene	yigZ
+OIKPLPPG_00899	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+OIKPLPPG_00899	gene	esiB_1
+OIKPLPPG_00900	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+OIKPLPPG_00900	gene	korB
+OIKPLPPG_00901	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+OIKPLPPG_00901	gene	korA
+OIKPLPPG_00902	CDS	atpC	ATP synthase epsilon chain
+OIKPLPPG_00902	gene	atpC
+OIKPLPPG_00903	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+OIKPLPPG_00903	gene	atpD
+OIKPLPPG_00904	CDS	atpG	ATP synthase gamma chain
+OIKPLPPG_00904	gene	atpG
+OIKPLPPG_00905	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+OIKPLPPG_00905	gene	atpA
+OIKPLPPG_00906	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+OIKPLPPG_00906	gene	atpH
+OIKPLPPG_00907	CDS	atpF	ATP synthase subunit b
+OIKPLPPG_00907	gene	atpF
+OIKPLPPG_00908	CDS	atpE	ATP synthase subunit c
+OIKPLPPG_00908	gene	atpE
+OIKPLPPG_00909	CDS	atpB	ATP synthase subunit a
+OIKPLPPG_00909	gene	atpB
+OIKPLPPG_00910	CDS	hypothetical protein
+OIKPLPPG_00910	gene
+OIKPLPPG_00911	CDS	hypothetical protein
+OIKPLPPG_00911	gene
+OIKPLPPG_00912	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+OIKPLPPG_00912	gene	mnaA
+OIKPLPPG_00913	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+OIKPLPPG_00913	gene	tagO
+OIKPLPPG_00914	CDS	hypothetical protein
+OIKPLPPG_00914	gene
+OIKPLPPG_00915	CDS	yidC2	Membrane protein insertase YidC 2
+OIKPLPPG_00915	gene	yidC2
+OIKPLPPG_00916	CDS	yidD	Putative membrane protein insertion efficiency factor
+OIKPLPPG_00916	gene	yidD
+OIKPLPPG_00917	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+OIKPLPPG_00917	gene	rnpA
+OIKPLPPG_00918	CDS	rpmH	50S ribosomal protein L34
+OIKPLPPG_00918	gene	rpmH
+OIKPLPPG_00919	CDS	hypothetical protein
+OIKPLPPG_00919	gene
+OIKPLPPG_00920	CDS	slpA_2	S-layer protein SlpA
+OIKPLPPG_00920	gene	slpA_2
+OIKPLPPG_00921	CDS	hypothetical protein
+OIKPLPPG_00921	gene
+OIKPLPPG_00922	CDS	hypothetical protein
+OIKPLPPG_00922	gene
+OIKPLPPG_00923	CDS	hypothetical protein
+OIKPLPPG_00923	gene
+OIKPLPPG_00924	tRNA	tRNA-Leu(tag)
+OIKPLPPG_00924	gene
+OIKPLPPG_00925	CDS	mscL	Large-conductance mechanosensitive channel
+OIKPLPPG_00925	gene	mscL
+OIKPLPPG_00926	CDS	hypothetical protein
+OIKPLPPG_00926	gene
+OIKPLPPG_00927	CDS	hypothetical protein
+OIKPLPPG_00927	gene
+OIKPLPPG_00928	CDS	hypothetical protein
+OIKPLPPG_00928	gene
+OIKPLPPG_00929	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+OIKPLPPG_00929	gene	ulaF
+OIKPLPPG_00930	CDS	ata	Adhesin Ata autotransporter
+OIKPLPPG_00930	gene	ata
+OIKPLPPG_00931	CDS	hypothetical protein
+OIKPLPPG_00931	gene
+OIKPLPPG_00932	CDS	hypothetical protein
+OIKPLPPG_00932	gene
+OIKPLPPG_00933	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+OIKPLPPG_00933	gene	cysS
+OIKPLPPG_00934	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+OIKPLPPG_00934	gene	mrnC
+OIKPLPPG_00935	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+OIKPLPPG_00935	gene
+OIKPLPPG_00936	CDS	hypothetical protein
+OIKPLPPG_00936	gene
+OIKPLPPG_00937	CDS	secG	putative protein-export membrane protein SecG
+OIKPLPPG_00937	gene	secG
+OIKPLPPG_00938	CDS	rnr	3.1.13.1	Ribonuclease R
+OIKPLPPG_00938	gene	rnr
+OIKPLPPG_00939	CDS	smpB	SsrA-binding protein
+OIKPLPPG_00939	gene	smpB
+OIKPLPPG_00940	CDS	hypothetical protein
+OIKPLPPG_00940	gene
+OIKPLPPG_00941	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+OIKPLPPG_00941	gene	cwlC
+OIKPLPPG_00942	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+OIKPLPPG_00942	gene	pgaB
+OIKPLPPG_00943	CDS	hypothetical protein
+OIKPLPPG_00943	gene
+OIKPLPPG_00944	CDS	hypothetical protein
+OIKPLPPG_00944	gene
+OIKPLPPG_00945	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+OIKPLPPG_00945	gene	pyrF
+OIKPLPPG_00946	CDS	pyrE	2.4.2.10	Orotate phosphoribosyltransferase
+OIKPLPPG_00946	gene	pyrE
+OIKPLPPG_00947	CDS	hypothetical protein
+OIKPLPPG_00947	gene
+OIKPLPPG_00948	CDS	fapR	Transcription factor FapR
+OIKPLPPG_00948	gene	fapR
+OIKPLPPG_00949	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+OIKPLPPG_00949	gene	plsX
+OIKPLPPG_00950	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+OIKPLPPG_00950	gene	fabH
+OIKPLPPG_00951	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+OIKPLPPG_00951	gene	fabD
+OIKPLPPG_00952	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+OIKPLPPG_00952	gene	fabG
+OIKPLPPG_00953	CDS	acpP	Acyl carrier protein
+OIKPLPPG_00953	gene	acpP
+OIKPLPPG_00954	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+OIKPLPPG_00954	gene	fabF
+OIKPLPPG_00955	CDS	rnc	3.1.26.3	Ribonuclease 3
+OIKPLPPG_00955	gene	rnc
+OIKPLPPG_00956	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+OIKPLPPG_00956	gene	menI
+OIKPLPPG_00957	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+OIKPLPPG_00957	gene	cobO
+OIKPLPPG_00958	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+OIKPLPPG_00958	gene	ydjZ_2
+OIKPLPPG_00959	CDS	hypothetical protein
+OIKPLPPG_00959	gene
+OIKPLPPG_00960	CDS	hypothetical protein
+OIKPLPPG_00960	gene
+OIKPLPPG_00961	CDS	hypothetical protein
+OIKPLPPG_00961	gene
+OIKPLPPG_00962	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+OIKPLPPG_00962	gene	purL
+OIKPLPPG_00963	CDS	hypothetical protein
+OIKPLPPG_00963	gene
+OIKPLPPG_00964	CDS	hypothetical protein
+OIKPLPPG_00964	gene
+OIKPLPPG_00965	CDS	mntP	putative manganese efflux pump MntP
+OIKPLPPG_00965	gene	mntP
+OIKPLPPG_00966	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+OIKPLPPG_00966	gene	mleN_2
+OIKPLPPG_00967	CDS	cirA_3	Colicin I receptor
+OIKPLPPG_00967	gene	cirA_3
+OIKPLPPG_00968	CDS	3.5.1.111	2-oxoglutaramate amidase
+OIKPLPPG_00968	gene
+OIKPLPPG_00969	CDS	hypothetical protein
+OIKPLPPG_00969	gene
+OIKPLPPG_00970	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+OIKPLPPG_00970	gene	addA
+OIKPLPPG_00971	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+OIKPLPPG_00971	gene	addB
+OIKPLPPG_00972	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+OIKPLPPG_00972	gene	ahpC
+OIKPLPPG_00973	CDS	trxB	1.8.1.9	Thioredoxin reductase
+OIKPLPPG_00973	gene	trxB
+OIKPLPPG_00974	CDS	hypothetical protein
+OIKPLPPG_00974	gene
+OIKPLPPG_00975	CDS	putative ABC transporter ATP-binding protein
+OIKPLPPG_00975	gene
+OIKPLPPG_00976	CDS	adh	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+OIKPLPPG_00976	gene	adh
+OIKPLPPG_00977	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+OIKPLPPG_00977	gene	nrdZ
+OIKPLPPG_00978	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+OIKPLPPG_00978	gene	ldhB_2
+OIKPLPPG_00979	CDS	hypothetical protein
+OIKPLPPG_00979	gene
+OIKPLPPG_00980	CDS	putative transcriptional regulatory protein/MSMEI_2866
+OIKPLPPG_00980	gene
+OIKPLPPG_00981	CDS	hypothetical protein
+OIKPLPPG_00981	gene
+OIKPLPPG_00982	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+OIKPLPPG_00982	gene	trmD
+OIKPLPPG_00983	CDS	rimM	Ribosome maturation factor RimM
+OIKPLPPG_00983	gene	rimM
+OIKPLPPG_00984	CDS	hypothetical protein
+OIKPLPPG_00984	gene
+OIKPLPPG_00985	CDS	hypothetical protein
+OIKPLPPG_00985	gene
+OIKPLPPG_00986	CDS	rpsP	30S ribosomal protein S16
+OIKPLPPG_00986	gene	rpsP
+OIKPLPPG_00987	CDS	ffh	Signal recognition particle protein
+OIKPLPPG_00987	gene	ffh
+OIKPLPPG_00988	CDS	hypothetical protein
+OIKPLPPG_00988	gene
+OIKPLPPG_00989	CDS	hypothetical protein
+OIKPLPPG_00989	gene
+OIKPLPPG_00990	CDS	hypothetical protein
+OIKPLPPG_00990	gene
+OIKPLPPG_00991	CDS	argH	4.3.2.1	Argininosuccinate lyase
+OIKPLPPG_00991	gene	argH
+OIKPLPPG_00992	CDS	argG	6.3.4.5	Argininosuccinate synthase
+OIKPLPPG_00992	gene	argG
+OIKPLPPG_00993	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+OIKPLPPG_00993	gene	rebM
+OIKPLPPG_00994	CDS	divIVA	Septum site-determining protein DivIVA
+OIKPLPPG_00994	gene	divIVA
+OIKPLPPG_00995	CDS	hypothetical protein
+OIKPLPPG_00995	gene
+OIKPLPPG_00996	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+OIKPLPPG_00996	gene	proC
+OIKPLPPG_00997	CDS	sepF_1	Cell division protein SepF
+OIKPLPPG_00997	gene	sepF_1
+OIKPLPPG_00998	CDS	sepF_2	Cell division protein SepF
+OIKPLPPG_00998	gene	sepF_2
+OIKPLPPG_00999	CDS	hypothetical protein
+OIKPLPPG_00999	gene
+OIKPLPPG_01000	CDS	hypothetical protein
+OIKPLPPG_01000	gene
+OIKPLPPG_01001	CDS	hypothetical protein
+OIKPLPPG_01001	gene
+OIKPLPPG_01002	CDS	exbB_1	Biopolymer transport protein ExbB
+OIKPLPPG_01002	gene	exbB_1
+OIKPLPPG_01003	CDS	hypothetical protein
+OIKPLPPG_01003	gene
+OIKPLPPG_01004	CDS	hypothetical protein
+OIKPLPPG_01004	gene
+OIKPLPPG_01005	CDS	hypothetical protein
+OIKPLPPG_01005	gene
+OIKPLPPG_01006	CDS	hypothetical protein
+OIKPLPPG_01006	gene
+OIKPLPPG_01007	CDS	hypothetical protein
+OIKPLPPG_01007	gene
+OIKPLPPG_01008	CDS	folA	1.5.1.3	Dihydrofolate reductase
+OIKPLPPG_01008	gene	folA
+OIKPLPPG_01009	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+OIKPLPPG_01009	gene	thyA1
+OIKPLPPG_01010	CDS	hypothetical protein
+OIKPLPPG_01010	gene
+OIKPLPPG_01011	CDS	lolD	3.6.3.-	Lipoprotein-releasing system ATP-binding protein LolD
+OIKPLPPG_01011	gene	lolD
+OIKPLPPG_01012	CDS	hypothetical protein
+OIKPLPPG_01012	gene
+OIKPLPPG_01013	CDS	hypothetical protein
+OIKPLPPG_01013	gene
+OIKPLPPG_01014	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+OIKPLPPG_01014	gene	mnmE
+OIKPLPPG_01015	CDS	hypothetical protein
+OIKPLPPG_01015	gene
+OIKPLPPG_01016	CDS	udp	2.4.2.3	Uridine phosphorylase
+OIKPLPPG_01016	gene	udp
+OIKPLPPG_01017	CDS	perR_1	Transcriptional regulator PerR
+OIKPLPPG_01017	gene	perR_1
+OIKPLPPG_01018	CDS	hypothetical protein
+OIKPLPPG_01018	gene
+OIKPLPPG_01019	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+OIKPLPPG_01019	gene	znuA
+OIKPLPPG_01020	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+OIKPLPPG_01020	gene	znuC_2
+OIKPLPPG_01021	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+OIKPLPPG_01021	gene	znuB
+OIKPLPPG_01022	CDS	hypothetical protein
+OIKPLPPG_01022	gene
+OIKPLPPG_01023	CDS	mleA	4.1.1.101	Malolactic enzyme
+OIKPLPPG_01023	gene	mleA
+OIKPLPPG_01024	CDS	hypothetical protein
+OIKPLPPG_01024	gene
+OIKPLPPG_01025	CDS	hypothetical protein
+OIKPLPPG_01025	gene
+OIKPLPPG_01026	CDS	hypothetical protein
+OIKPLPPG_01026	gene
+OIKPLPPG_01027	CDS	hypothetical protein
+OIKPLPPG_01027	gene
+OIKPLPPG_01028	CDS	hypothetical protein
+OIKPLPPG_01028	gene
+OIKPLPPG_01029	CDS	hypothetical protein
+OIKPLPPG_01029	gene
+OIKPLPPG_01030	CDS	hypothetical protein
+OIKPLPPG_01030	gene
+OIKPLPPG_01031	CDS	radD_2	3.6.4.12	Putative DNA repair helicase RadD
+OIKPLPPG_01031	gene	radD_2
+OIKPLPPG_01032	CDS	hypothetical protein
+OIKPLPPG_01032	gene
+OIKPLPPG_01033	CDS	hypothetical protein
+OIKPLPPG_01033	gene
+OIKPLPPG_01034	CDS	hypothetical protein
+OIKPLPPG_01034	gene
+OIKPLPPG_01035	CDS	hypothetical protein
+OIKPLPPG_01035	gene
+OIKPLPPG_01036	CDS	hypothetical protein
+OIKPLPPG_01036	gene
+OIKPLPPG_01037	CDS	hypothetical protein
+OIKPLPPG_01037	gene
+OIKPLPPG_01038	CDS	perR_2	Peroxide operon regulator
+OIKPLPPG_01038	gene	perR_2
+OIKPLPPG_01039	CDS	hypothetical protein
+OIKPLPPG_01039	gene
+OIKPLPPG_01040	CDS	hypothetical protein
+OIKPLPPG_01040	gene
+OIKPLPPG_01041	CDS	hypothetical protein
+OIKPLPPG_01041	gene
+OIKPLPPG_01042	CDS	hypothetical protein
+OIKPLPPG_01042	gene
+OIKPLPPG_01043	CDS	htpX	3.4.24.-	Protease HtpX
+OIKPLPPG_01043	gene	htpX
+OIKPLPPG_01044	CDS	trkH	Trk system potassium uptake protein TrkH
+OIKPLPPG_01044	gene	trkH
+OIKPLPPG_01045	CDS	trkA	Trk system potassium uptake protein TrkA
+OIKPLPPG_01045	gene	trkA
+OIKPLPPG_01046	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+OIKPLPPG_01046	gene	esiB_2
+OIKPLPPG_01047	CDS	zupT	Zinc transporter ZupT
+OIKPLPPG_01047	gene	zupT
+OIKPLPPG_01048	CDS	hypothetical protein
+OIKPLPPG_01048	gene
+OIKPLPPG_01049	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+OIKPLPPG_01049	gene	argS
+OIKPLPPG_01050	CDS	pyrG	6.3.4.2	CTP synthase
+OIKPLPPG_01050	gene	pyrG
+OIKPLPPG_01051	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+OIKPLPPG_01051	gene	mtnW
+OIKPLPPG_01052	CDS	2.4.-.-	putative glycosyltransferase
+OIKPLPPG_01052	gene
+OIKPLPPG_01053	CDS	hypothetical protein
+OIKPLPPG_01053	gene
+OIKPLPPG_01054	CDS	hypothetical protein
+OIKPLPPG_01054	gene
+OIKPLPPG_01055	CDS	hypothetical protein
+OIKPLPPG_01055	gene
+OIKPLPPG_01056	CDS	hypothetical protein
+OIKPLPPG_01056	gene
+OIKPLPPG_01057	CDS	hypothetical protein
+OIKPLPPG_01057	gene
+OIKPLPPG_01058	CDS	hypothetical protein
+OIKPLPPG_01058	gene
+OIKPLPPG_01059	CDS	hypothetical protein
+OIKPLPPG_01059	gene
+OIKPLPPG_01060	CDS	hypothetical protein
+OIKPLPPG_01060	gene
+OIKPLPPG_01061	CDS	Leu/Ile/Val-binding protein 
+OIKPLPPG_01061	gene
+OIKPLPPG_01062	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+OIKPLPPG_01062	gene	braC
+OIKPLPPG_01063	CDS	hypothetical protein
+OIKPLPPG_01063	gene
+OIKPLPPG_01064	CDS	26 kDa periplasmic immunogenic protein
+OIKPLPPG_01064	gene
+OIKPLPPG_01065	CDS	rpmG2	50S ribosomal protein L33 2
+OIKPLPPG_01065	gene	rpmG2
+OIKPLPPG_01066	CDS	secE	Protein translocase subunit SecE
+OIKPLPPG_01066	gene	secE
+OIKPLPPG_01067	CDS	nusG	Transcription termination/antitermination protein NusG
+OIKPLPPG_01067	gene	nusG
+OIKPLPPG_01068	CDS	rplK	50S ribosomal protein L11
+OIKPLPPG_01068	gene	rplK
+OIKPLPPG_01069	CDS	rplA	50S ribosomal protein L1
+OIKPLPPG_01069	gene	rplA
+OIKPLPPG_01070	CDS	rplJ	50S ribosomal protein L10
+OIKPLPPG_01070	gene	rplJ
+OIKPLPPG_01071	CDS	rplL	50S ribosomal protein L7/L12
+OIKPLPPG_01071	gene	rplL
+OIKPLPPG_01072	CDS	cirA_4	Colicin I receptor
+OIKPLPPG_01072	gene	cirA_4
+OIKPLPPG_01073	CDS	hypothetical protein
+OIKPLPPG_01073	gene
+OIKPLPPG_01074	CDS	hypothetical protein
+OIKPLPPG_01074	gene
+OIKPLPPG_01075	CDS	relG	3.1.-.-	Toxin RelG
+OIKPLPPG_01075	gene	relG
+OIKPLPPG_01076	CDS	por	1.2.7.1	Pyruvate synthase
+OIKPLPPG_01076	gene	por
+OIKPLPPG_01077	rRNA	5S ribosomal RNA
+OIKPLPPG_01077	gene
+OIKPLPPG_01078	CDS	slpA_3	S-layer protein SlpA
+OIKPLPPG_01078	gene	slpA_3
+OIKPLPPG_01079	CDS	slpA_4	S-layer protein SlpA
+OIKPLPPG_01079	gene	slpA_4
+OIKPLPPG_01080	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+OIKPLPPG_01080	gene	guaB_2
+OIKPLPPG_01081	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+OIKPLPPG_01081	gene	livH
+OIKPLPPG_01082	CDS	hypothetical protein
+OIKPLPPG_01082	gene
+OIKPLPPG_01083	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+OIKPLPPG_01083	gene	opuBA_1
+OIKPLPPG_01084	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+OIKPLPPG_01084	gene	livF
+OIKPLPPG_01085	CDS	hypothetical protein
+OIKPLPPG_01085	gene
+OIKPLPPG_01086	CDS	gsiC	Glutathione transport system permease protein GsiC
+OIKPLPPG_01086	gene	gsiC
+OIKPLPPG_01087	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+OIKPLPPG_01087	gene	gsiD_2
+OIKPLPPG_01088	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+OIKPLPPG_01088	gene	ddpA_1
+OIKPLPPG_01089	CDS	oppD_4	Oligopeptide transport ATP-binding protein OppD
+OIKPLPPG_01089	gene	oppD_4
+OIKPLPPG_01090	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+OIKPLPPG_01090	gene	oppF_2
+OIKPLPPG_01091	CDS	btuB_2	Vitamin B12 transporter BtuB
+OIKPLPPG_01091	gene	btuB_2
+OIKPLPPG_01092	CDS	cirA_5	Colicin I receptor
+OIKPLPPG_01092	gene	cirA_5
+OIKPLPPG_01093	CDS	hypothetical protein
+OIKPLPPG_01093	gene
+OIKPLPPG_01094	CDS	hypothetical protein
+OIKPLPPG_01094	gene
+OIKPLPPG_01095	CDS	hypothetical protein
+OIKPLPPG_01095	gene
+OIKPLPPG_01096	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+OIKPLPPG_01096	gene	sufU
+OIKPLPPG_01097	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+OIKPLPPG_01097	gene	sufS
+OIKPLPPG_01098	CDS	sufD	FeS cluster assembly protein SufD
+OIKPLPPG_01098	gene	sufD
+OIKPLPPG_01099	CDS	sufB	FeS cluster assembly protein SufB
+OIKPLPPG_01099	gene	sufB
+OIKPLPPG_01100	CDS	sufC	Vegetative protein 296
+OIKPLPPG_01100	gene	sufC
+OIKPLPPG_01101	CDS	artP_2	Arginine-binding extracellular protein ArtP
+OIKPLPPG_01101	gene	artP_2
+OIKPLPPG_01102	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+OIKPLPPG_01102	gene	hypE
+OIKPLPPG_01103	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+OIKPLPPG_01103	gene	hypD
+OIKPLPPG_01104	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+OIKPLPPG_01104	gene	hypC
+OIKPLPPG_01105	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+OIKPLPPG_01105	gene	hypF
+OIKPLPPG_01106	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+OIKPLPPG_01106	gene	hypB
+OIKPLPPG_01107	CDS	hypA	Hydrogenase/urease nickel incorporation protein HypA
+OIKPLPPG_01107	gene	hypA
+OIKPLPPG_01108	CDS	nuoI	1.6.5.11	NADH-quinone oxidoreductase subunit I
+OIKPLPPG_01108	gene	nuoI
+OIKPLPPG_01109	CDS	hycE	Formate hydrogenlyase subunit 5
+OIKPLPPG_01109	gene	hycE
+OIKPLPPG_01110	CDS	hypothetical protein
+OIKPLPPG_01110	gene
+OIKPLPPG_01111	CDS	hycG	Formate hydrogenlyase subunit 7
+OIKPLPPG_01111	gene	hycG
+OIKPLPPG_01112	CDS	hycD	Formate hydrogenlyase subunit 4
+OIKPLPPG_01112	gene	hycD
+OIKPLPPG_01113	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+OIKPLPPG_01113	gene	mnhA1
+OIKPLPPG_01114	CDS	engB	putative GTP-binding protein EngB
+OIKPLPPG_01114	gene	engB
+OIKPLPPG_01115	CDS	lon1	3.4.21.53	Lon protease 1
+OIKPLPPG_01115	gene	lon1
+OIKPLPPG_01116	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+OIKPLPPG_01116	gene	clpX
+OIKPLPPG_01117	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+OIKPLPPG_01117	gene	clpP
+OIKPLPPG_01118	CDS	tig	5.2.1.8	Trigger factor
+OIKPLPPG_01118	gene	tig
+OIKPLPPG_01119	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+OIKPLPPG_01119	gene	dagK
+OIKPLPPG_01120	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+OIKPLPPG_01120	gene	dctM
+OIKPLPPG_01121	CDS	hypothetical protein
+OIKPLPPG_01121	gene
+OIKPLPPG_01122	CDS	hypothetical protein
+OIKPLPPG_01122	gene
+OIKPLPPG_01123	CDS	dcd	3.5.4.13	dCTP deaminase
+OIKPLPPG_01123	gene	dcd
+OIKPLPPG_01124	CDS	hypothetical protein
+OIKPLPPG_01124	gene
+OIKPLPPG_01125	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+OIKPLPPG_01125	gene	speE
+OIKPLPPG_01126	CDS	prfC	Peptide chain release factor 3
+OIKPLPPG_01126	gene	prfC
+OIKPLPPG_01127	CDS	hypothetical protein
+OIKPLPPG_01127	gene
+OIKPLPPG_01128	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+OIKPLPPG_01128	gene	opuBA_2
+OIKPLPPG_01129	CDS	opuCB	Carnitine transport permease protein OpuCB
+OIKPLPPG_01129	gene	opuCB
+OIKPLPPG_01130	CDS	yhfP	1.6.5.-	Putative quinone oxidoreductase YhfP
+OIKPLPPG_01130	gene	yhfP
+OIKPLPPG_01131	CDS	hypothetical protein
+OIKPLPPG_01131	gene
+OIKPLPPG_01132	CDS	hypothetical protein
+OIKPLPPG_01132	gene
+OIKPLPPG_01133	CDS	hypothetical protein
+OIKPLPPG_01133	gene
+OIKPLPPG_01134	CDS	hypothetical protein
+OIKPLPPG_01134	gene
+OIKPLPPG_01135	CDS	hypothetical protein
+OIKPLPPG_01135	gene
+OIKPLPPG_01136	CDS	hypothetical protein
+OIKPLPPG_01136	gene
+OIKPLPPG_01137	CDS	hypothetical protein
+OIKPLPPG_01137	gene
+OIKPLPPG_01138	CDS	hypothetical protein
+OIKPLPPG_01138	gene
+OIKPLPPG_01139	CDS	ssb_2	Single-stranded DNA-binding protein
+OIKPLPPG_01139	gene	ssb_2
+OIKPLPPG_01140	CDS	hypothetical protein
+OIKPLPPG_01140	gene
+OIKPLPPG_01141	CDS	hypothetical protein
+OIKPLPPG_01141	gene
+OIKPLPPG_01142	CDS	hypothetical protein
+OIKPLPPG_01142	gene
+OIKPLPPG_01143	CDS	hypothetical protein
+OIKPLPPG_01143	gene
+OIKPLPPG_01144	CDS	hypothetical protein
+OIKPLPPG_01144	gene
+OIKPLPPG_01145	CDS	hypothetical protein
+OIKPLPPG_01145	gene
+OIKPLPPG_01146	CDS	hypothetical protein
+OIKPLPPG_01146	gene
+OIKPLPPG_01147	CDS	hypothetical protein
+OIKPLPPG_01147	gene
+OIKPLPPG_01148	CDS	hypothetical protein
+OIKPLPPG_01148	gene
+OIKPLPPG_01149	CDS	hypothetical protein
+OIKPLPPG_01149	gene
+OIKPLPPG_01150	CDS	hypothetical protein
+OIKPLPPG_01150	gene
+OIKPLPPG_01151	CDS	hypothetical protein
+OIKPLPPG_01151	gene
+OIKPLPPG_01152	CDS	hypothetical protein
+OIKPLPPG_01152	gene
+OIKPLPPG_01153	CDS	hypothetical protein
+OIKPLPPG_01153	gene
+OIKPLPPG_01154	CDS	hypothetical protein
+OIKPLPPG_01154	gene
+OIKPLPPG_01155	CDS	hypothetical protein
+OIKPLPPG_01155	gene
+OIKPLPPG_01156	CDS	hypothetical protein
+OIKPLPPG_01156	gene
+OIKPLPPG_01157	CDS	hypothetical protein
+OIKPLPPG_01157	gene
+OIKPLPPG_01158	CDS	hypothetical protein
+OIKPLPPG_01158	gene
+OIKPLPPG_01159	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+OIKPLPPG_01159	gene	yknY
+OIKPLPPG_01160	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+OIKPLPPG_01160	gene	macB_1
+OIKPLPPG_01161	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+OIKPLPPG_01161	gene	macB_2
+OIKPLPPG_01162	CDS	hypothetical protein
+OIKPLPPG_01162	gene
+OIKPLPPG_01163	CDS	tpd	34 kDa membrane antigen
+OIKPLPPG_01163	gene	tpd
+OIKPLPPG_01164	CDS	efeU	Ferrous iron permease EfeU
+OIKPLPPG_01164	gene	efeU
+OIKPLPPG_01165	CDS	hypothetical protein
+OIKPLPPG_01165	gene
+OIKPLPPG_01166	CDS	exbD	Biopolymer transport protein ExbD
+OIKPLPPG_01166	gene	exbD
+OIKPLPPG_01167	CDS	exbB_2	Biopolymer transport protein ExbB
+OIKPLPPG_01167	gene	exbB_2
+OIKPLPPG_01168	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+OIKPLPPG_01168	gene	apbE_1
+OIKPLPPG_01169	CDS	hypothetical protein
+OIKPLPPG_01169	gene
+OIKPLPPG_01170	CDS	hypothetical protein
+OIKPLPPG_01170	gene
+OIKPLPPG_01171	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+OIKPLPPG_01171	gene	frdA
+OIKPLPPG_01172	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+OIKPLPPG_01172	gene	frdB
+OIKPLPPG_01173	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+OIKPLPPG_01173	gene	apbE_2
+OIKPLPPG_01174	CDS	hypothetical protein
+OIKPLPPG_01174	gene
+OIKPLPPG_01175	CDS	hypothetical protein
+OIKPLPPG_01175	gene
+OIKPLPPG_01176	CDS	hypothetical protein
+OIKPLPPG_01176	gene
+OIKPLPPG_01177	CDS	hypothetical protein
+OIKPLPPG_01177	gene
+OIKPLPPG_01178	CDS	hypothetical protein
+OIKPLPPG_01178	gene
+OIKPLPPG_01179	CDS	hypothetical protein
+OIKPLPPG_01179	gene
+OIKPLPPG_01180	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+OIKPLPPG_01180	gene	gluD
+OIKPLPPG_01181	CDS	hypothetical protein
+OIKPLPPG_01181	gene
+OIKPLPPG_01182	CDS	hypothetical protein
+OIKPLPPG_01182	gene
+OIKPLPPG_01183	CDS	hypothetical protein
+OIKPLPPG_01183	gene
+OIKPLPPG_01184	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+OIKPLPPG_01184	gene	rluC
+OIKPLPPG_01185	CDS	hypothetical protein
+OIKPLPPG_01185	gene
+OIKPLPPG_01186	CDS	hypothetical protein
+OIKPLPPG_01186	gene
+OIKPLPPG_01187	CDS	hypothetical protein
+OIKPLPPG_01187	gene
+OIKPLPPG_01188	CDS	hypothetical protein
+OIKPLPPG_01188	gene
+OIKPLPPG_01189	CDS	hypothetical protein
+OIKPLPPG_01189	gene
+OIKPLPPG_01190	CDS	hypothetical protein
+OIKPLPPG_01190	gene
+OIKPLPPG_01191	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+OIKPLPPG_01191	gene	tcdA
+OIKPLPPG_01192	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+OIKPLPPG_01192	gene	gloA
+OIKPLPPG_01193	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+OIKPLPPG_01193	gene	tyrS
+OIKPLPPG_01194	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+OIKPLPPG_01194	gene	ddpA_2
+OIKPLPPG_01195	CDS	slmA	Nucleoid occlusion factor SlmA
+OIKPLPPG_01195	gene	slmA
+OIKPLPPG_01196	CDS	sbcC	Nuclease SbcCD subunit C
+OIKPLPPG_01196	gene	sbcC
+OIKPLPPG_01197	CDS	sbcD	Nuclease SbcCD subunit D
+OIKPLPPG_01197	gene	sbcD
+OIKPLPPG_01198	tRNA	tRNA-Asp(gtc)
+OIKPLPPG_01198	gene
+OIKPLPPG_01199	tRNA	tRNA-Phe(gaa)
+OIKPLPPG_01199	gene
+OIKPLPPG_01200	tRNA	tRNA-Leu(gag)
+OIKPLPPG_01200	gene
+OIKPLPPG_01201	tRNA	tRNA-Leu(cag)
+OIKPLPPG_01201	gene
+OIKPLPPG_01202	CDS	ktrB	Ktr system potassium uptake protein B
+OIKPLPPG_01202	gene	ktrB
+OIKPLPPG_01203	CDS	ktrA	Ktr system potassium uptake protein A
+OIKPLPPG_01203	gene	ktrA
+OIKPLPPG_01204	CDS	3.1.-.-	Putative esterase
+OIKPLPPG_01204	gene
+OIKPLPPG_01205	CDS	murI	5.1.1.3	Glutamate racemase
+OIKPLPPG_01205	gene	murI
+OIKPLPPG_01206	CDS	hypothetical protein
+OIKPLPPG_01206	gene
+OIKPLPPG_01207	CDS	hypothetical protein
+OIKPLPPG_01207	gene
+OIKPLPPG_01208	CDS	rpmB	50S ribosomal protein L28
+OIKPLPPG_01208	gene	rpmB
+OIKPLPPG_01209	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+OIKPLPPG_01209	gene	recG
+OIKPLPPG_01210	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+OIKPLPPG_01210	gene	guaB_3
+OIKPLPPG_01211	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+OIKPLPPG_01211	gene	tagA
+OIKPLPPG_01212	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+OIKPLPPG_01212	gene	psd
+OIKPLPPG_01213	CDS	hypothetical protein
+OIKPLPPG_01213	gene
+OIKPLPPG_01214	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+OIKPLPPG_01214	gene
+OIKPLPPG_01215	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+OIKPLPPG_01215	gene	surE
+OIKPLPPG_01216	tRNA	tRNA-Leu(caa)
+OIKPLPPG_01216	gene
+OIKPLPPG_01217	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+OIKPLPPG_01217	gene	amaA
+OIKPLPPG_01218	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+OIKPLPPG_01218	gene	cshE
+OIKPLPPG_01219	CDS	hypothetical protein
+OIKPLPPG_01219	gene
+OIKPLPPG_01220	CDS	panT	Pantothenic acid transporter PanT
+OIKPLPPG_01220	gene	panT
+OIKPLPPG_01221	CDS	hypothetical protein
+OIKPLPPG_01221	gene
+OIKPLPPG_01222	CDS	hypothetical protein
+OIKPLPPG_01222	gene
+OIKPLPPG_01223	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+OIKPLPPG_01223	gene	polC_4
+OIKPLPPG_01224	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+OIKPLPPG_01224	gene	glyQ
+OIKPLPPG_01225	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+OIKPLPPG_01225	gene	glyS
+OIKPLPPG_01226	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+OIKPLPPG_01226	gene	ynhG
+OIKPLPPG_01227	CDS	hypothetical protein
+OIKPLPPG_01227	gene
+OIKPLPPG_01228	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+OIKPLPPG_01228	gene	cobB
+OIKPLPPG_01229	CDS	rluD	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+OIKPLPPG_01229	gene	rluD
+OIKPLPPG_01230	CDS	hypothetical protein
+OIKPLPPG_01230	gene
+OIKPLPPG_01231	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+OIKPLPPG_01231	gene	cpdA_2
+OIKPLPPG_01232	CDS	hypothetical protein
+OIKPLPPG_01232	gene
+OIKPLPPG_01233	CDS	fliY_2	L-cystine-binding protein FliY
+OIKPLPPG_01233	gene	fliY_2
+OIKPLPPG_01234	CDS	artQ	Arginine transport system permease protein ArtQ
+OIKPLPPG_01234	gene	artQ
+OIKPLPPG_01235	CDS	occP	Octopine permease ATP-binding protein P
+OIKPLPPG_01235	gene	occP
+OIKPLPPG_01236	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+OIKPLPPG_01236	gene	loiP
+OIKPLPPG_01237	CDS	hypothetical protein
+OIKPLPPG_01237	gene
+OIKPLPPG_01238	CDS	hypothetical protein
+OIKPLPPG_01238	gene
+OIKPLPPG_01239	CDS	hypothetical protein
+OIKPLPPG_01239	gene
+OIKPLPPG_01240	CDS	hypothetical protein
+OIKPLPPG_01240	gene
+OIKPLPPG_01241	CDS	hypothetical protein
+OIKPLPPG_01241	gene
+OIKPLPPG_01242	CDS	hypothetical protein
+OIKPLPPG_01242	gene
+OIKPLPPG_01243	CDS	lyc	3.2.1.17	Autolytic lysozyme
+OIKPLPPG_01243	gene	lyc
+OIKPLPPG_01244	CDS	hypothetical protein
+OIKPLPPG_01244	gene
+OIKPLPPG_01245	CDS	hypothetical protein
+OIKPLPPG_01245	gene
+OIKPLPPG_01246	CDS	hypothetical protein
+OIKPLPPG_01246	gene
+OIKPLPPG_01247	CDS	hypothetical protein
+OIKPLPPG_01247	gene
+OIKPLPPG_01248	CDS	yidA	3.1.3.23	Sugar phosphatase YidA
+OIKPLPPG_01248	gene	yidA
+OIKPLPPG_01249	CDS	yvcJ	Nucleotide-binding protein YvcJ
+OIKPLPPG_01249	gene	yvcJ
+OIKPLPPG_01250	CDS	Gluconeogenesis factor
+OIKPLPPG_01250	gene
+OIKPLPPG_01251	CDS	whiA	Putative sporulation transcription regulator WhiA
+OIKPLPPG_01251	gene	whiA
+OIKPLPPG_01252	CDS	hypothetical protein
+OIKPLPPG_01252	gene
+OIKPLPPG_01253	CDS	hypothetical protein
+OIKPLPPG_01253	gene
+OIKPLPPG_01254	tRNA	tRNA-Thr(tgt)
+OIKPLPPG_01254	gene
+OIKPLPPG_01255	tRNA	tRNA-Tyr(gta)
+OIKPLPPG_01255	gene
+OIKPLPPG_01256	tRNA	tRNA-Met(cat)
+OIKPLPPG_01256	gene
+OIKPLPPG_01257	tRNA	tRNA-Thr(ggt)
+OIKPLPPG_01257	gene
+OIKPLPPG_01258	tRNA	tRNA-Met(cat)
+OIKPLPPG_01258	gene
+OIKPLPPG_01259	CDS	hypothetical protein
+OIKPLPPG_01259	gene
+OIKPLPPG_01260	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+OIKPLPPG_01260	gene	sdcS_2
+OIKPLPPG_01261	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+OIKPLPPG_01261	gene	gcdB_1
+OIKPLPPG_01262	CDS	hypothetical protein
+OIKPLPPG_01262	gene
+OIKPLPPG_01263	CDS	sdcS_3	Sodium-dependent dicarboxylate transporter SdcS
+OIKPLPPG_01263	gene	sdcS_3
+OIKPLPPG_01264	CDS	hypothetical protein
+OIKPLPPG_01264	gene
+OIKPLPPG_01265	CDS	hypothetical protein
+OIKPLPPG_01265	gene
+OIKPLPPG_01266	CDS	hypothetical protein
+OIKPLPPG_01266	gene
+OIKPLPPG_01267	CDS	putative transporter
+OIKPLPPG_01267	gene
+OIKPLPPG_01268	CDS	hypothetical protein
+OIKPLPPG_01268	gene
+OIKPLPPG_01269	CDS	hypothetical protein
+OIKPLPPG_01269	gene
+OIKPLPPG_01270	CDS	Virulence protein
+OIKPLPPG_01270	gene
+OIKPLPPG_01271	CDS	hypothetical protein
+OIKPLPPG_01271	gene
+OIKPLPPG_01272	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+OIKPLPPG_01272	gene	dnaC
+OIKPLPPG_01273	CDS	lon2	3.4.21.53	Lon protease 2
+OIKPLPPG_01273	gene	lon2
+OIKPLPPG_01274	CDS	hypothetical protein
+OIKPLPPG_01274	gene
+OIKPLPPG_01275	CDS	hypothetical protein
+OIKPLPPG_01275	gene
+OIKPLPPG_01276	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+OIKPLPPG_01276	gene	siaM
+OIKPLPPG_01277	CDS	ycf3	Photosystem I assembly protein Ycf3
+OIKPLPPG_01277	gene	ycf3
+OIKPLPPG_01278	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+OIKPLPPG_01278	gene	apeA
+OIKPLPPG_01279	CDS	hypothetical protein
+OIKPLPPG_01279	gene
+OIKPLPPG_01280	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+OIKPLPPG_01280	gene	gcdB_2
+OIKPLPPG_01281	CDS	hypothetical protein
+OIKPLPPG_01281	gene
+OIKPLPPG_01282	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+OIKPLPPG_01282	gene	msrAB_1
+OIKPLPPG_01283	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+OIKPLPPG_01283	gene	msrAB_2
+OIKPLPPG_01284	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+OIKPLPPG_01284	gene	dsbD
+OIKPLPPG_01285	CDS	hypothetical protein
+OIKPLPPG_01285	gene
+OIKPLPPG_01286	CDS	gcdB_3	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+OIKPLPPG_01286	gene	gcdB_3
+OIKPLPPG_01287	CDS	ziaR	Transcriptional repressor SmtB 
+OIKPLPPG_01287	gene	ziaR
+OIKPLPPG_01288	CDS	hypothetical protein
+OIKPLPPG_01288	gene
+OIKPLPPG_01289	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+OIKPLPPG_01289	gene	cadA
+OIKPLPPG_01290	CDS	hypothetical protein
+OIKPLPPG_01290	gene
+OIKPLPPG_01291	CDS	hypothetical protein
+OIKPLPPG_01291	gene
+OIKPLPPG_01292	CDS	hypothetical protein
+OIKPLPPG_01292	gene
+OIKPLPPG_01293	CDS	hypothetical protein
+OIKPLPPG_01293	gene
+OIKPLPPG_01294	CDS	sdpR	Transcriptional repressor SdpR
+OIKPLPPG_01294	gene	sdpR
+OIKPLPPG_01295	CDS	hypothetical protein
+OIKPLPPG_01295	gene
+OIKPLPPG_01296	CDS	dinB	2.7.7.7	DNA polymerase IV
+OIKPLPPG_01296	gene	dinB
+OIKPLPPG_01297	CDS	pepT	3.4.11.4	Peptidase T
+OIKPLPPG_01297	gene	pepT
+OIKPLPPG_01298	CDS	hypothetical protein
+OIKPLPPG_01298	gene
+OIKPLPPG_01299	CDS	hypothetical protein
+OIKPLPPG_01299	gene
+OIKPLPPG_01300	CDS	hypothetical protein
+OIKPLPPG_01300	gene
+OIKPLPPG_01301	CDS	hypothetical protein
+OIKPLPPG_01301	gene
+OIKPLPPG_01302	CDS	hypothetical protein
+OIKPLPPG_01302	gene
+OIKPLPPG_01303	CDS	hypothetical protein
+OIKPLPPG_01303	gene
+OIKPLPPG_01304	CDS	hypothetical protein
+OIKPLPPG_01304	gene
+OIKPLPPG_01305	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+OIKPLPPG_01305	gene	plsC
+OIKPLPPG_01306	CDS	cmk	2.7.4.25	Cytidylate kinase
+OIKPLPPG_01306	gene	cmk
+OIKPLPPG_01307	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+OIKPLPPG_01307	gene	mnmC
+OIKPLPPG_01308	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+OIKPLPPG_01308	gene	rluB
+OIKPLPPG_01309	CDS	scpB	Segregation and condensation protein B
+OIKPLPPG_01309	gene	scpB
+OIKPLPPG_01310	CDS	scpA_3	Segregation and condensation protein A
+OIKPLPPG_01310	gene	scpA_3
+OIKPLPPG_01311	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+OIKPLPPG_01311	gene	speF_3
+OIKPLPPG_01312	CDS	rpsD	30S ribosomal protein S4
+OIKPLPPG_01312	gene	rpsD
+OIKPLPPG_01313	CDS	hypothetical protein
+OIKPLPPG_01313	gene
+OIKPLPPG_01314	CDS	alsT_5	Amino-acid carrier protein AlsT
+OIKPLPPG_01314	gene	alsT_5
+OIKPLPPG_01315	CDS	aspC	2.6.1.1	Aspartate aminotransferase
+OIKPLPPG_01315	gene	aspC
+OIKPLPPG_01316	CDS	yhjX	putative MFS-type transporter YhjX
+OIKPLPPG_01316	gene	yhjX
+OIKPLPPG_01317	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+OIKPLPPG_01317	gene	ywaC
+OIKPLPPG_01318	CDS	copR	Transcriptional activator protein CopR
+OIKPLPPG_01318	gene	copR
+OIKPLPPG_01319	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+OIKPLPPG_01319	gene	phoR_2
+OIKPLPPG_01320	CDS	cas1	3.1.-.-	CRISPR-associated endonuclease Cas1
+OIKPLPPG_01320	gene	cas1
+OIKPLPPG_01321	CDS	cas3	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+OIKPLPPG_01321	gene	cas3
+OIKPLPPG_01322	CDS	csy1	CRISPR-associated protein Csy1
+OIKPLPPG_01322	gene	csy1
+OIKPLPPG_01323	CDS	csy2	CRISPR-associated protein Csy2
+OIKPLPPG_01323	gene	csy2
+OIKPLPPG_01324	CDS	csy3	CRISPR-associated protein Csy3
+OIKPLPPG_01324	gene	csy3
+OIKPLPPG_01325	CDS	cas6f	3.1.-.-	CRISPR-associated endonuclease Cas6/Csy4
+OIKPLPPG_01325	gene	cas6f
+OIKPLPPG_01326	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+OIKPLPPG_01326	gene	bepA
+OIKPLPPG_01327	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+OIKPLPPG_01327	gene	dacB
+OIKPLPPG_01328	CDS	ftsL	Cell division protein FtsL
+OIKPLPPG_01328	gene	ftsL
+OIKPLPPG_01329	CDS	yugI	General stress protein 13
+OIKPLPPG_01329	gene	yugI
+OIKPLPPG_01330	CDS	ppx	3.6.1.11	Exopolyphosphatase
+OIKPLPPG_01330	gene	ppx
+OIKPLPPG_01331	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+OIKPLPPG_01331	gene	tilS
+OIKPLPPG_01332	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+OIKPLPPG_01332	gene	hpt
+OIKPLPPG_01333	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+OIKPLPPG_01333	gene	ftsH
+OIKPLPPG_01334	CDS	rplM	50S ribosomal protein L13
+OIKPLPPG_01334	gene	rplM
+OIKPLPPG_01335	CDS	rpsI	30S ribosomal protein S9
+OIKPLPPG_01335	gene	rpsI
+OIKPLPPG_01336	CDS	hypothetical protein
+OIKPLPPG_01336	gene
+OIKPLPPG_01337	CDS	rnjA	3.1.-.-	Ribonuclease J1
+OIKPLPPG_01337	gene	rnjA
+OIKPLPPG_01338	CDS	hypothetical protein
+OIKPLPPG_01338	gene
+OIKPLPPG_01339	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+OIKPLPPG_01339	gene	gdpP
+OIKPLPPG_01340	CDS	rplI	50S ribosomal protein L9
+OIKPLPPG_01340	gene	rplI
+OIKPLPPG_01341	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+OIKPLPPG_01341	gene	bioW
+OIKPLPPG_01342	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+OIKPLPPG_01342	gene	bioF
+OIKPLPPG_01343	CDS	hypothetical protein
+OIKPLPPG_01343	gene
+OIKPLPPG_01344	CDS	hypothetical protein
+OIKPLPPG_01344	gene
+OIKPLPPG_01345	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+OIKPLPPG_01345	gene	citC
+OIKPLPPG_01346	CDS	srpC	putative chromate transport protein
+OIKPLPPG_01346	gene	srpC
+OIKPLPPG_01347	CDS	chrA1	Chromate transport protein
+OIKPLPPG_01347	gene	chrA1
+OIKPLPPG_01348	CDS	hypothetical protein
+OIKPLPPG_01348	gene
+OIKPLPPG_01349	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+OIKPLPPG_01349	gene	pspE
+OIKPLPPG_01350	CDS	hypothetical protein
+OIKPLPPG_01350	gene
+OIKPLPPG_01351	CDS	3.1.3.5	5'-nucleotidase
+OIKPLPPG_01351	gene
+OIKPLPPG_01352	CDS	norM	Multidrug resistance protein NorM
+OIKPLPPG_01352	gene	norM
+OIKPLPPG_01353	CDS	hypothetical protein
+OIKPLPPG_01353	gene
+OIKPLPPG_01354	CDS	gltC_3	HTH-type transcriptional regulator GltC
+OIKPLPPG_01354	gene	gltC_3
+OIKPLPPG_01355	CDS	hypothetical protein
+OIKPLPPG_01355	gene
+OIKPLPPG_01356	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+OIKPLPPG_01356	gene
+OIKPLPPG_01357	CDS	1.1.1.38	NAD-dependent malic enzyme
+OIKPLPPG_01357	gene
+OIKPLPPG_01358	CDS	cca	2.7.7.72	CCA-adding enzyme
+OIKPLPPG_01358	gene	cca
+OIKPLPPG_01359	CDS	spoVD	Stage V sporulation protein D
+OIKPLPPG_01359	gene	spoVD
+OIKPLPPG_01360	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+OIKPLPPG_01360	gene	fhs
+OIKPLPPG_01361	CDS	folD	Bifunctional protein FolD protein
+OIKPLPPG_01361	gene	folD
+OIKPLPPG_01362	CDS	hypothetical protein
+OIKPLPPG_01362	gene
+OIKPLPPG_01363	CDS	hypothetical protein
+OIKPLPPG_01363	gene
+OIKPLPPG_01364	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+OIKPLPPG_01364	gene	rpoC
+OIKPLPPG_01365	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+OIKPLPPG_01365	gene	rpoB
+OIKPLPPG_01366	CDS	hypothetical protein
+OIKPLPPG_01366	gene
+OIKPLPPG_01367	CDS	hypothetical protein
+OIKPLPPG_01367	gene
+OIKPLPPG_01368	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+OIKPLPPG_01368	gene	gndA
+OIKPLPPG_01369	CDS	futA1_2	Iron uptake protein A1
+OIKPLPPG_01369	gene	futA1_2
+OIKPLPPG_01370	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+OIKPLPPG_01370	gene	ugpC
+OIKPLPPG_01371	CDS	modB	Molybdenum transport system permease protein ModB
+OIKPLPPG_01371	gene	modB
+OIKPLPPG_01372	CDS	hypothetical protein
+OIKPLPPG_01372	gene
+OIKPLPPG_01373	CDS	actP	Cation/acetate symporter ActP
+OIKPLPPG_01373	gene	actP
+OIKPLPPG_01374	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+OIKPLPPG_01374	gene	soj
+OIKPLPPG_01375	CDS	parB	putative chromosome-partitioning protein ParB
+OIKPLPPG_01375	gene	parB
+OIKPLPPG_01376	CDS	hypothetical protein
+OIKPLPPG_01376	gene
+OIKPLPPG_01377	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+OIKPLPPG_01377	gene	mepM
+OIKPLPPG_01378	CDS	hypothetical protein
+OIKPLPPG_01378	gene
+OIKPLPPG_01379	CDS	hypothetical protein
+OIKPLPPG_01379	gene
+OIKPLPPG_01380	CDS	fepC	Ferric enterobactin transport ATP-binding protein FepC
+OIKPLPPG_01380	gene	fepC
+OIKPLPPG_01381	CDS	hmuU	Hemin transport system permease protein HmuU
+OIKPLPPG_01381	gene	hmuU
+OIKPLPPG_01382	CDS	hypothetical protein
+OIKPLPPG_01382	gene
+OIKPLPPG_01383	CDS	tuf	Elongation factor Tu
+OIKPLPPG_01383	gene	tuf
+OIKPLPPG_01384	CDS	hypothetical protein
+OIKPLPPG_01384	gene
+OIKPLPPG_01385	CDS	yvgN_2	1.1.1.-	Glyoxal reductase
+OIKPLPPG_01385	gene	yvgN_2
+OIKPLPPG_01386	CDS	hypothetical protein
+OIKPLPPG_01386	gene

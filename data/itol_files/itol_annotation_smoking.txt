@@ -1,0 +1,35 @@
+DATASET_COLORSTRIP
+SEPARATOR SPACE
+DATASET_LABEL Smoking State
+COLOR #0000FF
+DATA
+M1305644168 #8fce00 non-smoker
+M1053959057 #8fce00 non-smoker
+M1076080470 #8fce00 non-smoker
+M1574952059 #8fce00 non-smoker
+M1338737711 #cc0000 smoker
+M1659720332 #8fce00 non-smoker
+M1812631083 #cc0000 smoker
+M1973206991 #8fce00 non-smoker
+M1230650551 #8fce00 non-smoker
+M1865579949 #8fce00 non-smoker
+M1928604994 #cc0000 smoker
+M1319770895 #8fce00 non-smoker
+M1078114725 #8fce00 non-smoker
+M1872771052 #8fce00 non-smoker
+M1629152784 #8fce00 non-smoker
+M1713418412 #0adb89 ex-smoker
+M1694502688 #8fce00 non-smoker
+M1618962711 #cc0000 smoker
+M1891500794 #cc0000 smoker
+M1588242869 #0adb89 ex-smoker
+M1377790479 #8fce00 non-smoker
+M1366869580 #0adb89 ex-smoker
+M1865732633 #cc0000 smoker
+M1468428565 #0adb89 ex-smoker
+M1245365434 #8fce00 non-smoker
+M1961092429 #8fce00 non-smoker
+M1685111908 #8fce00 non-smoker
+M1934704281 #8fce00 non-smoker
+M1615715501 #cc0000 smoker
+M1949040058 #8fce00 non-smoker

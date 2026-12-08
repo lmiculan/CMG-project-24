@@ -1,0 +1,35 @@
+DATASET_COLORSTRIP
+SEPARATOR SPACE
+DATASET_LABEL Study Group
+COLOR #FF0000
+DATA
+M1305644168 #237ce7 periimplantitis
+M1053959057 #fff81b mucositis
+M1076080470 #fff81b mucositis
+M1574952059 #fff81b mucositis
+M1338737711 #237ce7 periimplantitis
+M1659720332 #ba22dc healthy
+M1812631083 #fff81b mucositis
+M1973206991 #fff81b mucositis
+M1230650551 #fff81b mucositis
+M1865579949 #fff81b mucositis
+M1928604994 #237ce7 periimplantitis
+M1319770895 #ba22dc healthy
+M1078114725 #ba22dc healthy
+M1872771052 #ba22dc healthy
+M1629152784 #237ce7 periimplantitis
+M1713418412 #ba22dc healthy
+M1694502688 #237ce7 periimplantitis
+M1618962711 #ba22dc healthy
+M1891500794 #237ce7 periimplantitis
+M1588242869 #ba22dc healthy
+M1377790479 #237ce7 periimplantitis
+M1366869580 #237ce7 periimplantitis
+M1865732633 #fff81b mucositis
+M1468428565 #237ce7 periimplantitis
+M1245365434 #ba22dc healthy
+M1961092429 #fff81b mucositis
+M1685111908 #ba22dc healthy
+M1934704281 #fff81b mucositis
+M1615715501 #237ce7 periimplantitis
+M1949040058 #ba22dc healthy

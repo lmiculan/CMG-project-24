@@ -1,0 +1,2625 @@
+locus_tag	ftype	gene	EC_number	product
+KBFLMGIG_00001	CDS	3.4.11.-	putative aminopeptidase
+KBFLMGIG_00001	gene
+KBFLMGIG_00002	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+KBFLMGIG_00002	gene	rluD_1
+KBFLMGIG_00003	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+KBFLMGIG_00003	gene	lspA
+KBFLMGIG_00004	CDS	yocH_1	Cell wall-binding protein YocH
+KBFLMGIG_00004	gene	yocH_1
+KBFLMGIG_00005	CDS	ppk	2.7.4.1	Polyphosphate kinase
+KBFLMGIG_00005	gene	ppk
+KBFLMGIG_00006	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+KBFLMGIG_00006	gene	gppA
+KBFLMGIG_00007	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+KBFLMGIG_00007	gene	ppx_1
+KBFLMGIG_00008	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+KBFLMGIG_00008	gene	queF
+KBFLMGIG_00009	CDS	ecfT	Energy-coupling factor transporter transmembrane protein EcfT
+KBFLMGIG_00009	gene	ecfT
+KBFLMGIG_00010	CDS	ecfA2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+KBFLMGIG_00010	gene	ecfA2
+KBFLMGIG_00011	CDS	ecfA1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+KBFLMGIG_00011	gene	ecfA1
+KBFLMGIG_00012	CDS	mscS	Small-conductance mechanosensitive channel
+KBFLMGIG_00012	gene	mscS
+KBFLMGIG_00013	CDS	folD	Bifunctional protein FolD protein
+KBFLMGIG_00013	gene	folD
+KBFLMGIG_00014	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+KBFLMGIG_00014	gene	fhs
+KBFLMGIG_00015	CDS	spoVD	Stage V sporulation protein D
+KBFLMGIG_00015	gene	spoVD
+KBFLMGIG_00016	CDS	cca	2.7.7.72	CCA-adding enzyme
+KBFLMGIG_00016	gene	cca
+KBFLMGIG_00017	CDS	1.1.1.38	NAD-dependent malic enzyme
+KBFLMGIG_00017	gene
+KBFLMGIG_00018	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+KBFLMGIG_00018	gene
+KBFLMGIG_00019	CDS	hypothetical protein
+KBFLMGIG_00019	gene
+KBFLMGIG_00020	CDS	rpsI	30S ribosomal protein S9
+KBFLMGIG_00020	gene	rpsI
+KBFLMGIG_00021	CDS	rplM	50S ribosomal protein L13
+KBFLMGIG_00021	gene	rplM
+KBFLMGIG_00022	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+KBFLMGIG_00022	gene	ftsH
+KBFLMGIG_00023	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+KBFLMGIG_00023	gene	hpt
+KBFLMGIG_00024	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+KBFLMGIG_00024	gene	tilS
+KBFLMGIG_00025	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+KBFLMGIG_00025	gene	ppx_2
+KBFLMGIG_00026	CDS	yugI	General stress protein 13
+KBFLMGIG_00026	gene	yugI
+KBFLMGIG_00027	CDS	ftsL	Cell division protein FtsL
+KBFLMGIG_00027	gene	ftsL
+KBFLMGIG_00028	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+KBFLMGIG_00028	gene	dacB
+KBFLMGIG_00029	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+KBFLMGIG_00029	gene	bepA
+KBFLMGIG_00030	CDS	hypothetical protein
+KBFLMGIG_00030	gene
+KBFLMGIG_00031	CDS	panT	Pantothenic acid transporter PanT
+KBFLMGIG_00031	gene	panT
+KBFLMGIG_00032	CDS	hypothetical protein
+KBFLMGIG_00032	gene
+KBFLMGIG_00033	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+KBFLMGIG_00033	gene	cshE
+KBFLMGIG_00034	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+KBFLMGIG_00034	gene	amaA
+KBFLMGIG_00035	tRNA	tRNA-Leu(caa)
+KBFLMGIG_00035	gene
+KBFLMGIG_00036	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+KBFLMGIG_00036	gene	surE
+KBFLMGIG_00037	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+KBFLMGIG_00037	gene
+KBFLMGIG_00038	CDS	hypothetical protein
+KBFLMGIG_00038	gene
+KBFLMGIG_00039	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+KBFLMGIG_00039	gene	psd
+KBFLMGIG_00040	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+KBFLMGIG_00040	gene	tagA
+KBFLMGIG_00041	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+KBFLMGIG_00041	gene	guaB_1
+KBFLMGIG_00042	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+KBFLMGIG_00042	gene	recG
+KBFLMGIG_00043	CDS	rpmB	50S ribosomal protein L28
+KBFLMGIG_00043	gene	rpmB
+KBFLMGIG_00044	CDS	hypothetical protein
+KBFLMGIG_00044	gene
+KBFLMGIG_00045	CDS	hypothetical protein
+KBFLMGIG_00045	gene
+KBFLMGIG_00046	CDS	murI	5.1.1.3	Glutamate racemase
+KBFLMGIG_00046	gene	murI
+KBFLMGIG_00047	CDS	3.1.-.-	Putative esterase
+KBFLMGIG_00047	gene
+KBFLMGIG_00048	CDS	ktrA	Ktr system potassium uptake protein A
+KBFLMGIG_00048	gene	ktrA
+KBFLMGIG_00049	CDS	ktrB	Ktr system potassium uptake protein B
+KBFLMGIG_00049	gene	ktrB
+KBFLMGIG_00050	tRNA	tRNA-Leu(cag)
+KBFLMGIG_00050	gene
+KBFLMGIG_00051	tRNA	tRNA-Leu(gag)
+KBFLMGIG_00051	gene
+KBFLMGIG_00052	tRNA	tRNA-Phe(gaa)
+KBFLMGIG_00052	gene
+KBFLMGIG_00053	tRNA	tRNA-Asp(gtc)
+KBFLMGIG_00053	gene
+KBFLMGIG_00054	tRNA	tRNA-Val(tac)
+KBFLMGIG_00054	gene
+KBFLMGIG_00055	tRNA	tRNA-Glu(ttc)
+KBFLMGIG_00055	gene
+KBFLMGIG_00056	tRNA	tRNA-Lys(ttt)
+KBFLMGIG_00056	gene
+KBFLMGIG_00057	tRNA	tRNA-Gln(ctg)
+KBFLMGIG_00057	gene
+KBFLMGIG_00058	tRNA	tRNA-Asn(gtt)
+KBFLMGIG_00058	gene
+KBFLMGIG_00059	tRNA	tRNA-Gly(gcc)
+KBFLMGIG_00059	gene
+KBFLMGIG_00060	CDS	hypothetical protein
+KBFLMGIG_00060	gene
+KBFLMGIG_00061	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+KBFLMGIG_00061	gene	cobT_1
+KBFLMGIG_00062	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+KBFLMGIG_00062	gene	cobT_2
+KBFLMGIG_00063	CDS	hypothetical protein
+KBFLMGIG_00063	gene
+KBFLMGIG_00064	CDS	hypothetical protein
+KBFLMGIG_00064	gene
+KBFLMGIG_00065	CDS	hypothetical protein
+KBFLMGIG_00065	gene
+KBFLMGIG_00066	CDS	groL	60 kDa chaperonin
+KBFLMGIG_00066	gene	groL
+KBFLMGIG_00067	CDS	groS	10 kDa chaperonin
+KBFLMGIG_00067	gene	groS
+KBFLMGIG_00068	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+KBFLMGIG_00068	gene	murB_1
+KBFLMGIG_00069	CDS	hypothetical protein
+KBFLMGIG_00069	gene
+KBFLMGIG_00070	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+KBFLMGIG_00070	gene	trmL
+KBFLMGIG_00071	CDS	hypothetical protein
+KBFLMGIG_00071	gene
+KBFLMGIG_00072	CDS	rplS	50S ribosomal protein L19
+KBFLMGIG_00072	gene	rplS
+KBFLMGIG_00073	CDS	sigA	RNA polymerase sigma factor SigA
+KBFLMGIG_00073	gene	sigA
+KBFLMGIG_00074	tRNA	tRNA-Arg(tct)
+KBFLMGIG_00074	gene
+KBFLMGIG_00075	tRNA	tRNA-Pro(tgg)
+KBFLMGIG_00075	gene
+KBFLMGIG_00076	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+KBFLMGIG_00076	gene	yqgF
+KBFLMGIG_00077	CDS	smc_1	Chromosome partition protein Smc
+KBFLMGIG_00077	gene	smc_1
+KBFLMGIG_00078	CDS	hypothetical protein
+KBFLMGIG_00078	gene
+KBFLMGIG_00079	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+KBFLMGIG_00079	gene	lptB
+KBFLMGIG_00080	CDS	lptD_1	LPS-assembly protein LptD
+KBFLMGIG_00080	gene	lptD_1
+KBFLMGIG_00081	CDS	hypothetical protein
+KBFLMGIG_00081	gene
+KBFLMGIG_00082	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+KBFLMGIG_00082	gene
+KBFLMGIG_00083	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+KBFLMGIG_00083	gene	kdsC
+KBFLMGIG_00084	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+KBFLMGIG_00084	gene	kdsD
+KBFLMGIG_00085	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+KBFLMGIG_00085	gene	kdsA
+KBFLMGIG_00086	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+KBFLMGIG_00086	gene	kdsB
+KBFLMGIG_00087	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+KBFLMGIG_00087	gene	lpxK
+KBFLMGIG_00088	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+KBFLMGIG_00088	gene	waaA
+KBFLMGIG_00089	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+KBFLMGIG_00089	gene
+KBFLMGIG_00090	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+KBFLMGIG_00090	gene	lpxB
+KBFLMGIG_00091	CDS	hypothetical protein
+KBFLMGIG_00091	gene
+KBFLMGIG_00092	CDS	sstT	Serine/threonine transporter SstT
+KBFLMGIG_00092	gene	sstT
+KBFLMGIG_00093	CDS	hypothetical protein
+KBFLMGIG_00093	gene
+KBFLMGIG_00094	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+KBFLMGIG_00094	gene
+KBFLMGIG_00095	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+KBFLMGIG_00095	gene	lpxD
+KBFLMGIG_00096	CDS	hypothetical protein
+KBFLMGIG_00096	gene
+KBFLMGIG_00097	CDS	hypothetical protein
+KBFLMGIG_00097	gene
+KBFLMGIG_00098	CDS	hypothetical protein
+KBFLMGIG_00098	gene
+KBFLMGIG_00099	CDS	hypothetical protein
+KBFLMGIG_00099	gene
+KBFLMGIG_00100	CDS	bamA	Outer membrane protein assembly factor BamA
+KBFLMGIG_00100	gene	bamA
+KBFLMGIG_00101	CDS	hypothetical protein
+KBFLMGIG_00101	gene
+KBFLMGIG_00102	CDS	fliA	RNA polymerase sigma factor FliA
+KBFLMGIG_00102	gene	fliA
+KBFLMGIG_00103	CDS	hypothetical protein
+KBFLMGIG_00103	gene
+KBFLMGIG_00104	CDS	tolC	Outer membrane protein TolC
+KBFLMGIG_00104	gene	tolC
+KBFLMGIG_00105	CDS	hypothetical protein
+KBFLMGIG_00105	gene
+KBFLMGIG_00106	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+KBFLMGIG_00106	gene	mkl
+KBFLMGIG_00107	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+KBFLMGIG_00107	gene	mlaE
+KBFLMGIG_00108	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+KBFLMGIG_00108	gene	spoIVB
+KBFLMGIG_00109	CDS	hypothetical protein
+KBFLMGIG_00109	gene
+KBFLMGIG_00110	CDS	mreB	Rod shape-determining protein MreB
+KBFLMGIG_00110	gene	mreB
+KBFLMGIG_00111	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+KBFLMGIG_00111	gene	murAA
+KBFLMGIG_00112	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+KBFLMGIG_00112	gene	guaB_2
+KBFLMGIG_00113	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+KBFLMGIG_00113	gene	rlmH
+KBFLMGIG_00114	CDS	htrA	Putative serine protease HtrA
+KBFLMGIG_00114	gene	htrA
+KBFLMGIG_00115	CDS	rny	3.1.-.-	Ribonuclease Y
+KBFLMGIG_00115	gene	rny
+KBFLMGIG_00116	CDS	hypothetical protein
+KBFLMGIG_00116	gene
+KBFLMGIG_00117	CDS	hypothetical protein
+KBFLMGIG_00117	gene
+KBFLMGIG_00118	CDS	hypothetical protein
+KBFLMGIG_00118	gene
+KBFLMGIG_00119	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+KBFLMGIG_00119	gene	rpfG
+KBFLMGIG_00120	CDS	hypothetical protein
+KBFLMGIG_00120	gene
+KBFLMGIG_00121	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+KBFLMGIG_00121	gene	bacC
+KBFLMGIG_00122	CDS	hypothetical protein
+KBFLMGIG_00122	gene
+KBFLMGIG_00123	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+KBFLMGIG_00123	gene	ghrB
+KBFLMGIG_00124	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+KBFLMGIG_00124	gene	lysN
+KBFLMGIG_00125	CDS	ribF	Riboflavin biosynthesis protein RibF
+KBFLMGIG_00125	gene	ribF
+KBFLMGIG_00126	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+KBFLMGIG_00126	gene	truB
+KBFLMGIG_00127	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+KBFLMGIG_00127	gene	nrnA
+KBFLMGIG_00128	CDS	rbfA	Ribosome-binding factor A
+KBFLMGIG_00128	gene	rbfA
+KBFLMGIG_00129	CDS	infB	Translation initiation factor IF-2
+KBFLMGIG_00129	gene	infB
+KBFLMGIG_00130	CDS	rplGA	putative ribosomal protein YlxQ
+KBFLMGIG_00130	gene	rplGA
+KBFLMGIG_00131	CDS	hypothetical protein
+KBFLMGIG_00131	gene
+KBFLMGIG_00132	CDS	nusA	Transcription termination/antitermination protein NusA
+KBFLMGIG_00132	gene	nusA
+KBFLMGIG_00133	CDS	rimP	Ribosome maturation factor RimP
+KBFLMGIG_00133	gene	rimP
+KBFLMGIG_00134	CDS	hypothetical protein
+KBFLMGIG_00134	gene
+KBFLMGIG_00135	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+KBFLMGIG_00135	gene	slt
+KBFLMGIG_00136	CDS	coaE	2.7.1.24	Dephospho-CoA kinase
+KBFLMGIG_00136	gene	coaE
+KBFLMGIG_00137	CDS	polA	2.7.7.7	DNA polymerase I
+KBFLMGIG_00137	gene	polA
+KBFLMGIG_00138	CDS	hypothetical protein
+KBFLMGIG_00138	gene
+KBFLMGIG_00139	CDS	hypothetical protein
+KBFLMGIG_00139	gene
+KBFLMGIG_00140	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+KBFLMGIG_00140	gene	recD2
+KBFLMGIG_00141	CDS	hypothetical protein
+KBFLMGIG_00141	gene
+KBFLMGIG_00142	CDS	proS	6.1.1.15	Proline--tRNA ligase
+KBFLMGIG_00142	gene	proS
+KBFLMGIG_00143	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+KBFLMGIG_00143	gene	ispG
+KBFLMGIG_00144	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+KBFLMGIG_00144	gene	rasP
+KBFLMGIG_00145	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+KBFLMGIG_00145	gene	dxr
+KBFLMGIG_00146	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+KBFLMGIG_00146	gene	cdsA
+KBFLMGIG_00147	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+KBFLMGIG_00147	gene	uppS
+KBFLMGIG_00148	CDS	hypothetical protein
+KBFLMGIG_00148	gene
+KBFLMGIG_00149	CDS	frr	Ribosome-recycling factor
+KBFLMGIG_00149	gene	frr
+KBFLMGIG_00150	CDS	pyrH	2.7.4.22	Uridylate kinase
+KBFLMGIG_00150	gene	pyrH
+KBFLMGIG_00151	CDS	tsf	Elongation factor Ts
+KBFLMGIG_00151	gene	tsf
+KBFLMGIG_00152	CDS	rpsB	30S ribosomal protein S2
+KBFLMGIG_00152	gene	rpsB
+KBFLMGIG_00153	CDS	hypothetical protein
+KBFLMGIG_00153	gene
+KBFLMGIG_00154	CDS	recF_1	DNA replication and repair protein RecF
+KBFLMGIG_00154	gene	recF_1
+KBFLMGIG_00155	CDS	yhaO	putative metallophosphoesterase YhaO
+KBFLMGIG_00155	gene	yhaO
+KBFLMGIG_00156	CDS	hypothetical protein
+KBFLMGIG_00156	gene
+KBFLMGIG_00157	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+KBFLMGIG_00157	gene	yrrK
+KBFLMGIG_00158	CDS	hypothetical protein
+KBFLMGIG_00158	gene
+KBFLMGIG_00159	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+KBFLMGIG_00159	gene	alaS
+KBFLMGIG_00160	CDS	3.5.1.111	2-oxoglutaramate amidase
+KBFLMGIG_00160	gene
+KBFLMGIG_00161	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+KBFLMGIG_00161	gene	pgdS
+KBFLMGIG_00162	CDS	fieF	Ferrous-iron efflux pump FieF
+KBFLMGIG_00162	gene	fieF
+KBFLMGIG_00163	CDS	hypothetical protein
+KBFLMGIG_00163	gene
+KBFLMGIG_00164	CDS	hypothetical protein
+KBFLMGIG_00164	gene
+KBFLMGIG_00165	CDS	hypothetical protein
+KBFLMGIG_00165	gene
+KBFLMGIG_00166	CDS	hypothetical protein
+KBFLMGIG_00166	gene
+KBFLMGIG_00167	CDS	hypothetical protein
+KBFLMGIG_00167	gene
+KBFLMGIG_00168	CDS	serS	6.1.1.11	Serine--tRNA ligase
+KBFLMGIG_00168	gene	serS
+KBFLMGIG_00169	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+KBFLMGIG_00169	gene	rsmA
+KBFLMGIG_00170	CDS	rnmV	3.1.26.8	Ribonuclease M5
+KBFLMGIG_00170	gene	rnmV
+KBFLMGIG_00171	CDS	arlR	Response regulator ArlR
+KBFLMGIG_00171	gene	arlR
+KBFLMGIG_00172	CDS	eno	4.2.1.11	Enolase
+KBFLMGIG_00172	gene	eno
+KBFLMGIG_00173	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+KBFLMGIG_00173	gene	tpiA
+KBFLMGIG_00174	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+KBFLMGIG_00174	gene	pgk
+KBFLMGIG_00175	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+KBFLMGIG_00175	gene	gap1
+KBFLMGIG_00176	CDS	1.13.12.16	Nitronate monooxygenase
+KBFLMGIG_00176	gene
+KBFLMGIG_00177	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+KBFLMGIG_00177	gene	dapH
+KBFLMGIG_00178	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+KBFLMGIG_00178	gene	lysA
+KBFLMGIG_00179	CDS	udk	2.7.1.48	Uridine kinase
+KBFLMGIG_00179	gene	udk
+KBFLMGIG_00180	CDS	ahpF_1	1.8.1.-	Alkyl hydroperoxide reductase subunit F
+KBFLMGIG_00180	gene	ahpF_1
+KBFLMGIG_00181	CDS	nth_1	4.2.99.18	Endonuclease III
+KBFLMGIG_00181	gene	nth_1
+KBFLMGIG_00182	CDS	hypothetical protein
+KBFLMGIG_00182	gene
+KBFLMGIG_00183	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+KBFLMGIG_00183	gene	pncA
+KBFLMGIG_00184	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+KBFLMGIG_00184	gene	thiL
+KBFLMGIG_00185	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+KBFLMGIG_00185	gene	gpmA
+KBFLMGIG_00186	CDS	hypothetical protein
+KBFLMGIG_00186	gene
+KBFLMGIG_00187	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+KBFLMGIG_00187	gene	tsaE
+KBFLMGIG_00188	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+KBFLMGIG_00188	gene	tsaB
+KBFLMGIG_00189	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+KBFLMGIG_00189	gene	rimI
+KBFLMGIG_00190	CDS	tsaD	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+KBFLMGIG_00190	gene	tsaD
+KBFLMGIG_00191	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+KBFLMGIG_00191	gene	pdtaS
+KBFLMGIG_00192	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+KBFLMGIG_00192	gene	pdtaR
+KBFLMGIG_00193	CDS	hypothetical protein
+KBFLMGIG_00193	gene
+KBFLMGIG_00194	CDS	hrcA	Heat-inducible transcription repressor HrcA
+KBFLMGIG_00194	gene	hrcA
+KBFLMGIG_00195	CDS	grpE	Protein GrpE
+KBFLMGIG_00195	gene	grpE
+KBFLMGIG_00196	CDS	dnaK	Chaperone protein DnaK
+KBFLMGIG_00196	gene	dnaK
+KBFLMGIG_00197	CDS	dnaJ	Chaperone protein DnaJ
+KBFLMGIG_00197	gene	dnaJ
+KBFLMGIG_00198	CDS	hypothetical protein
+KBFLMGIG_00198	gene
+KBFLMGIG_00199	CDS	recR	Recombination protein RecR
+KBFLMGIG_00199	gene	recR
+KBFLMGIG_00200	CDS	Nucleoid-associated protein
+KBFLMGIG_00200	gene
+KBFLMGIG_00201	CDS	dnaX_1	2.7.7.7	DNA polymerase III subunit tau
+KBFLMGIG_00201	gene	dnaX_1
+KBFLMGIG_00202	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+KBFLMGIG_00202	gene	fumC
+KBFLMGIG_00203	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+KBFLMGIG_00203	gene	murB_2
+KBFLMGIG_00204	CDS	hypothetical protein
+KBFLMGIG_00204	gene
+KBFLMGIG_00205	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+KBFLMGIG_00205	gene	miaB
+KBFLMGIG_00206	CDS	mutS	DNA mismatch repair protein MutS
+KBFLMGIG_00206	gene	mutS
+KBFLMGIG_00207	CDS	mutL	DNA mismatch repair protein MutL
+KBFLMGIG_00207	gene	mutL
+KBFLMGIG_00208	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+KBFLMGIG_00208	gene	rsmJ
+KBFLMGIG_00209	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+KBFLMGIG_00209	gene	miaA
+KBFLMGIG_00210	CDS	hfq	RNA-binding protein Hfq
+KBFLMGIG_00210	gene	hfq
+KBFLMGIG_00211	CDS	hypothetical protein
+KBFLMGIG_00211	gene
+KBFLMGIG_00212	tRNA	tRNA-Val(gac)
+KBFLMGIG_00212	gene
+KBFLMGIG_00213	CDS	xerC	Tyrosine recombinase XerC
+KBFLMGIG_00213	gene	xerC
+KBFLMGIG_00214	CDS	hypothetical protein
+KBFLMGIG_00214	gene
+KBFLMGIG_00215	CDS	comEA	ComE operon protein 1
+KBFLMGIG_00215	gene	comEA
+KBFLMGIG_00216	CDS	comEC_1	ComE operon protein 3
+KBFLMGIG_00216	gene	comEC_1
+KBFLMGIG_00217	CDS	hypothetical protein
+KBFLMGIG_00217	gene
+KBFLMGIG_00218	CDS	vanW	Vancomycin B-type resistance protein VanW
+KBFLMGIG_00218	gene	vanW
+KBFLMGIG_00219	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+KBFLMGIG_00219	gene	polC_1
+KBFLMGIG_00220	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+KBFLMGIG_00220	gene	queG
+KBFLMGIG_00221	CDS	2.7.1.176	Toxin zeta
+KBFLMGIG_00221	gene
+KBFLMGIG_00222	CDS	hypothetical protein
+KBFLMGIG_00222	gene
+KBFLMGIG_00223	CDS	hypothetical protein
+KBFLMGIG_00223	gene
+KBFLMGIG_00224	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+KBFLMGIG_00224	gene	sdhB
+KBFLMGIG_00225	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+KBFLMGIG_00225	gene	sdhA
+KBFLMGIG_00226	tRNA	tRNA-Pro(cgg)
+KBFLMGIG_00226	gene
+KBFLMGIG_00227	tRNA	tRNA-Gly(tcc)
+KBFLMGIG_00227	gene
+KBFLMGIG_00228	CDS	hypothetical protein
+KBFLMGIG_00228	gene
+KBFLMGIG_00229	CDS	hypothetical protein
+KBFLMGIG_00229	gene
+KBFLMGIG_00230	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+KBFLMGIG_00230	gene
+KBFLMGIG_00231	CDS	hypothetical protein
+KBFLMGIG_00231	gene
+KBFLMGIG_00232	CDS	hypothetical protein
+KBFLMGIG_00232	gene
+KBFLMGIG_00233	CDS	lptD_2	LPS-assembly protein LptD
+KBFLMGIG_00233	gene	lptD_2
+KBFLMGIG_00234	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+KBFLMGIG_00234	gene	pgi
+KBFLMGIG_00235	CDS	hypothetical protein
+KBFLMGIG_00235	gene
+KBFLMGIG_00236	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+KBFLMGIG_00236	gene	pilQ
+KBFLMGIG_00237	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+KBFLMGIG_00237	gene	yheS
+KBFLMGIG_00238	CDS	hypothetical protein
+KBFLMGIG_00238	gene
+KBFLMGIG_00239	CDS	hypothetical protein
+KBFLMGIG_00239	gene
+KBFLMGIG_00240	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+KBFLMGIG_00240	gene	phoR_1
+KBFLMGIG_00241	CDS	hypothetical protein
+KBFLMGIG_00241	gene
+KBFLMGIG_00242	rRNA	5S ribosomal RNA
+KBFLMGIG_00242	gene
+KBFLMGIG_00243	CDS	cirA_1	Colicin I receptor
+KBFLMGIG_00243	gene	cirA_1
+KBFLMGIG_00244	CDS	fecB	Fe(3+) dicitrate-binding periplasmic protein
+KBFLMGIG_00244	gene	fecB
+KBFLMGIG_00245	CDS	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+KBFLMGIG_00245	gene
+KBFLMGIG_00246	CDS	hypothetical protein
+KBFLMGIG_00246	gene
+KBFLMGIG_00247	CDS	yicL	putative inner membrane transporter YicL
+KBFLMGIG_00247	gene	yicL
+KBFLMGIG_00248	CDS	lepA	3.6.5.-	Elongation factor 4
+KBFLMGIG_00248	gene	lepA
+KBFLMGIG_00249	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+KBFLMGIG_00249	gene	hemN
+KBFLMGIG_00250	CDS	alr	5.1.1.1	Alanine racemase
+KBFLMGIG_00250	gene	alr
+KBFLMGIG_00251	tRNA	tRNA-Arg(ccg)
+KBFLMGIG_00251	gene
+KBFLMGIG_00252	tRNA	tRNA-Lys(ctt)
+KBFLMGIG_00252	gene
+KBFLMGIG_00253	CDS	thrC	4.2.3.1	Threonine synthase
+KBFLMGIG_00253	gene	thrC
+KBFLMGIG_00254	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+KBFLMGIG_00254	gene	ydjZ_1
+KBFLMGIG_00255	CDS	hypothetical protein
+KBFLMGIG_00255	gene
+KBFLMGIG_00256	CDS	recF_2	DNA replication and repair protein RecF
+KBFLMGIG_00256	gene	recF_2
+KBFLMGIG_00257	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+KBFLMGIG_00257	gene	pyrB
+KBFLMGIG_00258	CDS	pyrC	3.5.2.3	Dihydroorotase
+KBFLMGIG_00258	gene	pyrC
+KBFLMGIG_00259	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+KBFLMGIG_00259	gene	carA
+KBFLMGIG_00260	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+KBFLMGIG_00260	gene	carB
+KBFLMGIG_00261	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+KBFLMGIG_00261	gene	pyrK
+KBFLMGIG_00262	CDS	pyrD	1.3.1.14	Dihydroorotate dehydrogenase B (NAD(+)), catalytic subunit
+KBFLMGIG_00262	gene	pyrD
+KBFLMGIG_00263	CDS	dnaX_2	2.7.7.7	DNA polymerase III subunit gamma/tau
+KBFLMGIG_00263	gene	dnaX_2
+KBFLMGIG_00264	CDS	hypothetical protein
+KBFLMGIG_00264	gene
+KBFLMGIG_00265	CDS	yfiC_1	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+KBFLMGIG_00265	gene	yfiC_1
+KBFLMGIG_00266	CDS	rsmI	2.1.1.198	Ribosomal RNA small subunit methyltransferase I
+KBFLMGIG_00266	gene	rsmI
+KBFLMGIG_00267	CDS	bepE	Efflux pump membrane transporter BepE
+KBFLMGIG_00267	gene	bepE
+KBFLMGIG_00268	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+KBFLMGIG_00268	gene	ppaC
+KBFLMGIG_00269	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+KBFLMGIG_00269	gene	pcrA
+KBFLMGIG_00270	CDS	ligA	6.5.1.2	DNA ligase
+KBFLMGIG_00270	gene	ligA
+KBFLMGIG_00271	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+KBFLMGIG_00271	gene	gatC
+KBFLMGIG_00272	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+KBFLMGIG_00272	gene	gatA
+KBFLMGIG_00273	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+KBFLMGIG_00273	gene	gatB
+KBFLMGIG_00274	CDS	hypothetical protein
+KBFLMGIG_00274	gene
+KBFLMGIG_00275	CDS	uvrB	UvrABC system protein B
+KBFLMGIG_00275	gene	uvrB
+KBFLMGIG_00276	CDS	uvrA	UvrABC system protein A
+KBFLMGIG_00276	gene	uvrA
+KBFLMGIG_00277	CDS	uvrC	UvrABC system protein C
+KBFLMGIG_00277	gene	uvrC
+KBFLMGIG_00278	CDS	hypothetical protein
+KBFLMGIG_00278	gene
+KBFLMGIG_00279	CDS	hypothetical protein
+KBFLMGIG_00279	gene
+KBFLMGIG_00280	CDS	hypothetical protein
+KBFLMGIG_00280	gene
+KBFLMGIG_00281	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+KBFLMGIG_00281	gene	yxdL
+KBFLMGIG_00282	CDS	rpsO	30S ribosomal protein S15
+KBFLMGIG_00282	gene	rpsO
+KBFLMGIG_00283	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+KBFLMGIG_00283	gene	pnp
+KBFLMGIG_00284	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+KBFLMGIG_00284	gene	dut
+KBFLMGIG_00285	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+KBFLMGIG_00285	gene	act
+KBFLMGIG_00286	CDS	hypothetical protein
+KBFLMGIG_00286	gene
+KBFLMGIG_00287	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+KBFLMGIG_00287	gene	pspE
+KBFLMGIG_00288	CDS	hypothetical protein
+KBFLMGIG_00288	gene
+KBFLMGIG_00289	CDS	3.1.3.5	5'-nucleotidase
+KBFLMGIG_00289	gene
+KBFLMGIG_00290	CDS	norM	Multidrug resistance protein NorM
+KBFLMGIG_00290	gene	norM
+KBFLMGIG_00291	CDS	hypothetical protein
+KBFLMGIG_00291	gene
+KBFLMGIG_00292	CDS	gltC_1	HTH-type transcriptional regulator GltC
+KBFLMGIG_00292	gene	gltC_1
+KBFLMGIG_00293	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+KBFLMGIG_00293	gene	speF_1
+KBFLMGIG_00294	CDS	potE_1	Putrescine transporter PotE
+KBFLMGIG_00294	gene	potE_1
+KBFLMGIG_00295	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+KBFLMGIG_00295	gene	speF_2
+KBFLMGIG_00296	CDS	hup	DNA-binding protein HU
+KBFLMGIG_00296	gene	hup
+KBFLMGIG_00297	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+KBFLMGIG_00297	gene	mazG
+KBFLMGIG_00298	CDS	spoVB	Stage V sporulation protein B
+KBFLMGIG_00298	gene	spoVB
+KBFLMGIG_00299	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+KBFLMGIG_00299	gene	mfd
+KBFLMGIG_00300	CDS	sulD	Bifunctional folate synthesis protein
+KBFLMGIG_00300	gene	sulD
+KBFLMGIG_00301	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+KBFLMGIG_00301	gene	folB
+KBFLMGIG_00302	CDS	folP	2.5.1.15	Dihydropteroate synthase
+KBFLMGIG_00302	gene	folP
+KBFLMGIG_00303	CDS	hypothetical protein
+KBFLMGIG_00303	gene
+KBFLMGIG_00304	CDS	hypothetical protein
+KBFLMGIG_00304	gene
+KBFLMGIG_00305	CDS	ribH_1	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+KBFLMGIG_00305	gene	ribH_1
+KBFLMGIG_00306	CDS	ribA	3.5.4.25	GTP cyclohydrolase-2
+KBFLMGIG_00306	gene	ribA
+KBFLMGIG_00307	CDS	hypothetical protein
+KBFLMGIG_00307	gene
+KBFLMGIG_00308	CDS	hypothetical protein
+KBFLMGIG_00308	gene
+KBFLMGIG_00309	CDS	hypothetical protein
+KBFLMGIG_00309	gene
+KBFLMGIG_00310	CDS	hypothetical protein
+KBFLMGIG_00310	gene
+KBFLMGIG_00311	CDS	hypothetical protein
+KBFLMGIG_00311	gene
+KBFLMGIG_00312	CDS	hypothetical protein
+KBFLMGIG_00312	gene
+KBFLMGIG_00313	CDS	hypothetical protein
+KBFLMGIG_00313	gene
+KBFLMGIG_00314	CDS	hypothetical protein
+KBFLMGIG_00314	gene
+KBFLMGIG_00315	CDS	hypothetical protein
+KBFLMGIG_00315	gene
+KBFLMGIG_00316	CDS	hypothetical protein
+KBFLMGIG_00316	gene
+KBFLMGIG_00317	CDS	hypothetical protein
+KBFLMGIG_00317	gene
+KBFLMGIG_00318	CDS	rhsA	3.1.-.-	putative deoxyribonuclease RhsA
+KBFLMGIG_00318	gene	rhsA
+KBFLMGIG_00319	CDS	hypothetical protein
+KBFLMGIG_00319	gene
+KBFLMGIG_00320	CDS	hypothetical protein
+KBFLMGIG_00320	gene
+KBFLMGIG_00321	CDS	hypothetical protein
+KBFLMGIG_00321	gene
+KBFLMGIG_00322	CDS	hypothetical protein
+KBFLMGIG_00322	gene
+KBFLMGIG_00323	CDS	hypothetical protein
+KBFLMGIG_00323	gene
+KBFLMGIG_00324	CDS	hypothetical protein
+KBFLMGIG_00324	gene
+KBFLMGIG_00325	CDS	hypothetical protein
+KBFLMGIG_00325	gene
+KBFLMGIG_00326	CDS	gpFI	Putative prophage major tail sheath protein
+KBFLMGIG_00326	gene	gpFI
+KBFLMGIG_00327	CDS	hypothetical protein
+KBFLMGIG_00327	gene
+KBFLMGIG_00328	CDS	hypothetical protein
+KBFLMGIG_00328	gene
+KBFLMGIG_00329	CDS	hypothetical protein
+KBFLMGIG_00329	gene
+KBFLMGIG_00330	CDS	hypothetical protein
+KBFLMGIG_00330	gene
+KBFLMGIG_00331	CDS	hypothetical protein
+KBFLMGIG_00331	gene
+KBFLMGIG_00332	CDS	hypothetical protein
+KBFLMGIG_00332	gene
+KBFLMGIG_00333	CDS	hypothetical protein
+KBFLMGIG_00333	gene
+KBFLMGIG_00334	CDS	clpP_1	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+KBFLMGIG_00334	gene	clpP_1
+KBFLMGIG_00335	CDS	hypothetical protein
+KBFLMGIG_00335	gene
+KBFLMGIG_00336	CDS	hypothetical protein
+KBFLMGIG_00336	gene
+KBFLMGIG_00337	CDS	hypothetical protein
+KBFLMGIG_00337	gene
+KBFLMGIG_00338	CDS	hypothetical protein
+KBFLMGIG_00338	gene
+KBFLMGIG_00339	CDS	hypothetical protein
+KBFLMGIG_00339	gene
+KBFLMGIG_00340	CDS	hypothetical protein
+KBFLMGIG_00340	gene
+KBFLMGIG_00341	CDS	hypothetical protein
+KBFLMGIG_00341	gene
+KBFLMGIG_00342	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+KBFLMGIG_00342	gene	queA
+KBFLMGIG_00343	CDS	lytB	Amidase enhancer
+KBFLMGIG_00343	gene	lytB
+KBFLMGIG_00344	CDS	hypothetical protein
+KBFLMGIG_00344	gene
+KBFLMGIG_00345	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+KBFLMGIG_00345	gene	ruvB
+KBFLMGIG_00346	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+KBFLMGIG_00346	gene	ruvA
+KBFLMGIG_00347	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+KBFLMGIG_00347	gene	ruvC
+KBFLMGIG_00348	CDS	dat	2.6.1.21	D-alanine aminotransferase
+KBFLMGIG_00348	gene	dat
+KBFLMGIG_00349	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+KBFLMGIG_00349	gene	carE
+KBFLMGIG_00350	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+KBFLMGIG_00350	gene	carD
+KBFLMGIG_00351	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+KBFLMGIG_00351	gene	dnaE
+KBFLMGIG_00352	CDS	hypothetical protein
+KBFLMGIG_00352	gene
+KBFLMGIG_00353	CDS	hypothetical protein
+KBFLMGIG_00353	gene
+KBFLMGIG_00354	CDS	hypothetical protein
+KBFLMGIG_00354	gene
+KBFLMGIG_00355	CDS	hypothetical protein
+KBFLMGIG_00355	gene
+KBFLMGIG_00356	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+KBFLMGIG_00356	gene	ftsW
+KBFLMGIG_00357	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+KBFLMGIG_00357	gene	trmB
+KBFLMGIG_00358	CDS	eptC	2.7.-.-	Phosphoethanolamine transferase EptC
+KBFLMGIG_00358	gene	eptC
+KBFLMGIG_00359	CDS	hypothetical protein
+KBFLMGIG_00359	gene
+KBFLMGIG_00360	CDS	hypothetical protein
+KBFLMGIG_00360	gene
+KBFLMGIG_00361	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+KBFLMGIG_00361	gene	exoA
+KBFLMGIG_00362	CDS	srrA	Transcriptional regulatory protein SrrA
+KBFLMGIG_00362	gene	srrA
+KBFLMGIG_00363	CDS	5.1.3.2	UDP-glucose 4-epimerase
+KBFLMGIG_00363	gene
+KBFLMGIG_00364	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+KBFLMGIG_00364	gene	pth
+KBFLMGIG_00365	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+KBFLMGIG_00365	gene	prs
+KBFLMGIG_00366	CDS	glmU	Bifunctional protein GlmU
+KBFLMGIG_00366	gene	glmU
+KBFLMGIG_00367	CDS	yocH_2	Cell wall-binding protein YocH
+KBFLMGIG_00367	gene	yocH_2
+KBFLMGIG_00368	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+KBFLMGIG_00368	gene	trpS
+KBFLMGIG_00369	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+KBFLMGIG_00369	gene	glmS
+KBFLMGIG_00370	CDS	hypothetical protein
+KBFLMGIG_00370	gene
+KBFLMGIG_00371	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+KBFLMGIG_00371	gene	sppA
+KBFLMGIG_00372	tRNA	tRNA-Glu(ctc)
+KBFLMGIG_00372	gene
+KBFLMGIG_00373	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+KBFLMGIG_00373	gene	coaX
+KBFLMGIG_00374	CDS	bioY_1	Biotin transporter BioY
+KBFLMGIG_00374	gene	bioY_1
+KBFLMGIG_00375	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+KBFLMGIG_00375	gene	birA
+KBFLMGIG_00376	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+KBFLMGIG_00376	gene	clpY
+KBFLMGIG_00377	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+KBFLMGIG_00377	gene	hslV
+KBFLMGIG_00378	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+KBFLMGIG_00378	gene	trmFO
+KBFLMGIG_00379	CDS	topA	5.99.1.2	DNA topoisomerase 1
+KBFLMGIG_00379	gene	topA
+KBFLMGIG_00380	CDS	dprA	DNA processing protein DprA
+KBFLMGIG_00380	gene	dprA
+KBFLMGIG_00381	CDS	comM	Competence protein ComM
+KBFLMGIG_00381	gene	comM
+KBFLMGIG_00382	CDS	hypothetical protein
+KBFLMGIG_00382	gene
+KBFLMGIG_00383	CDS	hypothetical protein
+KBFLMGIG_00383	gene
+KBFLMGIG_00384	CDS	hypothetical protein
+KBFLMGIG_00384	gene
+KBFLMGIG_00385	CDS	dinB	2.7.7.7	DNA polymerase IV
+KBFLMGIG_00385	gene	dinB
+KBFLMGIG_00386	CDS	pepT	3.4.11.4	Peptidase T
+KBFLMGIG_00386	gene	pepT
+KBFLMGIG_00387	CDS	hypothetical protein
+KBFLMGIG_00387	gene
+KBFLMGIG_00388	CDS	hypothetical protein
+KBFLMGIG_00388	gene
+KBFLMGIG_00389	CDS	hypothetical protein
+KBFLMGIG_00389	gene
+KBFLMGIG_00390	CDS	hypothetical protein
+KBFLMGIG_00390	gene
+KBFLMGIG_00391	CDS	hypothetical protein
+KBFLMGIG_00391	gene
+KBFLMGIG_00392	CDS	hypothetical protein
+KBFLMGIG_00392	gene
+KBFLMGIG_00393	CDS	hypothetical protein
+KBFLMGIG_00393	gene
+KBFLMGIG_00394	CDS	xerH	Tyrosine recombinase XerH
+KBFLMGIG_00394	gene	xerH
+KBFLMGIG_00395	CDS	hypothetical protein
+KBFLMGIG_00395	gene
+KBFLMGIG_00396	CDS	hypothetical protein
+KBFLMGIG_00396	gene
+KBFLMGIG_00397	CDS	hypothetical protein
+KBFLMGIG_00397	gene
+KBFLMGIG_00398	CDS	hypothetical protein
+KBFLMGIG_00398	gene
+KBFLMGIG_00399	CDS	lexA	3.4.21.88	LexA repressor
+KBFLMGIG_00399	gene	lexA
+KBFLMGIG_00400	CDS	hypothetical protein
+KBFLMGIG_00400	gene
+KBFLMGIG_00401	CDS	hypothetical protein
+KBFLMGIG_00401	gene
+KBFLMGIG_00402	CDS	hypothetical protein
+KBFLMGIG_00402	gene
+KBFLMGIG_00403	CDS	hypothetical protein
+KBFLMGIG_00403	gene
+KBFLMGIG_00404	CDS	hypothetical protein
+KBFLMGIG_00404	gene
+KBFLMGIG_00405	CDS	hypothetical protein
+KBFLMGIG_00405	gene
+KBFLMGIG_00406	CDS	hypothetical protein
+KBFLMGIG_00406	gene
+KBFLMGIG_00407	CDS	hypothetical protein
+KBFLMGIG_00407	gene
+KBFLMGIG_00408	CDS	hypothetical protein
+KBFLMGIG_00408	gene
+KBFLMGIG_00409	CDS	hypothetical protein
+KBFLMGIG_00409	gene
+KBFLMGIG_00410	CDS	hypothetical protein
+KBFLMGIG_00410	gene
+KBFLMGIG_00411	CDS	Single-stranded DNA-binding protein
+KBFLMGIG_00411	gene
+KBFLMGIG_00412	CDS	radD	3.6.4.12	Putative DNA repair helicase RadD
+KBFLMGIG_00412	gene	radD
+KBFLMGIG_00413	CDS	hypothetical protein
+KBFLMGIG_00413	gene
+KBFLMGIG_00414	CDS	hypothetical protein
+KBFLMGIG_00414	gene
+KBFLMGIG_00415	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+KBFLMGIG_00415	gene	polC_2
+KBFLMGIG_00416	CDS	rplQ	50S ribosomal protein L17
+KBFLMGIG_00416	gene	rplQ
+KBFLMGIG_00417	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+KBFLMGIG_00417	gene	rpoA
+KBFLMGIG_00418	CDS	rpsK	30S ribosomal protein S11
+KBFLMGIG_00418	gene	rpsK
+KBFLMGIG_00419	CDS	rpsM	30S ribosomal protein S13
+KBFLMGIG_00419	gene	rpsM
+KBFLMGIG_00420	CDS	infA	Translation initiation factor IF-1
+KBFLMGIG_00420	gene	infA
+KBFLMGIG_00421	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+KBFLMGIG_00421	gene	map
+KBFLMGIG_00422	CDS	adk	2.7.4.3	Adenylate kinase
+KBFLMGIG_00422	gene	adk
+KBFLMGIG_00423	CDS	secY	Protein translocase subunit SecY
+KBFLMGIG_00423	gene	secY
+KBFLMGIG_00424	CDS	rplO	50S ribosomal protein L15
+KBFLMGIG_00424	gene	rplO
+KBFLMGIG_00425	CDS	rpmD	50S ribosomal protein L30
+KBFLMGIG_00425	gene	rpmD
+KBFLMGIG_00426	CDS	rpsE	30S ribosomal protein S5
+KBFLMGIG_00426	gene	rpsE
+KBFLMGIG_00427	CDS	rplR	50S ribosomal protein L18
+KBFLMGIG_00427	gene	rplR
+KBFLMGIG_00428	CDS	rplF	50S ribosomal protein L6
+KBFLMGIG_00428	gene	rplF
+KBFLMGIG_00429	CDS	rpsH	30S ribosomal protein S8
+KBFLMGIG_00429	gene	rpsH
+KBFLMGIG_00430	CDS	rpsN2	Alternate 30S ribosomal protein S14
+KBFLMGIG_00430	gene	rpsN2
+KBFLMGIG_00431	CDS	rplE	50S ribosomal protein L5
+KBFLMGIG_00431	gene	rplE
+KBFLMGIG_00432	CDS	rplX	50S ribosomal protein L24
+KBFLMGIG_00432	gene	rplX
+KBFLMGIG_00433	CDS	rplN	50S ribosomal protein L14
+KBFLMGIG_00433	gene	rplN
+KBFLMGIG_00434	CDS	rpsQ	30S ribosomal protein S17
+KBFLMGIG_00434	gene	rpsQ
+KBFLMGIG_00435	CDS	rpmC	50S ribosomal protein L29
+KBFLMGIG_00435	gene	rpmC
+KBFLMGIG_00436	CDS	rplP	50S ribosomal protein L16
+KBFLMGIG_00436	gene	rplP
+KBFLMGIG_00437	CDS	rpsC	30S ribosomal protein S3
+KBFLMGIG_00437	gene	rpsC
+KBFLMGIG_00438	CDS	rplV	50S ribosomal protein L22
+KBFLMGIG_00438	gene	rplV
+KBFLMGIG_00439	CDS	rpsS	30S ribosomal protein S19
+KBFLMGIG_00439	gene	rpsS
+KBFLMGIG_00440	CDS	rplB	50S ribosomal protein L2
+KBFLMGIG_00440	gene	rplB
+KBFLMGIG_00441	CDS	rplW	50S ribosomal protein L23
+KBFLMGIG_00441	gene	rplW
+KBFLMGIG_00442	CDS	rplD	50S ribosomal protein L4
+KBFLMGIG_00442	gene	rplD
+KBFLMGIG_00443	CDS	rplC	50S ribosomal protein L3
+KBFLMGIG_00443	gene	rplC
+KBFLMGIG_00444	CDS	rpsJ	30S ribosomal protein S10
+KBFLMGIG_00444	gene	rpsJ
+KBFLMGIG_00445	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+KBFLMGIG_00445	gene	gyrB
+KBFLMGIG_00446	CDS	pbpF_1	Penicillin-binding protein 1F
+KBFLMGIG_00446	gene	pbpF_1
+KBFLMGIG_00447	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+KBFLMGIG_00447	gene	dcuB
+KBFLMGIG_00448	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+KBFLMGIG_00448	gene	cobO
+KBFLMGIG_00449	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+KBFLMGIG_00449	gene	menI
+KBFLMGIG_00450	CDS	rnc	3.1.26.3	Ribonuclease 3
+KBFLMGIG_00450	gene	rnc
+KBFLMGIG_00451	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+KBFLMGIG_00451	gene	fabF
+KBFLMGIG_00452	CDS	acpP	Acyl carrier protein
+KBFLMGIG_00452	gene	acpP
+KBFLMGIG_00453	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+KBFLMGIG_00453	gene	fabG
+KBFLMGIG_00454	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+KBFLMGIG_00454	gene	fabD
+KBFLMGIG_00455	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+KBFLMGIG_00455	gene	fabH
+KBFLMGIG_00456	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+KBFLMGIG_00456	gene	plsX
+KBFLMGIG_00457	CDS	fapR	Transcription factor FapR
+KBFLMGIG_00457	gene	fapR
+KBFLMGIG_00458	CDS	hypothetical protein
+KBFLMGIG_00458	gene
+KBFLMGIG_00459	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+KBFLMGIG_00459	gene	pyrE_1
+KBFLMGIG_00460	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+KBFLMGIG_00460	gene	pyrF
+KBFLMGIG_00461	CDS	hypothetical protein
+KBFLMGIG_00461	gene
+KBFLMGIG_00462	CDS	hypothetical protein
+KBFLMGIG_00462	gene
+KBFLMGIG_00463	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+KBFLMGIG_00463	gene	pgaB
+KBFLMGIG_00464	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+KBFLMGIG_00464	gene	cwlC
+KBFLMGIG_00465	CDS	hypothetical protein
+KBFLMGIG_00465	gene
+KBFLMGIG_00466	CDS	smpB	SsrA-binding protein
+KBFLMGIG_00466	gene	smpB
+KBFLMGIG_00467	CDS	rnr	3.1.13.1	Ribonuclease R
+KBFLMGIG_00467	gene	rnr
+KBFLMGIG_00468	CDS	secG	putative protein-export membrane protein SecG
+KBFLMGIG_00468	gene	secG
+KBFLMGIG_00469	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+KBFLMGIG_00469	gene	gpsA
+KBFLMGIG_00470	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+KBFLMGIG_00470	gene	plsY
+KBFLMGIG_00471	CDS	der	GTPase Der
+KBFLMGIG_00471	gene	der
+KBFLMGIG_00472	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+KBFLMGIG_00472	gene	ftnA
+KBFLMGIG_00473	CDS	hypothetical protein
+KBFLMGIG_00473	gene
+KBFLMGIG_00474	CDS	hypothetical protein
+KBFLMGIG_00474	gene
+KBFLMGIG_00475	CDS	hypothetical protein
+KBFLMGIG_00475	gene
+KBFLMGIG_00476	CDS	hypothetical protein
+KBFLMGIG_00476	gene
+KBFLMGIG_00477	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+KBFLMGIG_00477	gene	yknY
+KBFLMGIG_00478	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+KBFLMGIG_00478	gene	macB_1
+KBFLMGIG_00479	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+KBFLMGIG_00479	gene	macB_2
+KBFLMGIG_00480	CDS	hypothetical protein
+KBFLMGIG_00480	gene
+KBFLMGIG_00481	CDS	tpd	34 kDa membrane antigen
+KBFLMGIG_00481	gene	tpd
+KBFLMGIG_00482	CDS	efeU	Ferrous iron permease EfeU
+KBFLMGIG_00482	gene	efeU
+KBFLMGIG_00483	CDS	hypothetical protein
+KBFLMGIG_00483	gene
+KBFLMGIG_00484	CDS	exbD	Biopolymer transport protein ExbD
+KBFLMGIG_00484	gene	exbD
+KBFLMGIG_00485	CDS	exbB_1	Biopolymer transport protein ExbB
+KBFLMGIG_00485	gene	exbB_1
+KBFLMGIG_00486	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+KBFLMGIG_00486	gene	apbE_1
+KBFLMGIG_00487	CDS	hypothetical protein
+KBFLMGIG_00487	gene
+KBFLMGIG_00488	CDS	hypothetical protein
+KBFLMGIG_00488	gene
+KBFLMGIG_00489	CDS	btuB_1	Vitamin B12 transporter BtuB
+KBFLMGIG_00489	gene	btuB_1
+KBFLMGIG_00490	CDS	prn_1	Pertactin autotransporter
+KBFLMGIG_00490	gene	prn_1
+KBFLMGIG_00491	CDS	hypothetical protein
+KBFLMGIG_00491	gene
+KBFLMGIG_00492	CDS	exbB_2	Biopolymer transport protein ExbB
+KBFLMGIG_00492	gene	exbB_2
+KBFLMGIG_00493	CDS	hypothetical protein
+KBFLMGIG_00493	gene
+KBFLMGIG_00494	CDS	hypothetical protein
+KBFLMGIG_00494	gene
+KBFLMGIG_00495	CDS	hypothetical protein
+KBFLMGIG_00495	gene
+KBFLMGIG_00496	CDS	hypothetical protein
+KBFLMGIG_00496	gene
+KBFLMGIG_00497	CDS	sepF_1	Cell division protein SepF
+KBFLMGIG_00497	gene	sepF_1
+KBFLMGIG_00498	CDS	sepF_2	Cell division protein SepF
+KBFLMGIG_00498	gene	sepF_2
+KBFLMGIG_00499	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+KBFLMGIG_00499	gene	proC
+KBFLMGIG_00500	CDS	hypothetical protein
+KBFLMGIG_00500	gene
+KBFLMGIG_00501	CDS	divIVA	Septum site-determining protein DivIVA
+KBFLMGIG_00501	gene	divIVA
+KBFLMGIG_00502	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+KBFLMGIG_00502	gene	rebM
+KBFLMGIG_00503	CDS	argG	6.3.4.5	Argininosuccinate synthase
+KBFLMGIG_00503	gene	argG
+KBFLMGIG_00504	CDS	hypothetical protein
+KBFLMGIG_00504	gene
+KBFLMGIG_00505	CDS	prn_2	Pertactin autotransporter
+KBFLMGIG_00505	gene	prn_2
+KBFLMGIG_00506	CDS	hypothetical protein
+KBFLMGIG_00506	gene
+KBFLMGIG_00507	CDS	btuB_2	Vitamin B12 transporter BtuB
+KBFLMGIG_00507	gene	btuB_2
+KBFLMGIG_00508	CDS	hypothetical protein
+KBFLMGIG_00508	gene
+KBFLMGIG_00509	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+KBFLMGIG_00509	gene	gcdB_1
+KBFLMGIG_00510	CDS	hypothetical protein
+KBFLMGIG_00510	gene
+KBFLMGIG_00511	CDS	hypothetical protein
+KBFLMGIG_00511	gene
+KBFLMGIG_00512	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+KBFLMGIG_00512	gene	speE
+KBFLMGIG_00513	CDS	hypothetical protein
+KBFLMGIG_00513	gene
+KBFLMGIG_00514	CDS	dcd	3.5.4.13	dCTP deaminase
+KBFLMGIG_00514	gene	dcd
+KBFLMGIG_00515	CDS	hypothetical protein
+KBFLMGIG_00515	gene
+KBFLMGIG_00516	CDS	hypothetical protein
+KBFLMGIG_00516	gene
+KBFLMGIG_00517	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+KBFLMGIG_00517	gene	dctM
+KBFLMGIG_00518	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+KBFLMGIG_00518	gene	dagK
+KBFLMGIG_00519	CDS	tig	5.2.1.8	Trigger factor
+KBFLMGIG_00519	gene	tig
+KBFLMGIG_00520	CDS	clpP_2	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+KBFLMGIG_00520	gene	clpP_2
+KBFLMGIG_00521	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+KBFLMGIG_00521	gene	clpX
+KBFLMGIG_00522	CDS	lon1	3.4.21.53	Lon protease 1
+KBFLMGIG_00522	gene	lon1
+KBFLMGIG_00523	CDS	purH	Bifunctional purine biosynthesis protein PurH
+KBFLMGIG_00523	gene	purH
+KBFLMGIG_00524	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+KBFLMGIG_00524	gene	purN
+KBFLMGIG_00525	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+KBFLMGIG_00525	gene	purM
+KBFLMGIG_00526	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+KBFLMGIG_00526	gene	purF_1
+KBFLMGIG_00527	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+KBFLMGIG_00527	gene	purC
+KBFLMGIG_00528	CDS	purE	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+KBFLMGIG_00528	gene	purE
+KBFLMGIG_00529	CDS	hypothetical protein
+KBFLMGIG_00529	gene
+KBFLMGIG_00530	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+KBFLMGIG_00530	gene	dus
+KBFLMGIG_00531	CDS	tcyJ	L-cystine-binding protein TcyJ
+KBFLMGIG_00531	gene	tcyJ
+KBFLMGIG_00532	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+KBFLMGIG_00532	gene	nfrA2
+KBFLMGIG_00533	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+KBFLMGIG_00533	gene	glnM
+KBFLMGIG_00534	CDS	glnP_1	Glutamine transport system permease protein GlnP
+KBFLMGIG_00534	gene	glnP_1
+KBFLMGIG_00535	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+KBFLMGIG_00535	gene	glnQ_1
+KBFLMGIG_00536	CDS	glnH_1	ABC transporter glutamine-binding protein GlnH
+KBFLMGIG_00536	gene	glnH_1
+KBFLMGIG_00537	CDS	hypothetical protein
+KBFLMGIG_00537	gene
+KBFLMGIG_00538	rRNA	5S ribosomal RNA
+KBFLMGIG_00538	gene
+KBFLMGIG_00539	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+KBFLMGIG_00539	gene	ywaC
+KBFLMGIG_00540	CDS	tcrA	Transcriptional regulatory protein TcrA
+KBFLMGIG_00540	gene	tcrA
+KBFLMGIG_00541	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+KBFLMGIG_00541	gene	phoR_2
+KBFLMGIG_00542	CDS	hypothetical protein
+KBFLMGIG_00542	gene
+KBFLMGIG_00543	CDS	cas1	3.1.-.-	CRISPR-associated endonuclease Cas1
+KBFLMGIG_00543	gene	cas1
+KBFLMGIG_00544	CDS	cas3	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+KBFLMGIG_00544	gene	cas3
+KBFLMGIG_00545	CDS	csy1	CRISPR-associated protein Csy1
+KBFLMGIG_00545	gene	csy1
+KBFLMGIG_00546	CDS	csy2	CRISPR-associated protein Csy2
+KBFLMGIG_00546	gene	csy2
+KBFLMGIG_00547	CDS	csy3	CRISPR-associated protein Csy3
+KBFLMGIG_00547	gene	csy3
+KBFLMGIG_00548	CDS	cas6f	3.1.-.-	CRISPR-associated endonuclease Cas6/Csy4
+KBFLMGIG_00548	gene	cas6f
+KBFLMGIG_00549	CDS	ycfH	3.1.-.-	putative metal-dependent hydrolase YcfH
+KBFLMGIG_00549	gene	ycfH
+KBFLMGIG_00550	CDS	hypothetical protein
+KBFLMGIG_00550	gene
+KBFLMGIG_00551	CDS	glpX	3.1.3.11	Fructose-1,6-bisphosphatase class 2
+KBFLMGIG_00551	gene	glpX
+KBFLMGIG_00552	CDS	sipT	3.4.21.89	Signal peptidase I T
+KBFLMGIG_00552	gene	sipT
+KBFLMGIG_00553	CDS	dapL	2.6.1.83	LL-diaminopimelate aminotransferase
+KBFLMGIG_00553	gene	dapL
+KBFLMGIG_00554	CDS	ychF	Ribosome-binding ATPase YchF
+KBFLMGIG_00554	gene	ychF
+KBFLMGIG_00555	CDS	sfsA	Sugar fermentation stimulation protein A
+KBFLMGIG_00555	gene	sfsA
+KBFLMGIG_00556	CDS	lgt	2.4.99.-	Prolipoprotein diacylglyceryl transferase
+KBFLMGIG_00556	gene	lgt
+KBFLMGIG_00557	CDS	ydhD	3.2.-.-	Putative sporulation-specific glycosylase YdhD
+KBFLMGIG_00557	gene	ydhD
+KBFLMGIG_00558	CDS	leuS	6.1.1.4	Leucine--tRNA ligase
+KBFLMGIG_00558	gene	leuS
+KBFLMGIG_00559	CDS	4.3.2.3	Ureidoglycolate lyase
+KBFLMGIG_00559	gene
+KBFLMGIG_00560	CDS	glnS	6.1.1.18	Glutamine--tRNA ligase
+KBFLMGIG_00560	gene	glnS
+KBFLMGIG_00561	CDS	hypothetical protein
+KBFLMGIG_00561	gene
+KBFLMGIG_00562	CDS	era	GTPase Era
+KBFLMGIG_00562	gene	era
+KBFLMGIG_00563	CDS	cdd	3.5.4.5	Cytidine deaminase
+KBFLMGIG_00563	gene	cdd
+KBFLMGIG_00564	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+KBFLMGIG_00564	gene	ybeY
+KBFLMGIG_00565	CDS	PhoH-like protein
+KBFLMGIG_00565	gene
+KBFLMGIG_00566	CDS	hypothetical protein
+KBFLMGIG_00566	gene
+KBFLMGIG_00567	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+KBFLMGIG_00567	gene	nadE
+KBFLMGIG_00568	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+KBFLMGIG_00568	gene	cshA
+KBFLMGIG_00569	tRNA	tRNA-Val(tac)
+KBFLMGIG_00569	gene
+KBFLMGIG_00570	tRNA	tRNA-Glu(ttc)
+KBFLMGIG_00570	gene
+KBFLMGIG_00571	tRNA	tRNA-Asn(gtt)
+KBFLMGIG_00571	gene
+KBFLMGIG_00572	CDS	hypothetical protein
+KBFLMGIG_00572	gene
+KBFLMGIG_00573	CDS	hypothetical protein
+KBFLMGIG_00573	gene
+KBFLMGIG_00574	tRNA	tRNA-Val(tac)
+KBFLMGIG_00574	gene
+KBFLMGIG_00575	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+KBFLMGIG_00575	gene	serC
+KBFLMGIG_00576	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+KBFLMGIG_00576	gene	serA
+KBFLMGIG_00577	CDS	pspA_1	3.1.3.3	Phosphoserine phosphatase 1
+KBFLMGIG_00577	gene	pspA_1
+KBFLMGIG_00578	CDS	regX3_1	Sensory transduction protein regX3
+KBFLMGIG_00578	gene	regX3_1
+KBFLMGIG_00579	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+KBFLMGIG_00579	gene	rsuA
+KBFLMGIG_00580	CDS	artP	Arginine-binding extracellular protein ArtP
+KBFLMGIG_00580	gene	artP
+KBFLMGIG_00581	CDS	fliY_1	L-cystine-binding protein FliY
+KBFLMGIG_00581	gene	fliY_1
+KBFLMGIG_00582	CDS	glnP_2	Glutamine transport system permease protein GlnP
+KBFLMGIG_00582	gene	glnP_2
+KBFLMGIG_00583	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+KBFLMGIG_00583	gene	glnQ_2
+KBFLMGIG_00584	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+KBFLMGIG_00584	gene	pgcA
+KBFLMGIG_00585	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+KBFLMGIG_00585	gene	galE
+KBFLMGIG_00586	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+KBFLMGIG_00586	gene	gtaB
+KBFLMGIG_00587	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+KBFLMGIG_00587	gene	ugtP
+KBFLMGIG_00588	CDS	hypothetical protein
+KBFLMGIG_00588	gene
+KBFLMGIG_00589	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+KBFLMGIG_00589	gene	purF_2
+KBFLMGIG_00590	CDS	hypothetical protein
+KBFLMGIG_00590	gene
+KBFLMGIG_00591	CDS	hypothetical protein
+KBFLMGIG_00591	gene
+KBFLMGIG_00592	CDS	hypothetical protein
+KBFLMGIG_00592	gene
+KBFLMGIG_00593	CDS	lysS_1	6.1.1.6	Lysine--tRNA ligase
+KBFLMGIG_00593	gene	lysS_1
+KBFLMGIG_00594	CDS	greA	Transcription elongation factor GreA
+KBFLMGIG_00594	gene	greA
+KBFLMGIG_00595	CDS	potE_2	Putrescine transporter PotE
+KBFLMGIG_00595	gene	potE_2
+KBFLMGIG_00596	CDS	hypothetical protein
+KBFLMGIG_00596	gene
+KBFLMGIG_00597	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+KBFLMGIG_00597	gene	upp
+KBFLMGIG_00598	CDS	hypothetical protein
+KBFLMGIG_00598	gene
+KBFLMGIG_00599	CDS	typA	GTP-binding protein TypA/BipA
+KBFLMGIG_00599	gene	typA
+KBFLMGIG_00600	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+KBFLMGIG_00600	gene	teaD
+KBFLMGIG_00601	CDS	Putative universal stress protein
+KBFLMGIG_00601	gene
+KBFLMGIG_00602	CDS	Putative universal stress protein
+KBFLMGIG_00602	gene
+KBFLMGIG_00603	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+KBFLMGIG_00603	gene	cnrA
+KBFLMGIG_00604	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+KBFLMGIG_00604	gene	bioA
+KBFLMGIG_00605	CDS	ypdB	Transcriptional regulatory protein YpdB
+KBFLMGIG_00605	gene	ypdB
+KBFLMGIG_00606	CDS	ypdA	2.7.13.3	Sensor histidine kinase YpdA
+KBFLMGIG_00606	gene	ypdA
+KBFLMGIG_00607	CDS	uctC	2.8.3.19	Acetyl-CoA:oxalate CoA-transferase
+KBFLMGIG_00607	gene	uctC
+KBFLMGIG_00608	CDS	hypothetical protein
+KBFLMGIG_00608	gene
+KBFLMGIG_00609	CDS	hypothetical protein
+KBFLMGIG_00609	gene
+KBFLMGIG_00610	CDS	hypothetical protein
+KBFLMGIG_00610	gene
+KBFLMGIG_00611	CDS	yfmC	Fe(3+)-citrate-binding protein YfmC
+KBFLMGIG_00611	gene	yfmC
+KBFLMGIG_00612	CDS	fepC	Ferric enterobactin transport ATP-binding protein FepC
+KBFLMGIG_00612	gene	fepC
+KBFLMGIG_00613	CDS	hmuU_1	Hemin transport system permease protein HmuU
+KBFLMGIG_00613	gene	hmuU_1
+KBFLMGIG_00614	CDS	Barstar
+KBFLMGIG_00614	gene
+KBFLMGIG_00615	CDS	3.1.27.-	Ribonuclease
+KBFLMGIG_00615	gene
+KBFLMGIG_00616	CDS	gltC_2	HTH-type transcriptional regulator GltC
+KBFLMGIG_00616	gene	gltC_2
+KBFLMGIG_00617	CDS	rfaF	2.-.-.-	ADP-heptose--LPS heptosyltransferase 2
+KBFLMGIG_00617	gene	rfaF
+KBFLMGIG_00618	CDS	hldE	Bifunctional protein HldE
+KBFLMGIG_00618	gene	hldE
+KBFLMGIG_00619	CDS	hldD	5.1.3.20	ADP-L-glycero-D-manno-heptose-6-epimerase
+KBFLMGIG_00619	gene	hldD
+KBFLMGIG_00620	CDS	hypothetical protein
+KBFLMGIG_00620	gene
+KBFLMGIG_00621	CDS	hypothetical protein
+KBFLMGIG_00621	gene
+KBFLMGIG_00622	CDS	hypothetical protein
+KBFLMGIG_00622	gene
+KBFLMGIG_00623	CDS	hypothetical protein
+KBFLMGIG_00623	gene
+KBFLMGIG_00624	CDS	hypothetical protein
+KBFLMGIG_00624	gene
+KBFLMGIG_00625	CDS	pglA	2.4.1.290	N,N'-diacetylbacillosaminyl-diphospho-undecaprenol alpha-1,3-N-acetylgalactosaminyltransferase
+KBFLMGIG_00625	gene	pglA
+KBFLMGIG_00626	CDS	hypothetical protein
+KBFLMGIG_00626	gene
+KBFLMGIG_00627	CDS	hypothetical protein
+KBFLMGIG_00627	gene
+KBFLMGIG_00628	CDS	hypothetical protein
+KBFLMGIG_00628	gene
+KBFLMGIG_00629	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+KBFLMGIG_00629	gene	gsiD_1
+KBFLMGIG_00630	CDS	ddpD	putative D,D-dipeptide transport ATP-binding protein DdpD
+KBFLMGIG_00630	gene	ddpD
+KBFLMGIG_00631	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+KBFLMGIG_00631	gene	oppF_1
+KBFLMGIG_00632	CDS	fcuA_1	Ferrichrome receptor FcuA
+KBFLMGIG_00632	gene	fcuA_1
+KBFLMGIG_00633	CDS	fcuA_2	Ferrichrome receptor FcuA
+KBFLMGIG_00633	gene	fcuA_2
+KBFLMGIG_00634	CDS	hmuU_2	Hemin transport system permease protein HmuU
+KBFLMGIG_00634	gene	hmuU_2
+KBFLMGIG_00635	CDS	fecE	Fe(3+) dicitrate transport ATP-binding protein FecE
+KBFLMGIG_00635	gene	fecE
+KBFLMGIG_00636	CDS	hmuU_3	Hemin transport system permease protein HmuU
+KBFLMGIG_00636	gene	hmuU_3
+KBFLMGIG_00637	CDS	hypothetical protein
+KBFLMGIG_00637	gene
+KBFLMGIG_00638	CDS	hypothetical protein
+KBFLMGIG_00638	gene
+KBFLMGIG_00639	CDS	srpC	putative chromate transport protein
+KBFLMGIG_00639	gene	srpC
+KBFLMGIG_00640	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+KBFLMGIG_00640	gene	citC
+KBFLMGIG_00641	CDS	rpsF	30S ribosomal protein S6
+KBFLMGIG_00641	gene	rpsF
+KBFLMGIG_00642	CDS	ssb	Single-stranded DNA-binding protein
+KBFLMGIG_00642	gene	ssb
+KBFLMGIG_00643	CDS	rpsR	30S ribosomal protein S18
+KBFLMGIG_00643	gene	rpsR
+KBFLMGIG_00644	CDS	hypothetical protein
+KBFLMGIG_00644	gene
+KBFLMGIG_00645	CDS	hypothetical protein
+KBFLMGIG_00645	gene
+KBFLMGIG_00646	CDS	hypothetical protein
+KBFLMGIG_00646	gene
+KBFLMGIG_00647	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+KBFLMGIG_00647	gene	arnT_1
+KBFLMGIG_00648	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+KBFLMGIG_00648	gene	arnT_2
+KBFLMGIG_00649	CDS	putative membrane protein
+KBFLMGIG_00649	gene
+KBFLMGIG_00650	CDS	glnH_2	Glutamine-binding periplasmic protein
+KBFLMGIG_00650	gene	glnH_2
+KBFLMGIG_00651	CDS	hypothetical protein
+KBFLMGIG_00651	gene
+KBFLMGIG_00652	CDS	fusA	Elongation factor G
+KBFLMGIG_00652	gene	fusA
+KBFLMGIG_00653	CDS	rpsG	30S ribosomal protein S7
+KBFLMGIG_00653	gene	rpsG
+KBFLMGIG_00654	CDS	rpsL	30S ribosomal protein S12
+KBFLMGIG_00654	gene	rpsL
+KBFLMGIG_00655	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+KBFLMGIG_00655	gene	rplGB
+KBFLMGIG_00656	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+KBFLMGIG_00656	gene	fas6
+KBFLMGIG_00657	CDS	hypothetical protein
+KBFLMGIG_00657	gene
+KBFLMGIG_00658	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+KBFLMGIG_00658	gene	hadI
+KBFLMGIG_00659	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+KBFLMGIG_00659	gene	ybiH
+KBFLMGIG_00660	CDS	hypothetical protein
+KBFLMGIG_00660	gene
+KBFLMGIG_00661	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+KBFLMGIG_00661	gene	polC_3
+KBFLMGIG_00662	CDS	hypothetical protein
+KBFLMGIG_00662	gene
+KBFLMGIG_00663	CDS	cbiK	4.99.1.3	Sirohydrochlorin cobaltochelatase
+KBFLMGIG_00663	gene	cbiK
+KBFLMGIG_00664	CDS	isdE	High-affinity heme uptake system protein IsdE
+KBFLMGIG_00664	gene	isdE
+KBFLMGIG_00665	CDS	yusV_1	putative siderophore transport system ATP-binding protein YusV
+KBFLMGIG_00665	gene	yusV_1
+KBFLMGIG_00666	CDS	hmuU_4	Hemin transport system permease protein HmuU
+KBFLMGIG_00666	gene	hmuU_4
+KBFLMGIG_00667	CDS	cbiC	5.4.99.60	Cobalt-precorrin-8 methylmutase
+KBFLMGIG_00667	gene	cbiC
+KBFLMGIG_00668	CDS	cbiJ	1.3.1.106	Cobalt-precorrin-6A reductase
+KBFLMGIG_00668	gene	cbiJ
+KBFLMGIG_00669	CDS	cbiH	2.1.1.-	putative cobalt-factor III C(17)-methyltransferase
+KBFLMGIG_00669	gene	cbiH
+KBFLMGIG_00670	CDS	cbiG	3.7.1.12	Cobalt-precorrin-5A hydrolase
+KBFLMGIG_00670	gene	cbiG
+KBFLMGIG_00671	CDS	cbiF	2.1.1.271	Cobalt-precorrin-4 C(11)-methyltransferase
+KBFLMGIG_00671	gene	cbiF
+KBFLMGIG_00672	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+KBFLMGIG_00672	gene	cbiT
+KBFLMGIG_00673	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+KBFLMGIG_00673	gene	cbiE
+KBFLMGIG_00674	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+KBFLMGIG_00674	gene	cbiD
+KBFLMGIG_00675	CDS	hypothetical protein
+KBFLMGIG_00675	gene
+KBFLMGIG_00676	CDS	fba	4.1.2.13	Fructose-bisphosphate aldolase
+KBFLMGIG_00676	gene	fba
+KBFLMGIG_00677	CDS	hypothetical protein
+KBFLMGIG_00677	gene
+KBFLMGIG_00678	CDS	fhaC	Filamentous hemagglutinin transporter protein FhaC
+KBFLMGIG_00678	gene	fhaC
+KBFLMGIG_00679	CDS	hypothetical protein
+KBFLMGIG_00679	gene
+KBFLMGIG_00680	CDS	hypothetical protein
+KBFLMGIG_00680	gene
+KBFLMGIG_00681	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+KBFLMGIG_00681	gene	rpoC
+KBFLMGIG_00682	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+KBFLMGIG_00682	gene	rpoB
+KBFLMGIG_00683	CDS	trkA	Trk system potassium uptake protein TrkA
+KBFLMGIG_00683	gene	trkA
+KBFLMGIG_00684	CDS	trkH	Trk system potassium uptake protein TrkH
+KBFLMGIG_00684	gene	trkH
+KBFLMGIG_00685	CDS	htpX	3.4.24.-	Protease HtpX
+KBFLMGIG_00685	gene	htpX
+KBFLMGIG_00686	CDS	hypothetical protein
+KBFLMGIG_00686	gene
+KBFLMGIG_00687	CDS	hypothetical protein
+KBFLMGIG_00687	gene
+KBFLMGIG_00688	CDS	hypothetical protein
+KBFLMGIG_00688	gene
+KBFLMGIG_00689	CDS	perR_1	Peroxide operon regulator
+KBFLMGIG_00689	gene	perR_1
+KBFLMGIG_00690	CDS	hypothetical protein
+KBFLMGIG_00690	gene
+KBFLMGIG_00691	CDS	hypothetical protein
+KBFLMGIG_00691	gene
+KBFLMGIG_00692	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+KBFLMGIG_00692	gene	cpdA_1
+KBFLMGIG_00693	CDS	mleN	Malate-2H(+)/Na(+)-lactate antiporter
+KBFLMGIG_00693	gene	mleN
+KBFLMGIG_00694	CDS	hypothetical protein
+KBFLMGIG_00694	gene
+KBFLMGIG_00695	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+KBFLMGIG_00695	gene	fprA1
+KBFLMGIG_00696	CDS	mexA	Multidrug resistance protein MexA
+KBFLMGIG_00696	gene	mexA
+KBFLMGIG_00697	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+KBFLMGIG_00697	gene
+KBFLMGIG_00698	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+KBFLMGIG_00698	gene	ogt
+KBFLMGIG_00699	CDS	smc_2	Chromosome partition protein Smc
+KBFLMGIG_00699	gene	smc_2
+KBFLMGIG_00700	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+KBFLMGIG_00700	gene	glyS
+KBFLMGIG_00701	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+KBFLMGIG_00701	gene	ynhG
+KBFLMGIG_00702	CDS	hypothetical protein
+KBFLMGIG_00702	gene
+KBFLMGIG_00703	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+KBFLMGIG_00703	gene	cobB
+KBFLMGIG_00704	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+KBFLMGIG_00704	gene	rluD_2
+KBFLMGIG_00705	CDS	hypothetical protein
+KBFLMGIG_00705	gene
+KBFLMGIG_00706	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+KBFLMGIG_00706	gene	cpdA_2
+KBFLMGIG_00707	CDS	hypothetical protein
+KBFLMGIG_00707	gene
+KBFLMGIG_00708	CDS	fliY_2	L-cystine-binding protein FliY
+KBFLMGIG_00708	gene	fliY_2
+KBFLMGIG_00709	CDS	artQ	Arginine transport system permease protein ArtQ
+KBFLMGIG_00709	gene	artQ
+KBFLMGIG_00710	CDS	occP	Octopine permease ATP-binding protein P
+KBFLMGIG_00710	gene	occP
+KBFLMGIG_00711	CDS	lysS_2	6.1.1.6	Lysine--tRNA ligase
+KBFLMGIG_00711	gene	lysS_2
+KBFLMGIG_00712	CDS	atpC	ATP synthase epsilon chain
+KBFLMGIG_00712	gene	atpC
+KBFLMGIG_00713	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+KBFLMGIG_00713	gene	atpD
+KBFLMGIG_00714	CDS	atpG	ATP synthase gamma chain
+KBFLMGIG_00714	gene	atpG
+KBFLMGIG_00715	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+KBFLMGIG_00715	gene	atpA
+KBFLMGIG_00716	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+KBFLMGIG_00716	gene	atpH
+KBFLMGIG_00717	CDS	atpF	ATP synthase subunit b
+KBFLMGIG_00717	gene	atpF
+KBFLMGIG_00718	CDS	atpE	ATP synthase subunit c
+KBFLMGIG_00718	gene	atpE
+KBFLMGIG_00719	CDS	atpB	ATP synthase subunit a
+KBFLMGIG_00719	gene	atpB
+KBFLMGIG_00720	CDS	hypothetical protein
+KBFLMGIG_00720	gene
+KBFLMGIG_00721	CDS	hypothetical protein
+KBFLMGIG_00721	gene
+KBFLMGIG_00722	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+KBFLMGIG_00722	gene	mnaA
+KBFLMGIG_00723	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+KBFLMGIG_00723	gene	tagO
+KBFLMGIG_00724	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+KBFLMGIG_00724	gene	ydjZ_2
+KBFLMGIG_00725	CDS	valS	6.1.1.9	Valine--tRNA ligase
+KBFLMGIG_00725	gene	valS
+KBFLMGIG_00726	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+KBFLMGIG_00726	gene	fpgS
+KBFLMGIG_00727	CDS	rbr	Rubrerythrin
+KBFLMGIG_00727	gene	rbr
+KBFLMGIG_00728	CDS	hypothetical protein
+KBFLMGIG_00728	gene
+KBFLMGIG_00729	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+KBFLMGIG_00729	gene	pitA
+KBFLMGIG_00730	CDS	rbgA	Ribosome biogenesis GTPase A
+KBFLMGIG_00730	gene	rbgA
+KBFLMGIG_00731	CDS	rnhB	3.1.26.4	Ribonuclease HII
+KBFLMGIG_00731	gene	rnhB
+KBFLMGIG_00732	CDS	por	1.2.7.1	Pyruvate synthase
+KBFLMGIG_00732	gene	por
+KBFLMGIG_00733	CDS	gltC_3	HTH-type transcriptional regulator GltC
+KBFLMGIG_00733	gene	gltC_3
+KBFLMGIG_00734	CDS	hypothetical protein
+KBFLMGIG_00734	gene
+KBFLMGIG_00735	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+KBFLMGIG_00735	gene	cdaA
+KBFLMGIG_00736	CDS	cdaR	CdaA regulatory protein CdaR
+KBFLMGIG_00736	gene	cdaR
+KBFLMGIG_00737	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+KBFLMGIG_00737	gene	glmM
+KBFLMGIG_00738	CDS	hypothetical protein
+KBFLMGIG_00738	gene
+KBFLMGIG_00739	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+KBFLMGIG_00739	gene	nfrA1
+KBFLMGIG_00740	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+KBFLMGIG_00740	gene	potA_1
+KBFLMGIG_00741	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+KBFLMGIG_00741	gene	ydcU
+KBFLMGIG_00742	CDS	futA1_1	Iron uptake protein A1
+KBFLMGIG_00742	gene	futA1_1
+KBFLMGIG_00743	CDS	pbpF_2	Penicillin-binding protein 1F
+KBFLMGIG_00743	gene	pbpF_2
+KBFLMGIG_00744	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+KBFLMGIG_00744	gene	nrdD
+KBFLMGIG_00745	CDS	hypothetical protein
+KBFLMGIG_00745	gene
+KBFLMGIG_00746	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+KBFLMGIG_00746	gene	trpB
+KBFLMGIG_00747	CDS	xcpT	Type II secretion system protein G
+KBFLMGIG_00747	gene	xcpT
+KBFLMGIG_00748	CDS	hypothetical protein
+KBFLMGIG_00748	gene
+KBFLMGIG_00749	CDS	hypothetical protein
+KBFLMGIG_00749	gene
+KBFLMGIG_00750	CDS	glnA	6.3.1.2	Glutamine synthetase
+KBFLMGIG_00750	gene	glnA
+KBFLMGIG_00751	CDS	hypothetical protein
+KBFLMGIG_00751	gene
+KBFLMGIG_00752	CDS	rpsU	30S ribosomal protein S21
+KBFLMGIG_00752	gene	rpsU
+KBFLMGIG_00753	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+KBFLMGIG_00753	gene
+KBFLMGIG_00754	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+KBFLMGIG_00754	gene	mtaB
+KBFLMGIG_00755	CDS	Int-Tn	Transposase from transposon Tn916
+KBFLMGIG_00755	gene	Int-Tn
+KBFLMGIG_00756	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+KBFLMGIG_00756	gene	ispE
+KBFLMGIG_00757	CDS	ubiE	2.1.1.163	Ubiquinone/menaquinone biosynthesis C-methyltransferase UbiE
+KBFLMGIG_00757	gene	ubiE
+KBFLMGIG_00758	CDS	hypothetical protein
+KBFLMGIG_00758	gene
+KBFLMGIG_00759	CDS	hypothetical protein
+KBFLMGIG_00759	gene
+KBFLMGIG_00760	CDS	btaE	Autotransporter adhesin BtaE
+KBFLMGIG_00760	gene	btaE
+KBFLMGIG_00761	CDS	hypothetical protein
+KBFLMGIG_00761	gene
+KBFLMGIG_00762	CDS	slpA	S-layer protein SlpA
+KBFLMGIG_00762	gene	slpA
+KBFLMGIG_00763	CDS	hypothetical protein
+KBFLMGIG_00763	gene
+KBFLMGIG_00764	CDS	hypothetical protein
+KBFLMGIG_00764	gene
+KBFLMGIG_00765	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+KBFLMGIG_00765	gene	msrA
+KBFLMGIG_00766	CDS	argK	3.6.5.-	GTPase ArgK
+KBFLMGIG_00766	gene	argK
+KBFLMGIG_00767	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+KBFLMGIG_00767	gene	mutB_1
+KBFLMGIG_00768	CDS	scpA_1	5.4.99.2	Methylmalonyl-CoA mutase
+KBFLMGIG_00768	gene	scpA_1
+KBFLMGIG_00769	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+KBFLMGIG_00769	gene	mutB_2
+KBFLMGIG_00770	CDS	pspA_2	3.1.3.3	Phosphoserine phosphatase 1
+KBFLMGIG_00770	gene	pspA_2
+KBFLMGIG_00771	CDS	cobD_1	4.1.1.81	Threonine-phosphate decarboxylase
+KBFLMGIG_00771	gene	cobD_1
+KBFLMGIG_00772	CDS	pduX	2.7.1.177	L-threonine kinase
+KBFLMGIG_00772	gene	pduX
+KBFLMGIG_00773	CDS	cobS	2.7.8.26	Adenosylcobinamide-GDP ribazoletransferase
+KBFLMGIG_00773	gene	cobS
+KBFLMGIG_00774	CDS	cobD_2	Cobalamin biosynthesis protein CobD
+KBFLMGIG_00774	gene	cobD_2
+KBFLMGIG_00775	CDS	cobQ	Cobyric acid synthase
+KBFLMGIG_00775	gene	cobQ
+KBFLMGIG_00776	CDS	cobU	2.7.1.156	Bifunctional adenosylcobalamin biosynthesis protein CobU
+KBFLMGIG_00776	gene	cobU
+KBFLMGIG_00777	CDS	hypothetical protein
+KBFLMGIG_00777	gene
+KBFLMGIG_00778	CDS	hypothetical protein
+KBFLMGIG_00778	gene
+KBFLMGIG_00779	CDS	hypothetical protein
+KBFLMGIG_00779	gene
+KBFLMGIG_00780	CDS	futA1_2	Iron uptake protein A1
+KBFLMGIG_00780	gene	futA1_2
+KBFLMGIG_00781	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+KBFLMGIG_00781	gene	ugpC
+KBFLMGIG_00782	CDS	modB	Molybdenum transport system permease protein ModB
+KBFLMGIG_00782	gene	modB
+KBFLMGIG_00783	CDS	adh_1	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+KBFLMGIG_00783	gene	adh_1
+KBFLMGIG_00784	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+KBFLMGIG_00784	gene	nrdZ
+KBFLMGIG_00785	CDS	hypothetical protein
+KBFLMGIG_00785	gene
+KBFLMGIG_00786	CDS	hypothetical protein
+KBFLMGIG_00786	gene
+KBFLMGIG_00787	CDS	appA	Oligopeptide-binding protein AppA
+KBFLMGIG_00787	gene	appA
+KBFLMGIG_00788	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+KBFLMGIG_00788	gene	oppD_1
+KBFLMGIG_00789	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+KBFLMGIG_00789	gene	oppF_2
+KBFLMGIG_00790	CDS	btuB_3	Vitamin B12 transporter BtuB
+KBFLMGIG_00790	gene	btuB_3
+KBFLMGIG_00791	CDS	cirA_2	Colicin I receptor
+KBFLMGIG_00791	gene	cirA_2
+KBFLMGIG_00792	CDS	hypothetical protein
+KBFLMGIG_00792	gene
+KBFLMGIG_00793	CDS	hypothetical protein
+KBFLMGIG_00793	gene
+KBFLMGIG_00794	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+KBFLMGIG_00794	gene	clcA
+KBFLMGIG_00795	CDS	hypothetical protein
+KBFLMGIG_00795	gene
+KBFLMGIG_00796	CDS	hypothetical protein
+KBFLMGIG_00796	gene
+KBFLMGIG_00797	CDS	hypothetical protein
+KBFLMGIG_00797	gene
+KBFLMGIG_00798	CDS	hypothetical protein
+KBFLMGIG_00798	gene
+KBFLMGIG_00799	CDS	hypothetical protein
+KBFLMGIG_00799	gene
+KBFLMGIG_00800	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+KBFLMGIG_00800	gene	ldhB_1
+KBFLMGIG_00801	CDS	hypothetical protein
+KBFLMGIG_00801	gene
+KBFLMGIG_00802	CDS	putative transcriptional regulatory protein
+KBFLMGIG_00802	gene
+KBFLMGIG_00803	CDS	hypothetical protein
+KBFLMGIG_00803	gene
+KBFLMGIG_00804	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+KBFLMGIG_00804	gene	trmD
+KBFLMGIG_00805	CDS	rimM	Ribosome maturation factor RimM
+KBFLMGIG_00805	gene	rimM
+KBFLMGIG_00806	CDS	hypothetical protein
+KBFLMGIG_00806	gene
+KBFLMGIG_00807	CDS	hypothetical protein
+KBFLMGIG_00807	gene
+KBFLMGIG_00808	CDS	rpsP	30S ribosomal protein S16
+KBFLMGIG_00808	gene	rpsP
+KBFLMGIG_00809	CDS	ffh	Signal recognition particle protein
+KBFLMGIG_00809	gene	ffh
+KBFLMGIG_00810	CDS	hypothetical protein
+KBFLMGIG_00810	gene
+KBFLMGIG_00811	CDS	hypothetical protein
+KBFLMGIG_00811	gene
+KBFLMGIG_00812	CDS	yfiY_1	putative siderophore-binding lipoprotein YfiY
+KBFLMGIG_00812	gene	yfiY_1
+KBFLMGIG_00813	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+KBFLMGIG_00813	gene	nifD_1
+KBFLMGIG_00814	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+KBFLMGIG_00814	gene	nifD_2
+KBFLMGIG_00815	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+KBFLMGIG_00815	gene	nifH1
+KBFLMGIG_00816	CDS	hypothetical protein
+KBFLMGIG_00816	gene
+KBFLMGIG_00817	CDS	hypothetical protein
+KBFLMGIG_00817	gene
+KBFLMGIG_00818	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+KBFLMGIG_00818	gene	ygfA
+KBFLMGIG_00819	CDS	hypothetical protein
+KBFLMGIG_00819	gene
+KBFLMGIG_00820	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+KBFLMGIG_00820	gene	rluC
+KBFLMGIG_00821	CDS	hypothetical protein
+KBFLMGIG_00821	gene
+KBFLMGIG_00822	CDS	hypothetical protein
+KBFLMGIG_00822	gene
+KBFLMGIG_00823	CDS	hypothetical protein
+KBFLMGIG_00823	gene
+KBFLMGIG_00824	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+KBFLMGIG_00824	gene	gluD
+KBFLMGIG_00825	CDS	hypothetical protein
+KBFLMGIG_00825	gene
+KBFLMGIG_00826	CDS	rnjA	3.1.-.-	Ribonuclease J1
+KBFLMGIG_00826	gene	rnjA
+KBFLMGIG_00827	CDS	hypothetical protein
+KBFLMGIG_00827	gene
+KBFLMGIG_00828	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+KBFLMGIG_00828	gene	gdpP
+KBFLMGIG_00829	CDS	rplI	50S ribosomal protein L9
+KBFLMGIG_00829	gene	rplI
+KBFLMGIG_00830	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+KBFLMGIG_00830	gene	bioW
+KBFLMGIG_00831	CDS	S-adenosyl-L-methionine-binding protein
+KBFLMGIG_00831	gene
+KBFLMGIG_00832	CDS	hxuC	Heme/hemopexin utilization protein C
+KBFLMGIG_00832	gene	hxuC
+KBFLMGIG_00833	CDS	hypothetical protein
+KBFLMGIG_00833	gene
+KBFLMGIG_00834	CDS	hmuU_5	Hemin transport system permease protein HmuU
+KBFLMGIG_00834	gene	hmuU_5
+KBFLMGIG_00835	CDS	yusV_2	putative siderophore transport system ATP-binding protein YusV
+KBFLMGIG_00835	gene	yusV_2
+KBFLMGIG_00836	CDS	hypothetical protein
+KBFLMGIG_00836	gene
+KBFLMGIG_00837	CDS	hypothetical protein
+KBFLMGIG_00837	gene
+KBFLMGIG_00838	CDS	hypothetical protein
+KBFLMGIG_00838	gene
+KBFLMGIG_00839	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+KBFLMGIG_00839	gene	korA
+KBFLMGIG_00840	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+KBFLMGIG_00840	gene	korB
+KBFLMGIG_00841	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+KBFLMGIG_00841	gene	esiB_1
+KBFLMGIG_00842	CDS	yigZ	IMPACT family member YigZ
+KBFLMGIG_00842	gene	yigZ
+KBFLMGIG_00843	CDS	alsT_1	Amino-acid carrier protein AlsT
+KBFLMGIG_00843	gene	alsT_1
+KBFLMGIG_00844	CDS	hycE	Formate hydrogenlyase subunit 5
+KBFLMGIG_00844	gene	hycE
+KBFLMGIG_00845	CDS	hypothetical protein
+KBFLMGIG_00845	gene
+KBFLMGIG_00846	CDS	hycG	Formate hydrogenlyase subunit 7
+KBFLMGIG_00846	gene	hycG
+KBFLMGIG_00847	CDS	hycD	Formate hydrogenlyase subunit 4
+KBFLMGIG_00847	gene	hycD
+KBFLMGIG_00848	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+KBFLMGIG_00848	gene	mnhA1
+KBFLMGIG_00849	CDS	trxB	1.8.1.9	Thioredoxin reductase
+KBFLMGIG_00849	gene	trxB
+KBFLMGIG_00850	CDS	ideR	Iron-dependent repressor IdeR
+KBFLMGIG_00850	gene	ideR
+KBFLMGIG_00851	CDS	alsT_2	Amino-acid carrier protein AlsT
+KBFLMGIG_00851	gene	alsT_2
+KBFLMGIG_00852	CDS	hypothetical protein
+KBFLMGIG_00852	gene
+KBFLMGIG_00853	CDS	alsT_3	Amino-acid carrier protein AlsT
+KBFLMGIG_00853	gene	alsT_3
+KBFLMGIG_00854	CDS	rplL	50S ribosomal protein L7/L12
+KBFLMGIG_00854	gene	rplL
+KBFLMGIG_00855	CDS	rplJ	50S ribosomal protein L10
+KBFLMGIG_00855	gene	rplJ
+KBFLMGIG_00856	CDS	rplA	50S ribosomal protein L1
+KBFLMGIG_00856	gene	rplA
+KBFLMGIG_00857	CDS	rplK	50S ribosomal protein L11
+KBFLMGIG_00857	gene	rplK
+KBFLMGIG_00858	CDS	nusG	Transcription termination/antitermination protein NusG
+KBFLMGIG_00858	gene	nusG
+KBFLMGIG_00859	CDS	secE	Protein translocase subunit SecE
+KBFLMGIG_00859	gene	secE
+KBFLMGIG_00860	CDS	rpmG2	50S ribosomal protein L33 2
+KBFLMGIG_00860	gene	rpmG2
+KBFLMGIG_00861	CDS	26 kDa periplasmic immunogenic protein
+KBFLMGIG_00861	gene
+KBFLMGIG_00862	CDS	hypothetical protein
+KBFLMGIG_00862	gene
+KBFLMGIG_00863	CDS	hypothetical protein
+KBFLMGIG_00863	gene
+KBFLMGIG_00864	CDS	hypothetical protein
+KBFLMGIG_00864	gene
+KBFLMGIG_00865	CDS	hypothetical protein
+KBFLMGIG_00865	gene
+KBFLMGIG_00866	tRNA	tRNA-Leu(tag)
+KBFLMGIG_00866	gene
+KBFLMGIG_00867	CDS	mscL	Large-conductance mechanosensitive channel
+KBFLMGIG_00867	gene	mscL
+KBFLMGIG_00868	CDS	hypothetical protein
+KBFLMGIG_00868	gene
+KBFLMGIG_00869	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+KBFLMGIG_00869	gene	ulaF
+KBFLMGIG_00870	CDS	yfiY_2	putative siderophore-binding lipoprotein YfiY
+KBFLMGIG_00870	gene	yfiY_2
+KBFLMGIG_00871	CDS	hypothetical protein
+KBFLMGIG_00871	gene
+KBFLMGIG_00872	CDS	corC	Magnesium and cobalt efflux protein CorC
+KBFLMGIG_00872	gene	corC
+KBFLMGIG_00873	CDS	acrR	HTH-type transcriptional regulator AcrR
+KBFLMGIG_00873	gene	acrR
+KBFLMGIG_00874	CDS	hypothetical protein
+KBFLMGIG_00874	gene
+KBFLMGIG_00875	CDS	hypothetical protein
+KBFLMGIG_00875	gene
+KBFLMGIG_00876	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+KBFLMGIG_00876	gene	frp
+KBFLMGIG_00877	CDS	orr	5.1.1.12	Ornithine racemase
+KBFLMGIG_00877	gene	orr
+KBFLMGIG_00878	CDS	hypothetical protein
+KBFLMGIG_00878	gene
+KBFLMGIG_00879	CDS	hypothetical protein
+KBFLMGIG_00879	gene
+KBFLMGIG_00880	CDS	hypothetical protein
+KBFLMGIG_00880	gene
+KBFLMGIG_00881	CDS	flr	Flavoredoxin
+KBFLMGIG_00881	gene	flr
+KBFLMGIG_00882	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+KBFLMGIG_00882	gene	thyA1
+KBFLMGIG_00883	CDS	folA	1.5.1.3	Dihydrofolate reductase
+KBFLMGIG_00883	gene	folA
+KBFLMGIG_00884	CDS	hypothetical protein
+KBFLMGIG_00884	gene
+KBFLMGIG_00885	CDS	hypothetical protein
+KBFLMGIG_00885	gene
+KBFLMGIG_00886	CDS	hypothetical protein
+KBFLMGIG_00886	gene
+KBFLMGIG_00887	tRNA	tRNA-His(gtg)
+KBFLMGIG_00887	gene
+KBFLMGIG_00888	tRNA	tRNA-Gln(ttg)
+KBFLMGIG_00888	gene
+KBFLMGIG_00889	CDS	putative transporter
+KBFLMGIG_00889	gene
+KBFLMGIG_00890	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+KBFLMGIG_00890	gene	ppsA
+KBFLMGIG_00891	CDS	ccpN	Transcriptional repressor CcpN
+KBFLMGIG_00891	gene	ccpN
+KBFLMGIG_00892	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+KBFLMGIG_00892	gene	yqfL
+KBFLMGIG_00893	CDS	hypothetical protein
+KBFLMGIG_00893	gene
+KBFLMGIG_00894	CDS	potE_3	Putrescine transporter PotE
+KBFLMGIG_00894	gene	potE_3
+KBFLMGIG_00895	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+KBFLMGIG_00895	gene	speF_3
+KBFLMGIG_00896	CDS	hypothetical protein
+KBFLMGIG_00896	gene
+KBFLMGIG_00897	tRNA	tRNA-Met(cat)
+KBFLMGIG_00897	gene
+KBFLMGIG_00898	tRNA	tRNA-Thr(ggt)
+KBFLMGIG_00898	gene
+KBFLMGIG_00899	tRNA	tRNA-Met(cat)
+KBFLMGIG_00899	gene
+KBFLMGIG_00900	tRNA	tRNA-Tyr(gta)
+KBFLMGIG_00900	gene
+KBFLMGIG_00901	tRNA	tRNA-Thr(tgt)
+KBFLMGIG_00901	gene
+KBFLMGIG_00902	CDS	hypothetical protein
+KBFLMGIG_00902	gene
+KBFLMGIG_00903	CDS	hypothetical protein
+KBFLMGIG_00903	gene
+KBFLMGIG_00904	CDS	whiA	Putative sporulation transcription regulator WhiA
+KBFLMGIG_00904	gene	whiA
+KBFLMGIG_00905	CDS	Gluconeogenesis factor
+KBFLMGIG_00905	gene
+KBFLMGIG_00906	CDS	yvcJ	Nucleotide-binding protein YvcJ
+KBFLMGIG_00906	gene	yvcJ
+KBFLMGIG_00907	CDS	yidA	3.1.3.23	Sugar phosphatase YidA
+KBFLMGIG_00907	gene	yidA
+KBFLMGIG_00908	CDS	hypothetical protein
+KBFLMGIG_00908	gene
+KBFLMGIG_00909	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+KBFLMGIG_00909	gene	mnmG
+KBFLMGIG_00910	CDS	hypothetical protein
+KBFLMGIG_00910	gene
+KBFLMGIG_00911	CDS	hypothetical protein
+KBFLMGIG_00911	gene
+KBFLMGIG_00912	CDS	hypothetical protein
+KBFLMGIG_00912	gene
+KBFLMGIG_00913	CDS	hypothetical protein
+KBFLMGIG_00913	gene
+KBFLMGIG_00914	CDS	pilT	Twitching mobility protein
+KBFLMGIG_00914	gene	pilT
+KBFLMGIG_00915	CDS	gspF	Putative type II secretion system protein F
+KBFLMGIG_00915	gene	gspF
+KBFLMGIG_00916	CDS	hypothetical protein
+KBFLMGIG_00916	gene
+KBFLMGIG_00917	CDS	pheA	P-protein
+KBFLMGIG_00917	gene	pheA
+KBFLMGIG_00918	CDS	metQ	D-methionine-binding lipoprotein MetQ
+KBFLMGIG_00918	gene	metQ
+KBFLMGIG_00919	tRNA	tRNA-Ala(cgc)
+KBFLMGIG_00919	gene
+KBFLMGIG_00920	tRNA	tRNA-Ser(gct)
+KBFLMGIG_00920	gene
+KBFLMGIG_00921	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+KBFLMGIG_00921	gene	ddh
+KBFLMGIG_00922	CDS	hypothetical protein
+KBFLMGIG_00922	gene
+KBFLMGIG_00923	CDS	comEC_2	ComE operon protein 3
+KBFLMGIG_00923	gene	comEC_2
+KBFLMGIG_00924	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+KBFLMGIG_00924	gene	nnr
+KBFLMGIG_00925	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+KBFLMGIG_00925	gene	acpS
+KBFLMGIG_00926	CDS	rpsT	30S ribosomal protein S20
+KBFLMGIG_00926	gene	rpsT
+KBFLMGIG_00927	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+KBFLMGIG_00927	gene	purD
+KBFLMGIG_00928	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+KBFLMGIG_00928	gene	hypB
+KBFLMGIG_00929	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+KBFLMGIG_00929	gene	hypF
+KBFLMGIG_00930	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+KBFLMGIG_00930	gene	hypC
+KBFLMGIG_00931	CDS	hypD	Hydrogenase expression/formation protein HypD
+KBFLMGIG_00931	gene	hypD
+KBFLMGIG_00932	CDS	hypE_1	Hydrogenase isoenzymes formation protein HypE
+KBFLMGIG_00932	gene	hypE_1
+KBFLMGIG_00933	CDS	lon2	3.4.21.53	Lon protease 2
+KBFLMGIG_00933	gene	lon2
+KBFLMGIG_00934	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+KBFLMGIG_00934	gene	dnaC
+KBFLMGIG_00935	CDS	hypothetical protein
+KBFLMGIG_00935	gene
+KBFLMGIG_00936	CDS	Virulence protein
+KBFLMGIG_00936	gene
+KBFLMGIG_00937	CDS	hypothetical protein
+KBFLMGIG_00937	gene
+KBFLMGIG_00938	CDS	hypothetical protein
+KBFLMGIG_00938	gene
+KBFLMGIG_00939	CDS	putative transporter
+KBFLMGIG_00939	gene
+KBFLMGIG_00940	CDS	hypothetical protein
+KBFLMGIG_00940	gene
+KBFLMGIG_00941	CDS	hypothetical protein
+KBFLMGIG_00941	gene
+KBFLMGIG_00942	CDS	hypothetical protein
+KBFLMGIG_00942	gene
+KBFLMGIG_00943	CDS	hypothetical protein
+KBFLMGIG_00943	gene
+KBFLMGIG_00944	CDS	hypothetical protein
+KBFLMGIG_00944	gene
+KBFLMGIG_00945	CDS	mleA	4.1.1.101	Malolactic enzyme
+KBFLMGIG_00945	gene	mleA
+KBFLMGIG_00946	CDS	hypothetical protein
+KBFLMGIG_00946	gene
+KBFLMGIG_00947	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+KBFLMGIG_00947	gene	znuB
+KBFLMGIG_00948	tRNA	tRNA-Cys(gca)
+KBFLMGIG_00948	gene
+KBFLMGIG_00949	CDS	ansB	3.5.1.1	L-asparaginase 2
+KBFLMGIG_00949	gene	ansB
+KBFLMGIG_00950	CDS	Leu/Ile/Val-binding protein 
+KBFLMGIG_00950	gene
+KBFLMGIG_00951	CDS	hypothetical protein
+KBFLMGIG_00951	gene
+KBFLMGIG_00952	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+KBFLMGIG_00952	gene	tag
+KBFLMGIG_00953	CDS	tfdS	HTH-type transcriptional regulator TfdS
+KBFLMGIG_00953	gene	tfdS
+KBFLMGIG_00954	CDS	hypothetical protein
+KBFLMGIG_00954	gene
+KBFLMGIG_00955	CDS	yxeP_1	3.-.-.-	putative hydrolase YxeP
+KBFLMGIG_00955	gene	yxeP_1
+KBFLMGIG_00956	CDS	yxeP_2	3.-.-.-	putative hydrolase YxeP
+KBFLMGIG_00956	gene	yxeP_2
+KBFLMGIG_00957	CDS	abgT	p-aminobenzoyl-glutamate transport protein
+KBFLMGIG_00957	gene	abgT
+KBFLMGIG_00958	CDS	hypothetical protein
+KBFLMGIG_00958	gene
+KBFLMGIG_00959	CDS	hypothetical protein
+KBFLMGIG_00959	gene
+KBFLMGIG_00960	CDS	hypothetical protein
+KBFLMGIG_00960	gene
+KBFLMGIG_00961	CDS	bltD	2.3.1.57	Spermine/spermidine acetyltransferase
+KBFLMGIG_00961	gene	bltD
+KBFLMGIG_00962	CDS	fbiB	6.3.2.31	Coenzyme F420:L-glutamate ligase
+KBFLMGIG_00962	gene	fbiB
+KBFLMGIG_00963	CDS	Oxalate-binding protein
+KBFLMGIG_00963	gene
+KBFLMGIG_00964	CDS	hypothetical protein
+KBFLMGIG_00964	gene
+KBFLMGIG_00965	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+KBFLMGIG_00965	gene	rsmG
+KBFLMGIG_00966	CDS	hypothetical protein
+KBFLMGIG_00966	gene
+KBFLMGIG_00967	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+KBFLMGIG_00967	gene	proA
+KBFLMGIG_00968	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+KBFLMGIG_00968	gene	brnQ
+KBFLMGIG_00969	CDS	prfC	Peptide chain release factor 3
+KBFLMGIG_00969	gene	prfC
+KBFLMGIG_00970	CDS	hypothetical protein
+KBFLMGIG_00970	gene
+KBFLMGIG_00971	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+KBFLMGIG_00971	gene	opuBA_1
+KBFLMGIG_00972	CDS	opuCB	Carnitine transport permease protein OpuCB
+KBFLMGIG_00972	gene	opuCB
+KBFLMGIG_00973	CDS	adh_2	1.1.1.1	Alcohol dehydrogenase
+KBFLMGIG_00973	gene	adh_2
+KBFLMGIG_00974	CDS	hypothetical protein
+KBFLMGIG_00974	gene
+KBFLMGIG_00975	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+KBFLMGIG_00975	gene	gndA
+KBFLMGIG_00976	CDS	3.4.21.-	putative peptidase
+KBFLMGIG_00976	gene
+KBFLMGIG_00977	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+KBFLMGIG_00977	gene	aldA
+KBFLMGIG_00978	CDS	hypothetical protein
+KBFLMGIG_00978	gene
+KBFLMGIG_00979	CDS	tetA	Tetracycline resistance protein, class B
+KBFLMGIG_00979	gene	tetA
+KBFLMGIG_00980	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+KBFLMGIG_00980	gene	dsbD
+KBFLMGIG_00981	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+KBFLMGIG_00981	gene	msrAB_1
+KBFLMGIG_00982	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+KBFLMGIG_00982	gene	msrAB_2
+KBFLMGIG_00983	CDS	hypothetical protein
+KBFLMGIG_00983	gene
+KBFLMGIG_00984	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+KBFLMGIG_00984	gene	gcdB_2
+KBFLMGIG_00985	CDS	hypothetical protein
+KBFLMGIG_00985	gene
+KBFLMGIG_00986	CDS	hypothetical protein
+KBFLMGIG_00986	gene
+KBFLMGIG_00987	CDS	hypothetical protein
+KBFLMGIG_00987	gene
+KBFLMGIG_00988	tRNA	tRNA-Ser(gga)
+KBFLMGIG_00988	gene
+KBFLMGIG_00989	CDS	hypothetical protein
+KBFLMGIG_00989	gene
+KBFLMGIG_00990	tRNA	tRNA-Ser(tga)
+KBFLMGIG_00990	gene
+KBFLMGIG_00991	CDS	hypothetical protein
+KBFLMGIG_00991	gene
+KBFLMGIG_00992	CDS	hypothetical protein
+KBFLMGIG_00992	gene
+KBFLMGIG_00993	CDS	ribN	Riboflavin transporter
+KBFLMGIG_00993	gene	ribN
+KBFLMGIG_00994	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+KBFLMGIG_00994	gene	addB
+KBFLMGIG_00995	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+KBFLMGIG_00995	gene	braC
+KBFLMGIG_00996	CDS	hypothetical protein
+KBFLMGIG_00996	gene
+KBFLMGIG_00997	CDS	hypothetical protein
+KBFLMGIG_00997	gene
+KBFLMGIG_00998	CDS	hypothetical protein
+KBFLMGIG_00998	gene
+KBFLMGIG_00999	CDS	hypothetical protein
+KBFLMGIG_00999	gene
+KBFLMGIG_01000	CDS	hypothetical protein
+KBFLMGIG_01000	gene
+KBFLMGIG_01001	CDS	hypothetical protein
+KBFLMGIG_01001	gene
+KBFLMGIG_01002	CDS	hypothetical protein
+KBFLMGIG_01002	gene
+KBFLMGIG_01003	CDS	hypothetical protein
+KBFLMGIG_01003	gene
+KBFLMGIG_01004	CDS	ydcP	3.4.-.-	putative protease YdcP
+KBFLMGIG_01004	gene	ydcP
+KBFLMGIG_01005	CDS	yfiC_2	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+KBFLMGIG_01005	gene	yfiC_2
+KBFLMGIG_01006	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+KBFLMGIG_01006	gene	mltG
+KBFLMGIG_01007	CDS	hypothetical protein
+KBFLMGIG_01007	gene
+KBFLMGIG_01008	CDS	hypothetical protein
+KBFLMGIG_01008	gene
+KBFLMGIG_01009	CDS	lolD	3.6.3.-	Lipoprotein-releasing system ATP-binding protein LolD
+KBFLMGIG_01009	gene	lolD
+KBFLMGIG_01010	CDS	hypothetical protein
+KBFLMGIG_01010	gene
+KBFLMGIG_01011	CDS	parB	putative chromosome-partitioning protein ParB
+KBFLMGIG_01011	gene	parB
+KBFLMGIG_01012	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+KBFLMGIG_01012	gene	soj
+KBFLMGIG_01013	CDS	sglT	Sodium/glucose cotransporter
+KBFLMGIG_01013	gene	sglT
+KBFLMGIG_01014	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+KBFLMGIG_01014	gene	gph
+KBFLMGIG_01015	CDS	hypothetical protein
+KBFLMGIG_01015	gene
+KBFLMGIG_01016	CDS	hypothetical protein
+KBFLMGIG_01016	gene
+KBFLMGIG_01017	CDS	hypothetical protein
+KBFLMGIG_01017	gene
+KBFLMGIG_01018	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+KBFLMGIG_01018	gene
+KBFLMGIG_01019	CDS	mggB_1	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+KBFLMGIG_01019	gene	mggB_1
+KBFLMGIG_01020	CDS	hypothetical protein
+KBFLMGIG_01020	gene
+KBFLMGIG_01021	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+KBFLMGIG_01021	gene	mftC
+KBFLMGIG_01022	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+KBFLMGIG_01022	gene	bchI_1
+KBFLMGIG_01023	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+KBFLMGIG_01023	gene	bchI_2
+KBFLMGIG_01024	CDS	cirA_3	Colicin I receptor
+KBFLMGIG_01024	gene	cirA_3
+KBFLMGIG_01025	CDS	hypothetical protein
+KBFLMGIG_01025	gene
+KBFLMGIG_01026	tRNA	tRNA-Arg(cct)
+KBFLMGIG_01026	gene
+KBFLMGIG_01027	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+KBFLMGIG_01027	gene	aroB
+KBFLMGIG_01028	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+KBFLMGIG_01028	gene	tyrA
+KBFLMGIG_01029	CDS	hypothetical protein
+KBFLMGIG_01029	gene
+KBFLMGIG_01030	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+KBFLMGIG_01030	gene
+KBFLMGIG_01031	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+KBFLMGIG_01031	gene	mrnC
+KBFLMGIG_01032	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+KBFLMGIG_01032	gene	cysS
+KBFLMGIG_01033	CDS	hypothetical protein
+KBFLMGIG_01033	gene
+KBFLMGIG_01034	CDS	hypothetical protein
+KBFLMGIG_01034	gene
+KBFLMGIG_01035	CDS	hypothetical protein
+KBFLMGIG_01035	gene
+KBFLMGIG_01036	CDS	nfo_1	3.1.21.2	putative endonuclease 4
+KBFLMGIG_01036	gene	nfo_1
+KBFLMGIG_01037	CDS	hypothetical protein
+KBFLMGIG_01037	gene
+KBFLMGIG_01038	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+KBFLMGIG_01038	gene	addA
+KBFLMGIG_01039	CDS	hypothetical protein
+KBFLMGIG_01039	gene
+KBFLMGIG_01040	CDS	3.5.1.111	2-oxoglutaramate amidase
+KBFLMGIG_01040	gene
+KBFLMGIG_01041	CDS	cirA_4	Colicin I receptor
+KBFLMGIG_01041	gene	cirA_4
+KBFLMGIG_01042	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+KBFLMGIG_01042	gene	gabR
+KBFLMGIG_01043	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+KBFLMGIG_01043	gene	lpxA
+KBFLMGIG_01044	CDS	hypothetical protein
+KBFLMGIG_01044	gene
+KBFLMGIG_01045	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+KBFLMGIG_01045	gene	fabZ
+KBFLMGIG_01046	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+KBFLMGIG_01046	gene	lpxC
+KBFLMGIG_01047	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+KBFLMGIG_01047	gene	esiB_2
+KBFLMGIG_01048	CDS	zupT	Zinc transporter ZupT
+KBFLMGIG_01048	gene	zupT
+KBFLMGIG_01049	CDS	hypothetical protein
+KBFLMGIG_01049	gene
+KBFLMGIG_01050	CDS	hypothetical protein
+KBFLMGIG_01050	gene
+KBFLMGIG_01051	CDS	2.4.-.-	putative glycosyltransferase
+KBFLMGIG_01051	gene
+KBFLMGIG_01052	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+KBFLMGIG_01052	gene	mtnW
+KBFLMGIG_01053	CDS	hypothetical protein
+KBFLMGIG_01053	gene
+KBFLMGIG_01054	CDS	engB	putative GTP-binding protein EngB
+KBFLMGIG_01054	gene	engB
+KBFLMGIG_01055	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+KBFLMGIG_01055	gene	mnmC
+KBFLMGIG_01056	CDS	cmk	2.7.4.25	Cytidylate kinase
+KBFLMGIG_01056	gene	cmk
+KBFLMGIG_01057	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+KBFLMGIG_01057	gene	plsC
+KBFLMGIG_01058	CDS	hypothetical protein
+KBFLMGIG_01058	gene
+KBFLMGIG_01059	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+KBFLMGIG_01059	gene	ileS
+KBFLMGIG_01060	CDS	hypothetical protein
+KBFLMGIG_01060	gene
+KBFLMGIG_01061	CDS	18 kDa heat shock protein
+KBFLMGIG_01061	gene
+KBFLMGIG_01062	CDS	hypothetical protein
+KBFLMGIG_01062	gene
+KBFLMGIG_01063	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+KBFLMGIG_01063	gene	pyrE_2
+KBFLMGIG_01064	CDS	hypothetical protein
+KBFLMGIG_01064	gene
+KBFLMGIG_01065	CDS	hypothetical protein
+KBFLMGIG_01065	gene
+KBFLMGIG_01066	CDS	hypothetical protein
+KBFLMGIG_01066	gene
+KBFLMGIG_01067	CDS	alsT_4	Amino-acid carrier protein AlsT
+KBFLMGIG_01067	gene	alsT_4
+KBFLMGIG_01068	CDS	aspC	2.6.1.1	Aspartate aminotransferase
+KBFLMGIG_01068	gene	aspC
+KBFLMGIG_01069	CDS	yhjX	putative MFS-type transporter YhjX
+KBFLMGIG_01069	gene	yhjX
+KBFLMGIG_01070	CDS	hypothetical protein
+KBFLMGIG_01070	gene
+KBFLMGIG_01071	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+KBFLMGIG_01071	gene	apbE_2
+KBFLMGIG_01072	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+KBFLMGIG_01072	gene	frdB
+KBFLMGIG_01073	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+KBFLMGIG_01073	gene	frdA
+KBFLMGIG_01074	CDS	regX3_2	Sensory transduction protein regX3
+KBFLMGIG_01074	gene	regX3_2
+KBFLMGIG_01075	CDS	baeS	2.7.13.3	Signal transduction histidine-protein kinase BaeS
+KBFLMGIG_01075	gene	baeS
+KBFLMGIG_01076	CDS	arnT_3	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+KBFLMGIG_01076	gene	arnT_3
+KBFLMGIG_01077	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+KBFLMGIG_01077	gene	cobN
+KBFLMGIG_01078	CDS	hypothetical protein
+KBFLMGIG_01078	gene
+KBFLMGIG_01079	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+KBFLMGIG_01079	gene	pbuO
+KBFLMGIG_01080	CDS	hypothetical protein
+KBFLMGIG_01080	gene
+KBFLMGIG_01081	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+KBFLMGIG_01081	gene	flK
+KBFLMGIG_01082	CDS	hypothetical protein
+KBFLMGIG_01082	gene
+KBFLMGIG_01083	CDS	hypothetical protein
+KBFLMGIG_01083	gene
+KBFLMGIG_01084	CDS	hypothetical protein
+KBFLMGIG_01084	gene
+KBFLMGIG_01085	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+KBFLMGIG_01085	gene	thiD
+KBFLMGIG_01086	CDS	hypothetical protein
+KBFLMGIG_01086	gene
+KBFLMGIG_01087	CDS	gsiC	Glutathione transport system permease protein GsiC
+KBFLMGIG_01087	gene	gsiC
+KBFLMGIG_01088	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+KBFLMGIG_01088	gene	gsiD_2
+KBFLMGIG_01089	CDS	hypothetical protein
+KBFLMGIG_01089	gene
+KBFLMGIG_01090	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+KBFLMGIG_01090	gene	hemC
+KBFLMGIG_01091	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+KBFLMGIG_01091	gene	nasF
+KBFLMGIG_01092	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+KBFLMGIG_01092	gene	hemB
+KBFLMGIG_01093	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+KBFLMGIG_01093	gene	thrZ
+KBFLMGIG_01094	CDS	ahpF_2	1.6.99.3	NADH dehydrogenase
+KBFLMGIG_01094	gene	ahpF_2
+KBFLMGIG_01095	CDS	nth_2	4.2.99.18	Endonuclease III
+KBFLMGIG_01095	gene	nth_2
+KBFLMGIG_01096	CDS	hypothetical protein
+KBFLMGIG_01096	gene
+KBFLMGIG_01097	CDS	hypothetical protein
+KBFLMGIG_01097	gene
+KBFLMGIG_01098	CDS	hypothetical protein
+KBFLMGIG_01098	gene
+KBFLMGIG_01099	CDS	hypothetical protein
+KBFLMGIG_01099	gene
+KBFLMGIG_01100	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+KBFLMGIG_01100	gene	siaM
+KBFLMGIG_01101	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+KBFLMGIG_01101	gene	apeA
+KBFLMGIG_01102	CDS	hypothetical protein
+KBFLMGIG_01102	gene
+KBFLMGIG_01103	CDS	hypothetical protein
+KBFLMGIG_01103	gene
+KBFLMGIG_01104	CDS	uraA	Uracil permease
+KBFLMGIG_01104	gene	uraA
+KBFLMGIG_01105	CDS	hypothetical protein
+KBFLMGIG_01105	gene
+KBFLMGIG_01106	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+KBFLMGIG_01106	gene	nikE
+KBFLMGIG_01107	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+KBFLMGIG_01107	gene	oppD_2
+KBFLMGIG_01108	CDS	dppC	Dipeptide transport system permease protein DppC
+KBFLMGIG_01108	gene	dppC
+KBFLMGIG_01109	CDS	dppB	Dipeptide transport system permease protein DppB
+KBFLMGIG_01109	gene	dppB
+KBFLMGIG_01110	CDS	hypothetical protein
+KBFLMGIG_01110	gene
+KBFLMGIG_01111	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+KBFLMGIG_01111	gene	potA_2
+KBFLMGIG_01112	CDS	futA1_3	Iron uptake protein A1
+KBFLMGIG_01112	gene	futA1_3
+KBFLMGIG_01113	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+KBFLMGIG_01113	gene	cpdA_3
+KBFLMGIG_01114	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+KBFLMGIG_01114	gene	mutY
+KBFLMGIG_01115	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+KBFLMGIG_01115	gene	mutX
+KBFLMGIG_01116	CDS	hypothetical protein
+KBFLMGIG_01116	gene
+KBFLMGIG_01117	CDS	phnV	Putative 2-aminoethylphosphonate transport system permease protein PhnV
+KBFLMGIG_01117	gene	phnV
+KBFLMGIG_01118	CDS	hypothetical protein
+KBFLMGIG_01118	gene
+KBFLMGIG_01119	CDS	rpmH	50S ribosomal protein L34
+KBFLMGIG_01119	gene	rpmH
+KBFLMGIG_01120	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+KBFLMGIG_01120	gene	rnpA
+KBFLMGIG_01121	CDS	yidD	Putative membrane protein insertion efficiency factor
+KBFLMGIG_01121	gene	yidD
+KBFLMGIG_01122	CDS	hypothetical protein
+KBFLMGIG_01122	gene
+KBFLMGIG_01123	CDS	hmuU_6	Hemin transport system permease protein HmuU
+KBFLMGIG_01123	gene	hmuU_6
+KBFLMGIG_01124	CDS	hypothetical protein
+KBFLMGIG_01124	gene
+KBFLMGIG_01125	CDS	tuf	Elongation factor Tu
+KBFLMGIG_01125	gene	tuf
+KBFLMGIG_01126	CDS	hypothetical protein
+KBFLMGIG_01126	gene
+KBFLMGIG_01127	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+KBFLMGIG_01127	gene	deoC
+KBFLMGIG_01128	CDS	hypothetical protein
+KBFLMGIG_01128	gene
+KBFLMGIG_01129	CDS	hypothetical protein
+KBFLMGIG_01129	gene
+KBFLMGIG_01130	CDS	hypothetical protein
+KBFLMGIG_01130	gene
+KBFLMGIG_01131	CDS	purQ	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurQ
+KBFLMGIG_01131	gene	purQ
+KBFLMGIG_01132	CDS	perR_2	Transcriptional regulator PerR
+KBFLMGIG_01132	gene	perR_2
+KBFLMGIG_01133	CDS	hypothetical protein
+KBFLMGIG_01133	gene
+KBFLMGIG_01134	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+KBFLMGIG_01134	gene	znuA
+KBFLMGIG_01135	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+KBFLMGIG_01135	gene	znuC_1
+KBFLMGIG_01136	CDS	hypothetical protein
+KBFLMGIG_01136	gene
+KBFLMGIG_01137	CDS	hypothetical protein
+KBFLMGIG_01137	gene
+KBFLMGIG_01138	CDS	hypothetical protein
+KBFLMGIG_01138	gene
+KBFLMGIG_01139	CDS	hypothetical protein
+KBFLMGIG_01139	gene
+KBFLMGIG_01140	CDS	hypothetical protein
+KBFLMGIG_01140	gene
+KBFLMGIG_01141	CDS	nfo_2	3.1.21.2	putative endonuclease 4
+KBFLMGIG_01141	gene	nfo_2
+KBFLMGIG_01142	CDS	hypothetical protein
+KBFLMGIG_01142	gene
+KBFLMGIG_01143	CDS	sbcD	Nuclease SbcCD subunit D
+KBFLMGIG_01143	gene	sbcD
+KBFLMGIG_01144	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+KBFLMGIG_01144	gene	patB
+KBFLMGIG_01145	CDS	hypothetical protein
+KBFLMGIG_01145	gene
+KBFLMGIG_01146	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+KBFLMGIG_01146	gene	ydfG
+KBFLMGIG_01147	tRNA	tRNA-Thr(cgt)
+KBFLMGIG_01147	gene
+KBFLMGIG_01148	CDS	hypothetical protein
+KBFLMGIG_01148	gene
+KBFLMGIG_01149	CDS	hypothetical protein
+KBFLMGIG_01149	gene
+KBFLMGIG_01150	CDS	hypothetical protein
+KBFLMGIG_01150	gene
+KBFLMGIG_01151	CDS	hypothetical protein
+KBFLMGIG_01151	gene
+KBFLMGIG_01152	CDS	hypothetical protein
+KBFLMGIG_01152	gene
+KBFLMGIG_01153	CDS	Putative prophage phiRv2 integrase
+KBFLMGIG_01153	gene
+KBFLMGIG_01154	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+KBFLMGIG_01154	gene
+KBFLMGIG_01155	CDS	hypothetical protein
+KBFLMGIG_01155	gene
+KBFLMGIG_01156	CDS	hypothetical protein
+KBFLMGIG_01156	gene
+KBFLMGIG_01157	CDS	hypothetical protein
+KBFLMGIG_01157	gene
+KBFLMGIG_01158	CDS	hypothetical protein
+KBFLMGIG_01158	gene
+KBFLMGIG_01159	CDS	hypothetical protein
+KBFLMGIG_01159	gene
+KBFLMGIG_01160	CDS	melR	Melibiose operon regulatory protein
+KBFLMGIG_01160	gene	melR
+KBFLMGIG_01161	CDS	gltP	Proton/glutamate-aspartate symporter
+KBFLMGIG_01161	gene	gltP
+KBFLMGIG_01162	CDS	arnT_4	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+KBFLMGIG_01162	gene	arnT_4
+KBFLMGIG_01163	CDS	hypothetical protein
+KBFLMGIG_01163	gene
+KBFLMGIG_01164	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+KBFLMGIG_01164	gene	ydcV
+KBFLMGIG_01165	CDS	inhA	4.2.1.103	Isonitrile hydratase
+KBFLMGIG_01165	gene	inhA
+KBFLMGIG_01166	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+KBFLMGIG_01166	gene	potD
+KBFLMGIG_01167	CDS	hypothetical protein
+KBFLMGIG_01167	gene
+KBFLMGIG_01168	CDS	hypothetical protein
+KBFLMGIG_01168	gene
+KBFLMGIG_01169	CDS	hypothetical protein
+KBFLMGIG_01169	gene
+KBFLMGIG_01170	CDS	hypothetical protein
+KBFLMGIG_01170	gene
+KBFLMGIG_01171	CDS	hypothetical protein
+KBFLMGIG_01171	gene
+KBFLMGIG_01172	CDS	hypothetical protein
+KBFLMGIG_01172	gene
+KBFLMGIG_01173	CDS	hypothetical protein
+KBFLMGIG_01173	gene
+KBFLMGIG_01174	CDS	hypothetical protein
+KBFLMGIG_01174	gene
+KBFLMGIG_01175	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+KBFLMGIG_01175	gene	csoR_1
+KBFLMGIG_01176	CDS	hypothetical protein
+KBFLMGIG_01176	gene
+KBFLMGIG_01177	CDS	troA	Periplasmic zinc-binding protein TroA
+KBFLMGIG_01177	gene	troA
+KBFLMGIG_01178	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+KBFLMGIG_01178	gene	znuC_2
+KBFLMGIG_01179	CDS	mntB	Manganese transport system membrane protein MntB
+KBFLMGIG_01179	gene	mntB
+KBFLMGIG_01180	CDS	hypothetical protein
+KBFLMGIG_01180	gene
+KBFLMGIG_01181	CDS	ribH_2	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+KBFLMGIG_01181	gene	ribH_2
+KBFLMGIG_01182	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+KBFLMGIG_01182	gene	ribBA
+KBFLMGIG_01183	CDS	ribE	2.5.1.9	Riboflavin synthase
+KBFLMGIG_01183	gene	ribE
+KBFLMGIG_01184	CDS	ribD2	1.1.1.302	2,5-diamino-6-ribosylamino-4(3H)-pyrimidinone 5'-phosphate reductase
+KBFLMGIG_01184	gene	ribD2
+KBFLMGIG_01185	CDS	galE1	5.1.3.2	UDP-glucose 4-epimerase
+KBFLMGIG_01185	gene	galE1
+KBFLMGIG_01186	CDS	cynR	HTH-type transcriptional regulator CynR
+KBFLMGIG_01186	gene	cynR
+KBFLMGIG_01187	CDS	hypothetical protein
+KBFLMGIG_01187	gene
+KBFLMGIG_01188	CDS	alsT_5	Amino-acid carrier protein AlsT
+KBFLMGIG_01188	gene	alsT_5
+KBFLMGIG_01189	CDS	hypothetical protein
+KBFLMGIG_01189	gene
+KBFLMGIG_01190	CDS	nikB	Nickel transport system permease protein NikB
+KBFLMGIG_01190	gene	nikB
+KBFLMGIG_01191	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+KBFLMGIG_01191	gene	ddpC
+KBFLMGIG_01192	CDS	hypothetical protein
+KBFLMGIG_01192	gene
+KBFLMGIG_01193	CDS	hypothetical protein
+KBFLMGIG_01193	gene
+KBFLMGIG_01194	CDS	ziaR	Transcriptional repressor SmtB 
+KBFLMGIG_01194	gene	ziaR
+KBFLMGIG_01195	CDS	sufD_1	FeS cluster assembly protein SufD
+KBFLMGIG_01195	gene	sufD_1
+KBFLMGIG_01196	CDS	sufB_1	FeS cluster assembly protein SufB
+KBFLMGIG_01196	gene	sufB_1
+KBFLMGIG_01197	CDS	sufC	Vegetative protein 296
+KBFLMGIG_01197	gene	sufC
+KBFLMGIG_01198	CDS	btuB_4	Vitamin B12 transporter BtuB
+KBFLMGIG_01198	gene	btuB_4
+KBFLMGIG_01199	CDS	hypothetical protein
+KBFLMGIG_01199	gene
+KBFLMGIG_01200	CDS	mntP	putative manganese efflux pump MntP
+KBFLMGIG_01200	gene	mntP
+KBFLMGIG_01201	CDS	hypothetical protein
+KBFLMGIG_01201	gene
+KBFLMGIG_01202	CDS	hypothetical protein
+KBFLMGIG_01202	gene
+KBFLMGIG_01203	CDS	mdtE	Multidrug resistance protein MdtE
+KBFLMGIG_01203	gene	mdtE
+KBFLMGIG_01204	CDS	cfiA	6.4.1.7	2-oxoglutarate carboxylase large subunit
+KBFLMGIG_01204	gene	cfiA
+KBFLMGIG_01205	CDS	hypothetical protein
+KBFLMGIG_01205	gene
+KBFLMGIG_01206	CDS	hypothetical protein
+KBFLMGIG_01206	gene
+KBFLMGIG_01207	CDS	hypothetical protein
+KBFLMGIG_01207	gene
+KBFLMGIG_01208	CDS	hypothetical protein
+KBFLMGIG_01208	gene
+KBFLMGIG_01209	CDS	hypothetical protein
+KBFLMGIG_01209	gene
+KBFLMGIG_01210	CDS	hypothetical protein
+KBFLMGIG_01210	gene
+KBFLMGIG_01211	CDS	corA	Cobalt/magnesium transport protein CorA
+KBFLMGIG_01211	gene	corA
+KBFLMGIG_01212	CDS	hypothetical protein
+KBFLMGIG_01212	gene
+KBFLMGIG_01213	CDS	hypothetical protein
+KBFLMGIG_01213	gene
+KBFLMGIG_01214	CDS	bioB	2.8.1.6	Biotin synthase
+KBFLMGIG_01214	gene	bioB
+KBFLMGIG_01215	CDS	hypE_2	Hydrogenase isoenzymes formation protein HypE
+KBFLMGIG_01215	gene	hypE_2
+KBFLMGIG_01216	CDS	glnH_3	Glutamine-binding periplasmic protein
+KBFLMGIG_01216	gene	glnH_3
+KBFLMGIG_01217	CDS	hypothetical protein
+KBFLMGIG_01217	gene
+KBFLMGIG_01218	CDS	scpB	Segregation and condensation protein B
+KBFLMGIG_01218	gene	scpB
+KBFLMGIG_01219	CDS	scpA_2	Segregation and condensation protein A
+KBFLMGIG_01219	gene	scpA_2
+KBFLMGIG_01220	CDS	hypothetical protein
+KBFLMGIG_01220	gene
+KBFLMGIG_01221	CDS	hypothetical protein
+KBFLMGIG_01221	gene
+KBFLMGIG_01222	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+KBFLMGIG_01222	gene	oppF_3
+KBFLMGIG_01223	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+KBFLMGIG_01223	gene	lcfB
+KBFLMGIG_01224	CDS	hypothetical protein
+KBFLMGIG_01224	gene
+KBFLMGIG_01225	CDS	hypothetical protein
+KBFLMGIG_01225	gene
+KBFLMGIG_01226	CDS	hypothetical protein
+KBFLMGIG_01226	gene
+KBFLMGIG_01227	CDS	hypothetical protein
+KBFLMGIG_01227	gene
+KBFLMGIG_01228	CDS	hypothetical protein
+KBFLMGIG_01228	gene
+KBFLMGIG_01229	CDS	tal	2.2.1.2	Transaldolase
+KBFLMGIG_01229	gene	tal
+KBFLMGIG_01230	CDS	hypothetical protein
+KBFLMGIG_01230	gene
+KBFLMGIG_01231	CDS	hypothetical protein
+KBFLMGIG_01231	gene
+KBFLMGIG_01232	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+KBFLMGIG_01232	gene	fic
+KBFLMGIG_01233	CDS	actP	3.6.3.4	Copper-transporting P-type ATPase
+KBFLMGIG_01233	gene	actP
+KBFLMGIG_01234	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+KBFLMGIG_01234	gene	hemL
+KBFLMGIG_01235	CDS	hypothetical protein
+KBFLMGIG_01235	gene
+KBFLMGIG_01236	CDS	hypothetical protein
+KBFLMGIG_01236	gene
+KBFLMGIG_01237	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+KBFLMGIG_01237	gene	ldhB_2
+KBFLMGIG_01238	CDS	hypothetical protein
+KBFLMGIG_01238	gene
+KBFLMGIG_01239	CDS	mggB_2	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+KBFLMGIG_01239	gene	mggB_2
+KBFLMGIG_01240	CDS	hypothetical protein
+KBFLMGIG_01240	gene
+KBFLMGIG_01241	CDS	hypothetical protein
+KBFLMGIG_01241	gene
+KBFLMGIG_01242	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+KBFLMGIG_01242	gene	queE
+KBFLMGIG_01243	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+KBFLMGIG_01243	gene	folE
+KBFLMGIG_01244	CDS	hypothetical protein
+KBFLMGIG_01244	gene
+KBFLMGIG_01245	CDS	hypothetical protein
+KBFLMGIG_01245	gene
+KBFLMGIG_01246	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+KBFLMGIG_01246	gene	fabM
+KBFLMGIG_01247	CDS	hypothetical protein
+KBFLMGIG_01247	gene
+KBFLMGIG_01248	CDS	hypothetical protein
+KBFLMGIG_01248	gene
+KBFLMGIG_01249	CDS	hypothetical protein
+KBFLMGIG_01249	gene
+KBFLMGIG_01250	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+KBFLMGIG_01250	gene	yfkO
+KBFLMGIG_01251	CDS	hypothetical protein
+KBFLMGIG_01251	gene
+KBFLMGIG_01252	CDS	hypothetical protein
+KBFLMGIG_01252	gene
+KBFLMGIG_01253	CDS	hypothetical protein
+KBFLMGIG_01253	gene
+KBFLMGIG_01254	CDS	hypothetical protein
+KBFLMGIG_01254	gene
+KBFLMGIG_01255	CDS	3.5.1.111	2-oxoglutaramate amidase
+KBFLMGIG_01255	gene
+KBFLMGIG_01256	CDS	argH	4.3.2.1	Argininosuccinate lyase
+KBFLMGIG_01256	gene	argH
+KBFLMGIG_01257	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+KBFLMGIG_01257	gene	yfbR
+KBFLMGIG_01258	CDS	hypothetical protein
+KBFLMGIG_01258	gene
+KBFLMGIG_01259	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+KBFLMGIG_01259	gene	csoR_2
+KBFLMGIG_01260	CDS	sirC	1.3.1.76	Precorrin-2 dehydrogenase
+KBFLMGIG_01260	gene	sirC
+KBFLMGIG_01261	CDS	hypothetical protein
+KBFLMGIG_01261	gene
+KBFLMGIG_01262	CDS	hypothetical protein
+KBFLMGIG_01262	gene
+KBFLMGIG_01263	CDS	hypothetical protein
+KBFLMGIG_01263	gene
+KBFLMGIG_01264	CDS	hypothetical protein
+KBFLMGIG_01264	gene
+KBFLMGIG_01265	CDS	hypothetical protein
+KBFLMGIG_01265	gene
+KBFLMGIG_01266	CDS	sufD_2	FeS cluster assembly protein SufD
+KBFLMGIG_01266	gene	sufD_2
+KBFLMGIG_01267	CDS	sufB_2	FeS cluster assembly protein SufB
+KBFLMGIG_01267	gene	sufB_2
+KBFLMGIG_01268	CDS	ybhR	Inner membrane transport permease YbhR
+KBFLMGIG_01268	gene	ybhR
+KBFLMGIG_01269	CDS	yttP	putative HTH-type transcriptional regulator YttP
+KBFLMGIG_01269	gene	yttP
+KBFLMGIG_01270	CDS	hypothetical protein
+KBFLMGIG_01270	gene
+KBFLMGIG_01271	CDS	hypothetical protein
+KBFLMGIG_01271	gene
+KBFLMGIG_01272	CDS	hypothetical protein
+KBFLMGIG_01272	gene
+KBFLMGIG_01273	CDS	hypothetical protein
+KBFLMGIG_01273	gene
+KBFLMGIG_01274	CDS	hypothetical protein
+KBFLMGIG_01274	gene
+KBFLMGIG_01275	CDS	hypothetical protein
+KBFLMGIG_01275	gene
+KBFLMGIG_01276	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+KBFLMGIG_01276	gene	sufU
+KBFLMGIG_01277	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+KBFLMGIG_01277	gene	sufS
+KBFLMGIG_01278	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+KBFLMGIG_01278	gene	opuBA_2
+KBFLMGIG_01279	CDS	hypothetical protein
+KBFLMGIG_01279	gene
+KBFLMGIG_01280	CDS	rpsA	30S ribosomal protein S1
+KBFLMGIG_01280	gene	rpsA
+KBFLMGIG_01281	CDS	bioY_2	Biotin transporter BioY
+KBFLMGIG_01281	gene	bioY_2
+KBFLMGIG_01282	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+KBFLMGIG_01282	gene	oppD_3
+KBFLMGIG_01283	CDS	ddpA	putative D,D-dipeptide-binding periplasmic protein DdpA
+KBFLMGIG_01283	gene	ddpA
+KBFLMGIG_01284	CDS	hypothetical protein
+KBFLMGIG_01284	gene
+KBFLMGIG_01285	CDS	hypothetical protein
+KBFLMGIG_01285	gene
+KBFLMGIG_01286	tRNA	tRNA-Gly(ccc)
+KBFLMGIG_01286	gene
+KBFLMGIG_01287	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+KBFLMGIG_01287	gene	purA
+KBFLMGIG_01288	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+KBFLMGIG_01288	gene	tabA
+KBFLMGIG_01289	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+KBFLMGIG_01289	gene	yddA
+KBFLMGIG_01290	CDS	hypothetical protein
+KBFLMGIG_01290	gene
+KBFLMGIG_01291	CDS	hypothetical protein
+KBFLMGIG_01291	gene
+KBFLMGIG_01292	CDS	hypothetical protein
+KBFLMGIG_01292	gene
+KBFLMGIG_01293	CDS	hypothetical protein
+KBFLMGIG_01293	gene
+KBFLMGIG_01294	CDS	hypothetical protein
+KBFLMGIG_01294	gene
+KBFLMGIG_01295	CDS	hypothetical protein
+KBFLMGIG_01295	gene
+KBFLMGIG_01296	CDS	hypothetical protein
+KBFLMGIG_01296	gene
+KBFLMGIG_01297	CDS	hypothetical protein
+KBFLMGIG_01297	gene
+KBFLMGIG_01298	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+KBFLMGIG_01298	gene	guaB_3
+KBFLMGIG_01299	CDS	hypothetical protein
+KBFLMGIG_01299	gene
+KBFLMGIG_01300	CDS	hypothetical protein
+KBFLMGIG_01300	gene
+KBFLMGIG_01301	CDS	hypothetical protein
+KBFLMGIG_01301	gene
+KBFLMGIG_01302	CDS	hicB	Antitoxin HicB
+KBFLMGIG_01302	gene	hicB
+KBFLMGIG_01303	CDS	hypothetical protein
+KBFLMGIG_01303	gene
+KBFLMGIG_01304	CDS	hypothetical protein
+KBFLMGIG_01304	gene
+KBFLMGIG_01305	CDS	hypothetical protein
+KBFLMGIG_01305	gene
+KBFLMGIG_01306	CDS	hypothetical protein
+KBFLMGIG_01306	gene
+KBFLMGIG_01307	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+KBFLMGIG_01307	gene	queC
+KBFLMGIG_01308	CDS	hypothetical protein
+KBFLMGIG_01308	gene
+KBFLMGIG_01309	tRNA	tRNA-Ala(cgc)
+KBFLMGIG_01309	gene
+KBFLMGIG_01310	CDS	hypothetical protein
+KBFLMGIG_01310	gene
+KBFLMGIG_01311	CDS	hypothetical protein
+KBFLMGIG_01311	gene
+KBFLMGIG_01312	CDS	hypothetical protein
+KBFLMGIG_01312	gene

@@ -1,0 +1,3525 @@
+locus_tag	ftype	gene	EC_number	product
+AAPNKGAA_00001	CDS	rpmA_1	50S ribosomal protein L27
+AAPNKGAA_00001	gene	rpmA_1
+AAPNKGAA_00002	CDS	hypothetical protein
+AAPNKGAA_00002	gene
+AAPNKGAA_00003	CDS	rplU	50S ribosomal protein L21
+AAPNKGAA_00003	gene	rplU
+AAPNKGAA_00004	CDS	speH	4.1.1.50	S-adenosylmethionine decarboxylase proenzyme
+AAPNKGAA_00004	gene	speH
+AAPNKGAA_00005	CDS	pheT	6.1.1.20	Phenylalanine--tRNA ligase beta subunit
+AAPNKGAA_00005	gene	pheT
+AAPNKGAA_00006	CDS	pheS	6.1.1.20	Phenylalanine--tRNA ligase alpha subunit
+AAPNKGAA_00006	gene	pheS
+AAPNKGAA_00007	CDS	acdA	1.3.99.-	Acyl-CoA dehydrogenase
+AAPNKGAA_00007	gene	acdA
+AAPNKGAA_00008	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+AAPNKGAA_00008	gene	macB_1
+AAPNKGAA_00009	CDS	yknY_1	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+AAPNKGAA_00009	gene	yknY_1
+AAPNKGAA_00010	CDS	macA	Macrolide export protein MacA
+AAPNKGAA_00010	gene	macA
+AAPNKGAA_00011	CDS	glyA	2.1.2.1	Serine hydroxymethyltransferase
+AAPNKGAA_00011	gene	glyA
+AAPNKGAA_00012	CDS	hypothetical protein
+AAPNKGAA_00012	gene
+AAPNKGAA_00013	CDS	ywlF	5.3.1.-	Putative sugar phosphate isomerase YwlF
+AAPNKGAA_00013	gene	ywlF
+AAPNKGAA_00014	CDS	ywlC	2.7.7.87	Threonylcarbamoyl-AMP synthase
+AAPNKGAA_00014	gene	ywlC
+AAPNKGAA_00015	CDS	prmC	2.1.1.297	Release factor glutamine methyltransferase
+AAPNKGAA_00015	gene	prmC
+AAPNKGAA_00016	CDS	prfA	Peptide chain release factor 1
+AAPNKGAA_00016	gene	prfA
+AAPNKGAA_00017	CDS	hypothetical protein
+AAPNKGAA_00017	gene
+AAPNKGAA_00018	CDS	rpmE2	50S ribosomal protein L31 type B
+AAPNKGAA_00018	gene	rpmE2
+AAPNKGAA_00019	CDS	trxA_1	Thioredoxin
+AAPNKGAA_00019	gene	trxA_1
+AAPNKGAA_00020	CDS	rng	3.1.26.-	Ribonuclease G
+AAPNKGAA_00020	gene	rng
+AAPNKGAA_00021	CDS	hypothetical protein
+AAPNKGAA_00021	gene
+AAPNKGAA_00022	CDS	hypothetical protein
+AAPNKGAA_00022	gene
+AAPNKGAA_00023	CDS	mrdB	2.4.1.129	Peptidoglycan glycosyltransferase MrdB
+AAPNKGAA_00023	gene	mrdB
+AAPNKGAA_00024	CDS	minD	Septum site-determining protein MinD
+AAPNKGAA_00024	gene	minD
+AAPNKGAA_00025	CDS	mrdA	3.4.16.4	Peptidoglycan D,D-transpeptidase MrdA
+AAPNKGAA_00025	gene	mrdA
+AAPNKGAA_00026	CDS	hypothetical protein
+AAPNKGAA_00026	gene
+AAPNKGAA_00027	CDS	mreC	Cell shape-determining protein MreC
+AAPNKGAA_00027	gene	mreC
+AAPNKGAA_00028	CDS	mreB_1	Rod shape-determining protein MreB
+AAPNKGAA_00028	gene	mreB_1
+AAPNKGAA_00029	CDS	cbiK	4.99.1.3	Sirohydrochlorin cobaltochelatase
+AAPNKGAA_00029	gene	cbiK
+AAPNKGAA_00030	CDS	isdE	High-affinity heme uptake system protein IsdE
+AAPNKGAA_00030	gene	isdE
+AAPNKGAA_00031	CDS	yusV	putative siderophore transport system ATP-binding protein YusV
+AAPNKGAA_00031	gene	yusV
+AAPNKGAA_00032	CDS	hmuU_1	Hemin transport system permease protein HmuU
+AAPNKGAA_00032	gene	hmuU_1
+AAPNKGAA_00033	CDS	cbiC	5.4.99.60	Cobalt-precorrin-8 methylmutase
+AAPNKGAA_00033	gene	cbiC
+AAPNKGAA_00034	CDS	cbiJ	1.3.1.106	Cobalt-precorrin-6A reductase
+AAPNKGAA_00034	gene	cbiJ
+AAPNKGAA_00035	CDS	cbiH	2.1.1.-	putative cobalt-factor III C(17)-methyltransferase
+AAPNKGAA_00035	gene	cbiH
+AAPNKGAA_00036	CDS	cbiG	3.7.1.12	Cobalt-precorrin-5A hydrolase
+AAPNKGAA_00036	gene	cbiG
+AAPNKGAA_00037	CDS	cbiF	2.1.1.271	Cobalt-precorrin-4 C(11)-methyltransferase
+AAPNKGAA_00037	gene	cbiF
+AAPNKGAA_00038	CDS	cbiT	2.1.1.196	Cobalt-precorrin-6B C(15)-methyltransferase (decarboxylating)
+AAPNKGAA_00038	gene	cbiT
+AAPNKGAA_00039	CDS	cbiE	2.1.1.289	Cobalt-precorrin-7 C(5)-methyltransferase
+AAPNKGAA_00039	gene	cbiE
+AAPNKGAA_00040	CDS	cbiD	2.1.1.195	Cobalt-precorrin-5B C(1)-methyltransferase
+AAPNKGAA_00040	gene	cbiD
+AAPNKGAA_00041	CDS	hypothetical protein
+AAPNKGAA_00041	gene
+AAPNKGAA_00042	CDS	fba	4.1.2.13	Fructose-bisphosphate aldolase
+AAPNKGAA_00042	gene	fba
+AAPNKGAA_00043	CDS	rplT	50S ribosomal protein L20
+AAPNKGAA_00043	gene	rplT
+AAPNKGAA_00044	CDS	rpmI	50S ribosomal protein L35
+AAPNKGAA_00044	gene	rpmI
+AAPNKGAA_00045	CDS	infC	Translation initiation factor IF-3
+AAPNKGAA_00045	gene	infC
+AAPNKGAA_00046	CDS	hypothetical protein
+AAPNKGAA_00046	gene
+AAPNKGAA_00047	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+AAPNKGAA_00047	gene	thrZ
+AAPNKGAA_00048	CDS	hypothetical protein
+AAPNKGAA_00048	gene
+AAPNKGAA_00049	CDS	algC	5.4.2.2	Phosphomannomutase/phosphoglucomutase
+AAPNKGAA_00049	gene	algC
+AAPNKGAA_00050	CDS	hypothetical protein
+AAPNKGAA_00050	gene
+AAPNKGAA_00051	CDS	metN	3.6.3.-	Methionine import ATP-binding protein MetN
+AAPNKGAA_00051	gene	metN
+AAPNKGAA_00052	CDS	metI	D-methionine transport system permease protein MetI
+AAPNKGAA_00052	gene	metI
+AAPNKGAA_00053	CDS	rnhA	3.1.26.4	Ribonuclease H
+AAPNKGAA_00053	gene	rnhA
+AAPNKGAA_00054	CDS	hypothetical protein
+AAPNKGAA_00054	gene
+AAPNKGAA_00055	CDS	hldE	Bifunctional protein HldE
+AAPNKGAA_00055	gene	hldE
+AAPNKGAA_00056	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+AAPNKGAA_00056	gene
+AAPNKGAA_00057	CDS	hypothetical protein
+AAPNKGAA_00057	gene
+AAPNKGAA_00058	CDS	ykoC	Putative HMP/thiamine permease protein YkoC
+AAPNKGAA_00058	gene	ykoC
+AAPNKGAA_00059	CDS	ykoD	3.6.3.-	Putative HMP/thiamine import ATP-binding protein YkoD
+AAPNKGAA_00059	gene	ykoD
+AAPNKGAA_00060	CDS	hypothetical protein
+AAPNKGAA_00060	gene
+AAPNKGAA_00061	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+AAPNKGAA_00061	gene	bchI_1
+AAPNKGAA_00062	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+AAPNKGAA_00062	gene	bchI_2
+AAPNKGAA_00063	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+AAPNKGAA_00063	gene	mftC
+AAPNKGAA_00064	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+AAPNKGAA_00064	gene	cobN
+AAPNKGAA_00065	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+AAPNKGAA_00065	gene	recD2
+AAPNKGAA_00066	CDS	hypothetical protein
+AAPNKGAA_00066	gene
+AAPNKGAA_00067	CDS	hypothetical protein
+AAPNKGAA_00067	gene
+AAPNKGAA_00068	CDS	polA	2.7.7.7	DNA polymerase I
+AAPNKGAA_00068	gene	polA
+AAPNKGAA_00069	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+AAPNKGAA_00069	gene	coaE_1
+AAPNKGAA_00070	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+AAPNKGAA_00070	gene	slt
+AAPNKGAA_00071	CDS	hypothetical protein
+AAPNKGAA_00071	gene
+AAPNKGAA_00072	CDS	rimP	Ribosome maturation factor RimP
+AAPNKGAA_00072	gene	rimP
+AAPNKGAA_00073	CDS	nusA	Transcription termination/antitermination protein NusA
+AAPNKGAA_00073	gene	nusA
+AAPNKGAA_00074	CDS	hypothetical protein
+AAPNKGAA_00074	gene
+AAPNKGAA_00075	CDS	rplGA	putative ribosomal protein YlxQ
+AAPNKGAA_00075	gene	rplGA
+AAPNKGAA_00076	CDS	infB	Translation initiation factor IF-2
+AAPNKGAA_00076	gene	infB
+AAPNKGAA_00077	CDS	rbfA	Ribosome-binding factor A
+AAPNKGAA_00077	gene	rbfA
+AAPNKGAA_00078	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+AAPNKGAA_00078	gene	nrnA
+AAPNKGAA_00079	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+AAPNKGAA_00079	gene	truB
+AAPNKGAA_00080	CDS	ribF	Riboflavin biosynthesis protein RibF
+AAPNKGAA_00080	gene	ribF
+AAPNKGAA_00081	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+AAPNKGAA_00081	gene	lysN
+AAPNKGAA_00082	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+AAPNKGAA_00082	gene	ghrB
+AAPNKGAA_00083	CDS	hypothetical protein
+AAPNKGAA_00083	gene
+AAPNKGAA_00084	CDS	butA	1.1.1.304	Diacetyl reductase [(S)-acetoin forming]
+AAPNKGAA_00084	gene	butA
+AAPNKGAA_00085	CDS	hypothetical protein
+AAPNKGAA_00085	gene
+AAPNKGAA_00086	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+AAPNKGAA_00086	gene	rpfG
+AAPNKGAA_00087	CDS	hypothetical protein
+AAPNKGAA_00087	gene
+AAPNKGAA_00088	CDS	hypothetical protein
+AAPNKGAA_00088	gene
+AAPNKGAA_00089	CDS	hypothetical protein
+AAPNKGAA_00089	gene
+AAPNKGAA_00090	CDS	rny	3.1.-.-	Ribonuclease Y
+AAPNKGAA_00090	gene	rny
+AAPNKGAA_00091	CDS	htrA	Putative serine protease HtrA
+AAPNKGAA_00091	gene	htrA
+AAPNKGAA_00092	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+AAPNKGAA_00092	gene	rlmH
+AAPNKGAA_00093	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+AAPNKGAA_00093	gene	guaB_1
+AAPNKGAA_00094	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+AAPNKGAA_00094	gene	murAA
+AAPNKGAA_00095	CDS	mreB_2	Rod shape-determining protein MreB
+AAPNKGAA_00095	gene	mreB_2
+AAPNKGAA_00096	CDS	hypothetical protein
+AAPNKGAA_00096	gene
+AAPNKGAA_00097	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+AAPNKGAA_00097	gene	spoIVB
+AAPNKGAA_00098	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+AAPNKGAA_00098	gene	mlaE
+AAPNKGAA_00099	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+AAPNKGAA_00099	gene	mkl
+AAPNKGAA_00100	CDS	hypothetical protein
+AAPNKGAA_00100	gene
+AAPNKGAA_00101	CDS	tolC	Outer membrane protein TolC
+AAPNKGAA_00101	gene	tolC
+AAPNKGAA_00102	CDS	hypothetical protein
+AAPNKGAA_00102	gene
+AAPNKGAA_00103	CDS	fliA	RNA polymerase sigma factor FliA
+AAPNKGAA_00103	gene	fliA
+AAPNKGAA_00104	CDS	hypothetical protein
+AAPNKGAA_00104	gene
+AAPNKGAA_00105	CDS	bamA	Outer membrane protein assembly factor BamA
+AAPNKGAA_00105	gene	bamA
+AAPNKGAA_00106	CDS	hypothetical protein
+AAPNKGAA_00106	gene
+AAPNKGAA_00107	CDS	hypothetical protein
+AAPNKGAA_00107	gene
+AAPNKGAA_00108	CDS	hypothetical protein
+AAPNKGAA_00108	gene
+AAPNKGAA_00109	CDS	hypothetical protein
+AAPNKGAA_00109	gene
+AAPNKGAA_00110	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+AAPNKGAA_00110	gene	lpxD
+AAPNKGAA_00111	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+AAPNKGAA_00111	gene
+AAPNKGAA_00112	CDS	hypothetical protein
+AAPNKGAA_00112	gene
+AAPNKGAA_00113	CDS	hypothetical protein
+AAPNKGAA_00113	gene
+AAPNKGAA_00114	CDS	udk	2.7.1.48	Uridine kinase
+AAPNKGAA_00114	gene	udk
+AAPNKGAA_00115	CDS	exbB_1	Biopolymer transport protein ExbB
+AAPNKGAA_00115	gene	exbB_1
+AAPNKGAA_00116	CDS	hypothetical protein
+AAPNKGAA_00116	gene
+AAPNKGAA_00117	CDS	hypothetical protein
+AAPNKGAA_00117	gene
+AAPNKGAA_00118	CDS	hypothetical protein
+AAPNKGAA_00118	gene
+AAPNKGAA_00119	CDS	hypothetical protein
+AAPNKGAA_00119	gene
+AAPNKGAA_00120	CDS	hypothetical protein
+AAPNKGAA_00120	gene
+AAPNKGAA_00121	CDS	hypothetical protein
+AAPNKGAA_00121	gene
+AAPNKGAA_00122	CDS	putP	Sodium/proline symporter
+AAPNKGAA_00122	gene	putP
+AAPNKGAA_00123	CDS	GTP cyclohydrolase 1 type 2 
+AAPNKGAA_00123	gene
+AAPNKGAA_00124	CDS	trmK	2.1.1.217	tRNA (adenine(22)-N(1))-methyltransferase
+AAPNKGAA_00124	gene	trmK
+AAPNKGAA_00125	tRNA	tRNA-Met(cat)
+AAPNKGAA_00125	gene
+AAPNKGAA_00126	CDS	sigA	RNA polymerase sigma factor SigA
+AAPNKGAA_00126	gene	sigA
+AAPNKGAA_00127	CDS	dnaG	2.7.7.-	DNA primase
+AAPNKGAA_00127	gene	dnaG
+AAPNKGAA_00128	CDS	hypothetical protein
+AAPNKGAA_00128	gene
+AAPNKGAA_00129	CDS	uppP	3.6.1.27	Undecaprenyl-diphosphatase
+AAPNKGAA_00129	gene	uppP
+AAPNKGAA_00130	CDS	hypothetical protein
+AAPNKGAA_00130	gene
+AAPNKGAA_00131	CDS	patA_1	2.6.1.-	Putative N-acetyl-LL-diaminopimelate aminotransferase
+AAPNKGAA_00131	gene	patA_1
+AAPNKGAA_00132	CDS	Flavodoxin
+AAPNKGAA_00132	gene
+AAPNKGAA_00133	CDS	Flavodoxin
+AAPNKGAA_00133	gene
+AAPNKGAA_00134	CDS	hypothetical protein
+AAPNKGAA_00134	gene
+AAPNKGAA_00135	CDS	glnS	6.1.1.18	Glutamine--tRNA ligase
+AAPNKGAA_00135	gene	glnS
+AAPNKGAA_00136	CDS	4.3.2.3	Ureidoglycolate lyase
+AAPNKGAA_00136	gene
+AAPNKGAA_00137	CDS	leuS	6.1.1.4	Leucine--tRNA ligase
+AAPNKGAA_00137	gene	leuS
+AAPNKGAA_00138	CDS	ydhD	3.2.-.-	Putative sporulation-specific glycosylase YdhD
+AAPNKGAA_00138	gene	ydhD
+AAPNKGAA_00139	CDS	lgt	2.4.99.-	Prolipoprotein diacylglyceryl transferase
+AAPNKGAA_00139	gene	lgt
+AAPNKGAA_00140	CDS	sfsA	Sugar fermentation stimulation protein A
+AAPNKGAA_00140	gene	sfsA
+AAPNKGAA_00141	CDS	ychF	Ribosome-binding ATPase YchF
+AAPNKGAA_00141	gene	ychF
+AAPNKGAA_00142	CDS	dapL	2.6.1.83	LL-diaminopimelate aminotransferase
+AAPNKGAA_00142	gene	dapL
+AAPNKGAA_00143	CDS	sipT	3.4.21.89	Signal peptidase I T
+AAPNKGAA_00143	gene	sipT
+AAPNKGAA_00144	CDS	glpX	3.1.3.11	Fructose-1,6-bisphosphatase class 2
+AAPNKGAA_00144	gene	glpX
+AAPNKGAA_00145	CDS	hypothetical protein
+AAPNKGAA_00145	gene
+AAPNKGAA_00146	CDS	dtd3	3.1.1.96	D-aminoacyl-tRNA deacylase
+AAPNKGAA_00146	gene	dtd3
+AAPNKGAA_00147	CDS	metG	6.1.1.10	Methionine--tRNA ligase
+AAPNKGAA_00147	gene	metG
+AAPNKGAA_00148	CDS	rsmI	2.1.1.198	Ribosomal RNA small subunit methyltransferase I
+AAPNKGAA_00148	gene	rsmI
+AAPNKGAA_00149	CDS	yfiC_1	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+AAPNKGAA_00149	gene	yfiC_1
+AAPNKGAA_00150	CDS	hypothetical protein
+AAPNKGAA_00150	gene
+AAPNKGAA_00151	CDS	dnaX_1	2.7.7.7	DNA polymerase III subunit gamma/tau
+AAPNKGAA_00151	gene	dnaX_1
+AAPNKGAA_00152	CDS	pyrD	1.3.1.14	Dihydroorotate dehydrogenase B (NAD(+)), catalytic subunit
+AAPNKGAA_00152	gene	pyrD
+AAPNKGAA_00153	CDS	pyrK	Dihydroorotate dehydrogenase B (NAD(+)), electron transfer subunit
+AAPNKGAA_00153	gene	pyrK
+AAPNKGAA_00154	CDS	carB	6.3.5.5	Carbamoyl-phosphate synthase large chain
+AAPNKGAA_00154	gene	carB
+AAPNKGAA_00155	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+AAPNKGAA_00155	gene	carA
+AAPNKGAA_00156	CDS	pyrC	3.5.2.3	Dihydroorotase
+AAPNKGAA_00156	gene	pyrC
+AAPNKGAA_00157	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+AAPNKGAA_00157	gene	pyrB
+AAPNKGAA_00158	CDS	hypothetical protein
+AAPNKGAA_00158	gene
+AAPNKGAA_00159	CDS	hypothetical protein
+AAPNKGAA_00159	gene
+AAPNKGAA_00160	CDS	hypothetical protein
+AAPNKGAA_00160	gene
+AAPNKGAA_00161	CDS	cobU	2.7.1.156	Bifunctional adenosylcobalamin biosynthesis protein CobU
+AAPNKGAA_00161	gene	cobU
+AAPNKGAA_00162	CDS	cobQ	Cobyric acid synthase
+AAPNKGAA_00162	gene	cobQ
+AAPNKGAA_00163	CDS	cobD_1	Cobalamin biosynthesis protein CobD
+AAPNKGAA_00163	gene	cobD_1
+AAPNKGAA_00164	CDS	cobS	2.7.8.26	Adenosylcobinamide-GDP ribazoletransferase
+AAPNKGAA_00164	gene	cobS
+AAPNKGAA_00165	CDS	pduX	2.7.1.177	L-threonine kinase
+AAPNKGAA_00165	gene	pduX
+AAPNKGAA_00166	CDS	cobD_2	4.1.1.81	Threonine-phosphate decarboxylase
+AAPNKGAA_00166	gene	cobD_2
+AAPNKGAA_00167	CDS	pspA_1	3.1.3.3	Phosphoserine phosphatase 1
+AAPNKGAA_00167	gene	pspA_1
+AAPNKGAA_00168	CDS	ypdF	3.4.11.-	Aminopeptidase YpdF
+AAPNKGAA_00168	gene	ypdF
+AAPNKGAA_00169	CDS	efp	Elongation factor P
+AAPNKGAA_00169	gene	efp
+AAPNKGAA_00170	CDS	Alkaline shock protein 23
+AAPNKGAA_00170	gene
+AAPNKGAA_00171	CDS	hypothetical protein
+AAPNKGAA_00171	gene
+AAPNKGAA_00172	CDS	nusB	N utilization substance protein B 
+AAPNKGAA_00172	gene	nusB
+AAPNKGAA_00173	CDS	tsaD_1	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+AAPNKGAA_00173	gene	tsaD_1
+AAPNKGAA_00174	CDS	xseA	3.1.11.6	Exodeoxyribonuclease 7 large subunit
+AAPNKGAA_00174	gene	xseA
+AAPNKGAA_00175	CDS	xseB	3.1.11.6	Exodeoxyribonuclease 7 small subunit
+AAPNKGAA_00175	gene	xseB
+AAPNKGAA_00176	CDS	2.5.1.10	Farnesyl diphosphate synthase
+AAPNKGAA_00176	gene
+AAPNKGAA_00177	CDS	tlyA	Hemolysin A
+AAPNKGAA_00177	gene	tlyA
+AAPNKGAA_00178	CDS	nadK	2.7.1.23	NAD kinase
+AAPNKGAA_00178	gene	nadK
+AAPNKGAA_00179	CDS	argR	Arginine repressor
+AAPNKGAA_00179	gene	argR
+AAPNKGAA_00180	CDS	recN	DNA repair protein RecN
+AAPNKGAA_00180	gene	recN
+AAPNKGAA_00181	CDS	dapB	1.17.1.8	4-hydroxy-tetrahydrodipicolinate reductase
+AAPNKGAA_00181	gene	dapB
+AAPNKGAA_00182	CDS	asd	1.2.1.11	Aspartate-semialdehyde dehydrogenase
+AAPNKGAA_00182	gene	asd
+AAPNKGAA_00183	CDS	dapA	4.3.3.7	4-hydroxy-tetrahydrodipicolinate synthase
+AAPNKGAA_00183	gene	dapA
+AAPNKGAA_00184	CDS	hypothetical protein
+AAPNKGAA_00184	gene
+AAPNKGAA_00185	CDS	dapF	5.1.1.7	Diaminopimelate epimerase
+AAPNKGAA_00185	gene	dapF
+AAPNKGAA_00186	CDS	hypothetical protein
+AAPNKGAA_00186	gene
+AAPNKGAA_00187	CDS	hypothetical protein
+AAPNKGAA_00187	gene
+AAPNKGAA_00188	CDS	gmk	2.7.4.8	Guanylate kinase
+AAPNKGAA_00188	gene	gmk
+AAPNKGAA_00189	CDS	rpoZ	2.7.7.6	DNA-directed RNA polymerase subunit omega
+AAPNKGAA_00189	gene	rpoZ
+AAPNKGAA_00190	CDS	coaBC	Coenzyme A biosynthesis bifunctional protein CoaBC
+AAPNKGAA_00190	gene	coaBC
+AAPNKGAA_00191	CDS	metK	2.5.1.6	S-adenosylmethionine synthase
+AAPNKGAA_00191	gene	metK
+AAPNKGAA_00192	CDS	priA	3.6.4.-	Primosomal protein N'
+AAPNKGAA_00192	gene	priA
+AAPNKGAA_00193	CDS	def	3.5.1.88	Peptide deformylase
+AAPNKGAA_00193	gene	def
+AAPNKGAA_00194	CDS	fmt	2.1.2.9	Methionyl-tRNA formyltransferase
+AAPNKGAA_00194	gene	fmt
+AAPNKGAA_00195	CDS	rsmB	2.1.1.176	Ribosomal RNA small subunit methyltransferase B
+AAPNKGAA_00195	gene	rsmB
+AAPNKGAA_00196	CDS	rlmN	2.1.1.192	putative dual-specificity RNA methyltransferase RlmN
+AAPNKGAA_00196	gene	rlmN
+AAPNKGAA_00197	CDS	stp	3.1.3.16	Serine/threonine phosphatase stp
+AAPNKGAA_00197	gene	stp
+AAPNKGAA_00198	CDS	prkC	2.7.11.1	Serine/threonine-protein kinase PrkC
+AAPNKGAA_00198	gene	prkC
+AAPNKGAA_00199	CDS	rsgA	3.6.1.-	Small ribosomal subunit biogenesis GTPase RsgA
+AAPNKGAA_00199	gene	rsgA
+AAPNKGAA_00200	CDS	rpe	5.1.3.1	Ribulose-phosphate 3-epimerase
+AAPNKGAA_00200	gene	rpe
+AAPNKGAA_00201	CDS	hslO	33 kDa chaperonin
+AAPNKGAA_00201	gene	hslO
+AAPNKGAA_00202	CDS	2.4.2.44	S-methyl-5'-thioinosine phosphorylase
+AAPNKGAA_00202	gene
+AAPNKGAA_00203	CDS	mtnA	5.3.1.23	Methylthioribose-1-phosphate isomerase
+AAPNKGAA_00203	gene	mtnA
+AAPNKGAA_00204	CDS	ahcY	3.3.1.1	Adenosylhomocysteinase
+AAPNKGAA_00204	gene	ahcY
+AAPNKGAA_00205	CDS	mtaD	3.5.4.28	5-methylthioadenosine/S-adenosylhomocysteine deaminase
+AAPNKGAA_00205	gene	mtaD
+AAPNKGAA_00206	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+AAPNKGAA_00206	gene	ecfT_1
+AAPNKGAA_00207	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+AAPNKGAA_00207	gene	ecfA2_1
+AAPNKGAA_00208	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+AAPNKGAA_00208	gene	ecfA1_1
+AAPNKGAA_00209	CDS	mscS	Small-conductance mechanosensitive channel
+AAPNKGAA_00209	gene	mscS
+AAPNKGAA_00210	CDS	folD	Bifunctional protein FolD protein
+AAPNKGAA_00210	gene	folD
+AAPNKGAA_00211	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+AAPNKGAA_00211	gene	fhs
+AAPNKGAA_00212	CDS	spoVD	Stage V sporulation protein D
+AAPNKGAA_00212	gene	spoVD
+AAPNKGAA_00213	CDS	cca	2.7.7.72	CCA-adding enzyme
+AAPNKGAA_00213	gene	cca
+AAPNKGAA_00214	CDS	1.1.1.38	NAD-dependent malic enzyme
+AAPNKGAA_00214	gene
+AAPNKGAA_00215	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+AAPNKGAA_00215	gene
+AAPNKGAA_00216	CDS	hypothetical protein
+AAPNKGAA_00216	gene
+AAPNKGAA_00217	CDS	rpsI	30S ribosomal protein S9
+AAPNKGAA_00217	gene	rpsI
+AAPNKGAA_00218	CDS	rplM	50S ribosomal protein L13
+AAPNKGAA_00218	gene	rplM
+AAPNKGAA_00219	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+AAPNKGAA_00219	gene	ftsH
+AAPNKGAA_00220	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+AAPNKGAA_00220	gene	hpt
+AAPNKGAA_00221	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+AAPNKGAA_00221	gene	tilS
+AAPNKGAA_00222	CDS	ppx	3.6.1.11	Exopolyphosphatase
+AAPNKGAA_00222	gene	ppx
+AAPNKGAA_00223	CDS	yugI	General stress protein 13
+AAPNKGAA_00223	gene	yugI
+AAPNKGAA_00224	CDS	ftsL_1	Cell division protein FtsL
+AAPNKGAA_00224	gene	ftsL_1
+AAPNKGAA_00225	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+AAPNKGAA_00225	gene	dacB
+AAPNKGAA_00226	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+AAPNKGAA_00226	gene	bepA
+AAPNKGAA_00227	CDS	hypothetical protein
+AAPNKGAA_00227	gene
+AAPNKGAA_00228	CDS	panT	Pantothenic acid transporter PanT
+AAPNKGAA_00228	gene	panT
+AAPNKGAA_00229	CDS	hypothetical protein
+AAPNKGAA_00229	gene
+AAPNKGAA_00230	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+AAPNKGAA_00230	gene	cshE
+AAPNKGAA_00231	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+AAPNKGAA_00231	gene	amaA
+AAPNKGAA_00232	tRNA	tRNA-Leu(caa)
+AAPNKGAA_00232	gene
+AAPNKGAA_00233	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+AAPNKGAA_00233	gene	surE
+AAPNKGAA_00234	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+AAPNKGAA_00234	gene
+AAPNKGAA_00235	CDS	hypothetical protein
+AAPNKGAA_00235	gene
+AAPNKGAA_00236	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+AAPNKGAA_00236	gene	psd
+AAPNKGAA_00237	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+AAPNKGAA_00237	gene	tagA
+AAPNKGAA_00238	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+AAPNKGAA_00238	gene	guaB_2
+AAPNKGAA_00239	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+AAPNKGAA_00239	gene	recG
+AAPNKGAA_00240	CDS	rpmB	50S ribosomal protein L28
+AAPNKGAA_00240	gene	rpmB
+AAPNKGAA_00241	CDS	hypothetical protein
+AAPNKGAA_00241	gene
+AAPNKGAA_00242	CDS	hypothetical protein
+AAPNKGAA_00242	gene
+AAPNKGAA_00243	CDS	murI	5.1.1.3	Glutamate racemase
+AAPNKGAA_00243	gene	murI
+AAPNKGAA_00244	CDS	3.1.-.-	Putative esterase
+AAPNKGAA_00244	gene
+AAPNKGAA_00245	CDS	ktrA	Ktr system potassium uptake protein A
+AAPNKGAA_00245	gene	ktrA
+AAPNKGAA_00246	CDS	ktrB	Ktr system potassium uptake protein B
+AAPNKGAA_00246	gene	ktrB
+AAPNKGAA_00247	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+AAPNKGAA_00247	gene	lysA
+AAPNKGAA_00248	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+AAPNKGAA_00248	gene	dapH
+AAPNKGAA_00249	CDS	1.13.12.16	Nitronate monooxygenase
+AAPNKGAA_00249	gene
+AAPNKGAA_00250	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+AAPNKGAA_00250	gene	gap1
+AAPNKGAA_00251	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+AAPNKGAA_00251	gene	pgk
+AAPNKGAA_00252	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+AAPNKGAA_00252	gene	tpiA
+AAPNKGAA_00253	CDS	eno	4.2.1.11	Enolase
+AAPNKGAA_00253	gene	eno
+AAPNKGAA_00254	CDS	arlR	Response regulator ArlR
+AAPNKGAA_00254	gene	arlR
+AAPNKGAA_00255	CDS	rnmV	3.1.26.8	Ribonuclease M5
+AAPNKGAA_00255	gene	rnmV
+AAPNKGAA_00256	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+AAPNKGAA_00256	gene	rsmA
+AAPNKGAA_00257	CDS	serS	6.1.1.11	Serine--tRNA ligase
+AAPNKGAA_00257	gene	serS
+AAPNKGAA_00258	CDS	hypothetical protein
+AAPNKGAA_00258	gene
+AAPNKGAA_00259	CDS	hypothetical protein
+AAPNKGAA_00259	gene
+AAPNKGAA_00260	CDS	hypothetical protein
+AAPNKGAA_00260	gene
+AAPNKGAA_00261	CDS	hypothetical protein
+AAPNKGAA_00261	gene
+AAPNKGAA_00262	CDS	hypothetical protein
+AAPNKGAA_00262	gene
+AAPNKGAA_00263	CDS	fieF	Ferrous-iron efflux pump FieF
+AAPNKGAA_00263	gene	fieF
+AAPNKGAA_00264	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+AAPNKGAA_00264	gene	pgdS
+AAPNKGAA_00265	CDS	3.5.1.111	2-oxoglutaramate amidase
+AAPNKGAA_00265	gene
+AAPNKGAA_00266	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+AAPNKGAA_00266	gene	alaS
+AAPNKGAA_00267	CDS	hypothetical protein
+AAPNKGAA_00267	gene
+AAPNKGAA_00268	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+AAPNKGAA_00268	gene	yrrK
+AAPNKGAA_00269	CDS	hypothetical protein
+AAPNKGAA_00269	gene
+AAPNKGAA_00270	CDS	yhaO	putative metallophosphoesterase YhaO
+AAPNKGAA_00270	gene	yhaO
+AAPNKGAA_00271	CDS	recF_1	DNA replication and repair protein RecF
+AAPNKGAA_00271	gene	recF_1
+AAPNKGAA_00272	CDS	hypothetical protein
+AAPNKGAA_00272	gene
+AAPNKGAA_00273	CDS	rpsB	30S ribosomal protein S2
+AAPNKGAA_00273	gene	rpsB
+AAPNKGAA_00274	CDS	tsf	Elongation factor Ts
+AAPNKGAA_00274	gene	tsf
+AAPNKGAA_00275	CDS	pyrH	2.7.4.22	Uridylate kinase
+AAPNKGAA_00275	gene	pyrH
+AAPNKGAA_00276	CDS	frr	Ribosome-recycling factor
+AAPNKGAA_00276	gene	frr
+AAPNKGAA_00277	CDS	hypothetical protein
+AAPNKGAA_00277	gene
+AAPNKGAA_00278	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+AAPNKGAA_00278	gene	uppS
+AAPNKGAA_00279	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+AAPNKGAA_00279	gene	cdsA
+AAPNKGAA_00280	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+AAPNKGAA_00280	gene	dxr
+AAPNKGAA_00281	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+AAPNKGAA_00281	gene	rasP
+AAPNKGAA_00282	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+AAPNKGAA_00282	gene	ispG
+AAPNKGAA_00283	CDS	proS	6.1.1.15	Proline--tRNA ligase
+AAPNKGAA_00283	gene	proS
+AAPNKGAA_00284	CDS	hypothetical protein
+AAPNKGAA_00284	gene
+AAPNKGAA_00285	CDS	secA	Protein translocase subunit SecA
+AAPNKGAA_00285	gene	secA
+AAPNKGAA_00286	CDS	yvyD	Ribosome hibernation promotion factor
+AAPNKGAA_00286	gene	yvyD
+AAPNKGAA_00287	CDS	cspC	Cold shock protein CspC
+AAPNKGAA_00287	gene	cspC
+AAPNKGAA_00288	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+AAPNKGAA_00288	gene	glnQ_1
+AAPNKGAA_00289	CDS	glnP_1	Glutamine transport system permease protein GlnP
+AAPNKGAA_00289	gene	glnP_1
+AAPNKGAA_00290	CDS	gltX_1	6.1.1.17	Glutamate--tRNA ligase
+AAPNKGAA_00290	gene	gltX_1
+AAPNKGAA_00291	CDS	ispDF	Bifunctional enzyme IspD/IspF
+AAPNKGAA_00291	gene	ispDF
+AAPNKGAA_00292	CDS	yacL	3.1.-.-	putative PIN and TRAM-domain containing protein YacL
+AAPNKGAA_00292	gene	yacL
+AAPNKGAA_00293	CDS	radA	3.6.4.-	DNA repair protein RadA
+AAPNKGAA_00293	gene	radA
+AAPNKGAA_00294	CDS	clpC	ATP-dependent Clp protease ATP-binding subunit ClpC
+AAPNKGAA_00294	gene	clpC
+AAPNKGAA_00295	CDS	mcsA	Protein-arginine kinase activator protein
+AAPNKGAA_00295	gene	mcsA
+AAPNKGAA_00296	CDS	ctsR	Transcriptional regulator CtsR
+AAPNKGAA_00296	gene	ctsR
+AAPNKGAA_00297	CDS	recX	Regulatory protein RecX
+AAPNKGAA_00297	gene	recX
+AAPNKGAA_00298	CDS	recA	Protein RecA
+AAPNKGAA_00298	gene	recA
+AAPNKGAA_00299	CDS	cinA	Putative competence-damage inducible protein
+AAPNKGAA_00299	gene	cinA
+AAPNKGAA_00300	CDS	rimO	2.8.4.4	Ribosomal protein S12 methylthiotransferase RimO
+AAPNKGAA_00300	gene	rimO
+AAPNKGAA_00301	CDS	hypothetical protein
+AAPNKGAA_00301	gene
+AAPNKGAA_00302	CDS	spoIIIE	DNA translocase SpoIIIE
+AAPNKGAA_00302	gene	spoIIIE
+AAPNKGAA_00303	CDS	putative AAA domain-containing protein
+AAPNKGAA_00303	gene
+AAPNKGAA_00304	CDS	aspS	6.1.1.12	Aspartate--tRNA ligase
+AAPNKGAA_00304	gene	aspS
+AAPNKGAA_00305	CDS	hisS	6.1.1.21	Histidine--tRNA ligase
+AAPNKGAA_00305	gene	hisS
+AAPNKGAA_00306	CDS	fur	Ferric uptake regulation protein
+AAPNKGAA_00306	gene	fur
+AAPNKGAA_00307	CDS	hypothetical protein
+AAPNKGAA_00307	gene
+AAPNKGAA_00308	CDS	gloC	3.1.2.6	Hydroxyacylglutathione hydrolase GloC
+AAPNKGAA_00308	gene	gloC
+AAPNKGAA_00309	CDS	dtd	3.1.1.96	D-aminoacyl-tRNA deacylase
+AAPNKGAA_00309	gene	dtd
+AAPNKGAA_00310	CDS	relA	2.7.6.5	GTP pyrophosphokinase
+AAPNKGAA_00310	gene	relA
+AAPNKGAA_00311	CDS	recJ	3.1.-.-	Single-stranded-DNA-specific exonuclease RecJ
+AAPNKGAA_00311	gene	recJ
+AAPNKGAA_00312	CDS	hypothetical protein
+AAPNKGAA_00312	gene
+AAPNKGAA_00313	CDS	tadA	3.5.4.33	tRNA-specific adenosine deaminase
+AAPNKGAA_00313	gene	tadA
+AAPNKGAA_00314	tRNA	tRNA-Ser(cga)
+AAPNKGAA_00314	gene
+AAPNKGAA_00315	CDS	hypothetical protein
+AAPNKGAA_00315	gene
+AAPNKGAA_00316	CDS	rpmA_2	50S ribosomal protein L27
+AAPNKGAA_00316	gene	rpmA_2
+AAPNKGAA_00317	CDS	xcpT	Type II secretion system protein G
+AAPNKGAA_00317	gene	xcpT
+AAPNKGAA_00318	CDS	hypothetical protein
+AAPNKGAA_00318	gene
+AAPNKGAA_00319	CDS	hypothetical protein
+AAPNKGAA_00319	gene
+AAPNKGAA_00320	CDS	glnA	6.3.1.2	Glutamine synthetase
+AAPNKGAA_00320	gene	glnA
+AAPNKGAA_00321	CDS	hypothetical protein
+AAPNKGAA_00321	gene
+AAPNKGAA_00322	CDS	rpsU	30S ribosomal protein S21
+AAPNKGAA_00322	gene	rpsU
+AAPNKGAA_00323	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+AAPNKGAA_00323	gene
+AAPNKGAA_00324	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+AAPNKGAA_00324	gene	mtaB
+AAPNKGAA_00325	CDS	Int-Tn	Transposase from transposon Tn916
+AAPNKGAA_00325	gene	Int-Tn
+AAPNKGAA_00326	CDS	hypothetical protein
+AAPNKGAA_00326	gene
+AAPNKGAA_00327	CDS	hypothetical protein
+AAPNKGAA_00327	gene
+AAPNKGAA_00328	CDS	hypothetical protein
+AAPNKGAA_00328	gene
+AAPNKGAA_00329	CDS	hypothetical protein
+AAPNKGAA_00329	gene
+AAPNKGAA_00330	CDS	hypothetical protein
+AAPNKGAA_00330	gene
+AAPNKGAA_00331	CDS	hypothetical protein
+AAPNKGAA_00331	gene
+AAPNKGAA_00332	CDS	hypothetical protein
+AAPNKGAA_00332	gene
+AAPNKGAA_00333	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+AAPNKGAA_00333	gene	act
+AAPNKGAA_00334	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+AAPNKGAA_00334	gene	dut
+AAPNKGAA_00335	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+AAPNKGAA_00335	gene	pnp
+AAPNKGAA_00336	CDS	rpsO	30S ribosomal protein S15
+AAPNKGAA_00336	gene	rpsO
+AAPNKGAA_00337	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+AAPNKGAA_00337	gene	yxdL
+AAPNKGAA_00338	CDS	hypothetical protein
+AAPNKGAA_00338	gene
+AAPNKGAA_00339	CDS	hypothetical protein
+AAPNKGAA_00339	gene
+AAPNKGAA_00340	CDS	hypothetical protein
+AAPNKGAA_00340	gene
+AAPNKGAA_00341	CDS	rpmF	50S ribosomal protein L32
+AAPNKGAA_00341	gene	rpmF
+AAPNKGAA_00342	CDS	hypothetical protein
+AAPNKGAA_00342	gene
+AAPNKGAA_00343	CDS	uvrC	UvrABC system protein C
+AAPNKGAA_00343	gene	uvrC
+AAPNKGAA_00344	CDS	uvrA	UvrABC system protein A
+AAPNKGAA_00344	gene	uvrA
+AAPNKGAA_00345	CDS	uvrB	UvrABC system protein B
+AAPNKGAA_00345	gene	uvrB
+AAPNKGAA_00346	CDS	hypothetical protein
+AAPNKGAA_00346	gene
+AAPNKGAA_00347	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+AAPNKGAA_00347	gene	gatB
+AAPNKGAA_00348	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+AAPNKGAA_00348	gene	gatA
+AAPNKGAA_00349	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+AAPNKGAA_00349	gene	gatC
+AAPNKGAA_00350	CDS	ligA	6.5.1.2	DNA ligase
+AAPNKGAA_00350	gene	ligA
+AAPNKGAA_00351	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+AAPNKGAA_00351	gene	pcrA
+AAPNKGAA_00352	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+AAPNKGAA_00352	gene	ppaC
+AAPNKGAA_00353	CDS	bepE	Efflux pump membrane transporter BepE
+AAPNKGAA_00353	gene	bepE
+AAPNKGAA_00354	CDS	exbD_1	Biopolymer transport protein ExbD
+AAPNKGAA_00354	gene	exbD_1
+AAPNKGAA_00355	CDS	hypothetical protein
+AAPNKGAA_00355	gene
+AAPNKGAA_00356	CDS	cbiL	2.1.1.151	Cobalt-precorrin-2 C(20)-methyltransferase
+AAPNKGAA_00356	gene	cbiL
+AAPNKGAA_00357	CDS	cbiA	6.3.5.11	Cobyrinate a,c-diamide synthase
+AAPNKGAA_00357	gene	cbiA
+AAPNKGAA_00358	CDS	cobO	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+AAPNKGAA_00358	gene	cobO
+AAPNKGAA_00359	CDS	lysC	2.7.2.4	Aspartokinase
+AAPNKGAA_00359	gene	lysC
+AAPNKGAA_00360	CDS	hypothetical protein
+AAPNKGAA_00360	gene
+AAPNKGAA_00361	CDS	gltX_2	6.1.1.17	Glutamate--tRNA ligase
+AAPNKGAA_00361	gene	gltX_2
+AAPNKGAA_00362	CDS	mraZ	Transcriptional regulator MraZ
+AAPNKGAA_00362	gene	mraZ
+AAPNKGAA_00363	CDS	rsmH	2.1.1.199	Ribosomal RNA small subunit methyltransferase H
+AAPNKGAA_00363	gene	rsmH
+AAPNKGAA_00364	CDS	ftsL_2	Cell division protein FtsL
+AAPNKGAA_00364	gene	ftsL_2
+AAPNKGAA_00365	CDS	murE	6.3.2.13	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase
+AAPNKGAA_00365	gene	murE
+AAPNKGAA_00366	CDS	murF	6.3.2.10	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase
+AAPNKGAA_00366	gene	murF
+AAPNKGAA_00367	CDS	mraY	2.7.8.13	Phospho-N-acetylmuramoyl-pentapeptide-transferase
+AAPNKGAA_00367	gene	mraY
+AAPNKGAA_00368	CDS	murD	6.3.2.9	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+AAPNKGAA_00368	gene	murD
+AAPNKGAA_00369	CDS	murG	2.4.1.227	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase
+AAPNKGAA_00369	gene	murG
+AAPNKGAA_00370	CDS	murC	6.3.2.8	UDP-N-acetylmuramate--L-alanine ligase
+AAPNKGAA_00370	gene	murC
+AAPNKGAA_00371	CDS	ddlB	6.3.2.4	D-alanine--D-alanine ligase B
+AAPNKGAA_00371	gene	ddlB
+AAPNKGAA_00372	CDS	divIB	Cell division protein DivIB
+AAPNKGAA_00372	gene	divIB
+AAPNKGAA_00373	CDS	ftsZ	Cell division protein FtsZ
+AAPNKGAA_00373	gene	ftsZ
+AAPNKGAA_00374	CDS	nrdR	Transcriptional repressor NrdR
+AAPNKGAA_00374	gene	nrdR
+AAPNKGAA_00375	CDS	gmhA	5.3.1.28	Phosphoheptose isomerase
+AAPNKGAA_00375	gene	gmhA
+AAPNKGAA_00376	CDS	gmhB	3.1.3.82	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase
+AAPNKGAA_00376	gene	gmhB
+AAPNKGAA_00377	CDS	rfaC	2.-.-.-	Lipopolysaccharide heptosyltransferase 1
+AAPNKGAA_00377	gene	rfaC
+AAPNKGAA_00378	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+AAPNKGAA_00378	gene
+AAPNKGAA_00379	CDS	3.5.1.-	Carbohydrate deacetylase
+AAPNKGAA_00379	gene
+AAPNKGAA_00380	CDS	hypothetical protein
+AAPNKGAA_00380	gene
+AAPNKGAA_00381	CDS	hom	1.1.1.3	Homoserine dehydrogenase
+AAPNKGAA_00381	gene	hom
+AAPNKGAA_00382	CDS	thrB	2.7.1.39	Homoserine kinase
+AAPNKGAA_00382	gene	thrB
+AAPNKGAA_00383	tRNA	tRNA-Pro(ggg)
+AAPNKGAA_00383	gene
+AAPNKGAA_00384	CDS	htpX_1	3.4.24.-	Protease HtpX 
+AAPNKGAA_00384	gene	htpX_1
+AAPNKGAA_00385	CDS	ndkA	2.7.4.6	Nucleoside diphosphate kinase
+AAPNKGAA_00385	gene	ndkA
+AAPNKGAA_00386	CDS	yvqK	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+AAPNKGAA_00386	gene	yvqK
+AAPNKGAA_00387	CDS	mutS2	3.1.-.-	Endonuclease MutS2
+AAPNKGAA_00387	gene	mutS2
+AAPNKGAA_00388	CDS	hypothetical protein
+AAPNKGAA_00388	gene
+AAPNKGAA_00389	CDS	DegV domain-containing protein
+AAPNKGAA_00389	gene
+AAPNKGAA_00390	CDS	trkA	Trk system potassium uptake protein TrkA
+AAPNKGAA_00390	gene	trkA
+AAPNKGAA_00391	CDS	trkH	Trk system potassium uptake protein TrkH
+AAPNKGAA_00391	gene	trkH
+AAPNKGAA_00392	CDS	htpX_2	3.4.24.-	Protease HtpX
+AAPNKGAA_00392	gene	htpX_2
+AAPNKGAA_00393	CDS	hypothetical protein
+AAPNKGAA_00393	gene
+AAPNKGAA_00394	CDS	hypothetical protein
+AAPNKGAA_00394	gene
+AAPNKGAA_00395	CDS	hypothetical protein
+AAPNKGAA_00395	gene
+AAPNKGAA_00396	CDS	hypothetical protein
+AAPNKGAA_00396	gene
+AAPNKGAA_00397	CDS	perR_1	Peroxide operon regulator
+AAPNKGAA_00397	gene	perR_1
+AAPNKGAA_00398	CDS	hypothetical protein
+AAPNKGAA_00398	gene
+AAPNKGAA_00399	CDS	hypothetical protein
+AAPNKGAA_00399	gene
+AAPNKGAA_00400	CDS	flr	Flavoredoxin
+AAPNKGAA_00400	gene	flr
+AAPNKGAA_00401	CDS	recF_2	DNA replication and repair protein RecF
+AAPNKGAA_00401	gene	recF_2
+AAPNKGAA_00402	CDS	hypothetical protein
+AAPNKGAA_00402	gene
+AAPNKGAA_00403	CDS	hypothetical protein
+AAPNKGAA_00403	gene
+AAPNKGAA_00404	CDS	hypothetical protein
+AAPNKGAA_00404	gene
+AAPNKGAA_00405	CDS	hypothetical protein
+AAPNKGAA_00405	gene
+AAPNKGAA_00406	CDS	hypothetical protein
+AAPNKGAA_00406	gene
+AAPNKGAA_00407	CDS	glf	5.4.99.9	UDP-galactopyranose mutase
+AAPNKGAA_00407	gene	glf
+AAPNKGAA_00408	CDS	gumD	2.7.8.31	UDP-glucose:undecaprenyl-phosphate glucose-1-phosphate transferase
+AAPNKGAA_00408	gene	gumD
+AAPNKGAA_00409	CDS	hypothetical protein
+AAPNKGAA_00409	gene
+AAPNKGAA_00410	CDS	ugd	1.1.1.22	UDP-glucose 6-dehydrogenase
+AAPNKGAA_00410	gene	ugd
+AAPNKGAA_00411	CDS	epsJ_1	2.4.-.-	putative glycosyltransferase EpsJ
+AAPNKGAA_00411	gene	epsJ_1
+AAPNKGAA_00412	CDS	epsH_1	2.4.-.-	Putative glycosyltransferase EpsH
+AAPNKGAA_00412	gene	epsH_1
+AAPNKGAA_00413	CDS	epsJ_2	2.4.-.-	putative glycosyltransferase EpsJ
+AAPNKGAA_00413	gene	epsJ_2
+AAPNKGAA_00414	CDS	epsJ_3	2.4.-.-	putative glycosyltransferase EpsJ
+AAPNKGAA_00414	gene	epsJ_3
+AAPNKGAA_00415	CDS	tagH	3.6.3.40	Teichoic acids export ATP-binding protein TagH
+AAPNKGAA_00415	gene	tagH
+AAPNKGAA_00416	CDS	kpsM	Polysialic acid transport protein KpsM
+AAPNKGAA_00416	gene	kpsM
+AAPNKGAA_00417	CDS	glfT2	2.4.1.288	Galactofuranosyltransferase GlfT2
+AAPNKGAA_00417	gene	glfT2
+AAPNKGAA_00418	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+AAPNKGAA_00418	gene	pfkA
+AAPNKGAA_00419	CDS	hypothetical protein
+AAPNKGAA_00419	gene
+AAPNKGAA_00420	CDS	hypothetical protein
+AAPNKGAA_00420	gene
+AAPNKGAA_00421	CDS	putative membrane protein
+AAPNKGAA_00421	gene
+AAPNKGAA_00422	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+AAPNKGAA_00422	gene	arnT_1
+AAPNKGAA_00423	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+AAPNKGAA_00423	gene	arnT_2
+AAPNKGAA_00424	CDS	hypothetical protein
+AAPNKGAA_00424	gene
+AAPNKGAA_00425	CDS	hypothetical protein
+AAPNKGAA_00425	gene
+AAPNKGAA_00426	CDS	hypothetical protein
+AAPNKGAA_00426	gene
+AAPNKGAA_00427	CDS	rpsR	30S ribosomal protein S18
+AAPNKGAA_00427	gene	rpsR
+AAPNKGAA_00428	CDS	ssb	Single-stranded DNA-binding protein
+AAPNKGAA_00428	gene	ssb
+AAPNKGAA_00429	CDS	rpsF	30S ribosomal protein S6
+AAPNKGAA_00429	gene	rpsF
+AAPNKGAA_00430	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+AAPNKGAA_00430	gene	citC
+AAPNKGAA_00431	CDS	srpC	putative chromate transport protein
+AAPNKGAA_00431	gene	srpC
+AAPNKGAA_00432	CDS	chrA1	Chromate transport protein
+AAPNKGAA_00432	gene	chrA1
+AAPNKGAA_00433	CDS	hypothetical protein
+AAPNKGAA_00433	gene
+AAPNKGAA_00434	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+AAPNKGAA_00434	gene	pspE
+AAPNKGAA_00435	CDS	hypothetical protein
+AAPNKGAA_00435	gene
+AAPNKGAA_00436	CDS	3.1.3.5	5'-nucleotidase
+AAPNKGAA_00436	gene
+AAPNKGAA_00437	CDS	norM	Multidrug resistance protein NorM
+AAPNKGAA_00437	gene	norM
+AAPNKGAA_00438	CDS	hypothetical protein
+AAPNKGAA_00438	gene
+AAPNKGAA_00439	CDS	gltC_1	HTH-type transcriptional regulator GltC
+AAPNKGAA_00439	gene	gltC_1
+AAPNKGAA_00440	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+AAPNKGAA_00440	gene	speF_1
+AAPNKGAA_00441	CDS	potE_1	Putrescine transporter PotE
+AAPNKGAA_00441	gene	potE_1
+AAPNKGAA_00442	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+AAPNKGAA_00442	gene	speF_2
+AAPNKGAA_00443	CDS	hup	DNA-binding protein HU
+AAPNKGAA_00443	gene	hup
+AAPNKGAA_00444	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+AAPNKGAA_00444	gene	mazG
+AAPNKGAA_00445	CDS	spoVB	Stage V sporulation protein B
+AAPNKGAA_00445	gene	spoVB
+AAPNKGAA_00446	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+AAPNKGAA_00446	gene	mfd
+AAPNKGAA_00447	CDS	sulD	Bifunctional folate synthesis protein
+AAPNKGAA_00447	gene	sulD
+AAPNKGAA_00448	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+AAPNKGAA_00448	gene	folB
+AAPNKGAA_00449	CDS	folP	2.5.1.15	Dihydropteroate synthase
+AAPNKGAA_00449	gene	folP
+AAPNKGAA_00450	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+AAPNKGAA_00450	gene	queA
+AAPNKGAA_00451	CDS	lytB	Amidase enhancer
+AAPNKGAA_00451	gene	lytB
+AAPNKGAA_00452	CDS	hypothetical protein
+AAPNKGAA_00452	gene
+AAPNKGAA_00453	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+AAPNKGAA_00453	gene	ruvB
+AAPNKGAA_00454	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+AAPNKGAA_00454	gene	ruvA
+AAPNKGAA_00455	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+AAPNKGAA_00455	gene	ruvC
+AAPNKGAA_00456	CDS	dat	2.6.1.21	D-alanine aminotransferase
+AAPNKGAA_00456	gene	dat
+AAPNKGAA_00457	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+AAPNKGAA_00457	gene	carE
+AAPNKGAA_00458	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+AAPNKGAA_00458	gene	carD
+AAPNKGAA_00459	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+AAPNKGAA_00459	gene	dnaE
+AAPNKGAA_00460	CDS	hypothetical protein
+AAPNKGAA_00460	gene
+AAPNKGAA_00461	CDS	hypothetical protein
+AAPNKGAA_00461	gene
+AAPNKGAA_00462	CDS	hypothetical protein
+AAPNKGAA_00462	gene
+AAPNKGAA_00463	CDS	hypothetical protein
+AAPNKGAA_00463	gene
+AAPNKGAA_00464	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+AAPNKGAA_00464	gene	ftsW
+AAPNKGAA_00465	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+AAPNKGAA_00465	gene	trmB
+AAPNKGAA_00466	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+AAPNKGAA_00466	gene	eptC_1
+AAPNKGAA_00467	CDS	hypothetical protein
+AAPNKGAA_00467	gene
+AAPNKGAA_00468	CDS	hypothetical protein
+AAPNKGAA_00468	gene
+AAPNKGAA_00469	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+AAPNKGAA_00469	gene	exoA
+AAPNKGAA_00470	CDS	srrA	Transcriptional regulatory protein SrrA
+AAPNKGAA_00470	gene	srrA
+AAPNKGAA_00471	CDS	5.1.3.2	UDP-glucose 4-epimerase
+AAPNKGAA_00471	gene
+AAPNKGAA_00472	CDS	yidA_1	3.1.3.23	Sugar phosphatase YidA
+AAPNKGAA_00472	gene	yidA_1
+AAPNKGAA_00473	CDS	yijE	putative cystine transporter YijE
+AAPNKGAA_00473	gene	yijE
+AAPNKGAA_00474	CDS	rluC_1	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+AAPNKGAA_00474	gene	rluC_1
+AAPNKGAA_00475	CDS	hypothetical protein
+AAPNKGAA_00475	gene
+AAPNKGAA_00476	CDS	hypothetical protein
+AAPNKGAA_00476	gene
+AAPNKGAA_00477	CDS	hypothetical protein
+AAPNKGAA_00477	gene
+AAPNKGAA_00478	CDS	hypothetical protein
+AAPNKGAA_00478	gene
+AAPNKGAA_00479	CDS	hypothetical protein
+AAPNKGAA_00479	gene
+AAPNKGAA_00480	CDS	hypothetical protein
+AAPNKGAA_00480	gene
+AAPNKGAA_00481	CDS	trpA	4.2.1.20	Tryptophan synthase alpha chain
+AAPNKGAA_00481	gene	trpA
+AAPNKGAA_00482	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+AAPNKGAA_00482	gene	trpB
+AAPNKGAA_00483	CDS	hypothetical protein
+AAPNKGAA_00483	gene
+AAPNKGAA_00484	CDS	hypothetical protein
+AAPNKGAA_00484	gene
+AAPNKGAA_00485	CDS	hypothetical protein
+AAPNKGAA_00485	gene
+AAPNKGAA_00486	CDS	hypothetical protein
+AAPNKGAA_00486	gene
+AAPNKGAA_00487	CDS	hypothetical protein
+AAPNKGAA_00487	gene
+AAPNKGAA_00488	CDS	hypothetical protein
+AAPNKGAA_00488	gene
+AAPNKGAA_00489	CDS	hypothetical protein
+AAPNKGAA_00489	gene
+AAPNKGAA_00490	CDS	hypothetical protein
+AAPNKGAA_00490	gene
+AAPNKGAA_00491	CDS	hypothetical protein
+AAPNKGAA_00491	gene
+AAPNKGAA_00492	CDS	rhsA_1	3.1.-.-	putative deoxyribonuclease RhsA
+AAPNKGAA_00492	gene	rhsA_1
+AAPNKGAA_00493	CDS	hypothetical protein
+AAPNKGAA_00493	gene
+AAPNKGAA_00494	CDS	hypothetical protein
+AAPNKGAA_00494	gene
+AAPNKGAA_00495	CDS	hypothetical protein
+AAPNKGAA_00495	gene
+AAPNKGAA_00496	CDS	hypothetical protein
+AAPNKGAA_00496	gene
+AAPNKGAA_00497	CDS	hypothetical protein
+AAPNKGAA_00497	gene
+AAPNKGAA_00498	CDS	hypothetical protein
+AAPNKGAA_00498	gene
+AAPNKGAA_00499	CDS	hypothetical protein
+AAPNKGAA_00499	gene
+AAPNKGAA_00500	CDS	hypothetical protein
+AAPNKGAA_00500	gene
+AAPNKGAA_00501	CDS	hypothetical protein
+AAPNKGAA_00501	gene
+AAPNKGAA_00502	CDS	hypothetical protein
+AAPNKGAA_00502	gene
+AAPNKGAA_00503	CDS	hypothetical protein
+AAPNKGAA_00503	gene
+AAPNKGAA_00504	CDS	hypothetical protein
+AAPNKGAA_00504	gene
+AAPNKGAA_00505	CDS	hypothetical protein
+AAPNKGAA_00505	gene
+AAPNKGAA_00506	CDS	hypothetical protein
+AAPNKGAA_00506	gene
+AAPNKGAA_00507	CDS	hypothetical protein
+AAPNKGAA_00507	gene
+AAPNKGAA_00508	CDS	hypothetical protein
+AAPNKGAA_00508	gene
+AAPNKGAA_00509	CDS	hypothetical protein
+AAPNKGAA_00509	gene
+AAPNKGAA_00510	CDS	hypothetical protein
+AAPNKGAA_00510	gene
+AAPNKGAA_00511	CDS	hypothetical protein
+AAPNKGAA_00511	gene
+AAPNKGAA_00512	CDS	hypothetical protein
+AAPNKGAA_00512	gene
+AAPNKGAA_00513	CDS	hypothetical protein
+AAPNKGAA_00513	gene
+AAPNKGAA_00514	CDS	yhdJ	2.1.1.72	DNA adenine methyltransferase YhdJ
+AAPNKGAA_00514	gene	yhdJ
+AAPNKGAA_00515	CDS	hypothetical protein
+AAPNKGAA_00515	gene
+AAPNKGAA_00516	CDS	hypothetical protein
+AAPNKGAA_00516	gene
+AAPNKGAA_00517	CDS	hypothetical protein
+AAPNKGAA_00517	gene
+AAPNKGAA_00518	CDS	hypothetical protein
+AAPNKGAA_00518	gene
+AAPNKGAA_00519	CDS	ydiP	2.1.1.37	putative BsuMI modification methylase subunit YdiP
+AAPNKGAA_00519	gene	ydiP
+AAPNKGAA_00520	CDS	hypothetical protein
+AAPNKGAA_00520	gene
+AAPNKGAA_00521	CDS	hypothetical protein
+AAPNKGAA_00521	gene
+AAPNKGAA_00522	tRNA	tRNA-Asn(gtt)
+AAPNKGAA_00522	gene
+AAPNKGAA_00523	tRNA	tRNA-Glu(ttc)
+AAPNKGAA_00523	gene
+AAPNKGAA_00524	tRNA	tRNA-Val(tac)
+AAPNKGAA_00524	gene
+AAPNKGAA_00525	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+AAPNKGAA_00525	gene	cshA
+AAPNKGAA_00526	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+AAPNKGAA_00526	gene	nadE
+AAPNKGAA_00527	CDS	hypothetical protein
+AAPNKGAA_00527	gene
+AAPNKGAA_00528	CDS	PhoH-like protein
+AAPNKGAA_00528	gene
+AAPNKGAA_00529	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+AAPNKGAA_00529	gene	ybeY
+AAPNKGAA_00530	CDS	cdd	3.5.4.5	Cytidine deaminase
+AAPNKGAA_00530	gene	cdd
+AAPNKGAA_00531	CDS	era	GTPase Era
+AAPNKGAA_00531	gene	era
+AAPNKGAA_00532	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+AAPNKGAA_00532	gene	corC_1
+AAPNKGAA_00533	CDS	recO	DNA repair protein RecO
+AAPNKGAA_00533	gene	recO
+AAPNKGAA_00534	CDS	sstT	Serine/threonine transporter SstT
+AAPNKGAA_00534	gene	sstT
+AAPNKGAA_00535	CDS	hypothetical protein
+AAPNKGAA_00535	gene
+AAPNKGAA_00536	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+AAPNKGAA_00536	gene	lpxB
+AAPNKGAA_00537	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+AAPNKGAA_00537	gene
+AAPNKGAA_00538	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+AAPNKGAA_00538	gene	waaA
+AAPNKGAA_00539	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+AAPNKGAA_00539	gene	lpxK
+AAPNKGAA_00540	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+AAPNKGAA_00540	gene	kdsB
+AAPNKGAA_00541	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+AAPNKGAA_00541	gene	kdsA
+AAPNKGAA_00542	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+AAPNKGAA_00542	gene	kdsD
+AAPNKGAA_00543	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+AAPNKGAA_00543	gene	kdsC
+AAPNKGAA_00544	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+AAPNKGAA_00544	gene
+AAPNKGAA_00545	CDS	hypothetical protein
+AAPNKGAA_00545	gene
+AAPNKGAA_00546	CDS	lptD_1	LPS-assembly protein LptD
+AAPNKGAA_00546	gene	lptD_1
+AAPNKGAA_00547	CDS	lptB	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+AAPNKGAA_00547	gene	lptB
+AAPNKGAA_00548	CDS	hypothetical protein
+AAPNKGAA_00548	gene
+AAPNKGAA_00549	CDS	smc_1	Chromosome partition protein Smc
+AAPNKGAA_00549	gene	smc_1
+AAPNKGAA_00550	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+AAPNKGAA_00550	gene	yqgF
+AAPNKGAA_00551	tRNA	tRNA-Pro(tgg)
+AAPNKGAA_00551	gene
+AAPNKGAA_00552	tRNA	tRNA-Arg(tct)
+AAPNKGAA_00552	gene
+AAPNKGAA_00553	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+AAPNKGAA_00553	gene	gcdB_1
+AAPNKGAA_00554	CDS	btuB_1	Vitamin B12 transporter BtuB
+AAPNKGAA_00554	gene	btuB_1
+AAPNKGAA_00555	CDS	prn_1	Pertactin autotransporter
+AAPNKGAA_00555	gene	prn_1
+AAPNKGAA_00556	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+AAPNKGAA_00556	gene	dsbD
+AAPNKGAA_00557	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+AAPNKGAA_00557	gene	msrAB_1
+AAPNKGAA_00558	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+AAPNKGAA_00558	gene	msrAB_2
+AAPNKGAA_00559	CDS	hypothetical protein
+AAPNKGAA_00559	gene
+AAPNKGAA_00560	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+AAPNKGAA_00560	gene	gcdB_2
+AAPNKGAA_00561	CDS	hypothetical protein
+AAPNKGAA_00561	gene
+AAPNKGAA_00562	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+AAPNKGAA_00562	gene	apeA
+AAPNKGAA_00563	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+AAPNKGAA_00563	gene	siaM
+AAPNKGAA_00564	CDS	hypothetical protein
+AAPNKGAA_00564	gene
+AAPNKGAA_00565	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+AAPNKGAA_00565	gene	dcuB
+AAPNKGAA_00566	CDS	pbpF_1	Penicillin-binding protein 1F
+AAPNKGAA_00566	gene	pbpF_1
+AAPNKGAA_00567	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+AAPNKGAA_00567	gene	gyrB
+AAPNKGAA_00568	CDS	rpsJ	30S ribosomal protein S10
+AAPNKGAA_00568	gene	rpsJ
+AAPNKGAA_00569	CDS	rplC	50S ribosomal protein L3
+AAPNKGAA_00569	gene	rplC
+AAPNKGAA_00570	CDS	rplD	50S ribosomal protein L4
+AAPNKGAA_00570	gene	rplD
+AAPNKGAA_00571	CDS	rplW	50S ribosomal protein L23
+AAPNKGAA_00571	gene	rplW
+AAPNKGAA_00572	CDS	rplB	50S ribosomal protein L2
+AAPNKGAA_00572	gene	rplB
+AAPNKGAA_00573	CDS	rpsS	30S ribosomal protein S19
+AAPNKGAA_00573	gene	rpsS
+AAPNKGAA_00574	CDS	rplV	50S ribosomal protein L22
+AAPNKGAA_00574	gene	rplV
+AAPNKGAA_00575	CDS	rpsC	30S ribosomal protein S3
+AAPNKGAA_00575	gene	rpsC
+AAPNKGAA_00576	CDS	rplP	50S ribosomal protein L16
+AAPNKGAA_00576	gene	rplP
+AAPNKGAA_00577	CDS	rpmC	50S ribosomal protein L29
+AAPNKGAA_00577	gene	rpmC
+AAPNKGAA_00578	CDS	rpsQ	30S ribosomal protein S17
+AAPNKGAA_00578	gene	rpsQ
+AAPNKGAA_00579	CDS	rplN	50S ribosomal protein L14
+AAPNKGAA_00579	gene	rplN
+AAPNKGAA_00580	CDS	rplX	50S ribosomal protein L24
+AAPNKGAA_00580	gene	rplX
+AAPNKGAA_00581	CDS	rplE	50S ribosomal protein L5
+AAPNKGAA_00581	gene	rplE
+AAPNKGAA_00582	CDS	rpsN2	Alternate 30S ribosomal protein S14
+AAPNKGAA_00582	gene	rpsN2
+AAPNKGAA_00583	CDS	rpsH	30S ribosomal protein S8
+AAPNKGAA_00583	gene	rpsH
+AAPNKGAA_00584	CDS	rplF	50S ribosomal protein L6
+AAPNKGAA_00584	gene	rplF
+AAPNKGAA_00585	CDS	rplR	50S ribosomal protein L18
+AAPNKGAA_00585	gene	rplR
+AAPNKGAA_00586	CDS	rpsE	30S ribosomal protein S5
+AAPNKGAA_00586	gene	rpsE
+AAPNKGAA_00587	CDS	rpmD	50S ribosomal protein L30
+AAPNKGAA_00587	gene	rpmD
+AAPNKGAA_00588	CDS	rplO	50S ribosomal protein L15
+AAPNKGAA_00588	gene	rplO
+AAPNKGAA_00589	CDS	secY	Protein translocase subunit SecY
+AAPNKGAA_00589	gene	secY
+AAPNKGAA_00590	CDS	adk	2.7.4.3	Adenylate kinase
+AAPNKGAA_00590	gene	adk
+AAPNKGAA_00591	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+AAPNKGAA_00591	gene	map
+AAPNKGAA_00592	CDS	infA	Translation initiation factor IF-1
+AAPNKGAA_00592	gene	infA
+AAPNKGAA_00593	CDS	rpsM	30S ribosomal protein S13
+AAPNKGAA_00593	gene	rpsM
+AAPNKGAA_00594	CDS	rpsK	30S ribosomal protein S11
+AAPNKGAA_00594	gene	rpsK
+AAPNKGAA_00595	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+AAPNKGAA_00595	gene	rpoA
+AAPNKGAA_00596	CDS	rplQ	50S ribosomal protein L17
+AAPNKGAA_00596	gene	rplQ
+AAPNKGAA_00597	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+AAPNKGAA_00597	gene	polC_1
+AAPNKGAA_00598	CDS	ribN	Riboflavin transporter
+AAPNKGAA_00598	gene	ribN
+AAPNKGAA_00599	CDS	hypothetical protein
+AAPNKGAA_00599	gene
+AAPNKGAA_00600	CDS	hypothetical protein
+AAPNKGAA_00600	gene
+AAPNKGAA_00601	tRNA	tRNA-Ser(tga)
+AAPNKGAA_00601	gene
+AAPNKGAA_00602	tRNA	tRNA-Asn(gtt)
+AAPNKGAA_00602	gene
+AAPNKGAA_00603	CDS	hypothetical protein
+AAPNKGAA_00603	gene
+AAPNKGAA_00604	CDS	hypothetical protein
+AAPNKGAA_00604	gene
+AAPNKGAA_00605	tRNA	tRNA-Val(tac)
+AAPNKGAA_00605	gene
+AAPNKGAA_00606	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+AAPNKGAA_00606	gene	serC
+AAPNKGAA_00607	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+AAPNKGAA_00607	gene	serA
+AAPNKGAA_00608	CDS	pspA_2	3.1.3.3	Phosphoserine phosphatase 1
+AAPNKGAA_00608	gene	pspA_2
+AAPNKGAA_00609	CDS	hypothetical protein
+AAPNKGAA_00609	gene
+AAPNKGAA_00610	CDS	yofA	HTH-type transcriptional regulator YofA
+AAPNKGAA_00610	gene	yofA
+AAPNKGAA_00611	CDS	hypothetical protein
+AAPNKGAA_00611	gene
+AAPNKGAA_00612	CDS	ftsY	Signal recognition particle receptor FtsY
+AAPNKGAA_00612	gene	ftsY
+AAPNKGAA_00613	CDS	smc_2	Chromosome partition protein Smc
+AAPNKGAA_00613	gene	smc_2
+AAPNKGAA_00614	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+AAPNKGAA_00614	gene	ogt
+AAPNKGAA_00615	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+AAPNKGAA_00615	gene
+AAPNKGAA_00616	CDS	mexA	Multidrug resistance protein MexA
+AAPNKGAA_00616	gene	mexA
+AAPNKGAA_00617	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+AAPNKGAA_00617	gene	fprA1
+AAPNKGAA_00618	CDS	hypothetical protein
+AAPNKGAA_00618	gene
+AAPNKGAA_00619	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+AAPNKGAA_00619	gene	mleN_1
+AAPNKGAA_00620	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+AAPNKGAA_00620	gene	cpdA_1
+AAPNKGAA_00621	CDS	hypothetical protein
+AAPNKGAA_00621	gene
+AAPNKGAA_00622	CDS	hypothetical protein
+AAPNKGAA_00622	gene
+AAPNKGAA_00623	CDS	hypothetical protein
+AAPNKGAA_00623	gene
+AAPNKGAA_00624	CDS	hypothetical protein
+AAPNKGAA_00624	gene
+AAPNKGAA_00625	CDS	hypothetical protein
+AAPNKGAA_00625	gene
+AAPNKGAA_00626	CDS	hypothetical protein
+AAPNKGAA_00626	gene
+AAPNKGAA_00627	CDS	hypothetical protein
+AAPNKGAA_00627	gene
+AAPNKGAA_00628	CDS	greA	Transcription elongation factor GreA
+AAPNKGAA_00628	gene	greA
+AAPNKGAA_00629	CDS	potE_2	Putrescine transporter PotE
+AAPNKGAA_00629	gene	potE_2
+AAPNKGAA_00630	CDS	hypothetical protein
+AAPNKGAA_00630	gene
+AAPNKGAA_00631	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+AAPNKGAA_00631	gene	upp
+AAPNKGAA_00632	CDS	hypothetical protein
+AAPNKGAA_00632	gene
+AAPNKGAA_00633	CDS	hypothetical protein
+AAPNKGAA_00633	gene
+AAPNKGAA_00634	CDS	typA	GTP-binding protein TypA/BipA
+AAPNKGAA_00634	gene	typA
+AAPNKGAA_00635	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+AAPNKGAA_00635	gene	teaD
+AAPNKGAA_00636	CDS	Putative universal stress protein
+AAPNKGAA_00636	gene
+AAPNKGAA_00637	CDS	Putative universal stress protein
+AAPNKGAA_00637	gene
+AAPNKGAA_00638	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+AAPNKGAA_00638	gene	cnrA
+AAPNKGAA_00639	CDS	ttgD	Toluene efflux pump periplasmic linker protein TtgD
+AAPNKGAA_00639	gene	ttgD
+AAPNKGAA_00640	CDS	hypothetical protein
+AAPNKGAA_00640	gene
+AAPNKGAA_00641	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+AAPNKGAA_00641	gene	truA_1
+AAPNKGAA_00642	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+AAPNKGAA_00642	gene	ecfT_2
+AAPNKGAA_00643	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+AAPNKGAA_00643	gene	ecfA2_2
+AAPNKGAA_00644	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+AAPNKGAA_00644	gene	ecfA1_2
+AAPNKGAA_00645	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+AAPNKGAA_00645	gene
+AAPNKGAA_00646	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+AAPNKGAA_00646	gene	eptC_2
+AAPNKGAA_00647	CDS	hypothetical protein
+AAPNKGAA_00647	gene
+AAPNKGAA_00648	CDS	hypothetical protein
+AAPNKGAA_00648	gene
+AAPNKGAA_00649	CDS	hypothetical protein
+AAPNKGAA_00649	gene
+AAPNKGAA_00650	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+AAPNKGAA_00650	gene	purF_1
+AAPNKGAA_00651	CDS	hypothetical protein
+AAPNKGAA_00651	gene
+AAPNKGAA_00652	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+AAPNKGAA_00652	gene	ugtP
+AAPNKGAA_00653	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+AAPNKGAA_00653	gene	gtaB
+AAPNKGAA_00654	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+AAPNKGAA_00654	gene	galE
+AAPNKGAA_00655	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+AAPNKGAA_00655	gene	pgcA
+AAPNKGAA_00656	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+AAPNKGAA_00656	gene	glnQ_2
+AAPNKGAA_00657	CDS	glnP_2	Glutamine transport system permease protein GlnP
+AAPNKGAA_00657	gene	glnP_2
+AAPNKGAA_00658	CDS	fliY_1	L-cystine-binding protein FliY
+AAPNKGAA_00658	gene	fliY_1
+AAPNKGAA_00659	CDS	artP	Arginine-binding extracellular protein ArtP
+AAPNKGAA_00659	gene	artP
+AAPNKGAA_00660	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+AAPNKGAA_00660	gene	rsuA
+AAPNKGAA_00661	CDS	regX3	Sensory transduction protein regX3
+AAPNKGAA_00661	gene	regX3
+AAPNKGAA_00662	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+AAPNKGAA_00662	gene	nikE
+AAPNKGAA_00663	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+AAPNKGAA_00663	gene	oppD_1
+AAPNKGAA_00664	CDS	dppC	Dipeptide transport system permease protein DppC
+AAPNKGAA_00664	gene	dppC
+AAPNKGAA_00665	CDS	dppB	Dipeptide transport system permease protein DppB
+AAPNKGAA_00665	gene	dppB
+AAPNKGAA_00666	CDS	hypothetical protein
+AAPNKGAA_00666	gene
+AAPNKGAA_00667	CDS	hypothetical protein
+AAPNKGAA_00667	gene
+AAPNKGAA_00668	CDS	slpA_1	S-layer protein SlpA
+AAPNKGAA_00668	gene	slpA_1
+AAPNKGAA_00669	CDS	slpA_2	S-layer protein SlpA
+AAPNKGAA_00669	gene	slpA_2
+AAPNKGAA_00670	CDS	ubiE	2.1.1.163	Ubiquinone/menaquinone biosynthesis C-methyltransferase UbiE
+AAPNKGAA_00670	gene	ubiE
+AAPNKGAA_00671	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+AAPNKGAA_00671	gene	ispE
+AAPNKGAA_00672	CDS	hypothetical protein
+AAPNKGAA_00672	gene
+AAPNKGAA_00673	CDS	hypothetical protein
+AAPNKGAA_00673	gene
+AAPNKGAA_00674	CDS	hypothetical protein
+AAPNKGAA_00674	gene
+AAPNKGAA_00675	CDS	hypothetical protein
+AAPNKGAA_00675	gene
+AAPNKGAA_00676	CDS	hypothetical protein
+AAPNKGAA_00676	gene
+AAPNKGAA_00677	CDS	hypothetical protein
+AAPNKGAA_00677	gene
+AAPNKGAA_00678	CDS	patA_2	2.3.1.-	Peptidoglycan O-acetyltransferase
+AAPNKGAA_00678	gene	patA_2
+AAPNKGAA_00679	CDS	hmuV	3.6.3.-	Hemin import ATP-binding protein HmuV
+AAPNKGAA_00679	gene	hmuV
+AAPNKGAA_00680	CDS	hypothetical protein
+AAPNKGAA_00680	gene
+AAPNKGAA_00681	CDS	hypothetical protein
+AAPNKGAA_00681	gene
+AAPNKGAA_00682	CDS	hypothetical protein
+AAPNKGAA_00682	gene
+AAPNKGAA_00683	CDS	hypothetical protein
+AAPNKGAA_00683	gene
+AAPNKGAA_00684	CDS	pyrG_1	6.3.4.2	CTP synthase
+AAPNKGAA_00684	gene	pyrG_1
+AAPNKGAA_00685	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+AAPNKGAA_00685	gene	gpsA
+AAPNKGAA_00686	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+AAPNKGAA_00686	gene	rsmD
+AAPNKGAA_00687	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+AAPNKGAA_00687	gene	coaD
+AAPNKGAA_00688	CDS	hypothetical protein
+AAPNKGAA_00688	gene
+AAPNKGAA_00689	CDS	comEA	ComE operon protein 1
+AAPNKGAA_00689	gene	comEA
+AAPNKGAA_00690	CDS	comEC_1	ComE operon protein 3
+AAPNKGAA_00690	gene	comEC_1
+AAPNKGAA_00691	CDS	hypothetical protein
+AAPNKGAA_00691	gene
+AAPNKGAA_00692	CDS	vanW	Vancomycin B-type resistance protein VanW
+AAPNKGAA_00692	gene	vanW
+AAPNKGAA_00693	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+AAPNKGAA_00693	gene	polC_2
+AAPNKGAA_00694	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+AAPNKGAA_00694	gene	queG
+AAPNKGAA_00695	CDS	2.7.1.176	Toxin zeta
+AAPNKGAA_00695	gene
+AAPNKGAA_00696	CDS	hypothetical protein
+AAPNKGAA_00696	gene
+AAPNKGAA_00697	CDS	hypothetical protein
+AAPNKGAA_00697	gene
+AAPNKGAA_00698	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+AAPNKGAA_00698	gene	sdhB
+AAPNKGAA_00699	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+AAPNKGAA_00699	gene	sdhA
+AAPNKGAA_00700	tRNA	tRNA-Pro(cgg)
+AAPNKGAA_00700	gene
+AAPNKGAA_00701	tRNA	tRNA-Gly(tcc)
+AAPNKGAA_00701	gene
+AAPNKGAA_00702	CDS	hypothetical protein
+AAPNKGAA_00702	gene
+AAPNKGAA_00703	CDS	hypothetical protein
+AAPNKGAA_00703	gene
+AAPNKGAA_00704	CDS	hypothetical protein
+AAPNKGAA_00704	gene
+AAPNKGAA_00705	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+AAPNKGAA_00705	gene	cysS
+AAPNKGAA_00706	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+AAPNKGAA_00706	gene	mrnC
+AAPNKGAA_00707	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+AAPNKGAA_00707	gene
+AAPNKGAA_00708	CDS	hypothetical protein
+AAPNKGAA_00708	gene
+AAPNKGAA_00709	CDS	secG	putative protein-export membrane protein SecG
+AAPNKGAA_00709	gene	secG
+AAPNKGAA_00710	CDS	rnr	3.1.13.1	Ribonuclease R
+AAPNKGAA_00710	gene	rnr
+AAPNKGAA_00711	CDS	smpB	SsrA-binding protein
+AAPNKGAA_00711	gene	smpB
+AAPNKGAA_00712	CDS	hypothetical protein
+AAPNKGAA_00712	gene
+AAPNKGAA_00713	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+AAPNKGAA_00713	gene	cwlC
+AAPNKGAA_00714	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+AAPNKGAA_00714	gene	pgaB
+AAPNKGAA_00715	CDS	hypothetical protein
+AAPNKGAA_00715	gene
+AAPNKGAA_00716	CDS	hypothetical protein
+AAPNKGAA_00716	gene
+AAPNKGAA_00717	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+AAPNKGAA_00717	gene	pyrF
+AAPNKGAA_00718	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+AAPNKGAA_00718	gene	pyrE_1
+AAPNKGAA_00719	CDS	hypothetical protein
+AAPNKGAA_00719	gene
+AAPNKGAA_00720	CDS	fapR	Transcription factor FapR
+AAPNKGAA_00720	gene	fapR
+AAPNKGAA_00721	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+AAPNKGAA_00721	gene	plsX
+AAPNKGAA_00722	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+AAPNKGAA_00722	gene	fabH
+AAPNKGAA_00723	CDS	hypothetical protein
+AAPNKGAA_00723	gene
+AAPNKGAA_00724	CDS	ahpF	1.6.99.3	NADH dehydrogenase
+AAPNKGAA_00724	gene	ahpF
+AAPNKGAA_00725	CDS	nth	4.2.99.18	Endonuclease III
+AAPNKGAA_00725	gene	nth
+AAPNKGAA_00726	CDS	hypothetical protein
+AAPNKGAA_00726	gene
+AAPNKGAA_00727	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+AAPNKGAA_00727	gene	pncA
+AAPNKGAA_00728	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+AAPNKGAA_00728	gene	thiL
+AAPNKGAA_00729	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+AAPNKGAA_00729	gene	gpmA
+AAPNKGAA_00730	CDS	hypothetical protein
+AAPNKGAA_00730	gene
+AAPNKGAA_00731	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+AAPNKGAA_00731	gene	tsaE
+AAPNKGAA_00732	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+AAPNKGAA_00732	gene	tsaB
+AAPNKGAA_00733	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+AAPNKGAA_00733	gene	rimI
+AAPNKGAA_00734	CDS	tsaD_2	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+AAPNKGAA_00734	gene	tsaD_2
+AAPNKGAA_00735	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+AAPNKGAA_00735	gene	pdtaS
+AAPNKGAA_00736	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+AAPNKGAA_00736	gene	pdtaR
+AAPNKGAA_00737	CDS	hypothetical protein
+AAPNKGAA_00737	gene
+AAPNKGAA_00738	CDS	hrcA	Heat-inducible transcription repressor HrcA
+AAPNKGAA_00738	gene	hrcA
+AAPNKGAA_00739	CDS	grpE	Protein GrpE
+AAPNKGAA_00739	gene	grpE
+AAPNKGAA_00740	CDS	dnaK	Chaperone protein DnaK
+AAPNKGAA_00740	gene	dnaK
+AAPNKGAA_00741	CDS	dnaJ_1	Chaperone protein DnaJ
+AAPNKGAA_00741	gene	dnaJ_1
+AAPNKGAA_00742	tRNA	tRNA-Leu(taa)
+AAPNKGAA_00742	gene
+AAPNKGAA_00743	tRNA	tRNA-Cys(gca)
+AAPNKGAA_00743	gene
+AAPNKGAA_00744	tRNA	tRNA-Gly(gcc)
+AAPNKGAA_00744	gene
+AAPNKGAA_00745	tRNA	tRNA-Asp(gtc)
+AAPNKGAA_00745	gene
+AAPNKGAA_00746	tRNA	tRNA-Val(gac)
+AAPNKGAA_00746	gene
+AAPNKGAA_00747	CDS	hypothetical protein
+AAPNKGAA_00747	gene
+AAPNKGAA_00748	CDS	hfq	RNA-binding protein Hfq
+AAPNKGAA_00748	gene	hfq
+AAPNKGAA_00749	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+AAPNKGAA_00749	gene	miaA
+AAPNKGAA_00750	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+AAPNKGAA_00750	gene	rsmJ
+AAPNKGAA_00751	CDS	mutL	DNA mismatch repair protein MutL
+AAPNKGAA_00751	gene	mutL
+AAPNKGAA_00752	CDS	mutS	DNA mismatch repair protein MutS
+AAPNKGAA_00752	gene	mutS
+AAPNKGAA_00753	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+AAPNKGAA_00753	gene	miaB
+AAPNKGAA_00754	CDS	hypothetical protein
+AAPNKGAA_00754	gene
+AAPNKGAA_00755	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+AAPNKGAA_00755	gene	murB_1
+AAPNKGAA_00756	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+AAPNKGAA_00756	gene	fumC
+AAPNKGAA_00757	CDS	dnaX_2	2.7.7.7	DNA polymerase III subunit tau
+AAPNKGAA_00757	gene	dnaX_2
+AAPNKGAA_00758	CDS	Nucleoid-associated protein
+AAPNKGAA_00758	gene
+AAPNKGAA_00759	CDS	recR	Recombination protein RecR
+AAPNKGAA_00759	gene	recR
+AAPNKGAA_00760	CDS	yneA	Cell division suppressor protein YneA
+AAPNKGAA_00760	gene	yneA
+AAPNKGAA_00761	CDS	lexA_1	3.4.21.88	LexA repressor
+AAPNKGAA_00761	gene	lexA_1
+AAPNKGAA_00762	CDS	cvfB	Conserved virulence factor B
+AAPNKGAA_00762	gene	cvfB
+AAPNKGAA_00763	CDS	rsfS	Ribosomal silencing factor RsfS
+AAPNKGAA_00763	gene	rsfS
+AAPNKGAA_00764	CDS	yvhJ	Putative transcriptional regulator YvhJ
+AAPNKGAA_00764	gene	yvhJ
+AAPNKGAA_00765	CDS	hypothetical protein
+AAPNKGAA_00765	gene
+AAPNKGAA_00766	CDS	nadD	2.7.7.18	putative nicotinate-nucleotide adenylyltransferase
+AAPNKGAA_00766	gene	nadD
+AAPNKGAA_00767	CDS	proB	2.7.2.11	Glutamate 5-kinase
+AAPNKGAA_00767	gene	proB
+AAPNKGAA_00768	CDS	yhbY	RNA-binding protein YhbY
+AAPNKGAA_00768	gene	yhbY
+AAPNKGAA_00769	CDS	obg	3.6.5.-	GTPase Obg
+AAPNKGAA_00769	gene	obg
+AAPNKGAA_00770	CDS	ctpB	3.4.21.102	Carboxy-terminal processing protease CtpB
+AAPNKGAA_00770	gene	ctpB
+AAPNKGAA_00771	CDS	envC	Murein hydrolase activator EnvC
+AAPNKGAA_00771	gene	envC
+AAPNKGAA_00772	CDS	ftsX	Cell division protein FtsX
+AAPNKGAA_00772	gene	ftsX
+AAPNKGAA_00773	CDS	ftsE	Cell division ATP-binding protein FtsE
+AAPNKGAA_00773	gene	ftsE
+AAPNKGAA_00774	CDS	dxs	2.2.1.7	1-deoxy-D-xylulose-5-phosphate synthase
+AAPNKGAA_00774	gene	dxs
+AAPNKGAA_00775	CDS	tktA	2.2.1.1	Transketolase 1
+AAPNKGAA_00775	gene	tktA
+AAPNKGAA_00776	CDS	hypothetical protein
+AAPNKGAA_00776	gene
+AAPNKGAA_00777	CDS	hypothetical protein
+AAPNKGAA_00777	gene
+AAPNKGAA_00778	CDS	prfB	Peptide chain release factor 2
+AAPNKGAA_00778	gene	prfB
+AAPNKGAA_00779	CDS	hypothetical protein
+AAPNKGAA_00779	gene
+AAPNKGAA_00780	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+AAPNKGAA_00780	gene	rlmCD
+AAPNKGAA_00781	CDS	hypothetical protein
+AAPNKGAA_00781	gene
+AAPNKGAA_00782	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+AAPNKGAA_00782	gene	yfbR
+AAPNKGAA_00783	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+AAPNKGAA_00783	gene	thiD
+AAPNKGAA_00784	CDS	hypothetical protein
+AAPNKGAA_00784	gene
+AAPNKGAA_00785	CDS	hypothetical protein
+AAPNKGAA_00785	gene
+AAPNKGAA_00786	CDS	hypothetical protein
+AAPNKGAA_00786	gene
+AAPNKGAA_00787	CDS	Putative universal stress protein
+AAPNKGAA_00787	gene
+AAPNKGAA_00788	CDS	rnj	3.1.-.-	Ribonuclease J
+AAPNKGAA_00788	gene	rnj
+AAPNKGAA_00789	CDS	hypothetical protein
+AAPNKGAA_00789	gene
+AAPNKGAA_00790	CDS	hypothetical protein
+AAPNKGAA_00790	gene
+AAPNKGAA_00791	CDS	hypothetical protein
+AAPNKGAA_00791	gene
+AAPNKGAA_00792	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+AAPNKGAA_00792	gene	folE
+AAPNKGAA_00793	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+AAPNKGAA_00793	gene	queE
+AAPNKGAA_00794	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+AAPNKGAA_00794	gene	queD
+AAPNKGAA_00795	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+AAPNKGAA_00795	gene	queC
+AAPNKGAA_00796	CDS	hypothetical protein
+AAPNKGAA_00796	gene
+AAPNKGAA_00797	tRNA	tRNA-Ala(cgc)
+AAPNKGAA_00797	gene
+AAPNKGAA_00798	CDS	hypothetical protein
+AAPNKGAA_00798	gene
+AAPNKGAA_00799	CDS	dcd	3.5.4.13	dCTP deaminase
+AAPNKGAA_00799	gene	dcd
+AAPNKGAA_00800	CDS	hypothetical protein
+AAPNKGAA_00800	gene
+AAPNKGAA_00801	CDS	hypothetical protein
+AAPNKGAA_00801	gene
+AAPNKGAA_00802	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+AAPNKGAA_00802	gene	dctM
+AAPNKGAA_00803	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+AAPNKGAA_00803	gene	dagK
+AAPNKGAA_00804	CDS	hypothetical protein
+AAPNKGAA_00804	gene
+AAPNKGAA_00805	CDS	hypothetical protein
+AAPNKGAA_00805	gene
+AAPNKGAA_00806	CDS	Putative prophage phiRv2 integrase
+AAPNKGAA_00806	gene
+AAPNKGAA_00807	CDS	hypothetical protein
+AAPNKGAA_00807	gene
+AAPNKGAA_00808	CDS	hypothetical protein
+AAPNKGAA_00808	gene
+AAPNKGAA_00809	CDS	hypothetical protein
+AAPNKGAA_00809	gene
+AAPNKGAA_00810	CDS	hypothetical protein
+AAPNKGAA_00810	gene
+AAPNKGAA_00811	CDS	hypothetical protein
+AAPNKGAA_00811	gene
+AAPNKGAA_00812	CDS	hypothetical protein
+AAPNKGAA_00812	gene
+AAPNKGAA_00813	CDS	hypothetical protein
+AAPNKGAA_00813	gene
+AAPNKGAA_00814	CDS	hypothetical protein
+AAPNKGAA_00814	gene
+AAPNKGAA_00815	CDS	nikB_1	Nickel transport system permease protein NikB
+AAPNKGAA_00815	gene	nikB_1
+AAPNKGAA_00816	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+AAPNKGAA_00816	gene	gsiD_1
+AAPNKGAA_00817	CDS	ddpD	putative D,D-dipeptide transport ATP-binding protein DdpD
+AAPNKGAA_00817	gene	ddpD
+AAPNKGAA_00818	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+AAPNKGAA_00818	gene	oppF_1
+AAPNKGAA_00819	CDS	fcuA_1	Ferrichrome receptor FcuA
+AAPNKGAA_00819	gene	fcuA_1
+AAPNKGAA_00820	CDS	fcuA_2	Ferrichrome receptor FcuA
+AAPNKGAA_00820	gene	fcuA_2
+AAPNKGAA_00821	CDS	hmuU_2	Hemin transport system permease protein HmuU
+AAPNKGAA_00821	gene	hmuU_2
+AAPNKGAA_00822	CDS	fecE	Fe(3+) dicitrate transport ATP-binding protein FecE
+AAPNKGAA_00822	gene	fecE
+AAPNKGAA_00823	CDS	hmuU_3	Hemin transport system permease protein HmuU
+AAPNKGAA_00823	gene	hmuU_3
+AAPNKGAA_00824	CDS	yhfQ	Putative ABC transporter substrate-binding lipoprotein YhfQ
+AAPNKGAA_00824	gene	yhfQ
+AAPNKGAA_00825	CDS	fcuA_3	Ferrichrome receptor FcuA
+AAPNKGAA_00825	gene	fcuA_3
+AAPNKGAA_00826	CDS	hypothetical protein
+AAPNKGAA_00826	gene
+AAPNKGAA_00827	CDS	hypothetical protein
+AAPNKGAA_00827	gene
+AAPNKGAA_00828	CDS	hypothetical protein
+AAPNKGAA_00828	gene
+AAPNKGAA_00829	CDS	hypothetical protein
+AAPNKGAA_00829	gene
+AAPNKGAA_00830	CDS	hypothetical protein
+AAPNKGAA_00830	gene
+AAPNKGAA_00831	CDS	hypothetical protein
+AAPNKGAA_00831	gene
+AAPNKGAA_00832	CDS	hypothetical protein
+AAPNKGAA_00832	gene
+AAPNKGAA_00833	CDS	hypothetical protein
+AAPNKGAA_00833	gene
+AAPNKGAA_00834	CDS	hypothetical protein
+AAPNKGAA_00834	gene
+AAPNKGAA_00835	CDS	hypothetical protein
+AAPNKGAA_00835	gene
+AAPNKGAA_00836	CDS	rhsA_2	3.1.-.-	putative deoxyribonuclease RhsA
+AAPNKGAA_00836	gene	rhsA_2
+AAPNKGAA_00837	CDS	hypothetical protein
+AAPNKGAA_00837	gene
+AAPNKGAA_00838	CDS	hypothetical protein
+AAPNKGAA_00838	gene
+AAPNKGAA_00839	CDS	hypothetical protein
+AAPNKGAA_00839	gene
+AAPNKGAA_00840	CDS	hypothetical protein
+AAPNKGAA_00840	gene
+AAPNKGAA_00841	CDS	hypothetical protein
+AAPNKGAA_00841	gene
+AAPNKGAA_00842	CDS	hypothetical protein
+AAPNKGAA_00842	gene
+AAPNKGAA_00843	CDS	hypothetical protein
+AAPNKGAA_00843	gene
+AAPNKGAA_00844	CDS	hypothetical protein
+AAPNKGAA_00844	gene
+AAPNKGAA_00845	CDS	hypothetical protein
+AAPNKGAA_00845	gene
+AAPNKGAA_00846	CDS	hypothetical protein
+AAPNKGAA_00846	gene
+AAPNKGAA_00847	CDS	hypothetical protein
+AAPNKGAA_00847	gene
+AAPNKGAA_00848	CDS	hypothetical protein
+AAPNKGAA_00848	gene
+AAPNKGAA_00849	CDS	hypothetical protein
+AAPNKGAA_00849	gene
+AAPNKGAA_00850	CDS	tmk	2.7.4.9	Thymidylate kinase
+AAPNKGAA_00850	gene	tmk
+AAPNKGAA_00851	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+AAPNKGAA_00851	gene	pth
+AAPNKGAA_00852	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+AAPNKGAA_00852	gene	prs
+AAPNKGAA_00853	CDS	glmU	Bifunctional protein GlmU
+AAPNKGAA_00853	gene	glmU
+AAPNKGAA_00854	CDS	yocH_1	Cell wall-binding protein YocH
+AAPNKGAA_00854	gene	yocH_1
+AAPNKGAA_00855	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+AAPNKGAA_00855	gene	trpS
+AAPNKGAA_00856	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+AAPNKGAA_00856	gene	glmS
+AAPNKGAA_00857	CDS	hypothetical protein
+AAPNKGAA_00857	gene
+AAPNKGAA_00858	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+AAPNKGAA_00858	gene	sppA
+AAPNKGAA_00859	tRNA	tRNA-Glu(ctc)
+AAPNKGAA_00859	gene
+AAPNKGAA_00860	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+AAPNKGAA_00860	gene	coaX
+AAPNKGAA_00861	CDS	bioY_1	Biotin transporter BioY
+AAPNKGAA_00861	gene	bioY_1
+AAPNKGAA_00862	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+AAPNKGAA_00862	gene	birA
+AAPNKGAA_00863	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+AAPNKGAA_00863	gene	clpY
+AAPNKGAA_00864	CDS	exbB_2	Biopolymer transport protein ExbB
+AAPNKGAA_00864	gene	exbB_2
+AAPNKGAA_00865	CDS	exbD_2	Biopolymer transport protein ExbD
+AAPNKGAA_00865	gene	exbD_2
+AAPNKGAA_00866	CDS	hypothetical protein
+AAPNKGAA_00866	gene
+AAPNKGAA_00867	CDS	efeU	Ferrous iron permease EfeU
+AAPNKGAA_00867	gene	efeU
+AAPNKGAA_00868	CDS	tpd	34 kDa membrane antigen
+AAPNKGAA_00868	gene	tpd
+AAPNKGAA_00869	CDS	hypothetical protein
+AAPNKGAA_00869	gene
+AAPNKGAA_00870	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+AAPNKGAA_00870	gene	macB_2
+AAPNKGAA_00871	CDS	macB_3	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+AAPNKGAA_00871	gene	macB_3
+AAPNKGAA_00872	CDS	yknY_2	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+AAPNKGAA_00872	gene	yknY_2
+AAPNKGAA_00873	CDS	hypothetical protein
+AAPNKGAA_00873	gene
+AAPNKGAA_00874	CDS	hypothetical protein
+AAPNKGAA_00874	gene
+AAPNKGAA_00875	CDS	hypothetical protein
+AAPNKGAA_00875	gene
+AAPNKGAA_00876	CDS	hypothetical protein
+AAPNKGAA_00876	gene
+AAPNKGAA_00877	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+AAPNKGAA_00877	gene	ftnA
+AAPNKGAA_00878	CDS	der	GTPase Der
+AAPNKGAA_00878	gene	der
+AAPNKGAA_00879	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+AAPNKGAA_00879	gene	plsY
+AAPNKGAA_00880	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+AAPNKGAA_00880	gene	csoR_1
+AAPNKGAA_00881	CDS	rnhB	3.1.26.4	Ribonuclease HII
+AAPNKGAA_00881	gene	rnhB
+AAPNKGAA_00882	CDS	rbgA	Ribosome biogenesis GTPase A
+AAPNKGAA_00882	gene	rbgA
+AAPNKGAA_00883	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+AAPNKGAA_00883	gene	pitA
+AAPNKGAA_00884	CDS	hypothetical protein
+AAPNKGAA_00884	gene
+AAPNKGAA_00885	CDS	rbr	Rubrerythrin
+AAPNKGAA_00885	gene	rbr
+AAPNKGAA_00886	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+AAPNKGAA_00886	gene	fpgS
+AAPNKGAA_00887	CDS	valS	6.1.1.9	Valine--tRNA ligase
+AAPNKGAA_00887	gene	valS
+AAPNKGAA_00888	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+AAPNKGAA_00888	gene	ydjZ_1
+AAPNKGAA_00889	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+AAPNKGAA_00889	gene	btuR
+AAPNKGAA_00890	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+AAPNKGAA_00890	gene	menI
+AAPNKGAA_00891	CDS	rnc	3.1.26.3	Ribonuclease 3
+AAPNKGAA_00891	gene	rnc
+AAPNKGAA_00892	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+AAPNKGAA_00892	gene	fabF
+AAPNKGAA_00893	CDS	acpP	Acyl carrier protein
+AAPNKGAA_00893	gene	acpP
+AAPNKGAA_00894	CDS	hypothetical protein
+AAPNKGAA_00894	gene
+AAPNKGAA_00895	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+AAPNKGAA_00895	gene	csoR_2
+AAPNKGAA_00896	CDS	hypothetical protein
+AAPNKGAA_00896	gene
+AAPNKGAA_00897	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+AAPNKGAA_00897	gene	bcp
+AAPNKGAA_00898	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+AAPNKGAA_00898	gene	potA_1
+AAPNKGAA_00899	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+AAPNKGAA_00899	gene	ydcU
+AAPNKGAA_00900	CDS	futA1_1	Iron uptake protein A1
+AAPNKGAA_00900	gene	futA1_1
+AAPNKGAA_00901	CDS	pbpF_2	Penicillin-binding protein 1F
+AAPNKGAA_00901	gene	pbpF_2
+AAPNKGAA_00902	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+AAPNKGAA_00902	gene	nrdD
+AAPNKGAA_00903	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+AAPNKGAA_00903	gene	nrdG
+AAPNKGAA_00904	CDS	hypothetical protein
+AAPNKGAA_00904	gene
+AAPNKGAA_00905	CDS	btuB_2	Vitamin B12 transporter BtuB
+AAPNKGAA_00905	gene	btuB_2
+AAPNKGAA_00906	CDS	cas6f	3.1.-.-	CRISPR-associated endonuclease Cas6/Csy4
+AAPNKGAA_00906	gene	cas6f
+AAPNKGAA_00907	CDS	csy3	CRISPR-associated protein Csy3
+AAPNKGAA_00907	gene	csy3
+AAPNKGAA_00908	CDS	csy2	CRISPR-associated protein Csy2
+AAPNKGAA_00908	gene	csy2
+AAPNKGAA_00909	CDS	csy1	CRISPR-associated protein Csy1
+AAPNKGAA_00909	gene	csy1
+AAPNKGAA_00910	CDS	cas3	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+AAPNKGAA_00910	gene	cas3
+AAPNKGAA_00911	CDS	cas1	3.1.-.-	CRISPR-associated endonuclease Cas1
+AAPNKGAA_00911	gene	cas1
+AAPNKGAA_00912	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+AAPNKGAA_00912	gene	phoR_1
+AAPNKGAA_00913	CDS	tcrA	Transcriptional regulatory protein TcrA
+AAPNKGAA_00913	gene	tcrA
+AAPNKGAA_00914	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+AAPNKGAA_00914	gene	ywaC
+AAPNKGAA_00915	CDS	hypothetical protein
+AAPNKGAA_00915	gene
+AAPNKGAA_00916	CDS	hypothetical protein
+AAPNKGAA_00916	gene
+AAPNKGAA_00917	CDS	eptC_3	2.7.-.-	Phosphoethanolamine transferase EptC
+AAPNKGAA_00917	gene	eptC_3
+AAPNKGAA_00918	CDS	hypothetical protein
+AAPNKGAA_00918	gene
+AAPNKGAA_00919	CDS	hypothetical protein
+AAPNKGAA_00919	gene
+AAPNKGAA_00920	CDS	hypothetical protein
+AAPNKGAA_00920	gene
+AAPNKGAA_00921	CDS	spsI	Bifunctional IPC transferase and DIPP synthase
+AAPNKGAA_00921	gene	spsI
+AAPNKGAA_00922	CDS	hypothetical protein
+AAPNKGAA_00922	gene
+AAPNKGAA_00923	CDS	epsH_2	2.4.-.-	Putative glycosyltransferase EpsH
+AAPNKGAA_00923	gene	epsH_2
+AAPNKGAA_00924	CDS	hypothetical protein
+AAPNKGAA_00924	gene
+AAPNKGAA_00925	CDS	hypothetical protein
+AAPNKGAA_00925	gene
+AAPNKGAA_00926	CDS	hypothetical protein
+AAPNKGAA_00926	gene
+AAPNKGAA_00927	CDS	hypothetical protein
+AAPNKGAA_00927	gene
+AAPNKGAA_00928	CDS	hypothetical protein
+AAPNKGAA_00928	gene
+AAPNKGAA_00929	CDS	hypothetical protein
+AAPNKGAA_00929	gene
+AAPNKGAA_00930	CDS	hypothetical protein
+AAPNKGAA_00930	gene
+AAPNKGAA_00931	CDS	hypothetical protein
+AAPNKGAA_00931	gene
+AAPNKGAA_00932	CDS	hypothetical protein
+AAPNKGAA_00932	gene
+AAPNKGAA_00933	CDS	hypothetical protein
+AAPNKGAA_00933	gene
+AAPNKGAA_00934	CDS	2.4.-.-	putative glycosyltransferase
+AAPNKGAA_00934	gene
+AAPNKGAA_00935	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+AAPNKGAA_00935	gene	mtnW
+AAPNKGAA_00936	CDS	hypothetical protein
+AAPNKGAA_00936	gene
+AAPNKGAA_00937	CDS	engB	putative GTP-binding protein EngB
+AAPNKGAA_00937	gene	engB
+AAPNKGAA_00938	CDS	lon1	3.4.21.53	Lon protease 1
+AAPNKGAA_00938	gene	lon1
+AAPNKGAA_00939	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+AAPNKGAA_00939	gene	clpX
+AAPNKGAA_00940	CDS	clpP_1	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+AAPNKGAA_00940	gene	clpP_1
+AAPNKGAA_00941	CDS	tig	5.2.1.8	Trigger factor
+AAPNKGAA_00941	gene	tig
+AAPNKGAA_00942	CDS	hypothetical protein
+AAPNKGAA_00942	gene
+AAPNKGAA_00943	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+AAPNKGAA_00943	gene	ldhB_1
+AAPNKGAA_00944	CDS	cynR_1	HTH-type transcriptional regulator CynR
+AAPNKGAA_00944	gene	cynR_1
+AAPNKGAA_00945	CDS	hypothetical protein
+AAPNKGAA_00945	gene
+AAPNKGAA_00946	CDS	hypothetical protein
+AAPNKGAA_00946	gene
+AAPNKGAA_00947	CDS	putative ABC transporter permease protein
+AAPNKGAA_00947	gene
+AAPNKGAA_00948	CDS	putative ABC transporter ATP-binding protein
+AAPNKGAA_00948	gene
+AAPNKGAA_00949	CDS	fcuA_4	Ferrichrome receptor FcuA
+AAPNKGAA_00949	gene	fcuA_4
+AAPNKGAA_00950	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+AAPNKGAA_00950	gene	cfiB
+AAPNKGAA_00951	CDS	prn_2	Pertactin autotransporter
+AAPNKGAA_00951	gene	prn_2
+AAPNKGAA_00952	CDS	hypothetical protein
+AAPNKGAA_00952	gene
+AAPNKGAA_00953	CDS	hypothetical protein
+AAPNKGAA_00953	gene
+AAPNKGAA_00954	CDS	hypothetical protein
+AAPNKGAA_00954	gene
+AAPNKGAA_00955	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+AAPNKGAA_00955	gene	polC_3
+AAPNKGAA_00956	CDS	hypothetical protein
+AAPNKGAA_00956	gene
+AAPNKGAA_00957	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+AAPNKGAA_00957	gene	ybiH
+AAPNKGAA_00958	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+AAPNKGAA_00958	gene	hadI
+AAPNKGAA_00959	CDS	hypothetical protein
+AAPNKGAA_00959	gene
+AAPNKGAA_00960	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+AAPNKGAA_00960	gene	fas6
+AAPNKGAA_00961	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+AAPNKGAA_00961	gene	rplGB
+AAPNKGAA_00962	CDS	rpsL	30S ribosomal protein S12
+AAPNKGAA_00962	gene	rpsL
+AAPNKGAA_00963	CDS	rpsG	30S ribosomal protein S7
+AAPNKGAA_00963	gene	rpsG
+AAPNKGAA_00964	CDS	fusA	Elongation factor G
+AAPNKGAA_00964	gene	fusA
+AAPNKGAA_00965	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+AAPNKGAA_00965	gene	thiE
+AAPNKGAA_00966	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+AAPNKGAA_00966	gene	thiM
+AAPNKGAA_00967	CDS	trxA_2	Thioredoxin
+AAPNKGAA_00967	gene	trxA_2
+AAPNKGAA_00968	tmRNA	ssrA	transfer-messenger RNA, SsrA
+AAPNKGAA_00968	gene	ssrA
+AAPNKGAA_00969	CDS	3.4.11.-	putative aminopeptidase
+AAPNKGAA_00969	gene
+AAPNKGAA_00970	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+AAPNKGAA_00970	gene	rluD_1
+AAPNKGAA_00971	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+AAPNKGAA_00971	gene	lspA
+AAPNKGAA_00972	CDS	yocH_2	Cell wall-binding protein YocH
+AAPNKGAA_00972	gene	yocH_2
+AAPNKGAA_00973	CDS	ppk	2.7.4.1	Polyphosphate kinase
+AAPNKGAA_00973	gene	ppk
+AAPNKGAA_00974	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+AAPNKGAA_00974	gene	gppA
+AAPNKGAA_00975	CDS	hypothetical protein
+AAPNKGAA_00975	gene
+AAPNKGAA_00976	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+AAPNKGAA_00976	gene	oppD_2
+AAPNKGAA_00977	CDS	nikA	Nickel-binding periplasmic protein
+AAPNKGAA_00977	gene	nikA
+AAPNKGAA_00978	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+AAPNKGAA_00978	gene	ddpC
+AAPNKGAA_00979	CDS	nikB_2	Nickel transport system permease protein NikB
+AAPNKGAA_00979	gene	nikB_2
+AAPNKGAA_00980	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+AAPNKGAA_00980	gene	yqfL
+AAPNKGAA_00981	CDS	ccpN	Transcriptional repressor CcpN
+AAPNKGAA_00981	gene	ccpN
+AAPNKGAA_00982	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+AAPNKGAA_00982	gene	ppsA
+AAPNKGAA_00983	CDS	putative transporter
+AAPNKGAA_00983	gene
+AAPNKGAA_00984	tRNA	tRNA-Gln(ttg)
+AAPNKGAA_00984	gene
+AAPNKGAA_00985	tRNA	tRNA-His(gtg)
+AAPNKGAA_00985	gene
+AAPNKGAA_00986	tRNA	tRNA-Met(cat)
+AAPNKGAA_00986	gene
+AAPNKGAA_00987	tRNA	tRNA-Thr(ggt)
+AAPNKGAA_00987	gene
+AAPNKGAA_00988	tRNA	tRNA-Met(cat)
+AAPNKGAA_00988	gene
+AAPNKGAA_00989	tRNA	tRNA-Tyr(gta)
+AAPNKGAA_00989	gene
+AAPNKGAA_00990	tRNA	tRNA-Thr(tgt)
+AAPNKGAA_00990	gene
+AAPNKGAA_00991	CDS	hypothetical protein
+AAPNKGAA_00991	gene
+AAPNKGAA_00992	CDS	hypothetical protein
+AAPNKGAA_00992	gene
+AAPNKGAA_00993	CDS	whiA	Putative sporulation transcription regulator WhiA
+AAPNKGAA_00993	gene	whiA
+AAPNKGAA_00994	CDS	Gluconeogenesis factor
+AAPNKGAA_00994	gene
+AAPNKGAA_00995	CDS	yvcJ	Nucleotide-binding protein YvcJ
+AAPNKGAA_00995	gene	yvcJ
+AAPNKGAA_00996	CDS	yidA_2	3.1.3.23	Sugar phosphatase YidA
+AAPNKGAA_00996	gene	yidA_2
+AAPNKGAA_00997	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+AAPNKGAA_00997	gene	truA_2
+AAPNKGAA_00998	CDS	hypothetical protein
+AAPNKGAA_00998	gene
+AAPNKGAA_00999	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+AAPNKGAA_00999	gene	apeB
+AAPNKGAA_01000	CDS	S-adenosyl-L-methionine-binding protein
+AAPNKGAA_01000	gene
+AAPNKGAA_01001	CDS	hypothetical protein
+AAPNKGAA_01001	gene
+AAPNKGAA_01002	CDS	hypothetical protein
+AAPNKGAA_01002	gene
+AAPNKGAA_01003	CDS	hypothetical protein
+AAPNKGAA_01003	gene
+AAPNKGAA_01004	CDS	hypothetical protein
+AAPNKGAA_01004	gene
+AAPNKGAA_01005	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+AAPNKGAA_01005	gene
+AAPNKGAA_01006	CDS	hypothetical protein
+AAPNKGAA_01006	gene
+AAPNKGAA_01007	CDS	hypothetical protein
+AAPNKGAA_01007	gene
+AAPNKGAA_01008	CDS	lptD_2	LPS-assembly protein LptD
+AAPNKGAA_01008	gene	lptD_2
+AAPNKGAA_01009	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+AAPNKGAA_01009	gene	pgi
+AAPNKGAA_01010	CDS	hypothetical protein
+AAPNKGAA_01010	gene
+AAPNKGAA_01011	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+AAPNKGAA_01011	gene	pilQ
+AAPNKGAA_01012	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+AAPNKGAA_01012	gene	yheS
+AAPNKGAA_01013	CDS	hypothetical protein
+AAPNKGAA_01013	gene
+AAPNKGAA_01014	CDS	hypothetical protein
+AAPNKGAA_01014	gene
+AAPNKGAA_01015	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+AAPNKGAA_01015	gene	nnr
+AAPNKGAA_01016	CDS	comEC_2	ComE operon protein 3
+AAPNKGAA_01016	gene	comEC_2
+AAPNKGAA_01017	CDS	hypothetical protein
+AAPNKGAA_01017	gene
+AAPNKGAA_01018	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+AAPNKGAA_01018	gene	ddh
+AAPNKGAA_01019	tRNA	tRNA-Ser(gct)
+AAPNKGAA_01019	gene
+AAPNKGAA_01020	CDS	hypothetical protein
+AAPNKGAA_01020	gene
+AAPNKGAA_01021	CDS	hypothetical protein
+AAPNKGAA_01021	gene
+AAPNKGAA_01022	CDS	hypothetical protein
+AAPNKGAA_01022	gene
+AAPNKGAA_01023	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+AAPNKGAA_01023	gene	pyrE_2
+AAPNKGAA_01024	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+AAPNKGAA_01024	gene	guaA
+AAPNKGAA_01025	CDS	hypothetical protein
+AAPNKGAA_01025	gene
+AAPNKGAA_01026	CDS	hypothetical protein
+AAPNKGAA_01026	gene
+AAPNKGAA_01027	CDS	por_1	1.2.7.1	Pyruvate synthase
+AAPNKGAA_01027	gene	por_1
+AAPNKGAA_01028	CDS	gltC_2	HTH-type transcriptional regulator GltC
+AAPNKGAA_01028	gene	gltC_2
+AAPNKGAA_01029	CDS	hypothetical protein
+AAPNKGAA_01029	gene
+AAPNKGAA_01030	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+AAPNKGAA_01030	gene	cdaA
+AAPNKGAA_01031	CDS	cdaR	CdaA regulatory protein CdaR
+AAPNKGAA_01031	gene	cdaR
+AAPNKGAA_01032	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+AAPNKGAA_01032	gene	glmM
+AAPNKGAA_01033	CDS	hypothetical protein
+AAPNKGAA_01033	gene
+AAPNKGAA_01034	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+AAPNKGAA_01034	gene	nfrA1
+AAPNKGAA_01035	CDS	yabJ_1	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+AAPNKGAA_01035	gene	yabJ_1
+AAPNKGAA_01036	CDS	hypothetical protein
+AAPNKGAA_01036	gene
+AAPNKGAA_01037	CDS	hypothetical protein
+AAPNKGAA_01037	gene
+AAPNKGAA_01038	CDS	hypothetical protein
+AAPNKGAA_01038	gene
+AAPNKGAA_01039	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+AAPNKGAA_01039	gene	trmL
+AAPNKGAA_01040	CDS	hypothetical protein
+AAPNKGAA_01040	gene
+AAPNKGAA_01041	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+AAPNKGAA_01041	gene	murB_2
+AAPNKGAA_01042	CDS	groS	10 kDa chaperonin
+AAPNKGAA_01042	gene	groS
+AAPNKGAA_01043	CDS	groL	60 kDa chaperonin
+AAPNKGAA_01043	gene	groL
+AAPNKGAA_01044	CDS	hypothetical protein
+AAPNKGAA_01044	gene
+AAPNKGAA_01045	CDS	hypothetical protein
+AAPNKGAA_01045	gene
+AAPNKGAA_01046	CDS	hypothetical protein
+AAPNKGAA_01046	gene
+AAPNKGAA_01047	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+AAPNKGAA_01047	gene	cobT_1
+AAPNKGAA_01048	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+AAPNKGAA_01048	gene	cobT_2
+AAPNKGAA_01049	CDS	hypothetical protein
+AAPNKGAA_01049	gene
+AAPNKGAA_01050	tRNA	tRNA-Gly(gcc)
+AAPNKGAA_01050	gene
+AAPNKGAA_01051	tRNA	tRNA-Asn(gtt)
+AAPNKGAA_01051	gene
+AAPNKGAA_01052	tRNA	tRNA-Gln(ctg)
+AAPNKGAA_01052	gene
+AAPNKGAA_01053	tRNA	tRNA-Lys(ttt)
+AAPNKGAA_01053	gene
+AAPNKGAA_01054	tRNA	tRNA-Glu(ttc)
+AAPNKGAA_01054	gene
+AAPNKGAA_01055	tRNA	tRNA-Val(tac)
+AAPNKGAA_01055	gene
+AAPNKGAA_01056	tRNA	tRNA-Asp(gtc)
+AAPNKGAA_01056	gene
+AAPNKGAA_01057	tRNA	tRNA-Phe(gaa)
+AAPNKGAA_01057	gene
+AAPNKGAA_01058	tRNA	tRNA-Leu(gag)
+AAPNKGAA_01058	gene
+AAPNKGAA_01059	tRNA	tRNA-Leu(cag)
+AAPNKGAA_01059	gene
+AAPNKGAA_01060	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+AAPNKGAA_01060	gene	dfx
+AAPNKGAA_01061	CDS	rd	1.-.-.-	Rubredoxin
+AAPNKGAA_01061	gene	rd
+AAPNKGAA_01062	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+AAPNKGAA_01062	gene	rpoB
+AAPNKGAA_01063	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+AAPNKGAA_01063	gene	rpoC
+AAPNKGAA_01064	CDS	hypothetical protein
+AAPNKGAA_01064	gene
+AAPNKGAA_01065	CDS	hypothetical protein
+AAPNKGAA_01065	gene
+AAPNKGAA_01066	CDS	slpA_3	S-layer protein SlpA
+AAPNKGAA_01066	gene	slpA_3
+AAPNKGAA_01067	CDS	slpA_4	S-layer protein SlpA
+AAPNKGAA_01067	gene	slpA_4
+AAPNKGAA_01068	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+AAPNKGAA_01068	gene	guaB_3
+AAPNKGAA_01069	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+AAPNKGAA_01069	gene	livH
+AAPNKGAA_01070	CDS	hypothetical protein
+AAPNKGAA_01070	gene
+AAPNKGAA_01071	CDS	opuBA_1	Choline transport ATP-binding protein OpuBA
+AAPNKGAA_01071	gene	opuBA_1
+AAPNKGAA_01072	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+AAPNKGAA_01072	gene	livF
+AAPNKGAA_01073	CDS	hypothetical protein
+AAPNKGAA_01073	gene
+AAPNKGAA_01074	CDS	hypothetical protein
+AAPNKGAA_01074	gene
+AAPNKGAA_01075	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+AAPNKGAA_01075	gene	metQ_1
+AAPNKGAA_01076	CDS	ideR	Iron-dependent repressor IdeR
+AAPNKGAA_01076	gene	ideR
+AAPNKGAA_01077	CDS	alsT_1	Amino-acid carrier protein AlsT
+AAPNKGAA_01077	gene	alsT_1
+AAPNKGAA_01078	CDS	hypothetical protein
+AAPNKGAA_01078	gene
+AAPNKGAA_01079	CDS	alsT_2	Amino-acid carrier protein AlsT
+AAPNKGAA_01079	gene	alsT_2
+AAPNKGAA_01080	CDS	alsT_3	Amino-acid carrier protein AlsT
+AAPNKGAA_01080	gene	alsT_3
+AAPNKGAA_01081	CDS	hypothetical protein
+AAPNKGAA_01081	gene
+AAPNKGAA_01082	CDS	hypothetical protein
+AAPNKGAA_01082	gene
+AAPNKGAA_01083	CDS	fliU	Flagellar biosynthetic protein FliU
+AAPNKGAA_01083	gene	fliU
+AAPNKGAA_01084	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+AAPNKGAA_01084	gene	yfkJ
+AAPNKGAA_01085	CDS	hypothetical protein
+AAPNKGAA_01085	gene
+AAPNKGAA_01086	CDS	hypothetical protein
+AAPNKGAA_01086	gene
+AAPNKGAA_01087	CDS	gspE	Putative type II secretion system protein E
+AAPNKGAA_01087	gene	gspE
+AAPNKGAA_01088	CDS	pilT	Twitching mobility protein
+AAPNKGAA_01088	gene	pilT
+AAPNKGAA_01089	CDS	gspF	Putative type II secretion system protein F
+AAPNKGAA_01089	gene	gspF
+AAPNKGAA_01090	CDS	pccB	6.4.1.3	Propionyl-CoA carboxylase beta chain
+AAPNKGAA_01090	gene	pccB
+AAPNKGAA_01091	CDS	hypothetical protein
+AAPNKGAA_01091	gene
+AAPNKGAA_01092	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+AAPNKGAA_01092	gene	gcdC
+AAPNKGAA_01093	CDS	mutB_1	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+AAPNKGAA_01093	gene	mutB_1
+AAPNKGAA_01094	CDS	scpA_1	5.4.99.2	Methylmalonyl-CoA mutase
+AAPNKGAA_01094	gene	scpA_1
+AAPNKGAA_01095	CDS	mutB_2	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+AAPNKGAA_01095	gene	mutB_2
+AAPNKGAA_01096	CDS	argK	3.6.5.-	GTPase ArgK
+AAPNKGAA_01096	gene	argK
+AAPNKGAA_01097	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+AAPNKGAA_01097	gene	dgt
+AAPNKGAA_01098	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+AAPNKGAA_01098	gene	menH
+AAPNKGAA_01099	CDS	tetA	Tetracycline resistance protein, class B
+AAPNKGAA_01099	gene	tetA
+AAPNKGAA_01100	CDS	hypothetical protein
+AAPNKGAA_01100	gene
+AAPNKGAA_01101	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+AAPNKGAA_01101	gene	aldA
+AAPNKGAA_01102	CDS	hypothetical protein
+AAPNKGAA_01102	gene
+AAPNKGAA_01103	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+AAPNKGAA_01103	gene	tatD
+AAPNKGAA_01104	CDS	hypothetical protein
+AAPNKGAA_01104	gene
+AAPNKGAA_01105	CDS	hypothetical protein
+AAPNKGAA_01105	gene
+AAPNKGAA_01106	tRNA	tRNA-Cys(gca)
+AAPNKGAA_01106	gene
+AAPNKGAA_01107	CDS	ansB	3.5.1.1	L-asparaginase 2
+AAPNKGAA_01107	gene	ansB
+AAPNKGAA_01108	CDS	Leu/Ile/Val-binding protein 
+AAPNKGAA_01108	gene
+AAPNKGAA_01109	CDS	hypothetical protein
+AAPNKGAA_01109	gene
+AAPNKGAA_01110	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+AAPNKGAA_01110	gene	tag
+AAPNKGAA_01111	CDS	hypothetical protein
+AAPNKGAA_01111	gene
+AAPNKGAA_01112	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+AAPNKGAA_01112	gene	mnmA
+AAPNKGAA_01113	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+AAPNKGAA_01113	gene	fabM
+AAPNKGAA_01114	CDS	hypothetical protein
+AAPNKGAA_01114	gene
+AAPNKGAA_01115	CDS	hypothetical protein
+AAPNKGAA_01115	gene
+AAPNKGAA_01116	CDS	mdtN	Multidrug resistance protein MdtN
+AAPNKGAA_01116	gene	mdtN
+AAPNKGAA_01117	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+AAPNKGAA_01117	gene	ybhF
+AAPNKGAA_01118	CDS	ybhS	Inner membrane transport permease YbhS
+AAPNKGAA_01118	gene	ybhS
+AAPNKGAA_01119	CDS	ybhR	Inner membrane transport permease YbhR
+AAPNKGAA_01119	gene	ybhR
+AAPNKGAA_01120	CDS	yttP	putative HTH-type transcriptional regulator YttP
+AAPNKGAA_01120	gene	yttP
+AAPNKGAA_01121	CDS	hypothetical protein
+AAPNKGAA_01121	gene
+AAPNKGAA_01122	CDS	hypothetical protein
+AAPNKGAA_01122	gene
+AAPNKGAA_01123	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+AAPNKGAA_01123	gene	braC
+AAPNKGAA_01124	CDS	hypothetical protein
+AAPNKGAA_01124	gene
+AAPNKGAA_01125	CDS	26 kDa periplasmic immunogenic protein
+AAPNKGAA_01125	gene
+AAPNKGAA_01126	CDS	rpmG2	50S ribosomal protein L33 2
+AAPNKGAA_01126	gene	rpmG2
+AAPNKGAA_01127	CDS	secE	Protein translocase subunit SecE
+AAPNKGAA_01127	gene	secE
+AAPNKGAA_01128	CDS	nusG	Transcription termination/antitermination protein NusG
+AAPNKGAA_01128	gene	nusG
+AAPNKGAA_01129	CDS	rplK	50S ribosomal protein L11
+AAPNKGAA_01129	gene	rplK
+AAPNKGAA_01130	CDS	rplA	50S ribosomal protein L1
+AAPNKGAA_01130	gene	rplA
+AAPNKGAA_01131	CDS	rplJ	50S ribosomal protein L10
+AAPNKGAA_01131	gene	rplJ
+AAPNKGAA_01132	CDS	rplL	50S ribosomal protein L7/L12
+AAPNKGAA_01132	gene	rplL
+AAPNKGAA_01133	CDS	hypothetical protein
+AAPNKGAA_01133	gene
+AAPNKGAA_01134	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+AAPNKGAA_01134	gene	ydcV
+AAPNKGAA_01135	CDS	inhA	4.2.1.103	Isonitrile hydratase
+AAPNKGAA_01135	gene	inhA
+AAPNKGAA_01136	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+AAPNKGAA_01136	gene	potD
+AAPNKGAA_01137	CDS	hypothetical protein
+AAPNKGAA_01137	gene
+AAPNKGAA_01138	CDS	btuB_3	Vitamin B12 transporter BtuB
+AAPNKGAA_01138	gene	btuB_3
+AAPNKGAA_01139	CDS	hypothetical protein
+AAPNKGAA_01139	gene
+AAPNKGAA_01140	CDS	uraA	Uracil permease
+AAPNKGAA_01140	gene	uraA
+AAPNKGAA_01141	CDS	bioY_2	Biotin transporter BioY
+AAPNKGAA_01141	gene	bioY_2
+AAPNKGAA_01142	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+AAPNKGAA_01142	gene	sodA
+AAPNKGAA_01143	tRNA	tRNA-Thr(cgt)
+AAPNKGAA_01143	gene
+AAPNKGAA_01144	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+AAPNKGAA_01144	gene	ydfG
+AAPNKGAA_01145	CDS	yrrB	TPR repeat-containing protein YrrB
+AAPNKGAA_01145	gene	yrrB
+AAPNKGAA_01146	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+AAPNKGAA_01146	gene	patB
+AAPNKGAA_01147	CDS	hypothetical protein
+AAPNKGAA_01147	gene
+AAPNKGAA_01148	CDS	glnH	ABC transporter glutamine-binding protein GlnH
+AAPNKGAA_01148	gene	glnH
+AAPNKGAA_01149	CDS	glnQ_3	Glutamine transport ATP-binding protein GlnQ
+AAPNKGAA_01149	gene	glnQ_3
+AAPNKGAA_01150	CDS	glnP_3	Glutamine transport system permease protein GlnP
+AAPNKGAA_01150	gene	glnP_3
+AAPNKGAA_01151	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+AAPNKGAA_01151	gene	glnM
+AAPNKGAA_01152	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+AAPNKGAA_01152	gene	nfrA2
+AAPNKGAA_01153	CDS	yadA	Adhesin YadA
+AAPNKGAA_01153	gene	yadA
+AAPNKGAA_01154	CDS	hypothetical protein
+AAPNKGAA_01154	gene
+AAPNKGAA_01155	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+AAPNKGAA_01155	gene	pbuO
+AAPNKGAA_01156	CDS	hypothetical protein
+AAPNKGAA_01156	gene
+AAPNKGAA_01157	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+AAPNKGAA_01157	gene	mnmE
+AAPNKGAA_01158	CDS	udp	2.4.2.3	Uridine phosphorylase
+AAPNKGAA_01158	gene	udp
+AAPNKGAA_01159	CDS	perR_2	Transcriptional regulator PerR
+AAPNKGAA_01159	gene	perR_2
+AAPNKGAA_01160	CDS	hypothetical protein
+AAPNKGAA_01160	gene
+AAPNKGAA_01161	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+AAPNKGAA_01161	gene	znuA
+AAPNKGAA_01162	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+AAPNKGAA_01162	gene	znuC_1
+AAPNKGAA_01163	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+AAPNKGAA_01163	gene	znuB
+AAPNKGAA_01164	CDS	hypothetical protein
+AAPNKGAA_01164	gene
+AAPNKGAA_01165	CDS	btuB_4	Vitamin B12 transporter BtuB
+AAPNKGAA_01165	gene	btuB_4
+AAPNKGAA_01166	CDS	hypothetical protein
+AAPNKGAA_01166	gene
+AAPNKGAA_01167	CDS	hypothetical protein
+AAPNKGAA_01167	gene
+AAPNKGAA_01168	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+AAPNKGAA_01168	gene	mutY
+AAPNKGAA_01169	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+AAPNKGAA_01169	gene	mutX
+AAPNKGAA_01170	CDS	hypothetical protein
+AAPNKGAA_01170	gene
+AAPNKGAA_01171	CDS	hypothetical protein
+AAPNKGAA_01171	gene
+AAPNKGAA_01172	CDS	hypothetical protein
+AAPNKGAA_01172	gene
+AAPNKGAA_01173	CDS	hypothetical protein
+AAPNKGAA_01173	gene
+AAPNKGAA_01174	CDS	hypothetical protein
+AAPNKGAA_01174	gene
+AAPNKGAA_01175	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+AAPNKGAA_01175	gene	bcrC
+AAPNKGAA_01176	CDS	hypothetical protein
+AAPNKGAA_01176	gene
+AAPNKGAA_01177	CDS	hypothetical protein
+AAPNKGAA_01177	gene
+AAPNKGAA_01178	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+AAPNKGAA_01178	gene	oppF_2
+AAPNKGAA_01179	CDS	hypothetical protein
+AAPNKGAA_01179	gene
+AAPNKGAA_01180	CDS	hypothetical protein
+AAPNKGAA_01180	gene
+AAPNKGAA_01181	CDS	trxB	1.8.1.9	Thioredoxin reductase
+AAPNKGAA_01181	gene	trxB
+AAPNKGAA_01182	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+AAPNKGAA_01182	gene	ahpC
+AAPNKGAA_01183	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+AAPNKGAA_01183	gene	addB
+AAPNKGAA_01184	CDS	hypothetical protein
+AAPNKGAA_01184	gene
+AAPNKGAA_01185	CDS	hypothetical protein
+AAPNKGAA_01185	gene
+AAPNKGAA_01186	CDS	hypothetical protein
+AAPNKGAA_01186	gene
+AAPNKGAA_01187	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+AAPNKGAA_01187	gene	polC_4
+AAPNKGAA_01188	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+AAPNKGAA_01188	gene	glyQ
+AAPNKGAA_01189	CDS	hypothetical protein
+AAPNKGAA_01189	gene
+AAPNKGAA_01190	CDS	fhuC_1	3.6.3.34	Iron(3+)-hydroxamate import ATP-binding protein FhuC
+AAPNKGAA_01190	gene	fhuC_1
+AAPNKGAA_01191	CDS	cirA_1	Colicin I receptor
+AAPNKGAA_01191	gene	cirA_1
+AAPNKGAA_01192	CDS	hypothetical protein
+AAPNKGAA_01192	gene
+AAPNKGAA_01193	CDS	cirA_2	Colicin I receptor
+AAPNKGAA_01193	gene	cirA_2
+AAPNKGAA_01194	CDS	hypothetical protein
+AAPNKGAA_01194	gene
+AAPNKGAA_01195	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+AAPNKGAA_01195	gene	rebM
+AAPNKGAA_01196	CDS	divIVA	Septum site-determining protein DivIVA
+AAPNKGAA_01196	gene	divIVA
+AAPNKGAA_01197	CDS	hypothetical protein
+AAPNKGAA_01197	gene
+AAPNKGAA_01198	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+AAPNKGAA_01198	gene	proC
+AAPNKGAA_01199	CDS	sepF_1	Cell division protein SepF
+AAPNKGAA_01199	gene	sepF_1
+AAPNKGAA_01200	CDS	sepF_2	Cell division protein SepF
+AAPNKGAA_01200	gene	sepF_2
+AAPNKGAA_01201	CDS	hypothetical protein
+AAPNKGAA_01201	gene
+AAPNKGAA_01202	CDS	epsH_3	2.4.-.-	Putative glycosyltransferase EpsH
+AAPNKGAA_01202	gene	epsH_3
+AAPNKGAA_01203	CDS	hypothetical protein
+AAPNKGAA_01203	gene
+AAPNKGAA_01204	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+AAPNKGAA_01204	gene	clcA
+AAPNKGAA_01205	CDS	hypothetical protein
+AAPNKGAA_01205	gene
+AAPNKGAA_01206	CDS	hypothetical protein
+AAPNKGAA_01206	gene
+AAPNKGAA_01207	CDS	hypothetical protein
+AAPNKGAA_01207	gene
+AAPNKGAA_01208	CDS	hypothetical protein
+AAPNKGAA_01208	gene
+AAPNKGAA_01209	CDS	hypothetical protein
+AAPNKGAA_01209	gene
+AAPNKGAA_01210	CDS	hypothetical protein
+AAPNKGAA_01210	gene
+AAPNKGAA_01211	CDS	hypothetical protein
+AAPNKGAA_01211	gene
+AAPNKGAA_01212	CDS	hypothetical protein
+AAPNKGAA_01212	gene
+AAPNKGAA_01213	CDS	folA	1.5.1.3	Dihydrofolate reductase
+AAPNKGAA_01213	gene	folA
+AAPNKGAA_01214	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+AAPNKGAA_01214	gene	thyA1
+AAPNKGAA_01215	CDS	hypothetical protein
+AAPNKGAA_01215	gene
+AAPNKGAA_01216	CDS	lolD	3.6.3.-	Lipoprotein-releasing system ATP-binding protein LolD
+AAPNKGAA_01216	gene	lolD
+AAPNKGAA_01217	CDS	hypothetical protein
+AAPNKGAA_01217	gene
+AAPNKGAA_01218	CDS	futA1_2	Iron uptake protein A1
+AAPNKGAA_01218	gene	futA1_2
+AAPNKGAA_01219	CDS	hypothetical protein
+AAPNKGAA_01219	gene
+AAPNKGAA_01220	CDS	cirA_3	Colicin I receptor
+AAPNKGAA_01220	gene	cirA_3
+AAPNKGAA_01221	CDS	hypothetical protein
+AAPNKGAA_01221	gene
+AAPNKGAA_01222	CDS	hypothetical protein
+AAPNKGAA_01222	gene
+AAPNKGAA_01223	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+AAPNKGAA_01223	gene	abgB
+AAPNKGAA_01224	CDS	hypothetical protein
+AAPNKGAA_01224	gene
+AAPNKGAA_01225	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+AAPNKGAA_01225	gene	frp
+AAPNKGAA_01226	CDS	orr	5.1.1.12	Ornithine racemase
+AAPNKGAA_01226	gene	orr
+AAPNKGAA_01227	CDS	alsT_4	Amino-acid carrier protein AlsT
+AAPNKGAA_01227	gene	alsT_4
+AAPNKGAA_01228	CDS	yigZ	IMPACT family member YigZ
+AAPNKGAA_01228	gene	yigZ
+AAPNKGAA_01229	CDS	esiB	Secretory immunoglobulin A-binding protein EsiB
+AAPNKGAA_01229	gene	esiB
+AAPNKGAA_01230	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+AAPNKGAA_01230	gene	korB
+AAPNKGAA_01231	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+AAPNKGAA_01231	gene	rsmG
+AAPNKGAA_01232	CDS	hypothetical protein
+AAPNKGAA_01232	gene
+AAPNKGAA_01233	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+AAPNKGAA_01233	gene	proA
+AAPNKGAA_01234	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+AAPNKGAA_01234	gene	brnQ
+AAPNKGAA_01235	CDS	hypothetical protein
+AAPNKGAA_01235	gene
+AAPNKGAA_01236	CDS	hypothetical protein
+AAPNKGAA_01236	gene
+AAPNKGAA_01237	CDS	hypothetical protein
+AAPNKGAA_01237	gene
+AAPNKGAA_01238	CDS	hypothetical protein
+AAPNKGAA_01238	gene
+AAPNKGAA_01239	CDS	hypothetical protein
+AAPNKGAA_01239	gene
+AAPNKGAA_01240	CDS	hypothetical protein
+AAPNKGAA_01240	gene
+AAPNKGAA_01241	CDS	hypothetical protein
+AAPNKGAA_01241	gene
+AAPNKGAA_01242	tRNA	tRNA-Leu(tag)
+AAPNKGAA_01242	gene
+AAPNKGAA_01243	CDS	mscL	Large-conductance mechanosensitive channel
+AAPNKGAA_01243	gene	mscL
+AAPNKGAA_01244	CDS	hypothetical protein
+AAPNKGAA_01244	gene
+AAPNKGAA_01245	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+AAPNKGAA_01245	gene	speE
+AAPNKGAA_01246	CDS	prfC	Peptide chain release factor 3
+AAPNKGAA_01246	gene	prfC
+AAPNKGAA_01247	CDS	hypothetical protein
+AAPNKGAA_01247	gene
+AAPNKGAA_01248	CDS	hypothetical protein
+AAPNKGAA_01248	gene
+AAPNKGAA_01249	CDS	opuBA_2	Choline transport ATP-binding protein OpuBA
+AAPNKGAA_01249	gene	opuBA_2
+AAPNKGAA_01250	CDS	opuCB	Carnitine transport permease protein OpuCB
+AAPNKGAA_01250	gene	opuCB
+AAPNKGAA_01251	CDS	yjmD	1.-.-.-	putative zinc-type alcohol dehydrogenase-like protein YjmD
+AAPNKGAA_01251	gene	yjmD
+AAPNKGAA_01252	CDS	hypothetical protein
+AAPNKGAA_01252	gene
+AAPNKGAA_01253	CDS	hypothetical protein
+AAPNKGAA_01253	gene
+AAPNKGAA_01254	CDS	hypothetical protein
+AAPNKGAA_01254	gene
+AAPNKGAA_01255	CDS	hypothetical protein
+AAPNKGAA_01255	gene
+AAPNKGAA_01256	CDS	hypothetical protein
+AAPNKGAA_01256	gene
+AAPNKGAA_01257	CDS	Oxalate-binding protein
+AAPNKGAA_01257	gene
+AAPNKGAA_01258	CDS	fbiB	6.3.2.31	Coenzyme F420:L-glutamate ligase
+AAPNKGAA_01258	gene	fbiB
+AAPNKGAA_01259	CDS	2.3.1.-	Acetyltransferase
+AAPNKGAA_01259	gene
+AAPNKGAA_01260	CDS	hypothetical protein
+AAPNKGAA_01260	gene
+AAPNKGAA_01261	CDS	hypothetical protein
+AAPNKGAA_01261	gene
+AAPNKGAA_01262	CDS	hypothetical protein
+AAPNKGAA_01262	gene
+AAPNKGAA_01263	CDS	hypothetical protein
+AAPNKGAA_01263	gene
+AAPNKGAA_01264	CDS	hypothetical protein
+AAPNKGAA_01264	gene
+AAPNKGAA_01265	CDS	3.5.1.111	2-oxoglutaramate amidase
+AAPNKGAA_01265	gene
+AAPNKGAA_01266	CDS	argH	4.3.2.1	Argininosuccinate lyase
+AAPNKGAA_01266	gene	argH
+AAPNKGAA_01267	tRNA	tRNA-Arg(cct)
+AAPNKGAA_01267	gene
+AAPNKGAA_01268	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+AAPNKGAA_01268	gene	aroB
+AAPNKGAA_01269	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+AAPNKGAA_01269	gene	tyrA
+AAPNKGAA_01270	CDS	hypothetical protein
+AAPNKGAA_01270	gene
+AAPNKGAA_01271	CDS	hypothetical protein
+AAPNKGAA_01271	gene
+AAPNKGAA_01272	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+AAPNKGAA_01272	gene	mnmG
+AAPNKGAA_01273	CDS	cirA_4	Colicin I receptor
+AAPNKGAA_01273	gene	cirA_4
+AAPNKGAA_01274	CDS	hypothetical protein
+AAPNKGAA_01274	gene
+AAPNKGAA_01275	CDS	cirA_5	Colicin I receptor
+AAPNKGAA_01275	gene	cirA_5
+AAPNKGAA_01276	CDS	btuB_5	Vitamin B12 transporter BtuB
+AAPNKGAA_01276	gene	btuB_5
+AAPNKGAA_01277	CDS	atpF	ATP synthase subunit b
+AAPNKGAA_01277	gene	atpF
+AAPNKGAA_01278	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+AAPNKGAA_01278	gene	atpH
+AAPNKGAA_01279	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+AAPNKGAA_01279	gene	atpA
+AAPNKGAA_01280	CDS	atpG	ATP synthase gamma chain
+AAPNKGAA_01280	gene	atpG
+AAPNKGAA_01281	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+AAPNKGAA_01281	gene	atpD
+AAPNKGAA_01282	CDS	atpC	ATP synthase epsilon chain
+AAPNKGAA_01282	gene	atpC
+AAPNKGAA_01283	CDS	hypothetical protein
+AAPNKGAA_01283	gene
+AAPNKGAA_01284	CDS	hypothetical protein
+AAPNKGAA_01284	gene
+AAPNKGAA_01285	CDS	hypothetical protein
+AAPNKGAA_01285	gene
+AAPNKGAA_01286	CDS	hypothetical protein
+AAPNKGAA_01286	gene
+AAPNKGAA_01287	CDS	hypothetical protein
+AAPNKGAA_01287	gene
+AAPNKGAA_01288	CDS	hypothetical protein
+AAPNKGAA_01288	gene
+AAPNKGAA_01289	CDS	hypothetical protein
+AAPNKGAA_01289	gene
+AAPNKGAA_01290	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+AAPNKGAA_01290	gene	mepM
+AAPNKGAA_01291	CDS	hypothetical protein
+AAPNKGAA_01291	gene
+AAPNKGAA_01292	CDS	parB	putative chromosome-partitioning protein ParB
+AAPNKGAA_01292	gene	parB
+AAPNKGAA_01293	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+AAPNKGAA_01293	gene	soj
+AAPNKGAA_01294	CDS	sglT	Sodium/glucose cotransporter
+AAPNKGAA_01294	gene	sglT
+AAPNKGAA_01295	CDS	hypothetical protein
+AAPNKGAA_01295	gene
+AAPNKGAA_01296	CDS	hypothetical protein
+AAPNKGAA_01296	gene
+AAPNKGAA_01297	CDS	recF_3	DNA replication and repair protein RecF
+AAPNKGAA_01297	gene	recF_3
+AAPNKGAA_01298	CDS	hypothetical protein
+AAPNKGAA_01298	gene
+AAPNKGAA_01299	CDS	hypothetical protein
+AAPNKGAA_01299	gene
+AAPNKGAA_01300	CDS	hypothetical protein
+AAPNKGAA_01300	gene
+AAPNKGAA_01301	CDS	hypothetical protein
+AAPNKGAA_01301	gene
+AAPNKGAA_01302	CDS	arfA	Peptidoglycan-binding protein ArfA
+AAPNKGAA_01302	gene	arfA
+AAPNKGAA_01303	CDS	GTP cyclohydrolase 1 type 2 
+AAPNKGAA_01303	gene
+AAPNKGAA_01304	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+AAPNKGAA_01304	gene	gph
+AAPNKGAA_01305	CDS	hypothetical protein
+AAPNKGAA_01305	gene
+AAPNKGAA_01306	CDS	hypothetical protein
+AAPNKGAA_01306	gene
+AAPNKGAA_01307	CDS	hypothetical protein
+AAPNKGAA_01307	gene
+AAPNKGAA_01308	CDS	hypothetical protein
+AAPNKGAA_01308	gene
+AAPNKGAA_01309	CDS	hypothetical protein
+AAPNKGAA_01309	gene
+AAPNKGAA_01310	CDS	hypothetical protein
+AAPNKGAA_01310	gene
+AAPNKGAA_01311	CDS	hypothetical protein
+AAPNKGAA_01311	gene
+AAPNKGAA_01312	CDS	hypothetical protein
+AAPNKGAA_01312	gene
+AAPNKGAA_01313	CDS	hypothetical protein
+AAPNKGAA_01313	gene
+AAPNKGAA_01314	CDS	hypothetical protein
+AAPNKGAA_01314	gene
+AAPNKGAA_01315	CDS	hypothetical protein
+AAPNKGAA_01315	gene
+AAPNKGAA_01316	CDS	hypothetical protein
+AAPNKGAA_01316	gene
+AAPNKGAA_01317	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+AAPNKGAA_01317	gene	purL
+AAPNKGAA_01318	CDS	hypothetical protein
+AAPNKGAA_01318	gene
+AAPNKGAA_01319	CDS	hypothetical protein
+AAPNKGAA_01319	gene
+AAPNKGAA_01320	CDS	hypothetical protein
+AAPNKGAA_01320	gene
+AAPNKGAA_01321	CDS	hypothetical protein
+AAPNKGAA_01321	gene
+AAPNKGAA_01322	CDS	hypothetical protein
+AAPNKGAA_01322	gene
+AAPNKGAA_01323	CDS	hypothetical protein
+AAPNKGAA_01323	gene
+AAPNKGAA_01324	CDS	hypothetical protein
+AAPNKGAA_01324	gene
+AAPNKGAA_01325	CDS	hypothetical protein
+AAPNKGAA_01325	gene
+AAPNKGAA_01326	CDS	hypothetical protein
+AAPNKGAA_01326	gene
+AAPNKGAA_01327	CDS	1.18.1.2	Ferredoxin--NADP reductase
+AAPNKGAA_01327	gene
+AAPNKGAA_01328	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+AAPNKGAA_01328	gene	purB
+AAPNKGAA_01329	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+AAPNKGAA_01329	gene	purA
+AAPNKGAA_01330	tRNA	tRNA-Gly(ccc)
+AAPNKGAA_01330	gene
+AAPNKGAA_01331	CDS	hypothetical protein
+AAPNKGAA_01331	gene
+AAPNKGAA_01332	CDS	yjiG	Inner membrane protein YjiG
+AAPNKGAA_01332	gene	yjiG
+AAPNKGAA_01333	CDS	hypothetical protein
+AAPNKGAA_01333	gene
+AAPNKGAA_01334	CDS	yfiY_1	putative siderophore-binding lipoprotein YfiY
+AAPNKGAA_01334	gene	yfiY_1
+AAPNKGAA_01335	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+AAPNKGAA_01335	gene	nifD_1
+AAPNKGAA_01336	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+AAPNKGAA_01336	gene	nifD_2
+AAPNKGAA_01337	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+AAPNKGAA_01337	gene	nifH1
+AAPNKGAA_01338	CDS	hypothetical protein
+AAPNKGAA_01338	gene
+AAPNKGAA_01339	CDS	hypothetical protein
+AAPNKGAA_01339	gene
+AAPNKGAA_01340	CDS	hypothetical protein
+AAPNKGAA_01340	gene
+AAPNKGAA_01341	CDS	hypothetical protein
+AAPNKGAA_01341	gene
+AAPNKGAA_01342	CDS	hypothetical protein
+AAPNKGAA_01342	gene
+AAPNKGAA_01343	CDS	hypothetical protein
+AAPNKGAA_01343	gene
+AAPNKGAA_01344	CDS	hypothetical protein
+AAPNKGAA_01344	gene
+AAPNKGAA_01345	CDS	hypothetical protein
+AAPNKGAA_01345	gene
+AAPNKGAA_01346	CDS	hypothetical protein
+AAPNKGAA_01346	gene
+AAPNKGAA_01347	CDS	hypothetical protein
+AAPNKGAA_01347	gene
+AAPNKGAA_01348	CDS	hypothetical protein
+AAPNKGAA_01348	gene
+AAPNKGAA_01349	CDS	hypothetical protein
+AAPNKGAA_01349	gene
+AAPNKGAA_01350	CDS	lexA_2	3.4.21.88	LexA repressor
+AAPNKGAA_01350	gene	lexA_2
+AAPNKGAA_01351	CDS	hypothetical protein
+AAPNKGAA_01351	gene
+AAPNKGAA_01352	CDS	hypothetical protein
+AAPNKGAA_01352	gene
+AAPNKGAA_01353	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+AAPNKGAA_01353	gene	recQ
+AAPNKGAA_01354	CDS	hypothetical protein
+AAPNKGAA_01354	gene
+AAPNKGAA_01355	CDS	bshA_1	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+AAPNKGAA_01355	gene	bshA_1
+AAPNKGAA_01356	CDS	yvgN	1.1.1.-	Glyoxal reductase
+AAPNKGAA_01356	gene	yvgN
+AAPNKGAA_01357	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+AAPNKGAA_01357	gene	gloA
+AAPNKGAA_01358	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+AAPNKGAA_01358	gene	tcdA
+AAPNKGAA_01359	CDS	hypothetical protein
+AAPNKGAA_01359	gene
+AAPNKGAA_01360	CDS	hypothetical protein
+AAPNKGAA_01360	gene
+AAPNKGAA_01361	CDS	hypothetical protein
+AAPNKGAA_01361	gene
+AAPNKGAA_01362	CDS	hypothetical protein
+AAPNKGAA_01362	gene
+AAPNKGAA_01363	CDS	hypothetical protein
+AAPNKGAA_01363	gene
+AAPNKGAA_01364	CDS	hypothetical protein
+AAPNKGAA_01364	gene
+AAPNKGAA_01365	CDS	rluC_2	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+AAPNKGAA_01365	gene	rluC_2
+AAPNKGAA_01366	CDS	ndhI	1.6.5.-	NAD(P)H-quinone oxidoreductase subunit I
+AAPNKGAA_01366	gene	ndhI
+AAPNKGAA_01367	CDS	hypA	hydrogenase nickel incorporation protein HypA
+AAPNKGAA_01367	gene	hypA
+AAPNKGAA_01368	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+AAPNKGAA_01368	gene	hypB
+AAPNKGAA_01369	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+AAPNKGAA_01369	gene	hypF
+AAPNKGAA_01370	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+AAPNKGAA_01370	gene	hypC
+AAPNKGAA_01371	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+AAPNKGAA_01371	gene	hypD
+AAPNKGAA_01372	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+AAPNKGAA_01372	gene	gyrA
+AAPNKGAA_01373	CDS	hypothetical protein
+AAPNKGAA_01373	gene
+AAPNKGAA_01374	CDS	hypothetical protein
+AAPNKGAA_01374	gene
+AAPNKGAA_01375	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+AAPNKGAA_01375	gene	draG
+AAPNKGAA_01376	CDS	hypothetical protein
+AAPNKGAA_01376	gene
+AAPNKGAA_01377	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+AAPNKGAA_01377	gene	gabR
+AAPNKGAA_01378	CDS	hypothetical protein
+AAPNKGAA_01378	gene
+AAPNKGAA_01379	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+AAPNKGAA_01379	gene	tyrS
+AAPNKGAA_01380	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+AAPNKGAA_01380	gene	ddpA_1
+AAPNKGAA_01381	CDS	slmA	Nucleoid occlusion factor SlmA
+AAPNKGAA_01381	gene	slmA
+AAPNKGAA_01382	CDS	sbcC	Nuclease SbcCD subunit C
+AAPNKGAA_01382	gene	sbcC
+AAPNKGAA_01383	CDS	hypothetical protein
+AAPNKGAA_01383	gene
+AAPNKGAA_01384	CDS	hypothetical protein
+AAPNKGAA_01384	gene
+AAPNKGAA_01385	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+AAPNKGAA_01385	gene	hemB
+AAPNKGAA_01386	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+AAPNKGAA_01386	gene	nasF
+AAPNKGAA_01387	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+AAPNKGAA_01387	gene	hemC
+AAPNKGAA_01388	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+AAPNKGAA_01388	gene	hemA
+AAPNKGAA_01389	CDS	hypothetical protein
+AAPNKGAA_01389	gene
+AAPNKGAA_01390	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+AAPNKGAA_01390	gene	mnhA1
+AAPNKGAA_01391	CDS	hycD	Formate hydrogenlyase subunit 4
+AAPNKGAA_01391	gene	hycD
+AAPNKGAA_01392	CDS	hycG	Formate hydrogenlyase subunit 7
+AAPNKGAA_01392	gene	hycG
+AAPNKGAA_01393	CDS	hypothetical protein
+AAPNKGAA_01393	gene
+AAPNKGAA_01394	CDS	dprA	DNA processing protein DprA
+AAPNKGAA_01394	gene	dprA
+AAPNKGAA_01395	CDS	topA	5.99.1.2	DNA topoisomerase 1
+AAPNKGAA_01395	gene	topA
+AAPNKGAA_01396	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+AAPNKGAA_01396	gene	trmFO
+AAPNKGAA_01397	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+AAPNKGAA_01397	gene	hslV
+AAPNKGAA_01398	CDS	hypothetical protein
+AAPNKGAA_01398	gene
+AAPNKGAA_01399	CDS	hypothetical protein
+AAPNKGAA_01399	gene
+AAPNKGAA_01400	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+AAPNKGAA_01400	gene	potA_2
+AAPNKGAA_01401	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+AAPNKGAA_01401	gene	potB
+AAPNKGAA_01402	CDS	hypothetical protein
+AAPNKGAA_01402	gene
+AAPNKGAA_01403	CDS	hypothetical protein
+AAPNKGAA_01403	gene
+AAPNKGAA_01404	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+AAPNKGAA_01404	gene	gdpP
+AAPNKGAA_01405	CDS	rplI	50S ribosomal protein L9
+AAPNKGAA_01405	gene	rplI
+AAPNKGAA_01406	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+AAPNKGAA_01406	gene	bioW
+AAPNKGAA_01407	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+AAPNKGAA_01407	gene	bioF
+AAPNKGAA_01408	CDS	hypothetical protein
+AAPNKGAA_01408	gene
+AAPNKGAA_01409	CDS	btuB_6	Vitamin B12 transporter BtuB
+AAPNKGAA_01409	gene	btuB_6
+AAPNKGAA_01410	CDS	hypothetical protein
+AAPNKGAA_01410	gene
+AAPNKGAA_01411	CDS	hypothetical protein
+AAPNKGAA_01411	gene
+AAPNKGAA_01412	CDS	hypothetical protein
+AAPNKGAA_01412	gene
+AAPNKGAA_01413	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+AAPNKGAA_01413	gene	trmD
+AAPNKGAA_01414	CDS	rimM	Ribosome maturation factor RimM
+AAPNKGAA_01414	gene	rimM
+AAPNKGAA_01415	CDS	hypothetical protein
+AAPNKGAA_01415	gene
+AAPNKGAA_01416	CDS	hypothetical protein
+AAPNKGAA_01416	gene
+AAPNKGAA_01417	CDS	rpsP	30S ribosomal protein S16
+AAPNKGAA_01417	gene	rpsP
+AAPNKGAA_01418	CDS	ffh	Signal recognition particle protein
+AAPNKGAA_01418	gene	ffh
+AAPNKGAA_01419	CDS	hypothetical protein
+AAPNKGAA_01419	gene
+AAPNKGAA_01420	CDS	hypothetical protein
+AAPNKGAA_01420	gene
+AAPNKGAA_01421	CDS	hypothetical protein
+AAPNKGAA_01421	gene
+AAPNKGAA_01422	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+AAPNKGAA_01422	gene	corC_2
+AAPNKGAA_01423	CDS	hypothetical protein
+AAPNKGAA_01423	gene
+AAPNKGAA_01424	CDS	yfiY_2	putative siderophore-binding lipoprotein YfiY
+AAPNKGAA_01424	gene	yfiY_2
+AAPNKGAA_01425	CDS	hypothetical protein
+AAPNKGAA_01425	gene
+AAPNKGAA_01426	CDS	hypothetical protein
+AAPNKGAA_01426	gene
+AAPNKGAA_01427	CDS	hypothetical protein
+AAPNKGAA_01427	gene
+AAPNKGAA_01428	CDS	hypothetical protein
+AAPNKGAA_01428	gene
+AAPNKGAA_01429	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+AAPNKGAA_01429	gene	apbE_1
+AAPNKGAA_01430	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+AAPNKGAA_01430	gene	frdB
+AAPNKGAA_01431	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+AAPNKGAA_01431	gene	frdA
+AAPNKGAA_01432	CDS	hypothetical protein
+AAPNKGAA_01432	gene
+AAPNKGAA_01433	tRNA	tRNA-Arg(ccg)
+AAPNKGAA_01433	gene
+AAPNKGAA_01434	CDS	alr	5.1.1.1	Alanine racemase
+AAPNKGAA_01434	gene	alr
+AAPNKGAA_01435	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+AAPNKGAA_01435	gene	hemN
+AAPNKGAA_01436	CDS	lepA	3.6.5.-	Elongation factor 4
+AAPNKGAA_01436	gene	lepA
+AAPNKGAA_01437	CDS	yicL	putative inner membrane transporter YicL
+AAPNKGAA_01437	gene	yicL
+AAPNKGAA_01438	CDS	mntP	putative manganese efflux pump MntP
+AAPNKGAA_01438	gene	mntP
+AAPNKGAA_01439	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+AAPNKGAA_01439	gene	mleN_2
+AAPNKGAA_01440	CDS	cirA_6	Colicin I receptor
+AAPNKGAA_01440	gene	cirA_6
+AAPNKGAA_01441	CDS	hypothetical protein
+AAPNKGAA_01441	gene
+AAPNKGAA_01442	CDS	bioB	2.8.1.6	Biotin synthase
+AAPNKGAA_01442	gene	bioB
+AAPNKGAA_01443	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+AAPNKGAA_01443	gene	coaE_2
+AAPNKGAA_01444	CDS	18 kDa heat shock protein
+AAPNKGAA_01444	gene
+AAPNKGAA_01445	CDS	hypothetical protein
+AAPNKGAA_01445	gene
+AAPNKGAA_01446	CDS	sbcD_1	Nuclease SbcCD subunit D
+AAPNKGAA_01446	gene	sbcD_1
+AAPNKGAA_01447	CDS	hypothetical protein
+AAPNKGAA_01447	gene
+AAPNKGAA_01448	CDS	hypothetical protein
+AAPNKGAA_01448	gene
+AAPNKGAA_01449	CDS	3.6.-.-	putative GTPase
+AAPNKGAA_01449	gene
+AAPNKGAA_01450	CDS	scpA_2	5.4.99.2	Methylmalonyl-CoA mutase
+AAPNKGAA_01450	gene	scpA_2
+AAPNKGAA_01451	CDS	mutB_3	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+AAPNKGAA_01451	gene	mutB_3
+AAPNKGAA_01452	CDS	cat1	2.8.3.-	Succinyl-CoA:coenzyme A transferase
+AAPNKGAA_01452	gene	cat1
+AAPNKGAA_01453	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+AAPNKGAA_01453	gene	ddpA_2
+AAPNKGAA_01454	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+AAPNKGAA_01454	gene	oppD_3
+AAPNKGAA_01455	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+AAPNKGAA_01455	gene	oppF_3
+AAPNKGAA_01456	CDS	hypothetical protein
+AAPNKGAA_01456	gene
+AAPNKGAA_01457	CDS	hypothetical protein
+AAPNKGAA_01457	gene
+AAPNKGAA_01458	CDS	hypothetical protein
+AAPNKGAA_01458	gene
+AAPNKGAA_01459	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+AAPNKGAA_01459	gene	cadA
+AAPNKGAA_01460	CDS	hypothetical protein
+AAPNKGAA_01460	gene
+AAPNKGAA_01461	CDS	ziaR	Transcriptional repressor SmtB 
+AAPNKGAA_01461	gene	ziaR
+AAPNKGAA_01462	CDS	xerC	Tyrosine recombinase XerC
+AAPNKGAA_01462	gene	xerC
+AAPNKGAA_01463	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+AAPNKGAA_01463	gene	fic
+AAPNKGAA_01464	CDS	actP	3.6.3.4	Copper-transporting P-type ATPase
+AAPNKGAA_01464	gene	actP
+AAPNKGAA_01465	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+AAPNKGAA_01465	gene	bioD1
+AAPNKGAA_01466	CDS	bioY_3	Biotin transporter BioY
+AAPNKGAA_01466	gene	bioY_3
+AAPNKGAA_01467	CDS	hypothetical protein
+AAPNKGAA_01467	gene
+AAPNKGAA_01468	CDS	hypothetical protein
+AAPNKGAA_01468	gene
+AAPNKGAA_01469	CDS	yhjX	putative MFS-type transporter YhjX
+AAPNKGAA_01469	gene	yhjX
+AAPNKGAA_01470	CDS	tyrB	2.6.1.57	Aromatic-amino-acid aminotransferase
+AAPNKGAA_01470	gene	tyrB
+AAPNKGAA_01471	CDS	alsT_5	Amino-acid carrier protein AlsT
+AAPNKGAA_01471	gene	alsT_5
+AAPNKGAA_01472	tRNA	tRNA-Lys(ctt)
+AAPNKGAA_01472	gene
+AAPNKGAA_01473	CDS	thrC	4.2.3.1	Threonine synthase
+AAPNKGAA_01473	gene	thrC
+AAPNKGAA_01474	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+AAPNKGAA_01474	gene	ydjZ_2
+AAPNKGAA_01475	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+AAPNKGAA_01475	gene	tabA
+AAPNKGAA_01476	CDS	bepF	Efflux pump periplasmic linker BepF
+AAPNKGAA_01476	gene	bepF
+AAPNKGAA_01477	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+AAPNKGAA_01477	gene	dus
+AAPNKGAA_01478	CDS	hypothetical protein
+AAPNKGAA_01478	gene
+AAPNKGAA_01479	CDS	hypothetical protein
+AAPNKGAA_01479	gene
+AAPNKGAA_01480	CDS	hypothetical protein
+AAPNKGAA_01480	gene
+AAPNKGAA_01481	CDS	ribD	Riboflavin biosynthesis protein RibD
+AAPNKGAA_01481	gene	ribD
+AAPNKGAA_01482	CDS	ribE	2.5.1.9	Riboflavin synthase
+AAPNKGAA_01482	gene	ribE
+AAPNKGAA_01483	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+AAPNKGAA_01483	gene	ribBA
+AAPNKGAA_01484	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+AAPNKGAA_01484	gene	ribH
+AAPNKGAA_01485	CDS	hypothetical protein
+AAPNKGAA_01485	gene
+AAPNKGAA_01486	CDS	hypothetical protein
+AAPNKGAA_01486	gene
+AAPNKGAA_01487	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+AAPNKGAA_01487	gene	ldhB_2
+AAPNKGAA_01488	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+AAPNKGAA_01488	gene	nrdZ
+AAPNKGAA_01489	CDS	hypothetical protein
+AAPNKGAA_01489	gene
+AAPNKGAA_01490	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+AAPNKGAA_01490	gene	sdcS_1
+AAPNKGAA_01491	CDS	hypothetical protein
+AAPNKGAA_01491	gene
+AAPNKGAA_01492	CDS	hypothetical protein
+AAPNKGAA_01492	gene
+AAPNKGAA_01493	CDS	cynR_2	HTH-type transcriptional regulator CynR
+AAPNKGAA_01493	gene	cynR_2
+AAPNKGAA_01494	CDS	hypothetical protein
+AAPNKGAA_01494	gene
+AAPNKGAA_01495	CDS	hypothetical protein
+AAPNKGAA_01495	gene
+AAPNKGAA_01496	CDS	hypothetical protein
+AAPNKGAA_01496	gene
+AAPNKGAA_01497	CDS	Barstar
+AAPNKGAA_01497	gene
+AAPNKGAA_01498	CDS	3.1.27.-	Ribonuclease
+AAPNKGAA_01498	gene
+AAPNKGAA_01499	CDS	gltC_3	HTH-type transcriptional regulator GltC
+AAPNKGAA_01499	gene	gltC_3
+AAPNKGAA_01500	CDS	tal	2.2.1.2	Transaldolase
+AAPNKGAA_01500	gene	tal
+AAPNKGAA_01501	CDS	hypothetical protein
+AAPNKGAA_01501	gene
+AAPNKGAA_01502	CDS	yhbU	3.4.-.-	putative protease YhbU
+AAPNKGAA_01502	gene	yhbU
+AAPNKGAA_01503	CDS	hypothetical protein
+AAPNKGAA_01503	gene
+AAPNKGAA_01504	CDS	hypothetical protein
+AAPNKGAA_01504	gene
+AAPNKGAA_01505	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+AAPNKGAA_01505	gene	pncB2
+AAPNKGAA_01506	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+AAPNKGAA_01506	gene	rluD_2
+AAPNKGAA_01507	CDS	hypothetical protein
+AAPNKGAA_01507	gene
+AAPNKGAA_01508	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+AAPNKGAA_01508	gene	cpdA_2
+AAPNKGAA_01509	CDS	hypothetical protein
+AAPNKGAA_01509	gene
+AAPNKGAA_01510	CDS	sbcD_2	Nuclease SbcCD subunit D
+AAPNKGAA_01510	gene	sbcD_2
+AAPNKGAA_01511	CDS	hypothetical protein
+AAPNKGAA_01511	gene
+AAPNKGAA_01512	CDS	nfo	3.1.21.2	putative endonuclease 4
+AAPNKGAA_01512	gene	nfo
+AAPNKGAA_01513	CDS	purH	Bifunctional purine biosynthesis protein PurH
+AAPNKGAA_01513	gene	purH
+AAPNKGAA_01514	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+AAPNKGAA_01514	gene	purD
+AAPNKGAA_01515	CDS	rpsT	30S ribosomal protein S20
+AAPNKGAA_01515	gene	rpsT
+AAPNKGAA_01516	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+AAPNKGAA_01516	gene	acpS
+AAPNKGAA_01517	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+AAPNKGAA_01517	gene	purF_2
+AAPNKGAA_01518	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+AAPNKGAA_01518	gene	purC
+AAPNKGAA_01519	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+AAPNKGAA_01519	gene	purE_1
+AAPNKGAA_01520	CDS	hypothetical protein
+AAPNKGAA_01520	gene
+AAPNKGAA_01521	CDS	hypothetical protein
+AAPNKGAA_01521	gene
+AAPNKGAA_01522	CDS	hypothetical protein
+AAPNKGAA_01522	gene
+AAPNKGAA_01523	CDS	hypothetical protein
+AAPNKGAA_01523	gene
+AAPNKGAA_01524	CDS	mleA	4.1.1.101	Malolactic enzyme
+AAPNKGAA_01524	gene	mleA
+AAPNKGAA_01525	tRNA	tRNA-Ala(ggc)
+AAPNKGAA_01525	gene
+AAPNKGAA_01526	CDS	hypothetical protein
+AAPNKGAA_01526	gene
+AAPNKGAA_01527	CDS	hypothetical protein
+AAPNKGAA_01527	gene
+AAPNKGAA_01528	CDS	cirA_7	Colicin I receptor
+AAPNKGAA_01528	gene	cirA_7
+AAPNKGAA_01529	CDS	hypothetical protein
+AAPNKGAA_01529	gene
+AAPNKGAA_01530	CDS	hypothetical protein
+AAPNKGAA_01530	gene
+AAPNKGAA_01531	CDS	hypothetical protein
+AAPNKGAA_01531	gene
+AAPNKGAA_01532	CDS	hypothetical protein
+AAPNKGAA_01532	gene
+AAPNKGAA_01533	CDS	hypothetical protein
+AAPNKGAA_01533	gene
+AAPNKGAA_01534	CDS	bacA	Vitamin B12 transport ATP-binding protein BacA
+AAPNKGAA_01534	gene	bacA
+AAPNKGAA_01535	CDS	fliY_2	L-cystine-binding protein FliY
+AAPNKGAA_01535	gene	fliY_2
+AAPNKGAA_01536	CDS	artQ	Arginine transport system permease protein ArtQ
+AAPNKGAA_01536	gene	artQ
+AAPNKGAA_01537	CDS	occP	Octopine permease ATP-binding protein P
+AAPNKGAA_01537	gene	occP
+AAPNKGAA_01538	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+AAPNKGAA_01538	gene	loiP
+AAPNKGAA_01539	CDS	hypothetical protein
+AAPNKGAA_01539	gene
+AAPNKGAA_01540	CDS	mepA	Multidrug export protein MepA
+AAPNKGAA_01540	gene	mepA
+AAPNKGAA_01541	CDS	hypothetical protein
+AAPNKGAA_01541	gene
+AAPNKGAA_01542	CDS	hypothetical protein
+AAPNKGAA_01542	gene
+AAPNKGAA_01543	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+AAPNKGAA_01543	gene	rclA
+AAPNKGAA_01544	CDS	hypothetical protein
+AAPNKGAA_01544	gene
+AAPNKGAA_01545	CDS	hypothetical protein
+AAPNKGAA_01545	gene
+AAPNKGAA_01546	CDS	hypothetical protein
+AAPNKGAA_01546	gene
+AAPNKGAA_01547	CDS	hypothetical protein
+AAPNKGAA_01547	gene
+AAPNKGAA_01548	CDS	hypothetical protein
+AAPNKGAA_01548	gene
+AAPNKGAA_01549	CDS	hypothetical protein
+AAPNKGAA_01549	gene
+AAPNKGAA_01550	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+AAPNKGAA_01550	gene	ileS
+AAPNKGAA_01551	CDS	mntB_1	Manganese transport system membrane protein MntB
+AAPNKGAA_01551	gene	mntB_1
+AAPNKGAA_01552	CDS	mntB_2	Manganese transport system membrane protein MntB
+AAPNKGAA_01552	gene	mntB_2
+AAPNKGAA_01553	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+AAPNKGAA_01553	gene	znuC_2
+AAPNKGAA_01554	CDS	troA	Periplasmic zinc-binding protein TroA
+AAPNKGAA_01554	gene	troA
+AAPNKGAA_01555	CDS	hypothetical protein
+AAPNKGAA_01555	gene
+AAPNKGAA_01556	CDS	hypothetical protein
+AAPNKGAA_01556	gene
+AAPNKGAA_01557	CDS	alsT_6	Amino-acid carrier protein AlsT
+AAPNKGAA_01557	gene	alsT_6
+AAPNKGAA_01558	CDS	hypothetical protein
+AAPNKGAA_01558	gene
+AAPNKGAA_01559	CDS	gltP	Proton/glutamate-aspartate symporter
+AAPNKGAA_01559	gene	gltP
+AAPNKGAA_01560	CDS	cstA	Carbon starvation protein A
+AAPNKGAA_01560	gene	cstA
+AAPNKGAA_01561	CDS	hypothetical protein
+AAPNKGAA_01561	gene
+AAPNKGAA_01562	CDS	hmuU_4	Hemin transport system permease protein HmuU
+AAPNKGAA_01562	gene	hmuU_4
+AAPNKGAA_01563	CDS	fepC	Ferric enterobactin transport ATP-binding protein FepC
+AAPNKGAA_01563	gene	fepC
+AAPNKGAA_01564	CDS	yfmC	Fe(3+)-citrate-binding protein YfmC
+AAPNKGAA_01564	gene	yfmC
+AAPNKGAA_01565	CDS	hypothetical protein
+AAPNKGAA_01565	gene
+AAPNKGAA_01566	CDS	hypothetical protein
+AAPNKGAA_01566	gene
+AAPNKGAA_01567	CDS	pepT	3.4.11.4	Peptidase T
+AAPNKGAA_01567	gene	pepT
+AAPNKGAA_01568	CDS	dinB	2.7.7.7	DNA polymerase IV
+AAPNKGAA_01568	gene	dinB
+AAPNKGAA_01569	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+AAPNKGAA_01569	gene	glyS
+AAPNKGAA_01570	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+AAPNKGAA_01570	gene	ynhG
+AAPNKGAA_01571	CDS	hypothetical protein
+AAPNKGAA_01571	gene
+AAPNKGAA_01572	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+AAPNKGAA_01572	gene	cobB
+AAPNKGAA_01573	CDS	hypothetical protein
+AAPNKGAA_01573	gene
+AAPNKGAA_01574	CDS	prn_3	Pertactin autotransporter
+AAPNKGAA_01574	gene	prn_3
+AAPNKGAA_01575	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+AAPNKGAA_01575	gene	ispH
+AAPNKGAA_01576	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+AAPNKGAA_01576	gene	plsC
+AAPNKGAA_01577	CDS	cmk	2.7.4.25	Cytidylate kinase
+AAPNKGAA_01577	gene	cmk
+AAPNKGAA_01578	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+AAPNKGAA_01578	gene	addA
+AAPNKGAA_01579	CDS	hypothetical protein
+AAPNKGAA_01579	gene
+AAPNKGAA_01580	CDS	clpP_2	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+AAPNKGAA_01580	gene	clpP_2
+AAPNKGAA_01581	CDS	hypothetical protein
+AAPNKGAA_01581	gene
+AAPNKGAA_01582	CDS	hypothetical protein
+AAPNKGAA_01582	gene
+AAPNKGAA_01583	CDS	hypothetical protein
+AAPNKGAA_01583	gene
+AAPNKGAA_01584	CDS	hmuU_5	Hemin transport system permease protein HmuU
+AAPNKGAA_01584	gene	hmuU_5
+AAPNKGAA_01585	CDS	fhuC_2	3.6.3.34	Iron(3+)-hydroxamate import ATP-binding protein FhuC
+AAPNKGAA_01585	gene	fhuC_2
+AAPNKGAA_01586	CDS	pyrG_2	6.3.4.2	CTP synthase
+AAPNKGAA_01586	gene	pyrG_2
+AAPNKGAA_01587	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+AAPNKGAA_01587	gene	sufS
+AAPNKGAA_01588	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+AAPNKGAA_01588	gene	sufU
+AAPNKGAA_01589	CDS	hypothetical protein
+AAPNKGAA_01589	gene
+AAPNKGAA_01590	CDS	hypothetical protein
+AAPNKGAA_01590	gene
+AAPNKGAA_01591	CDS	hypothetical protein
+AAPNKGAA_01591	gene
+AAPNKGAA_01592	CDS	hypothetical protein
+AAPNKGAA_01592	gene
+AAPNKGAA_01593	CDS	hypothetical protein
+AAPNKGAA_01593	gene
+AAPNKGAA_01594	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+AAPNKGAA_01594	gene	rnpA
+AAPNKGAA_01595	CDS	yidD	Putative membrane protein insertion efficiency factor
+AAPNKGAA_01595	gene	yidD
+AAPNKGAA_01596	CDS	yidC	Membrane protein insertase YidC
+AAPNKGAA_01596	gene	yidC
+AAPNKGAA_01597	CDS	hypothetical protein
+AAPNKGAA_01597	gene
+AAPNKGAA_01598	CDS	hypothetical protein
+AAPNKGAA_01598	gene
+AAPNKGAA_01599	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+AAPNKGAA_01599	gene	dnaC
+AAPNKGAA_01600	CDS	lon2	3.4.21.53	Lon protease 2
+AAPNKGAA_01600	gene	lon2
+AAPNKGAA_01601	CDS	hypothetical protein
+AAPNKGAA_01601	gene
+AAPNKGAA_01602	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+AAPNKGAA_01602	gene	ygfA
+AAPNKGAA_01603	CDS	hypothetical protein
+AAPNKGAA_01603	gene
+AAPNKGAA_01604	CDS	hypothetical protein
+AAPNKGAA_01604	gene
+AAPNKGAA_01605	CDS	sdpR	Transcriptional repressor SdpR
+AAPNKGAA_01605	gene	sdpR
+AAPNKGAA_01606	CDS	hypothetical protein
+AAPNKGAA_01606	gene
+AAPNKGAA_01607	CDS	hypothetical protein
+AAPNKGAA_01607	gene
+AAPNKGAA_01608	CDS	odh	1.5.1.28	Opine dehydrogenase
+AAPNKGAA_01608	gene	odh
+AAPNKGAA_01609	CDS	hypothetical protein
+AAPNKGAA_01609	gene
+AAPNKGAA_01610	CDS	hypothetical protein
+AAPNKGAA_01610	gene
+AAPNKGAA_01611	CDS	hypothetical protein
+AAPNKGAA_01611	gene
+AAPNKGAA_01612	CDS	rnjA	3.1.-.-	Ribonuclease J1
+AAPNKGAA_01612	gene	rnjA
+AAPNKGAA_01613	CDS	hypothetical protein
+AAPNKGAA_01613	gene
+AAPNKGAA_01614	CDS	hypothetical protein
+AAPNKGAA_01614	gene
+AAPNKGAA_01615	CDS	hypothetical protein
+AAPNKGAA_01615	gene
+AAPNKGAA_01616	CDS	hypothetical protein
+AAPNKGAA_01616	gene
+AAPNKGAA_01617	CDS	hypothetical protein
+AAPNKGAA_01617	gene
+AAPNKGAA_01618	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+AAPNKGAA_01618	gene	sdcS_2
+AAPNKGAA_01619	CDS	hypothetical protein
+AAPNKGAA_01619	gene
+AAPNKGAA_01620	CDS	hypothetical protein
+AAPNKGAA_01620	gene
+AAPNKGAA_01621	CDS	hypothetical protein
+AAPNKGAA_01621	gene
+AAPNKGAA_01622	CDS	hypothetical protein
+AAPNKGAA_01622	gene
+AAPNKGAA_01623	tRNA	tRNA-Ala(cgc)
+AAPNKGAA_01623	gene
+AAPNKGAA_01624	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+AAPNKGAA_01624	gene	metQ_2
+AAPNKGAA_01625	CDS	pheA	P-protein
+AAPNKGAA_01625	gene	pheA
+AAPNKGAA_01626	CDS	hypothetical protein
+AAPNKGAA_01626	gene
+AAPNKGAA_01627	CDS	hypothetical protein
+AAPNKGAA_01627	gene
+AAPNKGAA_01628	CDS	hypothetical protein
+AAPNKGAA_01628	gene
+AAPNKGAA_01629	CDS	hypothetical protein
+AAPNKGAA_01629	gene
+AAPNKGAA_01630	CDS	trxA_3	Thioredoxin
+AAPNKGAA_01630	gene	trxA_3
+AAPNKGAA_01631	CDS	hypothetical protein
+AAPNKGAA_01631	gene
+AAPNKGAA_01632	CDS	hypothetical protein
+AAPNKGAA_01632	gene
+AAPNKGAA_01633	CDS	hmuU_6	Hemin transport system permease protein HmuU
+AAPNKGAA_01633	gene	hmuU_6
+AAPNKGAA_01634	CDS	tfdR	HTH-type transcriptional regulator TdfR
+AAPNKGAA_01634	gene	tfdR
+AAPNKGAA_01635	CDS	hypothetical protein
+AAPNKGAA_01635	gene
+AAPNKGAA_01636	CDS	hypothetical protein
+AAPNKGAA_01636	gene
+AAPNKGAA_01637	CDS	hypothetical protein
+AAPNKGAA_01637	gene
+AAPNKGAA_01638	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+AAPNKGAA_01638	gene	msrA
+AAPNKGAA_01639	CDS	hypothetical protein
+AAPNKGAA_01639	gene
+AAPNKGAA_01640	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+AAPNKGAA_01640	gene	purE_2
+AAPNKGAA_01641	CDS	hypothetical protein
+AAPNKGAA_01641	gene
+AAPNKGAA_01642	CDS	hypothetical protein
+AAPNKGAA_01642	gene
+AAPNKGAA_01643	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+AAPNKGAA_01643	gene	gsiD_2
+AAPNKGAA_01644	CDS	gsiC	Glutathione transport system permease protein GsiC
+AAPNKGAA_01644	gene	gsiC
+AAPNKGAA_01645	CDS	hypothetical protein
+AAPNKGAA_01645	gene
+AAPNKGAA_01646	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+AAPNKGAA_01646	gene	phoR_2
+AAPNKGAA_01647	CDS	hypothetical protein
+AAPNKGAA_01647	gene
+AAPNKGAA_01648	CDS	mrgA	Metalloregulation DNA-binding stress protein
+AAPNKGAA_01648	gene	mrgA
+AAPNKGAA_01649	CDS	hypothetical protein
+AAPNKGAA_01649	gene
+AAPNKGAA_01650	CDS	hypothetical protein
+AAPNKGAA_01650	gene
+AAPNKGAA_01651	CDS	scpB	Segregation and condensation protein B
+AAPNKGAA_01651	gene	scpB
+AAPNKGAA_01652	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+AAPNKGAA_01652	gene	rluB
+AAPNKGAA_01653	CDS	dadA	1.4.99.-	D-amino acid dehydrogenase
+AAPNKGAA_01653	gene	dadA
+AAPNKGAA_01654	CDS	hypothetical protein
+AAPNKGAA_01654	gene
+AAPNKGAA_01655	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+AAPNKGAA_01655	gene	gluD
+AAPNKGAA_01656	CDS	modB_1	Molybdenum transport system permease protein ModB
+AAPNKGAA_01656	gene	modB_1
+AAPNKGAA_01657	CDS	modB_2	Molybdenum transport system permease protein ModB
+AAPNKGAA_01657	gene	modB_2
+AAPNKGAA_01658	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+AAPNKGAA_01658	gene	potA_3
+AAPNKGAA_01659	CDS	hypothetical protein
+AAPNKGAA_01659	gene
+AAPNKGAA_01660	CDS	hypothetical protein
+AAPNKGAA_01660	gene
+AAPNKGAA_01661	CDS	hypothetical protein
+AAPNKGAA_01661	gene
+AAPNKGAA_01662	tRNA	tRNA-Arg(acg)
+AAPNKGAA_01662	gene
+AAPNKGAA_01663	tRNA	tRNA-Trp(cca)
+AAPNKGAA_01663	gene
+AAPNKGAA_01664	CDS	dnaA	Chromosomal replication initiator protein DnaA
+AAPNKGAA_01664	gene	dnaA
+AAPNKGAA_01665	CDS	xanP	Xanthine permease XanP
+AAPNKGAA_01665	gene	xanP
+AAPNKGAA_01666	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+AAPNKGAA_01666	gene	xpt
+AAPNKGAA_01667	CDS	hypothetical protein
+AAPNKGAA_01667	gene
+AAPNKGAA_01668	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+AAPNKGAA_01668	gene	mnaA
+AAPNKGAA_01669	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+AAPNKGAA_01669	gene	tagO
+AAPNKGAA_01670	CDS	hypothetical protein
+AAPNKGAA_01670	gene
+AAPNKGAA_01671	CDS	hypothetical protein
+AAPNKGAA_01671	gene
+AAPNKGAA_01672	CDS	hypothetical protein
+AAPNKGAA_01672	gene
+AAPNKGAA_01673	CDS	sufC	Vegetative protein 296
+AAPNKGAA_01673	gene	sufC
+AAPNKGAA_01674	CDS	hypothetical protein
+AAPNKGAA_01674	gene
+AAPNKGAA_01675	CDS	hypothetical protein
+AAPNKGAA_01675	gene
+AAPNKGAA_01676	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+AAPNKGAA_01676	gene	fabZ
+AAPNKGAA_01677	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+AAPNKGAA_01677	gene	lpxC
+AAPNKGAA_01678	CDS	fcuA_5	Ferrichrome receptor FcuA
+AAPNKGAA_01678	gene	fcuA_5
+AAPNKGAA_01679	CDS	hypothetical protein
+AAPNKGAA_01679	gene
+AAPNKGAA_01680	CDS	hypothetical protein
+AAPNKGAA_01680	gene
+AAPNKGAA_01681	CDS	sdcS_3	Sodium-dependent dicarboxylate transporter SdcS
+AAPNKGAA_01681	gene	sdcS_3
+AAPNKGAA_01682	CDS	hypothetical protein
+AAPNKGAA_01682	gene
+AAPNKGAA_01683	CDS	hypothetical protein
+AAPNKGAA_01683	gene
+AAPNKGAA_01684	CDS	hypothetical protein
+AAPNKGAA_01684	gene
+AAPNKGAA_01685	CDS	hypothetical protein
+AAPNKGAA_01685	gene
+AAPNKGAA_01686	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+AAPNKGAA_01686	gene	korA
+AAPNKGAA_01687	CDS	putative transporter
+AAPNKGAA_01687	gene
+AAPNKGAA_01688	CDS	hypothetical protein
+AAPNKGAA_01688	gene
+AAPNKGAA_01689	CDS	hypothetical protein
+AAPNKGAA_01689	gene
+AAPNKGAA_01690	CDS	Virulence protein
+AAPNKGAA_01690	gene
+AAPNKGAA_01691	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+AAPNKGAA_01691	gene	mltG
+AAPNKGAA_01692	CDS	yfiC_2	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+AAPNKGAA_01692	gene	yfiC_2
+AAPNKGAA_01693	CDS	hypothetical protein
+AAPNKGAA_01693	gene
+AAPNKGAA_01694	CDS	hypothetical protein
+AAPNKGAA_01694	gene
+AAPNKGAA_01695	CDS	hypothetical protein
+AAPNKGAA_01695	gene
+AAPNKGAA_01696	CDS	hypothetical protein
+AAPNKGAA_01696	gene
+AAPNKGAA_01697	CDS	hypothetical protein
+AAPNKGAA_01697	gene
+AAPNKGAA_01698	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+AAPNKGAA_01698	gene	madA
+AAPNKGAA_01699	CDS	hypothetical protein
+AAPNKGAA_01699	gene
+AAPNKGAA_01700	CDS	ygaZ	Inner membrane protein YgaZ
+AAPNKGAA_01700	gene	ygaZ
+AAPNKGAA_01701	CDS	hypothetical protein
+AAPNKGAA_01701	gene
+AAPNKGAA_01702	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+AAPNKGAA_01702	gene	apbE_2
+AAPNKGAA_01703	CDS	Leu/Ile/Val-binding protein 
+AAPNKGAA_01703	gene
+AAPNKGAA_01704	CDS	yhaI	Inner membrane protein YhaI
+AAPNKGAA_01704	gene	yhaI
+AAPNKGAA_01705	CDS	dnaJ_2	Chaperone protein DnaJ
+AAPNKGAA_01705	gene	dnaJ_2
+AAPNKGAA_01706	CDS	hypothetical protein
+AAPNKGAA_01706	gene
+AAPNKGAA_01707	CDS	hypothetical protein
+AAPNKGAA_01707	gene
+AAPNKGAA_01708	CDS	hypothetical protein
+AAPNKGAA_01708	gene
+AAPNKGAA_01709	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+AAPNKGAA_01709	gene	hypE
+AAPNKGAA_01710	CDS	hypothetical protein
+AAPNKGAA_01710	gene
+AAPNKGAA_01711	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+AAPNKGAA_01711	gene
+AAPNKGAA_01712	CDS	hypothetical protein
+AAPNKGAA_01712	gene
+AAPNKGAA_01713	CDS	hypothetical protein
+AAPNKGAA_01713	gene
+AAPNKGAA_01714	CDS	hypothetical protein
+AAPNKGAA_01714	gene
+AAPNKGAA_01715	CDS	hypothetical protein
+AAPNKGAA_01715	gene
+AAPNKGAA_01716	CDS	hypothetical protein
+AAPNKGAA_01716	gene
+AAPNKGAA_01717	CDS	hypothetical protein
+AAPNKGAA_01717	gene
+AAPNKGAA_01718	CDS	hypothetical protein
+AAPNKGAA_01718	gene
+AAPNKGAA_01719	CDS	hypothetical protein
+AAPNKGAA_01719	gene
+AAPNKGAA_01720	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+AAPNKGAA_01720	gene	lcfB
+AAPNKGAA_01721	CDS	hypothetical protein
+AAPNKGAA_01721	gene
+AAPNKGAA_01722	CDS	bshA_2	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+AAPNKGAA_01722	gene	bshA_2
+AAPNKGAA_01723	CDS	hypothetical protein
+AAPNKGAA_01723	gene
+AAPNKGAA_01724	CDS	yabJ_2	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+AAPNKGAA_01724	gene	yabJ_2
+AAPNKGAA_01725	CDS	hypothetical protein
+AAPNKGAA_01725	gene
+AAPNKGAA_01726	CDS	3.5.1.47	N-acetyldiaminopimelate deacetylase
+AAPNKGAA_01726	gene
+AAPNKGAA_01727	CDS	por_2	1.2.7.1	Pyruvate synthase
+AAPNKGAA_01727	gene	por_2
+AAPNKGAA_01728	CDS	hypothetical protein
+AAPNKGAA_01728	gene
+AAPNKGAA_01729	CDS	hypothetical protein
+AAPNKGAA_01729	gene
+AAPNKGAA_01730	CDS	hypothetical protein
+AAPNKGAA_01730	gene
+AAPNKGAA_01731	CDS	hypothetical protein
+AAPNKGAA_01731	gene
+AAPNKGAA_01732	CDS	hypothetical protein
+AAPNKGAA_01732	gene
+AAPNKGAA_01733	CDS	hypothetical protein
+AAPNKGAA_01733	gene
+AAPNKGAA_01734	CDS	hypothetical protein
+AAPNKGAA_01734	gene
+AAPNKGAA_01735	CDS	atpB	ATP synthase subunit a
+AAPNKGAA_01735	gene	atpB
+AAPNKGAA_01736	CDS	atpE	ATP synthase subunit c
+AAPNKGAA_01736	gene	atpE
+AAPNKGAA_01737	CDS	nucA	3.1.30.-	Nuclease
+AAPNKGAA_01737	gene	nucA
+AAPNKGAA_01738	CDS	argG	6.3.4.5	Argininosuccinate synthase
+AAPNKGAA_01738	gene	argG
+AAPNKGAA_01739	CDS	bcr	Bicyclomycin resistance protein
+AAPNKGAA_01739	gene	bcr
+AAPNKGAA_01740	CDS	hypothetical protein
+AAPNKGAA_01740	gene
+AAPNKGAA_01741	CDS	hypothetical protein
+AAPNKGAA_01741	gene
+AAPNKGAA_01742	CDS	hypothetical protein
+AAPNKGAA_01742	gene
+AAPNKGAA_01743	CDS	hypothetical protein
+AAPNKGAA_01743	gene
+AAPNKGAA_01744	CDS	lrgB	Antiholin-like protein LrgB
+AAPNKGAA_01744	gene	lrgB
+AAPNKGAA_01745	CDS	cidB	Holin-like protein CidB
+AAPNKGAA_01745	gene	cidB
+AAPNKGAA_01746	CDS	lrgA	Antiholin-like protein LrgA
+AAPNKGAA_01746	gene	lrgA
+AAPNKGAA_01747	CDS	ldhB_3	1.1.1.27	L-lactate dehydrogenase 2
+AAPNKGAA_01747	gene	ldhB_3
+AAPNKGAA_01748	CDS	phnS	Putative 2-aminoethylphosphonate-binding periplasmic protein
+AAPNKGAA_01748	gene	phnS
+AAPNKGAA_01749	CDS	potA_4	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+AAPNKGAA_01749	gene	potA_4
+AAPNKGAA_01750	CDS	futA1_3	Iron uptake protein A1
+AAPNKGAA_01750	gene	futA1_3
+AAPNKGAA_01751	CDS	potA_5	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+AAPNKGAA_01751	gene	potA_5
+AAPNKGAA_01752	CDS	hypothetical protein
+AAPNKGAA_01752	gene
+AAPNKGAA_01753	CDS	hypothetical protein
+AAPNKGAA_01753	gene
+AAPNKGAA_01754	CDS	hypothetical protein
+AAPNKGAA_01754	gene
+AAPNKGAA_01755	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+AAPNKGAA_01755	gene	fchA
+AAPNKGAA_01756	CDS	hypothetical protein
+AAPNKGAA_01756	gene
+AAPNKGAA_01757	CDS	tcyK	L-cystine-binding protein TcyK
+AAPNKGAA_01757	gene	tcyK
+AAPNKGAA_01758	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+AAPNKGAA_01758	gene	deoC
+AAPNKGAA_01759	CDS	hypothetical protein
+AAPNKGAA_01759	gene
+AAPNKGAA_01760	CDS	hypothetical protein
+AAPNKGAA_01760	gene
+AAPNKGAA_01761	CDS	hypothetical protein
+AAPNKGAA_01761	gene
+AAPNKGAA_01762	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+AAPNKGAA_01762	gene	purN

@@ -1,0 +1,2521 @@
+locus_tag	ftype	gene	EC_number	product
+MDLCJCPN_00001	CDS	frr	Ribosome-recycling factor
+MDLCJCPN_00001	gene	frr
+MDLCJCPN_00002	CDS	hypothetical protein
+MDLCJCPN_00002	gene
+MDLCJCPN_00003	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+MDLCJCPN_00003	gene	uppS
+MDLCJCPN_00004	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+MDLCJCPN_00004	gene	cdsA
+MDLCJCPN_00005	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+MDLCJCPN_00005	gene	dxr
+MDLCJCPN_00006	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+MDLCJCPN_00006	gene	rasP
+MDLCJCPN_00007	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+MDLCJCPN_00007	gene	ispG
+MDLCJCPN_00008	CDS	proS	6.1.1.15	Proline--tRNA ligase
+MDLCJCPN_00008	gene	proS
+MDLCJCPN_00009	CDS	hypothetical protein
+MDLCJCPN_00009	gene
+MDLCJCPN_00010	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+MDLCJCPN_00010	gene	recD2
+MDLCJCPN_00011	CDS	hypothetical protein
+MDLCJCPN_00011	gene
+MDLCJCPN_00012	CDS	hypothetical protein
+MDLCJCPN_00012	gene
+MDLCJCPN_00013	CDS	polA	2.7.7.7	DNA polymerase I
+MDLCJCPN_00013	gene	polA
+MDLCJCPN_00014	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+MDLCJCPN_00014	gene	coaE_1
+MDLCJCPN_00015	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+MDLCJCPN_00015	gene	slt
+MDLCJCPN_00016	CDS	hypothetical protein
+MDLCJCPN_00016	gene
+MDLCJCPN_00017	CDS	rimP	Ribosome maturation factor RimP
+MDLCJCPN_00017	gene	rimP
+MDLCJCPN_00018	CDS	nusA	Transcription termination/antitermination protein NusA
+MDLCJCPN_00018	gene	nusA
+MDLCJCPN_00019	CDS	hypothetical protein
+MDLCJCPN_00019	gene
+MDLCJCPN_00020	CDS	rplGA	putative ribosomal protein YlxQ
+MDLCJCPN_00020	gene	rplGA
+MDLCJCPN_00021	CDS	infB	Translation initiation factor IF-2
+MDLCJCPN_00021	gene	infB
+MDLCJCPN_00022	CDS	rbfA	Ribosome-binding factor A
+MDLCJCPN_00022	gene	rbfA
+MDLCJCPN_00023	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+MDLCJCPN_00023	gene	nrnA
+MDLCJCPN_00024	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+MDLCJCPN_00024	gene	truB
+MDLCJCPN_00025	CDS	ribF	Riboflavin biosynthesis protein RibF
+MDLCJCPN_00025	gene	ribF
+MDLCJCPN_00026	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+MDLCJCPN_00026	gene	lysN
+MDLCJCPN_00027	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+MDLCJCPN_00027	gene	ghrB
+MDLCJCPN_00028	CDS	hypothetical protein
+MDLCJCPN_00028	gene
+MDLCJCPN_00029	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+MDLCJCPN_00029	gene	bacC
+MDLCJCPN_00030	CDS	hypothetical protein
+MDLCJCPN_00030	gene
+MDLCJCPN_00031	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+MDLCJCPN_00031	gene	rpfG
+MDLCJCPN_00032	CDS	hypothetical protein
+MDLCJCPN_00032	gene
+MDLCJCPN_00033	CDS	hypothetical protein
+MDLCJCPN_00033	gene
+MDLCJCPN_00034	CDS	hypothetical protein
+MDLCJCPN_00034	gene
+MDLCJCPN_00035	CDS	rny	3.1.-.-	Ribonuclease Y
+MDLCJCPN_00035	gene	rny
+MDLCJCPN_00036	CDS	htrA	Putative serine protease HtrA
+MDLCJCPN_00036	gene	htrA
+MDLCJCPN_00037	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+MDLCJCPN_00037	gene	rlmH
+MDLCJCPN_00038	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+MDLCJCPN_00038	gene	guaB_1
+MDLCJCPN_00039	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+MDLCJCPN_00039	gene	murAA
+MDLCJCPN_00040	CDS	mreB	Rod shape-determining protein MreB
+MDLCJCPN_00040	gene	mreB
+MDLCJCPN_00041	CDS	hypothetical protein
+MDLCJCPN_00041	gene
+MDLCJCPN_00042	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+MDLCJCPN_00042	gene	spoIVB
+MDLCJCPN_00043	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+MDLCJCPN_00043	gene	mlaE
+MDLCJCPN_00044	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+MDLCJCPN_00044	gene	mkl
+MDLCJCPN_00045	CDS	hypothetical protein
+MDLCJCPN_00045	gene
+MDLCJCPN_00046	CDS	tolC	Outer membrane protein TolC
+MDLCJCPN_00046	gene	tolC
+MDLCJCPN_00047	CDS	chrA1	Chromate transport protein
+MDLCJCPN_00047	gene	chrA1
+MDLCJCPN_00048	CDS	srpC	putative chromate transport protein
+MDLCJCPN_00048	gene	srpC
+MDLCJCPN_00049	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+MDLCJCPN_00049	gene	citC
+MDLCJCPN_00050	CDS	rpsF	30S ribosomal protein S6
+MDLCJCPN_00050	gene	rpsF
+MDLCJCPN_00051	CDS	ssb	Single-stranded DNA-binding protein
+MDLCJCPN_00051	gene	ssb
+MDLCJCPN_00052	CDS	rpsR	30S ribosomal protein S18
+MDLCJCPN_00052	gene	rpsR
+MDLCJCPN_00053	CDS	hypothetical protein
+MDLCJCPN_00053	gene
+MDLCJCPN_00054	CDS	hypothetical protein
+MDLCJCPN_00054	gene
+MDLCJCPN_00055	CDS	hypothetical protein
+MDLCJCPN_00055	gene
+MDLCJCPN_00056	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+MDLCJCPN_00056	gene	arnT_1
+MDLCJCPN_00057	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+MDLCJCPN_00057	gene	arnT_2
+MDLCJCPN_00058	CDS	putative membrane protein
+MDLCJCPN_00058	gene
+MDLCJCPN_00059	CDS	glnH_1	Glutamine-binding periplasmic protein
+MDLCJCPN_00059	gene	glnH_1
+MDLCJCPN_00060	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+MDLCJCPN_00060	gene	lysA
+MDLCJCPN_00061	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+MDLCJCPN_00061	gene	dapH
+MDLCJCPN_00062	CDS	1.13.12.16	Nitronate monooxygenase
+MDLCJCPN_00062	gene
+MDLCJCPN_00063	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+MDLCJCPN_00063	gene	gap1
+MDLCJCPN_00064	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+MDLCJCPN_00064	gene	pgk
+MDLCJCPN_00065	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+MDLCJCPN_00065	gene	tpiA
+MDLCJCPN_00066	CDS	eno	4.2.1.11	Enolase
+MDLCJCPN_00066	gene	eno
+MDLCJCPN_00067	CDS	arlR	Response regulator ArlR
+MDLCJCPN_00067	gene	arlR
+MDLCJCPN_00068	CDS	rnmV	3.1.26.8	Ribonuclease M5
+MDLCJCPN_00068	gene	rnmV
+MDLCJCPN_00069	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+MDLCJCPN_00069	gene	rsmA
+MDLCJCPN_00070	CDS	serS	6.1.1.11	Serine--tRNA ligase
+MDLCJCPN_00070	gene	serS
+MDLCJCPN_00071	CDS	hypothetical protein
+MDLCJCPN_00071	gene
+MDLCJCPN_00072	CDS	hypothetical protein
+MDLCJCPN_00072	gene
+MDLCJCPN_00073	CDS	hypothetical protein
+MDLCJCPN_00073	gene
+MDLCJCPN_00074	CDS	hypothetical protein
+MDLCJCPN_00074	gene
+MDLCJCPN_00075	CDS	hypothetical protein
+MDLCJCPN_00075	gene
+MDLCJCPN_00076	CDS	fieF	Ferrous-iron efflux pump FieF
+MDLCJCPN_00076	gene	fieF
+MDLCJCPN_00077	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+MDLCJCPN_00077	gene	pgdS
+MDLCJCPN_00078	CDS	3.5.1.111	2-oxoglutaramate amidase
+MDLCJCPN_00078	gene
+MDLCJCPN_00079	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+MDLCJCPN_00079	gene	alaS
+MDLCJCPN_00080	CDS	hypothetical protein
+MDLCJCPN_00080	gene
+MDLCJCPN_00081	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+MDLCJCPN_00081	gene	yrrK
+MDLCJCPN_00082	CDS	hypothetical protein
+MDLCJCPN_00082	gene
+MDLCJCPN_00083	CDS	yhaO	putative metallophosphoesterase YhaO
+MDLCJCPN_00083	gene	yhaO
+MDLCJCPN_00084	CDS	recF_1	DNA replication and repair protein RecF
+MDLCJCPN_00084	gene	recF_1
+MDLCJCPN_00085	CDS	hypothetical protein
+MDLCJCPN_00085	gene
+MDLCJCPN_00086	CDS	rpsB	30S ribosomal protein S2
+MDLCJCPN_00086	gene	rpsB
+MDLCJCPN_00087	CDS	tsf	Elongation factor Ts
+MDLCJCPN_00087	gene	tsf
+MDLCJCPN_00088	CDS	pyrH	2.7.4.22	Uridylate kinase
+MDLCJCPN_00088	gene	pyrH
+MDLCJCPN_00089	CDS	bchI_1	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+MDLCJCPN_00089	gene	bchI_1
+MDLCJCPN_00090	CDS	bchI_2	6.6.1.1	Magnesium-chelatase 38 kDa subunit
+MDLCJCPN_00090	gene	bchI_2
+MDLCJCPN_00091	CDS	mftC	2.-.-.-	Putative mycofactocin radical SAM maturase MftC
+MDLCJCPN_00091	gene	mftC
+MDLCJCPN_00092	CDS	cobN	6.6.1.2	Aerobic cobaltochelatase subunit CobN
+MDLCJCPN_00092	gene	cobN
+MDLCJCPN_00093	CDS	yfiY_1	putative siderophore-binding lipoprotein YfiY
+MDLCJCPN_00093	gene	yfiY_1
+MDLCJCPN_00094	CDS	nifD_1	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+MDLCJCPN_00094	gene	nifD_1
+MDLCJCPN_00095	CDS	nifD_2	1.18.6.1	Nitrogenase molybdenum-iron protein alpha chain
+MDLCJCPN_00095	gene	nifD_2
+MDLCJCPN_00096	CDS	nifH1	1.18.6.1	Nitrogenase iron protein 1
+MDLCJCPN_00096	gene	nifH1
+MDLCJCPN_00097	CDS	hypothetical protein
+MDLCJCPN_00097	gene
+MDLCJCPN_00098	CDS	hypothetical protein
+MDLCJCPN_00098	gene
+MDLCJCPN_00099	CDS	ygfA	6.3.3.2	5-formyltetrahydrofolate cyclo-ligase
+MDLCJCPN_00099	gene	ygfA
+MDLCJCPN_00100	CDS	hypothetical protein
+MDLCJCPN_00100	gene
+MDLCJCPN_00101	CDS	tgt	2.4.2.29	Queuine tRNA-ribosyltransferase
+MDLCJCPN_00101	gene	tgt
+MDLCJCPN_00102	CDS	queA	2.4.99.17	S-adenosylmethionine:tRNA ribosyltransferase-isomerase
+MDLCJCPN_00102	gene	queA
+MDLCJCPN_00103	CDS	lytB	Amidase enhancer
+MDLCJCPN_00103	gene	lytB
+MDLCJCPN_00104	CDS	hypothetical protein
+MDLCJCPN_00104	gene
+MDLCJCPN_00105	CDS	ruvB	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvB
+MDLCJCPN_00105	gene	ruvB
+MDLCJCPN_00106	CDS	ruvA	3.6.4.12	Holliday junction ATP-dependent DNA helicase RuvA
+MDLCJCPN_00106	gene	ruvA
+MDLCJCPN_00107	CDS	ruvC	3.1.22.4	Crossover junction endodeoxyribonuclease RuvC
+MDLCJCPN_00107	gene	ruvC
+MDLCJCPN_00108	CDS	dat	2.6.1.21	D-alanine aminotransferase
+MDLCJCPN_00108	gene	dat
+MDLCJCPN_00109	CDS	carE	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarE
+MDLCJCPN_00109	gene	carE
+MDLCJCPN_00110	CDS	carD	1.3.1.108	Caffeyl-CoA reductase-Etf complex subunit CarD
+MDLCJCPN_00110	gene	carD
+MDLCJCPN_00111	CDS	dnaE	2.7.7.7	DNA polymerase III subunit alpha
+MDLCJCPN_00111	gene	dnaE
+MDLCJCPN_00112	CDS	hypothetical protein
+MDLCJCPN_00112	gene
+MDLCJCPN_00113	CDS	hypothetical protein
+MDLCJCPN_00113	gene
+MDLCJCPN_00114	CDS	hypothetical protein
+MDLCJCPN_00114	gene
+MDLCJCPN_00115	CDS	hypothetical protein
+MDLCJCPN_00115	gene
+MDLCJCPN_00116	CDS	ftsW	2.4.1.129	putative peptidoglycan glycosyltransferase FtsW
+MDLCJCPN_00116	gene	ftsW
+MDLCJCPN_00117	CDS	trmB	2.1.1.33	tRNA (guanine-N(7)-)-methyltransferase
+MDLCJCPN_00117	gene	trmB
+MDLCJCPN_00118	CDS	cptA	2.7.-.-	Phosphoethanolamine transferase CptA
+MDLCJCPN_00118	gene	cptA
+MDLCJCPN_00119	CDS	hypothetical protein
+MDLCJCPN_00119	gene
+MDLCJCPN_00120	CDS	hypothetical protein
+MDLCJCPN_00120	gene
+MDLCJCPN_00121	CDS	exoA	3.1.11.2	Exodeoxyribonuclease
+MDLCJCPN_00121	gene	exoA
+MDLCJCPN_00122	CDS	srrA	Transcriptional regulatory protein SrrA
+MDLCJCPN_00122	gene	srrA
+MDLCJCPN_00123	CDS	5.1.3.2	UDP-glucose 4-epimerase
+MDLCJCPN_00123	gene
+MDLCJCPN_00124	tRNA	tRNA-Gly(gcc)
+MDLCJCPN_00124	gene
+MDLCJCPN_00125	CDS	hypothetical protein
+MDLCJCPN_00125	gene
+MDLCJCPN_00126	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+MDLCJCPN_00126	gene	cobT_1
+MDLCJCPN_00127	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+MDLCJCPN_00127	gene	cobT_2
+MDLCJCPN_00128	CDS	hypothetical protein
+MDLCJCPN_00128	gene
+MDLCJCPN_00129	CDS	hypothetical protein
+MDLCJCPN_00129	gene
+MDLCJCPN_00130	CDS	hypothetical protein
+MDLCJCPN_00130	gene
+MDLCJCPN_00131	CDS	hypothetical protein
+MDLCJCPN_00131	gene
+MDLCJCPN_00132	CDS	groL	60 kDa chaperonin
+MDLCJCPN_00132	gene	groL
+MDLCJCPN_00133	CDS	groS	10 kDa chaperonin
+MDLCJCPN_00133	gene	groS
+MDLCJCPN_00134	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+MDLCJCPN_00134	gene	murB_1
+MDLCJCPN_00135	CDS	hypothetical protein
+MDLCJCPN_00135	gene
+MDLCJCPN_00136	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+MDLCJCPN_00136	gene	trmL
+MDLCJCPN_00137	CDS	hypothetical protein
+MDLCJCPN_00137	gene
+MDLCJCPN_00138	CDS	rplS	50S ribosomal protein L19
+MDLCJCPN_00138	gene	rplS
+MDLCJCPN_00139	CDS	sigA	RNA polymerase sigma factor SigA
+MDLCJCPN_00139	gene	sigA
+MDLCJCPN_00140	tRNA	tRNA-Arg(tct)
+MDLCJCPN_00140	gene
+MDLCJCPN_00141	tRNA	tRNA-Pro(tgg)
+MDLCJCPN_00141	gene
+MDLCJCPN_00142	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+MDLCJCPN_00142	gene	yqgF
+MDLCJCPN_00143	CDS	smc_1	Chromosome partition protein Smc
+MDLCJCPN_00143	gene	smc_1
+MDLCJCPN_00144	CDS	hypothetical protein
+MDLCJCPN_00144	gene
+MDLCJCPN_00145	CDS	lptB_1	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+MDLCJCPN_00145	gene	lptB_1
+MDLCJCPN_00146	CDS	lptD_1	LPS-assembly protein LptD
+MDLCJCPN_00146	gene	lptD_1
+MDLCJCPN_00147	CDS	hypothetical protein
+MDLCJCPN_00147	gene
+MDLCJCPN_00148	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+MDLCJCPN_00148	gene
+MDLCJCPN_00149	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+MDLCJCPN_00149	gene	kdsC
+MDLCJCPN_00150	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+MDLCJCPN_00150	gene	kdsD
+MDLCJCPN_00151	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+MDLCJCPN_00151	gene	kdsA
+MDLCJCPN_00152	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+MDLCJCPN_00152	gene	kdsB
+MDLCJCPN_00153	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+MDLCJCPN_00153	gene	lpxK
+MDLCJCPN_00154	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+MDLCJCPN_00154	gene	waaA
+MDLCJCPN_00155	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+MDLCJCPN_00155	gene
+MDLCJCPN_00156	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+MDLCJCPN_00156	gene	lpxB
+MDLCJCPN_00157	CDS	hypothetical protein
+MDLCJCPN_00157	gene
+MDLCJCPN_00158	CDS	sstT	Serine/threonine transporter SstT
+MDLCJCPN_00158	gene	sstT
+MDLCJCPN_00159	CDS	recO	DNA repair protein RecO
+MDLCJCPN_00159	gene	recO
+MDLCJCPN_00160	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+MDLCJCPN_00160	gene	corC_1
+MDLCJCPN_00161	CDS	era	GTPase Era
+MDLCJCPN_00161	gene	era
+MDLCJCPN_00162	CDS	cdd	3.5.4.5	Cytidine deaminase
+MDLCJCPN_00162	gene	cdd
+MDLCJCPN_00163	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+MDLCJCPN_00163	gene	ybeY
+MDLCJCPN_00164	CDS	PhoH-like protein
+MDLCJCPN_00164	gene
+MDLCJCPN_00165	CDS	hypothetical protein
+MDLCJCPN_00165	gene
+MDLCJCPN_00166	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+MDLCJCPN_00166	gene	nadE
+MDLCJCPN_00167	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+MDLCJCPN_00167	gene	cshA
+MDLCJCPN_00168	tRNA	tRNA-Val(tac)
+MDLCJCPN_00168	gene
+MDLCJCPN_00169	tRNA	tRNA-Glu(ttc)
+MDLCJCPN_00169	gene
+MDLCJCPN_00170	tRNA	tRNA-Asn(gtt)
+MDLCJCPN_00170	gene
+MDLCJCPN_00171	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+MDLCJCPN_00171	gene	addA
+MDLCJCPN_00172	CDS	hypothetical protein
+MDLCJCPN_00172	gene
+MDLCJCPN_00173	CDS	3.5.1.111	2-oxoglutaramate amidase
+MDLCJCPN_00173	gene
+MDLCJCPN_00174	CDS	cirA_1	Colicin I receptor
+MDLCJCPN_00174	gene	cirA_1
+MDLCJCPN_00175	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+MDLCJCPN_00175	gene	mleN_1
+MDLCJCPN_00176	CDS	mntP	putative manganese efflux pump MntP
+MDLCJCPN_00176	gene	mntP
+MDLCJCPN_00177	CDS	hypothetical protein
+MDLCJCPN_00177	gene
+MDLCJCPN_00178	CDS	hypothetical protein
+MDLCJCPN_00178	gene
+MDLCJCPN_00179	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+MDLCJCPN_00179	gene	purL
+MDLCJCPN_00180	CDS	hypothetical protein
+MDLCJCPN_00180	gene
+MDLCJCPN_00181	CDS	hypothetical protein
+MDLCJCPN_00181	gene
+MDLCJCPN_00182	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+MDLCJCPN_00182	gene	gluD
+MDLCJCPN_00183	CDS	hypothetical protein
+MDLCJCPN_00183	gene
+MDLCJCPN_00184	CDS	hypothetical protein
+MDLCJCPN_00184	gene
+MDLCJCPN_00185	CDS	hypothetical protein
+MDLCJCPN_00185	gene
+MDLCJCPN_00186	CDS	rluC_1	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+MDLCJCPN_00186	gene	rluC_1
+MDLCJCPN_00187	CDS	hypothetical protein
+MDLCJCPN_00187	gene
+MDLCJCPN_00188	CDS	hypothetical protein
+MDLCJCPN_00188	gene
+MDLCJCPN_00189	CDS	hypothetical protein
+MDLCJCPN_00189	gene
+MDLCJCPN_00190	CDS	hypothetical protein
+MDLCJCPN_00190	gene
+MDLCJCPN_00191	CDS	hypothetical protein
+MDLCJCPN_00191	gene
+MDLCJCPN_00192	CDS	hypothetical protein
+MDLCJCPN_00192	gene
+MDLCJCPN_00193	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+MDLCJCPN_00193	gene	tcdA
+MDLCJCPN_00194	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+MDLCJCPN_00194	gene	gloA
+MDLCJCPN_00195	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+MDLCJCPN_00195	gene	tyrS
+MDLCJCPN_00196	CDS	ddpA	putative D,D-dipeptide-binding periplasmic protein DdpA
+MDLCJCPN_00196	gene	ddpA
+MDLCJCPN_00197	CDS	slmA	Nucleoid occlusion factor SlmA
+MDLCJCPN_00197	gene	slmA
+MDLCJCPN_00198	CDS	rlmB	2.1.1.185	23S rRNA (guanosine-2'-O-)-methyltransferase RlmB
+MDLCJCPN_00198	gene	rlmB
+MDLCJCPN_00199	CDS	hypothetical protein
+MDLCJCPN_00199	gene
+MDLCJCPN_00200	CDS	secG	putative protein-export membrane protein SecG
+MDLCJCPN_00200	gene	secG
+MDLCJCPN_00201	CDS	rnr	3.1.13.1	Ribonuclease R
+MDLCJCPN_00201	gene	rnr
+MDLCJCPN_00202	CDS	smpB	SsrA-binding protein
+MDLCJCPN_00202	gene	smpB
+MDLCJCPN_00203	CDS	hypothetical protein
+MDLCJCPN_00203	gene
+MDLCJCPN_00204	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+MDLCJCPN_00204	gene	cwlC
+MDLCJCPN_00205	CDS	pgaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+MDLCJCPN_00205	gene	pgaB
+MDLCJCPN_00206	CDS	hypothetical protein
+MDLCJCPN_00206	gene
+MDLCJCPN_00207	CDS	hypothetical protein
+MDLCJCPN_00207	gene
+MDLCJCPN_00208	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+MDLCJCPN_00208	gene	pyrF
+MDLCJCPN_00209	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+MDLCJCPN_00209	gene	pyrE_1
+MDLCJCPN_00210	CDS	hypothetical protein
+MDLCJCPN_00210	gene
+MDLCJCPN_00211	CDS	fapR	Transcription factor FapR
+MDLCJCPN_00211	gene	fapR
+MDLCJCPN_00212	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+MDLCJCPN_00212	gene	plsX
+MDLCJCPN_00213	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+MDLCJCPN_00213	gene	fabH
+MDLCJCPN_00214	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+MDLCJCPN_00214	gene	fabD
+MDLCJCPN_00215	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+MDLCJCPN_00215	gene	fabG
+MDLCJCPN_00216	CDS	acpP	Acyl carrier protein
+MDLCJCPN_00216	gene	acpP
+MDLCJCPN_00217	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+MDLCJCPN_00217	gene	fabF
+MDLCJCPN_00218	CDS	rnc	3.1.26.3	Ribonuclease 3
+MDLCJCPN_00218	gene	rnc
+MDLCJCPN_00219	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+MDLCJCPN_00219	gene	menI
+MDLCJCPN_00220	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+MDLCJCPN_00220	gene	btuR
+MDLCJCPN_00221	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+MDLCJCPN_00221	gene	ydjZ_1
+MDLCJCPN_00222	CDS	valS	6.1.1.9	Valine--tRNA ligase
+MDLCJCPN_00222	gene	valS
+MDLCJCPN_00223	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+MDLCJCPN_00223	gene	fpgS
+MDLCJCPN_00224	CDS	rbr	Rubrerythrin
+MDLCJCPN_00224	gene	rbr
+MDLCJCPN_00225	CDS	hypothetical protein
+MDLCJCPN_00225	gene
+MDLCJCPN_00226	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+MDLCJCPN_00226	gene	pitA
+MDLCJCPN_00227	CDS	rbgA	Ribosome biogenesis GTPase A
+MDLCJCPN_00227	gene	rbgA
+MDLCJCPN_00228	rRNA	5S ribosomal RNA
+MDLCJCPN_00228	gene
+MDLCJCPN_00229	CDS	yicL	putative inner membrane transporter YicL
+MDLCJCPN_00229	gene	yicL
+MDLCJCPN_00230	CDS	lepA	3.6.5.-	Elongation factor 4
+MDLCJCPN_00230	gene	lepA
+MDLCJCPN_00231	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+MDLCJCPN_00231	gene	hemN
+MDLCJCPN_00232	CDS	alr	5.1.1.1	Alanine racemase
+MDLCJCPN_00232	gene	alr
+MDLCJCPN_00233	tRNA	tRNA-Arg(ccg)
+MDLCJCPN_00233	gene
+MDLCJCPN_00234	tRNA	tRNA-Lys(ctt)
+MDLCJCPN_00234	gene
+MDLCJCPN_00235	CDS	thrC	4.2.3.1	Threonine synthase
+MDLCJCPN_00235	gene	thrC
+MDLCJCPN_00236	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+MDLCJCPN_00236	gene	ydjZ_2
+MDLCJCPN_00237	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+MDLCJCPN_00237	gene	tabA
+MDLCJCPN_00238	CDS	bepF	Efflux pump periplasmic linker BepF
+MDLCJCPN_00238	gene	bepF
+MDLCJCPN_00239	CDS	bepE	Efflux pump membrane transporter BepE
+MDLCJCPN_00239	gene	bepE
+MDLCJCPN_00240	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+MDLCJCPN_00240	gene	ppaC
+MDLCJCPN_00241	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+MDLCJCPN_00241	gene	pcrA
+MDLCJCPN_00242	CDS	ligA	6.5.1.2	DNA ligase
+MDLCJCPN_00242	gene	ligA
+MDLCJCPN_00243	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+MDLCJCPN_00243	gene	gatC
+MDLCJCPN_00244	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+MDLCJCPN_00244	gene	gatA
+MDLCJCPN_00245	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+MDLCJCPN_00245	gene	gatB
+MDLCJCPN_00246	CDS	hypothetical protein
+MDLCJCPN_00246	gene
+MDLCJCPN_00247	tRNA	tRNA-Pro(cgg)
+MDLCJCPN_00247	gene
+MDLCJCPN_00248	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+MDLCJCPN_00248	gene	sdhA
+MDLCJCPN_00249	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+MDLCJCPN_00249	gene	sdhB
+MDLCJCPN_00250	CDS	hypothetical protein
+MDLCJCPN_00250	gene
+MDLCJCPN_00251	CDS	hypothetical protein
+MDLCJCPN_00251	gene
+MDLCJCPN_00252	CDS	2.7.1.176	Toxin zeta
+MDLCJCPN_00252	gene
+MDLCJCPN_00253	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+MDLCJCPN_00253	gene	queG
+MDLCJCPN_00254	CDS	dpnA	2.1.1.72	Modification methylase DpnIIB
+MDLCJCPN_00254	gene	dpnA
+MDLCJCPN_00255	CDS	dpnB	3.1.21.4	Type-2 restriction enzyme DpnII
+MDLCJCPN_00255	gene	dpnB
+MDLCJCPN_00256	CDS	dpnM	2.1.1.72	Modification methylase DpnIIA
+MDLCJCPN_00256	gene	dpnM
+MDLCJCPN_00257	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+MDLCJCPN_00257	gene	polC_1
+MDLCJCPN_00258	CDS	vanW	Vancomycin B-type resistance protein VanW
+MDLCJCPN_00258	gene	vanW
+MDLCJCPN_00259	CDS	hypothetical protein
+MDLCJCPN_00259	gene
+MDLCJCPN_00260	CDS	comEC_1	ComE operon protein 3
+MDLCJCPN_00260	gene	comEC_1
+MDLCJCPN_00261	CDS	comEA	ComE operon protein 1
+MDLCJCPN_00261	gene	comEA
+MDLCJCPN_00262	CDS	hypothetical protein
+MDLCJCPN_00262	gene
+MDLCJCPN_00263	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+MDLCJCPN_00263	gene	coaD
+MDLCJCPN_00264	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+MDLCJCPN_00264	gene	rsmD
+MDLCJCPN_00265	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+MDLCJCPN_00265	gene	gpsA
+MDLCJCPN_00266	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+MDLCJCPN_00266	gene	plsY
+MDLCJCPN_00267	CDS	der	GTPase Der
+MDLCJCPN_00267	gene	der
+MDLCJCPN_00268	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+MDLCJCPN_00268	gene	ftnA
+MDLCJCPN_00269	CDS	cirA_2	Colicin I receptor
+MDLCJCPN_00269	gene	cirA_2
+MDLCJCPN_00270	CDS	hypothetical protein
+MDLCJCPN_00270	gene
+MDLCJCPN_00271	CDS	cirA_3	Colicin I receptor
+MDLCJCPN_00271	gene	cirA_3
+MDLCJCPN_00272	CDS	hypothetical protein
+MDLCJCPN_00272	gene
+MDLCJCPN_00273	CDS	hypothetical protein
+MDLCJCPN_00273	gene
+MDLCJCPN_00274	CDS	rnjA	3.1.-.-	Ribonuclease J1
+MDLCJCPN_00274	gene	rnjA
+MDLCJCPN_00275	CDS	hypothetical protein
+MDLCJCPN_00275	gene
+MDLCJCPN_00276	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+MDLCJCPN_00276	gene	gdpP
+MDLCJCPN_00277	CDS	rplI	50S ribosomal protein L9
+MDLCJCPN_00277	gene	rplI
+MDLCJCPN_00278	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+MDLCJCPN_00278	gene	bioW
+MDLCJCPN_00279	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+MDLCJCPN_00279	gene	bioF
+MDLCJCPN_00280	CDS	hypothetical protein
+MDLCJCPN_00280	gene
+MDLCJCPN_00281	CDS	lon2	3.4.21.53	Lon protease 2
+MDLCJCPN_00281	gene	lon2
+MDLCJCPN_00282	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+MDLCJCPN_00282	gene	dnaC
+MDLCJCPN_00283	CDS	hypothetical protein
+MDLCJCPN_00283	gene
+MDLCJCPN_00284	CDS	Virulence protein
+MDLCJCPN_00284	gene
+MDLCJCPN_00285	CDS	hypothetical protein
+MDLCJCPN_00285	gene
+MDLCJCPN_00286	CDS	hypothetical protein
+MDLCJCPN_00286	gene
+MDLCJCPN_00287	CDS	hypothetical protein
+MDLCJCPN_00287	gene
+MDLCJCPN_00288	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+MDLCJCPN_00288	gene	pspE
+MDLCJCPN_00289	CDS	hypothetical protein
+MDLCJCPN_00289	gene
+MDLCJCPN_00290	CDS	3.1.3.5	5'-nucleotidase
+MDLCJCPN_00290	gene
+MDLCJCPN_00291	CDS	norM	Multidrug resistance protein NorM
+MDLCJCPN_00291	gene	norM
+MDLCJCPN_00292	CDS	hypothetical protein
+MDLCJCPN_00292	gene
+MDLCJCPN_00293	CDS	gltC_1	HTH-type transcriptional regulator GltC
+MDLCJCPN_00293	gene	gltC_1
+MDLCJCPN_00294	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+MDLCJCPN_00294	gene	speF_1
+MDLCJCPN_00295	CDS	potE_1	Putrescine transporter PotE
+MDLCJCPN_00295	gene	potE_1
+MDLCJCPN_00296	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+MDLCJCPN_00296	gene	speF_2
+MDLCJCPN_00297	CDS	hup	DNA-binding protein HU
+MDLCJCPN_00297	gene	hup
+MDLCJCPN_00298	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+MDLCJCPN_00298	gene	mazG
+MDLCJCPN_00299	CDS	spoVB	Stage V sporulation protein B
+MDLCJCPN_00299	gene	spoVB
+MDLCJCPN_00300	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+MDLCJCPN_00300	gene	mfd
+MDLCJCPN_00301	CDS	sulD	Bifunctional folate synthesis protein
+MDLCJCPN_00301	gene	sulD
+MDLCJCPN_00302	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+MDLCJCPN_00302	gene	folB
+MDLCJCPN_00303	CDS	folP_1	2.5.1.15	Dihydropteroate synthase
+MDLCJCPN_00303	gene	folP_1
+MDLCJCPN_00304	CDS	hypothetical protein
+MDLCJCPN_00304	gene
+MDLCJCPN_00305	CDS	udk	2.7.1.48	Uridine kinase
+MDLCJCPN_00305	gene	udk
+MDLCJCPN_00306	CDS	ahpF	1.6.99.3	NADH dehydrogenase
+MDLCJCPN_00306	gene	ahpF
+MDLCJCPN_00307	CDS	nth	4.2.99.18	Endonuclease III
+MDLCJCPN_00307	gene	nth
+MDLCJCPN_00308	CDS	hypothetical protein
+MDLCJCPN_00308	gene
+MDLCJCPN_00309	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+MDLCJCPN_00309	gene	pncA
+MDLCJCPN_00310	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+MDLCJCPN_00310	gene	thiL
+MDLCJCPN_00311	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+MDLCJCPN_00311	gene	gpmA
+MDLCJCPN_00312	CDS	hypothetical protein
+MDLCJCPN_00312	gene
+MDLCJCPN_00313	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+MDLCJCPN_00313	gene	tsaE
+MDLCJCPN_00314	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+MDLCJCPN_00314	gene	tsaB
+MDLCJCPN_00315	CDS	rimI_1	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+MDLCJCPN_00315	gene	rimI_1
+MDLCJCPN_00316	CDS	tsaD	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+MDLCJCPN_00316	gene	tsaD
+MDLCJCPN_00317	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+MDLCJCPN_00317	gene	pdtaS
+MDLCJCPN_00318	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+MDLCJCPN_00318	gene	pdtaR
+MDLCJCPN_00319	CDS	hypothetical protein
+MDLCJCPN_00319	gene
+MDLCJCPN_00320	CDS	hrcA	Heat-inducible transcription repressor HrcA
+MDLCJCPN_00320	gene	hrcA
+MDLCJCPN_00321	CDS	grpE	Protein GrpE
+MDLCJCPN_00321	gene	grpE
+MDLCJCPN_00322	CDS	dnaK	Chaperone protein DnaK
+MDLCJCPN_00322	gene	dnaK
+MDLCJCPN_00323	CDS	dnaJ	Chaperone protein DnaJ
+MDLCJCPN_00323	gene	dnaJ
+MDLCJCPN_00324	CDS	hypothetical protein
+MDLCJCPN_00324	gene
+MDLCJCPN_00325	CDS	recR	Recombination protein RecR
+MDLCJCPN_00325	gene	recR
+MDLCJCPN_00326	CDS	Nucleoid-associated protein
+MDLCJCPN_00326	gene
+MDLCJCPN_00327	CDS	dnaX	2.7.7.7	DNA polymerase III subunit tau
+MDLCJCPN_00327	gene	dnaX
+MDLCJCPN_00328	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+MDLCJCPN_00328	gene	tagA
+MDLCJCPN_00329	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+MDLCJCPN_00329	gene	guaB_2
+MDLCJCPN_00330	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+MDLCJCPN_00330	gene	recG
+MDLCJCPN_00331	CDS	rpmB	50S ribosomal protein L28
+MDLCJCPN_00331	gene	rpmB
+MDLCJCPN_00332	CDS	hypothetical protein
+MDLCJCPN_00332	gene
+MDLCJCPN_00333	CDS	hypothetical protein
+MDLCJCPN_00333	gene
+MDLCJCPN_00334	CDS	murI	5.1.1.3	Glutamate racemase
+MDLCJCPN_00334	gene	murI
+MDLCJCPN_00335	CDS	3.1.-.-	Putative esterase
+MDLCJCPN_00335	gene
+MDLCJCPN_00336	CDS	ktrA	Ktr system potassium uptake protein A
+MDLCJCPN_00336	gene	ktrA
+MDLCJCPN_00337	CDS	ktrB	Ktr system potassium uptake protein B
+MDLCJCPN_00337	gene	ktrB
+MDLCJCPN_00338	tRNA	tRNA-Leu(cag)
+MDLCJCPN_00338	gene
+MDLCJCPN_00339	tRNA	tRNA-Leu(gag)
+MDLCJCPN_00339	gene
+MDLCJCPN_00340	tRNA	tRNA-Phe(gaa)
+MDLCJCPN_00340	gene
+MDLCJCPN_00341	tRNA	tRNA-Asp(gtc)
+MDLCJCPN_00341	gene
+MDLCJCPN_00342	tRNA	tRNA-Val(gac)
+MDLCJCPN_00342	gene
+MDLCJCPN_00343	CDS	hypothetical protein
+MDLCJCPN_00343	gene
+MDLCJCPN_00344	CDS	hfq	RNA-binding protein Hfq
+MDLCJCPN_00344	gene	hfq
+MDLCJCPN_00345	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+MDLCJCPN_00345	gene	miaA
+MDLCJCPN_00346	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+MDLCJCPN_00346	gene	rsmJ
+MDLCJCPN_00347	CDS	mutL	DNA mismatch repair protein MutL
+MDLCJCPN_00347	gene	mutL
+MDLCJCPN_00348	CDS	mutS	DNA mismatch repair protein MutS
+MDLCJCPN_00348	gene	mutS
+MDLCJCPN_00349	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+MDLCJCPN_00349	gene	miaB
+MDLCJCPN_00350	CDS	hypothetical protein
+MDLCJCPN_00350	gene
+MDLCJCPN_00351	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+MDLCJCPN_00351	gene	murB_2
+MDLCJCPN_00352	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+MDLCJCPN_00352	gene	fumC
+MDLCJCPN_00353	CDS	2.1.3.1	Methylmalonyl-CoA carboxyltransferase 12S subunit
+MDLCJCPN_00353	gene
+MDLCJCPN_00354	CDS	hypothetical protein
+MDLCJCPN_00354	gene
+MDLCJCPN_00355	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+MDLCJCPN_00355	gene	gcdC
+MDLCJCPN_00356	CDS	mutB_1	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+MDLCJCPN_00356	gene	mutB_1
+MDLCJCPN_00357	CDS	scpA_1	5.4.99.2	Methylmalonyl-CoA mutase
+MDLCJCPN_00357	gene	scpA_1
+MDLCJCPN_00358	CDS	mutB_2	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+MDLCJCPN_00358	gene	mutB_2
+MDLCJCPN_00359	CDS	argK	3.6.5.-	GTPase ArgK
+MDLCJCPN_00359	gene	argK
+MDLCJCPN_00360	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+MDLCJCPN_00360	gene	msrA
+MDLCJCPN_00361	CDS	hypothetical protein
+MDLCJCPN_00361	gene
+MDLCJCPN_00362	CDS	hypothetical protein
+MDLCJCPN_00362	gene
+MDLCJCPN_00363	CDS	hypothetical protein
+MDLCJCPN_00363	gene
+MDLCJCPN_00364	CDS	tfdR	HTH-type transcriptional regulator TdfR
+MDLCJCPN_00364	gene	tfdR
+MDLCJCPN_00365	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+MDLCJCPN_00365	gene	eptC_1
+MDLCJCPN_00366	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+MDLCJCPN_00366	gene
+MDLCJCPN_00367	CDS	hypothetical protein
+MDLCJCPN_00367	gene
+MDLCJCPN_00368	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+MDLCJCPN_00368	gene	ecfA1_1
+MDLCJCPN_00369	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+MDLCJCPN_00369	gene	ecfA2_1
+MDLCJCPN_00370	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+MDLCJCPN_00370	gene	ecfT_1
+MDLCJCPN_00371	CDS	truA	5.4.99.12	tRNA pseudouridine synthase A
+MDLCJCPN_00371	gene	truA
+MDLCJCPN_00372	CDS	hypothetical protein
+MDLCJCPN_00372	gene
+MDLCJCPN_00373	CDS	mdtE	Multidrug resistance protein MdtE
+MDLCJCPN_00373	gene	mdtE
+MDLCJCPN_00374	CDS	hypothetical protein
+MDLCJCPN_00374	gene
+MDLCJCPN_00375	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+MDLCJCPN_00375	gene	coaE_2
+MDLCJCPN_00376	CDS	bioB	2.8.1.6	Biotin synthase
+MDLCJCPN_00376	gene	bioB
+MDLCJCPN_00377	CDS	fcuA_1	Ferrichrome receptor FcuA
+MDLCJCPN_00377	gene	fcuA_1
+MDLCJCPN_00378	CDS	gsiB	Glutathione-binding protein GsiB
+MDLCJCPN_00378	gene	gsiB
+MDLCJCPN_00379	CDS	nikB_1	Nickel transport system permease protein NikB
+MDLCJCPN_00379	gene	nikB_1
+MDLCJCPN_00380	CDS	gsiD	Glutathione transport system permease protein GsiD
+MDLCJCPN_00380	gene	gsiD
+MDLCJCPN_00381	CDS	ddpD	putative D,D-dipeptide transport ATP-binding protein DdpD
+MDLCJCPN_00381	gene	ddpD
+MDLCJCPN_00382	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+MDLCJCPN_00382	gene	oppF_1
+MDLCJCPN_00383	CDS	fcuA_2	Ferrichrome receptor FcuA
+MDLCJCPN_00383	gene	fcuA_2
+MDLCJCPN_00384	CDS	fcuA_3	Ferrichrome receptor FcuA
+MDLCJCPN_00384	gene	fcuA_3
+MDLCJCPN_00385	CDS	hmuU_1	Hemin transport system permease protein HmuU
+MDLCJCPN_00385	gene	hmuU_1
+MDLCJCPN_00386	CDS	fecE	Fe(3+) dicitrate transport ATP-binding protein FecE
+MDLCJCPN_00386	gene	fecE
+MDLCJCPN_00387	CDS	hmuU_2	Hemin transport system permease protein HmuU
+MDLCJCPN_00387	gene	hmuU_2
+MDLCJCPN_00388	CDS	yhfQ	Putative ABC transporter substrate-binding lipoprotein YhfQ
+MDLCJCPN_00388	gene	yhfQ
+MDLCJCPN_00389	CDS	fcuA_4	Ferrichrome receptor FcuA
+MDLCJCPN_00389	gene	fcuA_4
+MDLCJCPN_00390	CDS	rplQ	50S ribosomal protein L17
+MDLCJCPN_00390	gene	rplQ
+MDLCJCPN_00391	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+MDLCJCPN_00391	gene	rpoA
+MDLCJCPN_00392	CDS	rpsK	30S ribosomal protein S11
+MDLCJCPN_00392	gene	rpsK
+MDLCJCPN_00393	CDS	rpsM	30S ribosomal protein S13
+MDLCJCPN_00393	gene	rpsM
+MDLCJCPN_00394	CDS	infA	Translation initiation factor IF-1
+MDLCJCPN_00394	gene	infA
+MDLCJCPN_00395	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+MDLCJCPN_00395	gene	map
+MDLCJCPN_00396	CDS	adk	2.7.4.3	Adenylate kinase
+MDLCJCPN_00396	gene	adk
+MDLCJCPN_00397	CDS	secY	Protein translocase subunit SecY
+MDLCJCPN_00397	gene	secY
+MDLCJCPN_00398	CDS	rplO	50S ribosomal protein L15
+MDLCJCPN_00398	gene	rplO
+MDLCJCPN_00399	CDS	rpmD	50S ribosomal protein L30
+MDLCJCPN_00399	gene	rpmD
+MDLCJCPN_00400	CDS	rpsE	30S ribosomal protein S5
+MDLCJCPN_00400	gene	rpsE
+MDLCJCPN_00401	CDS	rplR	50S ribosomal protein L18
+MDLCJCPN_00401	gene	rplR
+MDLCJCPN_00402	CDS	rplF	50S ribosomal protein L6
+MDLCJCPN_00402	gene	rplF
+MDLCJCPN_00403	CDS	rpsH	30S ribosomal protein S8
+MDLCJCPN_00403	gene	rpsH
+MDLCJCPN_00404	CDS	rpsN2	Alternate 30S ribosomal protein S14
+MDLCJCPN_00404	gene	rpsN2
+MDLCJCPN_00405	CDS	rplE	50S ribosomal protein L5
+MDLCJCPN_00405	gene	rplE
+MDLCJCPN_00406	CDS	rplX	50S ribosomal protein L24
+MDLCJCPN_00406	gene	rplX
+MDLCJCPN_00407	CDS	rplN	50S ribosomal protein L14
+MDLCJCPN_00407	gene	rplN
+MDLCJCPN_00408	CDS	rpsQ	30S ribosomal protein S17
+MDLCJCPN_00408	gene	rpsQ
+MDLCJCPN_00409	CDS	rpmC	50S ribosomal protein L29
+MDLCJCPN_00409	gene	rpmC
+MDLCJCPN_00410	CDS	rplP	50S ribosomal protein L16
+MDLCJCPN_00410	gene	rplP
+MDLCJCPN_00411	CDS	rpsC	30S ribosomal protein S3
+MDLCJCPN_00411	gene	rpsC
+MDLCJCPN_00412	CDS	rplV	50S ribosomal protein L22
+MDLCJCPN_00412	gene	rplV
+MDLCJCPN_00413	CDS	rpsS	30S ribosomal protein S19
+MDLCJCPN_00413	gene	rpsS
+MDLCJCPN_00414	CDS	rplB	50S ribosomal protein L2
+MDLCJCPN_00414	gene	rplB
+MDLCJCPN_00415	CDS	rplW	50S ribosomal protein L23
+MDLCJCPN_00415	gene	rplW
+MDLCJCPN_00416	CDS	rplD	50S ribosomal protein L4
+MDLCJCPN_00416	gene	rplD
+MDLCJCPN_00417	CDS	rplC	50S ribosomal protein L3
+MDLCJCPN_00417	gene	rplC
+MDLCJCPN_00418	CDS	rpsJ	30S ribosomal protein S10
+MDLCJCPN_00418	gene	rpsJ
+MDLCJCPN_00419	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+MDLCJCPN_00419	gene	gyrB
+MDLCJCPN_00420	CDS	pbpF_1	Penicillin-binding protein 1F
+MDLCJCPN_00420	gene	pbpF_1
+MDLCJCPN_00421	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+MDLCJCPN_00421	gene	dcuB
+MDLCJCPN_00422	CDS	rpsI	30S ribosomal protein S9
+MDLCJCPN_00422	gene	rpsI
+MDLCJCPN_00423	CDS	rplM	50S ribosomal protein L13
+MDLCJCPN_00423	gene	rplM
+MDLCJCPN_00424	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+MDLCJCPN_00424	gene	ftsH
+MDLCJCPN_00425	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+MDLCJCPN_00425	gene	hpt
+MDLCJCPN_00426	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+MDLCJCPN_00426	gene	tilS
+MDLCJCPN_00427	CDS	ppx	3.6.1.11	Exopolyphosphatase
+MDLCJCPN_00427	gene	ppx
+MDLCJCPN_00428	CDS	yugI	General stress protein 13
+MDLCJCPN_00428	gene	yugI
+MDLCJCPN_00429	CDS	ftsL	Cell division protein FtsL
+MDLCJCPN_00429	gene	ftsL
+MDLCJCPN_00430	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+MDLCJCPN_00430	gene	dacB
+MDLCJCPN_00431	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+MDLCJCPN_00431	gene	bepA
+MDLCJCPN_00432	CDS	hypothetical protein
+MDLCJCPN_00432	gene
+MDLCJCPN_00433	CDS	panT	Pantothenic acid transporter PanT
+MDLCJCPN_00433	gene	panT
+MDLCJCPN_00434	CDS	hypothetical protein
+MDLCJCPN_00434	gene
+MDLCJCPN_00435	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+MDLCJCPN_00435	gene	cshE
+MDLCJCPN_00436	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+MDLCJCPN_00436	gene	amaA
+MDLCJCPN_00437	tRNA	tRNA-Leu(caa)
+MDLCJCPN_00437	gene
+MDLCJCPN_00438	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+MDLCJCPN_00438	gene	surE
+MDLCJCPN_00439	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+MDLCJCPN_00439	gene
+MDLCJCPN_00440	CDS	hypothetical protein
+MDLCJCPN_00440	gene
+MDLCJCPN_00441	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+MDLCJCPN_00441	gene	psd
+MDLCJCPN_00442	CDS	hypothetical protein
+MDLCJCPN_00442	gene
+MDLCJCPN_00443	CDS	hypothetical protein
+MDLCJCPN_00443	gene
+MDLCJCPN_00444	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+MDLCJCPN_00444	gene	purF_1
+MDLCJCPN_00445	CDS	hypothetical protein
+MDLCJCPN_00445	gene
+MDLCJCPN_00446	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+MDLCJCPN_00446	gene	ugtP
+MDLCJCPN_00447	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+MDLCJCPN_00447	gene	gtaB
+MDLCJCPN_00448	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+MDLCJCPN_00448	gene	galE
+MDLCJCPN_00449	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+MDLCJCPN_00449	gene	pgcA
+MDLCJCPN_00450	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+MDLCJCPN_00450	gene	glnQ_1
+MDLCJCPN_00451	CDS	glnP_1	Glutamine transport system permease protein GlnP
+MDLCJCPN_00451	gene	glnP_1
+MDLCJCPN_00452	CDS	fliY_1	L-cystine-binding protein FliY
+MDLCJCPN_00452	gene	fliY_1
+MDLCJCPN_00453	CDS	artP_1	Arginine-binding extracellular protein ArtP
+MDLCJCPN_00453	gene	artP_1
+MDLCJCPN_00454	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+MDLCJCPN_00454	gene	rsuA
+MDLCJCPN_00455	CDS	regX3_1	Sensory transduction protein regX3
+MDLCJCPN_00455	gene	regX3_1
+MDLCJCPN_00456	CDS	nikE	3.6.3.24	Nickel import ATP-binding protein NikE
+MDLCJCPN_00456	gene	nikE
+MDLCJCPN_00457	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+MDLCJCPN_00457	gene	oppD_1
+MDLCJCPN_00458	CDS	oppC	Oligopeptide transport system permease protein OppC
+MDLCJCPN_00458	gene	oppC
+MDLCJCPN_00459	CDS	dppB	Dipeptide transport system permease protein DppB
+MDLCJCPN_00459	gene	dppB
+MDLCJCPN_00460	CDS	tal	2.2.1.2	Transaldolase
+MDLCJCPN_00460	gene	tal
+MDLCJCPN_00461	CDS	gltC_2	HTH-type transcriptional regulator GltC
+MDLCJCPN_00461	gene	gltC_2
+MDLCJCPN_00462	CDS	3.1.27.-	Ribonuclease
+MDLCJCPN_00462	gene
+MDLCJCPN_00463	CDS	Barstar
+MDLCJCPN_00463	gene
+MDLCJCPN_00464	CDS	hmuU_3	Hemin transport system permease protein HmuU
+MDLCJCPN_00464	gene	hmuU_3
+MDLCJCPN_00465	CDS	fepC	Ferric enterobactin transport ATP-binding protein FepC
+MDLCJCPN_00465	gene	fepC
+MDLCJCPN_00466	CDS	hypothetical protein
+MDLCJCPN_00466	gene
+MDLCJCPN_00467	CDS	btuF_1	Vitamin B12-binding protein
+MDLCJCPN_00467	gene	btuF_1
+MDLCJCPN_00468	CDS	hypothetical protein
+MDLCJCPN_00468	gene
+MDLCJCPN_00469	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+MDLCJCPN_00469	gene	madA
+MDLCJCPN_00470	CDS	hypothetical protein
+MDLCJCPN_00470	gene
+MDLCJCPN_00471	CDS	hypothetical protein
+MDLCJCPN_00471	gene
+MDLCJCPN_00472	CDS	ypdA	2.7.13.3	Sensor histidine kinase YpdA
+MDLCJCPN_00472	gene	ypdA
+MDLCJCPN_00473	CDS	ypdB	Transcriptional regulatory protein YpdB
+MDLCJCPN_00473	gene	ypdB
+MDLCJCPN_00474	CDS	yafQ	3.1.-.-	mRNA interferase YafQ
+MDLCJCPN_00474	gene	yafQ
+MDLCJCPN_00475	CDS	hypothetical protein
+MDLCJCPN_00475	gene
+MDLCJCPN_00476	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+MDLCJCPN_00476	gene	gcdB_1
+MDLCJCPN_00477	CDS	hypothetical protein
+MDLCJCPN_00477	gene
+MDLCJCPN_00478	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+MDLCJCPN_00478	gene	flK
+MDLCJCPN_00479	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+MDLCJCPN_00479	gene	bioA
+MDLCJCPN_00480	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+MDLCJCPN_00480	gene	rclA
+MDLCJCPN_00481	CDS	hypothetical protein
+MDLCJCPN_00481	gene
+MDLCJCPN_00482	CDS	hypothetical protein
+MDLCJCPN_00482	gene
+MDLCJCPN_00483	CDS	hypothetical protein
+MDLCJCPN_00483	gene
+MDLCJCPN_00484	CDS	hypothetical protein
+MDLCJCPN_00484	gene
+MDLCJCPN_00485	CDS	hypothetical protein
+MDLCJCPN_00485	gene
+MDLCJCPN_00486	CDS	hypothetical protein
+MDLCJCPN_00486	gene
+MDLCJCPN_00487	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+MDLCJCPN_00487	gene	yxeP
+MDLCJCPN_00488	CDS	yjiG	Inner membrane protein YjiG
+MDLCJCPN_00488	gene	yjiG
+MDLCJCPN_00489	CDS	hypothetical protein
+MDLCJCPN_00489	gene
+MDLCJCPN_00490	tRNA	tRNA-Gly(ccc)
+MDLCJCPN_00490	gene
+MDLCJCPN_00491	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+MDLCJCPN_00491	gene	purA
+MDLCJCPN_00492	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+MDLCJCPN_00492	gene	purB
+MDLCJCPN_00493	CDS	1.18.1.2	Ferredoxin--NADP reductase
+MDLCJCPN_00493	gene
+MDLCJCPN_00494	CDS	5.3.2.-	putative tautomerase
+MDLCJCPN_00494	gene
+MDLCJCPN_00495	CDS	mepA	Multidrug export protein MepA
+MDLCJCPN_00495	gene	mepA
+MDLCJCPN_00496	CDS	hypothetical protein
+MDLCJCPN_00496	gene
+MDLCJCPN_00497	CDS	hypothetical protein
+MDLCJCPN_00497	gene
+MDLCJCPN_00498	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+MDLCJCPN_00498	gene	cnrA
+MDLCJCPN_00499	CDS	Putative universal stress protein
+MDLCJCPN_00499	gene
+MDLCJCPN_00500	CDS	Putative universal stress protein
+MDLCJCPN_00500	gene
+MDLCJCPN_00501	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+MDLCJCPN_00501	gene	teaD
+MDLCJCPN_00502	CDS	typA	GTP-binding protein TypA/BipA
+MDLCJCPN_00502	gene	typA
+MDLCJCPN_00503	CDS	hypothetical protein
+MDLCJCPN_00503	gene
+MDLCJCPN_00504	CDS	hypothetical protein
+MDLCJCPN_00504	gene
+MDLCJCPN_00505	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+MDLCJCPN_00505	gene	upp
+MDLCJCPN_00506	CDS	hypothetical protein
+MDLCJCPN_00506	gene
+MDLCJCPN_00507	CDS	potE_2	Putrescine transporter PotE
+MDLCJCPN_00507	gene	potE_2
+MDLCJCPN_00508	CDS	greA	Transcription elongation factor GreA
+MDLCJCPN_00508	gene	greA
+MDLCJCPN_00509	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+MDLCJCPN_00509	gene	lysS
+MDLCJCPN_00510	CDS	hypothetical protein
+MDLCJCPN_00510	gene
+MDLCJCPN_00511	CDS	hypothetical protein
+MDLCJCPN_00511	gene
+MDLCJCPN_00512	CDS	S-adenosyl-L-methionine-binding protein
+MDLCJCPN_00512	gene
+MDLCJCPN_00513	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+MDLCJCPN_00513	gene	apeB
+MDLCJCPN_00514	CDS	hypothetical protein
+MDLCJCPN_00514	gene
+MDLCJCPN_00515	CDS	hypothetical protein
+MDLCJCPN_00515	gene
+MDLCJCPN_00516	CDS	hypothetical protein
+MDLCJCPN_00516	gene
+MDLCJCPN_00517	CDS	hypothetical protein
+MDLCJCPN_00517	gene
+MDLCJCPN_00518	CDS	Putative universal stress protein
+MDLCJCPN_00518	gene
+MDLCJCPN_00519	CDS	rnj	3.1.-.-	Ribonuclease J
+MDLCJCPN_00519	gene	rnj
+MDLCJCPN_00520	CDS	hypothetical protein
+MDLCJCPN_00520	gene
+MDLCJCPN_00521	CDS	hypothetical protein
+MDLCJCPN_00521	gene
+MDLCJCPN_00522	CDS	hypothetical protein
+MDLCJCPN_00522	gene
+MDLCJCPN_00523	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+MDLCJCPN_00523	gene	folE
+MDLCJCPN_00524	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+MDLCJCPN_00524	gene	queE
+MDLCJCPN_00525	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+MDLCJCPN_00525	gene	queD
+MDLCJCPN_00526	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+MDLCJCPN_00526	gene	queC
+MDLCJCPN_00527	CDS	hypothetical protein
+MDLCJCPN_00527	gene
+MDLCJCPN_00528	tRNA	tRNA-Ala(cgc)
+MDLCJCPN_00528	gene
+MDLCJCPN_00529	CDS	hypothetical protein
+MDLCJCPN_00529	gene
+MDLCJCPN_00530	CDS	fhuA	Ferrichrome-iron receptor
+MDLCJCPN_00530	gene	fhuA
+MDLCJCPN_00531	CDS	bacA_1	Vitamin B12 transport ATP-binding protein BacA
+MDLCJCPN_00531	gene	bacA_1
+MDLCJCPN_00532	CDS	hypothetical protein
+MDLCJCPN_00532	gene
+MDLCJCPN_00533	CDS	hypothetical protein
+MDLCJCPN_00533	gene
+MDLCJCPN_00534	CDS	hypothetical protein
+MDLCJCPN_00534	gene
+MDLCJCPN_00535	CDS	hypothetical protein
+MDLCJCPN_00535	gene
+MDLCJCPN_00536	CDS	hypothetical protein
+MDLCJCPN_00536	gene
+MDLCJCPN_00537	CDS	hypothetical protein
+MDLCJCPN_00537	gene
+MDLCJCPN_00538	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+MDLCJCPN_00538	gene	yabJ
+MDLCJCPN_00539	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+MDLCJCPN_00539	gene	nfrA1
+MDLCJCPN_00540	CDS	hypothetical protein
+MDLCJCPN_00540	gene
+MDLCJCPN_00541	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+MDLCJCPN_00541	gene	glmM
+MDLCJCPN_00542	CDS	cdaR	CdaA regulatory protein CdaR
+MDLCJCPN_00542	gene	cdaR
+MDLCJCPN_00543	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+MDLCJCPN_00543	gene	cdaA
+MDLCJCPN_00544	CDS	hypothetical protein
+MDLCJCPN_00544	gene
+MDLCJCPN_00545	CDS	gltC_3	HTH-type transcriptional regulator GltC
+MDLCJCPN_00545	gene	gltC_3
+MDLCJCPN_00546	CDS	por	1.2.7.1	Pyruvate synthase
+MDLCJCPN_00546	gene	por
+MDLCJCPN_00547	CDS	relG	3.1.-.-	Toxin RelG
+MDLCJCPN_00547	gene	relG
+MDLCJCPN_00548	CDS	hypothetical protein
+MDLCJCPN_00548	gene
+MDLCJCPN_00549	CDS	hypothetical protein
+MDLCJCPN_00549	gene
+MDLCJCPN_00550	CDS	btuB_1	Vitamin B12 transporter BtuB
+MDLCJCPN_00550	gene	btuB_1
+MDLCJCPN_00551	CDS	folP_2	2.5.1.15	Dihydropteroate synthase
+MDLCJCPN_00551	gene	folP_2
+MDLCJCPN_00552	CDS	hypothetical protein
+MDLCJCPN_00552	gene
+MDLCJCPN_00553	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+MDLCJCPN_00553	gene	ribH
+MDLCJCPN_00554	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+MDLCJCPN_00554	gene	ribBA
+MDLCJCPN_00555	CDS	ribE	2.5.1.9	Riboflavin synthase
+MDLCJCPN_00555	gene	ribE
+MDLCJCPN_00556	CDS	ribD	Riboflavin biosynthesis protein RibD
+MDLCJCPN_00556	gene	ribD
+MDLCJCPN_00557	CDS	tmk	2.7.4.9	Thymidylate kinase
+MDLCJCPN_00557	gene	tmk
+MDLCJCPN_00558	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+MDLCJCPN_00558	gene	pth
+MDLCJCPN_00559	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+MDLCJCPN_00559	gene	prs
+MDLCJCPN_00560	CDS	glmU	Bifunctional protein GlmU
+MDLCJCPN_00560	gene	glmU
+MDLCJCPN_00561	CDS	yocH	Cell wall-binding protein YocH
+MDLCJCPN_00561	gene	yocH
+MDLCJCPN_00562	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+MDLCJCPN_00562	gene	trpS
+MDLCJCPN_00563	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+MDLCJCPN_00563	gene	glmS
+MDLCJCPN_00564	CDS	hypothetical protein
+MDLCJCPN_00564	gene
+MDLCJCPN_00565	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+MDLCJCPN_00565	gene	sppA
+MDLCJCPN_00566	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+MDLCJCPN_00566	gene	ecfT_2
+MDLCJCPN_00567	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+MDLCJCPN_00567	gene	ecfA2_2
+MDLCJCPN_00568	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+MDLCJCPN_00568	gene	ecfA1_2
+MDLCJCPN_00569	CDS	mscS	Small-conductance mechanosensitive channel
+MDLCJCPN_00569	gene	mscS
+MDLCJCPN_00570	CDS	folD	Bifunctional protein FolD protein
+MDLCJCPN_00570	gene	folD
+MDLCJCPN_00571	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+MDLCJCPN_00571	gene	fhs
+MDLCJCPN_00572	CDS	spoVD	Stage V sporulation protein D
+MDLCJCPN_00572	gene	spoVD
+MDLCJCPN_00573	CDS	cca	2.7.7.72	CCA-adding enzyme
+MDLCJCPN_00573	gene	cca
+MDLCJCPN_00574	CDS	1.1.1.38	NAD-dependent malic enzyme
+MDLCJCPN_00574	gene
+MDLCJCPN_00575	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+MDLCJCPN_00575	gene
+MDLCJCPN_00576	CDS	hypothetical protein
+MDLCJCPN_00576	gene
+MDLCJCPN_00577	CDS	hypothetical protein
+MDLCJCPN_00577	gene
+MDLCJCPN_00578	CDS	hypothetical protein
+MDLCJCPN_00578	gene
+MDLCJCPN_00579	CDS	hypothetical protein
+MDLCJCPN_00579	gene
+MDLCJCPN_00580	CDS	hypothetical protein
+MDLCJCPN_00580	gene
+MDLCJCPN_00581	CDS	hypothetical protein
+MDLCJCPN_00581	gene
+MDLCJCPN_00582	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+MDLCJCPN_00582	gene	rpoC
+MDLCJCPN_00583	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+MDLCJCPN_00583	gene	rpoB
+MDLCJCPN_00584	CDS	rd	1.-.-.-	Rubredoxin
+MDLCJCPN_00584	gene	rd
+MDLCJCPN_00585	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+MDLCJCPN_00585	gene	dfx
+MDLCJCPN_00586	CDS	cfiA	6.4.1.7	2-oxoglutarate carboxylase large subunit
+MDLCJCPN_00586	gene	cfiA
+MDLCJCPN_00587	CDS	hypothetical protein
+MDLCJCPN_00587	gene
+MDLCJCPN_00588	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+MDLCJCPN_00588	gene	mnmE
+MDLCJCPN_00589	CDS	udp	2.4.2.3	Uridine phosphorylase
+MDLCJCPN_00589	gene	udp
+MDLCJCPN_00590	CDS	perR_1	Transcriptional regulator PerR
+MDLCJCPN_00590	gene	perR_1
+MDLCJCPN_00591	CDS	hypothetical protein
+MDLCJCPN_00591	gene
+MDLCJCPN_00592	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+MDLCJCPN_00592	gene	znuA
+MDLCJCPN_00593	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+MDLCJCPN_00593	gene	znuC_1
+MDLCJCPN_00594	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+MDLCJCPN_00594	gene	znuB
+MDLCJCPN_00595	CDS	hypothetical protein
+MDLCJCPN_00595	gene
+MDLCJCPN_00596	CDS	hypothetical protein
+MDLCJCPN_00596	gene
+MDLCJCPN_00597	CDS	hypothetical protein
+MDLCJCPN_00597	gene
+MDLCJCPN_00598	CDS	hypothetical protein
+MDLCJCPN_00598	gene
+MDLCJCPN_00599	CDS	hypothetical protein
+MDLCJCPN_00599	gene
+MDLCJCPN_00600	CDS	hypothetical protein
+MDLCJCPN_00600	gene
+MDLCJCPN_00601	CDS	phnV	Putative 2-aminoethylphosphonate transport system permease protein PhnV
+MDLCJCPN_00601	gene	phnV
+MDLCJCPN_00602	CDS	hypothetical protein
+MDLCJCPN_00602	gene
+MDLCJCPN_00603	CDS	hypothetical protein
+MDLCJCPN_00603	gene
+MDLCJCPN_00604	CDS	hypothetical protein
+MDLCJCPN_00604	gene
+MDLCJCPN_00605	CDS	hypothetical protein
+MDLCJCPN_00605	gene
+MDLCJCPN_00606	CDS	epsJ	2.4.-.-	putative glycosyltransferase EpsJ
+MDLCJCPN_00606	gene	epsJ
+MDLCJCPN_00607	CDS	hypothetical protein
+MDLCJCPN_00607	gene
+MDLCJCPN_00608	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+MDLCJCPN_00608	gene	eptC_2
+MDLCJCPN_00609	CDS	hypothetical protein
+MDLCJCPN_00609	gene
+MDLCJCPN_00610	CDS	icaB	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+MDLCJCPN_00610	gene	icaB
+MDLCJCPN_00611	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+MDLCJCPN_00611	gene	bshA
+MDLCJCPN_00612	CDS	argG	6.3.4.5	Argininosuccinate synthase
+MDLCJCPN_00612	gene	argG
+MDLCJCPN_00613	CDS	argH	4.3.2.1	Argininosuccinate lyase
+MDLCJCPN_00613	gene	argH
+MDLCJCPN_00614	CDS	hypothetical protein
+MDLCJCPN_00614	gene
+MDLCJCPN_00615	CDS	hypothetical protein
+MDLCJCPN_00615	gene
+MDLCJCPN_00616	CDS	hypothetical protein
+MDLCJCPN_00616	gene
+MDLCJCPN_00617	CDS	ffh	Signal recognition particle protein
+MDLCJCPN_00617	gene	ffh
+MDLCJCPN_00618	CDS	rpsP	30S ribosomal protein S16
+MDLCJCPN_00618	gene	rpsP
+MDLCJCPN_00619	CDS	hypothetical protein
+MDLCJCPN_00619	gene
+MDLCJCPN_00620	CDS	hypothetical protein
+MDLCJCPN_00620	gene
+MDLCJCPN_00621	CDS	rimM	Ribosome maturation factor RimM
+MDLCJCPN_00621	gene	rimM
+MDLCJCPN_00622	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+MDLCJCPN_00622	gene	trmD
+MDLCJCPN_00623	CDS	hypothetical protein
+MDLCJCPN_00623	gene
+MDLCJCPN_00624	CDS	putative transcriptional regulatory protein
+MDLCJCPN_00624	gene
+MDLCJCPN_00625	CDS	hypothetical protein
+MDLCJCPN_00625	gene
+MDLCJCPN_00626	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+MDLCJCPN_00626	gene	ldhB_1
+MDLCJCPN_00627	CDS	hypothetical protein
+MDLCJCPN_00627	gene
+MDLCJCPN_00628	CDS	hypothetical protein
+MDLCJCPN_00628	gene
+MDLCJCPN_00629	CDS	btuB_2	Vitamin B12 transporter BtuB
+MDLCJCPN_00629	gene	btuB_2
+MDLCJCPN_00630	CDS	prn_1	Pertactin autotransporter
+MDLCJCPN_00630	gene	prn_1
+MDLCJCPN_00631	CDS	hypothetical protein
+MDLCJCPN_00631	gene
+MDLCJCPN_00632	CDS	exbB_1	Biopolymer transport protein ExbB
+MDLCJCPN_00632	gene	exbB_1
+MDLCJCPN_00633	CDS	hypothetical protein
+MDLCJCPN_00633	gene
+MDLCJCPN_00634	CDS	hypothetical protein
+MDLCJCPN_00634	gene
+MDLCJCPN_00635	CDS	rsmG	2.1.1.170	Ribosomal RNA small subunit methyltransferase G
+MDLCJCPN_00635	gene	rsmG
+MDLCJCPN_00636	CDS	hypothetical protein
+MDLCJCPN_00636	gene
+MDLCJCPN_00637	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+MDLCJCPN_00637	gene	proA
+MDLCJCPN_00638	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+MDLCJCPN_00638	gene	brnQ
+MDLCJCPN_00639	CDS	corA	Cobalt/magnesium transport protein CorA
+MDLCJCPN_00639	gene	corA
+MDLCJCPN_00640	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+MDLCJCPN_00640	gene	recQ
+MDLCJCPN_00641	CDS	hypothetical protein
+MDLCJCPN_00641	gene
+MDLCJCPN_00642	CDS	rpsO	30S ribosomal protein S15
+MDLCJCPN_00642	gene	rpsO
+MDLCJCPN_00643	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+MDLCJCPN_00643	gene	yxdL
+MDLCJCPN_00644	CDS	hypothetical protein
+MDLCJCPN_00644	gene
+MDLCJCPN_00645	CDS	hypothetical protein
+MDLCJCPN_00645	gene
+MDLCJCPN_00646	CDS	hypothetical protein
+MDLCJCPN_00646	gene
+MDLCJCPN_00647	CDS	hypothetical protein
+MDLCJCPN_00647	gene
+MDLCJCPN_00648	CDS	uvrC	UvrABC system protein C
+MDLCJCPN_00648	gene	uvrC
+MDLCJCPN_00649	CDS	uvrA	UvrABC system protein A
+MDLCJCPN_00649	gene	uvrA
+MDLCJCPN_00650	CDS	uvrB	UvrABC system protein B
+MDLCJCPN_00650	gene	uvrB
+MDLCJCPN_00651	CDS	hypothetical protein
+MDLCJCPN_00651	gene
+MDLCJCPN_00652	CDS	hypothetical protein
+MDLCJCPN_00652	gene
+MDLCJCPN_00653	CDS	hypothetical protein
+MDLCJCPN_00653	gene
+MDLCJCPN_00654	CDS	perR_2	Peroxide operon regulator
+MDLCJCPN_00654	gene	perR_2
+MDLCJCPN_00655	CDS	hypothetical protein
+MDLCJCPN_00655	gene
+MDLCJCPN_00656	CDS	hypothetical protein
+MDLCJCPN_00656	gene
+MDLCJCPN_00657	CDS	hypothetical protein
+MDLCJCPN_00657	gene
+MDLCJCPN_00658	CDS	htpX	3.4.24.-	Protease HtpX
+MDLCJCPN_00658	gene	htpX
+MDLCJCPN_00659	CDS	trkH	Trk system potassium uptake protein TrkH
+MDLCJCPN_00659	gene	trkH
+MDLCJCPN_00660	CDS	trkA	Trk system potassium uptake protein TrkA
+MDLCJCPN_00660	gene	trkA
+MDLCJCPN_00661	CDS	sdcS	Sodium-dependent dicarboxylate transporter SdcS
+MDLCJCPN_00661	gene	sdcS
+MDLCJCPN_00662	CDS	hypothetical protein
+MDLCJCPN_00662	gene
+MDLCJCPN_00663	CDS	hypothetical protein
+MDLCJCPN_00663	gene
+MDLCJCPN_00664	CDS	cynR	HTH-type transcriptional regulator CynR
+MDLCJCPN_00664	gene	cynR
+MDLCJCPN_00665	CDS	5.1.3.2	UDP-glucose 4-epimerase
+MDLCJCPN_00665	gene
+MDLCJCPN_00666	CDS	arnT_3	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+MDLCJCPN_00666	gene	arnT_3
+MDLCJCPN_00667	CDS	baeS	2.7.13.3	Signal transduction histidine-protein kinase BaeS
+MDLCJCPN_00667	gene	baeS
+MDLCJCPN_00668	CDS	regX3_2	Sensory transduction protein regX3
+MDLCJCPN_00668	gene	regX3_2
+MDLCJCPN_00669	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+MDLCJCPN_00669	gene	dgt
+MDLCJCPN_00670	CDS	hypothetical protein
+MDLCJCPN_00670	gene
+MDLCJCPN_00671	CDS	hypothetical protein
+MDLCJCPN_00671	gene
+MDLCJCPN_00672	CDS	hypothetical protein
+MDLCJCPN_00672	gene
+MDLCJCPN_00673	CDS	hypothetical protein
+MDLCJCPN_00673	gene
+MDLCJCPN_00674	CDS	hypothetical protein
+MDLCJCPN_00674	gene
+MDLCJCPN_00675	CDS	hypothetical protein
+MDLCJCPN_00675	gene
+MDLCJCPN_00676	CDS	hypothetical protein
+MDLCJCPN_00676	gene
+MDLCJCPN_00677	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+MDLCJCPN_00677	gene	mutX
+MDLCJCPN_00678	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+MDLCJCPN_00678	gene	mutY
+MDLCJCPN_00679	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+MDLCJCPN_00679	gene	cpdA_1
+MDLCJCPN_00680	CDS	hypothetical protein
+MDLCJCPN_00680	gene
+MDLCJCPN_00681	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+MDLCJCPN_00681	gene	gyrA
+MDLCJCPN_00682	CDS	hypothetical protein
+MDLCJCPN_00682	gene
+MDLCJCPN_00683	CDS	hypothetical protein
+MDLCJCPN_00683	gene
+MDLCJCPN_00684	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+MDLCJCPN_00684	gene	yheS
+MDLCJCPN_00685	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+MDLCJCPN_00685	gene	pilQ
+MDLCJCPN_00686	CDS	hypothetical protein
+MDLCJCPN_00686	gene
+MDLCJCPN_00687	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+MDLCJCPN_00687	gene	pgi
+MDLCJCPN_00688	CDS	lptD_2	LPS-assembly protein LptD
+MDLCJCPN_00688	gene	lptD_2
+MDLCJCPN_00689	CDS	hypothetical protein
+MDLCJCPN_00689	gene
+MDLCJCPN_00690	CDS	hypothetical protein
+MDLCJCPN_00690	gene
+MDLCJCPN_00691	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+MDLCJCPN_00691	gene
+MDLCJCPN_00692	CDS	hypothetical protein
+MDLCJCPN_00692	gene
+MDLCJCPN_00693	CDS	cmk	2.7.4.25	Cytidylate kinase
+MDLCJCPN_00693	gene	cmk
+MDLCJCPN_00694	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+MDLCJCPN_00694	gene	plsC
+MDLCJCPN_00695	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+MDLCJCPN_00695	gene	ispH
+MDLCJCPN_00696	CDS	bioY_1	Biotin transporter BioY
+MDLCJCPN_00696	gene	bioY_1
+MDLCJCPN_00697	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+MDLCJCPN_00697	gene	sodA
+MDLCJCPN_00698	tRNA	tRNA-Thr(cgt)
+MDLCJCPN_00698	gene
+MDLCJCPN_00699	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+MDLCJCPN_00699	gene	ydfG
+MDLCJCPN_00700	CDS	yrrB_1	TPR repeat-containing protein YrrB
+MDLCJCPN_00700	gene	yrrB_1
+MDLCJCPN_00701	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+MDLCJCPN_00701	gene	patB
+MDLCJCPN_00702	CDS	hypothetical protein
+MDLCJCPN_00702	gene
+MDLCJCPN_00703	CDS	glnH_2	ABC transporter glutamine-binding protein GlnH
+MDLCJCPN_00703	gene	glnH_2
+MDLCJCPN_00704	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+MDLCJCPN_00704	gene	glnQ_2
+MDLCJCPN_00705	CDS	glnQ_3	Glutamine transport ATP-binding protein GlnQ
+MDLCJCPN_00705	gene	glnQ_3
+MDLCJCPN_00706	CDS	glnP_2	Glutamine transport system permease protein GlnP
+MDLCJCPN_00706	gene	glnP_2
+MDLCJCPN_00707	CDS	glnM_1	putative glutamine ABC transporter permease protein GlnM
+MDLCJCPN_00707	gene	glnM_1
+MDLCJCPN_00708	CDS	hypothetical protein
+MDLCJCPN_00708	gene
+MDLCJCPN_00709	CDS	hypothetical protein
+MDLCJCPN_00709	gene
+MDLCJCPN_00710	CDS	hypothetical protein
+MDLCJCPN_00710	gene
+MDLCJCPN_00711	CDS	fcuA_5	Ferrichrome receptor FcuA
+MDLCJCPN_00711	gene	fcuA_5
+MDLCJCPN_00712	CDS	putative ABC transporter ATP-binding protein
+MDLCJCPN_00712	gene
+MDLCJCPN_00713	CDS	putative ABC transporter permease protein
+MDLCJCPN_00713	gene
+MDLCJCPN_00714	CDS	hypothetical protein
+MDLCJCPN_00714	gene
+MDLCJCPN_00715	CDS	hypothetical protein
+MDLCJCPN_00715	gene
+MDLCJCPN_00716	CDS	yofA_1	HTH-type transcriptional regulator YofA
+MDLCJCPN_00716	gene	yofA_1
+MDLCJCPN_00717	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+MDLCJCPN_00717	gene	ldhB_2
+MDLCJCPN_00718	CDS	opuBA	Choline transport ATP-binding protein OpuBA
+MDLCJCPN_00718	gene	opuBA
+MDLCJCPN_00719	CDS	opuCB	Carnitine transport permease protein OpuCB
+MDLCJCPN_00719	gene	opuCB
+MDLCJCPN_00720	CDS	yjmD	1.-.-.-	putative zinc-type alcohol dehydrogenase-like protein YjmD
+MDLCJCPN_00720	gene	yjmD
+MDLCJCPN_00721	CDS	hypothetical protein
+MDLCJCPN_00721	gene
+MDLCJCPN_00722	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+MDLCJCPN_00722	gene	gndA
+MDLCJCPN_00723	CDS	futA1_1	Iron uptake protein A1
+MDLCJCPN_00723	gene	futA1_1
+MDLCJCPN_00724	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+MDLCJCPN_00724	gene	ugpC
+MDLCJCPN_00725	CDS	modB	Molybdenum transport system permease protein ModB
+MDLCJCPN_00725	gene	modB
+MDLCJCPN_00726	CDS	adh	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+MDLCJCPN_00726	gene	adh
+MDLCJCPN_00727	CDS	omp-alpha_1	Outer membrane protein alpha
+MDLCJCPN_00727	gene	omp-alpha_1
+MDLCJCPN_00728	CDS	hypothetical protein
+MDLCJCPN_00728	gene
+MDLCJCPN_00729	CDS	hypothetical protein
+MDLCJCPN_00729	gene
+MDLCJCPN_00730	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+MDLCJCPN_00730	gene	korA
+MDLCJCPN_00731	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+MDLCJCPN_00731	gene	korB
+MDLCJCPN_00732	CDS	esiB	Secretory immunoglobulin A-binding protein EsiB
+MDLCJCPN_00732	gene	esiB
+MDLCJCPN_00733	CDS	yigZ	IMPACT family member YigZ
+MDLCJCPN_00733	gene	yigZ
+MDLCJCPN_00734	CDS	hypothetical protein
+MDLCJCPN_00734	gene
+MDLCJCPN_00735	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+MDLCJCPN_00735	gene	yfkO
+MDLCJCPN_00736	CDS	yeeO	putative FMN/FAD exporter YeeO
+MDLCJCPN_00736	gene	yeeO
+MDLCJCPN_00737	CDS	hypothetical protein
+MDLCJCPN_00737	gene
+MDLCJCPN_00738	CDS	hypothetical protein
+MDLCJCPN_00738	gene
+MDLCJCPN_00739	tRNA	tRNA-Arg(acg)
+MDLCJCPN_00739	gene
+MDLCJCPN_00740	tRNA	tRNA-Trp(cca)
+MDLCJCPN_00740	gene
+MDLCJCPN_00741	CDS	dnaA	Chromosomal replication initiator protein DnaA
+MDLCJCPN_00741	gene	dnaA
+MDLCJCPN_00742	CDS	dnaN	2.7.7.7	DNA polymerase III subunit beta
+MDLCJCPN_00742	gene	dnaN
+MDLCJCPN_00743	CDS	hypothetical protein
+MDLCJCPN_00743	gene
+MDLCJCPN_00744	CDS	prn_2	Pertactin autotransporter
+MDLCJCPN_00744	gene	prn_2
+MDLCJCPN_00745	CDS	hypothetical protein
+MDLCJCPN_00745	gene
+MDLCJCPN_00746	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+MDLCJCPN_00746	gene	lcfB
+MDLCJCPN_00747	CDS	troA	Periplasmic zinc-binding protein TroA
+MDLCJCPN_00747	gene	troA
+MDLCJCPN_00748	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+MDLCJCPN_00748	gene	znuC_2
+MDLCJCPN_00749	CDS	mntB_1	Manganese transport system membrane protein MntB
+MDLCJCPN_00749	gene	mntB_1
+MDLCJCPN_00750	CDS	mntB_2	Manganese transport system membrane protein MntB
+MDLCJCPN_00750	gene	mntB_2
+MDLCJCPN_00751	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+MDLCJCPN_00751	gene	deoC
+MDLCJCPN_00752	CDS	hypothetical protein
+MDLCJCPN_00752	gene
+MDLCJCPN_00753	CDS	odh	1.5.1.28	Opine dehydrogenase
+MDLCJCPN_00753	gene	odh
+MDLCJCPN_00754	CDS	hypothetical protein
+MDLCJCPN_00754	gene
+MDLCJCPN_00755	CDS	fprA1_1	1.6.3.4	Flavo-diiron protein FprA1
+MDLCJCPN_00755	gene	fprA1_1
+MDLCJCPN_00756	CDS	mexA	Multidrug resistance protein MexA
+MDLCJCPN_00756	gene	mexA
+MDLCJCPN_00757	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+MDLCJCPN_00757	gene
+MDLCJCPN_00758	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+MDLCJCPN_00758	gene	ogt
+MDLCJCPN_00759	CDS	smc_2	Chromosome partition protein Smc
+MDLCJCPN_00759	gene	smc_2
+MDLCJCPN_00760	CDS	ftsY	Signal recognition particle receptor FtsY
+MDLCJCPN_00760	gene	ftsY
+MDLCJCPN_00761	CDS	hypothetical protein
+MDLCJCPN_00761	gene
+MDLCJCPN_00762	CDS	hypothetical protein
+MDLCJCPN_00762	gene
+MDLCJCPN_00763	CDS	hadI	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+MDLCJCPN_00763	gene	hadI
+MDLCJCPN_00764	CDS	hypothetical protein
+MDLCJCPN_00764	gene
+MDLCJCPN_00765	CDS	fas6	3.2.2.-	Cytokinin riboside 5'-monophosphate phosphoribohydrolase
+MDLCJCPN_00765	gene	fas6
+MDLCJCPN_00766	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+MDLCJCPN_00766	gene	rplGB
+MDLCJCPN_00767	CDS	rpsL	30S ribosomal protein S12
+MDLCJCPN_00767	gene	rpsL
+MDLCJCPN_00768	CDS	rpsG	30S ribosomal protein S7
+MDLCJCPN_00768	gene	rpsG
+MDLCJCPN_00769	CDS	fusA	Elongation factor G
+MDLCJCPN_00769	gene	fusA
+MDLCJCPN_00770	tRNA	tRNA-Asp(gtc)
+MDLCJCPN_00770	gene
+MDLCJCPN_00771	tRNA	tRNA-Gly(gcc)
+MDLCJCPN_00771	gene
+MDLCJCPN_00772	tRNA	tRNA-Cys(gca)
+MDLCJCPN_00772	gene
+MDLCJCPN_00773	tRNA	tRNA-Leu(taa)
+MDLCJCPN_00773	gene
+MDLCJCPN_00774	CDS	ybaK	4.2.-.-	Cys-tRNA(Pro)/Cys-tRNA(Cys) deacylase YbaK
+MDLCJCPN_00774	gene	ybaK
+MDLCJCPN_00775	CDS	recF_2	DNA replication and repair protein RecF
+MDLCJCPN_00775	gene	recF_2
+MDLCJCPN_00776	CDS	pyrB	2.1.3.2	Aspartate carbamoyltransferase
+MDLCJCPN_00776	gene	pyrB
+MDLCJCPN_00777	CDS	pyrC	3.5.2.3	Dihydroorotase
+MDLCJCPN_00777	gene	pyrC
+MDLCJCPN_00778	CDS	carA	6.3.5.5	Carbamoyl-phosphate synthase small chain
+MDLCJCPN_00778	gene	carA
+MDLCJCPN_00779	CDS	hypothetical protein
+MDLCJCPN_00779	gene
+MDLCJCPN_00780	CDS	hypothetical protein
+MDLCJCPN_00780	gene
+MDLCJCPN_00781	CDS	hypothetical protein
+MDLCJCPN_00781	gene
+MDLCJCPN_00782	CDS	glnA	6.3.1.2	Glutamine synthetase
+MDLCJCPN_00782	gene	glnA
+MDLCJCPN_00783	CDS	hypothetical protein
+MDLCJCPN_00783	gene
+MDLCJCPN_00784	CDS	rpsU	30S ribosomal protein S21
+MDLCJCPN_00784	gene	rpsU
+MDLCJCPN_00785	CDS	3.9.1.-	Purine nucleoside phosphoramidase
+MDLCJCPN_00785	gene
+MDLCJCPN_00786	CDS	mtaB	2.8.4.5	Threonylcarbamoyladenosine tRNA methylthiotransferase MtaB
+MDLCJCPN_00786	gene	mtaB
+MDLCJCPN_00787	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+MDLCJCPN_00787	gene	act
+MDLCJCPN_00788	CDS	dut	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+MDLCJCPN_00788	gene	dut
+MDLCJCPN_00789	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+MDLCJCPN_00789	gene	pnp
+MDLCJCPN_00790	CDS	18 kDa heat shock protein
+MDLCJCPN_00790	gene
+MDLCJCPN_00791	CDS	hypothetical protein
+MDLCJCPN_00791	gene
+MDLCJCPN_00792	CDS	hypothetical protein
+MDLCJCPN_00792	gene
+MDLCJCPN_00793	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+MDLCJCPN_00793	gene	ileS
+MDLCJCPN_00794	CDS	hypothetical protein
+MDLCJCPN_00794	gene
+MDLCJCPN_00795	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+MDLCJCPN_00795	gene	deoD
+MDLCJCPN_00796	CDS	hypothetical protein
+MDLCJCPN_00796	gene
+MDLCJCPN_00797	CDS	hypothetical protein
+MDLCJCPN_00797	gene
+MDLCJCPN_00798	CDS	sufC	Vegetative protein 296
+MDLCJCPN_00798	gene	sufC
+MDLCJCPN_00799	CDS	sufB	FeS cluster assembly protein SufB
+MDLCJCPN_00799	gene	sufB
+MDLCJCPN_00800	CDS	sufD	FeS cluster assembly protein SufD
+MDLCJCPN_00800	gene	sufD
+MDLCJCPN_00801	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+MDLCJCPN_00801	gene	sufS
+MDLCJCPN_00802	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+MDLCJCPN_00802	gene	sufU
+MDLCJCPN_00803	CDS	hypothetical protein
+MDLCJCPN_00803	gene
+MDLCJCPN_00804	CDS	hypothetical protein
+MDLCJCPN_00804	gene
+MDLCJCPN_00805	CDS	hypothetical protein
+MDLCJCPN_00805	gene
+MDLCJCPN_00806	CDS	hypothetical protein
+MDLCJCPN_00806	gene
+MDLCJCPN_00807	CDS	putative ABC transporter ATP-binding protein
+MDLCJCPN_00807	gene
+MDLCJCPN_00808	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+MDLCJCPN_00808	gene	mnhA1
+MDLCJCPN_00809	CDS	hycD	Formate hydrogenlyase subunit 4
+MDLCJCPN_00809	gene	hycD
+MDLCJCPN_00810	CDS	hycG	Formate hydrogenlyase subunit 7
+MDLCJCPN_00810	gene	hycG
+MDLCJCPN_00811	CDS	hypothetical protein
+MDLCJCPN_00811	gene
+MDLCJCPN_00812	CDS	hycE	Formate hydrogenlyase subunit 5
+MDLCJCPN_00812	gene	hycE
+MDLCJCPN_00813	CDS	hypothetical protein
+MDLCJCPN_00813	gene
+MDLCJCPN_00814	CDS	hypothetical protein
+MDLCJCPN_00814	gene
+MDLCJCPN_00815	CDS	hypothetical protein
+MDLCJCPN_00815	gene
+MDLCJCPN_00816	CDS	hypothetical protein
+MDLCJCPN_00816	gene
+MDLCJCPN_00817	CDS	ispE_1	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+MDLCJCPN_00817	gene	ispE_1
+MDLCJCPN_00818	CDS	hypothetical protein
+MDLCJCPN_00818	gene
+MDLCJCPN_00819	CDS	slpA	S-layer protein SlpA
+MDLCJCPN_00819	gene	slpA
+MDLCJCPN_00820	CDS	hypothetical protein
+MDLCJCPN_00820	gene
+MDLCJCPN_00821	CDS	ziaR	Transcriptional repressor SmtB 
+MDLCJCPN_00821	gene	ziaR
+MDLCJCPN_00822	CDS	hypothetical protein
+MDLCJCPN_00822	gene
+MDLCJCPN_00823	CDS	rluD	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+MDLCJCPN_00823	gene	rluD
+MDLCJCPN_00824	CDS	hypothetical protein
+MDLCJCPN_00824	gene
+MDLCJCPN_00825	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+MDLCJCPN_00825	gene	cpdA_2
+MDLCJCPN_00826	CDS	hypothetical protein
+MDLCJCPN_00826	gene
+MDLCJCPN_00827	CDS	fliY_2	L-cystine-binding protein FliY
+MDLCJCPN_00827	gene	fliY_2
+MDLCJCPN_00828	CDS	artQ	Arginine transport system permease protein ArtQ
+MDLCJCPN_00828	gene	artQ
+MDLCJCPN_00829	CDS	occP	Octopine permease ATP-binding protein P
+MDLCJCPN_00829	gene	occP
+MDLCJCPN_00830	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+MDLCJCPN_00830	gene	loiP
+MDLCJCPN_00831	CDS	hypothetical protein
+MDLCJCPN_00831	gene
+MDLCJCPN_00832	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+MDLCJCPN_00832	gene	argS
+MDLCJCPN_00833	CDS	pyrG	6.3.4.2	CTP synthase
+MDLCJCPN_00833	gene	pyrG
+MDLCJCPN_00834	CDS	hmuV	3.6.3.-	Hemin import ATP-binding protein HmuV
+MDLCJCPN_00834	gene	hmuV
+MDLCJCPN_00835	CDS	hypothetical protein
+MDLCJCPN_00835	gene
+MDLCJCPN_00836	CDS	hmuU_4	Hemin transport system permease protein HmuU
+MDLCJCPN_00836	gene	hmuU_4
+MDLCJCPN_00837	CDS	btuF_2	Vitamin B12-binding protein
+MDLCJCPN_00837	gene	btuF_2
+MDLCJCPN_00838	CDS	fcuA_6	Ferrichrome receptor FcuA
+MDLCJCPN_00838	gene	fcuA_6
+MDLCJCPN_00839	CDS	hypothetical protein
+MDLCJCPN_00839	gene
+MDLCJCPN_00840	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+MDLCJCPN_00840	gene	guaB_3
+MDLCJCPN_00841	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+MDLCJCPN_00841	gene	livH
+MDLCJCPN_00842	CDS	hypothetical protein
+MDLCJCPN_00842	gene
+MDLCJCPN_00843	CDS	lptB_2	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+MDLCJCPN_00843	gene	lptB_2
+MDLCJCPN_00844	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+MDLCJCPN_00844	gene	livF
+MDLCJCPN_00845	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+MDLCJCPN_00845	gene	dagK
+MDLCJCPN_00846	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+MDLCJCPN_00846	gene	dctM
+MDLCJCPN_00847	CDS	hypothetical protein
+MDLCJCPN_00847	gene
+MDLCJCPN_00848	CDS	hypothetical protein
+MDLCJCPN_00848	gene
+MDLCJCPN_00849	CDS	dcd	3.5.4.13	dCTP deaminase
+MDLCJCPN_00849	gene	dcd
+MDLCJCPN_00850	CDS	hypothetical protein
+MDLCJCPN_00850	gene
+MDLCJCPN_00851	CDS	artP_2	Arginine-binding extracellular protein ArtP
+MDLCJCPN_00851	gene	artP_2
+MDLCJCPN_00852	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+MDLCJCPN_00852	gene	hypE
+MDLCJCPN_00853	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+MDLCJCPN_00853	gene	hypD
+MDLCJCPN_00854	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+MDLCJCPN_00854	gene	hypC
+MDLCJCPN_00855	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+MDLCJCPN_00855	gene	hypF
+MDLCJCPN_00856	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+MDLCJCPN_00856	gene	hypB
+MDLCJCPN_00857	CDS	hypA	hydrogenase nickel incorporation protein HypA
+MDLCJCPN_00857	gene	hypA
+MDLCJCPN_00858	CDS	mdtN	Multidrug resistance protein MdtN
+MDLCJCPN_00858	gene	mdtN
+MDLCJCPN_00859	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+MDLCJCPN_00859	gene	ybhF
+MDLCJCPN_00860	CDS	ybhS	Inner membrane transport permease YbhS
+MDLCJCPN_00860	gene	ybhS
+MDLCJCPN_00861	CDS	ybhR	Inner membrane transport permease YbhR
+MDLCJCPN_00861	gene	ybhR
+MDLCJCPN_00862	CDS	yttP	putative HTH-type transcriptional regulator YttP
+MDLCJCPN_00862	gene	yttP
+MDLCJCPN_00863	CDS	hypothetical protein
+MDLCJCPN_00863	gene
+MDLCJCPN_00864	CDS	hypothetical protein
+MDLCJCPN_00864	gene
+MDLCJCPN_00865	CDS	engB	putative GTP-binding protein EngB
+MDLCJCPN_00865	gene	engB
+MDLCJCPN_00866	CDS	lon1	3.4.21.53	Lon protease 1
+MDLCJCPN_00866	gene	lon1
+MDLCJCPN_00867	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+MDLCJCPN_00867	gene	clpX
+MDLCJCPN_00868	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+MDLCJCPN_00868	gene	clpP
+MDLCJCPN_00869	CDS	tig	5.2.1.8	Trigger factor
+MDLCJCPN_00869	gene	tig
+MDLCJCPN_00870	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+MDLCJCPN_00870	gene	purC
+MDLCJCPN_00871	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+MDLCJCPN_00871	gene	purF_2
+MDLCJCPN_00872	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+MDLCJCPN_00872	gene	purM
+MDLCJCPN_00873	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+MDLCJCPN_00873	gene	purN
+MDLCJCPN_00874	CDS	purH	Bifunctional purine biosynthesis protein PurH
+MDLCJCPN_00874	gene	purH
+MDLCJCPN_00875	CDS	purD_1	6.3.4.13	Phosphoribosylamine--glycine ligase
+MDLCJCPN_00875	gene	purD_1
+MDLCJCPN_00876	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+MDLCJCPN_00876	gene	msrAB_1
+MDLCJCPN_00877	CDS	hypothetical protein
+MDLCJCPN_00877	gene
+MDLCJCPN_00878	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+MDLCJCPN_00878	gene	gcdB_2
+MDLCJCPN_00879	CDS	hypothetical protein
+MDLCJCPN_00879	gene
+MDLCJCPN_00880	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+MDLCJCPN_00880	gene	apeA
+MDLCJCPN_00881	CDS	yrrB_2	TPR repeat-containing protein YrrB
+MDLCJCPN_00881	gene	yrrB_2
+MDLCJCPN_00882	CDS	hypothetical protein
+MDLCJCPN_00882	gene
+MDLCJCPN_00883	CDS	hypothetical protein
+MDLCJCPN_00883	gene
+MDLCJCPN_00884	CDS	hypothetical protein
+MDLCJCPN_00884	gene
+MDLCJCPN_00885	tRNA	tRNA-Leu(tag)
+MDLCJCPN_00885	gene
+MDLCJCPN_00886	CDS	mscL	Large-conductance mechanosensitive channel
+MDLCJCPN_00886	gene	mscL
+MDLCJCPN_00887	CDS	hypothetical protein
+MDLCJCPN_00887	gene
+MDLCJCPN_00888	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+MDLCJCPN_00888	gene	ulaF
+MDLCJCPN_00889	CDS	hypothetical protein
+MDLCJCPN_00889	gene
+MDLCJCPN_00890	CDS	pepT	3.4.11.4	Peptidase T
+MDLCJCPN_00890	gene	pepT
+MDLCJCPN_00891	CDS	dinB	2.7.7.7	DNA polymerase IV
+MDLCJCPN_00891	gene	dinB
+MDLCJCPN_00892	CDS	hypothetical protein
+MDLCJCPN_00892	gene
+MDLCJCPN_00893	CDS	sdpR	Transcriptional repressor SdpR
+MDLCJCPN_00893	gene	sdpR
+MDLCJCPN_00894	CDS	hypothetical protein
+MDLCJCPN_00894	gene
+MDLCJCPN_00895	CDS	hypothetical protein
+MDLCJCPN_00895	gene
+MDLCJCPN_00896	CDS	trxB	1.8.1.9	Thioredoxin reductase
+MDLCJCPN_00896	gene	trxB
+MDLCJCPN_00897	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+MDLCJCPN_00897	gene	ahpC
+MDLCJCPN_00898	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+MDLCJCPN_00898	gene	addB
+MDLCJCPN_00899	CDS	rplL	50S ribosomal protein L7/L12
+MDLCJCPN_00899	gene	rplL
+MDLCJCPN_00900	CDS	rplJ	50S ribosomal protein L10
+MDLCJCPN_00900	gene	rplJ
+MDLCJCPN_00901	CDS	rplA	50S ribosomal protein L1
+MDLCJCPN_00901	gene	rplA
+MDLCJCPN_00902	CDS	rplK	50S ribosomal protein L11
+MDLCJCPN_00902	gene	rplK
+MDLCJCPN_00903	CDS	nusG	Transcription termination/antitermination protein NusG
+MDLCJCPN_00903	gene	nusG
+MDLCJCPN_00904	CDS	secE	Protein translocase subunit SecE
+MDLCJCPN_00904	gene	secE
+MDLCJCPN_00905	CDS	rpmG2	50S ribosomal protein L33 2
+MDLCJCPN_00905	gene	rpmG2
+MDLCJCPN_00906	CDS	26 kDa periplasmic immunogenic protein
+MDLCJCPN_00906	gene
+MDLCJCPN_00907	CDS	hypothetical protein
+MDLCJCPN_00907	gene
+MDLCJCPN_00908	CDS	hypothetical protein
+MDLCJCPN_00908	gene
+MDLCJCPN_00909	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+MDLCJCPN_00909	gene	guaA
+MDLCJCPN_00910	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+MDLCJCPN_00910	gene	pyrE_2
+MDLCJCPN_00911	CDS	hypothetical protein
+MDLCJCPN_00911	gene
+MDLCJCPN_00912	CDS	hypothetical protein
+MDLCJCPN_00912	gene
+MDLCJCPN_00913	CDS	hypothetical protein
+MDLCJCPN_00913	gene
+MDLCJCPN_00914	CDS	hypothetical protein
+MDLCJCPN_00914	gene
+MDLCJCPN_00915	CDS	hypothetical protein
+MDLCJCPN_00915	gene
+MDLCJCPN_00916	CDS	alsT_1	Amino-acid carrier protein AlsT
+MDLCJCPN_00916	gene	alsT_1
+MDLCJCPN_00917	CDS	alsT_2	Amino-acid carrier protein AlsT
+MDLCJCPN_00917	gene	alsT_2
+MDLCJCPN_00918	CDS	hypothetical protein
+MDLCJCPN_00918	gene
+MDLCJCPN_00919	CDS	hypothetical protein
+MDLCJCPN_00919	gene
+MDLCJCPN_00920	CDS	hypothetical protein
+MDLCJCPN_00920	gene
+MDLCJCPN_00921	CDS	hypothetical protein
+MDLCJCPN_00921	gene
+MDLCJCPN_00922	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+MDLCJCPN_00922	gene	siaM
+MDLCJCPN_00923	CDS	nfo_1	3.1.21.2	putative endonuclease 4
+MDLCJCPN_00923	gene	nfo_1
+MDLCJCPN_00924	CDS	hypothetical protein
+MDLCJCPN_00924	gene
+MDLCJCPN_00925	CDS	sbcD	Nuclease SbcCD subunit D
+MDLCJCPN_00925	gene	sbcD
+MDLCJCPN_00926	CDS	sbcC	Nuclease SbcCD subunit C
+MDLCJCPN_00926	gene	sbcC
+MDLCJCPN_00927	CDS	fprA1_2	1.6.3.4	Flavo-diiron protein FprA1
+MDLCJCPN_00927	gene	fprA1_2
+MDLCJCPN_00928	CDS	hypothetical protein
+MDLCJCPN_00928	gene
+MDLCJCPN_00929	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+MDLCJCPN_00929	gene	mleN_2
+MDLCJCPN_00930	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+MDLCJCPN_00930	gene	cpdA_3
+MDLCJCPN_00931	CDS	hypothetical protein
+MDLCJCPN_00931	gene
+MDLCJCPN_00932	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+MDLCJCPN_00932	gene	tag
+MDLCJCPN_00933	CDS	hypothetical protein
+MDLCJCPN_00933	gene
+MDLCJCPN_00934	CDS	Leu/Ile/Val-binding protein 
+MDLCJCPN_00934	gene
+MDLCJCPN_00935	CDS	ansB	3.5.1.1	L-asparaginase 2
+MDLCJCPN_00935	gene	ansB
+MDLCJCPN_00936	tRNA	tRNA-Cys(gca)
+MDLCJCPN_00936	gene
+MDLCJCPN_00937	CDS	hypothetical protein
+MDLCJCPN_00937	gene
+MDLCJCPN_00938	CDS	tuf	Elongation factor Tu
+MDLCJCPN_00938	gene	tuf
+MDLCJCPN_00939	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+MDLCJCPN_00939	gene	xpt
+MDLCJCPN_00940	CDS	xanQ	Xanthine permease XanQ
+MDLCJCPN_00940	gene	xanQ
+MDLCJCPN_00941	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+MDLCJCPN_00941	gene	abgB
+MDLCJCPN_00942	CDS	hypothetical protein
+MDLCJCPN_00942	gene
+MDLCJCPN_00943	CDS	hypothetical protein
+MDLCJCPN_00943	gene
+MDLCJCPN_00944	CDS	nikA	Nickel-binding periplasmic protein
+MDLCJCPN_00944	gene	nikA
+MDLCJCPN_00945	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+MDLCJCPN_00945	gene	oppD_2
+MDLCJCPN_00946	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+MDLCJCPN_00946	gene	oppF_2
+MDLCJCPN_00947	CDS	hypothetical protein
+MDLCJCPN_00947	gene
+MDLCJCPN_00948	CDS	hypothetical protein
+MDLCJCPN_00948	gene
+MDLCJCPN_00949	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+MDLCJCPN_00949	gene	bcrC
+MDLCJCPN_00950	CDS	hypothetical protein
+MDLCJCPN_00950	gene
+MDLCJCPN_00951	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+MDLCJCPN_00951	gene
+MDLCJCPN_00952	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+MDLCJCPN_00952	gene	lpxD
+MDLCJCPN_00953	CDS	hypothetical protein
+MDLCJCPN_00953	gene
+MDLCJCPN_00954	CDS	hypothetical protein
+MDLCJCPN_00954	gene
+MDLCJCPN_00955	CDS	hypothetical protein
+MDLCJCPN_00955	gene
+MDLCJCPN_00956	CDS	hypothetical protein
+MDLCJCPN_00956	gene
+MDLCJCPN_00957	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+MDLCJCPN_00957	gene	purE_1
+MDLCJCPN_00958	CDS	hypothetical protein
+MDLCJCPN_00958	gene
+MDLCJCPN_00959	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+MDLCJCPN_00959	gene	lpxC
+MDLCJCPN_00960	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+MDLCJCPN_00960	gene	fabZ
+MDLCJCPN_00961	CDS	hypothetical protein
+MDLCJCPN_00961	gene
+MDLCJCPN_00962	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+MDLCJCPN_00962	gene	lpxA
+MDLCJCPN_00963	CDS	hypothetical protein
+MDLCJCPN_00963	gene
+MDLCJCPN_00964	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+MDLCJCPN_00964	gene	hemB
+MDLCJCPN_00965	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+MDLCJCPN_00965	gene	nasF
+MDLCJCPN_00966	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+MDLCJCPN_00966	gene	hemC
+MDLCJCPN_00967	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+MDLCJCPN_00967	gene	hemA
+MDLCJCPN_00968	CDS	hypothetical protein
+MDLCJCPN_00968	gene
+MDLCJCPN_00969	CDS	hypothetical protein
+MDLCJCPN_00969	gene
+MDLCJCPN_00970	CDS	hypothetical protein
+MDLCJCPN_00970	gene
+MDLCJCPN_00971	CDS	hypothetical protein
+MDLCJCPN_00971	gene
+MDLCJCPN_00972	CDS	hypothetical protein
+MDLCJCPN_00972	gene
+MDLCJCPN_00973	tRNA	tRNA-Glu(ctc)
+MDLCJCPN_00973	gene
+MDLCJCPN_00974	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+MDLCJCPN_00974	gene	coaX
+MDLCJCPN_00975	CDS	bioY_2	Biotin transporter BioY
+MDLCJCPN_00975	gene	bioY_2
+MDLCJCPN_00976	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+MDLCJCPN_00976	gene	birA
+MDLCJCPN_00977	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+MDLCJCPN_00977	gene	clpY
+MDLCJCPN_00978	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+MDLCJCPN_00978	gene	hslV
+MDLCJCPN_00979	CDS	putative transporter
+MDLCJCPN_00979	gene
+MDLCJCPN_00980	CDS	hypothetical protein
+MDLCJCPN_00980	gene
+MDLCJCPN_00981	CDS	hypothetical protein
+MDLCJCPN_00981	gene
+MDLCJCPN_00982	CDS	hypothetical protein
+MDLCJCPN_00982	gene
+MDLCJCPN_00983	CDS	hypothetical protein
+MDLCJCPN_00983	gene
+MDLCJCPN_00984	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+MDLCJCPN_00984	gene	purE_2
+MDLCJCPN_00985	CDS	hypothetical protein
+MDLCJCPN_00985	gene
+MDLCJCPN_00986	CDS	hypothetical protein
+MDLCJCPN_00986	gene
+MDLCJCPN_00987	CDS	hypothetical protein
+MDLCJCPN_00987	gene
+MDLCJCPN_00988	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+MDLCJCPN_00988	gene	dus
+MDLCJCPN_00989	CDS	hypothetical protein
+MDLCJCPN_00989	gene
+MDLCJCPN_00990	CDS	hypothetical protein
+MDLCJCPN_00990	gene
+MDLCJCPN_00991	CDS	hypothetical protein
+MDLCJCPN_00991	gene
+MDLCJCPN_00992	CDS	hypothetical protein
+MDLCJCPN_00992	gene
+MDLCJCPN_00993	CDS	hypothetical protein
+MDLCJCPN_00993	gene
+MDLCJCPN_00994	CDS	hypothetical protein
+MDLCJCPN_00994	gene
+MDLCJCPN_00995	CDS	hypothetical protein
+MDLCJCPN_00995	gene
+MDLCJCPN_00996	CDS	hypothetical protein
+MDLCJCPN_00996	gene
+MDLCJCPN_00997	CDS	hypothetical protein
+MDLCJCPN_00997	gene
+MDLCJCPN_00998	CDS	yvcJ	Nucleotide-binding protein YvcJ
+MDLCJCPN_00998	gene	yvcJ
+MDLCJCPN_00999	CDS	Gluconeogenesis factor
+MDLCJCPN_00999	gene
+MDLCJCPN_01000	CDS	whiA	Putative sporulation transcription regulator WhiA
+MDLCJCPN_01000	gene	whiA
+MDLCJCPN_01001	CDS	hypothetical protein
+MDLCJCPN_01001	gene
+MDLCJCPN_01002	CDS	hypothetical protein
+MDLCJCPN_01002	gene
+MDLCJCPN_01003	tRNA	tRNA-Thr(tgt)
+MDLCJCPN_01003	gene
+MDLCJCPN_01004	tRNA	tRNA-Asp(gtc)
+MDLCJCPN_01004	gene
+MDLCJCPN_01005	tRNA	tRNA-Met(cat)
+MDLCJCPN_01005	gene
+MDLCJCPN_01006	tRNA	tRNA-Thr(ggt)
+MDLCJCPN_01006	gene
+MDLCJCPN_01007	tRNA	tRNA-Met(cat)
+MDLCJCPN_01007	gene
+MDLCJCPN_01008	CDS	hypothetical protein
+MDLCJCPN_01008	gene
+MDLCJCPN_01009	CDS	hypothetical protein
+MDLCJCPN_01009	gene
+MDLCJCPN_01010	CDS	hypothetical protein
+MDLCJCPN_01010	gene
+MDLCJCPN_01011	CDS	hypothetical protein
+MDLCJCPN_01011	gene
+MDLCJCPN_01012	CDS	cirA_4	Colicin I receptor
+MDLCJCPN_01012	gene	cirA_4
+MDLCJCPN_01013	CDS	hypothetical protein
+MDLCJCPN_01013	gene
+MDLCJCPN_01014	CDS	alsT_3	Amino-acid carrier protein AlsT
+MDLCJCPN_01014	gene	alsT_3
+MDLCJCPN_01015	CDS	orr	5.1.1.12	Ornithine racemase
+MDLCJCPN_01015	gene	orr
+MDLCJCPN_01016	CDS	frp	1.5.1.38	NADPH-flavin oxidoreductase
+MDLCJCPN_01016	gene	frp
+MDLCJCPN_01017	CDS	hypothetical protein
+MDLCJCPN_01017	gene
+MDLCJCPN_01018	CDS	hypothetical protein
+MDLCJCPN_01018	gene
+MDLCJCPN_01019	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+MDLCJCPN_01019	gene	rebM
+MDLCJCPN_01020	CDS	divIVA	Septum site-determining protein DivIVA
+MDLCJCPN_01020	gene	divIVA
+MDLCJCPN_01021	CDS	hypothetical protein
+MDLCJCPN_01021	gene
+MDLCJCPN_01022	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+MDLCJCPN_01022	gene	proC
+MDLCJCPN_01023	CDS	sepF_1	Cell division protein SepF
+MDLCJCPN_01023	gene	sepF_1
+MDLCJCPN_01024	CDS	sepF_2	Cell division protein SepF
+MDLCJCPN_01024	gene	sepF_2
+MDLCJCPN_01025	CDS	hypothetical protein
+MDLCJCPN_01025	gene
+MDLCJCPN_01026	CDS	hypothetical protein
+MDLCJCPN_01026	gene
+MDLCJCPN_01027	CDS	efeU	Ferrous iron permease EfeU
+MDLCJCPN_01027	gene	efeU
+MDLCJCPN_01028	CDS	tpd	34 kDa membrane antigen
+MDLCJCPN_01028	gene	tpd
+MDLCJCPN_01029	CDS	hypothetical protein
+MDLCJCPN_01029	gene
+MDLCJCPN_01030	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+MDLCJCPN_01030	gene	macB_1
+MDLCJCPN_01031	CDS	hypothetical protein
+MDLCJCPN_01031	gene
+MDLCJCPN_01032	CDS	hypothetical protein
+MDLCJCPN_01032	gene
+MDLCJCPN_01033	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+MDLCJCPN_01033	gene	fchA
+MDLCJCPN_01034	tRNA	tRNA-His(gtg)
+MDLCJCPN_01034	gene
+MDLCJCPN_01035	tRNA	tRNA-Gln(ttg)
+MDLCJCPN_01035	gene
+MDLCJCPN_01036	CDS	fcuA_7	Ferrichrome receptor FcuA
+MDLCJCPN_01036	gene	fcuA_7
+MDLCJCPN_01037	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+MDLCJCPN_01037	gene	yfbR
+MDLCJCPN_01038	CDS	rimI_2	2.3.1.255	N-alpha-acetyltransferase RimI
+MDLCJCPN_01038	gene	rimI_2
+MDLCJCPN_01039	CDS	hypothetical protein
+MDLCJCPN_01039	gene
+MDLCJCPN_01040	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+MDLCJCPN_01040	gene	rlmCD
+MDLCJCPN_01041	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+MDLCJCPN_01041	gene	cobB
+MDLCJCPN_01042	CDS	hypothetical protein
+MDLCJCPN_01042	gene
+MDLCJCPN_01043	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+MDLCJCPN_01043	gene	ynhG
+MDLCJCPN_01044	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+MDLCJCPN_01044	gene	glyS
+MDLCJCPN_01045	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+MDLCJCPN_01045	gene	glyQ
+MDLCJCPN_01046	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+MDLCJCPN_01046	gene	polC_2
+MDLCJCPN_01047	CDS	ribN	Riboflavin transporter
+MDLCJCPN_01047	gene	ribN
+MDLCJCPN_01048	CDS	hypothetical protein
+MDLCJCPN_01048	gene
+MDLCJCPN_01049	CDS	hypothetical protein
+MDLCJCPN_01049	gene
+MDLCJCPN_01050	tRNA	tRNA-Ser(tga)
+MDLCJCPN_01050	gene
+MDLCJCPN_01051	CDS	hypothetical protein
+MDLCJCPN_01051	gene
+MDLCJCPN_01052	tRNA	tRNA-Ser(gga)
+MDLCJCPN_01052	gene
+MDLCJCPN_01053	CDS	trpB	4.2.1.20	Tryptophan synthase beta chain
+MDLCJCPN_01053	gene	trpB
+MDLCJCPN_01054	CDS	trpA	4.2.1.20	Tryptophan synthase alpha chain
+MDLCJCPN_01054	gene	trpA
+MDLCJCPN_01055	CDS	rluC_2	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+MDLCJCPN_01055	gene	rluC_2
+MDLCJCPN_01056	CDS	yijE	putative cystine transporter YijE
+MDLCJCPN_01056	gene	yijE
+MDLCJCPN_01057	CDS	ycsE	3.1.3.-	5-amino-6-(5-phospho-D-ribitylamino)uracil phosphatase YcsE
+MDLCJCPN_01057	gene	ycsE
+MDLCJCPN_01058	CDS	hypothetical protein
+MDLCJCPN_01058	gene
+MDLCJCPN_01059	CDS	hypothetical protein
+MDLCJCPN_01059	gene
+MDLCJCPN_01060	CDS	hypothetical protein
+MDLCJCPN_01060	gene
+MDLCJCPN_01061	CDS	uraA	Uracil permease
+MDLCJCPN_01061	gene	uraA
+MDLCJCPN_01062	CDS	hypothetical protein
+MDLCJCPN_01062	gene
+MDLCJCPN_01063	CDS	btuB_3	Vitamin B12 transporter BtuB
+MDLCJCPN_01063	gene	btuB_3
+MDLCJCPN_01064	CDS	hypothetical protein
+MDLCJCPN_01064	gene
+MDLCJCPN_01065	CDS	parB	putative chromosome-partitioning protein ParB
+MDLCJCPN_01065	gene	parB
+MDLCJCPN_01066	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+MDLCJCPN_01066	gene	soj
+MDLCJCPN_01067	CDS	sglT	Sodium/glucose cotransporter
+MDLCJCPN_01067	gene	sglT
+MDLCJCPN_01068	CDS	metQ	D-methionine-binding lipoprotein MetQ
+MDLCJCPN_01068	gene	metQ
+MDLCJCPN_01069	CDS	pheA	P-protein
+MDLCJCPN_01069	gene	pheA
+MDLCJCPN_01070	CDS	hypothetical protein
+MDLCJCPN_01070	gene
+MDLCJCPN_01071	CDS	gspF	Putative type II secretion system protein F
+MDLCJCPN_01071	gene	gspF
+MDLCJCPN_01072	CDS	pilT	Twitching mobility protein
+MDLCJCPN_01072	gene	pilT
+MDLCJCPN_01073	CDS	hypothetical protein
+MDLCJCPN_01073	gene
+MDLCJCPN_01074	CDS	exbD	Biopolymer transport protein ExbD
+MDLCJCPN_01074	gene	exbD
+MDLCJCPN_01075	CDS	exbB_2	Biopolymer transport protein ExbB
+MDLCJCPN_01075	gene	exbB_2
+MDLCJCPN_01076	CDS	apbE	2.7.1.180	FAD:protein FMN transferase
+MDLCJCPN_01076	gene	apbE
+MDLCJCPN_01077	CDS	hypothetical protein
+MDLCJCPN_01077	gene
+MDLCJCPN_01078	CDS	hypothetical protein
+MDLCJCPN_01078	gene
+MDLCJCPN_01079	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+MDLCJCPN_01079	gene	speF_3
+MDLCJCPN_01080	CDS	rpsD	30S ribosomal protein S4
+MDLCJCPN_01080	gene	rpsD
+MDLCJCPN_01081	CDS	alsT_4	Amino-acid carrier protein AlsT
+MDLCJCPN_01081	gene	alsT_4
+MDLCJCPN_01082	CDS	aspC	2.6.1.1	Aspartate aminotransferase
+MDLCJCPN_01082	gene	aspC
+MDLCJCPN_01083	tRNA	tRNA-Arg(cct)
+MDLCJCPN_01083	gene
+MDLCJCPN_01084	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+MDLCJCPN_01084	gene	aroB
+MDLCJCPN_01085	CDS	hypothetical protein
+MDLCJCPN_01085	gene
+MDLCJCPN_01086	CDS	hypothetical protein
+MDLCJCPN_01086	gene
+MDLCJCPN_01087	CDS	hypothetical protein
+MDLCJCPN_01087	gene
+MDLCJCPN_01088	CDS	hypothetical protein
+MDLCJCPN_01088	gene
+MDLCJCPN_01089	CDS	hypothetical protein
+MDLCJCPN_01089	gene
+MDLCJCPN_01090	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+MDLCJCPN_01090	gene	yknY
+MDLCJCPN_01091	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+MDLCJCPN_01091	gene	macB_2
+MDLCJCPN_01092	tRNA	tRNA-Ala(ggc)
+MDLCJCPN_01092	gene
+MDLCJCPN_01093	CDS	hypothetical protein
+MDLCJCPN_01093	gene
+MDLCJCPN_01094	CDS	hypothetical protein
+MDLCJCPN_01094	gene
+MDLCJCPN_01095	CDS	cirA_5	Colicin I receptor
+MDLCJCPN_01095	gene	cirA_5
+MDLCJCPN_01096	CDS	hypothetical protein
+MDLCJCPN_01096	gene
+MDLCJCPN_01097	CDS	hypothetical protein
+MDLCJCPN_01097	gene
+MDLCJCPN_01098	CDS	hypothetical protein
+MDLCJCPN_01098	gene
+MDLCJCPN_01099	CDS	yfiY_2	putative siderophore-binding lipoprotein YfiY
+MDLCJCPN_01099	gene	yfiY_2
+MDLCJCPN_01100	CDS	hypothetical protein
+MDLCJCPN_01100	gene
+MDLCJCPN_01101	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+MDLCJCPN_01101	gene	corC_2
+MDLCJCPN_01102	CDS	hypothetical protein
+MDLCJCPN_01102	gene
+MDLCJCPN_01103	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+MDLCJCPN_01103	gene	copA
+MDLCJCPN_01104	CDS	csoR	Copper-sensing transcriptional repressor CsoR
+MDLCJCPN_01104	gene	csoR
+MDLCJCPN_01105	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+MDLCJCPN_01105	gene	potA_1
+MDLCJCPN_01106	CDS	hypothetical protein
+MDLCJCPN_01106	gene
+MDLCJCPN_01107	CDS	hypothetical protein
+MDLCJCPN_01107	gene
+MDLCJCPN_01108	CDS	phoR	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+MDLCJCPN_01108	gene	phoR
+MDLCJCPN_01109	CDS	alkA	3.2.2.21	DNA-3-methyladenine glycosylase
+MDLCJCPN_01109	gene	alkA
+MDLCJCPN_01110	CDS	bamA	Outer membrane protein assembly factor BamA
+MDLCJCPN_01110	gene	bamA
+MDLCJCPN_01111	CDS	hypothetical protein
+MDLCJCPN_01111	gene
+MDLCJCPN_01112	CDS	sigG	RNA polymerase sigma-G factor
+MDLCJCPN_01112	gene	sigG
+MDLCJCPN_01113	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+MDLCJCPN_01113	gene	mnmC
+MDLCJCPN_01114	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+MDLCJCPN_01114	gene	rluB
+MDLCJCPN_01115	CDS	scpB	Segregation and condensation protein B
+MDLCJCPN_01115	gene	scpB
+MDLCJCPN_01116	CDS	scpA_2	Segregation and condensation protein A
+MDLCJCPN_01116	gene	scpA_2
+MDLCJCPN_01117	CDS	hypothetical protein
+MDLCJCPN_01117	gene
+MDLCJCPN_01118	CDS	cirA_6	Colicin I receptor
+MDLCJCPN_01118	gene	cirA_6
+MDLCJCPN_01119	CDS	pbpF_2	Penicillin-binding protein 1F
+MDLCJCPN_01119	gene	pbpF_2
+MDLCJCPN_01120	CDS	futA1_2	Iron uptake protein A1
+MDLCJCPN_01120	gene	futA1_2
+MDLCJCPN_01121	CDS	hypothetical protein
+MDLCJCPN_01121	gene
+MDLCJCPN_01122	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+MDLCJCPN_01122	gene	thyA1
+MDLCJCPN_01123	CDS	folA	1.5.1.3	Dihydrofolate reductase
+MDLCJCPN_01123	gene	folA
+MDLCJCPN_01124	CDS	hypothetical protein
+MDLCJCPN_01124	gene
+MDLCJCPN_01125	CDS	hypothetical protein
+MDLCJCPN_01125	gene
+MDLCJCPN_01126	CDS	hypothetical protein
+MDLCJCPN_01126	gene
+MDLCJCPN_01127	CDS	hypothetical protein
+MDLCJCPN_01127	gene
+MDLCJCPN_01128	CDS	hypothetical protein
+MDLCJCPN_01128	gene
+MDLCJCPN_01129	CDS	hypothetical protein
+MDLCJCPN_01129	gene
+MDLCJCPN_01130	CDS	hypothetical protein
+MDLCJCPN_01130	gene
+MDLCJCPN_01131	rRNA	16S ribosomal RNA (partial)
+MDLCJCPN_01131	gene
+MDLCJCPN_01132	CDS	hypothetical protein
+MDLCJCPN_01132	gene
+MDLCJCPN_01133	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+MDLCJCPN_01133	gene	mepM
+MDLCJCPN_01134	CDS	hypothetical protein
+MDLCJCPN_01134	gene
+MDLCJCPN_01135	CDS	nfrA2	1.5.1.39	FMN reductase [NAD(P)H]
+MDLCJCPN_01135	gene	nfrA2
+MDLCJCPN_01136	CDS	glnM_2	putative glutamine ABC transporter permease protein GlnM
+MDLCJCPN_01136	gene	glnM_2
+MDLCJCPN_01137	CDS	glnP_3	Glutamine transport system permease protein GlnP
+MDLCJCPN_01137	gene	glnP_3
+MDLCJCPN_01138	CDS	glnQ_4	Glutamine transport ATP-binding protein GlnQ
+MDLCJCPN_01138	gene	glnQ_4
+MDLCJCPN_01139	CDS	alsT_5	Amino-acid carrier protein AlsT
+MDLCJCPN_01139	gene	alsT_5
+MDLCJCPN_01140	CDS	ideR	Iron-dependent repressor IdeR
+MDLCJCPN_01140	gene	ideR
+MDLCJCPN_01141	CDS	hcpD	3.5.2.6	Putative beta-lactamase HcpD
+MDLCJCPN_01141	gene	hcpD
+MDLCJCPN_01142	CDS	zupT	Zinc transporter ZupT
+MDLCJCPN_01142	gene	zupT
+MDLCJCPN_01143	CDS	hypothetical protein
+MDLCJCPN_01143	gene
+MDLCJCPN_01144	CDS	hypothetical protein
+MDLCJCPN_01144	gene
+MDLCJCPN_01145	CDS	hypothetical protein
+MDLCJCPN_01145	gene
+MDLCJCPN_01146	CDS	hypothetical protein
+MDLCJCPN_01146	gene
+MDLCJCPN_01147	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+MDLCJCPN_01147	gene	nrdD
+MDLCJCPN_01148	CDS	hypothetical protein
+MDLCJCPN_01148	gene
+MDLCJCPN_01149	CDS	hypothetical protein
+MDLCJCPN_01149	gene
+MDLCJCPN_01150	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+MDLCJCPN_01150	gene	aldA
+MDLCJCPN_01151	CDS	hypothetical protein
+MDLCJCPN_01151	gene
+MDLCJCPN_01152	CDS	tetA	Tetracycline resistance protein, class B
+MDLCJCPN_01152	gene	tetA
+MDLCJCPN_01153	CDS	hypothetical protein
+MDLCJCPN_01153	gene
+MDLCJCPN_01154	CDS	hypothetical protein
+MDLCJCPN_01154	gene
+MDLCJCPN_01155	CDS	hypothetical protein
+MDLCJCPN_01155	gene
+MDLCJCPN_01156	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+MDLCJCPN_01156	gene	gabR
+MDLCJCPN_01157	CDS	hypothetical protein
+MDLCJCPN_01157	gene
+MDLCJCPN_01158	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+MDLCJCPN_01158	gene	draG
+MDLCJCPN_01159	CDS	hypothetical protein
+MDLCJCPN_01159	gene
+MDLCJCPN_01160	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+MDLCJCPN_01160	gene	tcyC
+MDLCJCPN_01161	CDS	tcyL	L-cystine transport system permease protein TcyL
+MDLCJCPN_01161	gene	tcyL
+MDLCJCPN_01162	CDS	hypothetical protein
+MDLCJCPN_01162	gene
+MDLCJCPN_01163	CDS	hypothetical protein
+MDLCJCPN_01163	gene
+MDLCJCPN_01164	CDS	hypothetical protein
+MDLCJCPN_01164	gene
+MDLCJCPN_01165	CDS	hypothetical protein
+MDLCJCPN_01165	gene
+MDLCJCPN_01166	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+MDLCJCPN_01166	gene	ppsA
+MDLCJCPN_01167	CDS	ccpN	Transcriptional repressor CcpN
+MDLCJCPN_01167	gene	ccpN
+MDLCJCPN_01168	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+MDLCJCPN_01168	gene	yqfL
+MDLCJCPN_01169	CDS	omp-alpha_2	Outer membrane protein alpha
+MDLCJCPN_01169	gene	omp-alpha_2
+MDLCJCPN_01170	CDS	rpmH	50S ribosomal protein L34
+MDLCJCPN_01170	gene	rpmH
+MDLCJCPN_01171	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+MDLCJCPN_01171	gene	rnpA
+MDLCJCPN_01172	CDS	yidD	Putative membrane protein insertion efficiency factor
+MDLCJCPN_01172	gene	yidD
+MDLCJCPN_01173	CDS	yidC2	Membrane protein insertase YidC 2
+MDLCJCPN_01173	gene	yidC2
+MDLCJCPN_01174	CDS	purD_2	6.3.4.13	Phosphoribosylamine--glycine ligase
+MDLCJCPN_01174	gene	purD_2
+MDLCJCPN_01175	CDS	rpsT	30S ribosomal protein S20
+MDLCJCPN_01175	gene	rpsT
+MDLCJCPN_01176	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+MDLCJCPN_01176	gene	acpS
+MDLCJCPN_01177	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+MDLCJCPN_01177	gene	nnr
+MDLCJCPN_01178	CDS	hypothetical protein
+MDLCJCPN_01178	gene
+MDLCJCPN_01179	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+MDLCJCPN_01179	gene	mnmA
+MDLCJCPN_01180	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+MDLCJCPN_01180	gene	fabM
+MDLCJCPN_01181	CDS	mrgA	Metalloregulation DNA-binding stress protein
+MDLCJCPN_01181	gene	mrgA
+MDLCJCPN_01182	CDS	rhaS	HTH-type transcriptional activator RhaS
+MDLCJCPN_01182	gene	rhaS
+MDLCJCPN_01183	CDS	gltP	Proton/glutamate-aspartate symporter
+MDLCJCPN_01183	gene	gltP
+MDLCJCPN_01184	CDS	hypothetical protein
+MDLCJCPN_01184	gene
+MDLCJCPN_01185	CDS	ubiE	2.1.1.163	Ubiquinone/menaquinone biosynthesis C-methyltransferase UbiE
+MDLCJCPN_01185	gene	ubiE
+MDLCJCPN_01186	CDS	ispE_2	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+MDLCJCPN_01186	gene	ispE_2
+MDLCJCPN_01187	CDS	nucA	3.1.30.-	Nuclease
+MDLCJCPN_01187	gene	nucA
+MDLCJCPN_01188	CDS	hypothetical protein
+MDLCJCPN_01188	gene
+MDLCJCPN_01189	CDS	hypothetical protein
+MDLCJCPN_01189	gene
+MDLCJCPN_01190	CDS	hypothetical protein
+MDLCJCPN_01190	gene
+MDLCJCPN_01191	CDS	mleA	4.1.1.101	Malolactic enzyme
+MDLCJCPN_01191	gene	mleA
+MDLCJCPN_01192	CDS	hypothetical protein
+MDLCJCPN_01192	gene
+MDLCJCPN_01193	CDS	hypothetical protein
+MDLCJCPN_01193	gene
+MDLCJCPN_01194	CDS	bceA	Bacitracin export ATP-binding protein BceA
+MDLCJCPN_01194	gene	bceA
+MDLCJCPN_01195	CDS	hypothetical protein
+MDLCJCPN_01195	gene
+MDLCJCPN_01196	CDS	hypothetical protein
+MDLCJCPN_01196	gene
+MDLCJCPN_01197	CDS	hypothetical protein
+MDLCJCPN_01197	gene
+MDLCJCPN_01198	CDS	hypothetical protein
+MDLCJCPN_01198	gene
+MDLCJCPN_01199	CDS	hypothetical protein
+MDLCJCPN_01199	gene
+MDLCJCPN_01200	CDS	pyk	2.7.1.40	Pyruvate kinase
+MDLCJCPN_01200	gene	pyk
+MDLCJCPN_01201	CDS	macA	Macrolide export protein MacA
+MDLCJCPN_01201	gene	macA
+MDLCJCPN_01202	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+MDLCJCPN_01202	gene	cadA
+MDLCJCPN_01203	CDS	hypothetical protein
+MDLCJCPN_01203	gene
+MDLCJCPN_01204	CDS	hypothetical protein
+MDLCJCPN_01204	gene
+MDLCJCPN_01205	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+MDLCJCPN_01205	gene	speE
+MDLCJCPN_01206	CDS	hypothetical protein
+MDLCJCPN_01206	gene
+MDLCJCPN_01207	CDS	hypothetical protein
+MDLCJCPN_01207	gene
+MDLCJCPN_01208	CDS	cstA	Carbon starvation protein A
+MDLCJCPN_01208	gene	cstA
+MDLCJCPN_01209	CDS	putative transporter
+MDLCJCPN_01209	gene
+MDLCJCPN_01210	CDS	hypothetical protein
+MDLCJCPN_01210	gene
+MDLCJCPN_01211	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+MDLCJCPN_01211	gene	serA
+MDLCJCPN_01212	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+MDLCJCPN_01212	gene	pspA
+MDLCJCPN_01213	CDS	hypothetical protein
+MDLCJCPN_01213	gene
+MDLCJCPN_01214	CDS	hypothetical protein
+MDLCJCPN_01214	gene
+MDLCJCPN_01215	CDS	hypothetical protein
+MDLCJCPN_01215	gene
+MDLCJCPN_01216	CDS	hypothetical protein
+MDLCJCPN_01216	gene
+MDLCJCPN_01217	CDS	topA	5.99.1.2	DNA topoisomerase 1
+MDLCJCPN_01217	gene	topA
+MDLCJCPN_01218	CDS	hypothetical protein
+MDLCJCPN_01218	gene
+MDLCJCPN_01219	CDS	bcr	Bicyclomycin resistance protein
+MDLCJCPN_01219	gene	bcr
+MDLCJCPN_01220	CDS	hypothetical protein
+MDLCJCPN_01220	gene
+MDLCJCPN_01221	CDS	comEC_2	ComE operon protein 3
+MDLCJCPN_01221	gene	comEC_2
+MDLCJCPN_01222	CDS	hypothetical protein
+MDLCJCPN_01222	gene
+MDLCJCPN_01223	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+MDLCJCPN_01223	gene	ddh
+MDLCJCPN_01224	tRNA	tRNA-Ser(gct)
+MDLCJCPN_01224	gene
+MDLCJCPN_01225	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+MDLCJCPN_01225	gene	ybiH
+MDLCJCPN_01226	CDS	hypothetical protein
+MDLCJCPN_01226	gene
+MDLCJCPN_01227	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+MDLCJCPN_01227	gene	polC_3
+MDLCJCPN_01228	CDS	hypothetical protein
+MDLCJCPN_01228	gene
+MDLCJCPN_01229	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+MDLCJCPN_01229	gene	potA_2
+MDLCJCPN_01230	CDS	futA1_3	Iron uptake protein A1
+MDLCJCPN_01230	gene	futA1_3
+MDLCJCPN_01231	CDS	hypothetical protein
+MDLCJCPN_01231	gene
+MDLCJCPN_01232	CDS	trxA	Thioredoxin
+MDLCJCPN_01232	gene	trxA
+MDLCJCPN_01233	CDS	hypothetical protein
+MDLCJCPN_01233	gene
+MDLCJCPN_01234	CDS	arfA	Peptidoglycan-binding protein ArfA
+MDLCJCPN_01234	gene	arfA
+MDLCJCPN_01235	CDS	hypothetical protein
+MDLCJCPN_01235	gene
+MDLCJCPN_01236	CDS	nikB_2	Nickel transport system permease protein NikB
+MDLCJCPN_01236	gene	nikB_2
+MDLCJCPN_01237	CDS	hypothetical protein
+MDLCJCPN_01237	gene
+MDLCJCPN_01238	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+MDLCJCPN_01238	gene	mnmG
+MDLCJCPN_01239	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+MDLCJCPN_01239	gene	msrAB_2
+MDLCJCPN_01240	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+MDLCJCPN_01240	gene	dsbD
+MDLCJCPN_01241	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+MDLCJCPN_01241	gene	mrnC
+MDLCJCPN_01242	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+MDLCJCPN_01242	gene	cysS
+MDLCJCPN_01243	CDS	ppaX	3.6.1.1	Pyrophosphatase PpaX
+MDLCJCPN_01243	gene	ppaX
+MDLCJCPN_01244	CDS	rarA	Replication-associated recombination protein A
+MDLCJCPN_01244	gene	rarA
+MDLCJCPN_01245	CDS	hypothetical protein
+MDLCJCPN_01245	gene
+MDLCJCPN_01246	CDS	hypothetical protein
+MDLCJCPN_01246	gene
+MDLCJCPN_01247	CDS	bacA_2	Vitamin B12 transport ATP-binding protein BacA
+MDLCJCPN_01247	gene	bacA_2
+MDLCJCPN_01248	CDS	hypothetical protein
+MDLCJCPN_01248	gene
+MDLCJCPN_01249	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+MDLCJCPN_01249	gene	frdA
+MDLCJCPN_01250	CDS	hypothetical protein
+MDLCJCPN_01250	gene
+MDLCJCPN_01251	CDS	yofA_2	HTH-type transcriptional regulator YofA
+MDLCJCPN_01251	gene	yofA_2
+MDLCJCPN_01252	CDS	hypothetical protein
+MDLCJCPN_01252	gene
+MDLCJCPN_01253	CDS	yhjX	putative MFS-type transporter YhjX
+MDLCJCPN_01253	gene	yhjX
+MDLCJCPN_01254	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+MDLCJCPN_01254	gene	bioD1
+MDLCJCPN_01255	CDS	yfkN	Trifunctional nucleotide phosphoesterase protein YfkN
+MDLCJCPN_01255	gene	yfkN
+MDLCJCPN_01256	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+MDLCJCPN_01256	gene	oppD_3
+MDLCJCPN_01257	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+MDLCJCPN_01257	gene	oppF_3
+MDLCJCPN_01258	CDS	hypothetical protein
+MDLCJCPN_01258	gene
+MDLCJCPN_01259	CDS	hypothetical protein
+MDLCJCPN_01259	gene
+MDLCJCPN_01260	CDS	nfo_2	3.1.21.2	putative endonuclease 4
+MDLCJCPN_01260	gene	nfo_2

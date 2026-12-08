@@ -1,0 +1,2879 @@
+locus_tag	ftype	gene	EC_number	product
+PHKIELKO_00001	CDS	hypothetical protein
+PHKIELKO_00001	gene
+PHKIELKO_00002	CDS	hypothetical protein
+PHKIELKO_00002	gene
+PHKIELKO_00003	CDS	rpoC	2.7.7.6	DNA-directed RNA polymerase subunit beta'
+PHKIELKO_00003	gene	rpoC
+PHKIELKO_00004	CDS	rpoB	2.7.7.6	DNA-directed RNA polymerase subunit beta
+PHKIELKO_00004	gene	rpoB
+PHKIELKO_00005	CDS	rd	1.-.-.-	Rubredoxin
+PHKIELKO_00005	gene	rd
+PHKIELKO_00006	CDS	dfx	1.15.1.2	Desulfoferrodoxin
+PHKIELKO_00006	gene	dfx
+PHKIELKO_00007	CDS	cfiB	6.4.1.7	2-oxoglutarate carboxylase small subunit
+PHKIELKO_00007	gene	cfiB
+PHKIELKO_00008	CDS	ldhB_1	1.1.1.27	L-lactate dehydrogenase 2
+PHKIELKO_00008	gene	ldhB_1
+PHKIELKO_00009	CDS	hypothetical protein
+PHKIELKO_00009	gene
+PHKIELKO_00010	CDS	hypothetical protein
+PHKIELKO_00010	gene
+PHKIELKO_00011	CDS	nikE_1	3.6.3.24	Nickel import ATP-binding protein NikE
+PHKIELKO_00011	gene	nikE_1
+PHKIELKO_00012	CDS	oppF_1	Oligopeptide transport ATP-binding protein OppF
+PHKIELKO_00012	gene	oppF_1
+PHKIELKO_00013	CDS	gsiD_1	Glutathione transport system permease protein GsiD
+PHKIELKO_00013	gene	gsiD_1
+PHKIELKO_00014	CDS	nikB_1	Nickel transport system permease protein NikB
+PHKIELKO_00014	gene	nikB_1
+PHKIELKO_00015	CDS	cmoM	2.1.1.-	tRNA 5-carboxymethoxyuridine methyltransferase
+PHKIELKO_00015	gene	cmoM
+PHKIELKO_00016	CDS	nikA_1	Nickel-binding periplasmic protein
+PHKIELKO_00016	gene	nikA_1
+PHKIELKO_00017	CDS	fyuA	Pesticin receptor
+PHKIELKO_00017	gene	fyuA
+PHKIELKO_00018	CDS	hypothetical protein
+PHKIELKO_00018	gene
+PHKIELKO_00019	CDS	hypothetical protein
+PHKIELKO_00019	gene
+PHKIELKO_00020	CDS	hypothetical protein
+PHKIELKO_00020	gene
+PHKIELKO_00021	CDS	ygaZ	Inner membrane protein YgaZ
+PHKIELKO_00021	gene	ygaZ
+PHKIELKO_00022	CDS	rclA	putative pyridine nucleotide-disulfide oxidoreductase RclA
+PHKIELKO_00022	gene	rclA
+PHKIELKO_00023	CDS	hypothetical protein
+PHKIELKO_00023	gene
+PHKIELKO_00024	CDS	hypothetical protein
+PHKIELKO_00024	gene
+PHKIELKO_00025	CDS	hypothetical protein
+PHKIELKO_00025	gene
+PHKIELKO_00026	CDS	hypothetical protein
+PHKIELKO_00026	gene
+PHKIELKO_00027	CDS	hypothetical protein
+PHKIELKO_00027	gene
+PHKIELKO_00028	CDS	hypothetical protein
+PHKIELKO_00028	gene
+PHKIELKO_00029	CDS	yxeP	3.-.-.-	putative hydrolase YxeP
+PHKIELKO_00029	gene	yxeP
+PHKIELKO_00030	CDS	yjiG	Inner membrane protein YjiG
+PHKIELKO_00030	gene	yjiG
+PHKIELKO_00031	CDS	hypothetical protein
+PHKIELKO_00031	gene
+PHKIELKO_00032	tRNA	tRNA-Gly(ccc)
+PHKIELKO_00032	gene
+PHKIELKO_00033	CDS	purA	6.3.4.4	Adenylosuccinate synthetase
+PHKIELKO_00033	gene	purA
+PHKIELKO_00034	CDS	purB	4.3.2.2	Adenylosuccinate lyase
+PHKIELKO_00034	gene	purB
+PHKIELKO_00035	CDS	1.18.1.2	Ferredoxin--NADP reductase
+PHKIELKO_00035	gene
+PHKIELKO_00036	CDS	5.3.2.-	putative tautomerase
+PHKIELKO_00036	gene
+PHKIELKO_00037	CDS	mepA	Multidrug export protein MepA
+PHKIELKO_00037	gene	mepA
+PHKIELKO_00038	CDS	hopD2	3.1.3.48	Effector protein hopD2
+PHKIELKO_00038	gene	hopD2
+PHKIELKO_00039	CDS	hypothetical protein
+PHKIELKO_00039	gene
+PHKIELKO_00040	CDS	gcdB_1	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+PHKIELKO_00040	gene	gcdB_1
+PHKIELKO_00041	CDS	hypothetical protein
+PHKIELKO_00041	gene
+PHKIELKO_00042	CDS	hypothetical protein
+PHKIELKO_00042	gene
+PHKIELKO_00043	CDS	hypothetical protein
+PHKIELKO_00043	gene
+PHKIELKO_00044	CDS	rlmCD	2.1.1.189	23S rRNA (uracil-C(5))-methyltransferase RlmCD
+PHKIELKO_00044	gene	rlmCD
+PHKIELKO_00045	CDS	hypothetical protein
+PHKIELKO_00045	gene
+PHKIELKO_00046	CDS	hadI_1	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+PHKIELKO_00046	gene	hadI_1
+PHKIELKO_00047	CDS	fcuA_1	Ferrichrome receptor FcuA
+PHKIELKO_00047	gene	fcuA_1
+PHKIELKO_00048	CDS	hypothetical protein
+PHKIELKO_00048	gene
+PHKIELKO_00049	CDS	mta	HTH-type transcriptional activator mta
+PHKIELKO_00049	gene	mta
+PHKIELKO_00050	CDS	hypothetical protein
+PHKIELKO_00050	gene
+PHKIELKO_00051	CDS	yfbR	3.1.3.89	5'-deoxynucleotidase YfbR
+PHKIELKO_00051	gene	yfbR
+PHKIELKO_00052	CDS	thiD	2.7.1.49	Hydroxymethylpyrimidine/phosphomethylpyrimidine kinase
+PHKIELKO_00052	gene	thiD
+PHKIELKO_00053	CDS	hypothetical protein
+PHKIELKO_00053	gene
+PHKIELKO_00054	CDS	hypothetical protein
+PHKIELKO_00054	gene
+PHKIELKO_00055	CDS	hypothetical protein
+PHKIELKO_00055	gene
+PHKIELKO_00056	CDS	Putative universal stress protein
+PHKIELKO_00056	gene
+PHKIELKO_00057	CDS	rnj	3.1.-.-	Ribonuclease J
+PHKIELKO_00057	gene	rnj
+PHKIELKO_00058	CDS	hypothetical protein
+PHKIELKO_00058	gene
+PHKIELKO_00059	CDS	hypothetical protein
+PHKIELKO_00059	gene
+PHKIELKO_00060	CDS	hypothetical protein
+PHKIELKO_00060	gene
+PHKIELKO_00061	CDS	folE	3.5.4.16	GTP cyclohydrolase 1
+PHKIELKO_00061	gene	folE
+PHKIELKO_00062	CDS	queE	4.3.99.3	7-carboxy-7-deazaguanine synthase
+PHKIELKO_00062	gene	queE
+PHKIELKO_00063	CDS	queD	4.1.2.50	6-carboxy-5,6,7,8-tetrahydropterin synthase
+PHKIELKO_00063	gene	queD
+PHKIELKO_00064	CDS	queC	6.3.4.20	7-cyano-7-deazaguanine synthase
+PHKIELKO_00064	gene	queC
+PHKIELKO_00065	CDS	hypothetical protein
+PHKIELKO_00065	gene
+PHKIELKO_00066	tRNA	tRNA-Ala(cgc)
+PHKIELKO_00066	gene
+PHKIELKO_00067	CDS	metQ_1	D-methionine-binding lipoprotein MetQ
+PHKIELKO_00067	gene	metQ_1
+PHKIELKO_00068	CDS	pheA	P-protein
+PHKIELKO_00068	gene	pheA
+PHKIELKO_00069	CDS	hypothetical protein
+PHKIELKO_00069	gene
+PHKIELKO_00070	CDS	gspF	Putative type II secretion system protein F
+PHKIELKO_00070	gene	gspF
+PHKIELKO_00071	CDS	pilT	Twitching mobility protein
+PHKIELKO_00071	gene	pilT
+PHKIELKO_00072	CDS	gspE	Putative type II secretion system protein E
+PHKIELKO_00072	gene	gspE
+PHKIELKO_00073	CDS	pyk	2.7.1.40	Pyruvate kinase
+PHKIELKO_00073	gene	pyk
+PHKIELKO_00074	CDS	macA	Macrolide export protein MacA
+PHKIELKO_00074	gene	macA
+PHKIELKO_00075	CDS	mdtB	Multidrug resistance protein MdtB
+PHKIELKO_00075	gene	mdtB
+PHKIELKO_00076	CDS	yfkJ	3.1.3.48	Low molecular weight protein-tyrosine-phosphatase YfkJ
+PHKIELKO_00076	gene	yfkJ
+PHKIELKO_00077	CDS	fliU	Flagellar biosynthetic protein FliU
+PHKIELKO_00077	gene	fliU
+PHKIELKO_00078	CDS	hypothetical protein
+PHKIELKO_00078	gene
+PHKIELKO_00079	CDS	hypothetical protein
+PHKIELKO_00079	gene
+PHKIELKO_00080	CDS	pncB2	6.3.4.21	Nicotinate phosphoribosyltransferase pncB2
+PHKIELKO_00080	gene	pncB2
+PHKIELKO_00081	CDS	hypothetical protein
+PHKIELKO_00081	gene
+PHKIELKO_00082	CDS	hypothetical protein
+PHKIELKO_00082	gene
+PHKIELKO_00083	CDS	ydcP	3.4.-.-	putative protease YdcP
+PHKIELKO_00083	gene	ydcP
+PHKIELKO_00084	CDS	yfiC	2.1.1.223	tRNA1(Val) (adenine(37)-N6)-methyltransferase
+PHKIELKO_00084	gene	yfiC
+PHKIELKO_00085	CDS	mltG	4.2.2.-	Endolytic murein transglycosylase
+PHKIELKO_00085	gene	mltG
+PHKIELKO_00086	CDS	flK	3.1.2.29	Fluoroacetyl-CoA thioesterase
+PHKIELKO_00086	gene	flK
+PHKIELKO_00087	CDS	hypothetical protein
+PHKIELKO_00087	gene
+PHKIELKO_00088	CDS	pbuO	Guanine/hypoxanthine permease PbuO
+PHKIELKO_00088	gene	pbuO
+PHKIELKO_00089	CDS	hypothetical protein
+PHKIELKO_00089	gene
+PHKIELKO_00090	CDS	hypothetical protein
+PHKIELKO_00090	gene
+PHKIELKO_00091	CDS	slpA_1	S-layer protein SlpA
+PHKIELKO_00091	gene	slpA_1
+PHKIELKO_00092	CDS	ubiE	2.1.1.163	Ubiquinone/menaquinone biosynthesis C-methyltransferase UbiE
+PHKIELKO_00092	gene	ubiE
+PHKIELKO_00093	CDS	ispE	2.7.1.148	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase
+PHKIELKO_00093	gene	ispE
+PHKIELKO_00094	CDS	hypothetical protein
+PHKIELKO_00094	gene
+PHKIELKO_00095	CDS	hypothetical protein
+PHKIELKO_00095	gene
+PHKIELKO_00096	CDS	hypothetical protein
+PHKIELKO_00096	gene
+PHKIELKO_00097	CDS	hypothetical protein
+PHKIELKO_00097	gene
+PHKIELKO_00098	CDS	patA	2.3.1.-	Peptidoglycan O-acetyltransferase
+PHKIELKO_00098	gene	patA
+PHKIELKO_00099	CDS	fcuA_2	Ferrichrome receptor FcuA
+PHKIELKO_00099	gene	fcuA_2
+PHKIELKO_00100	CDS	btuF_1	Vitamin B12-binding protein
+PHKIELKO_00100	gene	btuF_1
+PHKIELKO_00101	CDS	hmuU_1	Hemin transport system permease protein HmuU
+PHKIELKO_00101	gene	hmuU_1
+PHKIELKO_00102	CDS	fhuC	3.6.3.34	Iron(3+)-hydroxamate import ATP-binding protein FhuC
+PHKIELKO_00102	gene	fhuC
+PHKIELKO_00103	CDS	pyrG	6.3.4.2	CTP synthase
+PHKIELKO_00103	gene	pyrG
+PHKIELKO_00104	CDS	argS	6.1.1.19	Arginine--tRNA ligase
+PHKIELKO_00104	gene	argS
+PHKIELKO_00105	CDS	hypothetical protein
+PHKIELKO_00105	gene
+PHKIELKO_00106	CDS	zupT	Zinc transporter ZupT
+PHKIELKO_00106	gene	zupT
+PHKIELKO_00107	CDS	esiB_1	Secretory immunoglobulin A-binding protein EsiB
+PHKIELKO_00107	gene	esiB_1
+PHKIELKO_00108	CDS	ata	Adhesin Ata autotransporter
+PHKIELKO_00108	gene	ata
+PHKIELKO_00109	CDS	recQ	3.6.4.12	ATP-dependent DNA helicase RecQ
+PHKIELKO_00109	gene	recQ
+PHKIELKO_00110	CDS	corA	Cobalt/magnesium transport protein CorA
+PHKIELKO_00110	gene	corA
+PHKIELKO_00111	CDS	brnQ	Branched-chain amino acid transport system 2 carrier protein
+PHKIELKO_00111	gene	brnQ
+PHKIELKO_00112	CDS	proA	1.2.1.41	Gamma-glutamyl phosphate reductase
+PHKIELKO_00112	gene	proA
+PHKIELKO_00113	CDS	hypothetical protein
+PHKIELKO_00113	gene
+PHKIELKO_00114	CDS	rsmG	2.1.1.-	Ribosomal RNA small subunit methyltransferase G
+PHKIELKO_00114	gene	rsmG
+PHKIELKO_00115	CDS	hypothetical protein
+PHKIELKO_00115	gene
+PHKIELKO_00116	CDS	hypothetical protein
+PHKIELKO_00116	gene
+PHKIELKO_00117	CDS	hypothetical protein
+PHKIELKO_00117	gene
+PHKIELKO_00118	CDS	hypothetical protein
+PHKIELKO_00118	gene
+PHKIELKO_00119	CDS	3.1.3.-	Phosphorylated carbohydrates phosphatase
+PHKIELKO_00119	gene
+PHKIELKO_00120	CDS	mggB	3.1.3.-	Mannosylglucosyl-3-phosphoglycerate phosphatase
+PHKIELKO_00120	gene	mggB
+PHKIELKO_00121	CDS	hypothetical protein
+PHKIELKO_00121	gene
+PHKIELKO_00122	CDS	hypothetical protein
+PHKIELKO_00122	gene
+PHKIELKO_00123	CDS	hypothetical protein
+PHKIELKO_00123	gene
+PHKIELKO_00124	CDS	mnmG	tRNA uridine 5-carboxymethylaminomethyl modification enzyme MnmG
+PHKIELKO_00124	gene	mnmG
+PHKIELKO_00125	CDS	hypothetical protein
+PHKIELKO_00125	gene
+PHKIELKO_00126	CDS	hypothetical protein
+PHKIELKO_00126	gene
+PHKIELKO_00127	CDS	hypothetical protein
+PHKIELKO_00127	gene
+PHKIELKO_00128	CDS	hypothetical protein
+PHKIELKO_00128	gene
+PHKIELKO_00129	CDS	hypothetical protein
+PHKIELKO_00129	gene
+PHKIELKO_00130	CDS	lcfB	6.2.1.3	Long-chain-fatty-acid--CoA ligase
+PHKIELKO_00130	gene	lcfB
+PHKIELKO_00131	CDS	troA	Periplasmic zinc-binding protein TroA
+PHKIELKO_00131	gene	troA
+PHKIELKO_00132	CDS	znuC_1	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+PHKIELKO_00132	gene	znuC_1
+PHKIELKO_00133	CDS	mntB_1	Manganese transport system membrane protein MntB
+PHKIELKO_00133	gene	mntB_1
+PHKIELKO_00134	CDS	mntB_2	Manganese transport system membrane protein MntB
+PHKIELKO_00134	gene	mntB_2
+PHKIELKO_00135	CDS	deoC	4.1.2.4	Deoxyribose-phosphate aldolase
+PHKIELKO_00135	gene	deoC
+PHKIELKO_00136	CDS	hypothetical protein
+PHKIELKO_00136	gene
+PHKIELKO_00137	CDS	hypothetical protein
+PHKIELKO_00137	gene
+PHKIELKO_00138	CDS	odh	1.5.1.28	Opine dehydrogenase
+PHKIELKO_00138	gene	odh
+PHKIELKO_00139	CDS	hypothetical protein
+PHKIELKO_00139	gene
+PHKIELKO_00140	CDS	tcyC	3.6.3.-	L-cystine import ATP-binding protein TcyC
+PHKIELKO_00140	gene	tcyC
+PHKIELKO_00141	CDS	tcyL_1	L-cystine transport system permease protein TcyL
+PHKIELKO_00141	gene	tcyL_1
+PHKIELKO_00142	CDS	tcyL_2	L-cystine transport system permease protein TcyL
+PHKIELKO_00142	gene	tcyL_2
+PHKIELKO_00143	CDS	dnaJ_1	Chaperone protein DnaJ
+PHKIELKO_00143	gene	dnaJ_1
+PHKIELKO_00144	CDS	yhaI	Inner membrane protein YhaI
+PHKIELKO_00144	gene	yhaI
+PHKIELKO_00145	CDS	hypothetical protein
+PHKIELKO_00145	gene
+PHKIELKO_00146	CDS	hypothetical protein
+PHKIELKO_00146	gene
+PHKIELKO_00147	CDS	hypothetical protein
+PHKIELKO_00147	gene
+PHKIELKO_00148	CDS	hypothetical protein
+PHKIELKO_00148	gene
+PHKIELKO_00149	CDS	dpnA_1	2.1.1.72	Modification methylase DpnIIB
+PHKIELKO_00149	gene	dpnA_1
+PHKIELKO_00150	CDS	dpnA_2	2.1.1.72	Modification methylase DpnIIB
+PHKIELKO_00150	gene	dpnA_2
+PHKIELKO_00151	CDS	hypothetical protein
+PHKIELKO_00151	gene
+PHKIELKO_00152	CDS	fbiB	6.3.2.31	Coenzyme F420:L-glutamate ligase
+PHKIELKO_00152	gene	fbiB
+PHKIELKO_00153	CDS	Oxalate-binding protein
+PHKIELKO_00153	gene
+PHKIELKO_00154	CDS	hypothetical protein
+PHKIELKO_00154	gene
+PHKIELKO_00155	CDS	yfkO	1.-.-.-	Putative NAD(P)H nitroreductase YfkO
+PHKIELKO_00155	gene	yfkO
+PHKIELKO_00156	CDS	yeeO	putative FMN/FAD exporter YeeO
+PHKIELKO_00156	gene	yeeO
+PHKIELKO_00157	CDS	hypothetical protein
+PHKIELKO_00157	gene
+PHKIELKO_00158	tRNA	tRNA-Arg(acg)
+PHKIELKO_00158	gene
+PHKIELKO_00159	tRNA	tRNA-Trp(cca)
+PHKIELKO_00159	gene
+PHKIELKO_00160	CDS	dnaA	Chromosomal replication initiator protein DnaA
+PHKIELKO_00160	gene	dnaA
+PHKIELKO_00161	CDS	dnaN	2.7.7.7	DNA polymerase III subunit beta
+PHKIELKO_00161	gene	dnaN
+PHKIELKO_00162	CDS	hypothetical protein
+PHKIELKO_00162	gene
+PHKIELKO_00163	CDS	recF_1	DNA replication and repair protein RecF
+PHKIELKO_00163	gene	recF_1
+PHKIELKO_00164	CDS	hypothetical protein
+PHKIELKO_00164	gene
+PHKIELKO_00165	CDS	hypothetical protein
+PHKIELKO_00165	gene
+PHKIELKO_00166	CDS	hypothetical protein
+PHKIELKO_00166	gene
+PHKIELKO_00167	CDS	arfA	Peptidoglycan-binding protein ArfA
+PHKIELKO_00167	gene	arfA
+PHKIELKO_00168	CDS	GTP cyclohydrolase 1 type 2 
+PHKIELKO_00168	gene
+PHKIELKO_00169	CDS	gph	3.1.3.18	Phosphoglycolate phosphatase
+PHKIELKO_00169	gene	gph
+PHKIELKO_00170	CDS	sglT	Sodium/glucose cotransporter
+PHKIELKO_00170	gene	sglT
+PHKIELKO_00171	CDS	soj	3.6.-.-	Sporulation initiation inhibitor protein Soj
+PHKIELKO_00171	gene	soj
+PHKIELKO_00172	CDS	parB	putative chromosome-partitioning protein ParB
+PHKIELKO_00172	gene	parB
+PHKIELKO_00173	CDS	hypothetical protein
+PHKIELKO_00173	gene
+PHKIELKO_00174	CDS	mepM	3.4.24.-	Murein DD-endopeptidase MepM
+PHKIELKO_00174	gene	mepM
+PHKIELKO_00175	CDS	hypothetical protein
+PHKIELKO_00175	gene
+PHKIELKO_00176	tRNA	tRNA-Leu(taa)
+PHKIELKO_00176	gene
+PHKIELKO_00177	tRNA	tRNA-Cys(gca)
+PHKIELKO_00177	gene
+PHKIELKO_00178	tRNA	tRNA-Gly(gcc)
+PHKIELKO_00178	gene
+PHKIELKO_00179	tRNA	tRNA-Asp(gtc)
+PHKIELKO_00179	gene
+PHKIELKO_00180	tRNA	tRNA-Val(gac)
+PHKIELKO_00180	gene
+PHKIELKO_00181	CDS	hypothetical protein
+PHKIELKO_00181	gene
+PHKIELKO_00182	CDS	hfq	RNA-binding protein Hfq
+PHKIELKO_00182	gene	hfq
+PHKIELKO_00183	CDS	miaA	2.5.1.75	tRNA dimethylallyltransferase
+PHKIELKO_00183	gene	miaA
+PHKIELKO_00184	CDS	rsmJ	2.1.1.242	Ribosomal RNA small subunit methyltransferase J
+PHKIELKO_00184	gene	rsmJ
+PHKIELKO_00185	CDS	mutL	DNA mismatch repair protein MutL
+PHKIELKO_00185	gene	mutL
+PHKIELKO_00186	CDS	mutS	DNA mismatch repair protein MutS
+PHKIELKO_00186	gene	mutS
+PHKIELKO_00187	CDS	miaB	2.8.4.3	tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase
+PHKIELKO_00187	gene	miaB
+PHKIELKO_00188	CDS	hypothetical protein
+PHKIELKO_00188	gene
+PHKIELKO_00189	CDS	murB_1	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+PHKIELKO_00189	gene	murB_1
+PHKIELKO_00190	CDS	fumC	4.2.1.2	Fumarate hydratase class II
+PHKIELKO_00190	gene	fumC
+PHKIELKO_00191	CDS	dnaX	2.7.7.7	DNA polymerase III subunit tau
+PHKIELKO_00191	gene	dnaX
+PHKIELKO_00192	CDS	Nucleoid-associated protein
+PHKIELKO_00192	gene
+PHKIELKO_00193	CDS	recR	Recombination protein RecR
+PHKIELKO_00193	gene	recR
+PHKIELKO_00194	CDS	hypothetical protein
+PHKIELKO_00194	gene
+PHKIELKO_00195	CDS	dnaJ_2	Chaperone protein DnaJ
+PHKIELKO_00195	gene	dnaJ_2
+PHKIELKO_00196	CDS	dnaK	Chaperone protein DnaK
+PHKIELKO_00196	gene	dnaK
+PHKIELKO_00197	CDS	grpE	Protein GrpE
+PHKIELKO_00197	gene	grpE
+PHKIELKO_00198	CDS	hrcA	Heat-inducible transcription repressor HrcA
+PHKIELKO_00198	gene	hrcA
+PHKIELKO_00199	CDS	hypothetical protein
+PHKIELKO_00199	gene
+PHKIELKO_00200	CDS	pdtaR	putative transcriptional regulatory protein pdtaR
+PHKIELKO_00200	gene	pdtaR
+PHKIELKO_00201	CDS	pdtaS	2.7.13.3	putative sensor histidine kinase pdtaS
+PHKIELKO_00201	gene	pdtaS
+PHKIELKO_00202	CDS	tsaD	2.3.1.234	tRNA N6-adenosine threonylcarbamoyltransferase
+PHKIELKO_00202	gene	tsaD
+PHKIELKO_00203	CDS	rimI	2.3.1.128	Ribosomal-protein-alanine acetyltransferase
+PHKIELKO_00203	gene	rimI
+PHKIELKO_00204	CDS	tsaB	tRNA threonylcarbamoyladenosine biosynthesis protein TsaB
+PHKIELKO_00204	gene	tsaB
+PHKIELKO_00205	CDS	tsaE	tRNA threonylcarbamoyladenosine biosynthesis protein TsaE
+PHKIELKO_00205	gene	tsaE
+PHKIELKO_00206	CDS	hypothetical protein
+PHKIELKO_00206	gene
+PHKIELKO_00207	CDS	gpmA	5.4.2.11	2,3-bisphosphoglycerate-dependent phosphoglycerate mutase
+PHKIELKO_00207	gene	gpmA
+PHKIELKO_00208	CDS	thiL	2.7.4.16	Thiamine-monophosphate kinase
+PHKIELKO_00208	gene	thiL
+PHKIELKO_00209	CDS	pncA	3.5.1.19	Nicotinamidase/pyrazinamidase
+PHKIELKO_00209	gene	pncA
+PHKIELKO_00210	CDS	hypothetical protein
+PHKIELKO_00210	gene
+PHKIELKO_00211	CDS	nth	4.2.99.18	Endonuclease III
+PHKIELKO_00211	gene	nth
+PHKIELKO_00212	CDS	ahpF	1.6.99.3	NADH dehydrogenase
+PHKIELKO_00212	gene	ahpF
+PHKIELKO_00213	CDS	thrZ	6.1.1.3	Threonine--tRNA ligase 2
+PHKIELKO_00213	gene	thrZ
+PHKIELKO_00214	CDS	hypothetical protein
+PHKIELKO_00214	gene
+PHKIELKO_00215	CDS	hypothetical protein
+PHKIELKO_00215	gene
+PHKIELKO_00216	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+PHKIELKO_00216	gene
+PHKIELKO_00217	CDS	lpxD	2.3.1.-	UDP-3-O-acylglucosamine N-acyltransferase
+PHKIELKO_00217	gene	lpxD
+PHKIELKO_00218	CDS	hypothetical protein
+PHKIELKO_00218	gene
+PHKIELKO_00219	CDS	hypothetical protein
+PHKIELKO_00219	gene
+PHKIELKO_00220	CDS	hypothetical protein
+PHKIELKO_00220	gene
+PHKIELKO_00221	CDS	hypothetical protein
+PHKIELKO_00221	gene
+PHKIELKO_00222	CDS	bamA	Outer membrane protein assembly factor BamA
+PHKIELKO_00222	gene	bamA
+PHKIELKO_00223	CDS	hypothetical protein
+PHKIELKO_00223	gene
+PHKIELKO_00224	CDS	fliA	RNA polymerase sigma factor FliA
+PHKIELKO_00224	gene	fliA
+PHKIELKO_00225	CDS	hypothetical protein
+PHKIELKO_00225	gene
+PHKIELKO_00226	CDS	tolC	Outer membrane protein TolC
+PHKIELKO_00226	gene	tolC
+PHKIELKO_00227	CDS	hypothetical protein
+PHKIELKO_00227	gene
+PHKIELKO_00228	CDS	mkl	putative ribonucleotide transport ATP-binding protein mkl
+PHKIELKO_00228	gene	mkl
+PHKIELKO_00229	CDS	mlaE	putative phospholipid ABC transporter permease protein MlaE
+PHKIELKO_00229	gene	mlaE
+PHKIELKO_00230	CDS	spoIVB	3.4.21.116	SpoIVB peptidase
+PHKIELKO_00230	gene	spoIVB
+PHKIELKO_00231	CDS	hypothetical protein
+PHKIELKO_00231	gene
+PHKIELKO_00232	CDS	mreB	Rod shape-determining protein MreB
+PHKIELKO_00232	gene	mreB
+PHKIELKO_00233	CDS	murAA	2.5.1.7	UDP-N-acetylglucosamine 1-carboxyvinyltransferase 1
+PHKIELKO_00233	gene	murAA
+PHKIELKO_00234	CDS	guaB_1	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+PHKIELKO_00234	gene	guaB_1
+PHKIELKO_00235	CDS	rlmH	2.1.1.177	Ribosomal RNA large subunit methyltransferase H
+PHKIELKO_00235	gene	rlmH
+PHKIELKO_00236	CDS	htrA	Putative serine protease HtrA
+PHKIELKO_00236	gene	htrA
+PHKIELKO_00237	CDS	rny	3.1.-.-	Ribonuclease Y
+PHKIELKO_00237	gene	rny
+PHKIELKO_00238	CDS	hypothetical protein
+PHKIELKO_00238	gene
+PHKIELKO_00239	CDS	hypothetical protein
+PHKIELKO_00239	gene
+PHKIELKO_00240	CDS	hypothetical protein
+PHKIELKO_00240	gene
+PHKIELKO_00241	CDS	rpfG	3.1.4.52	Cyclic di-GMP phosphodiesterase response regulator RpfG
+PHKIELKO_00241	gene	rpfG
+PHKIELKO_00242	CDS	hypothetical protein
+PHKIELKO_00242	gene
+PHKIELKO_00243	CDS	bacC	1.1.1.385	Dihydroanticapsin 7-dehydrogenase
+PHKIELKO_00243	gene	bacC
+PHKIELKO_00244	CDS	hypothetical protein
+PHKIELKO_00244	gene
+PHKIELKO_00245	CDS	ghrB	1.1.1.79	Glyoxylate/hydroxypyruvate reductase B
+PHKIELKO_00245	gene	ghrB
+PHKIELKO_00246	CDS	lysN	2.6.1.39	2-aminoadipate transaminase
+PHKIELKO_00246	gene	lysN
+PHKIELKO_00247	CDS	ribF	Riboflavin biosynthesis protein RibF
+PHKIELKO_00247	gene	ribF
+PHKIELKO_00248	CDS	truB	5.4.99.25	tRNA pseudouridine synthase B
+PHKIELKO_00248	gene	truB
+PHKIELKO_00249	CDS	nrnA	3.1.-.-	Bifunctional oligoribonuclease and PAP phosphatase NrnA
+PHKIELKO_00249	gene	nrnA
+PHKIELKO_00250	CDS	rbfA	Ribosome-binding factor A
+PHKIELKO_00250	gene	rbfA
+PHKIELKO_00251	CDS	infB	Translation initiation factor IF-2
+PHKIELKO_00251	gene	infB
+PHKIELKO_00252	CDS	rplGA	putative ribosomal protein YlxQ
+PHKIELKO_00252	gene	rplGA
+PHKIELKO_00253	CDS	hypothetical protein
+PHKIELKO_00253	gene
+PHKIELKO_00254	CDS	nusA	Transcription termination/antitermination protein NusA
+PHKIELKO_00254	gene	nusA
+PHKIELKO_00255	CDS	rimP	Ribosome maturation factor RimP
+PHKIELKO_00255	gene	rimP
+PHKIELKO_00256	CDS	hypothetical protein
+PHKIELKO_00256	gene
+PHKIELKO_00257	CDS	slt	4.2.2.-	Soluble lytic murein transglycosylase
+PHKIELKO_00257	gene	slt
+PHKIELKO_00258	CDS	coaE_1	2.7.1.24	Dephospho-CoA kinase
+PHKIELKO_00258	gene	coaE_1
+PHKIELKO_00259	CDS	polA	2.7.7.7	DNA polymerase I
+PHKIELKO_00259	gene	polA
+PHKIELKO_00260	CDS	hypothetical protein
+PHKIELKO_00260	gene
+PHKIELKO_00261	CDS	hypothetical protein
+PHKIELKO_00261	gene
+PHKIELKO_00262	CDS	recD2	3.6.4.12	ATP-dependent RecD-like DNA helicase
+PHKIELKO_00262	gene	recD2
+PHKIELKO_00263	CDS	hypothetical protein
+PHKIELKO_00263	gene
+PHKIELKO_00264	CDS	proS	6.1.1.15	Proline--tRNA ligase
+PHKIELKO_00264	gene	proS
+PHKIELKO_00265	CDS	ispG	1.17.7.3	4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase (flavodoxin)
+PHKIELKO_00265	gene	ispG
+PHKIELKO_00266	CDS	rasP	3.4.24.-	Regulator of sigma-W protease RasP
+PHKIELKO_00266	gene	rasP
+PHKIELKO_00267	CDS	dxr	1.1.1.267	1-deoxy-D-xylulose 5-phosphate reductoisomerase
+PHKIELKO_00267	gene	dxr
+PHKIELKO_00268	CDS	cdsA	2.7.7.41	Phosphatidate cytidylyltransferase
+PHKIELKO_00268	gene	cdsA
+PHKIELKO_00269	CDS	uppS	2.5.1.31	Ditrans,polycis-undecaprenyl-diphosphate synthase ((2E,6E)-farnesyl-diphosphate specific)
+PHKIELKO_00269	gene	uppS
+PHKIELKO_00270	CDS	hypothetical protein
+PHKIELKO_00270	gene
+PHKIELKO_00271	CDS	frr	Ribosome-recycling factor
+PHKIELKO_00271	gene	frr
+PHKIELKO_00272	CDS	pyrH	2.7.4.22	Uridylate kinase
+PHKIELKO_00272	gene	pyrH
+PHKIELKO_00273	CDS	tsf	Elongation factor Ts
+PHKIELKO_00273	gene	tsf
+PHKIELKO_00274	CDS	rpsB	30S ribosomal protein S2
+PHKIELKO_00274	gene	rpsB
+PHKIELKO_00275	CDS	hypothetical protein
+PHKIELKO_00275	gene
+PHKIELKO_00276	CDS	recF_2	DNA replication and repair protein RecF
+PHKIELKO_00276	gene	recF_2
+PHKIELKO_00277	CDS	yhaO	putative metallophosphoesterase YhaO
+PHKIELKO_00277	gene	yhaO
+PHKIELKO_00278	CDS	hypothetical protein
+PHKIELKO_00278	gene
+PHKIELKO_00279	CDS	yrrK	3.1.-.-	Putative pre-16S rRNA nuclease
+PHKIELKO_00279	gene	yrrK
+PHKIELKO_00280	CDS	hypothetical protein
+PHKIELKO_00280	gene
+PHKIELKO_00281	CDS	alaS	6.1.1.7	Alanine--tRNA ligase
+PHKIELKO_00281	gene	alaS
+PHKIELKO_00282	CDS	3.5.1.111	2-oxoglutaramate amidase
+PHKIELKO_00282	gene
+PHKIELKO_00283	CDS	pgdS	3.4.19.-	Gamma-DL-glutamyl hydrolase
+PHKIELKO_00283	gene	pgdS
+PHKIELKO_00284	CDS	fieF	Ferrous-iron efflux pump FieF
+PHKIELKO_00284	gene	fieF
+PHKIELKO_00285	CDS	hypothetical protein
+PHKIELKO_00285	gene
+PHKIELKO_00286	CDS	hypothetical protein
+PHKIELKO_00286	gene
+PHKIELKO_00287	CDS	hypothetical protein
+PHKIELKO_00287	gene
+PHKIELKO_00288	CDS	hypothetical protein
+PHKIELKO_00288	gene
+PHKIELKO_00289	CDS	hypothetical protein
+PHKIELKO_00289	gene
+PHKIELKO_00290	CDS	serS	6.1.1.11	Serine--tRNA ligase
+PHKIELKO_00290	gene	serS
+PHKIELKO_00291	CDS	rsmA	2.1.1.182	Ribosomal RNA small subunit methyltransferase A
+PHKIELKO_00291	gene	rsmA
+PHKIELKO_00292	CDS	rnmV	3.1.26.8	Ribonuclease M5
+PHKIELKO_00292	gene	rnmV
+PHKIELKO_00293	CDS	arlR	Response regulator ArlR
+PHKIELKO_00293	gene	arlR
+PHKIELKO_00294	CDS	eno	4.2.1.11	Enolase
+PHKIELKO_00294	gene	eno
+PHKIELKO_00295	CDS	tpiA	5.3.1.1	Triosephosphate isomerase
+PHKIELKO_00295	gene	tpiA
+PHKIELKO_00296	CDS	pgk	2.7.2.3	Phosphoglycerate kinase
+PHKIELKO_00296	gene	pgk
+PHKIELKO_00297	CDS	gap1	1.2.1.12	Glyceraldehyde-3-phosphate dehydrogenase 1
+PHKIELKO_00297	gene	gap1
+PHKIELKO_00298	CDS	1.13.12.16	Nitronate monooxygenase
+PHKIELKO_00298	gene
+PHKIELKO_00299	CDS	dapH	2.3.1.89	2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-acetyltransferase
+PHKIELKO_00299	gene	dapH
+PHKIELKO_00300	CDS	lysA	4.1.1.20	Diaminopimelate decarboxylase
+PHKIELKO_00300	gene	lysA
+PHKIELKO_00301	CDS	glnH_1	Glutamine-binding periplasmic protein
+PHKIELKO_00301	gene	glnH_1
+PHKIELKO_00302	CDS	putative membrane protein
+PHKIELKO_00302	gene
+PHKIELKO_00303	CDS	arnT_1	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+PHKIELKO_00303	gene	arnT_1
+PHKIELKO_00304	CDS	arnT_2	2.4.2.43	Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase
+PHKIELKO_00304	gene	arnT_2
+PHKIELKO_00305	CDS	hypothetical protein
+PHKIELKO_00305	gene
+PHKIELKO_00306	CDS	hypothetical protein
+PHKIELKO_00306	gene
+PHKIELKO_00307	CDS	hypothetical protein
+PHKIELKO_00307	gene
+PHKIELKO_00308	CDS	rpsR	30S ribosomal protein S18
+PHKIELKO_00308	gene	rpsR
+PHKIELKO_00309	CDS	ssb_1	Single-stranded DNA-binding protein
+PHKIELKO_00309	gene	ssb_1
+PHKIELKO_00310	CDS	rpsF	30S ribosomal protein S6
+PHKIELKO_00310	gene	rpsF
+PHKIELKO_00311	CDS	citC	6.2.1.22	[Citrate [pro-3S]-lyase] ligase
+PHKIELKO_00311	gene	citC
+PHKIELKO_00312	CDS	srpC	putative chromate transport protein
+PHKIELKO_00312	gene	srpC
+PHKIELKO_00313	CDS	chrA1	Chromate transport protein
+PHKIELKO_00313	gene	chrA1
+PHKIELKO_00314	CDS	hypothetical protein
+PHKIELKO_00314	gene
+PHKIELKO_00315	CDS	pspE	2.8.1.1	Thiosulfate sulfurtransferase PspE
+PHKIELKO_00315	gene	pspE
+PHKIELKO_00316	CDS	hypothetical protein
+PHKIELKO_00316	gene
+PHKIELKO_00317	CDS	3.1.3.5	5'-nucleotidase
+PHKIELKO_00317	gene
+PHKIELKO_00318	CDS	norM	Multidrug resistance protein NorM
+PHKIELKO_00318	gene	norM
+PHKIELKO_00319	CDS	hypothetical protein
+PHKIELKO_00319	gene
+PHKIELKO_00320	CDS	gltC_1	HTH-type transcriptional regulator GltC
+PHKIELKO_00320	gene	gltC_1
+PHKIELKO_00321	CDS	speF_1	4.1.1.17	Inducible ornithine decarboxylase
+PHKIELKO_00321	gene	speF_1
+PHKIELKO_00322	CDS	potE_1	Putrescine transporter PotE
+PHKIELKO_00322	gene	potE_1
+PHKIELKO_00323	CDS	speF_2	4.1.1.17	Inducible ornithine decarboxylase
+PHKIELKO_00323	gene	speF_2
+PHKIELKO_00324	CDS	hup	DNA-binding protein HU
+PHKIELKO_00324	gene	hup
+PHKIELKO_00325	CDS	mazG	3.6.1.8	Nucleoside triphosphate pyrophosphohydrolase
+PHKIELKO_00325	gene	mazG
+PHKIELKO_00326	CDS	spoVB	Stage V sporulation protein B
+PHKIELKO_00326	gene	spoVB
+PHKIELKO_00327	CDS	mfd	3.6.4.-	Transcription-repair-coupling factor
+PHKIELKO_00327	gene	mfd
+PHKIELKO_00328	CDS	sulD	Bifunctional folate synthesis protein
+PHKIELKO_00328	gene	sulD
+PHKIELKO_00329	CDS	folB	4.1.2.25	Dihydroneopterin aldolase
+PHKIELKO_00329	gene	folB
+PHKIELKO_00330	CDS	folP	2.5.1.15	Dihydropteroate synthase
+PHKIELKO_00330	gene	folP
+PHKIELKO_00331	CDS	hypothetical protein
+PHKIELKO_00331	gene
+PHKIELKO_00332	CDS	ribH	2.5.1.78	6,7-dimethyl-8-ribityllumazine synthase
+PHKIELKO_00332	gene	ribH
+PHKIELKO_00333	CDS	ribBA	Riboflavin biosynthesis protein RibBA
+PHKIELKO_00333	gene	ribBA
+PHKIELKO_00334	CDS	ribE	2.5.1.9	Riboflavin synthase
+PHKIELKO_00334	gene	ribE
+PHKIELKO_00335	CDS	ribD	Riboflavin biosynthesis protein RibD
+PHKIELKO_00335	gene	ribD
+PHKIELKO_00336	CDS	tmk	2.7.4.9	Thymidylate kinase
+PHKIELKO_00336	gene	tmk
+PHKIELKO_00337	CDS	pth	3.1.1.29	Peptidyl-tRNA hydrolase
+PHKIELKO_00337	gene	pth
+PHKIELKO_00338	CDS	prs	2.7.6.1	Ribose-phosphate pyrophosphokinase
+PHKIELKO_00338	gene	prs
+PHKIELKO_00339	CDS	glmU	Bifunctional protein GlmU
+PHKIELKO_00339	gene	glmU
+PHKIELKO_00340	CDS	yocH_1	Cell wall-binding protein YocH
+PHKIELKO_00340	gene	yocH_1
+PHKIELKO_00341	CDS	trpS	6.1.1.2	Tryptophan--tRNA ligase
+PHKIELKO_00341	gene	trpS
+PHKIELKO_00342	CDS	glmS	2.6.1.16	Glutamine--fructose-6-phosphate aminotransferase [isomerizing]
+PHKIELKO_00342	gene	glmS
+PHKIELKO_00343	CDS	hypothetical protein
+PHKIELKO_00343	gene
+PHKIELKO_00344	CDS	sppA	3.4.21.-	Putative signal peptide peptidase SppA
+PHKIELKO_00344	gene	sppA
+PHKIELKO_00345	tRNA	tRNA-Glu(ctc)
+PHKIELKO_00345	gene
+PHKIELKO_00346	CDS	coaX	2.7.1.33	Type III pantothenate kinase
+PHKIELKO_00346	gene	coaX
+PHKIELKO_00347	CDS	bioY_1	Biotin transporter BioY
+PHKIELKO_00347	gene	bioY_1
+PHKIELKO_00348	CDS	birA	6.3.4.15	Bifunctional ligase/repressor BirA
+PHKIELKO_00348	gene	birA
+PHKIELKO_00349	CDS	clpY	ATP-dependent protease ATPase subunit ClpY
+PHKIELKO_00349	gene	clpY
+PHKIELKO_00350	CDS	hslV	3.4.25.2	ATP-dependent protease subunit HslV
+PHKIELKO_00350	gene	hslV
+PHKIELKO_00351	CDS	trmFO	2.1.1.74	Methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase TrmFO
+PHKIELKO_00351	gene	trmFO
+PHKIELKO_00352	CDS	topA	5.99.1.2	DNA topoisomerase 1
+PHKIELKO_00352	gene	topA
+PHKIELKO_00353	CDS	dprA	DNA processing protein DprA
+PHKIELKO_00353	gene	dprA
+PHKIELKO_00354	CDS	comM	Competence protein ComM
+PHKIELKO_00354	gene	comM
+PHKIELKO_00355	CDS	hypothetical protein
+PHKIELKO_00355	gene
+PHKIELKO_00356	CDS	yebC	transcriptional regulatory protein YebC
+PHKIELKO_00356	gene	yebC
+PHKIELKO_00357	CDS	hypothetical protein
+PHKIELKO_00357	gene
+PHKIELKO_00358	CDS	ldhB_2	1.1.1.27	L-lactate dehydrogenase 2
+PHKIELKO_00358	gene	ldhB_2
+PHKIELKO_00359	CDS	nrdZ	1.17.4.1	Vitamin B12-dependent ribonucleoside-diphosphate reductase
+PHKIELKO_00359	gene	nrdZ
+PHKIELKO_00360	CDS	adh_1	1.1.1.80	NADP-dependent isopropanol dehydrogenase
+PHKIELKO_00360	gene	adh_1
+PHKIELKO_00361	CDS	eptC_1	2.7.-.-	Phosphoethanolamine transferase EptC
+PHKIELKO_00361	gene	eptC_1
+PHKIELKO_00362	CDS	modB_1	Molybdenum transport system permease protein ModB
+PHKIELKO_00362	gene	modB_1
+PHKIELKO_00363	CDS	ugpC	3.6.3.20	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+PHKIELKO_00363	gene	ugpC
+PHKIELKO_00364	CDS	futA1_1	Iron uptake protein A1
+PHKIELKO_00364	gene	futA1_1
+PHKIELKO_00365	CDS	gndA	1.1.1.44	6-phosphogluconate dehydrogenase, NADP(+)-dependent, decarboxylating
+PHKIELKO_00365	gene	gndA
+PHKIELKO_00366	CDS	hypothetical protein
+PHKIELKO_00366	gene
+PHKIELKO_00367	CDS	adh_2	1.1.1.1	Alcohol dehydrogenase
+PHKIELKO_00367	gene	adh_2
+PHKIELKO_00368	CDS	opuCB	Carnitine transport permease protein OpuCB
+PHKIELKO_00368	gene	opuCB
+PHKIELKO_00369	CDS	opuBA	Choline transport ATP-binding protein OpuBA
+PHKIELKO_00369	gene	opuBA
+PHKIELKO_00370	CDS	hypothetical protein
+PHKIELKO_00370	gene
+PHKIELKO_00371	CDS	prfC	Peptide chain release factor 3
+PHKIELKO_00371	gene	prfC
+PHKIELKO_00372	CDS	speE	2.5.1.16	Polyamine aminopropyltransferase
+PHKIELKO_00372	gene	speE
+PHKIELKO_00373	CDS	hypothetical protein
+PHKIELKO_00373	gene
+PHKIELKO_00374	CDS	dcd	3.5.4.13	dCTP deaminase
+PHKIELKO_00374	gene	dcd
+PHKIELKO_00375	CDS	hypothetical protein
+PHKIELKO_00375	gene
+PHKIELKO_00376	CDS	hypothetical protein
+PHKIELKO_00376	gene
+PHKIELKO_00377	CDS	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+PHKIELKO_00377	gene	dctM
+PHKIELKO_00378	CDS	dagK	2.7.1.107	Diacylglycerol kinase
+PHKIELKO_00378	gene	dagK
+PHKIELKO_00379	CDS	tig	5.2.1.8	Trigger factor
+PHKIELKO_00379	gene	tig
+PHKIELKO_00380	CDS	clpP	3.4.21.92	ATP-dependent Clp protease proteolytic subunit
+PHKIELKO_00380	gene	clpP
+PHKIELKO_00381	CDS	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX
+PHKIELKO_00381	gene	clpX
+PHKIELKO_00382	CDS	lon1	3.4.21.53	Lon protease 1
+PHKIELKO_00382	gene	lon1
+PHKIELKO_00383	CDS	engB	putative GTP-binding protein EngB
+PHKIELKO_00383	gene	engB
+PHKIELKO_00384	CDS	hypothetical protein
+PHKIELKO_00384	gene
+PHKIELKO_00385	CDS	mtnW	5.3.2.5	2,3-diketo-5-methylthiopentyl-1-phosphate enolase
+PHKIELKO_00385	gene	mtnW
+PHKIELKO_00386	CDS	2.4.-.-	putative glycosyltransferase
+PHKIELKO_00386	gene
+PHKIELKO_00387	CDS	hypothetical protein
+PHKIELKO_00387	gene
+PHKIELKO_00388	CDS	hypothetical protein
+PHKIELKO_00388	gene
+PHKIELKO_00389	CDS	hypothetical protein
+PHKIELKO_00389	gene
+PHKIELKO_00390	CDS	hypothetical protein
+PHKIELKO_00390	gene
+PHKIELKO_00391	CDS	hypothetical protein
+PHKIELKO_00391	gene
+PHKIELKO_00392	CDS	hypothetical protein
+PHKIELKO_00392	gene
+PHKIELKO_00393	CDS	Leu/Ile/Val-binding protein 
+PHKIELKO_00393	gene
+PHKIELKO_00394	CDS	hypothetical protein
+PHKIELKO_00394	gene
+PHKIELKO_00395	CDS	braC	Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein
+PHKIELKO_00395	gene	braC
+PHKIELKO_00396	CDS	hypothetical protein
+PHKIELKO_00396	gene
+PHKIELKO_00397	CDS	26 kDa periplasmic immunogenic protein
+PHKIELKO_00397	gene
+PHKIELKO_00398	CDS	rpmG2	50S ribosomal protein L33 2
+PHKIELKO_00398	gene	rpmG2
+PHKIELKO_00399	CDS	secE	Protein translocase subunit SecE
+PHKIELKO_00399	gene	secE
+PHKIELKO_00400	CDS	nusG	Transcription termination/antitermination protein NusG
+PHKIELKO_00400	gene	nusG
+PHKIELKO_00401	CDS	rplK	50S ribosomal protein L11
+PHKIELKO_00401	gene	rplK
+PHKIELKO_00402	CDS	rplA	50S ribosomal protein L1
+PHKIELKO_00402	gene	rplA
+PHKIELKO_00403	CDS	rplJ	50S ribosomal protein L10
+PHKIELKO_00403	gene	rplJ
+PHKIELKO_00404	CDS	rplL	50S ribosomal protein L7/L12
+PHKIELKO_00404	gene	rplL
+PHKIELKO_00405	CDS	cirA_1	Colicin I receptor
+PHKIELKO_00405	gene	cirA_1
+PHKIELKO_00406	CDS	hypothetical protein
+PHKIELKO_00406	gene
+PHKIELKO_00407	CDS	por	1.2.7.1	Pyruvate synthase
+PHKIELKO_00407	gene	por
+PHKIELKO_00408	CDS	gltC_2	HTH-type transcriptional regulator GltC
+PHKIELKO_00408	gene	gltC_2
+PHKIELKO_00409	CDS	hypothetical protein
+PHKIELKO_00409	gene
+PHKIELKO_00410	CDS	cdaA	2.7.7.85	Cyclic di-AMP synthase CdaA
+PHKIELKO_00410	gene	cdaA
+PHKIELKO_00411	CDS	cdaR	CdaA regulatory protein CdaR
+PHKIELKO_00411	gene	cdaR
+PHKIELKO_00412	CDS	glmM	5.4.2.10	Phosphoglucosamine mutase
+PHKIELKO_00412	gene	glmM
+PHKIELKO_00413	CDS	hypothetical protein
+PHKIELKO_00413	gene
+PHKIELKO_00414	CDS	nfrA1	1.5.1.38	FMN reductase (NADPH)
+PHKIELKO_00414	gene	nfrA1
+PHKIELKO_00415	CDS	yabJ	3.5.99.10	2-iminobutanoate/2-iminopropanoate deaminase
+PHKIELKO_00415	gene	yabJ
+PHKIELKO_00416	CDS	hypothetical protein
+PHKIELKO_00416	gene
+PHKIELKO_00417	CDS	hypothetical protein
+PHKIELKO_00417	gene
+PHKIELKO_00418	CDS	hypothetical protein
+PHKIELKO_00418	gene
+PHKIELKO_00419	CDS	hypothetical protein
+PHKIELKO_00419	gene
+PHKIELKO_00420	CDS	bioY_2	Biotin transporter BioY
+PHKIELKO_00420	gene	bioY_2
+PHKIELKO_00421	CDS	bioD1	6.3.3.3	ATP-dependent dethiobiotin synthetase BioD 1
+PHKIELKO_00421	gene	bioD1
+PHKIELKO_00422	CDS	bioA	2.6.1.62	Adenosylmethionine-8-amino-7-oxononanoate aminotransferase
+PHKIELKO_00422	gene	bioA
+PHKIELKO_00423	CDS	madA	2.3.1.187	Acetyl-S-ACP:malonate ACP transferase
+PHKIELKO_00423	gene	madA
+PHKIELKO_00424	CDS	hypothetical protein
+PHKIELKO_00424	gene
+PHKIELKO_00425	CDS	Barstar
+PHKIELKO_00425	gene
+PHKIELKO_00426	CDS	3.1.27.-	Ribonuclease
+PHKIELKO_00426	gene
+PHKIELKO_00427	CDS	gltC_3	HTH-type transcriptional regulator GltC
+PHKIELKO_00427	gene	gltC_3
+PHKIELKO_00428	CDS	tal	2.2.1.2	Transaldolase
+PHKIELKO_00428	gene	tal
+PHKIELKO_00429	CDS	hypothetical protein
+PHKIELKO_00429	gene
+PHKIELKO_00430	CDS	hypothetical protein
+PHKIELKO_00430	gene
+PHKIELKO_00431	CDS	nfo	3.1.21.2	putative endonuclease 4
+PHKIELKO_00431	gene	nfo
+PHKIELKO_00432	CDS	hypothetical protein
+PHKIELKO_00432	gene
+PHKIELKO_00433	CDS	sbcD	Nuclease SbcCD subunit D
+PHKIELKO_00433	gene	sbcD
+PHKIELKO_00434	CDS	sbcC	Nuclease SbcCD subunit C
+PHKIELKO_00434	gene	sbcC
+PHKIELKO_00435	CDS	slmA	Nucleoid occlusion factor SlmA
+PHKIELKO_00435	gene	slmA
+PHKIELKO_00436	CDS	ddpA_1	putative D,D-dipeptide-binding periplasmic protein DdpA
+PHKIELKO_00436	gene	ddpA_1
+PHKIELKO_00437	CDS	tyrS	6.1.1.1	Tyrosine--tRNA ligase
+PHKIELKO_00437	gene	tyrS
+PHKIELKO_00438	CDS	gloA	4.4.1.5	Lactoylglutathione lyase
+PHKIELKO_00438	gene	gloA
+PHKIELKO_00439	CDS	tcdA	6.1.-.-	tRNA threonylcarbamoyladenosine dehydratase
+PHKIELKO_00439	gene	tcdA
+PHKIELKO_00440	CDS	hypothetical protein
+PHKIELKO_00440	gene
+PHKIELKO_00441	CDS	hypothetical protein
+PHKIELKO_00441	gene
+PHKIELKO_00442	CDS	hypothetical protein
+PHKIELKO_00442	gene
+PHKIELKO_00443	CDS	hypothetical protein
+PHKIELKO_00443	gene
+PHKIELKO_00444	CDS	hypothetical protein
+PHKIELKO_00444	gene
+PHKIELKO_00445	CDS	hypothetical protein
+PHKIELKO_00445	gene
+PHKIELKO_00446	CDS	rluC	5.4.99.24	Ribosomal large subunit pseudouridine synthase C
+PHKIELKO_00446	gene	rluC
+PHKIELKO_00447	CDS	hypothetical protein
+PHKIELKO_00447	gene
+PHKIELKO_00448	CDS	hypothetical protein
+PHKIELKO_00448	gene
+PHKIELKO_00449	CDS	hypothetical protein
+PHKIELKO_00449	gene
+PHKIELKO_00450	CDS	gluD	1.4.1.2	NAD-specific glutamate dehydrogenase
+PHKIELKO_00450	gene	gluD
+PHKIELKO_00451	CDS	hypothetical protein
+PHKIELKO_00451	gene
+PHKIELKO_00452	CDS	hypothetical protein
+PHKIELKO_00452	gene
+PHKIELKO_00453	CDS	purL	6.3.5.3	Phosphoribosylformylglycinamidine synthase subunit PurL
+PHKIELKO_00453	gene	purL
+PHKIELKO_00454	CDS	hypothetical protein
+PHKIELKO_00454	gene
+PHKIELKO_00455	CDS	hypothetical protein
+PHKIELKO_00455	gene
+PHKIELKO_00456	CDS	mntP	putative manganese efflux pump MntP
+PHKIELKO_00456	gene	mntP
+PHKIELKO_00457	CDS	mleN_1	Malate-2H(+)/Na(+)-lactate antiporter
+PHKIELKO_00457	gene	mleN_1
+PHKIELKO_00458	CDS	cirA_2	Colicin I receptor
+PHKIELKO_00458	gene	cirA_2
+PHKIELKO_00459	CDS	3.5.1.111	2-oxoglutaramate amidase
+PHKIELKO_00459	gene
+PHKIELKO_00460	CDS	hypothetical protein
+PHKIELKO_00460	gene
+PHKIELKO_00461	CDS	addA	3.1.-.-	ATP-dependent helicase/nuclease subunit A
+PHKIELKO_00461	gene	addA
+PHKIELKO_00462	CDS	addB	3.1.-.-	ATP-dependent helicase/deoxyribonuclease subunit B
+PHKIELKO_00462	gene	addB
+PHKIELKO_00463	CDS	ahpC	1.11.1.15	Alkyl hydroperoxide reductase subunit C
+PHKIELKO_00463	gene	ahpC
+PHKIELKO_00464	CDS	trxB	1.8.1.9	Thioredoxin reductase
+PHKIELKO_00464	gene	trxB
+PHKIELKO_00465	CDS	hypothetical protein
+PHKIELKO_00465	gene
+PHKIELKO_00466	CDS	putative ABC transporter ATP-binding protein
+PHKIELKO_00466	gene
+PHKIELKO_00467	CDS	mnhA1	Na(+)/H(+) antiporter subunit A1
+PHKIELKO_00467	gene	mnhA1
+PHKIELKO_00468	CDS	hycD	Formate hydrogenlyase subunit 4
+PHKIELKO_00468	gene	hycD
+PHKIELKO_00469	CDS	hycG	Formate hydrogenlyase subunit 7
+PHKIELKO_00469	gene	hycG
+PHKIELKO_00470	CDS	hypothetical protein
+PHKIELKO_00470	gene
+PHKIELKO_00471	CDS	hycE	Formate hydrogenlyase subunit 5
+PHKIELKO_00471	gene	hycE
+PHKIELKO_00472	CDS	ndhI	1.6.5.-	NAD(P)H-quinone oxidoreductase subunit I
+PHKIELKO_00472	gene	ndhI
+PHKIELKO_00473	CDS	hypA	hydrogenase nickel incorporation protein HypA
+PHKIELKO_00473	gene	hypA
+PHKIELKO_00474	CDS	hypB	Hydrogenase isoenzymes nickel incorporation protein HypB
+PHKIELKO_00474	gene	hypB
+PHKIELKO_00475	CDS	hypF	2.1.3.-	Carbamoyltransferase HypF
+PHKIELKO_00475	gene	hypF
+PHKIELKO_00476	CDS	hypC	Hydrogenase isoenzymes formation protein HypC
+PHKIELKO_00476	gene	hypC
+PHKIELKO_00477	CDS	hypD	Hydrogenase isoenzymes formation protein HypD
+PHKIELKO_00477	gene	hypD
+PHKIELKO_00478	CDS	hypE	Hydrogenase isoenzymes formation protein HypE
+PHKIELKO_00478	gene	hypE
+PHKIELKO_00479	CDS	artP_1	Arginine-binding extracellular protein ArtP
+PHKIELKO_00479	gene	artP_1
+PHKIELKO_00480	CDS	sufC	Vegetative protein 296
+PHKIELKO_00480	gene	sufC
+PHKIELKO_00481	CDS	sufB	FeS cluster assembly protein SufB
+PHKIELKO_00481	gene	sufB
+PHKIELKO_00482	CDS	sufD	FeS cluster assembly protein SufD
+PHKIELKO_00482	gene	sufD
+PHKIELKO_00483	CDS	sufS	2.8.1.7	Cysteine desulfurase SufS
+PHKIELKO_00483	gene	sufS
+PHKIELKO_00484	CDS	sufU	2.-.-.-	Zinc-dependent sulfurtransferase SufU
+PHKIELKO_00484	gene	sufU
+PHKIELKO_00485	CDS	hypothetical protein
+PHKIELKO_00485	gene
+PHKIELKO_00486	CDS	hypothetical protein
+PHKIELKO_00486	gene
+PHKIELKO_00487	CDS	hypothetical protein
+PHKIELKO_00487	gene
+PHKIELKO_00488	CDS	hypothetical protein
+PHKIELKO_00488	gene
+PHKIELKO_00489	CDS	polC_1	2.7.7.7	DNA polymerase III PolC-type
+PHKIELKO_00489	gene	polC_1
+PHKIELKO_00490	CDS	glyQ	6.1.1.14	Glycine--tRNA ligase alpha subunit
+PHKIELKO_00490	gene	glyQ
+PHKIELKO_00491	CDS	glyS	6.1.1.14	Glycine--tRNA ligase beta subunit
+PHKIELKO_00491	gene	glyS
+PHKIELKO_00492	CDS	ynhG	2.-.-.-	putative L,D-transpeptidase YnhG
+PHKIELKO_00492	gene	ynhG
+PHKIELKO_00493	CDS	hypothetical protein
+PHKIELKO_00493	gene
+PHKIELKO_00494	CDS	cobB	3.5.1.-	NAD-dependent protein deacetylase
+PHKIELKO_00494	gene	cobB
+PHKIELKO_00495	CDS	rluD_1	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+PHKIELKO_00495	gene	rluD_1
+PHKIELKO_00496	CDS	hypothetical protein
+PHKIELKO_00496	gene
+PHKIELKO_00497	CDS	cpdA_1	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+PHKIELKO_00497	gene	cpdA_1
+PHKIELKO_00498	CDS	hypothetical protein
+PHKIELKO_00498	gene
+PHKIELKO_00499	CDS	fliY_1	L-cystine-binding protein FliY
+PHKIELKO_00499	gene	fliY_1
+PHKIELKO_00500	CDS	artQ	Arginine transport system permease protein ArtQ
+PHKIELKO_00500	gene	artQ
+PHKIELKO_00501	CDS	occP	Octopine permease ATP-binding protein P
+PHKIELKO_00501	gene	occP
+PHKIELKO_00502	CDS	loiP	3.4.24.-	Metalloprotease LoiP
+PHKIELKO_00502	gene	loiP
+PHKIELKO_00503	CDS	hypothetical protein
+PHKIELKO_00503	gene
+PHKIELKO_00504	rRNA	5S ribosomal RNA
+PHKIELKO_00504	gene
+PHKIELKO_00505	CDS	slpA_2	S-layer protein SlpA
+PHKIELKO_00505	gene	slpA_2
+PHKIELKO_00506	CDS	slpA_3	S-layer protein SlpA
+PHKIELKO_00506	gene	slpA_3
+PHKIELKO_00507	CDS	hypothetical protein
+PHKIELKO_00507	gene
+PHKIELKO_00508	CDS	guaB_2	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+PHKIELKO_00508	gene	guaB_2
+PHKIELKO_00509	CDS	livH	High-affinity branched-chain amino acid transport system permease protein LivH
+PHKIELKO_00509	gene	livH
+PHKIELKO_00510	CDS	hypothetical protein
+PHKIELKO_00510	gene
+PHKIELKO_00511	CDS	lptB_1	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+PHKIELKO_00511	gene	lptB_1
+PHKIELKO_00512	CDS	livF	High-affinity branched-chain amino acid transport ATP-binding protein LivF
+PHKIELKO_00512	gene	livF
+PHKIELKO_00513	CDS	hypothetical protein
+PHKIELKO_00513	gene
+PHKIELKO_00514	CDS	gsiC	Glutathione transport system permease protein GsiC
+PHKIELKO_00514	gene	gsiC
+PHKIELKO_00515	CDS	gsiD_2	Glutathione transport system permease protein GsiD
+PHKIELKO_00515	gene	gsiD_2
+PHKIELKO_00516	CDS	ddpA_2	putative D,D-dipeptide-binding periplasmic protein DdpA
+PHKIELKO_00516	gene	ddpA_2
+PHKIELKO_00517	CDS	oppD_1	Oligopeptide transport ATP-binding protein OppD
+PHKIELKO_00517	gene	oppD_1
+PHKIELKO_00518	CDS	oppF_2	Oligopeptide transport ATP-binding protein OppF
+PHKIELKO_00518	gene	oppF_2
+PHKIELKO_00519	CDS	btuB_1	Vitamin B12 transporter BtuB
+PHKIELKO_00519	gene	btuB_1
+PHKIELKO_00520	CDS	cirA_3	Colicin I receptor
+PHKIELKO_00520	gene	cirA_3
+PHKIELKO_00521	CDS	hypothetical protein
+PHKIELKO_00521	gene
+PHKIELKO_00522	CDS	cirA_4	Colicin I receptor
+PHKIELKO_00522	gene	cirA_4
+PHKIELKO_00523	CDS	yhjX	putative MFS-type transporter YhjX
+PHKIELKO_00523	gene	yhjX
+PHKIELKO_00524	CDS	tyrB	2.6.1.57	Aromatic-amino-acid aminotransferase
+PHKIELKO_00524	gene	tyrB
+PHKIELKO_00525	CDS	alsT_1	Amino-acid carrier protein AlsT
+PHKIELKO_00525	gene	alsT_1
+PHKIELKO_00526	CDS	hypothetical protein
+PHKIELKO_00526	gene
+PHKIELKO_00527	CDS	rpsD	30S ribosomal protein S4
+PHKIELKO_00527	gene	rpsD
+PHKIELKO_00528	CDS	speF_3	4.1.1.17	Inducible ornithine decarboxylase
+PHKIELKO_00528	gene	speF_3
+PHKIELKO_00529	CDS	scpA_1	Segregation and condensation protein A
+PHKIELKO_00529	gene	scpA_1
+PHKIELKO_00530	CDS	scpB	Segregation and condensation protein B
+PHKIELKO_00530	gene	scpB
+PHKIELKO_00531	CDS	rluB	5.4.99.22	Ribosomal large subunit pseudouridine synthase B
+PHKIELKO_00531	gene	rluB
+PHKIELKO_00532	CDS	mnmC	1.5.-.-	tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC
+PHKIELKO_00532	gene	mnmC
+PHKIELKO_00533	CDS	cmk_1	2.7.4.25	Cytidylate kinase
+PHKIELKO_00533	gene	cmk_1
+PHKIELKO_00534	CDS	plsC	2.3.1.-	1-acyl-sn-glycerol-3-phosphate acyltransferase
+PHKIELKO_00534	gene	plsC
+PHKIELKO_00535	CDS	ispH	1.17.7.4	4-hydroxy-3-methylbut-2-enyl diphosphate reductase
+PHKIELKO_00535	gene	ispH
+PHKIELKO_00536	CDS	bioY_3	Biotin transporter BioY
+PHKIELKO_00536	gene	bioY_3
+PHKIELKO_00537	CDS	sodA	1.15.1.1	Superoxide dismutase [Mn]
+PHKIELKO_00537	gene	sodA
+PHKIELKO_00538	tRNA	tRNA-Thr(cgt)
+PHKIELKO_00538	gene
+PHKIELKO_00539	CDS	ydfG	1.1.1.381	NADP-dependent 3-hydroxy acid dehydrogenase YdfG
+PHKIELKO_00539	gene	ydfG
+PHKIELKO_00540	CDS	hypothetical protein
+PHKIELKO_00540	gene
+PHKIELKO_00541	CDS	patB	4.4.1.8	Cystathionine beta-lyase PatB
+PHKIELKO_00541	gene	patB
+PHKIELKO_00542	CDS	glnH_2	ABC transporter glutamine-binding protein GlnH
+PHKIELKO_00542	gene	glnH_2
+PHKIELKO_00543	CDS	glnQ_1	Glutamine transport ATP-binding protein GlnQ
+PHKIELKO_00543	gene	glnQ_1
+PHKIELKO_00544	CDS	glnP_1	Glutamine transport system permease protein GlnP
+PHKIELKO_00544	gene	glnP_1
+PHKIELKO_00545	CDS	glnM	putative glutamine ABC transporter permease protein GlnM
+PHKIELKO_00545	gene	glnM
+PHKIELKO_00546	CDS	nfrA2_1	1.5.1.39	FMN reductase [NAD(P)H]
+PHKIELKO_00546	gene	nfrA2_1
+PHKIELKO_00547	CDS	tcyJ	L-cystine-binding protein TcyJ
+PHKIELKO_00547	gene	tcyJ
+PHKIELKO_00548	CDS	dus	1.3.1.-	putative tRNA-dihydrouridine synthase
+PHKIELKO_00548	gene	dus
+PHKIELKO_00549	CDS	hypothetical protein
+PHKIELKO_00549	gene
+PHKIELKO_00550	CDS	purE_1	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+PHKIELKO_00550	gene	purE_1
+PHKIELKO_00551	CDS	purC	6.3.2.6	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+PHKIELKO_00551	gene	purC
+PHKIELKO_00552	CDS	purF_1	2.4.2.14	Amidophosphoribosyltransferase
+PHKIELKO_00552	gene	purF_1
+PHKIELKO_00553	CDS	purM	6.3.3.1	Phosphoribosylformylglycinamidine cyclo-ligase
+PHKIELKO_00553	gene	purM
+PHKIELKO_00554	CDS	purN	2.1.2.2	Phosphoribosylglycinamide formyltransferase
+PHKIELKO_00554	gene	purN
+PHKIELKO_00555	CDS	purH	Bifunctional purine biosynthesis protein PurH
+PHKIELKO_00555	gene	purH
+PHKIELKO_00556	CDS	purD	6.3.4.13	Phosphoribosylamine--glycine ligase
+PHKIELKO_00556	gene	purD
+PHKIELKO_00557	CDS	rpsT	30S ribosomal protein S20
+PHKIELKO_00557	gene	rpsT
+PHKIELKO_00558	CDS	acpS	2.7.8.7	Holo-[acyl-carrier-protein] synthase
+PHKIELKO_00558	gene	acpS
+PHKIELKO_00559	CDS	nnr	Bifunctional NAD(P)H-hydrate repair enzyme Nnr
+PHKIELKO_00559	gene	nnr
+PHKIELKO_00560	CDS	comEC_1	ComE operon protein 3
+PHKIELKO_00560	gene	comEC_1
+PHKIELKO_00561	CDS	hypothetical protein
+PHKIELKO_00561	gene
+PHKIELKO_00562	CDS	ddh	1.4.1.16	Meso-diaminopimelate D-dehydrogenase
+PHKIELKO_00562	gene	ddh
+PHKIELKO_00563	tRNA	tRNA-Ser(gct)
+PHKIELKO_00563	gene
+PHKIELKO_00564	CDS	hypothetical protein
+PHKIELKO_00564	gene
+PHKIELKO_00565	CDS	hypothetical protein
+PHKIELKO_00565	gene
+PHKIELKO_00566	CDS	hypothetical protein
+PHKIELKO_00566	gene
+PHKIELKO_00567	CDS	pyrE_1	2.4.2.10	Orotate phosphoribosyltransferase
+PHKIELKO_00567	gene	pyrE_1
+PHKIELKO_00568	CDS	guaA	6.3.5.2	GMP synthase [glutamine-hydrolyzing]
+PHKIELKO_00568	gene	guaA
+PHKIELKO_00569	CDS	ydiO	2.1.1.37	putative BsuMI modification methylase subunit YdiO
+PHKIELKO_00569	gene	ydiO
+PHKIELKO_00570	CDS	hypothetical protein
+PHKIELKO_00570	gene
+PHKIELKO_00571	CDS	hypothetical protein
+PHKIELKO_00571	gene
+PHKIELKO_00572	CDS	hypothetical protein
+PHKIELKO_00572	gene
+PHKIELKO_00573	CDS	hypothetical protein
+PHKIELKO_00573	gene
+PHKIELKO_00574	CDS	hypothetical protein
+PHKIELKO_00574	gene
+PHKIELKO_00575	CDS	hypothetical protein
+PHKIELKO_00575	gene
+PHKIELKO_00576	CDS	hypothetical protein
+PHKIELKO_00576	gene
+PHKIELKO_00577	CDS	hypothetical protein
+PHKIELKO_00577	gene
+PHKIELKO_00578	CDS	btuF_2	Vitamin B12-binding protein
+PHKIELKO_00578	gene	btuF_2
+PHKIELKO_00579	CDS	putative ABC transporter permease protein
+PHKIELKO_00579	gene
+PHKIELKO_00580	CDS	hmuU_2	Hemin transport system permease protein HmuU
+PHKIELKO_00580	gene	hmuU_2
+PHKIELKO_00581	CDS	fepC_1	Ferric enterobactin transport ATP-binding protein FepC
+PHKIELKO_00581	gene	fepC_1
+PHKIELKO_00582	CDS	nucA	3.1.30.-	Nuclease
+PHKIELKO_00582	gene	nucA
+PHKIELKO_00583	CDS	hypothetical protein
+PHKIELKO_00583	gene
+PHKIELKO_00584	CDS	hypothetical protein
+PHKIELKO_00584	gene
+PHKIELKO_00585	CDS	cysS	6.1.1.16	Cysteine--tRNA ligase
+PHKIELKO_00585	gene	cysS
+PHKIELKO_00586	CDS	mrnC	3.1.26.-	Mini-ribonuclease 3
+PHKIELKO_00586	gene	mrnC
+PHKIELKO_00587	CDS	2.1.1.-	Putative TrmH family tRNA/rRNA methyltransferase
+PHKIELKO_00587	gene
+PHKIELKO_00588	CDS	hypothetical protein
+PHKIELKO_00588	gene
+PHKIELKO_00589	CDS	secG	putative protein-export membrane protein SecG
+PHKIELKO_00589	gene	secG
+PHKIELKO_00590	CDS	rnr	3.1.13.1	Ribonuclease R
+PHKIELKO_00590	gene	rnr
+PHKIELKO_00591	CDS	smpB	SsrA-binding protein
+PHKIELKO_00591	gene	smpB
+PHKIELKO_00592	CDS	hypothetical protein
+PHKIELKO_00592	gene
+PHKIELKO_00593	CDS	cwlC	3.5.1.28	Sporulation-specific N-acetylmuramoyl-L-alanine amidase
+PHKIELKO_00593	gene	cwlC
+PHKIELKO_00594	CDS	pgaB_1	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+PHKIELKO_00594	gene	pgaB_1
+PHKIELKO_00595	CDS	hypothetical protein
+PHKIELKO_00595	gene
+PHKIELKO_00596	CDS	hypothetical protein
+PHKIELKO_00596	gene
+PHKIELKO_00597	CDS	pyrF	4.1.1.23	Orotidine 5'-phosphate decarboxylase
+PHKIELKO_00597	gene	pyrF
+PHKIELKO_00598	CDS	pyrE_2	2.4.2.10	Orotate phosphoribosyltransferase
+PHKIELKO_00598	gene	pyrE_2
+PHKIELKO_00599	CDS	hypothetical protein
+PHKIELKO_00599	gene
+PHKIELKO_00600	CDS	fapR	Transcription factor FapR
+PHKIELKO_00600	gene	fapR
+PHKIELKO_00601	CDS	plsX	2.3.1.-	Phosphate acyltransferase
+PHKIELKO_00601	gene	plsX
+PHKIELKO_00602	CDS	fabH	2.3.1.180	3-oxoacyl-[acyl-carrier-protein] synthase 3
+PHKIELKO_00602	gene	fabH
+PHKIELKO_00603	CDS	fabD	2.3.1.39	Malonyl CoA-acyl carrier protein transacylase
+PHKIELKO_00603	gene	fabD
+PHKIELKO_00604	CDS	fabG	1.1.1.100	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+PHKIELKO_00604	gene	fabG
+PHKIELKO_00605	CDS	acpP	Acyl carrier protein
+PHKIELKO_00605	gene	acpP
+PHKIELKO_00606	CDS	fabF	2.3.1.179	3-oxoacyl-[acyl-carrier-protein] synthase 2
+PHKIELKO_00606	gene	fabF
+PHKIELKO_00607	CDS	rnc	3.1.26.3	Ribonuclease 3
+PHKIELKO_00607	gene	rnc
+PHKIELKO_00608	CDS	menI	3.1.2.28	1,4-dihydroxy-2-naphthoyl-CoA hydrolase
+PHKIELKO_00608	gene	menI
+PHKIELKO_00609	CDS	btuR	2.5.1.17	Cob(I)yrinic acid a,c-diamide adenosyltransferase
+PHKIELKO_00609	gene	btuR
+PHKIELKO_00610	CDS	ydjZ_1	TVP38/TMEM64 family inner membrane protein YdjZ
+PHKIELKO_00610	gene	ydjZ_1
+PHKIELKO_00611	CDS	valS	6.1.1.9	Valine--tRNA ligase
+PHKIELKO_00611	gene	valS
+PHKIELKO_00612	CDS	fpgS	6.3.2.17	Folylpolyglutamate synthase
+PHKIELKO_00612	gene	fpgS
+PHKIELKO_00613	CDS	rbr	Rubrerythrin
+PHKIELKO_00613	gene	rbr
+PHKIELKO_00614	CDS	hypothetical protein
+PHKIELKO_00614	gene
+PHKIELKO_00615	CDS	pitA	Low-affinity inorganic phosphate transporter 1
+PHKIELKO_00615	gene	pitA
+PHKIELKO_00616	CDS	rbgA	Ribosome biogenesis GTPase A
+PHKIELKO_00616	gene	rbgA
+PHKIELKO_00617	CDS	rnhB	3.1.26.4	Ribonuclease HII
+PHKIELKO_00617	gene	rnhB
+PHKIELKO_00618	CDS	csoR_1	Copper-sensing transcriptional repressor CsoR
+PHKIELKO_00618	gene	csoR_1
+PHKIELKO_00619	CDS	sirC	1.3.1.76	Precorrin-2 dehydrogenase
+PHKIELKO_00619	gene	sirC
+PHKIELKO_00620	CDS	hemA	1.2.1.70	Glutamyl-tRNA reductase
+PHKIELKO_00620	gene	hemA
+PHKIELKO_00621	CDS	hemC	2.5.1.61	Porphobilinogen deaminase
+PHKIELKO_00621	gene	hemC
+PHKIELKO_00622	CDS	nasF	2.1.1.107	Uroporphyrinogen-III C-methyltransferase
+PHKIELKO_00622	gene	nasF
+PHKIELKO_00623	CDS	hemB	4.2.1.24	Delta-aminolevulinic acid dehydratase
+PHKIELKO_00623	gene	hemB
+PHKIELKO_00624	CDS	hemL	5.4.3.8	Glutamate-1-semialdehyde 2,1-aminomutase
+PHKIELKO_00624	gene	hemL
+PHKIELKO_00625	CDS	hypothetical protein
+PHKIELKO_00625	gene
+PHKIELKO_00626	CDS	hypothetical protein
+PHKIELKO_00626	gene
+PHKIELKO_00627	CDS	hypothetical protein
+PHKIELKO_00627	gene
+PHKIELKO_00628	CDS	purF_2	2.4.2.14	Amidophosphoribosyltransferase
+PHKIELKO_00628	gene	purF_2
+PHKIELKO_00629	CDS	hypothetical protein
+PHKIELKO_00629	gene
+PHKIELKO_00630	CDS	ugtP	2.4.1.315	Processive diacylglycerol beta-glucosyltransferase
+PHKIELKO_00630	gene	ugtP
+PHKIELKO_00631	CDS	gtaB	2.7.7.9	UTP--glucose-1-phosphate uridylyltransferase
+PHKIELKO_00631	gene	gtaB
+PHKIELKO_00632	CDS	galE	5.1.3.2	UDP-glucose 4-epimerase
+PHKIELKO_00632	gene	galE
+PHKIELKO_00633	CDS	pgcA	5.4.2.2	Phosphoglucomutase
+PHKIELKO_00633	gene	pgcA
+PHKIELKO_00634	CDS	glnQ_2	Glutamine transport ATP-binding protein GlnQ
+PHKIELKO_00634	gene	glnQ_2
+PHKIELKO_00635	CDS	glnP_2	Glutamine transport system permease protein GlnP
+PHKIELKO_00635	gene	glnP_2
+PHKIELKO_00636	CDS	fliY_2	L-cystine-binding protein FliY
+PHKIELKO_00636	gene	fliY_2
+PHKIELKO_00637	CDS	artP_2	Arginine-binding extracellular protein ArtP
+PHKIELKO_00637	gene	artP_2
+PHKIELKO_00638	CDS	rsuA	5.4.99.19	Ribosomal small subunit pseudouridine synthase A
+PHKIELKO_00638	gene	rsuA
+PHKIELKO_00639	CDS	regX3	Sensory transduction protein regX3
+PHKIELKO_00639	gene	regX3
+PHKIELKO_00640	CDS	nikE_2	3.6.3.24	Nickel import ATP-binding protein NikE
+PHKIELKO_00640	gene	nikE_2
+PHKIELKO_00641	CDS	oppD_2	Oligopeptide transport ATP-binding protein OppD
+PHKIELKO_00641	gene	oppD_2
+PHKIELKO_00642	CDS	oppC	Oligopeptide transport system permease protein OppC
+PHKIELKO_00642	gene	oppC
+PHKIELKO_00643	CDS	dppB	Dipeptide transport system permease protein DppB
+PHKIELKO_00643	gene	dppB
+PHKIELKO_00644	CDS	appA	Oligopeptide-binding protein AppA
+PHKIELKO_00644	gene	appA
+PHKIELKO_00645	CDS	hypothetical protein
+PHKIELKO_00645	gene
+PHKIELKO_00646	CDS	hypothetical protein
+PHKIELKO_00646	gene
+PHKIELKO_00647	CDS	hypothetical protein
+PHKIELKO_00647	gene
+PHKIELKO_00648	CDS	hypothetical protein
+PHKIELKO_00648	gene
+PHKIELKO_00649	CDS	hypothetical protein
+PHKIELKO_00649	gene
+PHKIELKO_00650	CDS	cpdA_2	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+PHKIELKO_00650	gene	cpdA_2
+PHKIELKO_00651	CDS	mleN_2	Malate-2H(+)/Na(+)-lactate antiporter
+PHKIELKO_00651	gene	mleN_2
+PHKIELKO_00652	CDS	thiE	2.5.1.3	Thiamine-phosphate synthase
+PHKIELKO_00652	gene	thiE
+PHKIELKO_00653	CDS	thiM	2.7.1.50	Hydroxyethylthiazole kinase
+PHKIELKO_00653	gene	thiM
+PHKIELKO_00654	CDS	trxA_1	Thioredoxin
+PHKIELKO_00654	gene	trxA_1
+PHKIELKO_00655	tmRNA	ssrA	transfer-messenger RNA, SsrA
+PHKIELKO_00655	gene	ssrA
+PHKIELKO_00656	CDS	3.4.11.-	putative aminopeptidase
+PHKIELKO_00656	gene
+PHKIELKO_00657	CDS	rluD_2	5.4.99.23	Ribosomal large subunit pseudouridine synthase D
+PHKIELKO_00657	gene	rluD_2
+PHKIELKO_00658	CDS	lspA	3.4.23.36	Lipoprotein signal peptidase
+PHKIELKO_00658	gene	lspA
+PHKIELKO_00659	CDS	yocH_2	Cell wall-binding protein YocH
+PHKIELKO_00659	gene	yocH_2
+PHKIELKO_00660	CDS	ppk	2.7.4.1	Polyphosphate kinase
+PHKIELKO_00660	gene	ppk
+PHKIELKO_00661	CDS	gppA	3.6.1.40	Guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase
+PHKIELKO_00661	gene	gppA
+PHKIELKO_00662	CDS	ppx_1	3.6.1.11	Exopolyphosphatase
+PHKIELKO_00662	gene	ppx_1
+PHKIELKO_00663	CDS	queF	1.7.1.13	NADPH-dependent 7-cyano-7-deazaguanine reductase
+PHKIELKO_00663	gene	queF
+PHKIELKO_00664	CDS	ecfT_1	Energy-coupling factor transporter transmembrane protein EcfT
+PHKIELKO_00664	gene	ecfT_1
+PHKIELKO_00665	CDS	ecfA2_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+PHKIELKO_00665	gene	ecfA2_1
+PHKIELKO_00666	CDS	ecfA1_1	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+PHKIELKO_00666	gene	ecfA1_1
+PHKIELKO_00667	CDS	mscS	Small-conductance mechanosensitive channel
+PHKIELKO_00667	gene	mscS
+PHKIELKO_00668	CDS	folD	Bifunctional protein FolD protein
+PHKIELKO_00668	gene	folD
+PHKIELKO_00669	CDS	fhs	6.3.4.3	Formate--tetrahydrofolate ligase
+PHKIELKO_00669	gene	fhs
+PHKIELKO_00670	CDS	spoVD	Stage V sporulation protein D
+PHKIELKO_00670	gene	spoVD
+PHKIELKO_00671	CDS	cca	2.7.7.72	CCA-adding enzyme
+PHKIELKO_00671	gene	cca
+PHKIELKO_00672	CDS	1.1.1.38	NAD-dependent malic enzyme
+PHKIELKO_00672	gene
+PHKIELKO_00673	CDS	3.6.1.9	Non-canonical purine NTP pyrophosphatase
+PHKIELKO_00673	gene
+PHKIELKO_00674	CDS	hypothetical protein
+PHKIELKO_00674	gene
+PHKIELKO_00675	CDS	rpsI	30S ribosomal protein S9
+PHKIELKO_00675	gene	rpsI
+PHKIELKO_00676	CDS	rplM	50S ribosomal protein L13
+PHKIELKO_00676	gene	rplM
+PHKIELKO_00677	CDS	ftsH	3.4.24.-	ATP-dependent zinc metalloprotease FtsH
+PHKIELKO_00677	gene	ftsH
+PHKIELKO_00678	CDS	hpt	2.4.2.8	Hypoxanthine-guanine phosphoribosyltransferase
+PHKIELKO_00678	gene	hpt
+PHKIELKO_00679	CDS	tilS	6.3.4.19	tRNA(Ile)-lysidine synthase
+PHKIELKO_00679	gene	tilS
+PHKIELKO_00680	CDS	ppx_2	3.6.1.11	Exopolyphosphatase
+PHKIELKO_00680	gene	ppx_2
+PHKIELKO_00681	CDS	yugI	General stress protein 13
+PHKIELKO_00681	gene	yugI
+PHKIELKO_00682	CDS	ftsL	Cell division protein FtsL
+PHKIELKO_00682	gene	ftsL
+PHKIELKO_00683	CDS	dacB	3.4.16.4	D-alanyl-D-alanine carboxypeptidase DacB
+PHKIELKO_00683	gene	dacB
+PHKIELKO_00684	CDS	bepA	3.4.-.-	Beta-barrel assembly-enhancing protease
+PHKIELKO_00684	gene	bepA
+PHKIELKO_00685	CDS	hypothetical protein
+PHKIELKO_00685	gene
+PHKIELKO_00686	CDS	panT	Pantothenic acid transporter PanT
+PHKIELKO_00686	gene	panT
+PHKIELKO_00687	CDS	hypothetical protein
+PHKIELKO_00687	gene
+PHKIELKO_00688	CDS	cshE	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshE
+PHKIELKO_00688	gene	cshE
+PHKIELKO_00689	CDS	amaA	3.5.1.14	N-acyl-L-amino acid amidohydrolase
+PHKIELKO_00689	gene	amaA
+PHKIELKO_00690	tRNA	tRNA-Leu(caa)
+PHKIELKO_00690	gene
+PHKIELKO_00691	CDS	surE	3.1.3.5	5'-nucleotidase SurE
+PHKIELKO_00691	gene	surE
+PHKIELKO_00692	CDS	2.4.1.336	Beta-monoglucosyldiacylglycerol synthase
+PHKIELKO_00692	gene
+PHKIELKO_00693	CDS	hypothetical protein
+PHKIELKO_00693	gene
+PHKIELKO_00694	CDS	psd	4.1.1.65	Phosphatidylserine decarboxylase proenzyme
+PHKIELKO_00694	gene	psd
+PHKIELKO_00695	CDS	tagA	2.4.1.187	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase
+PHKIELKO_00695	gene	tagA
+PHKIELKO_00696	CDS	guaB_3	1.1.1.205	Inosine-5'-monophosphate dehydrogenase
+PHKIELKO_00696	gene	guaB_3
+PHKIELKO_00697	CDS	recG	3.6.4.12	ATP-dependent DNA helicase RecG
+PHKIELKO_00697	gene	recG
+PHKIELKO_00698	CDS	rpmB	50S ribosomal protein L28
+PHKIELKO_00698	gene	rpmB
+PHKIELKO_00699	CDS	hypothetical protein
+PHKIELKO_00699	gene
+PHKIELKO_00700	CDS	hypothetical protein
+PHKIELKO_00700	gene
+PHKIELKO_00701	CDS	murI	5.1.1.3	Glutamate racemase
+PHKIELKO_00701	gene	murI
+PHKIELKO_00702	CDS	3.1.-.-	Putative esterase
+PHKIELKO_00702	gene
+PHKIELKO_00703	CDS	ktrA	Ktr system potassium uptake protein A
+PHKIELKO_00703	gene	ktrA
+PHKIELKO_00704	CDS	ktrB	Ktr system potassium uptake protein B
+PHKIELKO_00704	gene	ktrB
+PHKIELKO_00705	tRNA	tRNA-Leu(cag)
+PHKIELKO_00705	gene
+PHKIELKO_00706	tRNA	tRNA-Leu(gag)
+PHKIELKO_00706	gene
+PHKIELKO_00707	tRNA	tRNA-Phe(gaa)
+PHKIELKO_00707	gene
+PHKIELKO_00708	tRNA	tRNA-Asp(gtc)
+PHKIELKO_00708	gene
+PHKIELKO_00709	tRNA	tRNA-Val(tac)
+PHKIELKO_00709	gene
+PHKIELKO_00710	tRNA	tRNA-Glu(ttc)
+PHKIELKO_00710	gene
+PHKIELKO_00711	tRNA	tRNA-Lys(ttt)
+PHKIELKO_00711	gene
+PHKIELKO_00712	tRNA	tRNA-Gln(ctg)
+PHKIELKO_00712	gene
+PHKIELKO_00713	tRNA	tRNA-Asn(gtt)
+PHKIELKO_00713	gene
+PHKIELKO_00714	tRNA	tRNA-Gly(gcc)
+PHKIELKO_00714	gene
+PHKIELKO_00715	CDS	hypothetical protein
+PHKIELKO_00715	gene
+PHKIELKO_00716	CDS	cobT_1	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+PHKIELKO_00716	gene	cobT_1
+PHKIELKO_00717	CDS	cobT_2	2.4.2.21	Nicotinate-nucleotide--dimethylbenzimidazole phosphoribosyltransferase
+PHKIELKO_00717	gene	cobT_2
+PHKIELKO_00718	CDS	hypothetical protein
+PHKIELKO_00718	gene
+PHKIELKO_00719	CDS	hypothetical protein
+PHKIELKO_00719	gene
+PHKIELKO_00720	CDS	hypothetical protein
+PHKIELKO_00720	gene
+PHKIELKO_00721	CDS	groL	60 kDa chaperonin
+PHKIELKO_00721	gene	groL
+PHKIELKO_00722	CDS	groS	10 kDa chaperonin
+PHKIELKO_00722	gene	groS
+PHKIELKO_00723	CDS	murB_2	1.3.1.98	UDP-N-acetylenolpyruvoylglucosamine reductase
+PHKIELKO_00723	gene	murB_2
+PHKIELKO_00724	CDS	hypothetical protein
+PHKIELKO_00724	gene
+PHKIELKO_00725	CDS	trmL	2.1.1.207	tRNA (cytidine(34)-2'-O)-methyltransferase
+PHKIELKO_00725	gene	trmL
+PHKIELKO_00726	CDS	hypothetical protein
+PHKIELKO_00726	gene
+PHKIELKO_00727	CDS	rplS	50S ribosomal protein L19
+PHKIELKO_00727	gene	rplS
+PHKIELKO_00728	CDS	sigA	RNA polymerase sigma factor SigA
+PHKIELKO_00728	gene	sigA
+PHKIELKO_00729	tRNA	tRNA-Arg(tct)
+PHKIELKO_00729	gene
+PHKIELKO_00730	tRNA	tRNA-Pro(tgg)
+PHKIELKO_00730	gene
+PHKIELKO_00731	CDS	yqgF	3.1.-.-	Putative pre-16S rRNA nuclease
+PHKIELKO_00731	gene	yqgF
+PHKIELKO_00732	CDS	smc_1	Chromosome partition protein Smc
+PHKIELKO_00732	gene	smc_1
+PHKIELKO_00733	CDS	hypothetical protein
+PHKIELKO_00733	gene
+PHKIELKO_00734	CDS	lptB_2	3.6.3.-	Lipopolysaccharide export system ATP-binding protein LptB
+PHKIELKO_00734	gene	lptB_2
+PHKIELKO_00735	CDS	lptD	LPS-assembly protein LptD
+PHKIELKO_00735	gene	lptD
+PHKIELKO_00736	CDS	hypothetical protein
+PHKIELKO_00736	gene
+PHKIELKO_00737	CDS	2.3.1.-	Phosphatidylinositol mannoside acyltransferase
+PHKIELKO_00737	gene
+PHKIELKO_00738	CDS	kdsC	3.1.3.45	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC
+PHKIELKO_00738	gene	kdsC
+PHKIELKO_00739	CDS	kdsD	5.3.1.13	Arabinose 5-phosphate isomerase KdsD
+PHKIELKO_00739	gene	kdsD
+PHKIELKO_00740	CDS	kdsA	2.5.1.55	2-dehydro-3-deoxyphosphooctonate aldolase
+PHKIELKO_00740	gene	kdsA
+PHKIELKO_00741	CDS	kdsB	2.7.7.38	3-deoxy-manno-octulosonate cytidylyltransferase
+PHKIELKO_00741	gene	kdsB
+PHKIELKO_00742	CDS	lpxK	2.7.1.130	Tetraacyldisaccharide 4'-kinase
+PHKIELKO_00742	gene	lpxK
+PHKIELKO_00743	CDS	waaA	2.4.99.12	3-deoxy-D-manno-octulosonic acid transferase
+PHKIELKO_00743	gene	waaA
+PHKIELKO_00744	CDS	3.6.3.-	Putative multidrug export ATP-binding/permease protein
+PHKIELKO_00744	gene
+PHKIELKO_00745	CDS	lpxB	2.4.1.182	Lipid-A-disaccharide synthase
+PHKIELKO_00745	gene	lpxB
+PHKIELKO_00746	CDS	hypothetical protein
+PHKIELKO_00746	gene
+PHKIELKO_00747	CDS	sstT	Serine/threonine transporter SstT
+PHKIELKO_00747	gene	sstT
+PHKIELKO_00748	CDS	recO	DNA repair protein RecO
+PHKIELKO_00748	gene	recO
+PHKIELKO_00749	CDS	corC_1	Magnesium and cobalt efflux protein CorC
+PHKIELKO_00749	gene	corC_1
+PHKIELKO_00750	CDS	era	GTPase Era
+PHKIELKO_00750	gene	era
+PHKIELKO_00751	CDS	cdd	3.5.4.5	Cytidine deaminase
+PHKIELKO_00751	gene	cdd
+PHKIELKO_00752	CDS	ybeY	3.1.-.-	Endoribonuclease YbeY
+PHKIELKO_00752	gene	ybeY
+PHKIELKO_00753	CDS	PhoH-like protein
+PHKIELKO_00753	gene
+PHKIELKO_00754	CDS	hypothetical protein
+PHKIELKO_00754	gene
+PHKIELKO_00755	CDS	nadE	6.3.5.1	Glutamine-dependent NAD(+) synthetase
+PHKIELKO_00755	gene	nadE
+PHKIELKO_00756	CDS	cshA	3.6.4.13	DEAD-box ATP-dependent RNA helicase CshA
+PHKIELKO_00756	gene	cshA
+PHKIELKO_00757	tRNA	tRNA-Val(tac)
+PHKIELKO_00757	gene
+PHKIELKO_00758	tRNA	tRNA-Glu(ttc)
+PHKIELKO_00758	gene
+PHKIELKO_00759	tRNA	tRNA-Asn(gtt)
+PHKIELKO_00759	gene
+PHKIELKO_00760	CDS	hypothetical protein
+PHKIELKO_00760	gene
+PHKIELKO_00761	CDS	hypothetical protein
+PHKIELKO_00761	gene
+PHKIELKO_00762	tRNA	tRNA-Val(tac)
+PHKIELKO_00762	gene
+PHKIELKO_00763	CDS	serC	2.6.1.52	Phosphoserine aminotransferase
+PHKIELKO_00763	gene	serC
+PHKIELKO_00764	CDS	serA	1.1.1.95	D-3-phosphoglycerate dehydrogenase
+PHKIELKO_00764	gene	serA
+PHKIELKO_00765	CDS	pspA	3.1.3.3	Phosphoserine phosphatase 1
+PHKIELKO_00765	gene	pspA
+PHKIELKO_00766	CDS	hypothetical protein
+PHKIELKO_00766	gene
+PHKIELKO_00767	CDS	yofA	HTH-type transcriptional regulator YofA
+PHKIELKO_00767	gene	yofA
+PHKIELKO_00768	CDS	hypothetical protein
+PHKIELKO_00768	gene
+PHKIELKO_00769	CDS	hypothetical protein
+PHKIELKO_00769	gene
+PHKIELKO_00770	CDS	hypothetical protein
+PHKIELKO_00770	gene
+PHKIELKO_00771	CDS	act	3.-.-.-	Methanol dehydrogenase activator
+PHKIELKO_00771	gene	act
+PHKIELKO_00772	CDS	dut_1	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+PHKIELKO_00772	gene	dut_1
+PHKIELKO_00773	CDS	pnp	2.7.7.8	Polyribonucleotide nucleotidyltransferase
+PHKIELKO_00773	gene	pnp
+PHKIELKO_00774	CDS	rpsO	30S ribosomal protein S15
+PHKIELKO_00774	gene	rpsO
+PHKIELKO_00775	CDS	yxdL	ABC transporter ATP-binding protein YxdL
+PHKIELKO_00775	gene	yxdL
+PHKIELKO_00776	CDS	hypothetical protein
+PHKIELKO_00776	gene
+PHKIELKO_00777	CDS	hypothetical protein
+PHKIELKO_00777	gene
+PHKIELKO_00778	CDS	hypothetical protein
+PHKIELKO_00778	gene
+PHKIELKO_00779	CDS	uvrC	UvrABC system protein C
+PHKIELKO_00779	gene	uvrC
+PHKIELKO_00780	CDS	uvrA	UvrABC system protein A
+PHKIELKO_00780	gene	uvrA
+PHKIELKO_00781	CDS	uvrB	UvrABC system protein B
+PHKIELKO_00781	gene	uvrB
+PHKIELKO_00782	CDS	hypothetical protein
+PHKIELKO_00782	gene
+PHKIELKO_00783	CDS	gatB	6.3.5.-	Aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B
+PHKIELKO_00783	gene	gatB
+PHKIELKO_00784	CDS	gatA	6.3.5.7	Glutamyl-tRNA(Gln) amidotransferase subunit A
+PHKIELKO_00784	gene	gatA
+PHKIELKO_00785	CDS	gatC	6.3.5.-	Glutamyl-tRNA(Gln) amidotransferase subunit C
+PHKIELKO_00785	gene	gatC
+PHKIELKO_00786	CDS	ligA	6.5.1.2	DNA ligase
+PHKIELKO_00786	gene	ligA
+PHKIELKO_00787	CDS	pcrA	3.6.4.12	ATP-dependent DNA helicase PcrA
+PHKIELKO_00787	gene	pcrA
+PHKIELKO_00788	CDS	ppaC	3.6.1.1	Manganese-dependent inorganic pyrophosphatase
+PHKIELKO_00788	gene	ppaC
+PHKIELKO_00789	CDS	bepE	Efflux pump membrane transporter BepE
+PHKIELKO_00789	gene	bepE
+PHKIELKO_00790	CDS	bepF	Efflux pump periplasmic linker BepF
+PHKIELKO_00790	gene	bepF
+PHKIELKO_00791	CDS	tabA	Toxin-antitoxin biofilm protein TabA
+PHKIELKO_00791	gene	tabA
+PHKIELKO_00792	CDS	ydjZ_2	TVP38/TMEM64 family inner membrane protein YdjZ
+PHKIELKO_00792	gene	ydjZ_2
+PHKIELKO_00793	CDS	thrC	4.2.3.1	Threonine synthase
+PHKIELKO_00793	gene	thrC
+PHKIELKO_00794	tRNA	tRNA-Lys(ctt)
+PHKIELKO_00794	gene
+PHKIELKO_00795	tRNA	tRNA-Arg(ccg)
+PHKIELKO_00795	gene
+PHKIELKO_00796	CDS	hindIIIM	2.1.1.72	Modification methylase HindIII
+PHKIELKO_00796	gene	hindIIIM
+PHKIELKO_00797	CDS	hypothetical protein
+PHKIELKO_00797	gene
+PHKIELKO_00798	CDS	hypothetical protein
+PHKIELKO_00798	gene
+PHKIELKO_00799	CDS	hypothetical protein
+PHKIELKO_00799	gene
+PHKIELKO_00800	CDS	smc_2	Chromosome partition protein Smc
+PHKIELKO_00800	gene	smc_2
+PHKIELKO_00801	CDS	hypothetical protein
+PHKIELKO_00801	gene
+PHKIELKO_00802	CDS	hypothetical protein
+PHKIELKO_00802	gene
+PHKIELKO_00803	CDS	hypothetical protein
+PHKIELKO_00803	gene
+PHKIELKO_00804	CDS	hypothetical protein
+PHKIELKO_00804	gene
+PHKIELKO_00805	CDS	hypothetical protein
+PHKIELKO_00805	gene
+PHKIELKO_00806	CDS	hypothetical protein
+PHKIELKO_00806	gene
+PHKIELKO_00807	CDS	hypothetical protein
+PHKIELKO_00807	gene
+PHKIELKO_00808	CDS	hypothetical protein
+PHKIELKO_00808	gene
+PHKIELKO_00809	CDS	hypothetical protein
+PHKIELKO_00809	gene
+PHKIELKO_00810	CDS	hypothetical protein
+PHKIELKO_00810	gene
+PHKIELKO_00811	CDS	hypothetical protein
+PHKIELKO_00811	gene
+PHKIELKO_00812	CDS	hypothetical protein
+PHKIELKO_00812	gene
+PHKIELKO_00813	CDS	hypothetical protein
+PHKIELKO_00813	gene
+PHKIELKO_00814	CDS	hypothetical protein
+PHKIELKO_00814	gene
+PHKIELKO_00815	CDS	hypothetical protein
+PHKIELKO_00815	gene
+PHKIELKO_00816	CDS	hypothetical protein
+PHKIELKO_00816	gene
+PHKIELKO_00817	CDS	hypothetical protein
+PHKIELKO_00817	gene
+PHKIELKO_00818	CDS	hypothetical protein
+PHKIELKO_00818	gene
+PHKIELKO_00819	CDS	hypothetical protein
+PHKIELKO_00819	gene
+PHKIELKO_00820	CDS	hypothetical protein
+PHKIELKO_00820	gene
+PHKIELKO_00821	CDS	hypothetical protein
+PHKIELKO_00821	gene
+PHKIELKO_00822	CDS	hypothetical protein
+PHKIELKO_00822	gene
+PHKIELKO_00823	CDS	hypothetical protein
+PHKIELKO_00823	gene
+PHKIELKO_00824	CDS	hypothetical protein
+PHKIELKO_00824	gene
+PHKIELKO_00825	CDS	hypothetical protein
+PHKIELKO_00825	gene
+PHKIELKO_00826	CDS	hypothetical protein
+PHKIELKO_00826	gene
+PHKIELKO_00827	CDS	hypothetical protein
+PHKIELKO_00827	gene
+PHKIELKO_00828	CDS	hypothetical protein
+PHKIELKO_00828	gene
+PHKIELKO_00829	CDS	hypothetical protein
+PHKIELKO_00829	gene
+PHKIELKO_00830	CDS	hypothetical protein
+PHKIELKO_00830	gene
+PHKIELKO_00831	CDS	ydiP	2.1.1.37	putative BsuMI modification methylase subunit YdiP
+PHKIELKO_00831	gene	ydiP
+PHKIELKO_00832	CDS	hypothetical protein
+PHKIELKO_00832	gene
+PHKIELKO_00833	CDS	dut_2	3.6.1.23	Deoxyuridine 5'-triphosphate nucleotidohydrolase
+PHKIELKO_00833	gene	dut_2
+PHKIELKO_00834	CDS	hypothetical protein
+PHKIELKO_00834	gene
+PHKIELKO_00835	CDS	ssb_2	Single-stranded DNA-binding protein
+PHKIELKO_00835	gene	ssb_2
+PHKIELKO_00836	CDS	hypothetical protein
+PHKIELKO_00836	gene
+PHKIELKO_00837	CDS	hypothetical protein
+PHKIELKO_00837	gene
+PHKIELKO_00838	CDS	hypothetical protein
+PHKIELKO_00838	gene
+PHKIELKO_00839	CDS	hypothetical protein
+PHKIELKO_00839	gene
+PHKIELKO_00840	CDS	mboIIM	2.1.1.72	Modification methylase MboII
+PHKIELKO_00840	gene	mboIIM
+PHKIELKO_00841	CDS	hypothetical protein
+PHKIELKO_00841	gene
+PHKIELKO_00842	CDS	hypothetical protein
+PHKIELKO_00842	gene
+PHKIELKO_00843	CDS	hypothetical protein
+PHKIELKO_00843	gene
+PHKIELKO_00844	CDS	hypothetical protein
+PHKIELKO_00844	gene
+PHKIELKO_00845	CDS	hypothetical protein
+PHKIELKO_00845	gene
+PHKIELKO_00846	CDS	yneA	Cell division suppressor protein YneA
+PHKIELKO_00846	gene	yneA
+PHKIELKO_00847	CDS	hypothetical protein
+PHKIELKO_00847	gene
+PHKIELKO_00848	CDS	hypothetical protein
+PHKIELKO_00848	gene
+PHKIELKO_00849	CDS	hypothetical protein
+PHKIELKO_00849	gene
+PHKIELKO_00850	CDS	hypothetical protein
+PHKIELKO_00850	gene
+PHKIELKO_00851	CDS	hypothetical protein
+PHKIELKO_00851	gene
+PHKIELKO_00852	CDS	hypothetical protein
+PHKIELKO_00852	gene
+PHKIELKO_00853	CDS	hypothetical protein
+PHKIELKO_00853	gene
+PHKIELKO_00854	CDS	hypothetical protein
+PHKIELKO_00854	gene
+PHKIELKO_00855	CDS	hypothetical protein
+PHKIELKO_00855	gene
+PHKIELKO_00856	CDS	immA	3.4.-.-	Metallopeptidase ImmA
+PHKIELKO_00856	gene	immA
+PHKIELKO_00857	CDS	hypothetical protein
+PHKIELKO_00857	gene
+PHKIELKO_00858	CDS	hypothetical protein
+PHKIELKO_00858	gene
+PHKIELKO_00859	CDS	hypothetical protein
+PHKIELKO_00859	gene
+PHKIELKO_00860	CDS	hypothetical protein
+PHKIELKO_00860	gene
+PHKIELKO_00861	CDS	Putative prophage phiRv2 integrase
+PHKIELKO_00861	gene
+PHKIELKO_00862	CDS	alr	5.1.1.1	Alanine racemase
+PHKIELKO_00862	gene	alr
+PHKIELKO_00863	CDS	hemN	1.3.99.-	Oxygen-independent coproporphyrinogen-III oxidase-like protein
+PHKIELKO_00863	gene	hemN
+PHKIELKO_00864	CDS	lepA	3.6.5.-	Elongation factor 4
+PHKIELKO_00864	gene	lepA
+PHKIELKO_00865	CDS	yicL	putative inner membrane transporter YicL
+PHKIELKO_00865	gene	yicL
+PHKIELKO_00866	CDS	tuf1	Elongation factor Tu
+PHKIELKO_00866	gene	tuf1
+PHKIELKO_00867	CDS	hypothetical protein
+PHKIELKO_00867	gene
+PHKIELKO_00868	tRNA	tRNA-Cys(gca)
+PHKIELKO_00868	gene
+PHKIELKO_00869	CDS	ansB	3.5.1.1	L-asparaginase 2
+PHKIELKO_00869	gene	ansB
+PHKIELKO_00870	CDS	Leu/Ile/Val-binding protein 
+PHKIELKO_00870	gene
+PHKIELKO_00871	CDS	hypothetical protein
+PHKIELKO_00871	gene
+PHKIELKO_00872	CDS	tag	3.2.2.20	DNA-3-methyladenine glycosylase 1
+PHKIELKO_00872	gene	tag
+PHKIELKO_00873	CDS	hypothetical protein
+PHKIELKO_00873	gene
+PHKIELKO_00874	CDS	mnmA	2.8.1.13	tRNA-specific 2-thiouridylase MnmA
+PHKIELKO_00874	gene	mnmA
+PHKIELKO_00875	CDS	fabM	5.3.3.14	Trans-2-decenoyl-[acyl-carrier-protein] isomerase
+PHKIELKO_00875	gene	fabM
+PHKIELKO_00876	CDS	dcuB	Anaerobic C4-dicarboxylate transporter DcuB
+PHKIELKO_00876	gene	dcuB
+PHKIELKO_00877	CDS	pbpF_1	Penicillin-binding protein 1F
+PHKIELKO_00877	gene	pbpF_1
+PHKIELKO_00878	CDS	gyrB	5.99.1.3	DNA gyrase subunit B
+PHKIELKO_00878	gene	gyrB
+PHKIELKO_00879	CDS	rpsJ	30S ribosomal protein S10
+PHKIELKO_00879	gene	rpsJ
+PHKIELKO_00880	CDS	rplC	50S ribosomal protein L3
+PHKIELKO_00880	gene	rplC
+PHKIELKO_00881	CDS	rplD	50S ribosomal protein L4
+PHKIELKO_00881	gene	rplD
+PHKIELKO_00882	CDS	rplW	50S ribosomal protein L23
+PHKIELKO_00882	gene	rplW
+PHKIELKO_00883	CDS	rplB	50S ribosomal protein L2
+PHKIELKO_00883	gene	rplB
+PHKIELKO_00884	CDS	rpsS	30S ribosomal protein S19
+PHKIELKO_00884	gene	rpsS
+PHKIELKO_00885	CDS	rplV	50S ribosomal protein L22
+PHKIELKO_00885	gene	rplV
+PHKIELKO_00886	CDS	rpsC	30S ribosomal protein S3
+PHKIELKO_00886	gene	rpsC
+PHKIELKO_00887	CDS	rplP	50S ribosomal protein L16
+PHKIELKO_00887	gene	rplP
+PHKIELKO_00888	CDS	rpmC	50S ribosomal protein L29
+PHKIELKO_00888	gene	rpmC
+PHKIELKO_00889	CDS	rpsQ	30S ribosomal protein S17
+PHKIELKO_00889	gene	rpsQ
+PHKIELKO_00890	CDS	rplN	50S ribosomal protein L14
+PHKIELKO_00890	gene	rplN
+PHKIELKO_00891	CDS	rplX	50S ribosomal protein L24
+PHKIELKO_00891	gene	rplX
+PHKIELKO_00892	CDS	rplE	50S ribosomal protein L5
+PHKIELKO_00892	gene	rplE
+PHKIELKO_00893	CDS	rpsN2	Alternate 30S ribosomal protein S14
+PHKIELKO_00893	gene	rpsN2
+PHKIELKO_00894	CDS	rpsH	30S ribosomal protein S8
+PHKIELKO_00894	gene	rpsH
+PHKIELKO_00895	CDS	rplF	50S ribosomal protein L6
+PHKIELKO_00895	gene	rplF
+PHKIELKO_00896	CDS	rplR	50S ribosomal protein L18
+PHKIELKO_00896	gene	rplR
+PHKIELKO_00897	CDS	rpsE	30S ribosomal protein S5
+PHKIELKO_00897	gene	rpsE
+PHKIELKO_00898	CDS	rpmD	50S ribosomal protein L30
+PHKIELKO_00898	gene	rpmD
+PHKIELKO_00899	CDS	rplO	50S ribosomal protein L15
+PHKIELKO_00899	gene	rplO
+PHKIELKO_00900	CDS	secY	Protein translocase subunit SecY
+PHKIELKO_00900	gene	secY
+PHKIELKO_00901	CDS	adk	2.7.4.3	Adenylate kinase
+PHKIELKO_00901	gene	adk
+PHKIELKO_00902	CDS	map	3.4.11.18	Methionine aminopeptidase 1
+PHKIELKO_00902	gene	map
+PHKIELKO_00903	CDS	infA	Translation initiation factor IF-1
+PHKIELKO_00903	gene	infA
+PHKIELKO_00904	CDS	rpsM	30S ribosomal protein S13
+PHKIELKO_00904	gene	rpsM
+PHKIELKO_00905	CDS	rpsK	30S ribosomal protein S11
+PHKIELKO_00905	gene	rpsK
+PHKIELKO_00906	CDS	rpoA	2.7.7.6	DNA-directed RNA polymerase subunit alpha
+PHKIELKO_00906	gene	rpoA
+PHKIELKO_00907	CDS	rplQ	50S ribosomal protein L17
+PHKIELKO_00907	gene	rplQ
+PHKIELKO_00908	CDS	polC_2	2.7.7.7	DNA polymerase III PolC-type
+PHKIELKO_00908	gene	polC_2
+PHKIELKO_00909	CDS	ribN	Riboflavin transporter
+PHKIELKO_00909	gene	ribN
+PHKIELKO_00910	CDS	hypothetical protein
+PHKIELKO_00910	gene
+PHKIELKO_00911	CDS	hypothetical protein
+PHKIELKO_00911	gene
+PHKIELKO_00912	tRNA	tRNA-Ser(tga)
+PHKIELKO_00912	gene
+PHKIELKO_00913	CDS	hypothetical protein
+PHKIELKO_00913	gene
+PHKIELKO_00914	tRNA	tRNA-Ser(gga)
+PHKIELKO_00914	gene
+PHKIELKO_00915	CDS	hypothetical protein
+PHKIELKO_00915	gene
+PHKIELKO_00916	CDS	hypothetical protein
+PHKIELKO_00916	gene
+PHKIELKO_00917	CDS	apbE_1	2.7.1.180	FAD:protein FMN transferase
+PHKIELKO_00917	gene	apbE_1
+PHKIELKO_00918	CDS	frdB	1.3.5.1	Fumarate reductase iron-sulfur subunit
+PHKIELKO_00918	gene	frdB
+PHKIELKO_00919	CDS	frdA	1.3.5.4	Fumarate reductase flavoprotein subunit
+PHKIELKO_00919	gene	frdA
+PHKIELKO_00920	CDS	hypothetical protein
+PHKIELKO_00920	gene
+PHKIELKO_00921	CDS	hypothetical protein
+PHKIELKO_00921	gene
+PHKIELKO_00922	CDS	apbE_2	2.7.1.180	FAD:protein FMN transferase
+PHKIELKO_00922	gene	apbE_2
+PHKIELKO_00923	CDS	exbB	Biopolymer transport protein ExbB
+PHKIELKO_00923	gene	exbB
+PHKIELKO_00924	CDS	exbD	Biopolymer transport protein ExbD
+PHKIELKO_00924	gene	exbD
+PHKIELKO_00925	CDS	hypothetical protein
+PHKIELKO_00925	gene
+PHKIELKO_00926	CDS	efeU	Ferrous iron permease EfeU
+PHKIELKO_00926	gene	efeU
+PHKIELKO_00927	CDS	tpd	34 kDa membrane antigen
+PHKIELKO_00927	gene	tpd
+PHKIELKO_00928	CDS	hypothetical protein
+PHKIELKO_00928	gene
+PHKIELKO_00929	CDS	macB_1	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+PHKIELKO_00929	gene	macB_1
+PHKIELKO_00930	CDS	macB_2	3.6.3.-	Macrolide export ATP-binding/permease protein MacB
+PHKIELKO_00930	gene	macB_2
+PHKIELKO_00931	CDS	yknY	3.6.3.-	putative ABC transporter ATP-binding protein YknY
+PHKIELKO_00931	gene	yknY
+PHKIELKO_00932	CDS	hypothetical protein
+PHKIELKO_00932	gene
+PHKIELKO_00933	CDS	hypothetical protein
+PHKIELKO_00933	gene
+PHKIELKO_00934	CDS	hypothetical protein
+PHKIELKO_00934	gene
+PHKIELKO_00935	CDS	hypothetical protein
+PHKIELKO_00935	gene
+PHKIELKO_00936	CDS	ftnA	1.16.3.2	Bacterial non-heme ferritin
+PHKIELKO_00936	gene	ftnA
+PHKIELKO_00937	CDS	der	GTPase Der
+PHKIELKO_00937	gene	der
+PHKIELKO_00938	CDS	plsY	2.3.1.-	Glycerol-3-phosphate acyltransferase
+PHKIELKO_00938	gene	plsY
+PHKIELKO_00939	CDS	gpsA	1.1.1.94	Glycerol-3-phosphate dehydrogenase [NAD(P)+]
+PHKIELKO_00939	gene	gpsA
+PHKIELKO_00940	CDS	rsmD	2.1.1.171	Ribosomal RNA small subunit methyltransferase D
+PHKIELKO_00940	gene	rsmD
+PHKIELKO_00941	CDS	coaD	2.7.7.3	Phosphopantetheine adenylyltransferase
+PHKIELKO_00941	gene	coaD
+PHKIELKO_00942	CDS	hypothetical protein
+PHKIELKO_00942	gene
+PHKIELKO_00943	CDS	comEA	ComE operon protein 1
+PHKIELKO_00943	gene	comEA
+PHKIELKO_00944	CDS	comEC_2	ComE operon protein 3
+PHKIELKO_00944	gene	comEC_2
+PHKIELKO_00945	CDS	hypothetical protein
+PHKIELKO_00945	gene
+PHKIELKO_00946	CDS	vanW	Vancomycin B-type resistance protein VanW
+PHKIELKO_00946	gene	vanW
+PHKIELKO_00947	CDS	polC_3	2.7.7.7	DNA polymerase III PolC-type
+PHKIELKO_00947	gene	polC_3
+PHKIELKO_00948	CDS	hypothetical protein
+PHKIELKO_00948	gene
+PHKIELKO_00949	CDS	hypothetical protein
+PHKIELKO_00949	gene
+PHKIELKO_00950	CDS	hypothetical protein
+PHKIELKO_00950	gene
+PHKIELKO_00951	CDS	hypothetical protein
+PHKIELKO_00951	gene
+PHKIELKO_00952	CDS	hypothetical protein
+PHKIELKO_00952	gene
+PHKIELKO_00953	CDS	hypothetical protein
+PHKIELKO_00953	gene
+PHKIELKO_00954	CDS	hypothetical protein
+PHKIELKO_00954	gene
+PHKIELKO_00955	CDS	hypothetical protein
+PHKIELKO_00955	gene
+PHKIELKO_00956	CDS	hypothetical protein
+PHKIELKO_00956	gene
+PHKIELKO_00957	CDS	hypothetical protein
+PHKIELKO_00957	gene
+PHKIELKO_00958	CDS	hypothetical protein
+PHKIELKO_00958	gene
+PHKIELKO_00959	CDS	hypothetical protein
+PHKIELKO_00959	gene
+PHKIELKO_00960	CDS	hypothetical protein
+PHKIELKO_00960	gene
+PHKIELKO_00961	CDS	yddA	Inner membrane ABC transporter ATP-binding protein YddA
+PHKIELKO_00961	gene	yddA
+PHKIELKO_00962	CDS	trxA_2	Thioredoxin
+PHKIELKO_00962	gene	trxA_2
+PHKIELKO_00963	CDS	hypothetical protein
+PHKIELKO_00963	gene
+PHKIELKO_00964	CDS	hypothetical protein
+PHKIELKO_00964	gene
+PHKIELKO_00965	CDS	hypothetical protein
+PHKIELKO_00965	gene
+PHKIELKO_00966	CDS	hypothetical protein
+PHKIELKO_00966	gene
+PHKIELKO_00967	CDS	yohK	Inner membrane protein YohK
+PHKIELKO_00967	gene	yohK
+PHKIELKO_00968	CDS	lrgA	Antiholin-like protein LrgA
+PHKIELKO_00968	gene	lrgA
+PHKIELKO_00969	CDS	cmk_2	2.7.4.25	Cytidylate kinase
+PHKIELKO_00969	gene	cmk_2
+PHKIELKO_00970	CDS	hypothetical protein
+PHKIELKO_00970	gene
+PHKIELKO_00971	CDS	hypothetical protein
+PHKIELKO_00971	gene
+PHKIELKO_00972	CDS	hypothetical protein
+PHKIELKO_00972	gene
+PHKIELKO_00973	CDS	hypothetical protein
+PHKIELKO_00973	gene
+PHKIELKO_00974	CDS	hypothetical protein
+PHKIELKO_00974	gene
+PHKIELKO_00975	CDS	hypothetical protein
+PHKIELKO_00975	gene
+PHKIELKO_00976	CDS	hypothetical protein
+PHKIELKO_00976	gene
+PHKIELKO_00977	CDS	cirA_5	Colicin I receptor
+PHKIELKO_00977	gene	cirA_5
+PHKIELKO_00978	CDS	hypothetical protein
+PHKIELKO_00978	gene
+PHKIELKO_00979	CDS	nrdG	1.97.1.-	Anaerobic ribonucleoside-triphosphate reductase-activating protein
+PHKIELKO_00979	gene	nrdG
+PHKIELKO_00980	CDS	nrdD	1.17.4.2	Anaerobic ribonucleoside-triphosphate reductase
+PHKIELKO_00980	gene	nrdD
+PHKIELKO_00981	CDS	pbpF_2	Penicillin-binding protein 1F
+PHKIELKO_00981	gene	pbpF_2
+PHKIELKO_00982	CDS	futA1_2	Iron uptake protein A1
+PHKIELKO_00982	gene	futA1_2
+PHKIELKO_00983	CDS	ydcU	Inner membrane ABC transporter permease protein YdcU
+PHKIELKO_00983	gene	ydcU
+PHKIELKO_00984	CDS	potA_1	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+PHKIELKO_00984	gene	potA_1
+PHKIELKO_00985	CDS	bcp	1.11.1.15	Putative peroxiredoxin bcp
+PHKIELKO_00985	gene	bcp
+PHKIELKO_00986	CDS	hypothetical protein
+PHKIELKO_00986	gene
+PHKIELKO_00987	CDS	csoR_2	Copper-sensing transcriptional repressor CsoR
+PHKIELKO_00987	gene	csoR_2
+PHKIELKO_00988	CDS	copA	3.6.3.54	putative copper-importing P-type ATPase A
+PHKIELKO_00988	gene	copA
+PHKIELKO_00989	CDS	fic	2.7.7.-	Adenosine monophosphate-protein transferase SoFic
+PHKIELKO_00989	gene	fic
+PHKIELKO_00990	CDS	mdtN	Multidrug resistance protein MdtN
+PHKIELKO_00990	gene	mdtN
+PHKIELKO_00991	CDS	ybhF	putative ABC transporter ATP-binding protein YbhF
+PHKIELKO_00991	gene	ybhF
+PHKIELKO_00992	CDS	ybhS	Inner membrane transport permease YbhS
+PHKIELKO_00992	gene	ybhS
+PHKIELKO_00993	CDS	ybhR	Inner membrane transport permease YbhR
+PHKIELKO_00993	gene	ybhR
+PHKIELKO_00994	CDS	yttP	putative HTH-type transcriptional regulator YttP
+PHKIELKO_00994	gene	yttP
+PHKIELKO_00995	CDS	hypothetical protein
+PHKIELKO_00995	gene
+PHKIELKO_00996	CDS	tatD	3.1.11.-	3'-5' ssDNA/RNA exonuclease TatD
+PHKIELKO_00996	gene	tatD
+PHKIELKO_00997	CDS	hypothetical protein
+PHKIELKO_00997	gene
+PHKIELKO_00998	CDS	aldA	1.2.1.3	Putative aldehyde dehydrogenase AldA
+PHKIELKO_00998	gene	aldA
+PHKIELKO_00999	CDS	hypothetical protein
+PHKIELKO_00999	gene
+PHKIELKO_01000	CDS	tetA	Tetracycline resistance protein, class B
+PHKIELKO_01000	gene	tetA
+PHKIELKO_01001	CDS	menH	4.2.99.20	2-succinyl-6-hydroxy-2,4-cyclohexadiene-1-carboxylate synthase
+PHKIELKO_01001	gene	menH
+PHKIELKO_01002	CDS	dgt	Deoxyguanosinetriphosphate triphosphohydrolase-like protein
+PHKIELKO_01002	gene	dgt
+PHKIELKO_01003	CDS	cynR	HTH-type transcriptional regulator CynR
+PHKIELKO_01003	gene	cynR
+PHKIELKO_01004	CDS	hypothetical protein
+PHKIELKO_01004	gene
+PHKIELKO_01005	CDS	hypothetical protein
+PHKIELKO_01005	gene
+PHKIELKO_01006	CDS	sdcS_1	Sodium-dependent dicarboxylate transporter SdcS
+PHKIELKO_01006	gene	sdcS_1
+PHKIELKO_01007	CDS	hypothetical protein
+PHKIELKO_01007	gene
+PHKIELKO_01008	CDS	alsT_2	Amino-acid carrier protein AlsT
+PHKIELKO_01008	gene	alsT_2
+PHKIELKO_01009	CDS	alsT_3	Amino-acid carrier protein AlsT
+PHKIELKO_01009	gene	alsT_3
+PHKIELKO_01010	CDS	fhaC	Filamentous hemagglutinin transporter protein FhaC
+PHKIELKO_01010	gene	fhaC
+PHKIELKO_01011	CDS	cdiA_1	Toxin CdiA
+PHKIELKO_01011	gene	cdiA_1
+PHKIELKO_01012	CDS	hypothetical protein
+PHKIELKO_01012	gene
+PHKIELKO_01013	CDS	cdiA_2	3.1.-.-	DNase CdiA
+PHKIELKO_01013	gene	cdiA_2
+PHKIELKO_01014	CDS	hypothetical protein
+PHKIELKO_01014	gene
+PHKIELKO_01015	CDS	hypothetical protein
+PHKIELKO_01015	gene
+PHKIELKO_01016	CDS	hypothetical protein
+PHKIELKO_01016	gene
+PHKIELKO_01017	CDS	hypothetical protein
+PHKIELKO_01017	gene
+PHKIELKO_01018	CDS	hypothetical protein
+PHKIELKO_01018	gene
+PHKIELKO_01019	CDS	cdiA_3	3.1.-.-	16S rRNA endonuclease CdiA
+PHKIELKO_01019	gene	cdiA_3
+PHKIELKO_01020	CDS	hypothetical protein
+PHKIELKO_01020	gene
+PHKIELKO_01021	CDS	metQ_2	D-methionine-binding lipoprotein MetQ
+PHKIELKO_01021	gene	metQ_2
+PHKIELKO_01022	CDS	ideR	Iron-dependent repressor IdeR
+PHKIELKO_01022	gene	ideR
+PHKIELKO_01023	CDS	alsT_4	Amino-acid carrier protein AlsT
+PHKIELKO_01023	gene	alsT_4
+PHKIELKO_01024	CDS	hypothetical protein
+PHKIELKO_01024	gene
+PHKIELKO_01025	CDS	hypothetical protein
+PHKIELKO_01025	gene
+PHKIELKO_01026	CDS	hypothetical protein
+PHKIELKO_01026	gene
+PHKIELKO_01027	CDS	hypothetical protein
+PHKIELKO_01027	gene
+PHKIELKO_01028	CDS	hypothetical protein
+PHKIELKO_01028	gene
+PHKIELKO_01029	CDS	hypothetical protein
+PHKIELKO_01029	gene
+PHKIELKO_01030	CDS	clcA	H(+)/Cl(-) exchange transporter ClcA
+PHKIELKO_01030	gene	clcA
+PHKIELKO_01031	CDS	fchA	3.5.4.9	Methenyltetrahydrofolate cyclohydrolase
+PHKIELKO_01031	gene	fchA
+PHKIELKO_01032	tRNA	tRNA-His(gtg)
+PHKIELKO_01032	gene
+PHKIELKO_01033	tRNA	tRNA-Gln(ttg)
+PHKIELKO_01033	gene
+PHKIELKO_01034	CDS	putative transporter
+PHKIELKO_01034	gene
+PHKIELKO_01035	CDS	ppsA	2.7.9.2	Phosphoenolpyruvate synthase
+PHKIELKO_01035	gene	ppsA
+PHKIELKO_01036	CDS	ccpN	Transcriptional repressor CcpN
+PHKIELKO_01036	gene	ccpN
+PHKIELKO_01037	CDS	yqfL	2.7.11.32	Putative pyruvate, phosphate dikinase regulatory protein
+PHKIELKO_01037	gene	yqfL
+PHKIELKO_01038	CDS	nikB_2	Nickel transport system permease protein NikB
+PHKIELKO_01038	gene	nikB_2
+PHKIELKO_01039	CDS	ddpC	putative D,D-dipeptide transport system permease protein DdpC
+PHKIELKO_01039	gene	ddpC
+PHKIELKO_01040	CDS	nikA_2	Nickel-binding periplasmic protein
+PHKIELKO_01040	gene	nikA_2
+PHKIELKO_01041	CDS	oppD_3	Oligopeptide transport ATP-binding protein OppD
+PHKIELKO_01041	gene	oppD_3
+PHKIELKO_01042	CDS	oppF_3	Oligopeptide transport ATP-binding protein OppF
+PHKIELKO_01042	gene	oppF_3
+PHKIELKO_01043	CDS	hypothetical protein
+PHKIELKO_01043	gene
+PHKIELKO_01044	CDS	hypothetical protein
+PHKIELKO_01044	gene
+PHKIELKO_01045	CDS	bcrC	3.6.1.27	Undecaprenyl-diphosphatase BcrC
+PHKIELKO_01045	gene	bcrC
+PHKIELKO_01046	CDS	hypothetical protein
+PHKIELKO_01046	gene
+PHKIELKO_01047	CDS	hypothetical protein
+PHKIELKO_01047	gene
+PHKIELKO_01048	CDS	hypothetical protein
+PHKIELKO_01048	gene
+PHKIELKO_01049	CDS	hypothetical protein
+PHKIELKO_01049	gene
+PHKIELKO_01050	CDS	hypothetical protein
+PHKIELKO_01050	gene
+PHKIELKO_01051	CDS	mutX	3.6.1.55	8-oxo-dGTP diphosphatase
+PHKIELKO_01051	gene	mutX
+PHKIELKO_01052	CDS	mutY	3.2.2.-	Adenine DNA glycosylase
+PHKIELKO_01052	gene	mutY
+PHKIELKO_01053	CDS	cpdA_3	3.1.4.53	3',5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+PHKIELKO_01053	gene	cpdA_3
+PHKIELKO_01054	CDS	hypothetical protein
+PHKIELKO_01054	gene
+PHKIELKO_01055	CDS	gyrA	5.99.1.3	DNA gyrase subunit A
+PHKIELKO_01055	gene	gyrA
+PHKIELKO_01056	CDS	hypothetical protein
+PHKIELKO_01056	gene
+PHKIELKO_01057	CDS	hypothetical protein
+PHKIELKO_01057	gene
+PHKIELKO_01058	CDS	hypothetical protein
+PHKIELKO_01058	gene
+PHKIELKO_01059	CDS	hypothetical protein
+PHKIELKO_01059	gene
+PHKIELKO_01060	CDS	draG	3.2.2.24	ADP-ribosyl-[dinitrogen reductase] glycohydrolase
+PHKIELKO_01060	gene	draG
+PHKIELKO_01061	CDS	hypothetical protein
+PHKIELKO_01061	gene
+PHKIELKO_01062	CDS	gabR	HTH-type transcriptional regulatory protein GabR
+PHKIELKO_01062	gene	gabR
+PHKIELKO_01063	CDS	lpxA	2.3.1.129	Acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase
+PHKIELKO_01063	gene	lpxA
+PHKIELKO_01064	CDS	hypothetical protein
+PHKIELKO_01064	gene
+PHKIELKO_01065	CDS	fabZ	4.2.1.59	3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ
+PHKIELKO_01065	gene	fabZ
+PHKIELKO_01066	CDS	lpxC	3.5.1.108	UDP-3-O-acyl-N-acetylglucosamine deacetylase
+PHKIELKO_01066	gene	lpxC
+PHKIELKO_01067	CDS	mutB_1	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+PHKIELKO_01067	gene	mutB_1
+PHKIELKO_01068	CDS	scpA_2	5.4.99.2	Methylmalonyl-CoA mutase
+PHKIELKO_01068	gene	scpA_2
+PHKIELKO_01069	CDS	3.6.-.-	putative GTPase
+PHKIELKO_01069	gene
+PHKIELKO_01070	CDS	hypothetical protein
+PHKIELKO_01070	gene
+PHKIELKO_01071	CDS	pccB	6.4.1.3	Propionyl-CoA carboxylase beta chain
+PHKIELKO_01071	gene	pccB
+PHKIELKO_01072	CDS	hypothetical protein
+PHKIELKO_01072	gene
+PHKIELKO_01073	CDS	gcdC	4.1.1.70	Glutaconyl-CoA decarboxylase subunit gamma
+PHKIELKO_01073	gene	gcdC
+PHKIELKO_01074	CDS	mutB_2	5.4.99.2	putative methylmalonyl-CoA mutase large subunit
+PHKIELKO_01074	gene	mutB_2
+PHKIELKO_01075	CDS	scpA_3	5.4.99.2	Methylmalonyl-CoA mutase
+PHKIELKO_01075	gene	scpA_3
+PHKIELKO_01076	CDS	mutB_3	5.4.99.2	Methylmalonyl-CoA mutase large subunit
+PHKIELKO_01076	gene	mutB_3
+PHKIELKO_01077	CDS	argK	3.6.5.-	GTPase ArgK
+PHKIELKO_01077	gene	argK
+PHKIELKO_01078	CDS	msrA	1.8.4.11	Peptide methionine sulfoxide reductase MsrA
+PHKIELKO_01078	gene	msrA
+PHKIELKO_01079	CDS	hypothetical protein
+PHKIELKO_01079	gene
+PHKIELKO_01080	CDS	hypothetical protein
+PHKIELKO_01080	gene
+PHKIELKO_01081	CDS	hypothetical protein
+PHKIELKO_01081	gene
+PHKIELKO_01082	CDS	tfdR	HTH-type transcriptional regulator TdfR
+PHKIELKO_01082	gene	tfdR
+PHKIELKO_01083	CDS	eptC_2	2.7.-.-	Phosphoethanolamine transferase EptC
+PHKIELKO_01083	gene	eptC_2
+PHKIELKO_01084	CDS	Putative bifunctional phosphatase/peptidyl-prolyl cis-trans isomerase
+PHKIELKO_01084	gene
+PHKIELKO_01085	CDS	ecfA1_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA1
+PHKIELKO_01085	gene	ecfA1_2
+PHKIELKO_01086	CDS	ecfA2_2	3.6.3.-	Energy-coupling factor transporter ATP-binding protein EcfA2
+PHKIELKO_01086	gene	ecfA2_2
+PHKIELKO_01087	CDS	ecfT_2	Energy-coupling factor transporter transmembrane protein EcfT
+PHKIELKO_01087	gene	ecfT_2
+PHKIELKO_01088	CDS	truA_1	5.4.99.12	tRNA pseudouridine synthase A
+PHKIELKO_01088	gene	truA_1
+PHKIELKO_01089	CDS	hypothetical protein
+PHKIELKO_01089	gene
+PHKIELKO_01090	CDS	ttgD	Toluene efflux pump periplasmic linker protein TtgD
+PHKIELKO_01090	gene	ttgD
+PHKIELKO_01091	CDS	cnrA	Nickel and cobalt resistance protein CnrA
+PHKIELKO_01091	gene	cnrA
+PHKIELKO_01092	CDS	Putative universal stress protein
+PHKIELKO_01092	gene
+PHKIELKO_01093	CDS	Putative universal stress protein
+PHKIELKO_01093	gene
+PHKIELKO_01094	CDS	teaD	TRAP-T-associated universal stress protein TeaD
+PHKIELKO_01094	gene	teaD
+PHKIELKO_01095	CDS	typA	GTP-binding protein TypA/BipA
+PHKIELKO_01095	gene	typA
+PHKIELKO_01096	CDS	hypothetical protein
+PHKIELKO_01096	gene
+PHKIELKO_01097	CDS	upp	2.4.2.9	Uracil phosphoribosyltransferase
+PHKIELKO_01097	gene	upp
+PHKIELKO_01098	CDS	hypothetical protein
+PHKIELKO_01098	gene
+PHKIELKO_01099	CDS	potE_2	Putrescine transporter PotE
+PHKIELKO_01099	gene	potE_2
+PHKIELKO_01100	CDS	hypothetical protein
+PHKIELKO_01100	gene
+PHKIELKO_01101	CDS	greA	Transcription elongation factor GreA
+PHKIELKO_01101	gene	greA
+PHKIELKO_01102	CDS	lysS	6.1.1.6	Lysine--tRNA ligase
+PHKIELKO_01102	gene	lysS
+PHKIELKO_01103	CDS	hypothetical protein
+PHKIELKO_01103	gene
+PHKIELKO_01104	CDS	hypothetical protein
+PHKIELKO_01104	gene
+PHKIELKO_01105	CDS	hypothetical protein
+PHKIELKO_01105	gene
+PHKIELKO_01106	CDS	S-adenosyl-L-methionine-binding protein
+PHKIELKO_01106	gene
+PHKIELKO_01107	CDS	apeB	3.4.11.-	putative M18 family aminopeptidase 2
+PHKIELKO_01107	gene	apeB
+PHKIELKO_01108	CDS	hypothetical protein
+PHKIELKO_01108	gene
+PHKIELKO_01109	CDS	truA_2	5.4.99.12	tRNA pseudouridine synthase A
+PHKIELKO_01109	gene	truA_2
+PHKIELKO_01110	CDS	yidA	3.1.3.23	Sugar phosphatase YidA
+PHKIELKO_01110	gene	yidA
+PHKIELKO_01111	CDS	yvcJ	Nucleotide-binding protein YvcJ
+PHKIELKO_01111	gene	yvcJ
+PHKIELKO_01112	CDS	Gluconeogenesis factor
+PHKIELKO_01112	gene
+PHKIELKO_01113	CDS	whiA	Putative sporulation transcription regulator WhiA
+PHKIELKO_01113	gene	whiA
+PHKIELKO_01114	CDS	hypothetical protein
+PHKIELKO_01114	gene
+PHKIELKO_01115	CDS	hypothetical protein
+PHKIELKO_01115	gene
+PHKIELKO_01116	tRNA	tRNA-Thr(tgt)
+PHKIELKO_01116	gene
+PHKIELKO_01117	tRNA	tRNA-Tyr(gta)
+PHKIELKO_01117	gene
+PHKIELKO_01118	tRNA	tRNA-Met(cat)
+PHKIELKO_01118	gene
+PHKIELKO_01119	tRNA	tRNA-Thr(ggt)
+PHKIELKO_01119	gene
+PHKIELKO_01120	tRNA	tRNA-Met(cat)
+PHKIELKO_01120	gene
+PHKIELKO_01121	CDS	htpX	3.4.24.-	Protease HtpX
+PHKIELKO_01121	gene	htpX
+PHKIELKO_01122	CDS	trkH	Trk system potassium uptake protein TrkH
+PHKIELKO_01122	gene	trkH
+PHKIELKO_01123	CDS	trkA	Trk system potassium uptake protein TrkA
+PHKIELKO_01123	gene	trkA
+PHKIELKO_01124	CDS	tyrA	1.3.1.12	Prephenate dehydrogenase
+PHKIELKO_01124	gene	tyrA
+PHKIELKO_01125	CDS	aroB	4.2.3.4	3-dehydroquinate synthase
+PHKIELKO_01125	gene	aroB
+PHKIELKO_01126	tRNA	tRNA-Arg(cct)
+PHKIELKO_01126	gene
+PHKIELKO_01127	CDS	hypothetical protein
+PHKIELKO_01127	gene
+PHKIELKO_01128	CDS	hypothetical protein
+PHKIELKO_01128	gene
+PHKIELKO_01129	CDS	hypothetical protein
+PHKIELKO_01129	gene
+PHKIELKO_01130	CDS	hypothetical protein
+PHKIELKO_01130	gene
+PHKIELKO_01131	CDS	epsJ_1	2.4.-.-	putative glycosyltransferase EpsJ
+PHKIELKO_01131	gene	epsJ_1
+PHKIELKO_01132	CDS	hypothetical protein
+PHKIELKO_01132	gene
+PHKIELKO_01133	CDS	eptC_3	2.7.-.-	Phosphoethanolamine transferase EptC
+PHKIELKO_01133	gene	eptC_3
+PHKIELKO_01134	CDS	hypothetical protein
+PHKIELKO_01134	gene
+PHKIELKO_01135	CDS	pgaB_2	3.5.1.-	Poly-beta-1,6-N-acetyl-D-glucosamine N-deacetylase
+PHKIELKO_01135	gene	pgaB_2
+PHKIELKO_01136	CDS	bshA	2.4.1.-	N-acetyl-alpha-D-glucosaminyl L-malate synthase
+PHKIELKO_01136	gene	bshA
+PHKIELKO_01137	CDS	yvgN	1.1.1.-	Glyoxal reductase
+PHKIELKO_01137	gene	yvgN
+PHKIELKO_01138	CDS	xpt	2.4.2.22	Xanthine phosphoribosyltransferase
+PHKIELKO_01138	gene	xpt
+PHKIELKO_01139	CDS	xanQ	Xanthine permease XanQ
+PHKIELKO_01139	gene	xanQ
+PHKIELKO_01140	CDS	abgB	3.5.1.-	p-aminobenzoyl-glutamate hydrolase subunit B
+PHKIELKO_01140	gene	abgB
+PHKIELKO_01141	CDS	hypothetical protein
+PHKIELKO_01141	gene
+PHKIELKO_01142	CDS	hypothetical protein
+PHKIELKO_01142	gene
+PHKIELKO_01143	CDS	hypothetical protein
+PHKIELKO_01143	gene
+PHKIELKO_01144	CDS	futA1_3	Iron uptake protein A1
+PHKIELKO_01144	gene	futA1_3
+PHKIELKO_01145	CDS	potA_2	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+PHKIELKO_01145	gene	potA_2
+PHKIELKO_01146	CDS	modB_2	Molybdenum transport system permease protein ModB
+PHKIELKO_01146	gene	modB_2
+PHKIELKO_01147	CDS	dpnM	2.1.1.72	Modification methylase DpnIIA
+PHKIELKO_01147	gene	dpnM
+PHKIELKO_01148	CDS	hypothetical protein
+PHKIELKO_01148	gene
+PHKIELKO_01149	CDS	dpnA_3	2.1.1.72	Modification methylase DpnIIB
+PHKIELKO_01149	gene	dpnA_3
+PHKIELKO_01150	CDS	mutH	DNA mismatch repair protein MutH
+PHKIELKO_01150	gene	mutH
+PHKIELKO_01151	CDS	hypothetical protein
+PHKIELKO_01151	gene
+PHKIELKO_01152	CDS	hypothetical protein
+PHKIELKO_01152	gene
+PHKIELKO_01153	CDS	hypothetical protein
+PHKIELKO_01153	gene
+PHKIELKO_01154	CDS	hypothetical protein
+PHKIELKO_01154	gene
+PHKIELKO_01155	CDS	hypothetical protein
+PHKIELKO_01155	gene
+PHKIELKO_01156	CDS	hypothetical protein
+PHKIELKO_01156	gene
+PHKIELKO_01157	CDS	hypothetical protein
+PHKIELKO_01157	gene
+PHKIELKO_01158	CDS	mleA	4.1.1.101	Malolactic enzyme
+PHKIELKO_01158	gene	mleA
+PHKIELKO_01159	CDS	hypothetical protein
+PHKIELKO_01159	gene
+PHKIELKO_01160	CDS	znuB	High-affinity zinc uptake system membrane protein ZnuB
+PHKIELKO_01160	gene	znuB
+PHKIELKO_01161	CDS	znuC_2	3.6.3.-	High-affinity zinc uptake system ATP-binding protein ZnuC
+PHKIELKO_01161	gene	znuC_2
+PHKIELKO_01162	CDS	znuA	High-affinity zinc uptake system binding-protein ZnuA
+PHKIELKO_01162	gene	znuA
+PHKIELKO_01163	CDS	hypothetical protein
+PHKIELKO_01163	gene
+PHKIELKO_01164	CDS	perR_1	Transcriptional regulator PerR
+PHKIELKO_01164	gene	perR_1
+PHKIELKO_01165	CDS	udp	2.4.2.3	Uridine phosphorylase
+PHKIELKO_01165	gene	udp
+PHKIELKO_01166	rRNA	5S ribosomal RNA
+PHKIELKO_01166	gene
+PHKIELKO_01167	CDS	hypothetical protein
+PHKIELKO_01167	gene
+PHKIELKO_01168	CDS	korA	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorA
+PHKIELKO_01168	gene	korA
+PHKIELKO_01169	CDS	korB	1.2.7.3	2-oxoglutarate oxidoreductase subunit KorB
+PHKIELKO_01169	gene	korB
+PHKIELKO_01170	CDS	esiB_2	Secretory immunoglobulin A-binding protein EsiB
+PHKIELKO_01170	gene	esiB_2
+PHKIELKO_01171	CDS	yigZ	IMPACT family member YigZ
+PHKIELKO_01171	gene	yigZ
+PHKIELKO_01172	CDS	alsT_5	Amino-acid carrier protein AlsT
+PHKIELKO_01172	gene	alsT_5
+PHKIELKO_01173	CDS	orr	5.1.1.12	Ornithine racemase
+PHKIELKO_01173	gene	orr
+PHKIELKO_01174	CDS	nfrA2_2	1.5.1.39	FMN reductase [NAD(P)H]
+PHKIELKO_01174	gene	nfrA2_2
+PHKIELKO_01175	CDS	hypothetical protein
+PHKIELKO_01175	gene
+PHKIELKO_01176	CDS	hypothetical protein
+PHKIELKO_01176	gene
+PHKIELKO_01177	CDS	acrR	HTH-type transcriptional regulator AcrR
+PHKIELKO_01177	gene	acrR
+PHKIELKO_01178	CDS	corC_2	Magnesium and cobalt efflux protein CorC
+PHKIELKO_01178	gene	corC_2
+PHKIELKO_01179	CDS	hypothetical protein
+PHKIELKO_01179	gene
+PHKIELKO_01180	CDS	yfiY	putative siderophore-binding lipoprotein YfiY
+PHKIELKO_01180	gene	yfiY
+PHKIELKO_01181	CDS	hypothetical protein
+PHKIELKO_01181	gene
+PHKIELKO_01182	CDS	hypothetical protein
+PHKIELKO_01182	gene
+PHKIELKO_01183	CDS	hypothetical protein
+PHKIELKO_01183	gene
+PHKIELKO_01184	CDS	hypothetical protein
+PHKIELKO_01184	gene
+PHKIELKO_01185	CDS	uraA	Uracil permease
+PHKIELKO_01185	gene	uraA
+PHKIELKO_01186	CDS	hypothetical protein
+PHKIELKO_01186	gene
+PHKIELKO_01187	CDS	btuB_2	Vitamin B12 transporter BtuB
+PHKIELKO_01187	gene	btuB_2
+PHKIELKO_01188	CDS	hypothetical protein
+PHKIELKO_01188	gene
+PHKIELKO_01189	CDS	potD	Spermidine/putrescine-binding periplasmic protein
+PHKIELKO_01189	gene	potD
+PHKIELKO_01190	CDS	inhA	4.2.1.103	Isonitrile hydratase
+PHKIELKO_01190	gene	inhA
+PHKIELKO_01191	CDS	ydcV	Inner membrane ABC transporter permease protein YdcV
+PHKIELKO_01191	gene	ydcV
+PHKIELKO_01192	CDS	potB	Spermidine/putrescine transport system permease protein PotB
+PHKIELKO_01192	gene	potB
+PHKIELKO_01193	CDS	potA_3	3.6.3.31	Spermidine/putrescine import ATP-binding protein PotA
+PHKIELKO_01193	gene	potA_3
+PHKIELKO_01194	CDS	hypothetical protein
+PHKIELKO_01194	gene
+PHKIELKO_01195	CDS	hypothetical protein
+PHKIELKO_01195	gene
+PHKIELKO_01196	CDS	hypothetical protein
+PHKIELKO_01196	gene
+PHKIELKO_01197	CDS	hypothetical protein
+PHKIELKO_01197	gene
+PHKIELKO_01198	CDS	hypothetical protein
+PHKIELKO_01198	gene
+PHKIELKO_01199	CDS	hypothetical protein
+PHKIELKO_01199	gene
+PHKIELKO_01200	CDS	hypothetical protein
+PHKIELKO_01200	gene
+PHKIELKO_01201	CDS	perR_2	Peroxide operon regulator
+PHKIELKO_01201	gene	perR_2
+PHKIELKO_01202	CDS	hypothetical protein
+PHKIELKO_01202	gene
+PHKIELKO_01203	CDS	hypothetical protein
+PHKIELKO_01203	gene
+PHKIELKO_01204	CDS	hypothetical protein
+PHKIELKO_01204	gene
+PHKIELKO_01205	CDS	hypothetical protein
+PHKIELKO_01205	gene
+PHKIELKO_01206	CDS	hypothetical protein
+PHKIELKO_01206	gene
+PHKIELKO_01207	CDS	hypothetical protein
+PHKIELKO_01207	gene
+PHKIELKO_01208	CDS	hypothetical protein
+PHKIELKO_01208	gene
+PHKIELKO_01209	CDS	siaM	Sialic acid TRAP transporter large permease protein SiaM
+PHKIELKO_01209	gene	siaM
+PHKIELKO_01210	CDS	apeA	3.4.11.-	putative M18 family aminopeptidase 1
+PHKIELKO_01210	gene	apeA
+PHKIELKO_01211	CDS	hypothetical protein
+PHKIELKO_01211	gene
+PHKIELKO_01212	CDS	gcdB_2	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+PHKIELKO_01212	gene	gcdB_2
+PHKIELKO_01213	CDS	hypothetical protein
+PHKIELKO_01213	gene
+PHKIELKO_01214	CDS	msrAB_1	Peptide methionine sulfoxide reductase MsrA/MsrB
+PHKIELKO_01214	gene	msrAB_1
+PHKIELKO_01215	CDS	msrAB_2	Peptide methionine sulfoxide reductase MsrA/MsrB
+PHKIELKO_01215	gene	msrAB_2
+PHKIELKO_01216	CDS	dsbD	1.8.1.8	Thiol:disulfide interchange protein DsbD
+PHKIELKO_01216	gene	dsbD
+PHKIELKO_01217	CDS	gcdB_3	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+PHKIELKO_01217	gene	gcdB_3
+PHKIELKO_01218	CDS	hypothetical protein
+PHKIELKO_01218	gene
+PHKIELKO_01219	CDS	sdcS_2	Sodium-dependent dicarboxylate transporter SdcS
+PHKIELKO_01219	gene	sdcS_2
+PHKIELKO_01220	CDS	gcdB_4	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+PHKIELKO_01220	gene	gcdB_4
+PHKIELKO_01221	CDS	hypothetical protein
+PHKIELKO_01221	gene
+PHKIELKO_01222	CDS	sdcS_3	Sodium-dependent dicarboxylate transporter SdcS
+PHKIELKO_01222	gene	sdcS_3
+PHKIELKO_01223	CDS	gcdB_5	4.1.1.70	Glutaconyl-CoA decarboxylase subunit beta
+PHKIELKO_01223	gene	gcdB_5
+PHKIELKO_01224	CDS	hypothetical protein
+PHKIELKO_01224	gene
+PHKIELKO_01225	CDS	sdcS_4	Sodium-dependent dicarboxylate transporter SdcS
+PHKIELKO_01225	gene	sdcS_4
+PHKIELKO_01226	CDS	hypothetical protein
+PHKIELKO_01226	gene
+PHKIELKO_01227	CDS	hypothetical protein
+PHKIELKO_01227	gene
+PHKIELKO_01228	CDS	hypothetical protein
+PHKIELKO_01228	gene
+PHKIELKO_01229	CDS	putative transporter
+PHKIELKO_01229	gene
+PHKIELKO_01230	CDS	hypothetical protein
+PHKIELKO_01230	gene
+PHKIELKO_01231	CDS	slpA_4	S-layer protein SlpA
+PHKIELKO_01231	gene	slpA_4
+PHKIELKO_01232	CDS	hypothetical protein
+PHKIELKO_01232	gene
+PHKIELKO_01233	CDS	rpmH	50S ribosomal protein L34
+PHKIELKO_01233	gene	rpmH
+PHKIELKO_01234	CDS	rnpA	3.1.26.5	Ribonuclease P protein component
+PHKIELKO_01234	gene	rnpA
+PHKIELKO_01235	CDS	yidD	Putative membrane protein insertion efficiency factor
+PHKIELKO_01235	gene	yidD
+PHKIELKO_01236	CDS	yidC	Membrane protein insertase YidC
+PHKIELKO_01236	gene	yidC
+PHKIELKO_01237	CDS	hypothetical protein
+PHKIELKO_01237	gene
+PHKIELKO_01238	CDS	tagO	2.7.8.33	putative undecaprenyl-phosphate N-acetylglucosaminyl 1-phosphate transferase
+PHKIELKO_01238	gene	tagO
+PHKIELKO_01239	CDS	mnaA	5.1.3.14	UDP-N-acetylglucosamine 2-epimerase
+PHKIELKO_01239	gene	mnaA
+PHKIELKO_01240	CDS	hypothetical protein
+PHKIELKO_01240	gene
+PHKIELKO_01241	CDS	hypothetical protein
+PHKIELKO_01241	gene
+PHKIELKO_01242	CDS	atpB	ATP synthase subunit a
+PHKIELKO_01242	gene	atpB
+PHKIELKO_01243	CDS	atpE	ATP synthase subunit c
+PHKIELKO_01243	gene	atpE
+PHKIELKO_01244	CDS	atpF	ATP synthase subunit b
+PHKIELKO_01244	gene	atpF
+PHKIELKO_01245	CDS	atpH	ATP synthase subunit delta, sodium ion specific
+PHKIELKO_01245	gene	atpH
+PHKIELKO_01246	CDS	atpA	3.6.3.14	ATP synthase subunit alpha
+PHKIELKO_01246	gene	atpA
+PHKIELKO_01247	CDS	atpG	ATP synthase gamma chain
+PHKIELKO_01247	gene	atpG
+PHKIELKO_01248	CDS	atpD	3.6.3.14	ATP synthase subunit beta
+PHKIELKO_01248	gene	atpD
+PHKIELKO_01249	CDS	atpC	ATP synthase epsilon chain
+PHKIELKO_01249	gene	atpC
+PHKIELKO_01250	CDS	ziaR	Transcriptional repressor SmtB 
+PHKIELKO_01250	gene	ziaR
+PHKIELKO_01251	CDS	hypothetical protein
+PHKIELKO_01251	gene
+PHKIELKO_01252	CDS	cadA	3.6.3.3	Cadmium, zinc and cobalt-transporting ATPase
+PHKIELKO_01252	gene	cadA
+PHKIELKO_01253	CDS	hypothetical protein
+PHKIELKO_01253	gene
+PHKIELKO_01254	CDS	hypothetical protein
+PHKIELKO_01254	gene
+PHKIELKO_01255	CDS	hypothetical protein
+PHKIELKO_01255	gene
+PHKIELKO_01256	CDS	hypothetical protein
+PHKIELKO_01256	gene
+PHKIELKO_01257	CDS	hypothetical protein
+PHKIELKO_01257	gene
+PHKIELKO_01258	CDS	sdpR	Transcriptional repressor SdpR
+PHKIELKO_01258	gene	sdpR
+PHKIELKO_01259	CDS	hypothetical protein
+PHKIELKO_01259	gene
+PHKIELKO_01260	CDS	dinB	2.7.7.7	DNA polymerase IV
+PHKIELKO_01260	gene	dinB
+PHKIELKO_01261	CDS	pepT	3.4.11.4	Peptidase T
+PHKIELKO_01261	gene	pepT
+PHKIELKO_01262	CDS	hypothetical protein
+PHKIELKO_01262	gene
+PHKIELKO_01263	CDS	hypothetical protein
+PHKIELKO_01263	gene
+PHKIELKO_01264	CDS	hypothetical protein
+PHKIELKO_01264	gene
+PHKIELKO_01265	CDS	hypothetical protein
+PHKIELKO_01265	gene
+PHKIELKO_01266	CDS	hypothetical protein
+PHKIELKO_01266	gene
+PHKIELKO_01267	CDS	hypothetical protein
+PHKIELKO_01267	gene
+PHKIELKO_01268	CDS	hypothetical protein
+PHKIELKO_01268	gene
+PHKIELKO_01269	CDS	ugd	1.1.1.22	UDP-glucose 6-dehydrogenase
+PHKIELKO_01269	gene	ugd
+PHKIELKO_01270	CDS	epsJ_2	2.4.-.-	putative glycosyltransferase EpsJ
+PHKIELKO_01270	gene	epsJ_2
+PHKIELKO_01271	CDS	epsH_1	2.4.-.-	Putative glycosyltransferase EpsH
+PHKIELKO_01271	gene	epsH_1
+PHKIELKO_01272	CDS	epsJ_3	2.4.-.-	putative glycosyltransferase EpsJ
+PHKIELKO_01272	gene	epsJ_3
+PHKIELKO_01273	CDS	epsJ_4	2.4.-.-	putative glycosyltransferase EpsJ
+PHKIELKO_01273	gene	epsJ_4
+PHKIELKO_01274	CDS	tagH	3.6.3.40	Teichoic acids export ATP-binding protein TagH
+PHKIELKO_01274	gene	tagH
+PHKIELKO_01275	CDS	kpsM	Polysialic acid transport protein KpsM
+PHKIELKO_01275	gene	kpsM
+PHKIELKO_01276	CDS	glfT2	2.4.1.288	Galactofuranosyltransferase GlfT2
+PHKIELKO_01276	gene	glfT2
+PHKIELKO_01277	CDS	pfkA	2.7.1.11	ATP-dependent 6-phosphofructokinase
+PHKIELKO_01277	gene	pfkA
+PHKIELKO_01278	CDS	hypothetical protein
+PHKIELKO_01278	gene
+PHKIELKO_01279	CDS	aroL	2.7.1.71	Shikimate kinase 2
+PHKIELKO_01279	gene	aroL
+PHKIELKO_01280	CDS	hypothetical protein
+PHKIELKO_01280	gene
+PHKIELKO_01281	CDS	hypothetical protein
+PHKIELKO_01281	gene
+PHKIELKO_01282	CDS	hypothetical protein
+PHKIELKO_01282	gene
+PHKIELKO_01283	CDS	hypothetical protein
+PHKIELKO_01283	gene
+PHKIELKO_01284	CDS	hypothetical protein
+PHKIELKO_01284	gene
+PHKIELKO_01285	CDS	folA	1.5.1.3	Dihydrofolate reductase
+PHKIELKO_01285	gene	folA
+PHKIELKO_01286	CDS	thyA1	2.1.1.45	Thymidylate synthase 1
+PHKIELKO_01286	gene	thyA1
+PHKIELKO_01287	CDS	mnmE	3.6.5.-	tRNA modification GTPase MnmE
+PHKIELKO_01287	gene	mnmE
+PHKIELKO_01288	CDS	hypothetical protein
+PHKIELKO_01288	gene
+PHKIELKO_01289	CDS	hypothetical protein
+PHKIELKO_01289	gene
+PHKIELKO_01290	CDS	ytrE	ABC transporter ATP-binding protein YtrE
+PHKIELKO_01290	gene	ytrE
+PHKIELKO_01291	CDS	hypothetical protein
+PHKIELKO_01291	gene
+PHKIELKO_01292	CDS	ywaC	2.7.6.5	GTP pyrophosphokinase YwaC
+PHKIELKO_01292	gene	ywaC
+PHKIELKO_01293	CDS	tcrA	Transcriptional regulatory protein TcrA
+PHKIELKO_01293	gene	tcrA
+PHKIELKO_01294	CDS	phoR_1	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+PHKIELKO_01294	gene	phoR_1
+PHKIELKO_01295	CDS	cas1_1	3.1.-.-	CRISPR-associated endonuclease Cas1
+PHKIELKO_01295	gene	cas1_1
+PHKIELKO_01296	CDS	cas3	3.1.-.-	CRISPR-associated nuclease/helicase Cas3 subtype I-F/YPEST
+PHKIELKO_01296	gene	cas3
+PHKIELKO_01297	CDS	csy1	CRISPR-associated protein Csy1
+PHKIELKO_01297	gene	csy1
+PHKIELKO_01298	CDS	csy2	CRISPR-associated protein Csy2
+PHKIELKO_01298	gene	csy2
+PHKIELKO_01299	CDS	csy3	CRISPR-associated protein Csy3
+PHKIELKO_01299	gene	csy3
+PHKIELKO_01300	CDS	cas6f	3.1.-.-	CRISPR-associated endonuclease Cas6/Csy4
+PHKIELKO_01300	gene	cas6f
+PHKIELKO_01301	CDS	CRISPR-associated protein Cas10/Csm1
+PHKIELKO_01301	gene
+PHKIELKO_01302	CDS	csm2	CRISPR type III-associated protein Csm2
+PHKIELKO_01302	gene	csm2
+PHKIELKO_01303	CDS	csm3	CRISPR type III-associated RAMP protein Csm3
+PHKIELKO_01303	gene	csm3
+PHKIELKO_01304	CDS	csm4	CRISPR type III-associated RAMP protein Csm4
+PHKIELKO_01304	gene	csm4
+PHKIELKO_01305	CDS	hypothetical protein
+PHKIELKO_01305	gene
+PHKIELKO_01306	CDS	cas6	3.1.-.-	CRISPR-associated endoribonuclease Cas6
+PHKIELKO_01306	gene	cas6
+PHKIELKO_01307	CDS	csm6	CRISPR-associated protein Csm6
+PHKIELKO_01307	gene	csm6
+PHKIELKO_01308	CDS	cas1_2	3.1.-.-	CRISPR-associated endonuclease Cas1
+PHKIELKO_01308	gene	cas1_2
+PHKIELKO_01309	CDS	cas2	3.1.-.-	CRISPR-associated endoribonuclease Cas2
+PHKIELKO_01309	gene	cas2
+PHKIELKO_01310	CDS	hypothetical protein
+PHKIELKO_01310	gene
+PHKIELKO_01311	CDS	hypothetical protein
+PHKIELKO_01311	gene
+PHKIELKO_01312	CDS	hypothetical protein
+PHKIELKO_01312	gene
+PHKIELKO_01313	CDS	Virulence protein
+PHKIELKO_01313	gene
+PHKIELKO_01314	CDS	hypothetical protein
+PHKIELKO_01314	gene
+PHKIELKO_01315	CDS	dnaC	3.6.4.12	Replicative DNA helicase
+PHKIELKO_01315	gene	dnaC
+PHKIELKO_01316	CDS	lon2	3.4.21.53	Lon protease 2
+PHKIELKO_01316	gene	lon2
+PHKIELKO_01317	CDS	hypothetical protein
+PHKIELKO_01317	gene
+PHKIELKO_01318	CDS	hypothetical protein
+PHKIELKO_01318	gene
+PHKIELKO_01319	CDS	bioF	2.3.1.47	8-amino-7-oxononanoate synthase
+PHKIELKO_01319	gene	bioF
+PHKIELKO_01320	CDS	bioW	6.2.1.14	6-carboxyhexanoate--CoA ligase
+PHKIELKO_01320	gene	bioW
+PHKIELKO_01321	CDS	rplI	50S ribosomal protein L9
+PHKIELKO_01321	gene	rplI
+PHKIELKO_01322	CDS	gdpP	3.1.4.-	Cyclic-di-AMP phosphodiesterase GdpP
+PHKIELKO_01322	gene	gdpP
+PHKIELKO_01323	CDS	hypothetical protein
+PHKIELKO_01323	gene
+PHKIELKO_01324	CDS	rnjA	3.1.-.-	Ribonuclease J1
+PHKIELKO_01324	gene	rnjA
+PHKIELKO_01325	CDS	hypothetical protein
+PHKIELKO_01325	gene
+PHKIELKO_01326	CDS	cirA_6	Colicin I receptor
+PHKIELKO_01326	gene	cirA_6
+PHKIELKO_01327	CDS	hypothetical protein
+PHKIELKO_01327	gene
+PHKIELKO_01328	CDS	fepC_2	Ferric enterobactin transport ATP-binding protein FepC
+PHKIELKO_01328	gene	fepC_2
+PHKIELKO_01329	CDS	hmuU_3	Hemin transport system permease protein HmuU
+PHKIELKO_01329	gene	hmuU_3
+PHKIELKO_01330	CDS	hypothetical protein
+PHKIELKO_01330	gene
+PHKIELKO_01331	CDS	prn_1	Pertactin autotransporter
+PHKIELKO_01331	gene	prn_1
+PHKIELKO_01332	CDS	epsH_2	2.4.-.-	Putative glycosyltransferase EpsH
+PHKIELKO_01332	gene	epsH_2
+PHKIELKO_01333	CDS	hypothetical protein
+PHKIELKO_01333	gene
+PHKIELKO_01334	CDS	sepF_1	Cell division protein SepF
+PHKIELKO_01334	gene	sepF_1
+PHKIELKO_01335	CDS	sepF_2	Cell division protein SepF
+PHKIELKO_01335	gene	sepF_2
+PHKIELKO_01336	CDS	proC	1.5.1.2	Pyrroline-5-carboxylate reductase
+PHKIELKO_01336	gene	proC
+PHKIELKO_01337	CDS	hypothetical protein
+PHKIELKO_01337	gene
+PHKIELKO_01338	CDS	divIVA	Septum site-determining protein DivIVA
+PHKIELKO_01338	gene	divIVA
+PHKIELKO_01339	CDS	rebM	2.1.1.164	Demethylrebeccamycin-D-glucose O-methyltransferase
+PHKIELKO_01339	gene	rebM
+PHKIELKO_01340	CDS	argG	6.3.4.5	Argininosuccinate synthase
+PHKIELKO_01340	gene	argG
+PHKIELKO_01341	CDS	argH	4.3.2.1	Argininosuccinate lyase
+PHKIELKO_01341	gene	argH
+PHKIELKO_01342	CDS	hypothetical protein
+PHKIELKO_01342	gene
+PHKIELKO_01343	CDS	hypothetical protein
+PHKIELKO_01343	gene
+PHKIELKO_01344	CDS	hypothetical protein
+PHKIELKO_01344	gene
+PHKIELKO_01345	CDS	hypothetical protein
+PHKIELKO_01345	gene
+PHKIELKO_01346	CDS	cirA_7	Colicin I receptor
+PHKIELKO_01346	gene	cirA_7
+PHKIELKO_01347	CDS	hypothetical protein
+PHKIELKO_01347	gene
+PHKIELKO_01348	CDS	hypothetical protein
+PHKIELKO_01348	gene
+PHKIELKO_01349	tRNA	tRNA-Ala(ggc)
+PHKIELKO_01349	gene
+PHKIELKO_01350	CDS	bioB	2.8.1.6	Biotin synthase
+PHKIELKO_01350	gene	bioB
+PHKIELKO_01351	CDS	coaE_2	2.7.1.24	Dephospho-CoA kinase
+PHKIELKO_01351	gene	coaE_2
+PHKIELKO_01352	CDS	18 kDa heat shock protein
+PHKIELKO_01352	gene
+PHKIELKO_01353	CDS	hypothetical protein
+PHKIELKO_01353	gene
+PHKIELKO_01354	CDS	ileS	6.1.1.5	Isoleucine--tRNA ligase
+PHKIELKO_01354	gene	ileS
+PHKIELKO_01355	CDS	hypothetical protein
+PHKIELKO_01355	gene
+PHKIELKO_01356	CDS	deoD	2.4.2.1	Purine nucleoside phosphorylase DeoD-type
+PHKIELKO_01356	gene	deoD
+PHKIELKO_01357	CDS	hypothetical protein
+PHKIELKO_01357	gene
+PHKIELKO_01358	CDS	hypothetical protein
+PHKIELKO_01358	gene
+PHKIELKO_01359	CDS	purE_2	5.4.99.18	N5-carboxyaminoimidazole ribonucleotide mutase
+PHKIELKO_01359	gene	purE_2
+PHKIELKO_01360	CDS	hypothetical protein
+PHKIELKO_01360	gene
+PHKIELKO_01361	CDS	yadA	Adhesin YadA
+PHKIELKO_01361	gene	yadA
+PHKIELKO_01362	CDS	ulaF	5.1.3.4	L-ribulose-5-phosphate 4-epimerase UlaF
+PHKIELKO_01362	gene	ulaF
+PHKIELKO_01363	CDS	hypothetical protein
+PHKIELKO_01363	gene
+PHKIELKO_01364	CDS	mscL	Large-conductance mechanosensitive channel
+PHKIELKO_01364	gene	mscL
+PHKIELKO_01365	tRNA	tRNA-Leu(tag)
+PHKIELKO_01365	gene
+PHKIELKO_01366	CDS	hypothetical protein
+PHKIELKO_01366	gene
+PHKIELKO_01367	CDS	hypothetical protein
+PHKIELKO_01367	gene
+PHKIELKO_01368	CDS	hypothetical protein
+PHKIELKO_01368	gene
+PHKIELKO_01369	CDS	dpnB	3.1.21.4	Type-2 restriction enzyme DpnII
+PHKIELKO_01369	gene	dpnB
+PHKIELKO_01370	CDS	dpnA_4	2.1.1.72	Modification methylase DpnIIB
+PHKIELKO_01370	gene	dpnA_4
+PHKIELKO_01371	CDS	queG	1.17.99.6	Epoxyqueuosine reductase
+PHKIELKO_01371	gene	queG
+PHKIELKO_01372	CDS	2.7.1.176	Toxin zeta
+PHKIELKO_01372	gene
+PHKIELKO_01373	CDS	hypothetical protein
+PHKIELKO_01373	gene
+PHKIELKO_01374	CDS	hypothetical protein
+PHKIELKO_01374	gene
+PHKIELKO_01375	CDS	sdhB	4.3.1.17	L-serine dehydratase, beta chain
+PHKIELKO_01375	gene	sdhB
+PHKIELKO_01376	CDS	sdhA	4.3.1.17	L-serine dehydratase, alpha chain
+PHKIELKO_01376	gene	sdhA
+PHKIELKO_01377	tRNA	tRNA-Pro(cgg)
+PHKIELKO_01377	gene
+PHKIELKO_01378	tRNA	tRNA-Gly(tcc)
+PHKIELKO_01378	gene
+PHKIELKO_01379	CDS	hypothetical protein
+PHKIELKO_01379	gene
+PHKIELKO_01380	CDS	hypothetical protein
+PHKIELKO_01380	gene
+PHKIELKO_01381	CDS	1.8.98.-	Anaerobic sulfatase-maturating enzyme
+PHKIELKO_01381	gene
+PHKIELKO_01382	CDS	hypothetical protein
+PHKIELKO_01382	gene
+PHKIELKO_01383	CDS	hypothetical protein
+PHKIELKO_01383	gene
+PHKIELKO_01384	CDS	hypothetical protein
+PHKIELKO_01384	gene
+PHKIELKO_01385	CDS	hadI_2	3.-.-.-	2-hydroxyisocaproyl-CoA dehydratase activator
+PHKIELKO_01385	gene	hadI_2
+PHKIELKO_01386	CDS	ybiH	putative HTH-type transcriptional regulator YbiH
+PHKIELKO_01386	gene	ybiH
+PHKIELKO_01387	CDS	hypothetical protein
+PHKIELKO_01387	gene
+PHKIELKO_01388	CDS	polC_4	2.7.7.7	DNA polymerase III PolC-type
+PHKIELKO_01388	gene	polC_4
+PHKIELKO_01389	CDS	hypothetical protein
+PHKIELKO_01389	gene
+PHKIELKO_01390	CDS	hypothetical protein
+PHKIELKO_01390	gene
+PHKIELKO_01391	CDS	cstA	Carbon starvation protein A
+PHKIELKO_01391	gene	cstA
+PHKIELKO_01392	CDS	hypothetical protein
+PHKIELKO_01392	gene
+PHKIELKO_01393	CDS	phoR_2	2.7.13.3	Alkaline phosphatase synthesis sensor protein PhoR
+PHKIELKO_01393	gene	phoR_2
+PHKIELKO_01394	CDS	alkA	3.2.2.21	DNA-3-methyladenine glycosylase
+PHKIELKO_01394	gene	alkA
+PHKIELKO_01395	CDS	hypothetical protein
+PHKIELKO_01395	gene
+PHKIELKO_01396	CDS	yheS	putative ABC transporter ATP-binding protein YheS
+PHKIELKO_01396	gene	yheS
+PHKIELKO_01397	CDS	pilQ	Type IV pilus biogenesis and competence protein PilQ
+PHKIELKO_01397	gene	pilQ
+PHKIELKO_01398	CDS	hypothetical protein
+PHKIELKO_01398	gene
+PHKIELKO_01399	CDS	pgi	5.3.1.9	Glucose-6-phosphate isomerase
+PHKIELKO_01399	gene	pgi
+PHKIELKO_01400	CDS	hypothetical protein
+PHKIELKO_01400	gene
+PHKIELKO_01401	CDS	hypothetical protein
+PHKIELKO_01401	gene
+PHKIELKO_01402	CDS	fprA1	1.6.3.4	Flavo-diiron protein FprA1
+PHKIELKO_01402	gene	fprA1
+PHKIELKO_01403	CDS	mexA	Multidrug resistance protein MexA
+PHKIELKO_01403	gene	mexA
+PHKIELKO_01404	CDS	3.2.2.-	Putative 3-methyladenine DNA glycosylase
+PHKIELKO_01404	gene
+PHKIELKO_01405	CDS	ogt	2.1.1.63	Methylated-DNA--protein-cysteine methyltransferase
+PHKIELKO_01405	gene	ogt
+PHKIELKO_01406	CDS	smc_3	Chromosome partition protein Smc
+PHKIELKO_01406	gene	smc_3
+PHKIELKO_01407	CDS	ftsY	Signal recognition particle receptor FtsY
+PHKIELKO_01407	gene	ftsY
+PHKIELKO_01408	CDS	btuB_3	Vitamin B12 transporter BtuB
+PHKIELKO_01408	gene	btuB_3
+PHKIELKO_01409	CDS	hypothetical protein
+PHKIELKO_01409	gene
+PHKIELKO_01410	CDS	prn_2	Pertactin autotransporter
+PHKIELKO_01410	gene	prn_2
+PHKIELKO_01411	CDS	hypothetical protein
+PHKIELKO_01411	gene
+PHKIELKO_01412	CDS	ffh	Signal recognition particle protein
+PHKIELKO_01412	gene	ffh
+PHKIELKO_01413	CDS	rpsP	30S ribosomal protein S16
+PHKIELKO_01413	gene	rpsP
+PHKIELKO_01414	CDS	hypothetical protein
+PHKIELKO_01414	gene
+PHKIELKO_01415	CDS	hypothetical protein
+PHKIELKO_01415	gene
+PHKIELKO_01416	CDS	rimM	Ribosome maturation factor RimM
+PHKIELKO_01416	gene	rimM
+PHKIELKO_01417	CDS	trmD	2.1.1.228	tRNA (guanine-N(1)-)-methyltransferase
+PHKIELKO_01417	gene	trmD
+PHKIELKO_01418	CDS	hypothetical protein
+PHKIELKO_01418	gene
+PHKIELKO_01419	CDS	hypothetical protein
+PHKIELKO_01419	gene
+PHKIELKO_01420	CDS	hypothetical protein
+PHKIELKO_01420	gene
+PHKIELKO_01421	CDS	mrgA	Metalloregulation DNA-binding stress protein
+PHKIELKO_01421	gene	mrgA
+PHKIELKO_01422	CDS	melR	Melibiose operon regulatory protein
+PHKIELKO_01422	gene	melR
+PHKIELKO_01423	CDS	gltP	Proton/glutamate-aspartate symporter
+PHKIELKO_01423	gene	gltP
+PHKIELKO_01424	CDS	hypothetical protein
+PHKIELKO_01424	gene
+PHKIELKO_01425	CDS	hypothetical protein
+PHKIELKO_01425	gene
+PHKIELKO_01426	CDS	hypothetical protein
+PHKIELKO_01426	gene
+PHKIELKO_01427	CDS	yvdD	LOG family protein YvdD
+PHKIELKO_01427	gene	yvdD
+PHKIELKO_01428	CDS	rplGB	Ribosome-associated protein L7Ae-like protein
+PHKIELKO_01428	gene	rplGB
+PHKIELKO_01429	CDS	rpsL	30S ribosomal protein S12
+PHKIELKO_01429	gene	rpsL
+PHKIELKO_01430	CDS	rpsG	30S ribosomal protein S7
+PHKIELKO_01430	gene	rpsG
+PHKIELKO_01431	CDS	fusA	Elongation factor G
+PHKIELKO_01431	gene	fusA
+PHKIELKO_01432	CDS	hypothetical protein
+PHKIELKO_01432	gene
+PHKIELKO_01433	CDS	hypothetical protein
+PHKIELKO_01433	gene
+PHKIELKO_01434	CDS	hypothetical protein
+PHKIELKO_01434	gene
+PHKIELKO_01435	CDS	hypothetical protein
+PHKIELKO_01435	gene
+PHKIELKO_01436	CDS	hypothetical protein
+PHKIELKO_01436	gene
+PHKIELKO_01437	CDS	hypothetical protein
+PHKIELKO_01437	gene
+PHKIELKO_01438	CDS	hypothetical protein
+PHKIELKO_01438	gene
+PHKIELKO_01439	CDS	hypothetical protein
+PHKIELKO_01439	gene

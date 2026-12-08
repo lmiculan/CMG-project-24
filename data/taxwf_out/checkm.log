@@ -1,0 +1,22 @@
+[2025-03-25 10:12:09] INFO: CheckM v1.2.3
+[2025-03-25 10:12:09] INFO: checkm taxonomy_wf domain Bacteria mags taxwf_out/ -t 8
+[2025-03-25 10:12:09] INFO: CheckM data: /home/miculanl/miniconda3/envs/checkm/checkm_data
+[2025-03-25 10:12:09] INFO: [CheckM - taxon_set] Generate taxonomic-specific marker set.
+[2025-03-25 10:12:14] INFO: Marker set for Bacteria contains 104 marker genes arranged in 58 sets.
+[2025-03-25 10:12:14] INFO: Marker set inferred from 5449 reference genomes.
+[2025-03-25 10:12:14] INFO: Marker set written to: taxwf_out/Bacteria.ms
+[2025-03-25 10:12:14] INFO: { Current stage: 0:00:05.253 || Total: 0:00:05.253 }
+[2025-03-25 10:12:14] INFO: [CheckM - analyze] Identifying marker genes in bins.
+[2025-03-25 10:12:14] INFO: Identifying marker genes in 30 bins with 8 threads:
+[2025-03-25 10:15:32] INFO: Saving HMM info to file.
+[2025-03-25 10:15:32] INFO: { Current stage: 0:03:18.260 || Total: 0:03:23.514 }
+[2025-03-25 10:15:32] INFO: Parsing HMM hits to marker genes:
+[2025-03-25 10:15:34] INFO: Aligning marker genes with multiple hits in a single bin:
+[2025-03-25 10:15:35] INFO: { Current stage: 0:00:03.167 || Total: 0:03:26.682 }
+[2025-03-25 10:15:35] INFO: Calculating genome statistics for 30 bins with 8 threads:
+[2025-03-25 10:15:36] INFO: { Current stage: 0:00:00.409 || Total: 0:03:27.091 }
+[2025-03-25 10:15:36] INFO: [CheckM - qa] Tabulating genome statistics.
+[2025-03-25 10:15:36] INFO: Calculating AAI between multi-copy marker genes.
+[2025-03-25 10:15:36] INFO: Reading HMM info from file.
+[2025-03-25 10:15:36] INFO: Parsing HMM hits to marker genes:
+[2025-03-25 10:15:38] INFO: { Current stage: 0:00:02.147 || Total: 0:03:29.238 }
